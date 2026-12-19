@@ -1,0 +1,26 @@
+# Local editor and OS files
+/.claude/
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# EU4 runtime output (repository root only)
+/logs/
+/crashes/
+/save games/
+/screenshots/
+/dumps/
+/launcher-cache/
+/.launcher-cache/
+/pdx_launcher.log
+/dlc_load.json
+/launcher-v2.sqlite
+/launcher-v2.sqlite-shm
+/launcher-v2.sqlite-wal
+/settings.txt
+/gameplaysettings.txt
