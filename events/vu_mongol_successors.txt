@@ -1,0 +1,1462 @@
+namespace = vu_mongol_successors
+
+########################################################################################
+# VU - AFTER THE CONQUESTS: THE YOKE, THE KHANATES AT WAR, JAPAN, AND THE FALL (Darth Modus, 2026-11-01)
+# Part 5 of the Mongol chain (Modus: 'Go with your recommendations'). Follows events/vu_mongol_conquests.txt
+# (.1-.71) and events/vu_mongol_khanates.txt (the successor khans).
+# "The Horde" = GLH after the 1260 division; before it (or if a player held the empire together) it is the Great
+# Khan (KHA/YUA) - scripted trigger vu_ms_is_golden_horde. "The Great Khan in China" = KHA or YUA.
+# Targets are found by the OWNER of a historical province, as in the earlier parts. The AI follows history.
+#
+# A. THE GOLDEN HORDE AND THE RUS
+#   .1  1243 The Khan's Patent (owner of Vladimir)   .2 hidden: after the division the Rus vassals pass to the Horde
+#   .3  1252 Nevryuy's Raid (Alexander Nevsky)      .4 1257 The Census (owner of Novgorod)
+#   .5  1327 The Tver Uprising   .6 Kalita's Choice (owner of Moscow)   .7 1359 The Great Troubles (the Horde)
+#   .8  1380 Kulikovo   .9 1382 Tokhtamysh Burns Moscow   .10 1395 The Terek (Timur)   .11 1399 The Vorskla (LIT)
+#   (Ugra 1480 already exists: events/vu_GOL_flavor.txt)
+# B. THE MONGOLS TURN ON EACH OTHER
+#   .12 1262 Berke and Hulagu   .13 The Terek (Hulagu routed)   .14 1259 Sandomierz   .15 1285 Hungary
+#   .16 1287 Krakow   .17 Nogai's Shadow (Bulgaria)   .18 1299 The Fall of Nogai   .19 1268 Kaidu Rises (OGE)   .20 1301 Kaidu dies
+#   .38 1269 Talas (Chagatai allies Kaidu)   .35 1306 Chapar's Fall
+# C. THE INVASIONS OF JAPAN
+#   .21 1268 Kublai's Letter (KMA)   .22 1274 Bun'ei   .23 the fleet withdraws   .24 1275 The Envoys (Tatsunokuchi)
+#   .25 1281 Koan   .26 The Storm (the Khan)   .27 The Divine Wind (Japan)
+# D. THE FALL OF THE KHANATES
+#   .28 1335 The Death of Abu Sa'id (ILK breaks into JAL/CHB/FRS/YZD/HER/KHO)   .29 1347 The Chagatai Split
+#   .30 1370 Timur at Balkh (TIM)   .31 1351 The Red Turbans   .32 1356 Zhu Yuanzhang takes Nanjing (MNG)
+#   .33 1368 The Hongwu Emperor   .34 The Yuan Flee North
+# Sources (web-checked 2026-11-01): en.wikipedia (Yaroslav II, Tver Uprising of 1327, Ivan I, Berke-Hulegu war,
+# Third Mongol invasion of Poland, Second Mongol invasion of Hungary, Nogai Khan, Toqta, Kaidu-Kublai war, Battle of
+# Bun'ei, Battle of Koan, Ilkhanate, Timeline of the Chagatai Khanate, Hongwu Emperor, Great Troubles, Battle of the
+# Vorskla River, Tokhtamysh-Timur war); Britannica (Hojo Tokimune, Vorskla, Tokhtamysh); worldhistory.org.
+########################################################################################
+
+#==========================================================
+# A. THE GOLDEN HORDE AND THE RUS
+#==========================================================
+
+#The Khan's Patent, 1243: Yaroslav of Vladimir rides to Batu at Sarai - the first prince to take the yarlyk.
+country_event = {
+	id = vu_mongol_successors.1
+	title = vu_mongol_successors.1.t
+	desc = vu_mongol_successors.1.d
+	picture = vu_rus_yarlyk_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1243
+		NOT = { is_year = 1300 }
+		owns = 307 # Vladimir
+		vu_ms_is_golden_horde = no
+		any_country = {
+			is_neighbor_of = ROOT
+			vu_ms_is_golden_horde = yes
+		}
+		OR = {
+			is_subject = no
+			any_country = { vu_ms_is_golden_horde = yes ROOT = { is_subject_of = PREV } }
+		}
+	}
+
+	option = { # Ride to Sarai (historical)
+		name = vu_mongol_successors.1.a
+		ai_chance = { factor = 90 }
+		add_legitimacy = 10
+		add_prestige = -10
+		if = {
+			limit = { is_subject = no }
+			random_country = {
+				limit = { vu_ms_is_golden_horde = yes }
+				if = { limit = { war_with = ROOT } ROOT = { white_peace = PREV } }
+				create_subject = { subject_type = vu_mongolian_vassal who = ROOT }
+			}
+		}
+	}
+	option = { # Bow to no khan
+		name = vu_mongol_successors.1.b
+		ai_chance = { factor = 10 }
+		trigger = { is_subject = no }
+		add_prestige = 10
+		random_country = {
+			limit = { vu_ms_is_golden_horde = yes NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+			declare_war_with_cb = { who = ROOT casus_belli = vu_cb_mongol_conquest }
+		}
+	}
+}
+
+#Hidden: after the 1260 division the Golden Horde, not the Great Khan, holds the Rus princes' patents.
+country_event = {
+	id = vu_mongol_successors.2
+	title = vu_mongol_successors.2.t
+	desc = vu_mongol_successors.2.d
+	picture = vu_horde_vassals_eventPicture
+	hidden = yes
+
+	fire_only_once = yes
+	mean_time_to_happen = { days = 1 }
+
+	trigger = {
+		tag = GLH
+		has_global_flag = vu_mongol_empire_divided
+	}
+
+	option = {
+		name = "OK"
+		every_country = {
+			limit = {
+				OR = { is_subject_of = KHA is_subject_of = YUA }
+				capital_scope = {
+					OR = {
+						region = russia_region
+						region = ruthenia_region
+						region = volga_river_region
+						region = crimea_region
+					}
+				}
+			}
+			grant_independence = yes
+			ROOT = { create_subject = { subject_type = vu_mongolian_vassal who = PREV } }
+		}
+	}
+}
+
+#Nevryuy's Raid, 1252: the Grand Prince has defied the Horde; his brother Alexander Nevsky comes home with the patent.
+country_event = {
+	id = vu_mongol_successors.3
+	title = vu_mongol_successors.3.t
+	desc = vu_mongol_successors.3.d
+	picture = vu_rus_nevryuy_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		is_year = 1252
+		NOT = { is_year = 1265 }
+		owns = 307 # Vladimir
+		any_country = { ROOT = { is_subject_of = PREV } vu_ms_is_golden_horde = yes }
+	}
+
+	option = { # Alexander takes the throne (historical)
+		name = vu_mongol_successors.3.a
+		ai_chance = { factor = 90 }
+		define_ruler = { name = "Aleksandr" dynasty = "Rurikovich" age = 31 adm = 4 dip = 5 mil = 6 }
+		add_legitimacy = 10
+		307 = { add_devastation = 25 }
+	}
+	option = { # Stand with Andrei against the Tatars
+		name = vu_mongol_successors.3.b
+		ai_chance = { factor = 10 }
+		add_prestige = 10
+		random_country = {
+			limit = { vu_ms_is_golden_horde = yes ROOT = { is_subject_of = PREV } }
+			ROOT = { grant_independence = yes }
+			declare_war_with_cb = { who = ROOT casus_belli = vu_cb_mongol_conquest }
+		}
+	}
+}
+
+#The Census, 1257-59: the Horde's scribes come to count Novgorod's households for the tribute.
+country_event = {
+	id = vu_mongol_successors.4
+	title = vu_mongol_successors.4.t
+	desc = vu_mongol_successors.4.d
+	picture = vu_rus_census_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		is_year = 1257
+		NOT = { is_year = 1280 }
+		owns = 310 # Novgorod
+		vu_ms_is_golden_horde = no
+		NOT = { any_country = { ROOT = { is_subject_of = PREV } vu_ms_is_golden_horde = yes } }
+		vu_ms_horde_in_the_west = yes
+	}
+
+	option = { # Let them count - and pay (historical)
+		name = vu_mongol_successors.4.a
+		ai_chance = { factor = 85 }
+		add_country_modifier = { name = vu_tatar_tribute duration = 18250 }
+		add_stability = -1
+	}
+	option = { # Drive the scribes out
+		name = vu_mongol_successors.4.b
+		ai_chance = { factor = 15 }
+		add_prestige = 10
+		random_country = {
+			limit = { vu_ms_is_golden_horde = yes NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+			declare_war_with_cb = { who = ROOT casus_belli = vu_cb_mongol_conquest }
+		}
+	}
+}
+
+#The Tver Uprising, August 1327: Chol Khan's men are killed in the streets of Tver.
+country_event = {
+	id = vu_mongol_successors.5
+	title = vu_mongol_successors.5.t
+	desc = vu_mongol_successors.5.d
+	picture = vu_rus_tver_uprising_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		is_year = 1327
+		NOT = { is_year = 1340 }
+		owns = 294 # Tver
+		any_country = { ROOT = { is_subject_of = PREV } vu_ms_is_golden_horde = yes }
+	}
+
+	option = { # The city rises (historical)
+		name = vu_mongol_successors.5.a
+		ai_chance = { factor = 80 }
+		add_prestige = 10
+		add_stability = -2
+		add_manpower = -3
+		294 = { add_devastation = 50 } # Fedorchuk's punitive army burns Tver; Prince Alexander flees to Pskov
+		if = {
+			limit = { 295 = { owner = { NOT = { tag = ROOT } } } }
+			295 = { owner = { country_event = { id = vu_mongol_successors.6 days = 60 } } }
+		}
+	}
+	option = { # Keep the peace at any price
+		name = vu_mongol_successors.5.b
+		ai_chance = { factor = 20 }
+		add_legitimacy = -15
+		add_prestige = -10
+	}
+}
+
+#Kalita's Choice, 1327-28: Ivan of Moscow can lead the Khan's punitive army against Tver.
+country_event = {
+	id = vu_mongol_successors.6
+	title = vu_mongol_successors.6.t
+	desc = vu_mongol_successors.6.d
+	picture = vu_rus_kalita_eventPicture
+
+	is_triggered_only = yes
+
+	option = { # Ride with the Tatars (historical)
+		name = vu_mongol_successors.6.a
+		ai_chance = { factor = 90 }
+		add_country_modifier = { name = vu_kalita_yarlyk duration = 5475 }
+		294 = { add_claim = ROOT }
+		add_prestige = -5
+	}
+	option = { # No Russian prince should do this
+		name = vu_mongol_successors.6.b
+		ai_chance = { factor = 10 }
+		add_prestige = 10
+		add_legitimacy = -10
+	}
+}
+
+#The Great Troubles, 1359: Berdi Beg is murdered; khans rise and fall, and Mamai rules in the west.
+country_event = {
+	id = vu_mongol_successors.7
+	title = vu_mongol_successors.7.t
+	desc = vu_mongol_successors.7.d
+	picture = vu_horde_great_troubles_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		is_year = 1359
+		NOT = { is_year = 1381 }
+		tag = GLH
+	}
+
+	option = {
+		name = vu_mongol_successors.7.a
+		add_country_modifier = { name = vu_great_troubles duration = 8030 }
+		kill_ruler = yes
+		every_subject_country = { add_liberty_desire = 15 }
+	}
+}
+
+#Kulikovo, 8 September 1380: Dmitry of Moscow meets Mamai's army at the Don.
+country_event = {
+	id = vu_mongol_successors.8
+	title = vu_mongol_successors.8.t
+	desc = vu_mongol_successors.8.d
+	picture = vu_rus_kulikovo_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 4 }
+
+	trigger = {
+		is_year = 1380
+		NOT = { is_year = 1395 }
+		owns = 295 # Moscow
+		any_country = { ROOT = { is_subject_of = PREV } vu_ms_is_golden_horde = yes }
+	}
+
+	option = { # March to the Don (historical)
+		name = vu_mongol_successors.8.a
+		ai_chance = { factor = 90 }
+		add_prestige = 25
+		add_army_tradition = 10
+		add_manpower = -5
+		add_country_modifier = { name = vu_kulikovo duration = 9125 }
+		add_liberty_desire = 20
+		country_event = { id = vu_mongol_successors.9 days = 700 }
+	}
+	option = { # Pay what Mamai asks
+		name = vu_mongol_successors.8.b
+		ai_chance = { factor = 10 }
+		add_prestige = -15
+		add_years_of_income = -0.5
+	}
+}
+
+#Tokhtamysh burns Moscow, August 1382: the new khan reminds the Rus who still rules the steppe.
+country_event = {
+	id = vu_mongol_successors.9
+	title = vu_mongol_successors.9.t
+	desc = vu_mongol_successors.9.d
+	picture = vu_rus_moscow_burns_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		owns = 295
+	}
+
+	option = {
+		name = vu_mongol_successors.9.a
+		295 = { add_devastation = 60 }
+		add_years_of_income = -0.5
+		add_prestige = -10
+		add_liberty_desire = -20
+	}
+}
+
+#The Terek, 15 April 1395: Timur breaks Tokhtamysh and burns Sarai.
+country_event = {
+	id = vu_mongol_successors.10
+	title = vu_mongol_successors.10.t
+	desc = vu_mongol_successors.10.d
+	picture = vu_horde_terek_1395_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1395
+		NOT = { is_year = 1410 }
+		tag = GLH
+		exists = TIM
+	}
+
+	option = {
+		name = vu_mongol_successors.10.a
+		add_manpower = -15
+		add_stability = -2
+		add_prestige = -25
+		kill_ruler = yes
+		every_owned_province = {
+			limit = { OR = { province_id = 466 area = astrakhan_area } }
+			add_devastation = 50
+		}
+	}
+}
+
+#The Vorskla, 12 August 1399: Vytautas rides for Tokhtamysh against Edigu.
+country_event = {
+	id = vu_mongol_successors.11
+	title = vu_mongol_successors.11.t
+	desc = vu_mongol_successors.11.d
+	picture = vu_lithuania_vorskla_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1399
+		NOT = { is_year = 1410 }
+		tag = LIT
+		exists = GLH
+	}
+
+	option = { # Ride to the steppe (historical)
+		name = vu_mongol_successors.11.a
+		ai_chance = { factor = 90 }
+		add_manpower = -10
+		add_prestige = -20
+		add_army_tradition = -10
+	}
+	option = { # Leave the khans to their quarrels
+		name = vu_mongol_successors.11.b
+		ai_chance = { factor = 10 }
+		add_prestige = -5
+	}
+}
+
+#==========================================================
+# B. THE MONGOLS TURN ON EACH OTHER
+#==========================================================
+
+#Berke and Hulagu, 1262: the Muslim khan of the Horde turns on the Ilkhan - and writes to the Mamluk Sultan.
+country_event = {
+	id = vu_mongol_successors.12
+	title = vu_mongol_successors.12.t
+	desc = vu_mongol_successors.12.d
+	picture = vu_mongols_berke_hulagu_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		is_year = 1262
+		NOT = { is_year = 1270 }
+		tag = GLH
+		exists = ILK
+		NOT = { war_with = ILK }
+		NOT = { truce_with = ILK }
+	}
+
+	option = { # War on Hulagu (historical)
+		name = vu_mongol_successors.12.a
+		ai_chance = { factor = 100 }
+		set_country_flag = vu_ms_berke_war
+		declare_war_with_cb = { who = ILK casus_belli = vu_cb_mongol_conquest }
+		if = {
+			limit = { 361 = { owner = { NOT = { tag = ROOT } NOT = { war_with = ROOT } NOT = { tag = ILK } } } } # Cairo
+			361 = { owner = { create_alliance = ROOT } }
+		}
+	}
+	option = { # Blood should not fight blood
+		name = vu_mongol_successors.12.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#The Terek, 1262: Nogai catches Hulagu's army on the frozen river.
+country_event = {
+	id = vu_mongol_successors.13
+	title = vu_mongol_successors.13.t
+	desc = vu_mongol_successors.13.d
+	picture = vu_mongols_berke_hulagu_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		tag = ILK
+		war_with = GLH
+		GLH = { has_country_flag = vu_ms_berke_war }
+		NOT = { is_year = 1275 }
+	}
+
+	option = {
+		name = vu_mongol_successors.13.a
+		add_manpower = -10
+		add_prestige = -15
+		add_army_tradition = -5
+	}
+}
+
+#Sandomierz, 1259-60: the Horde's second raid on Poland.
+country_event = {
+	id = vu_mongol_successors.14
+	title = vu_mongol_successors.14.t
+	desc = vu_mongol_successors.14.d
+	picture = vu_poland_sandomierz_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 4 }
+
+	trigger = {
+		is_year = 1259
+		NOT = { is_year = 1270 }
+		owns = 259 # Sandomierz
+		vu_ms_is_golden_horde = no
+		NOT = { any_country = { ROOT = { is_subject_of = PREV } vu_ms_is_golden_horde = yes } }
+		vu_ms_horde_in_the_west = yes
+	}
+
+	option = {
+		name = vu_mongol_successors.14.a
+		259 = { add_devastation = 50 }
+		add_manpower = -3
+		add_prestige = -5
+	}
+}
+
+#Hungary, winter 1285-86: Nogai and Talabuga come over the Carpathians - and are thrown back.
+country_event = {
+	id = vu_mongol_successors.15
+	title = vu_mongol_successors.15.t
+	desc = vu_mongol_successors.15.d
+	picture = vu_hungary_1285_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 4 }
+
+	trigger = {
+		is_year = 1285
+		NOT = { is_year = 1295 }
+		owns = 153 # Pest
+		vu_ms_is_golden_horde = no
+		NOT = { any_country = { ROOT = { is_subject_of = PREV } vu_ms_is_golden_horde = yes } }
+		vu_ms_horde_in_the_west = yes
+	}
+
+	option = {
+		name = vu_mongol_successors.15.a
+		add_army_tradition = 10
+		add_prestige = 10
+		add_manpower = -3
+		random_owned_province = { add_devastation = 30 }
+	}
+}
+
+#Krakow, December 1287: the third and last great raid on Poland breaks on the city walls.
+country_event = {
+	id = vu_mongol_successors.16
+	title = vu_mongol_successors.16.t
+	desc = vu_mongol_successors.16.d
+	picture = vu_poland_krakow_1287_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 4 }
+
+	trigger = {
+		is_year = 1287
+		NOT = { is_year = 1297 }
+		owns = 262 # Krakow
+		vu_ms_is_golden_horde = no
+		NOT = { any_country = { ROOT = { is_subject_of = PREV } vu_ms_is_golden_horde = yes } }
+		vu_ms_horde_in_the_west = yes
+	}
+
+	option = {
+		name = vu_mongol_successors.16.a
+		add_prestige = 10
+		add_army_tradition = 5
+		every_owned_province = {
+			limit = { OR = { province_id = 259 province_id = 262 } }
+			add_devastation = 25
+		}
+	}
+}
+
+#Nogai's Shadow, 1280s: the kingmaker of the steppe demands the Bulgarians' submission.
+country_event = {
+	id = vu_mongol_successors.17
+	title = vu_mongol_successors.17.t
+	desc = vu_mongol_successors.17.d
+	picture = vu_bulgaria_nogai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 12 }
+
+	trigger = {
+		is_year = 1280
+		NOT = { is_year = 1299 }
+		owns = 150 # Tarnovo
+		is_subject = no
+		vu_ms_is_golden_horde = no
+		vu_ms_horde_in_the_west = yes
+	}
+
+	option = { # Bow to Nogai (historical)
+		name = vu_mongol_successors.17.a
+		ai_chance = { factor = 70 }
+		add_prestige = -15
+		random_country = {
+			limit = { vu_ms_is_golden_horde = yes }
+			if = { limit = { war_with = ROOT } ROOT = { white_peace = PREV } }
+			create_subject = { subject_type = vu_mongolian_vassal who = ROOT }
+		}
+	}
+	option = { # Defy him
+		name = vu_mongol_successors.17.b
+		ai_chance = { factor = 30 }
+		add_prestige = 10
+		random_country = {
+			limit = { vu_ms_is_golden_horde = yes NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+			declare_war_with_cb = { who = ROOT casus_belli = vu_cb_mongol_conquest }
+		}
+	}
+}
+
+#The Fall of Nogai, 1299-1300: Khan Toqta destroys the kingmaker; Bulgaria slips free.
+country_event = {
+	id = vu_mongol_successors.18
+	title = vu_mongol_successors.18.t
+	desc = vu_mongol_successors.18.d
+	picture = vu_mongols_nogai_toqta_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		is_year = 1299
+		NOT = { is_year = 1310 }
+		tag = GLH
+	}
+
+	option = {
+		name = vu_mongol_successors.18.a
+		add_stability = 1
+		add_prestige = 10
+		if = {
+			limit = { 150 = { owner = { is_subject_of = ROOT } } }
+			150 = { owner = { grant_independence = yes } }
+		}
+	}
+}
+
+#Kaidu Rises, 1268: the grandson of Ogedei will not bow to Kublai. He takes his grandfather's old lands on the Emil
+#and becomes khan of his own ulus (OGE, created here). Fires for the Mongol who holds Emil (Chuguchak 2119).
+country_event = {
+	id = vu_mongol_successors.19
+	title = vu_mongol_successors.19.t
+	desc = vu_mongol_successors.19.d
+	picture = vu_mongols_kaidu_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 4 }
+
+	trigger = {
+		is_year = 1268
+		NOT = { is_year = 1300 }
+		NOT = { exists = OGE }
+		OR = { tag = KHA tag = YUA tag = CHG }
+		owns = 2119 # Chuguchak (Emil)
+		any_country = { OR = { tag = KHA tag = YUA } }
+	}
+
+	option = {
+		name = vu_mongol_successors.19.a
+		every_owned_province = {
+			limit = {
+				is_capital = no
+				area = north_zungaria
+			}
+			cede_province = OGE
+			add_core = OGE
+		}
+		if = {
+			limit = { exists = OGE }
+			OGE = {
+				define_ruler = { name = "Kaidu" dynasty = "Borjigin" age = 38 adm = 4 dip = 5 mil = 6 }
+				set_country_flag = vu_ms_kaidu_war
+				random_country = {
+					limit = { OR = { tag = KHA tag = YUA } NOT = { war_with = PREV } }
+					PREV = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+				}
+			}
+		}
+	}
+}
+
+#Kaidu dies, 1301: wounded fighting the Yuan beyond the Altai. His son Chapar succeeds him, and the war ends.
+country_event = {
+	id = vu_mongol_successors.20
+	title = vu_mongol_successors.20.t
+	desc = vu_mongol_successors.20.d
+	picture = vu_mongols_kaidu_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		is_year = 1301
+		NOT = { is_year = 1320 }
+		tag = OGE
+	}
+
+	option = {
+		name = vu_mongol_successors.20.a
+		define_ruler = { name = "Chapar" dynasty = "Borjigin" age = 40 adm = 3 dip = 3 mil = 4 }
+		every_country = {
+			limit = { OR = { tag = KHA tag = YUA } war_with = ROOT }
+			ROOT = { white_peace = PREV }
+		}
+		clr_country_flag = vu_ms_kaidu_war
+		if = {
+			limit = { exists = CHG CHG = { has_country_flag = vu_ms_kaidu_war } }
+			CHG = {
+				every_country = {
+					limit = { OR = { tag = KHA tag = YUA } war_with = PREV }
+					PREV = { white_peace = PREV }
+				}
+				clr_country_flag = vu_ms_kaidu_war
+			}
+		}
+	}
+}
+
+#==========================================================
+# C. THE INVASIONS OF JAPAN
+#==========================================================
+
+#Kublai's Letter, 1268: the Great Khan writes to 'the King of Japan'. The regent Hojo Tokimune is seventeen.
+country_event = {
+	id = vu_mongol_successors.21
+	title = vu_mongol_successors.21.t
+	desc = vu_mongol_successors.21.d
+	picture = vu_japan_kublai_letter_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1268
+		NOT = { is_year = 1280 }
+		tag = KMA
+		is_subject = no
+		any_country = { OR = { tag = KHA tag = YUA } }
+	}
+
+	option = { # Send no answer (historical)
+		name = vu_mongol_successors.21.a
+		ai_chance = { factor = 95 }
+		set_country_flag = vu_ms_japan_defiant
+		add_prestige = 5
+	}
+	option = { # Send tribute to the Khan
+		name = vu_mongol_successors.21.b
+		ai_chance = { factor = 5 }
+		add_prestige = -25
+		random_country = {
+			limit = { OR = { tag = KHA tag = YUA } }
+			create_subject = { subject_type = vu_mongolian_vassal who = ROOT }
+		}
+	}
+}
+
+#Bun'ei, November 1274: from Goryeo the fleet takes Tsushima and Iki and lands at Hakata Bay.
+country_event = {
+	id = vu_mongol_successors.22
+	title = vu_mongol_successors.22.t
+	desc = vu_mongol_successors.22.d
+	picture = vu_japan_bunei_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		is_year = 1274
+		NOT = { is_year = 1281 }
+		OR = { tag = KHA tag = YUA }
+		any_country = { has_country_flag = vu_ms_japan_defiant }
+		6486 = { OR = { owned_by = ROOT owner = { is_subject_of = ROOT } } } # Kaesong - the fleet sails from Goryeo
+		4651 = { # Tsushima
+			NOT = { owned_by = ROOT }
+			owner = { NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Sail for Japan (historical)
+		name = vu_mongol_successors.22.a
+		ai_chance = { factor = 100 }
+		4651 = { owner = { set_country_flag = vu_ms_japan_target ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+		country_event = { id = vu_mongol_successors.23 days = 20 }
+	}
+	option = {
+		name = vu_mongol_successors.22.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#The fleet withdraws, November 1274: a night storm after the fighting at Hakata, and the army sails home.
+country_event = {
+	id = vu_mongol_successors.23
+	title = vu_mongol_successors.23.t
+	desc = vu_mongol_successors.23.d
+	picture = vu_japan_bunei_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_mongol_successors.23.a
+		add_manpower = -5
+		add_prestige = -10
+		every_country = {
+			limit = {
+				war_with = ROOT
+				OR = {
+					has_country_flag = vu_ms_japan_target
+					any_subject_country = { has_country_flag = vu_ms_japan_target }
+				}
+			}
+			ROOT = { white_peace = PREV }
+		}
+		every_country = {
+			limit = { has_country_flag = vu_ms_japan_target }
+			clr_country_flag = vu_ms_japan_target
+		}
+	}
+}
+
+#The Envoys, 1275: Kublai's ambassadors are beheaded at Tatsunokuchi. Along Hakata Bay a stone wall goes up.
+country_event = {
+	id = vu_mongol_successors.24
+	title = vu_mongol_successors.24.t
+	desc = vu_mongol_successors.24.d
+	picture = vu_japan_tatsunokuchi_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 4 }
+
+	trigger = {
+		is_year = 1275
+		NOT = { is_year = 1281 }
+		has_country_flag = vu_ms_japan_defiant
+	}
+
+	option = { # Behead them (historical)
+		name = vu_mongol_successors.24.a
+		ai_chance = { factor = 90 }
+		add_prestige = 10
+		1818 = { add_permanent_province_modifier = { name = vu_genko_borui duration = -1 } } # the wall at Hakata
+	}
+	option = { # Send them home unharmed
+		name = vu_mongol_successors.24.b
+		ai_chance = { factor = 10 }
+		add_prestige = -5
+		1818 = { add_permanent_province_modifier = { name = vu_genko_borui duration = -1 } }
+	}
+}
+
+#Koan, 1281: two fleets - from Goryeo and from the conquered Song coast - sail for Kyushu.
+country_event = {
+	id = vu_mongol_successors.25
+	title = vu_mongol_successors.25.t
+	desc = vu_mongol_successors.25.d
+	picture = vu_japan_koan_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		is_year = 1281
+		NOT = { is_year = 1295 }
+		OR = { tag = KHA tag = YUA }
+		any_country = { has_country_flag = vu_ms_japan_defiant }
+		6486 = { OR = { owned_by = ROOT owner = { is_subject_of = ROOT } } }
+		4651 = {
+			NOT = { owned_by = ROOT }
+			owner = { NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # The great armada sails (historical)
+		name = vu_mongol_successors.25.a
+		ai_chance = { factor = 100 }
+		4651 = { owner = { set_country_flag = vu_ms_japan_target ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+		country_event = { id = vu_mongol_successors.26 days = 70 }
+	}
+	option = {
+		name = vu_mongol_successors.25.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#The Storm, 15 August 1281: a typhoon falls on the fleet at anchor off Takashima.
+country_event = {
+	id = vu_mongol_successors.26
+	title = vu_mongol_successors.26.t
+	desc = vu_mongol_successors.26.d
+	picture = vu_japan_kamikaze_eventPicture
+
+	is_triggered_only = yes
+
+	option = { # Ride out the storm at anchor (historical - the AI always does)
+		name = vu_mongol_successors.26.a
+		ai_chance = { factor = 100 }
+		vu_ms_koan_storm_effect = yes
+	}
+	option = { # What-if: land everything before the season turns - only a commander at his best may try
+		name = vu_mongol_successors.26.b
+		trigger = {
+			ai = no
+			army_tradition = 50
+			navy_size_percentage = 0.9
+			NOT = { war_exhaustion = 3 }
+		}
+		ai_chance = { factor = 0 }
+		random_list = {
+			35 = { # Ashore before the storm - the war goes on
+				add_prestige = 10
+				add_war_exhaustion = 2
+			}
+			65 = { # Caught half-landed: worse than at anchor
+				add_manpower = -10
+				vu_ms_koan_storm_effect = yes
+			}
+		}
+	}
+}
+
+#The Divine Wind: Japan's side of the storm of 1281.
+country_event = {
+	id = vu_mongol_successors.27
+	title = vu_mongol_successors.27.t
+	desc = vu_mongol_successors.27.d
+	picture = vu_japan_kamikaze_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_mongol_successors.27.a
+		add_prestige = 25
+		add_country_modifier = { name = vu_divine_wind duration = 7300 }
+	}
+}
+
+#==========================================================
+# D. THE FALL OF THE KHANATES
+#==========================================================
+
+#The Death of Abu Sa'id, 30 November 1335: the last Ilkhan of the whole realm dies without a son.
+#AI: always breaks apart. A player at the height of his power can try to hold it.
+country_event = {
+	id = vu_mongol_successors.28
+	title = vu_mongol_successors.28.t
+	desc = vu_mongol_successors.28.d
+	picture = vu_ilkhanate_collapse_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1335
+		NOT = { is_year = 1360 }
+		tag = ILK
+	}
+
+	option = { # The emirs divide the realm (historical - the AI always does)
+		name = vu_mongol_successors.28.a
+		ai_chance = { factor = 100 }
+		kill_ruler = yes
+		vu_ms_ilkhanate_breakup_effect = yes
+	}
+	option = { # Hold the realm together
+		name = vu_mongol_successors.28.b
+		trigger = {
+			ai = no
+			stability = 3
+			legitimacy = 90
+			is_at_war = no
+			NOT = { num_of_rebel_armies = 1 }
+			treasury = 500
+		}
+		ai_chance = { factor = 0 }
+		kill_ruler = yes
+		add_treasury = -500
+		add_stability = -2
+		add_country_modifier = { name = vu_ilkhan_succession_crisis duration = 3650 }
+	}
+}
+
+#The Chagatai Split, 1347: Amir Qazaghan kills Khan Qazan; the west goes to the emirs, the east to Moghulistan.
+country_event = {
+	id = vu_mongol_successors.29
+	title = vu_mongol_successors.29.t
+	desc = vu_mongol_successors.29.d
+	picture = vu_chagatai_split_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 4 }
+
+	trigger = {
+		is_year = 1346
+		NOT = { is_year = 1370 }
+		tag = CHG
+	}
+
+	option = {
+		name = vu_mongol_successors.29.a
+		kill_ruler = yes
+		add_country_modifier = { name = vu_chagatai_split duration = 8400 }
+	}
+}
+
+#Timur at Balkh, 10 April 1370: Amir Husayn is dead and Timur proclaims himself master of Transoxiana.
+country_event = {
+	id = vu_mongol_successors.30
+	title = vu_mongol_successors.30.t
+	desc = vu_mongol_successors.30.d
+	picture = vu_timur_balkh_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1370
+		NOT = { is_year = 1400 }
+		NOT = { exists = TIM }
+		OR = { tag = CHG tag = KHA tag = YUA }
+		owns = 454 # Samarkand
+	}
+
+	option = { # Transoxiana is Timur's (historical - the AI always does)
+		name = vu_mongol_successors.30.a
+		ai_chance = { factor = 100 }
+		every_owned_province = {
+			limit = {
+				is_capital = no
+				OR = { area = transoxiana_area area = termez_area area = balkh_area }
+			}
+			cede_province = TIM
+			add_core = TIM
+			remove_core = ROOT
+		}
+		if = {
+			limit = { exists = TIM }
+			TIM = { define_ruler = { name = "Timur" dynasty = "Timurid" age = 34 adm = 6 dip = 5 mil = 6 } }
+		}
+	}
+	option = { # Crush the upstart amir
+		name = vu_mongol_successors.30.b
+		trigger = {
+			ai = no
+			stability = 2
+			army_tradition = 50
+			NOT = { num_of_rebel_armies = 1 }
+		}
+		ai_chance = { factor = 0 }
+		add_stability = -1
+		add_manpower = -10
+		capital_scope = { spawn_rebels = { type = pretender_rebels size = 3 } }
+	}
+}
+
+#The Red Turbans, 1351: the Yellow River labour gangs rise under the banner of the Maitreya Buddha.
+country_event = {
+	id = vu_mongol_successors.31
+	title = vu_mongol_successors.31.t
+	desc = vu_mongol_successors.31.d
+	picture = vu_china_red_turbans_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1351
+		NOT = { is_year = 1368 }
+		OR = { tag = KHA tag = YUA }
+		any_owned_province = { OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region } } # the Yuan hold land in the south (Nanjing or elsewhere)
+	}
+
+	option = {
+		name = vu_mongol_successors.31.a
+		add_country_modifier = { name = vu_red_turbans duration = 6205 }
+		add_stability = -1
+		if = { limit = { is_emperor_of_china = yes } add_mandate = -20 } # Heaven has turned away - the rebels say so openly
+		vu_ms_red_turban_rebels_effect = yes
+	}
+}
+
+#Zhu Yuanzhang takes Nanjing, 1356: a former monk and beggar holds the old southern capital.
+#AI: always loses Nanjing. A player at the height of his power can try to crush the rising.
+country_event = {
+	id = vu_mongol_successors.32
+	title = vu_mongol_successors.32.t
+	desc = {
+		trigger = { owns = 1821 }
+		desc = vu_mongol_successors.32.d
+	}
+	desc = {
+		trigger = { NOT = { owns = 1821 } }
+		desc = vu_mongol_successors.32.d2
+	}
+	picture = vu_china_zhu_nanjing_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1356
+		NOT = { is_year = 1368 }
+		OR = { tag = KHA tag = YUA }
+		any_owned_province = { OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region } } # the Yuan hold land in the south (Nanjing or elsewhere)
+		has_country_modifier = vu_red_turbans
+		NOT = { exists = MNG }
+	}
+
+	option = { # Nanjing falls (historical - the AI always does)
+		name = vu_mongol_successors.32.a
+		ai_chance = { factor = 100 }
+		vu_ms_ming_rising_effect = yes
+	}
+	option = { # Throw everything at the rising - only a ruler at the height of his power may try (Modus: same rule as 1260)
+		name = vu_mongol_successors.32.b
+		trigger = {
+			ai = no
+			stability = 3
+			legitimacy = 90
+			is_at_war = no
+			NOT = { num_of_rebel_armies = 1 }
+			treasury = 1000
+			manpower_percentage = 0.75
+			army_size_percentage = 0.9
+			owns_core_province = 1816 # Dadu
+		}
+		ai_chance = { factor = 0 }
+		add_treasury = -1000
+		add_stability = -1
+		add_country_modifier = { name = vu_yuan_restoration_crisis duration = 365 }
+		vu_ms_red_turban_rebels_effect = yes
+		vu_ms_red_turban_rebels_effect = yes
+		country_event = { id = vu_mongol_successors.39 days = 365 }
+	}
+}
+
+#The Hongwu Emperor, 23 January 1368: Zhu proclaims the Great Ming and sends Xu Da north against Dadu.
+country_event = {
+	id = vu_mongol_successors.33
+	title = vu_mongol_successors.33.t
+	desc = vu_mongol_successors.33.d
+	picture = vu_china_hongwu_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		is_year = 1368
+		NOT = { is_year = 1400 }
+		tag = MNG
+		1816 = { # Dadu (Beijing)
+			NOT = { owned_by = ROOT }
+			owner = { OR = { tag = KHA tag = YUA } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # March on Dadu (historical)
+		name = vu_mongol_successors.33.a
+		ai_chance = { factor = 100 }
+		add_prestige = 25
+		1816 = { owner = { ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_ming_northern_expedition } } } }
+	}
+	option = {
+		name = vu_mongol_successors.33.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#The Yuan flee north, September 1368: Toghon Temur abandons Dadu for the steppe. The Northern Yuan begins.
+country_event = {
+	id = vu_mongol_successors.34
+	title = vu_mongol_successors.34.t
+	desc = vu_mongol_successors.34.d
+	picture = vu_china_yuan_flees_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		is_year = 1368
+		NOT = { is_year = 1400 }
+		OR = { tag = KHA tag = YUA }
+		NOT = { owns = 1816 }
+		exists = MNG
+		MNG = { owns = 1816 }
+	}
+
+	option = {
+		name = vu_mongol_successors.34.a
+		add_prestige = -25
+		if = { limit = { is_emperor_of_china = yes } add_mandate = -30 } # the title stays with the Yuan in exile until the Ming hold all of China
+		if = {
+			limit = { owns = 2190 } # Karakorum
+			set_capital = 2190
+		}
+		if = {
+			limit = { war_with = MNG }
+			MNG = { ROOT = { white_peace = PREV } }
+		}
+		MNG = { add_prestige = 25 } # the Mandate itself only comes with ALL of China: decisions/VU_China_Mandate.txt
+	}
+}
+
+#==========================================================
+# ADDED 2026-11-01 (Modus): Kaidu's tag (OGE) and the Yuan's Mandate of Heaven
+#==========================================================
+#  .35 1306 Chapar's Fall (OGE -> Chagatai)   .36 1344 The Yellow River Floods (Yuan)   .37 1354 Gaoyou (Yuan)
+#  .38 1269 The Talas Gathering (Chagatai allies Kaidu)   .39-.41 the player Yuan's last stand (1260 rule)
+#  .42 c.1400 The Mandate passes to the Ming (fallback: 80% of China proper)
+# The Yuan claim the Mandate through decisions/VU_China_Mandate.txt once they hold ALL of China (historically 1279,
+# Yamen). They lose it by degrees (.36, .37, the Red Turbans .31, the flight .34) and keep the title in exile - as the
+# Northern Yuan claimed - until the Ming hold all of China and take it with the same decision.
+
+#Chapar's Fall, 1306-07: Duwa of Chagatai, with a Yuan army under Qaishan, breaks Kaidu's son.
+#AI: always falls. A player at the height of his power can try to hold on.
+country_event = {
+	id = vu_mongol_successors.35
+	title = vu_mongol_successors.35.t
+	desc = vu_mongol_successors.35.d
+	picture = vu_mongols_chapar_falls_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		is_year = 1306
+		NOT = { is_year = 1330 }
+		tag = OGE
+		exists = CHG
+	}
+
+	option = { # The house of Ogedei is finished (historical - the AI always does)
+		name = vu_mongol_successors.35.a
+		ai_chance = { factor = 100 }
+		every_owned_province = {
+			cede_province = CHG
+			add_core = CHG
+		}
+	}
+	option = { # Stand and fight
+		name = vu_mongol_successors.35.b
+		trigger = {
+			ai = no
+			stability = 2
+			army_tradition = 50
+			is_at_war = no
+			manpower_percentage = 0.75
+		}
+		ai_chance = { factor = 0 }
+		add_stability = -1
+		add_manpower = -10
+		CHG = { declare_war_with_cb = { who = ROOT casus_belli = vu_cb_mongol_conquest } }
+	}
+}
+
+#The Yellow River floods, 1344: the dykes break, the river changes course, and famine and locusts follow.
+country_event = {
+	id = vu_mongol_successors.36
+	title = vu_mongol_successors.36.t
+	desc = vu_mongol_successors.36.d
+	picture = vu_china_yellow_river_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1344
+		NOT = { is_year = 1351 }
+		OR = { tag = KHA tag = YUA }
+		any_owned_province = { OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region } }
+	}
+
+	option = { # Rebuild the dykes, whatever it costs (historical - Toqto'a's great works of 1351)
+		name = vu_mongol_successors.36.a
+		ai_chance = { factor = 80 }
+		add_years_of_income = -0.5
+		add_stability = -1
+		if = { limit = { is_emperor_of_china = yes } add_mandate = -10 }
+		random_owned_province = { limit = { OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region } } add_devastation = 40 }
+		random_owned_province = { limit = { OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region } } add_devastation = 40 }
+	}
+	option = { # Let the river find its own way
+		name = vu_mongol_successors.36.b
+		ai_chance = { factor = 20 }
+		add_stability = -2
+		if = { limit = { is_emperor_of_china = yes } add_mandate = -20 }
+		every_owned_province = {
+			limit = { OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region } }
+			random_list = { 30 = { add_devastation = 40 } 70 = { } }
+		}
+	}
+}
+
+#Gaoyou, 1354: Grand Councillor Toqto'a is about to take the rebel city when an edict from court strips him of command.
+#His great army - the Yuan's last - dissolves.
+country_event = {
+	id = vu_mongol_successors.37
+	title = vu_mongol_successors.37.t
+	desc = vu_mongol_successors.37.d
+	picture = vu_china_gaoyou_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1354
+		NOT = { is_year = 1362 }
+		OR = { tag = KHA tag = YUA }
+		has_country_modifier = vu_red_turbans
+	}
+
+	option = { # Recall Toqto'a (historical - the AI always does)
+		name = vu_mongol_successors.37.a
+		ai_chance = { factor = 100 }
+		add_manpower = -15
+		add_army_tradition = -15
+		add_legitimacy = -10
+		if = { limit = { is_emperor_of_china = yes } add_mandate = -15 }
+	}
+	option = { # Ignore the court - let him finish the siege
+		name = vu_mongol_successors.37.b
+		trigger = {
+			ai = no
+			legitimacy = 70
+		}
+		ai_chance = { factor = 0 }
+		add_legitimacy = -20
+		add_army_tradition = 10
+		if = { limit = { is_emperor_of_china = yes } add_mandate = 5 }
+	}
+}
+
+#The Talas Gathering, 1269: the princes of Chagatai and Kaidu divide Central Asia and swear to stand together.
+country_event = {
+	id = vu_mongol_successors.38
+	title = vu_mongol_successors.38.t
+	desc = vu_mongol_successors.38.d
+	picture = vu_mongols_kaidu_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 4 }
+
+	trigger = {
+		is_year = 1269
+		NOT = { is_year = 1300 }
+		tag = CHG
+		is_subject = no
+		exists = OGE
+		NOT = { war_with = OGE }
+	}
+
+	option = { # Stand with Kaidu (historical)
+		name = vu_mongol_successors.38.a
+		ai_chance = { factor = 100 }
+		create_alliance = OGE
+		set_country_flag = vu_ms_kaidu_war
+		random_country = {
+			limit = { OR = { tag = KHA tag = YUA } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+			ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+		}
+	}
+	option = { # Keep faith with the Great Khan
+		name = vu_mongol_successors.38.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Hidden: the year of the great campaign is over - does the Yuan hold the south? (Same rule as the 1260 division:
+#base 30%, better with stability, legitimacy and the Mandate, worse with rebels and war exhaustion.)
+country_event = {
+	id = vu_mongol_successors.39
+	title = vu_mongol_successors.39.t
+	desc = vu_mongol_successors.39.d
+	picture = vu_china_zhu_nanjing_eventPicture
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = "OK"
+		random_list = {
+			30 = {
+				modifier = { factor = 1.5 stability = 2 }
+				modifier = { factor = 1.5 legitimacy = 80 }
+				modifier = { factor = 1.25 is_emperor_of_china = yes imperial_mandate = 60 }
+				modifier = { factor = 0.5 num_of_rebel_armies = 1 }
+				modifier = { factor = 0.5 war_exhaustion = 5 }
+				modifier = { factor = 0.5 NOT = { owns_core_province = 1821 } }
+				country_event = { id = vu_mongol_successors.40 }
+			}
+			70 = {
+				country_event = { id = vu_mongol_successors.41 }
+			}
+		}
+	}
+}
+
+#The Yuan endure: the Red Turbans are broken and Nanjing is held.
+country_event = {
+	id = vu_mongol_successors.40
+	title = vu_mongol_successors.40.t
+	desc = vu_mongol_successors.40.d
+	picture = vu_china_yuan_endures_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_mongol_successors.40.a
+		set_global_flag = vu_yuan_endures
+		remove_country_modifier = vu_yuan_restoration_crisis
+		remove_country_modifier = vu_red_turbans
+		add_country_modifier = { name = vu_yuan_restored duration = 7300 }
+		add_prestige = 50
+		if = { limit = { is_emperor_of_china = yes } add_mandate = 20 }
+	}
+}
+
+#The rising cannot be stopped: Nanjing falls after all.
+country_event = {
+	id = vu_mongol_successors.41
+	title = vu_mongol_successors.41.t
+	desc = {
+		trigger = { owns = 1821 }
+		desc = vu_mongol_successors.41.d
+	}
+	desc = {
+		trigger = { NOT = { owns = 1821 } }
+		desc = vu_mongol_successors.41.d2
+	}
+	picture = vu_china_zhu_nanjing_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_mongol_successors.41.a
+		remove_country_modifier = vu_yuan_restoration_crisis
+		add_prestige = -25
+		if = { limit = { is_emperor_of_china = yes } add_mandate = -15 }
+		vu_ms_ming_rising_effect = yes
+	}
+}
+
+#The Mandate passes to the Ming, c. 1400 (Modus 2026-11-01: fallback for a 1215-game Ming that never quite reunified).
+#Only the Ming created by .32/.41 (they still carry vu_divided_chinese_empire_reform); the 1444 Ming are untouched.
+#80% of China proper = 223 of the 279 non-wasteland provinces of north_china/south_china/xinan (counted 2026-11-01).
+country_event = {
+	id = vu_mongol_successors.42
+	title = vu_mongol_successors.42.t
+	desc = vu_mongol_successors.42.d
+	picture = vu_china_ming_mandate_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 12 }
+
+	trigger = {
+		is_year = 1400
+		NOT = { is_year = 1444 }
+		tag = MNG
+		has_dlc = "Mandate of Heaven"
+		has_reform = vu_divided_chinese_empire_reform
+		NOT = { is_emperor_of_china = yes }
+		NOT = { has_global_flag = empire_of_china_dismantled }
+		calc_true_if = {
+			all_owned_province = {
+				OR = { OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region } OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region } OR = { region = sichuan_region region = yunnan_region region = guizhou_region } }
+				is_wasteland = no
+			}
+			amount = 223
+		}
+	}
+
+	option = {
+		name = vu_mongol_successors.42.a
+		set_emperor_of_china = ROOT
+		add_government_reform = celestial_empire
+		add_mandate = 40
+		add_prestige = 15
+	}
+}

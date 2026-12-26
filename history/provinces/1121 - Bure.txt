@@ -1,0 +1,33 @@
+#1121 - Bure
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Kurussa"
+
+#Province Culture
+culture = mali
+
+#Province Religion
+religion = ngewo #Fetishism
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MAL
+controller = MAL
+add_core = MAL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 12 
+base_production = 12

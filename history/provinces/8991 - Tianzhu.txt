@@ -1,0 +1,31 @@
+# 8991 - Tianzhu
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 673; reverts to Sphinxy's 1444 data below.
+
+owner = SZI
+controller = SZI
+add_core = SZI # VU 2026-12: SZI holds it in 1215
+add_core = CMI
+culture = miao
+religion = animism
+capital = "Tianzhu"
+trade_goods = bamboo
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 5
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = nomad_group
+#discovered_by = indian
+
+1444.11.11 = {
+	add_core = SZI
+	remove_core = CMI
+	remove_core = SNG
+	religion = wuism
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = SZI	# VU 2026-12: 1444 owner fix (Ming abolished Sizhou and Sinan in 1413)
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,46 @@
+#10351 - Hgoc Lac (split from 610, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hgoc Lac"
+is_city = yes
+
+#Province Culture
+culture = vietnamese
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = tea
+
+#Default (1215.5.3: Dai Viet under the Ly dynasty - VU 2026-10-28)
+owner = DAI
+controller = DAI
+add_core = DAI
+
+#Claimants
+add_core = TOK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+}

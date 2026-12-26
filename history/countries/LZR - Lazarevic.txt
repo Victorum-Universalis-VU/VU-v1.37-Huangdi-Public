@@ -1,0 +1,122 @@
+#LZR - Lazarevic
+government = monarchy
+add_government_reform = vu_unlocked_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = orthodox
+primary_culture = serbian
+capital = 3185 #Krusevac / Moravian Serbian Core
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Local administrative and dynastic fragmentation within the early Serbian realm
+    historical_rival = HUN #Kingdom of Hungary / Encroaching northern Catholic hegemon
+    historical_rival = BUL #Tsardom of Bulgaria / Competitive eastern border rival
+    historical_friend = SER #Kingdom of Serbia / The primary sovereign Nemanjic protector and liege
+
+    #Ruler: Pribac I (Pribac Hrebeljanovic lineage baseline, anchoring the early clan power base)
+    monarch = {
+        name = "Pribac"
+        monarch_name = "Pribac I"
+        dynasty = "Lazarevic"
+        birth_date = 1175.1.1
+        adm = 4 #Shrewd administrative lord focused on regional development and tax records
+        dip = 3 #Adept at navigating the dangerous crosswinds of early Balkan court diplomacy
+        mil = 3 #Relied heavily on rugged terrain and fortified valley stone keeps for defense
+    }
+
+    #Queen Consort: Milica (Ties to prominent regional land-owning Serbian noble lineages)
+    queen = {
+        country_of_origin = LZR
+        name = "Milica"
+        dynasty = "Lazarevic"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Lazar (Groomed lineage successor handling local court and frontier logistics)
+    heir = {
+        name = "Lazar"
+        monarch_name = "Lazar I"
+        dynasty = "Lazarevic"
+        birth_date = 1202.1.1
+        death_date = 1258.8.14
+        claim = 100
+        adm = 4 #Strong legalistic manager expanding family estate charters and boundaries
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Pribac Lazarevic personally commanding Morava valley vanguard defensive contingents
+    leader = {
+        name = "Pribac Lazarevic"
+        type = general
+        manuever = 4 #Superb operational movement through local rugged mountain passes and valleys
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the explosive rise of Ottoman aggression and regional fragmentation
+    historical_rival = TUR #Ottoman Empire / Existential Islamic powerhouse threat pressing from the south
+    historical_rival = HUN #Kingdom of Hungary / Competitive northern frontier march powerhouse
+    historical_friend = SER #Despotate of Serbia / Direct core dynastic family branch link
+
+    #Ruler: Stefan I (Stefan Lazarevic, legendary Despot of Serbia and Knight of the Dragon Order)
+    monarch = {
+        name = "Stefan"
+        monarch_name = "Stefan I"
+        dynasty = "Lazarevic"
+        birth_date = 1377.1.1
+        adm = 5 #Brilliant state reformer who heavily expanded silver mining, law codes, and printing
+        dip = 4 #Shrewd international player who masterfully balanced Ottoman and Hungarian ties
+        mil = 5 #Legendary operational tactical genius who completely revolutionized heavy cavalry actions
+    }
+
+    #Queen Consort: Helena Gattilusio (Bringing high-prestige Byzantine and Genoese maritime links)
+    queen = {
+        country_of_origin = SER
+        name = "Helena"
+        dynasty = "Gattilusio"
+        birth_date = 1385.5.10
+        death_date = 1448.10.25
+        female = yes
+        adm = 3
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: Djuradj (Djuradj Brankovic, designated dynastic successor and future Despot)
+    heir = {
+        name = "Djuradj"
+        monarch_name = "Djuradj I"
+        dynasty = "Brankovic"
+        birth_date = 1377.1.1
+        death_date = 1456.12.24
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in regional fortress logistics
+        dip = 4 #Skilled player within the wider Byzantine and regional dynastic webs
+        mil = 4
+    }
+
+    #Leader Array: Elite Frontline Command
+    #The legendary Stefan Lazarevic active in the field as one of the premier generals of the Balkans
+    leader = {
+        name = "Stefan Lazarevic"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 5 #Fearsome heavy cavalry shock leader seasoned by major victories and elite knight charges
+        siege = 3
+    }
+}

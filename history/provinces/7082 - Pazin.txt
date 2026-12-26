@@ -1,0 +1,37 @@
+#7082 - Pazin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mitterburg"	#Slavic Pazin, Italian Pisino
+is_city = yes
+
+#Province Culture
+culture = croatian			#the Croat part of the penninsula
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine			#istrian wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CNL
+controller = CNL
+add_core = CNL
+
+#Claimants
+add_core = GRZ
+add_core = AQU			#part of the province was Aquileian
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

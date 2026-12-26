@@ -1,0 +1,23 @@
+#VU merge: Sphinxy's file was a copy of Assam's (assamese culture, Gargaon capital, Ahom rulers).
+#Culture, religion and capital now follow its own 1444 capital province; the copied Ahom rulers are removed.
+government = monarchy
+add_government_reform = autocracy_reform
+primary_culture = pahari
+religion = hinduism
+technology_group = indian
+capital = 9654
+
+# VU 2026-12: HBA holds land at the 1215 start (independent). Ruler is generated (no reliable name).
+1210.1.1 = {
+	monarch = {
+		name = "Vijaya Varman"
+		dynasty = "Varman"
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}
+1444.11.11 = { # VU 2026-12: back to the 1444 setup
+	primary_culture = dogri
+	religion = tantra
+}

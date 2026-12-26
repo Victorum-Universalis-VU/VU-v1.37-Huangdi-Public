@@ -1,0 +1,37 @@
+#4283 - Shihr
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mirbat"
+is_city = yes
+
+#Province Culture
+culture = mahri_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = camel
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MUS
+controller = MUS
+add_core = MUS
+
+#Claimants
+add_core = OMA
+add_core = R4S
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3 

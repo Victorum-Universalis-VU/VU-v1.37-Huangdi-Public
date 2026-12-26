@@ -1,0 +1,48 @@
+#VDN - Verdun
+government = theocracy
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+religion = catholic
+primary_culture = lorraine_culture
+capital = 4766	# Verdun
+fixed_capital = 4766
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign Prince-Bishopric (Hochstift) of Verdun.
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = church_of_france_bishopric_reform
+    government_rank = 4 # Prince-Bishopric Tier
+
+    historical_rival = BAR # Bar / Encroaching local secular territorial competitor
+    historical_rival = MTZ # Metz / Competitive neighboring Lotharingian imperial prince-bishopric
+    historical_friend = HLR # Holy Roman Empire / Core protective imperial legal anchor and shield
+
+    monarch = {
+        name = "Albert"
+        monarch_name = "Albert I"
+        dynasty = "de Rethel" # Historically active Prince-Bishop of Verdun (Albert de Rethel)
+        birth_date = 1175.1.1
+        adm = 4 # Shrewd high administrator who expanded the cathedral chapter registries
+        dip = 3
+        mil = 4 # Hardened prelate who heavily fortified the strategic Meuse river crossings
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = BAR # Bar / Continuous intense trade, border, and jurisdictional disputes
+    historical_friend = HLR # Holy Roman Empire / Core imperial baseline alignment status preserved
+
+    # Active historical Prince-Bishop of Verdun in November 1444: Guillaume de Fillâtre
+    monarch = {
+        name = "Guillaume"
+        monarch_name = "Guillaume II"
+        dynasty = "Fillâtre" # Highly prominent high-stakes diplomat and prelate
+        birth_date = 1400.1.1
+        adm = 4 # Astute domestic manager who successfully rebalanced diocesan finances and tax rolls
+        dip = 5 # Masterful diplomat closely linked to the courts of Burgundy and France
+        mil = 2
+    }
+}

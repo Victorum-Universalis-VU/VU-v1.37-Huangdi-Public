@@ -1,0 +1,44 @@
+#5564 - Astypalea
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Astypalea"
+is_city = yes
+
+#Province Culture
+culture = greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = pearls
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NAX
+controller = NAX
+add_core = NAX
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = LAE controller = LAE add_core = LAE } # Latin territorial lands - By San Felipe
+1444.11.11 = { owner = NAX controller = NAX add_core = NAX } # Naxos territorial lands - By San Felipe

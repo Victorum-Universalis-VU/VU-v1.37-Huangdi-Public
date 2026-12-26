@@ -1,0 +1,38 @@
+#7993 - Ancenis
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ancenis"
+is_city = yes
+
+#Province Culture
+culture = celtic_breton_culture #Was breton
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRI
+controller = BRI
+add_core = BRI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

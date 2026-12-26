@@ -1,0 +1,19 @@
+# Mughal feature-unlock wiring - VU / Darth Modus
+# Grants the Mughal feature-unlock flags to the Mughals (tag = MUG) at game start (custom/late
+# bookmarks) and on their next ruler change after the Mughal Empire forms. Sentinel-guarded one-shot
+# inside vu_mug_grant_feature_unlocks.
+# ROOT = country
+
+on_startup = {
+	if = {
+		limit = { tag = MUG }
+		vu_mug_grant_feature_unlocks = yes
+	}
+}
+
+on_new_monarch = {
+	if = {
+		limit = { tag = MUG }
+		vu_mug_grant_feature_unlocks = yes
+	}
+}

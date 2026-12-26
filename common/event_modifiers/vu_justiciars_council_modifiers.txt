@@ -1,0 +1,23 @@
+# VU - Justiciar's Council session modifiers (Darth Modus, 2026-10-14). Added for 10 years (3650 days)
+# when the council convenes (30_vu_justiciars_council_mechanic.txt), and also gate the button from being
+# re-used until they lapse.
+
+# Account at the Dublin Exchequer - Ireland's taxes and aids, and the upkeep of the royal castles.
+vu_justiciars_council_exchequer_session = {
+	global_tax_modifier = 0.10
+	fort_maintenance_modifier = -0.10
+}
+
+# Treat with the Irish Kings - the Gaelic kings beyond the colony.
+vu_justiciars_council_kings_session = {
+	improve_relation_modifier = 0.15
+	diplomatic_reputation = 1
+	ae_impact = -0.05
+}
+
+# Proclaim the Royal Service - the tenants by knight service called out as the Crown's host.
+vu_justiciars_council_service_session = {
+	land_morale = 0.10
+	global_manpower_modifier = 0.10
+	defensiveness = 0.10
+}

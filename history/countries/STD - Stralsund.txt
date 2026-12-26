@@ -1,0 +1,67 @@
+#STD - Stralsund
+government = republic
+add_government_reform = merchants_reform
+government_rank = 6
+mercantilism = 25
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+religion = catholic
+primary_culture = pommeranian
+capital = 47 #Stralsund / Baltic Hanseatic Merchant Core
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce competition over coastal Baltic customs houses and territorial trade bottlenecks
+    historical_rival = BLD #Lordship of Boldevitz / Immediate insular Rügen competitor
+    historical_rival = STE #Stettin / Encroaching southern regional Pomeranian powerhouse
+    historical_friend = HSA #Lübeck / Hanseatic league commercial trade anchor
+
+    #Ruler: Stadtrat (Governing urban merchant council administration)
+    monarch = {
+        name = "Stadtrat"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #City Captain contracted to protect the harbor gates and urban trading walls
+    leader = {
+        name = "Stralsund Fleet Guard"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3 #Trained to defend coastal maritime blockades and river bottlenecks
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Locked into the primary Hanseatic trading network alliances and commercial blocks
+    historical_rival = BLD #Lordship of Boldevitz / Continuous high friction over island tolls
+    historical_friend = HSA #Lübeck / Hanseatic league commercial trade anchor
+
+    #Ruler: Stadtrat (Governing urban merchant council administration)
+    monarch = {
+        name = "Stadtrat"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Hanseatic privateer master commissioned to clear the Baltic sea lanes of rival shipping
+    leader = {
+        name = "Stralsund Fleet Master"
+        type = general
+        manuever = 4 #Superb operational navigation through tricky Baltic sandbars and shallows
+        fire = 2
+        shock = 3
+        siege = 1
+    }
+}

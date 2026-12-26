@@ -1,0 +1,602 @@
+﻿l_english:
+ #VU missing modifier descriptions - added by VU 1.37
+ #Step 1: entries from source lines 700-1099
+
+ #Miscellaneous gameplay modifiers
+ CN_tooltips.4: "Colonial Administration"
+
+ #Deprecated Corsica ideas group (trigger = always = no, never fires, but still needs loc)
+ deprecated_COR_ideas: "Corsican Ideas (Legacy)"
+ deprecated_COR_ideas_bonus: "Corsican Ambition"
+ deprecated_COR_ideas_start: "Corsican Traditions"
+
+ #Americas / CSA / USA modifiers -> moved to vu_CSA_l_english.yml and vu_USA_l_english.yml
+
+ #Austria (aus) modifiers
+
+ #Bamberg (BAM) modifiers
+
+ #Bavaria (BYT) modifiers
+
+ #Bohemia (boh) modifiers
+ desc_vu_royal_eminence_modifier: "Our ruler's royal eminence is widely recognised, lending authority and prestige to every political endeavour."
+ desc_boh_reformatio_sigismundi_modifier: "The Reformatio Sigismundi's call for ecclesiastical renewal has energised reformist voices within Bohemia."
+
+ #Brazil (BRZ) modifiers
+
+ #Bulgaria (bul) modifiers
+
+ #Generic Colonial Nation (CN) modifiers
+
+ #Canada (can) modifiers
+
+ #Caucasia modifiers
+
+ #Cilli (cli) modifiers
+
+ #Cologne modifiers
+
+ #Colombia-Venezuela modifiers
+
+ #Cyprus (cyp) modifiers
+
+ #Dagestan modifiers
+
+ #Deccan (deccani) modifiers
+ deccani_the_chosen_successor: "Chosen Successor"
+ desc_deccani_the_chosen_successor: "Our chosen successor to the Deccan throne has been formally affirmed, securing the line of succession."
+ deccani_victory_at_raichur: "Victory at Raichur"
+ desc_deccani_victory_at_raichur: "Our triumph at Raichur has cemented our dominance over the Deccan and broken the will of our rivals."
+ deccani_taming_the_deccan: "Taming the Deccan"
+ desc_deccani_taming_the_deccan: "The rival powers of the Deccan have been pacified, bringing the peninsula closer to unified rule under our crown."
+ deccani_nizam_ul_mulk: "Nizam-ul-Mulk"
+ desc_deccani_nizam_ul_mulk: "The office of Nizam-ul-Mulk has been established, creating a powerful administrative institution for the Deccan."
+ deccani_chowmahalla_palace: "Chowmahalla Palace"
+ desc_deccani_chowmahalla_palace: "The Chowmahalla Palace is the ceremonial seat of the Deccan court."
+
+ #England (ENG) modifiers
+
+ #Evenks modifiers
+
+ #Gazikumukh modifiers
+
+ #Germany modifiers
+
+ #Golden Horde modifiers
+ golden_horde_a_question_of_adaptability_infantry: "Adapted Infantry Tactics"
+ desc_golden_horde_a_question_of_adaptability_infantry: "The Golden Horde's infantry has adapted to new conditions, incorporating improved tactics and equipment."
+ golden_horde_a_question_of_adaptability_cavalry: "Adapted Cavalry Doctrine"
+ desc_golden_horde_a_question_of_adaptability_cavalry: "The Golden Horde's cavalry doctrine has evolved to preserve its fearsome reputation in a changing age."
+
+ #Great Horde modifiers
+
+ #Hormuz (ORM) modifiers
+ ORM_validation: "Hormuz Legitimacy"
+ desc_ORM_validation: "Our authority has been formally validated across our territories, consolidating Hormuz's political position."
+
+ #Hungary (vu_HUN) modifiers
+
+ #Ilkhanate modifiers
+
+ #Inca modifiers
+
+ #Italian Minor modifiers
+
+ #ME Rome modifiers
+
+ #Japan (jap) modifiers
+
+ #Kazakh / Tartary (kaz / trn) modifiers
+
+ #Kilwa modifiers
+
+ #Knights (KNI) modifiers
+
+ #Korea (KOR) modifiers
+
+ #Lithuania (LIT) modifiers
+ LIT_estates_waning: "Waning of the Estates"
+
+ #Lucca (luc) modifiers
+
+ #Maluku / Ternate-Tidore (MHR) modifiers
+
+ #Malacca / Malaya (MLC) modifiers
+
+ #Natives / Colonial relations modifiers
+
+ #Mamluks (MAM) modifiers
+
+ #Venice / Morea (mr) modifiers
+
+ #Mazandaran (maz) modifiers
+
+ #ME Habsburg splendour
+
+ #Morocco (MOR) modifiers
+ desc_MOR_zawiya_of_isawiyya: "The zawiya of the Isawiyya brotherhood has become a prestigious centre of religious learning and devotion."
+
+ #Timurid / Persia ME modifiers
+
+ #Step 2: entries from source lines 1510-2034
+
+ #Alsace (als) modifiers
+
+ #Ansbach (ANS) modifiers
+
+ #Mamluks (MAM) additional modifiers
+
+ #Aragon (ara) modifiers
+
+ #Australia (aus) modifiers
+ vu_own_entire_venetia_area_except_venice: "Own every province in the Venetia area, except Venice itself"
+
+ #Azerbaijan / Trebizond / Tabriz / Merv modifiers
+
+ #Aztec (azt) modifiers
+
+ #Bamberg (BAM) additional modifiers
+
+ #Bavaria (BYT) additional modifiers
+
+ #Brandenburg (BRG) modifiers
+
+ #Bohemia (boh) additional modifiers
+
+ #Brazil (BRZ) additional modifiers
+
+ #Bulgaria (bul) additional modifiers
+
+ #Burgundy (bur) modifiers
+
+ #Byzantine (byz) modifiers
+
+ #Canada (can) additional modifiers
+
+ #Caspian Minor (cpm) / Bactria (bpi) modifiers
+
+ #Caucasia additional modifiers
+
+ #Chagatai (CHG) modifiers
+
+ #Cilli (cli) additional modifiers
+
+ #Circassia (CIR) modifiers
+
+ #Cleves (KLE) modifiers
+
+ #Coburg (COB) modifiers
+
+ #Cologne additional modifiers
+ desc_cologne_modifier3: "Further governance reforms have strengthened the Archbishop's authority and improved civic administration."
+ desc_cologne_modifier: "Cologne's prosperity and influence continue to grow, making it a keystone of the Rhineland economy."
+
+ #Colombia-Venezuela / Gran Colombia modifiers
+
+ #Corsica (cor) modifiers
+
+ #Crimea (cri) modifiers
+
+ #Cyprus (cyp) additional modifiers
+
+ #Dagestan additional modifiers
+
+ #Denmark (dan) modifiers
+
+ #Ducal Courland (KUR) / Prussia (PRU) modifiers
+
+ #England (ENG) additional modifiers
+
+ #Ethiopia / Africa misc modifiers
+ desc_ethiopian_unification: "Ethiopia has been unified under a single crown, ending years of internal rivalry and presenting a strong front."
+ desc_nubian_integration: "Nubian territories have been integrated into our realm, extending Ethiopian power southward along the Nile."
+
+ #Flanders / Netherlands
+ desc_fla_revived_cloth_trade: "The Flemish cloth trade has been revived, restoring our cities as the foremost textile producers of northern Europe."
+ desc_fla_trade_share: "Flanders is claiming a greater share of northern European trade, channelling more commerce through our ports."
+ desc_fla_strongest_trade: "Our position as the dominant trade power in the region is secured, with merchants from across Europe doing business in Flanders."
+ desc_fla_northern_renaissance: "The Northern Renaissance is flourishing in Flemish cities, with artists and scholars producing works of lasting renown."
+ desc_fla_cloth: "Flemish cloth is prized across Europe, woven in our great guild halls from the finest wool and flax."
+ desc_fla_inherited_brb: "The inheritance of the Burgundian Low Countries has greatly expanded our territorial holdings and commercial resources."
+ desc_fla_recovering_from_war: "Flanders is recovering from the ravages of recent conflict, with towns slowly returning to their former prosperity."
+ desc_fla_hainaut_conquered: "The conquest of Hainaut has extended our control over the southern Low Countries, securing valuable agricultural and mining provinces."
+ desc_fla_low_countries_united: "The Low Countries are united under our banner, combining the wealth of Flanders, Brabant, Holland, and Zeeland."
+ desc_ned_formed_netherlands: "The formation of the Netherlands has created a powerful new state in the Low Countries, heir to the great commercial traditions of the region."
+ desc_fla_defeated_liege: "Our victory over Liege has ended the bishop's challenge to Flemish authority and secured our eastern frontier."
+ desc_fla_renovated_castle: "A renovated castle commands the approaches to our capital, deterring aggression and projecting Flemish power."
+ desc_fla_built_cloth_hall: "A great cloth hall has been constructed, centralising the wool and textile trade and bringing wealth to our merchants."
+ desc_fla_urban: "Flemish cities are among the most prosperous and densely settled in Europe, their wealth built on trade and manufacture."
+
+ #Florence / Tuscany
+
+ #Franconia / Frisia / misc
+ frx_bavaria_mission_1_desc: "Our mission in Bavaria is to assert dominance over the region, absorbing or subordinating the many small states within our reach."
+ frx_moravia_desc: "Moravia is a prize worth claiming, a prosperous and strategically vital region at the heart of central Europe."
+ desc_fri_integration: "The Frisian lands have been successfully integrated into our realm, with local customs respected and institutions harmonised."
+ desc_fri_low_countries_united: "The Low Countries, from Frisian shores to the Flemish heartland, are united under a single ruler for the first time."
+
+ #Gazikumukh
+
+ #Colonial Nations generic
+
+ #Madagascar
+
+ #Germany
+ GRA_growing_urbanization: "Growing Urbanisation"
+
+ #Great Horde
+
+ #Holy Roman Empire
+
+ #Hormuz
+
+ #Hosokawa
+
+ #Hungary ME
+
+ #Ilkhanate
+
+ #Inca
+
+ #Syria / Ireland
+
+ #Japan
+ JAP_TOGEN_SHIRATAKI_TRIGGER_TT: "Togen Shirataki"
+ JAP_SAMEGAWARA_EFFECT_TT: "Samegawara Effect"
+
+ #Java
+
+ #Kazakh
+
+ #Tartary
+ HAS_AT_LEAST_2_BUILDINGS: "Has at least two Buildings"
+ HAS_AT_LEAST_3_BUILDINGS: "Has at least three Buildings"
+
+ #Khmer
+ khm_canton_trade_power_tt: "Khmer influence over the Canton trade node extends our commercial reach into southern China."
+
+ #Kilwa
+
+ #Knights
+
+ #Kongo
+
+ #Korea
+ KOR_a_new_dynasty_desc: "A New Dynasty"
+
+ #Kurdistan
+ KRD_rise_of_kurdistan_tt: "Rise of Kurdistand"
+
+ #Lithuania
+
+ #Lorraine / Lucca misc
+
+ #Lucca
+
+ #LRI
+ desc_LRI_Heart: "The heart of our realm beats strong, with the capital serving as the political, commercial, and cultural centre of our nation."
+ desc_LRI_Forever: "Our realm will endure, its institutions strengthened and its people committed to its defence for generations to come."
+ desc_LRI_Victor: "Our recent victory has established our dominance in the region, with rivals forced to acknowledge our power."
+ desc_LRI_Push: "We are pushing forward on all fronts, seizing opportunities and advancing our interests with determination."
+ desc_LRI_Reborn: "Our realm has been reborn after a period of crisis, with new leadership and renewed purpose driving us forward."
+ desc_LRI_Trade: "Trade is the lifeblood of our realm, and our merchants are expanding our commercial reach to new markets."
+
+ #Malacca / Malaya
+
+ #Mali
+
+ #Mamluks
+
+ #Mansur / misc
+
+ #Mazandaran
+
+ #Misc display names and standalone modifier keys
+ great_britain_sided_against_belgians: "Britain sided against Belgians"
+ integrate_franconia_tt: "Integrate Franconia"
+ thaigfx_sprite_pack: "Thai"
+ mongolgfx_sprite_pack: "Mongol"
+ greekgfx_sprite_pack: "Greek"
+ turkishgfx_sprite_pack: "Turkish"
+ persiangfx_sprite_pack: "Persian"
+ latingfx_sprite_pack: "Latin"
+ American_units: "American"
+ Africa_American_units: "Afro-American"
+ Asia_American_units: "Asian-American"
+ Europe_American_units: "Euro-American"
+ ivata_ifugao: "Ifugao"
+ madyas_maynila_tondo_ternate_tidore_Bima_units: "Austronesian"
+ cebu_units: "Cebuano"
+ sulu_butuan_subanen_maguindanao_units: "Mindanaoan"
+ university_buff_modifier: "University Buff"
+ jamaica_channel_estuary_modifier: "Jamaican Channel Estuary"
+ clause: "Clause"
+ impassable: "Impassable"
+ has_colony_in_colonial_newfoundland: "Colonial Newfoundland"
+ kenya_and_uganda: "Kenya & Uganda"
+ opinion_spa_bloody_mary_bad: "Bloody Mary"
+ opinion_spa_bloody_mary_good: "Bloody Mary"
+ spa_protestant_persecutions_of_england: "English Protestant Persecutions"
+ galata_retaken: "Galata Retaken"
+ alb_imperial_appeal_title: "Imperial Appeal"
+
+ #Mission objective names (Ottoman, Russia, Denmark — referenced in missions/)
+ tur_the_bospborus_control_vu: "Bosphorus Control"
+ tur_subjugate_romania_vu: "Subjugate Romania"
+ tur_handle_the_egyptian_eyalet_vu: "Handle the Egyptian Eyalet"
+ tur_spread_the_true_faith_vu: "Spread the True Faith"
+ tur_creation_of_persian_eyalet_vu: "Creation of the Persian Eyalet"
+ tur_oppose_the_janissaries_vu: "Oppose the Janissaries"
+ tur_establish_the_new_army_vu: "Establish the New Army"
+ tur_the_reign_of_women_vu: "Reign of Women"
+ mos_the_civil_war_vu: "The Civil War"
+ dan_a_danish_great_power_vu: "A Danish Great Power"
+ mos_rus_protect_south_slavs_vu: "Protect the South Slavs"
+ mos_rus_conquer_the_caucasus_vu: "Conquer the Caucasus"
+ mos_rus_conquer_persia_vu: "Conquer Persia"
+ rus_solidify_serfdom_vu: "Solidify Serfdom"
+ rus_most_holy_synod_vu: "Holy Synod"
+ rus_reform_the_military_vu: "Reform the Military"
+
+ #Modifier tooltip descriptions
+ desc_university_buff_modifier: "The establishment of a university has attracted scholars and students, improving the quality of our administrative class and driving innovation."
+ desc_jamaica_channel_estuary_modifier: "Control of the Jamaica Channel estuary provides a strategic chokepoint commanding the sea lanes between the Caribbean islands and the Gulf of Mexico."
+ desc_impassable: "This terrain is effectively impassable, presenting an insurmountable obstacle to military movement and separating the provinces it divides."
+
+ #Italian minor modifier descriptions
+
+ #Colonial buffs
+
+ #Kenya / Uganda
+ desc_kenya_and_uganda: "The fertile lands of Kenya and Uganda, watered by the great lakes of east Africa, are producing agricultural surpluses that support a growing population."
+
+ #Spain / Venice / Iceland
+ desc_spa_protestant_persecutions_of_england: "Spain has conducted persecutions of Protestants in England, provoking outrage among England's population and alienating potential allies."
+ desc_galata_retaken: "The Genoese quarter of Galata has been retaken, restoring our control over this valuable district across the Golden Horn from Constantinople."
+ desc_ice_reykjavik_cathedral: "Reykjavík Cathedral is the spiritual centre of Iceland, and its building marks a new and more prosperous age for the island."
+
+ #ME Prince / Timur / Seljuk modifier descriptions
+ desc_vu_prince_a_new_empire: "The Prince has established the foundations of a new empire, his conquests creating a realm that rivals the great powers of the age."
+ desc_vu_prince_rise_to_power: "The Prince's rise to power has been remarkable, his talents and ambition carrying him from obscurity to the highest reaches of authority."
+ desc_vu_heir_of_timur: "As heir of Timur, our ruler claims the legacy of the greatest conqueror of the age, using this prestige to legitimise our imperial ambitions."
+ desc_vu_prince_forwards: "The Prince advances boldly, pressing forward on all fronts and seizing opportunities that less decisive rulers would let slip."
+ desc_vu_prince_uncontested_reign: "The Prince's reign is uncontested, with rivals eliminated or brought to heel and the full resources of our realm at his disposal."
+ desc_vu_prince_tolerance: "The Prince's policy of tolerance towards diverse faiths and peoples has won him supporters from many communities within our realm."
+ desc_vu_prince_conversion: "The Prince has overseen a campaign of religious conversion, bringing new peoples into the faith and strengthening our realm's religious unity."
+ desc_vu_seljuk_architecture: "Seljuk architectural traditions have been revived in our realm, producing magnificent mosques, madrasas, and caravanserais of great beauty."
+ desc_vu_prince_cultural_centre: "The Prince has founded a cultural centre that draws scholars, poets and artists to our court."
+ desc_vu_prince_islamic_arts: "The Islamic arts are flourishing under princely patronage, with calligraphy, miniature painting, and decorative crafts reaching new heights."
+
+ #Frankfurt / misc modifier descriptions
+
+ #Country idea group names and descriptions -> moved to individual vu_{TAG}_l_english.yml files
+ #MMA -> vu_MMA_l_english.yml, CSA -> vu_CSA_l_english.yml, PHI -> vu_PHI_l_english.yml, LBA -> vu_LBA_l_english.yml
+
+ #HRE incidents
+ incident_hussite_dominance: "Hussite Dominance"
+ incident_hussite_dominance_member_alert: "The Hussite faith is spreading rapidly across Bohemia and Germany, threatening to overturn the Catholic order."
+ incident_hussite_dominance_emperor_alert: "As Emperor, the spread of Hussitism across our realm demands an immediate response to preserve the unity of the Catholic faith."
+
+ #Country descriptions
+ japanese_desc: "Japan is an island empire of great antiquity and refinement, its samurai culture, refined arts, and complex feudal politics making it unique among the nations of the world."
+
+ #Leader personalities
+ cunning_leader_personality: "Cunning Leader"
+ desc_cunning_leader_personality: "This ruler's cunning and strategic intelligence allows them to outmanoeuvre opponents and exploit opportunities that others miss."
+ cunning_leader_personality_die_desc: "The cunning that once guided our realm dies with our ruler, leaving us without their sharp strategic mind."
+ ORT_personality: "Orthodox Zealot"
+ desc_ORT_personality: "Deeply committed to the Orthodox faith, this ruler pursues religious goals with exceptional vigour and resources."
+ ORT_personality_die_desc: "The Orthodox zealotry that defined our ruler's reign passes with them, leaving the Church without its greatest champion."
+ rnw_modifier_weights: "Random New World Modifier"
+
+ #Dialogs (preserve existing values)
+ abbasid_zakat_dialog: "§Y[This.GetName]§! calls upon us to fulfil the §YZakat§!, an obligatory alms-tithe owed to the §YCaliphate§!.\n\nIn return, our §YStability§! will be strengthened.\n\nDo you want to accept?"
+ abbasid_ransom_dialog: "§Y[This.GetName]§! offers to ransom the §YAbbasid Caliph§! to us in exchange for §Yone year of our income§!.\n\nIf we accept, the §YCaliph§! will be brought to our capital.\n\nDo you want to accept?"
+ austria_put_relative_as_heir_dialog: "§Y[This.GetName]§! wishes to place a §YHabsburg§! relative on our throne as heir, strengthening our dynastic bond.\n\nDo you want to accept?"
+ make_christian_french_hre_subject_action_dialog: "§Y[This.GetName]§! requests that we become their §YPrince Français§!. \n\nPrinces Français are independent in their diplomacy. \n\nDo you want to accept?"
+
+ #Misc modifier descriptions
+ FROM_TARIFF_VALUE: "Tariff Value"
+ beer_modifier_bonus: "Beer Surplus"
+ desc_beer_modifier_bonus: "An abundant beer harvest has provided our people with a popular beverage, improving morale and generating modest commercial revenue."
+ honey_modifier_bonus: "Honey Surplus"
+ desc_honey_modifier_bonus: "A surplus of honey from our beekeeping traditions provides a valuable commodity for trade and sweetens the lives of our people."
+ cider_modifier_bonus: "Cider Surplus"
+ desc_cider_modifier_bonus: "A good apple harvest has produced a surplus of cider, providing our people with a popular seasonal drink."
+
+ #Peace objectives
+ vu_po_austria_balkanize_france: "Balkanize France"
+ vu_po_austria_balkanize_poland: "Balkanize Poland"
+ vu_po_brazil_abolish_slavery: "Abolish Slavery"
+ po_claim_timurid_empire: "Claim Timurid Empire"
+ desc_vu_tim_revoke_priviliges: "The privileges of Timurid nobility have been revoked, centralising power and reducing noble resistance to reform."
+ desc_vu_Tim_political_capital: "Political capital accumulated through careful governance and strategic alliances gives us the resources to pursue our ambitions."
+ vu_po_hesse_schmal: "Schmalkaldic Alliance"
+ vu_po_mainz_restore: "Restore Mainz"
+ vu_po_make_christian_french_hre_subject: "Make French HRE Subject"
+ vu_po_najd_convert_school: "Convert School"
+ vu_po_persia_indian_hegemony_coup: "Indian Hegemony Coup"
+ vu_po_poland_deluge: "The Deluge"
+ vu_po_prussia_liberate: "Liberate Prussia"
+ vu_po_prussia_humiliate: "Humiliate Prussia"
+ vu_po_swabia_add_provinces_back_to_hre_low_countries: "Add Low Countries to HRE"
+ vu_po_swabia_add_provinces_back_to_hre_north_france: "Add North France to HRE"
+ vu_po_swabia_add_provinces_back_to_hre_north_italy: "Add North Italy to HRE"
+ vu_po_swabia_add_provinces_back_to_hre_south_france: "Add South France to HRE"
+ vu_po_swabia_add_provinces_back_to_hre_south_italy: "Add South Italy to HRE"
+
+ #Subject type names
+ vu_make_banking_family_subject: "Banking Family Subject"
+ vu_make_imperial_tributary_state: "Imperial Tributary State"
+ vu_make_mandala_trade_vassal: "Mandala Trade Vassal"
+ vu_make_muslim_tributary_vassal: "Muslim Tributary Vassal"
+ vu_make_county_palatinate: "Palatinate Vassal"
+ vu_make_peasant_vassal: "Peasant Vassal"
+ vu_make_persian_satrapy: "Persian Satrapy"
+ vu_make_pirate_brotherhood_vassal: "Pirate Brotherhood Vassal"
+ vu_make_pirate_brotherhood_vassal_triggered: "Pirate Brotherhood Vassal"
+ vu_make_revolution_subject: "Revolutionary Subject"
+ vu_make_roman_client_kingdom: "Roman Client Kingdom"
+ vu_make_trade_outpost: "Trade Outpost"
+ IS_PROSPEROUS: "Is Prosperous"
+ _desc: "Description"
+
+ #Italian rebel types
+ ita_monarchy_rebels_demand_desc: "Italian Monarchist rebels are demanding the restoration of strong monarchical rule, opposing the influence of foreign powers."
+ ita_monarchy_rebels_name: "Italian Monarchists"
+ ita_monarchy_rebels_title: "Italian Monarchist Rebels"
+ ita_monarchy_rebels_desc: "The Italian Monarchist movement seeks to establish a unified Italian monarchy, free from foreign domination."
+ ita_monarchy_rebels_army: "Monarchist Army"
+ ita_monarchy_rebels_demand: "Restore Monarchy"
+ ita_republican_rebels_demand_desc: "Italian Republican rebels are fighting to establish a republic in Italy, inspired by the ancient traditions of Roman self-governance."
+ ita_republican_rebels_name: "Italian Republicans"
+ ita_republican_rebels_title: "Italian Republican Rebels"
+ ita_republican_rebels_desc: "The Italian Republican movement seeks to establish a republic governed by the people, drawing on Italy's rich tradition of city-state governance."
+ ita_republican_rebels_army: "Republican Army"
+ ita_republican_rebels_demand: "Restore Republic"
+ vu_tantra_rebels_demand_desc: "Tantric rebels are demanding religious freedom and the removal of restrictions on their spiritual practices."
+ vu_tantra_rebels_demand: "Restore Tantric Freedom"
+ vu_taoism_rebels_demand_desc: "Taoist rebels are demanding the right to practise their ancient faith without interference from the state or rival religions."
+ vu_taoism_rebels_demand: "Restore Taoist Freedom"
+ vu_yazidi_rebels_demand_desc: "Yazidi rebels are fighting for the right to practise their ancient faith, which faces persecution from the surrounding Muslim majority."
+ vu_yazidi_rebels_demand: "Restore Yazidi Freedom"
+
+ #Religions and harmonization modifiers
+ ANABAPTIST: "Anabaptist"
+ ARMINIAN: "Arminian"
+ DRUZE_FUNDAMENTALIST: "Druze Fundamentalist"
+ harmonized_confucianism: "Harmonised Confucianism"
+ desc_harmonized_confucianism: "Confucian philosophy has been harmonised with our state religion, its emphasis on social order and virtuous governance enriching our culture."
+ CONFUCIAN: "Confucian"
+ harmonized_taoism: "Harmonised Taoism"
+ desc_harmonized_taoism: "Taoist principles have been harmonised with our state religion, their emphasis on natural harmony and balance influencing our governance."
+ KARAITE: "Karaite"
+ SAMARITAN: "Samaritan"
+ YAZIDI_FUNDAMENTALIST: "Yazidi Fundamentalist"
+ harmonized_yazidi: "Harmonised Yazidi"
+ desc_harmonized_yazidi: "Yazidi spiritual traditions have been harmonised with our state religion, enriching our cultural life with their ancient cosmology."
+ harmonized_balto_slavic_group: "Harmonised Balto-Slavic Paganism"
+ desc_harmonized_balto_slavic_group: "The old Balto-Slavic pagan traditions have been harmonised with our faith, preserving ancient practices within our spiritual life."
+ harmonized_finnic_group: "Harmonised Finnic Paganism"
+ desc_harmonized_finnic_group: "Finnic shamanic traditions have been harmonised with our faith, preserving ancient practices connected to nature and the spirit world."
+ harmonized_slavic_group: "Harmonised Slavic Paganism"
+ desc_harmonized_slavic_group: "Ancient Slavic pagan traditions have been harmonised with our faith, preserving folk customs and seasonal rituals within our spiritual life."
+ ANIMIST: "Animist"
+ harmonized_bon: "Harmonised Bon"
+ desc_harmonized_bon: "The ancient Bon religion of Tibet has been harmonised with Buddhism, its pre-Buddhist traditions enriching our spiritual landscape."
+ harmonized_asian_pagan_group: "Harmonised Asian Paganism"
+ desc_harmonized_asian_pagan_group: "Ancient Asian pagan traditions have been harmonised with our faith, preserving local spiritual practices within a broader religious framework."
+ harmonized_buddhist_group: "Harmonised Buddhism"
+ desc_harmonized_buddhist_group: "Buddhist philosophy has been harmonised with our state religion, its teachings of compassion and enlightenment enriching our cultural life."
+
+ #Ruler personality upgrades
+ vu_absolutist_personality_die_desc: "The iron will of our absolutist ruler is gone, leaving our court to navigate governance through more consensual means."
+ vu_legendary_statesman_personality_die_desc: "The legendary statesman who guided our realm with such skill is gone, and their like may not be seen again for generations."
+ entrepreneur_personality_upgrade: "Entrepreneur"
+ desc_entrepreneur_personality_upgrade: "This ruler's entrepreneurial spirit has transformed our economy, encouraging trade, investment, and innovation at every level of society."
+ entrepreneur_personality_upgrade_die_desc: "The entrepreneurial energy that drove our economic growth dies with our ruler, leaving us to consolidate the gains they made."
+
+ #Misc modifier descriptions
+ QIR_primary_culture: "Qirim Culture"
+ desc_QIR_primary_culture: "The Qirim Tatar culture is the primary culture of our realm, its traditions, language, and customs defining our national identity."
+ ABA_grant_modifier_if_sunni: "Sunni Grant"
+ desc_ABA_grant_modifier_if_sunni: "The Abbasid Caliphate grants special recognition to our Sunni state, strengthening religious legitimacy and ties to the broader Islamic world."
+ ABA_check_if_occupied_by_muslim: "Occupied by Muslims"
+ desc_ABA_check_if_occupied_by_muslim: "Our territory is occupied by a Muslim power, the Caliph's presence lending an uncomfortable legitimacy to our occupiers."
+
+ #Conquest of Rome event titles
+ lvn_conquest_of_rome_title: "The Conquest of Rome"
+ lvn_conquest_of_rome_desc: "Livonian forces have achieved the unthinkable, marching to Rome and seizing the seat of the Catholic Church."
+ pga_conquest_of_rome_title: "The Conquest of Rome"
+ pga_conquest_of_rome_desc: "Portuguese forces have marched on Rome, seizing the eternal city and making a bold claim to imperial authority."
+
+ #Korea court factions
+ vu_disabled_manual_developing: "Manual Development Disabled"
+
+ #Advisor tooltips
+ has_adm_advisor_4_tooltip: "Has an Administrative Advisor of skill 4 or higher"
+ has_adm_advisor_5_tooltip: "Has an Administrative Advisor of skill 5 or higher"
+ has_dip_advisor_4_tooltip: "Has a Diplomatic Advisor of skill 4 or higher"
+ has_dip_advisor_5_tooltip: "Has a Diplomatic Advisor of skill 5 or higher"
+ has_mil_advisor_4_tooltip: "Has a Military Advisor of skill 4 or higher"
+ has_mil_advisor_5_tooltip: "Has a Military Advisor of skill 5 or higher"
+ HAB_has_any_habsburg_glory_interaction_available_tt: "Has Habsburg Glory Interaction Available"
+
+ #Edicts / march entries
+ edict_population_census: "Population Census"
+ edict_population_census_tooltip: "A population census is being conducted across our realm, improving our knowledge of the tax base and allowing more efficient administration."
+ RELIGIOUS_SCHOLAR_EXPIRY: "Religious Scholar Expires"
+ MARCHTOOLARGE: "March Too Large"
+ MARCHTOOLARGEUS: "March Too Large"
+ vu_hanseatic_league_member_is_our: "Member of the Hanseatic League"
+
+ #Administrative region modifiers
+
+ #Overlord trigger tooltips
+ overlord_first_trigger_enabled_tt: "First overlord trigger condition is enabled"
+ overlord_second_trigger_enabled_tt: "Second overlord trigger condition is enabled"
+ overlord_third_trigger_enabled_tt: "Third overlord trigger condition is enabled"
+ overlord_fourth_trigger_enabled_tt: "Fourth overlord trigger condition is enabled"
+ SWE_ACCEPTING_ESTIONIAN_CULTURE_WOULD_REQUIRE_ONE_SLOT: "Accepting Estonian culture would require one additional accepted culture slot"
+
+ #War names / campaign names
+ polish_campaign_war_name: "Polish Campaign"
+ russian_campaign_war_name: "Russian Campaign"
+ british_campaign_war_name: "British Campaign"
+ WES_ALL_WESTPHALIAN_PROVS: "All Westphalian Provinces"
+
+ #Korea / Avaria country entries
+ korean_nation_title: "Korea"
+ korean_nation_desc: "The Kingdom of Korea holds the eastern peninsula, with a Confucian culture and a strong bureaucracy."
+ Avaria_Return_to_Roots_title: "Return to Roots"
+ Avaria_Return_to_Roots_desc: "Avaria is returning to its ancient roots, reviving pre-Islamic traditions and the warrior culture of the Caucasian mountains."
+ Avaria_Return_to_Roots_modifier: "Return to Roots"
+ desc_Avaria_Return_to_Roots_modifier: "Avaria's return to its ancestral traditions has strengthened national identity and revived the martial spirit of our people."
+
+ #Canada residential school modifiers
+
+ #ME Bureau modifiers
+ GRA_hasnt_used_in_15_years: "Granada has not used this ability in the past fifteen years"
+
+ #Ilkhanate unfaithful warriors and religious tolerance
+
+ #Italian / Knights / Marine modifiers
+
+ #Prussian unification modifiers
+
+ #Qing / estate / Saxony entries
+ QNG_great_clearance_title: "The Great Clearance"
+ QNG_great_clearance_desc: "The Qing dynasty is clearing the coastal regions of China, forcibly relocating populations to deny resources to maritime rebels."
+ EST_VAL_EMPOWERED_BOYARS: "Empowered Boyars"
+
+ #Tartary armed neutrality
+ trn_armed_neutrality_title: "Armed Neutrality"
+ trn_armed_neutrality_desc: "Tartary has declared armed neutrality, maintaining our independence without becoming entangled in the conflicts of neighbouring powers."
+
+ #USA / Americas modifiers
+
+ #Japanese governance entries
+ kaikoku_desc: "The kaikoku policy of opening our country to foreign trade and diplomacy has brought new wealth and technology to Japan, though at the cost of cultural isolation."
+ ousei_hukko_desc: "The ousei hukko policy of restoring imperial rule has transferred power from the Shogunate to the Emperor, transforming Japanese governance."
+ titsuroku_shobun_desc: "The titsuroku shobun commutation of hereditary stipends has replaced traditional samurai income with lump-sum payments, modernising our finances."
+ japanese_capital_desc: "Japan's capital is the political and cultural heart of the nation, its court setting the tone for the rest of the country."
+ westernization_desc: "Japan's westernisation programme is transforming our society, replacing traditional institutions with European-style government, education, and industry."
+ ise_d_desc: "The Ise Grand Shrine is Japan's most sacred site, home to the sun goddess Amaterasu and the spiritual foundation of imperial legitimacy."
+ izumo_d_desc: "The Izumo Grand Shrine is one of Japan's most ancient sacred sites, dedicated to the god of thunder and marriages."
+ isonokami_d_desc: "The Isonokami Shrine houses some of Japan's most ancient sacred treasures, including legendary swords and mirrors of divine origin."
+ state_shinto_desc: "State Shinto has been established as the official ideology of Japan, unifying religious and political authority under the Emperor's divine rule."
+ french_nation_diplomatically_title: "Form French Nation Diplomatically"
+ french_nation_diplomatically_desc: "Form French Nation Diplomatically"
+
+ #Habsburg / colonial vassal descriptors
+
+ #Misc event options and names
+ colonial_nation.192.a: "Continue."
+ sco_chooses_freedom: "Scotland Chooses Freedom"
+ flavor_eng.105.n: "English Royal Succession"
+ ire_chooses_freedom: "Ireland Chooses Freedom"
+ rus_the_age_of_revolution_vu: "The Age of Revolution"
+ desc_great_explorer_personality: "This renowned explorer has sailed further than any before, charting new coastlines and opening new worlds to our nation."
+
+ #Generic ME event/decision modifiers
+ AVAILABLE_BECAUSE_OF_TOLERANCE5: "Available because our Tolerance of Heathens is 5 or higher"

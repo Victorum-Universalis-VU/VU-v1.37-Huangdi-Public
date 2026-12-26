@@ -1,0 +1,46 @@
+#7699 - Differdange
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Differdange"
+is_city = yes
+
+#Province Culture
+culture = luxembourgish
+
+#Province Religion
+religion = catholic 
+
+#Province Trade Goods
+trade_goods = cheese #Changed this to cheese since I'm moving the leather to Munster and cheese can be a byproduct of livestock.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LUX
+controller = LUX
+add_core = LUX
+
+#Claimants
+add_core = BUR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

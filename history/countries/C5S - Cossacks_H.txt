@@ -1,0 +1,51 @@
+#C5S - Cossacks_H
+government = republic
+#technology_group = western
+technology_group = russian_tech_group
+unit_type = eastern
+religion = orthodox
+primary_culture = cossack
+add_accepted_culture = ruthenian
+add_accepted_culture = romanian
+capital = 3243	# Nikitin Rog
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this threshold, the wild fields of the Dnieper operate
+    # as a decentralized, highly mobile collection of independent frontier communities and clans.
+    # Instantiating a baseline independent Clan Tier mapping to Rank 1:
+    add_government_reform = tribal_federation
+    government_rank = 1 # Clan / Host Tier
+
+    historical_rival = CUM # Cumania / Fierce neighboring nomadic steppe rival contesting open pasture corridors
+    historical_rival = GAL # Galicia-Volhynia / Encroaching western Rus principalities pressing the frontier
+    historical_friend = KIE # Kiev / Crucial trading anchor along the Dnieper river network
+
+    monarch = {
+        name = "Koshovy"
+        adm = 3
+        dip = 3
+        mil = 4 # Capable frontier warlord securing river wetland crossings and steppe camps
+        regent = yes
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Upgrading to your requested independent Cossack Republic standard
+    # as the dynamic democratic host structures formalize their military-political apparatus.
+    # Instantiating your requested layout block matching your custom Cossacks reform:
+    add_government_reform = cossacks_reform
+    set_government_rank = 6 # Republic / Duchy Tier
+
+    historical_rival = CRI # Crimea / Existential Sunni Tatar raider threat pressing its southern borders
+    historical_rival = LIT # Lithuania / Powerful expansionist neighbor attempting to centralize the borderlands
+    historical_friend = MOS # Muscovy / Strategic Orthodox alignment shield against external expansions
+
+    monarch = {
+        name = "Koshovy Otaman"
+        adm = 4 # Astute domestic manager who organized host registries, fishing rights, and gun trade routes
+        dip = 3 # Shrewd negotiator balancing complex relationships with surrounding regional powers
+        mil = 5 # Elite frontline military commander who revolutionized rapid dynamic shock warfare
+        regent = yes
+    }
+}

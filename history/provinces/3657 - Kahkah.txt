@@ -1,0 +1,47 @@
+#3657 - Kaka
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kaka"
+is_city = yes
+
+#Province Culture
+culture = turkmeni
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = KHI
+add_core = PRT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes			#Timur had a fortress—of unknown antiquity—restored in 1382 during his campaigns in East Caspian lands, and named it "Kahkah"
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1409.5.13 = { owner = TRS controller = TRS add_core = TRS }

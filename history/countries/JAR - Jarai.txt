@@ -1,0 +1,23 @@
+#JAR - Jarai
+government = tribal
+add_government_reform = stateless_society
+government_rank = 4
+primary_culture = cham
+religion = dao_luong
+technology_group = chinese
+capital = 4823
+
+1444.1.1 = {
+	monarch = {
+		name = "Tribal Council"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}
+
+1444.11.11 = {
+	capital = 8596 #Sphinxy VU China Alpha: old capital passed to a new country
+}
+

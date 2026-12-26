@@ -1,0 +1,37 @@
+#25 - Gotland
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gotland"
+is_city = yes
+
+#Province Culture
+culture = gotlander
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GOT 
+controller = GOT
+add_core = GOT
+
+#Claimants
+add_core = DAN
+add_core = G0T
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8			#In the early 14th century this was likely the richest part of the whole Baltics outside Prussia.
+base_manpower = 4

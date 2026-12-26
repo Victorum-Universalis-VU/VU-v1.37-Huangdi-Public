@@ -1,0 +1,35 @@
+#KNL - Karluk
+
+graphical_culture = mongolgfx
+
+color = { 100 125 70 }
+
+historical_idea_groups = {
+	horde_ideas
+	administrative_ideas
+	offensive_ideas
+	defensive_ideas
+	quality_ideas
+	economic_ideas
+	trade_ideas
+	influence_ideas
+}
+
+monarch_names = {
+	"Kotyan #0" = 40 "Konchek #0" = 40 "Bonyak #0" = 30 "Sharukan #0" = 30 "Tugorkan #0" = 20 "Atrak #0" = 20 "Bachman #0" = 15 "Yuri #0" = 15 "Danylo #0" = 10 "Sevinch #0" = 10 "Arslan #0" = 10 "Inasa #0" = 5 "Ulash #0" = 5 "Urusoba #0" = 5
+}
+
+leader_names = {
+	"Terteroba" "Olberli" "Kangly" "Karluk" "Kimek" "Toksoba" "Durut" "Burdzhogly" "Ulashovychi" "Burchevichi"
+}
+
+ship_names = {
+	Itil Ten Ozu Don Yaik Syr Idel Jayik Tobol Ishim Irtysh Sarysu Emba Ural
+}
+
+army_names = {
+	"$PROVINCE$ Ordusu"
+}
+fleet_names = {
+	"$PROVINCE$ Donanmasi"
+}

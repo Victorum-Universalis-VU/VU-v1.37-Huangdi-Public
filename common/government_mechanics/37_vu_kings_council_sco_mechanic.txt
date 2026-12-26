@@ -1,0 +1,80 @@
+#VU - The King's Council of Scotland (Darth Modus, 2026-10-30). Modelled on the King's Council of England
+# (32_vu_kings_council_mechanic.txt). Granted by scottish_monarchy (01_government_reforms_monarchies.txt), the
+# Crown of Scotland's tier-1 reform, so it sits beside the Three Estates (36_, tier 2) as England's King's
+# Council sits beside its Parliament. Builds on the existing privilege estate_nobles_call_privy_council.
+# SIMPLE VERSION (Modus, 2026-10-30): the buttons add a 10-year session modifier only - no session events yet.
+# In 1215 the council of Alexander II: the Justiciar of Scotia William Comyn, Earl of Buchan (1205-1233), the
+# king himself (Treaty of York, 1237) and the High Steward, whose son Alexander Stewart held the west at Largs (1263).
+# AI never uses it (ai_chance factor 0).
+
+vu_kings_council_sco_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 31 #VU 2026-10-30: own frame (Modus's art: the Great Seal of Scotland of Alexander II)
+
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		vu_sco_kings_counsel = {
+			max = 100
+			base_monthly_growth = 0.25
+			scaled_modifier = {
+				modifier = {
+					legitimacy = 0.5
+					nobles_loyalty_modifier = 0.05
+				}
+			}
+		}
+	}
+
+	interactions = {
+		vu_kings_council_sco_ayre_interaction = {
+			icon = GFX_vu_kings_council_sco_adm_button
+			cost_type = vu_sco_kings_counsel
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_kings_council_sco_ayre_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_kings_council_sco_ayre_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_kings_council_sco_border_interaction = {
+			icon = GFX_vu_kings_council_sco_dip_button
+			cost_type = vu_sco_kings_counsel
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_kings_council_sco_border_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_kings_council_sco_border_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_kings_council_sco_west_interaction = {
+			icon = GFX_vu_kings_council_sco_mil_button
+			cost_type = vu_sco_kings_counsel
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_kings_council_sco_west_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_kings_council_sco_west_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+	}
+}

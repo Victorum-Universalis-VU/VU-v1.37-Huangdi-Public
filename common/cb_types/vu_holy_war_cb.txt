@@ -1,0 +1,48 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CONTESTED HOLY SITE CASUS BELLI
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+# Standing CBs that arise whenever a power of the wrong faith
+# holds a contested holy city (detected via the usurper country
+# modifiers set by the holy-sites monthly refresh in Chunk A).
+# This is what makes holding a rival faith's sacred city
+# genuinely dangerous for BOTH Muslim and Christian players.
+#==========================================================
+
+# Crusade: any Christian power may move against a Muslim holder
+# of a Christian holy city.
+cb_vu_crusade_holy_site = {
+	valid_for_subject = no
+
+	prerequisites = {
+		is_subject = no
+		religion_group = christian
+		FROM = {
+			religion_group = muslim
+			has_country_modifier = vu_christian_site_usurper
+			NOT = { truce_with = ROOT }
+			NOT = { is_subject_of = ROOT }
+		}
+	}
+
+	war_goal = wg_vu_crusade_holy_site
+}
+
+# Jihad: any Muslim power may move against a non-Muslim holder
+# of an Islamic holy city.
+cb_vu_jihad_holy_site = {
+	valid_for_subject = no
+
+	prerequisites = {
+		is_subject = no
+		religion_group = muslim
+		FROM = {
+			NOT = { religion_group = muslim }
+			has_country_modifier = vu_islamic_site_usurper
+			NOT = { truce_with = ROOT }
+			NOT = { is_subject_of = ROOT }
+		}
+	}
+
+	war_goal = wg_vu_jihad_holy_site
+}

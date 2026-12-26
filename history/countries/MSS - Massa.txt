@@ -1,0 +1,36 @@
+#MSS - Massa
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform #Was autocracy_reform
+government_rank = 6 #Duchy
+mercantilism = 25
+primary_culture = romagnan
+religion = catholic
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = western
+capital = 3042 # Massa
+fixed_capital = 3042 # Cannot move capital away from this province & no power cost to move to it
+
+#History by DM
+1444.1.1 = {
+    monarch = {
+        name = "Iacopo I"
+        dynasty = "Malaspina"
+        birth_date = 1420.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Alberico"
+        monarch_name = "Alberico II"
+        dynasty = "Malaspina"
+        birth_date = 1444.1.1
+        death_date = 1519.1.1
+        claim = 95
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+}
+

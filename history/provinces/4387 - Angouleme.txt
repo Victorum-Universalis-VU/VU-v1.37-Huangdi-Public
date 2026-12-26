@@ -1,0 +1,47 @@
+#4387 - Angoumois
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Angoulême"
+is_city = yes
+
+#Province Culture
+culture = poitevin_culture
+
+#Province Religion
+religion = catholic 
+
+#Province Trade Goods
+trade_goods = paper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = POI
+add_core = GUY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = ORL controller = ORL add_core = ORL } # House of Orleans rule as part of the French Royal Domain - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = FRA
+}

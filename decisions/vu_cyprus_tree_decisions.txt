@@ -1,0 +1,88 @@
+# CYPRUS decisions - VU content (Darth Modus / VU, 2026-10-15). The Jerusalem crown now follows
+# Paradox's EMP_crusader_jerusalem mission in the merged tree.
+country_decisions = {
+	vu_cyp_transcribe_latin_scroll = {
+		major = yes
+		potential = {
+			tag = CYP
+			NOT = { has_country_flag = vu_cyp_transcribe_latin_scroll }
+			has_country_flag = vu_cyp_read_latin_scroll
+		}
+		allow = {
+			treasury = 1500
+			custom_trigger_tooltip = {
+				tooltip = CYP_READ_LATIN_SCROLL_TT
+				has_country_flag = vu_cyp_read_latin_scroll
+			}
+		}
+		effect = {
+			add_treasury = -1500
+			country_event = { id = vu_cyprus.15 }
+			set_country_flag = vu_cyp_transcribe_latin_scroll
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { treasury = 1500 }
+			}
+		}
+	}
+
+	vu_cyp_kingdom_greece = {
+		major = yes
+		potential = {
+			tag = CYP
+			NOT = { has_country_flag = vu_cyp_kingdom_greece }
+			mission_completed = vu_cyp_greek_independence
+		}
+		allow = {
+			mission_completed = vu_cyp_greek_independence
+		}
+		effect = {
+			country_event = { id = vu_cyprus.13 }
+			set_country_flag = vu_cyp_kingdom_greece
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { prestige = 50 }
+			}
+		}
+	}
+
+	vu_cyp_decision_kingdom_jerusalem = {
+		major = yes
+		potential = {
+			tag = CYP
+			NOT = { has_country_flag = vu_cyp_decision_kingdom_jerusalem }
+			mission_completed = EMP_crusader_jerusalem
+		}
+		allow = {
+			NOT = { exists = KOJ }
+			mission_completed = EMP_crusader_jerusalem
+		}
+		effect = {
+			if = {
+				limit = {
+					exists = PAP
+				}
+				PAP = {
+					country_event = { id = vu_cyprus.18 }
+				}
+			}
+			else = {
+				country_event = { id = vu_cyprus.19 }
+			}
+			set_country_flag = vu_cyp_decision_kingdom_jerusalem
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { prestige = 50 }
+			}
+		}
+	}
+}

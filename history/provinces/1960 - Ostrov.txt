@@ -1,0 +1,33 @@
+#1960 - Ostrov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ostrov"
+is_city = yes
+
+#Province Culture
+culture = novgorodian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PSK
+controller = PSK
+add_core = PSK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 4 

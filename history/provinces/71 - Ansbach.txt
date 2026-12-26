@@ -1,0 +1,38 @@
+#71 - Ansbach
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hall"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats #Changing to oats from grain - DM
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ANS
+controller = ANS
+add_core = ANS
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 6			#Old power base of the Hohenzollern, nowhere near as influencial as it once was, like the family, though. Moderately average
+base_production = 5
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

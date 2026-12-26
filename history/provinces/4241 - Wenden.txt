@@ -1,0 +1,36 @@
+#4241 - Wenden
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Limbazi"
+is_city = yes
+
+#Province Culture
+culture = livonian #Was estonian but changed by San Felipe on advice of Morsmessor
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = amber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RIG
+controller = RIG
+add_core = RIG
+
+#Claimants
+add_core = LVA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 2 

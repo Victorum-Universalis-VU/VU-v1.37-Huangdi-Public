@@ -1,0 +1,2008 @@
+# Islamic Subject System - Cultural Cluster Scripted Effects - Panthera
+# Auto-generated from islamic_subject_reforms_mapping.md (155 clusters + Fallback 156) - Panthera
+
+# Remove all 156 cultural cluster modifiers cleanly - Panthera
+vu_clear_cultural_cluster_modifiers = {
+	remove_country_modifier = islamic_misri_diwan_reform
+	remove_country_modifier = islamic_levantine_souq_reform
+	remove_country_modifier = islamic_mesopotamian_diwan_reform
+	remove_country_modifier = islamic_bedouin_badiya_reform
+	remove_country_modifier = islamic_omani_maritime_reform
+	remove_country_modifier = islamic_persian_diwan_reform
+	remove_country_modifier = islamic_kurdish_zagros_reform
+	remove_country_modifier = islamic_caspian_tabari_reform
+	remove_country_modifier = islamic_alan_caucasus_reform
+	remove_country_modifier = islamic_khorasani_marzban_reform
+	remove_country_modifier = islamic_tajik_oxus_reform
+	remove_country_modifier = islamic_pashtun_khyber_reform
+	remove_country_modifier = islamic_baluchi_makran_reform
+	remove_country_modifier = islamic_turkish_ghazi_reform
+	remove_country_modifier = islamic_gagauz_budjak_reform
+	remove_country_modifier = islamic_moroccan_maghreb_reform
+	remove_country_modifier = islamic_atlas_zayane_reform
+	remove_country_modifier = islamic_kabylian_tell_reform
+	remove_country_modifier = islamic_mzab_oasis_reform
+	remove_country_modifier = islamic_ifriqi_coast_reform
+	remove_country_modifier = islamic_tuareg_sahara_reform
+	remove_country_modifier = islamic_meseta_mozarabic_reform
+	remove_country_modifier = islamic_lusitanian_garbi_reform
+	remove_country_modifier = islamic_sharqi_aragon_reform
+	remove_country_modifier = islamic_baetic_andalusi_reform
+	remove_country_modifier = islamic_northern_frankish_reform
+	remove_country_modifier = islamic_southern_occitan_reform
+	remove_country_modifier = islamic_sicilian_mezzogiorno_reform
+	remove_country_modifier = islamic_inland_lombard_reform
+	remove_country_modifier = islamic_maritime_italian_reform
+	remove_country_modifier = islamic_alpine_friulian_reform
+	remove_country_modifier = islamic_hellenic_aegean_reform
+	remove_country_modifier = islamic_highland_anatolian_greek_reform
+	remove_country_modifier = islamic_pontic_blacksea_reform
+	remove_country_modifier = islamic_dinaric_slavic_reform
+	remove_country_modifier = islamic_lowland_bulgarian_reform
+	remove_country_modifier = islamic_albanian_gege_reform
+	remove_country_modifier = islamic_carpathian_magyar_reform
+	remove_country_modifier = islamic_vlach_danubian_reform
+	remove_country_modifier = islamic_circassian_caucasus_reform
+	remove_country_modifier = islamic_dagestani_caucasus_reform
+	remove_country_modifier = islamic_kartvelian_caucasus_reform
+	remove_country_modifier = islamic_armenian_highland_reform
+	remove_country_modifier = islamic_azeri_arran_reform
+	remove_country_modifier = islamic_pamiri_mountain_reform
+	remove_country_modifier = islamic_nuristani_hindukush_reform
+	remove_country_modifier = islamic_turkestan_steppe_reform
+	remove_country_modifier = islamic_tarim_tianshan_reform
+	remove_country_modifier = islamic_mongol_steppe_reform
+	remove_country_modifier = islamic_crimean_kipchak_reform
+	remove_country_modifier = islamic_idel_ural_reform
+	remove_country_modifier = islamic_siberian_tatar_reform
+	remove_country_modifier = islamic_sapmi_arctic_reform
+	remove_country_modifier = islamic_finnic_karelian_reform
+	remove_country_modifier = islamic_estonian_baltic_reform
+	remove_country_modifier = islamic_volga_permic_reform
+	remove_country_modifier = islamic_ob_ugrian_reform
+	remove_country_modifier = islamic_rus_muscovite_reform
+	remove_country_modifier = islamic_ruthenian_dnieper_reform
+	remove_country_modifier = islamic_cossack_steppe_reform
+	remove_country_modifier = islamic_polish_lechitic_reform
+	remove_country_modifier = islamic_bohemian_slavic_reform
+	remove_country_modifier = islamic_gaelic_celtic_reform
+	remove_country_modifier = islamic_scots_lowland_reform
+	remove_country_modifier = islamic_brythonic_celtic_reform
+	remove_country_modifier = islamic_galician_celtic_reform
+	remove_country_modifier = islamic_dutch_lowlands_reform
+	remove_country_modifier = islamic_lower_saxon_reform
+	remove_country_modifier = islamic_prussian_elbe_reform
+	remove_country_modifier = islamic_rhenish_franconian_reform
+	remove_country_modifier = islamic_upper_german_alpine_reform
+	remove_country_modifier = islamic_baltic_german_reform
+	remove_country_modifier = islamic_transylvanian_saxon_reform
+	remove_country_modifier = islamic_jazira_syriac_reform
+	remove_country_modifier = islamic_hebrew_jerusalem_reform
+	remove_country_modifier = islamic_guanche_canary_reform
+	remove_country_modifier = islamic_darfur_tunjur_reform
+	remove_country_modifier = islamic_basque_navarra_reform
+	remove_country_modifier = islamic_aromanian_pindus_reform
+	remove_country_modifier = islamic_lithuanian_neman_reform
+	remove_country_modifier = islamic_latvian_livonia_reform
+	remove_country_modifier = islamic_nordic_scandinavian_reform
+	remove_country_modifier = islamic_north_atlantic_norse_reform
+	remove_country_modifier = islamic_southern_english_reform
+	remove_country_modifier = islamic_northern_english_reform
+	remove_country_modifier = islamic_anglo_irish_reform
+	remove_country_modifier = islamic_indus_panjabi_reform
+	remove_country_modifier = islamic_himalayan_kashmiri_reform
+	remove_country_modifier = islamic_gujarati_rajput_reform
+	remove_country_modifier = islamic_hindustani_doab_reform
+	remove_country_modifier = islamic_bengali_delta_reform
+	remove_country_modifier = islamic_oriya_gondwana_reform
+	remove_country_modifier = islamic_deccan_marathi_reform
+	remove_country_modifier = islamic_carnatic_dravidian_reform
+	remove_country_modifier = islamic_nubian_nile_reform
+	remove_country_modifier = islamic_abyssinian_highland_reform
+	remove_country_modifier = islamic_somali_horn_reform
+	remove_country_modifier = islamic_senegambia_coast_reform
+	remove_country_modifier = islamic_upper_guinea_mande_reform
+	remove_country_modifier = islamic_songhai_niger_reform
+	remove_country_modifier = islamic_akan_rainforest_reform
+	remove_country_modifier = islamic_yoruba_gbe_reform
+	remove_country_modifier = islamic_hausa_bornu_reform
+	remove_country_modifier = islamic_kongo_basin_reform
+	remove_country_modifier = islamic_angola_coast_reform
+	remove_country_modifier = islamic_lunda_chokwe_reform
+	remove_country_modifier = islamic_great_lakes_reform
+	remove_country_modifier = islamic_swahili_coast_reform
+	remove_country_modifier = islamic_zimbabwe_zambezi_reform
+	remove_country_modifier = islamic_nguni_tswana_reform
+	remove_country_modifier = islamic_khoisan_kalahari_reform
+	remove_country_modifier = islamic_malagasy_island_reform
+	remove_country_modifier = islamic_north_china_reform
+	remove_country_modifier = islamic_jiangnan_yangtze_reform
+	remove_country_modifier = islamic_lingnan_coast_reform
+	remove_country_modifier = islamic_sichuan_southwest_reform
+	remove_country_modifier = islamic_tibetan_plateau_reform
+	remove_country_modifier = islamic_manchu_amur_reform
+	remove_country_modifier = islamic_baikal_altai_reform
+	remove_country_modifier = islamic_siberia_tungus_reform
+	remove_country_modifier = islamic_korean_peninsula_reform
+	remove_country_modifier = islamic_japanese_archipelago_reform
+	remove_country_modifier = islamic_ryukyu_ainu_reform
+	remove_country_modifier = islamic_burma_irrawaddy_reform
+	remove_country_modifier = islamic_tai_mekong_reform
+	remove_country_modifier = islamic_viet_khmer_reform
+	remove_country_modifier = islamic_malay_jawa_reform
+	remove_country_modifier = islamic_borneo_banjar_reform
+	remove_country_modifier = islamic_sulawesi_wallacea_reform
+	remove_country_modifier = islamic_luzon_tagalog_reform
+	remove_country_modifier = islamic_visayas_sulu_reform
+	remove_country_modifier = islamic_formosa_taiwan_reform
+	remove_country_modifier = islamic_australia_sahul_reform
+	remove_country_modifier = islamic_polynesia_moana_reform
+	remove_country_modifier = islamic_arctic_inuit_reform
+	remove_country_modifier = islamic_subarctic_dene_reform
+	remove_country_modifier = islamic_pacific_nw_coast_reform
+	remove_country_modifier = islamic_columbia_plateau_reform
+	remove_country_modifier = islamic_california_valley_reform
+	remove_country_modifier = islamic_great_basin_reform
+	remove_country_modifier = islamic_iroquoian_appalachian_reform
+	remove_country_modifier = islamic_great_lakes_algonquian_reform
+	remove_country_modifier = islamic_atlantic_algonquin_reform
+	remove_country_modifier = islamic_mississippian_south_reform
+	remove_country_modifier = islamic_northern_plains_reform
+	remove_country_modifier = islamic_southern_plains_reform
+	remove_country_modifier = islamic_southwest_pueblo_reform
+	remove_country_modifier = islamic_sonora_baja_reform
+	remove_country_modifier = islamic_nahua_mexico_reform
+	remove_country_modifier = islamic_maya_yucatan_reform
+	remove_country_modifier = islamic_caribbean_taino_reform
+	remove_country_modifier = islamic_andean_tawantinsuyu_reform
+	remove_country_modifier = islamic_chibcha_muisca_reform
+	remove_country_modifier = islamic_amazon_tupi_reform
+	remove_country_modifier = islamic_southern_cone_reform
+	remove_country_modifier = islamic_frontier_fallback_reform
+}
+
+# Apply matching Cultural Cluster modifier based on primary_culture - Panthera
+vu_apply_cultural_cluster_modifier = {
+	vu_clear_cultural_cluster_modifiers = yes
+	if = {
+		limit = {
+			OR = {
+				primary_culture = al_misr_arabic
+				primary_culture = coptic_culture
+			}
+		}
+		add_country_modifier = { name = islamic_misri_diwan_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = al_suryah_arabic
+				primary_culture = palastinian_arabic
+				primary_culture = syriac_culture
+				primary_culture = druze_culture
+			}
+		}
+		add_country_modifier = { name = islamic_levantine_souq_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = al_iraqiya_arabic
+				primary_culture = mandaic
+			}
+		}
+		add_country_modifier = { name = islamic_mesopotamian_diwan_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = hejazi_culture
+				primary_culture = bedouin_arabic
+			}
+		}
+		add_country_modifier = { name = islamic_bedouin_badiya_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = omani_culture
+				primary_culture = yemeni_culture
+				primary_culture = gulf_arabic
+				primary_culture = mahri_culture
+				primary_culture = soqotri
+			}
+		}
+		add_country_modifier = { name = islamic_omani_maritime_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = persian
+				primary_culture = luri
+				primary_culture = qashqai
+				primary_culture = khalaj
+			}
+		}
+		add_country_modifier = { name = islamic_persian_diwan_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = kurdish
+			}
+		}
+		add_country_modifier = { name = islamic_kurdish_zagros_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = mazandarani
+				primary_culture = talysh
+				primary_culture = tati
+			}
+		}
+		add_country_modifier = { name = islamic_caspian_tabari_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = alan
+			}
+		}
+		add_country_modifier = { name = islamic_alan_caucasus_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = khorasani
+				primary_culture = horasanli
+				primary_culture = turkmeni
+				primary_culture = khwarezmian
+				primary_culture = turco_iranian
+			}
+		}
+		add_country_modifier = { name = islamic_khorasani_marzban_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = tajik
+				primary_culture = hazara
+				primary_culture = aimaq
+			}
+		}
+		add_country_modifier = { name = islamic_tajik_oxus_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = afghani
+				primary_culture = pashtun
+			}
+		}
+		add_country_modifier = { name = islamic_pashtun_khyber_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = baluchi
+			}
+		}
+		add_country_modifier = { name = islamic_baluchi_makran_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = turkish
+			}
+		}
+		add_country_modifier = { name = islamic_turkish_ghazi_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = gagauz
+			}
+		}
+		add_country_modifier = { name = islamic_gagauz_budjak_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = moroccan
+				primary_culture = riffian
+				primary_culture = shilha
+			}
+		}
+		add_country_modifier = { name = islamic_moroccan_maghreb_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = zayane
+				primary_culture = ait_atta
+			}
+		}
+		add_country_modifier = { name = islamic_atlas_zayane_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = algerian
+				primary_culture = shenwa
+				primary_culture = kabylian
+				primary_culture = shawiya
+				primary_culture = afro_roman
+			}
+		}
+		add_country_modifier = { name = islamic_kabylian_tell_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = mozabite
+			}
+		}
+		add_country_modifier = { name = islamic_mzab_oasis_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = tunisian
+				primary_culture = tripolitanian
+				primary_culture = libyan_berber_culture
+			}
+		}
+		add_country_modifier = { name = islamic_ifriqi_coast_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = tuareg
+				primary_culture = lamtuna
+				primary_culture = fezzan_arabic
+				primary_culture = siwa_culture
+			}
+		}
+		add_country_modifier = { name = islamic_tuareg_sahara_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = castillian
+				primary_culture = leonese
+				primary_culture = asturian
+				primary_culture = galician
+				primary_culture = katsila
+			}
+		}
+		add_country_modifier = { name = islamic_meseta_mozarabic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = portugese
+			}
+		}
+		add_country_modifier = { name = islamic_lusitanian_garbi_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = aragonese
+				primary_culture = catalan
+			}
+		}
+		add_country_modifier = { name = islamic_sharqi_aragon_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = andalusi_arabic
+				primary_culture = iberian_islamic
+			}
+		}
+		add_country_modifier = { name = islamic_baetic_andalusi_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = cosmopolitan_french
+				primary_culture = normand
+				primary_culture = picard_culture
+				primary_culture = wallonian
+				primary_culture = burgundian
+				primary_culture = lorraine_culture
+				primary_culture = poitevin_culture
+				primary_culture = angevin_culture
+				primary_culture = gallo_culture
+				primary_culture = anglois
+			}
+		}
+		add_country_modifier = { name = islamic_northern_frankish_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = occitain
+				primary_culture = gascon
+				primary_culture = aquitaine
+				primary_culture = auvergnat_culture
+				primary_culture = arpitan
+			}
+		}
+		add_country_modifier = { name = islamic_southern_occitan_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = neapolitan
+				primary_culture = sicilian
+				primary_culture = maltese
+				primary_culture = sardinian
+				primary_culture = griko
+			}
+		}
+		add_country_modifier = { name = islamic_sicilian_mezzogiorno_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = lombard
+				primary_culture = piedmontese
+				primary_culture = romagnan
+				primary_culture = tuscan
+				primary_culture = umbrian
+			}
+		}
+		add_country_modifier = { name = islamic_inland_lombard_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = ligurian
+				primary_culture = corsican_culture
+				primary_culture = venetian
+				primary_culture = dalmatian
+			}
+		}
+		add_country_modifier = { name = islamic_maritime_italian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = friulian_culture
+				primary_culture = ladin_culture
+				primary_culture = romanch_culture
+			}
+		}
+		add_country_modifier = { name = islamic_alpine_friulian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = greek
+				primary_culture = athenian
+				primary_culture = corinthian
+				primary_culture = spartan
+				primary_culture = theban
+				primary_culture = arvanite
+				primary_culture = cypriot
+			}
+		}
+		add_country_modifier = { name = islamic_hellenic_aegean_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = anatolian_greek
+				primary_culture = cappadocian_greek
+			}
+		}
+		add_country_modifier = { name = islamic_highland_anatolian_greek_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = pontic_greek
+				primary_culture = goths
+			}
+		}
+		add_country_modifier = { name = islamic_pontic_blacksea_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = bosnian
+				primary_culture = serbian
+				primary_culture = croatian
+				primary_culture = slovene
+			}
+		}
+		add_country_modifier = { name = islamic_dinaric_slavic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = bulgarian
+			}
+		}
+		add_country_modifier = { name = islamic_lowland_bulgarian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = albanian
+			}
+		}
+		add_country_modifier = { name = islamic_albanian_gege_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = hungarian
+				primary_culture = szekely
+				primary_culture = cuman
+			}
+		}
+		add_country_modifier = { name = islamic_carpathian_magyar_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = romanian
+				primary_culture = romano_dacian
+				primary_culture = transylvanian
+			}
+		}
+		add_country_modifier = { name = islamic_vlach_danubian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = circassian
+				primary_culture = kabardian
+				primary_culture = abkhaz
+				primary_culture = abaza
+				primary_culture = ubykh
+				primary_culture = balkar
+				primary_culture = karachay
+			}
+		}
+		add_country_modifier = { name = islamic_circassian_caucasus_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = chechen
+				primary_culture = ingush
+				primary_culture = avar
+				primary_culture = dargic
+				primary_culture = lak
+				primary_culture = dagestani
+				primary_culture = tsakhur
+				primary_culture = tsez
+				primary_culture = kumyk
+			}
+		}
+		add_country_modifier = { name = islamic_dagestani_caucasus_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = georgian
+				primary_culture = mingrelian
+				primary_culture = svan
+				primary_culture = laz_culture
+			}
+		}
+		add_country_modifier = { name = islamic_kartvelian_caucasus_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = armenian
+				primary_culture = cilician
+			}
+		}
+		add_country_modifier = { name = islamic_armenian_highland_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = azerbaijani
+			}
+		}
+		add_country_modifier = { name = islamic_azeri_arran_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = pamiri
+			}
+		}
+		add_country_modifier = { name = islamic_pamiri_mountain_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = kafir
+				primary_culture = ashkun
+			}
+		}
+		add_country_modifier = { name = islamic_nuristani_hindukush_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = uzbehk
+				primary_culture = khazak
+				primary_culture = nogaybak
+				primary_culture = karapapak
+			}
+		}
+		add_country_modifier = { name = islamic_turkestan_steppe_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = kirgiz
+				primary_culture = uyghur
+				primary_culture = dzungar
+			}
+		}
+		add_country_modifier = { name = islamic_tarim_tianshan_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = mongol
+				primary_culture = chahar
+				primary_culture = khalkha
+				primary_culture = oirats
+			}
+		}
+		add_country_modifier = { name = islamic_mongol_steppe_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = crimean
+				primary_culture = astrakhani
+				primary_culture = mishary
+			}
+		}
+		add_country_modifier = { name = islamic_crimean_kipchak_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = kazani
+				primary_culture = chuvash
+				primary_culture = bashkir
+				primary_culture = bulgar
+				primary_culture = khazar
+				primary_culture = hunnic
+			}
+		}
+		add_country_modifier = { name = islamic_idel_ural_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = siberian
+			}
+		}
+		add_country_modifier = { name = islamic_siberian_tatar_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = sapmi
+			}
+		}
+		add_country_modifier = { name = islamic_sapmi_arctic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = finnish
+				primary_culture = karelian
+				primary_culture = ingrian
+				primary_culture = vu_vepsian
+				primary_culture = vu_livviki
+				primary_culture = vu_ludic
+			}
+		}
+		add_country_modifier = { name = islamic_finnic_karelian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = estonian
+				primary_culture = livonian
+			}
+		}
+		add_country_modifier = { name = islamic_estonian_baltic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = vu_komi
+				primary_culture = vu_mari
+				primary_culture = vu_udmurt
+				primary_culture = vu_erzya
+				primary_culture = vu_mordvinic
+				primary_culture = uralic
+			}
+		}
+		add_country_modifier = { name = islamic_volga_permic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = ostyaki
+				primary_culture = samoyed
+				primary_culture = vu_solkup
+			}
+		}
+		add_country_modifier = { name = islamic_ob_ugrian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = muscovite
+				primary_culture = novgorodian
+				primary_culture = ryazanian
+				primary_culture = russian
+			}
+		}
+		add_country_modifier = { name = islamic_rus_muscovite_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = byelorussian
+				primary_culture = ruthenian
+				primary_culture = volhynian
+				primary_culture = polesian
+				primary_culture = rusyn
+			}
+		}
+		add_country_modifier = { name = islamic_ruthenian_dnieper_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = cossack
+			}
+		}
+		add_country_modifier = { name = islamic_cossack_steppe_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = polish
+				primary_culture = kashubian_culture
+				primary_culture = polabian_culture
+				primary_culture = sorbian
+				primary_culture = wendish
+				primary_culture = polishBOH
+				primary_culture = sorbianBOH
+			}
+		}
+		add_country_modifier = { name = islamic_polish_lechitic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = czech
+				primary_culture = moravian
+				primary_culture = schlesian
+				primary_culture = slovak
+				primary_culture = czechBOH
+				primary_culture = schlesianBOH
+			}
+		}
+		add_country_modifier = { name = islamic_bohemian_slavic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = celtic_irish_culture
+				primary_culture = celtic_highland_scottish_culture
+				primary_culture = gallgaidheil
+				primary_culture = manx
+			}
+		}
+		add_country_modifier = { name = islamic_gaelic_celtic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = lowland_scottish
+			}
+		}
+		add_country_modifier = { name = islamic_scots_lowland_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = celtic_welsh_culture
+				primary_culture = celtic_cornish_culture
+				primary_culture = celtic_breton_culture
+			}
+		}
+		add_country_modifier = { name = islamic_brythonic_celtic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = galician_celtic
+			}
+		}
+		add_country_modifier = { name = islamic_galician_celtic_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = ger_dutch
+				primary_culture = ger_brabantian
+				primary_culture = ger_dutch_saxon
+				primary_culture = ger_zeelandic
+				primary_culture = ger_limburgish
+				primary_culture = ger_guelders
+				primary_culture = ger_flemish
+				primary_culture = ger_frisian
+				primary_culture = ger_east_frisian
+				primary_culture = ger_north_frisian
+				primary_culture = dutch
+				primary_culture = brabantian
+				primary_culture = dutch_saxon
+				primary_culture = zeelandic
+				primary_culture = limburgish
+				primary_culture = guelders
+				primary_culture = flemish
+				primary_culture = frisian
+				primary_culture = east_frisian
+				primary_culture = north_frisian
+				primary_culture = gothic_ger
+			}
+		}
+		add_country_modifier = { name = islamic_dutch_lowlands_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = holsatian
+				primary_culture = lower_saxon
+				primary_culture = hannoverian
+				primary_culture = eastphalian
+				primary_culture = westphalian
+			}
+		}
+		add_country_modifier = { name = islamic_lower_saxon_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = saxon
+				primary_culture = pommeranian
+				primary_culture = prussian
+				primary_culture = silesian_german
+			}
+		}
+		add_country_modifier = { name = islamic_prussian_elbe_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = hessian
+				primary_culture = franconian
+				primary_culture = luxembourgish
+				primary_culture = alsatian
+			}
+		}
+		add_country_modifier = { name = islamic_rhenish_franconian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = swabian
+				primary_culture = bavarian
+				primary_culture = austrian
+				primary_culture = swiss
+			}
+		}
+		add_country_modifier = { name = islamic_upper_german_alpine_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = baltic_german
+			}
+		}
+		add_country_modifier = { name = islamic_baltic_german_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = transylvanian_saxons
+			}
+		}
+		add_country_modifier = { name = islamic_transylvanian_saxon_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = assyrian
+				primary_culture = aramaic
+			}
+		}
+		add_country_modifier = { name = islamic_jazira_syriac_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = hebrew
+				primary_culture = mizrahi
+				primary_culture = sephardi
+				primary_culture = ashkenazi
+				primary_culture = beta_israeli
+			}
+		}
+		add_country_modifier = { name = islamic_hebrew_jerusalem_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = guanche
+			}
+		}
+		add_country_modifier = { name = islamic_guanche_canary_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = tunjur
+				primary_culture = fur_culture
+				primary_culture = tegali_culture
+			}
+		}
+		add_country_modifier = { name = islamic_darfur_tunjur_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = basque
+			}
+		}
+		add_country_modifier = { name = islamic_basque_navarra_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = aromanian_culture
+			}
+		}
+		add_country_modifier = { name = islamic_aromanian_pindus_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = lithuanian
+				primary_culture = pruthenian
+				primary_culture = yotvingian_culture
+				primary_culture = sklavian
+			}
+		}
+		add_country_modifier = { name = islamic_lithuanian_neman_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = curonian
+				primary_culture = zemgalian
+				primary_culture = selonian
+				primary_culture = latgalian
+				primary_culture = latvian
+			}
+		}
+		add_country_modifier = { name = islamic_latvian_livonia_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = swedish
+				primary_culture = danish
+				primary_culture = norwegian
+				primary_culture = gotlander
+				primary_culture = scanian
+			}
+		}
+		add_country_modifier = { name = islamic_nordic_scandinavian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = icelandic
+				primary_culture = faroese
+				primary_culture = greenlandic
+				primary_culture = norse
+			}
+		}
+		add_country_modifier = { name = islamic_north_atlantic_norse_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = english
+			}
+		}
+		add_country_modifier = { name = islamic_southern_english_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = anglo_irish
+			}
+		}
+		add_country_modifier = { name = islamic_anglo_irish_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = panjabi
+				primary_culture = sindhi
+				primary_culture = brahui
+			}
+		}
+		add_country_modifier = { name = islamic_indus_panjabi_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = kashmiri
+				primary_culture = pahari
+				primary_culture = nepali
+			}
+		}
+		add_country_modifier = { name = islamic_himalayan_kashmiri_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = rajput
+				primary_culture = gujarati
+				primary_culture = saurashtri
+				primary_culture = parsi
+				primary_culture = malvi
+			}
+		}
+		add_country_modifier = { name = islamic_gujarati_rajput_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = avadhi
+				primary_culture = kanauji
+				primary_culture = vindhyan
+				primary_culture = bihari
+			}
+		}
+		add_country_modifier = { name = islamic_hindustani_doab_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = bengali
+				primary_culture = assamese
+				primary_culture = kochi
+			}
+		}
+		add_country_modifier = { name = islamic_bengali_delta_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = gondi
+				primary_culture = garjati
+				primary_culture = jharkhandi
+				primary_culture = oriya
+			}
+		}
+		add_country_modifier = { name = islamic_oriya_gondwana_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = marathi
+				primary_culture = kannada
+			}
+		}
+		add_country_modifier = { name = islamic_deccan_marathi_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = tamil
+				primary_culture = telegu
+				primary_culture = malayalam
+				primary_culture = sinhala
+			}
+		}
+		add_country_modifier = { name = islamic_carnatic_dravidian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = nubian
+				primary_culture = beja
+				primary_culture = funj_culture
+				primary_culture = rufaa_culture
+				primary_culture = berta_culture
+				primary_culture = acholi
+				primary_culture = luo_culture
+			}
+		}
+		add_country_modifier = { name = islamic_nubian_nile_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = amhara
+				primary_culture = tigray
+				primary_culture = sidamo
+				primary_culture = oromo
+			}
+		}
+		add_country_modifier = { name = islamic_abyssinian_highland_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = somali
+				primary_culture = harari
+				primary_culture = afar
+			}
+		}
+		add_country_modifier = { name = islamic_somali_horn_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = fulani
+				primary_culture = wolof
+				primary_culture = serer
+				primary_culture = senegambian
+				primary_culture = dyola
+				primary_culture = balante
+			}
+		}
+		add_country_modifier = { name = islamic_senegambia_coast_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = mali
+				primary_culture = mende
+				primary_culture = temne
+				primary_culture = susu
+				primary_culture = kissi
+				primary_culture = gola
+				primary_culture = loma_kpelle
+			}
+		}
+		add_country_modifier = { name = islamic_upper_guinea_mande_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = songhai
+				primary_culture = soninke
+				primary_culture = bambara
+				primary_culture = bozo
+				primary_culture = mossi
+				primary_culture = dagomba
+				primary_culture = gurma
+				primary_culture = grunshi
+				primary_culture = senufo
+				primary_culture = somba
+				primary_culture = bargu
+			}
+		}
+		add_country_modifier = { name = islamic_songhai_niger_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = aka
+				primary_culture = anyi
+				primary_culture = baule
+				primary_culture = brong
+				primary_culture = fanti
+				primary_culture = adangme
+				primary_culture = bassa
+				primary_culture = bete
+				primary_culture = kru
+				primary_culture = ngere
+				primary_culture = dan_culture
+			}
+		}
+		add_country_modifier = { name = islamic_akan_rainforest_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = ewe
+				primary_culture = fon
+				primary_culture = adja
+				primary_culture = aizo
+				primary_culture = ouatchi
+				primary_culture = kabre
+				primary_culture = yorumba
+				primary_culture = nupe
+			}
+		}
+		add_country_modifier = { name = islamic_yoruba_gbe_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = hausa
+				primary_culture = kanuri
+				primary_culture = bilala
+			}
+		}
+		add_country_modifier = { name = islamic_hausa_bornu_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = kongolese
+				primary_culture = yaka
+				primary_culture = kuba
+				primary_culture = luba
+				primary_culture = sawabantu
+				primary_culture = jukun
+			}
+		}
+		add_country_modifier = { name = islamic_kongo_basin_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = mbundu
+				primary_culture = mbangala
+				primary_culture = ovimbundu
+				primary_culture = nyaneka_humbe
+				primary_culture = ovambo_culture
+				primary_culture = kavango_culture
+				primary_culture = mucubal
+			}
+		}
+		add_country_modifier = { name = islamic_angola_coast_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = chokwe
+				primary_culture = lunda
+				primary_culture = mbunda
+				primary_culture = malwena
+				primary_culture = malwimbi
+				primary_culture = xindonga
+			}
+		}
+		add_country_modifier = { name = islamic_lunda_chokwe_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = ganda
+				primary_culture = rwandan
+				primary_culture = masaba
+				primary_culture = takama
+				primary_culture = bena
+			}
+		}
+		add_country_modifier = { name = islamic_great_lakes_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = swahili
+				primary_culture = bantu
+			}
+		}
+		add_country_modifier = { name = islamic_swahili_coast_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = shona
+				primary_culture = bemba
+				primary_culture = nyasa
+				primary_culture = makua
+			}
+		}
+		add_country_modifier = { name = islamic_zimbabwe_zambezi_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = nguni
+				primary_culture = zulu
+				primary_culture = tswana_culture
+				primary_culture = tsonga_culture
+			}
+		}
+		add_country_modifier = { name = islamic_nguni_tswana_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = khoisan
+				primary_culture = san_culture
+				primary_culture = kama_culture
+				primary_culture = tshu_khwe_culture
+				primary_culture = tshu_culture
+				primary_culture = kwadi_culture
+				primary_culture = juu_culture
+				primary_culture = gana_culture
+				primary_culture = nharo_culture
+				primary_culture = xoo_culture
+				primary_culture = khomani_culture
+				primary_culture = gui_culture
+				primary_culture = kung_culture
+				primary_culture = amkoe_culture
+				primary_culture = ilani_culture
+			}
+		}
+		add_country_modifier = { name = islamic_khoisan_kalahari_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = madagasque
+				primary_culture = madagascan
+			}
+		}
+		add_country_modifier = { name = islamic_malagasy_island_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = chihan
+				primary_culture = jin
+				primary_culture = shandong_culture
+				primary_culture = zhongyuan
+				primary_culture = xibei
+			}
+		}
+		add_country_modifier = { name = islamic_north_china_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = wu
+				primary_culture = jianghuai
+				primary_culture = hubei
+				primary_culture = xiang
+				primary_culture = gan
+			}
+		}
+		add_country_modifier = { name = islamic_jiangnan_yangtze_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = cantonese
+				primary_culture = chimin
+				primary_culture = hakka
+			}
+		}
+		add_country_modifier = { name = islamic_lingnan_coast_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = sichuanese
+				primary_culture = miao
+			}
+		}
+		add_country_modifier = { name = islamic_sichuan_southwest_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = tibetan
+				primary_culture = yi
+				primary_culture = bai
+				primary_culture = tibetan_new
+			}
+		}
+		add_country_modifier = { name = islamic_tibetan_plateau_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = manchu
+				primary_culture = manchu_new
+				primary_culture = chaoxian
+			}
+		}
+		add_country_modifier = { name = islamic_manchu_amur_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = buryat
+				primary_culture = tuvan
+			}
+		}
+		add_country_modifier = { name = islamic_baikal_altai_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = evenk
+				primary_culture = yakut
+				primary_culture = yukagyr
+				primary_culture = tungus
+				primary_culture = kamchatkan
+			}
+		}
+		add_country_modifier = { name = islamic_siberia_tungus_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = korean
+				primary_culture = korean_new
+			}
+		}
+		add_country_modifier = { name = islamic_korean_peninsula_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = togoku
+				primary_culture = kanto
+				primary_culture = tokai
+				primary_culture = hokuriku
+				primary_culture = kinki
+				primary_culture = chugoku
+				primary_culture = shikoku
+				primary_culture = kyushuan
+				primary_culture = honichi
+				primary_culture = satsugu
+				primary_culture = unpaku
+				primary_culture = vu_hachijo
+				primary_culture = japanese
+			}
+		}
+		add_country_modifier = { name = islamic_japanese_archipelago_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = ainu
+				primary_culture = hokkaido
+				primary_culture = vu_ryukyuan
+			}
+		}
+		add_country_modifier = { name = islamic_ryukyu_ainu_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = burmese
+				primary_culture = arakanese
+				primary_culture = mon
+				primary_culture = karen
+				primary_culture = chin
+				primary_culture = kachin
+			}
+		}
+		add_country_modifier = { name = islamic_burma_irrawaddy_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = central_thai
+				primary_culture = northern_thai
+				primary_culture = lao
+				primary_culture = shan
+				primary_culture = khun
+				primary_culture = tai
+				primary_culture = zhuang
+			}
+		}
+		add_country_modifier = { name = islamic_tai_mekong_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = vietnamese
+				primary_culture = vietnamese_new
+				primary_culture = cham
+				primary_culture = khmer
+				primary_culture = degar
+			}
+		}
+		add_country_modifier = { name = islamic_viet_khmer_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = malayan
+				primary_culture = orang_asli
+				primary_culture = acehnese
+				primary_culture = batak
+				primary_culture = sumatran
+				primary_culture = musi
+				primary_culture = javanese
+				primary_culture = sundanese
+			}
+		}
+		add_country_modifier = { name = islamic_malay_jawa_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = bornean
+				primary_culture = banjarese
+				primary_culture = kutainese
+			}
+		}
+		add_country_modifier = { name = islamic_borneo_banjar_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = sulawesi
+				primary_culture = north_sulawesi
+				primary_culture = minahasan
+				primary_culture = butonese
+				primary_culture = nusa_tenggara
+				primary_culture = timorese
+				primary_culture = bimanese
+				primary_culture = moluccan
+			}
+		}
+		add_country_modifier = { name = islamic_sulawesi_wallacea_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = filipino
+				primary_culture = ilocano
+				primary_culture = ibanag
+				primary_culture = ifugao
+				primary_culture = kalinga
+				primary_culture = kankanaey
+				primary_culture = pangasinense
+				primary_culture = pampangan
+				primary_culture = bikolano
+				primary_culture = mangyan
+				primary_culture = ivata
+				primary_culture = malayo_polynesian
+			}
+		}
+		add_country_modifier = { name = islamic_luzon_tagalog_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = visayan
+				primary_culture = cebuano
+				primary_culture = waray
+				primary_culture = illongo
+				primary_culture = aklanon
+				primary_culture = capizno
+				primary_culture = hamtikanon
+				primary_culture = romblomanon
+				primary_culture = cuyonon
+				primary_culture = suriganonon
+				primary_culture = kamayo
+				primary_culture = maguindanao
+				primary_culture = maranao
+				primary_culture = tausug
+				primary_culture = bajau
+				primary_culture = yakam
+				primary_culture = zamboangueno
+			}
+		}
+		add_country_modifier = { name = islamic_visayas_sulu_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = formosan_culture
+				primary_culture = east_formosan
+				primary_culture = tsouic
+				primary_culture = rukai
+				primary_culture = paiwan
+			}
+		}
+		add_country_modifier = { name = islamic_formosa_taiwan_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = aboriginal
+				primary_culture = yura
+				primary_culture = paman
+				primary_culture = gunwinyguan
+				primary_culture = palawa
+				primary_culture = kulin
+				primary_culture = gamilaraay
+				primary_culture = nyoongah
+				primary_culture = warlpiri
+				primary_culture = papuan
+			}
+		}
+		add_country_modifier = { name = islamic_australia_sahul_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = melanesian
+				primary_culture = polynesian
+				primary_culture = hawaiian
+				primary_culture = maori
+			}
+		}
+		add_country_modifier = { name = islamic_polynesia_moana_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = aleutian
+				primary_culture = inuit
+				primary_culture = yupik
+				primary_culture = kalaallisut
+				primary_culture = sugpiat
+				primary_culture = tuniit
+			}
+		}
+		add_country_modifier = { name = islamic_arctic_inuit_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = chipewyan
+				primary_culture = athabascan
+				primary_culture = denaina
+				primary_culture = kutchin
+				primary_culture = koyukon
+				primary_culture = tanana
+				primary_culture = dakelh
+				primary_culture = tutchone
+				primary_culture = slavey
+				primary_culture = sahtu
+				primary_culture = clatskanie
+				primary_culture = nahanni
+				primary_culture = eyak
+				primary_culture = tlingit
+			}
+		}
+		add_country_modifier = { name = islamic_subarctic_dene_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = haida
+				primary_culture = salish
+				primary_culture = tsamosan
+				primary_culture = nuxalk
+				primary_culture = tillamook
+				primary_culture = halkomelem
+				primary_culture = quileute
+				primary_culture = wakashan
+				primary_culture = chinook
+				primary_culture = coast_penutian
+				primary_culture = tsimshianic
+				primary_culture = siuslaw
+				primary_culture = coosan
+				primary_culture = umpqua
+				primary_culture = hupa
+				primary_culture = wiyot
+			}
+		}
+		add_country_modifier = { name = islamic_pacific_nw_coast_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = interior_salish
+				primary_culture = shuswap
+				primary_culture = okanagan
+				primary_culture = ktunaxa
+				primary_culture = plateau_penutian
+				primary_culture = cayuse
+				primary_culture = nez_perce_culture
+			}
+		}
+		add_country_modifier = { name = islamic_columbia_plateau_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = yokuts
+				primary_culture = maiduan
+				primary_culture = utian
+				primary_culture = wintuan
+				primary_culture = klamath_culture
+				primary_culture = shastan
+				primary_culture = pomoan
+				primary_culture = salinan
+				primary_culture = esselen
+				primary_culture = chumash
+				primary_culture = takic
+				primary_culture = yuki_wappo
+			}
+		}
+		add_country_modifier = { name = islamic_california_valley_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = washoe
+				primary_culture = shoshone
+				primary_culture = tubatulabal
+				primary_culture = mono_culture
+				primary_culture = timbisha
+				primary_culture = kawaiisu
+				primary_culture = paiute_culture
+				primary_culture = ute_culture
+			}
+		}
+		add_country_modifier = { name = islamic_great_basin_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = iroquois
+				primary_culture = oneida
+				primary_culture = cayugan
+				primary_culture = onondaga
+				primary_culture = seneca
+				primary_culture = tionontate
+				primary_culture = wenro
+				primary_culture = huron
+				primary_culture = petun
+				primary_culture = susquehannock
+				primary_culture = cherokee
+				primary_culture = tuscarora
+				primary_culture = nottoway
+				primary_culture = meherrin
+			}
+		}
+		add_country_modifier = { name = islamic_iroquoian_appalachian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = ottawa
+				primary_culture = miami
+				primary_culture = algonquin
+				primary_culture = shawnee
+				primary_culture = illini
+				primary_culture = anishinabe
+				primary_culture = kickapoo
+				primary_culture = cree
+				primary_culture = mesquakie
+				primary_culture = ojicree
+			}
+		}
+		add_country_modifier = { name = islamic_great_lakes_algonquian_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = laurentian
+				primary_culture = innu
+				primary_culture = delaware
+				primary_culture = abenaki
+				primary_culture = mikmaq
+				primary_culture = maliseet
+				primary_culture = mahican
+				primary_culture = powhatan
+				primary_culture = pequot
+				primary_culture = beothuk
+				primary_culture = massachusset
+			}
+		}
+		add_country_modifier = { name = islamic_atlantic_algonquin_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = creek
+				primary_culture = seminole
+				primary_culture = choctaw
+				primary_culture = chickasaw
+				primary_culture = yuchi
+				primary_culture = yoron
+				primary_culture = natchez
+				primary_culture = yamasee
+				primary_culture = catawba
+				primary_culture = caddo
+			}
+		}
+		add_country_modifier = { name = islamic_mississippian_south_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = dakota
+				primary_culture = nakota
+				primary_culture = lakota
+				primary_culture = crow_culture
+				primary_culture = mandan_culture
+				primary_culture = arikara
+				primary_culture = plains_cree
+				primary_culture = cheyenne
+				primary_culture = blackfoot
+				primary_culture = arapaho
+			}
+		}
+		add_country_modifier = { name = islamic_northern_plains_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = chiwere
+				primary_culture = osage
+				primary_culture = dhegihan
+				primary_culture = wichita
+				primary_culture = pawnee
+				primary_culture = kiowa
+			}
+		}
+		add_country_modifier = { name = islamic_southern_plains_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = apache
+				primary_culture = mescalero
+				primary_culture = lipan
+				primary_culture = navajo
+				primary_culture = pueblo
+				primary_culture = keres
+				primary_culture = hopi
+				primary_culture = zuni
+			}
+		}
+		add_country_modifier = { name = islamic_southwest_pueblo_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = piman
+				primary_culture = cahita
+				primary_culture = yaqui
+				primary_culture = corachol
+				primary_culture = suma_culture
+				primary_culture = yuman
+				primary_culture = cochimi
+				primary_culture = seri
+				primary_culture = waikuri
+			}
+		}
+		add_country_modifier = { name = islamic_sonora_baja_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = aztek
+				primary_culture = totonac
+				primary_culture = purepecha
+				primary_culture = matlatzinca
+				primary_culture = tecos
+				primary_culture = tepic
+				primary_culture = chichimecan
+				primary_culture = guamares
+				primary_culture = otomi
+				primary_culture = wastek
+				primary_culture = zapotek
+				primary_culture = mixtec
+				primary_culture = tlapanec
+			}
+		}
+		add_country_modifier = { name = islamic_nahua_mexico_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = yucatec
+				primary_culture = putun
+				primary_culture = mayan
+				primary_culture = highland_mayan
+				primary_culture = lacandon
+				primary_culture = chontales
+			}
+		}
+		add_country_modifier = { name = islamic_maya_yucatan_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = arawak
+				primary_culture = west_taino
+				primary_culture = east_taino
+				primary_culture = ineri
+				primary_culture = shebaya
+				primary_culture = guajiro
+				primary_culture = carib
+				primary_culture = karina
+				primary_culture = yao_carib
+				primary_culture = guanahatabey
+				primary_culture = macoris
+				primary_culture = ciguayo
+				primary_culture = warao
+				primary_culture = waikeri
+			}
+		}
+		add_country_modifier = { name = islamic_caribbean_taino_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = inca
+				primary_culture = aimara
+				primary_culture = diaguita
+				primary_culture = qulla
+				primary_culture = chimuan
+			}
+		}
+		add_country_modifier = { name = islamic_andean_tawantinsuyu_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = jivaro
+				primary_culture = chachapoyan
+				primary_culture = muisca
+				primary_culture = cara
+				primary_culture = miskito
+			}
+		}
+		add_country_modifier = { name = islamic_chibcha_muisca_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = maipurean
+				primary_culture = tupinamba
+				primary_culture = portutupinambase
+				primary_culture = guarani
+				primary_culture = charruan
+				primary_culture = ge
+				primary_culture = chacoan
+				primary_culture = toba
+				primary_culture = wichi
+			}
+		}
+		add_country_modifier = { name = islamic_amazon_tupi_reform duration = -1 }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				primary_culture = het
+				primary_culture = huarpe
+				primary_culture = mapuche
+				primary_culture = patagonian
+				primary_culture = ranquel
+				primary_culture = yahgan
+			}
+		}
+		add_country_modifier = { name = islamic_southern_cone_reform duration = -1 }
+	}
+	else = {
+		add_country_modifier = { name = islamic_frontier_fallback_reform duration = -1 }
+	}
+}

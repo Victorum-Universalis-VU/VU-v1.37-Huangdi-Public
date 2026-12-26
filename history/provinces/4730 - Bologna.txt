@@ -1,0 +1,41 @@
+#4730 - Bologna
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bologna" 
+is_city = yes	# Estimated 
+
+#Province Culture
+culture = romagnan 
+
+#Province Religion
+religion = catholic 
+
+#Province Trade Goods
+trade_goods = silk # rather than cloth, silk mills were very widespread, and Bologna was very rich
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BLG
+controller = BLG
+add_core = BLG
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 11
+base_production = 11
+base_manpower = 8
+
+#Commerce
+center_of_trade = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

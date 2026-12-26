@@ -1,0 +1,38 @@
+#1189 - Shangwe
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Shangwe"
+is_city = yes
+
+#Province Culture
+culture = shona
+
+#Province Religion
+religion = mhondoro
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RZW
+controller = RZW
+add_core = RZW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 1
+base_tax = 2 
+base_production = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50

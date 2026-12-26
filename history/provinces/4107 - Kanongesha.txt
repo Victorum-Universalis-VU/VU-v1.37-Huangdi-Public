@@ -1,0 +1,36 @@
+#4107 - Kanongesha
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kanongesha"
+is_city = yes
+
+#Province Culture
+culture = luba
+
+#Province Religion
+religion = kabezya_mpungu #Fetishism
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIK
+controller = KIK
+add_core = KIK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 4
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1

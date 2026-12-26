@@ -1,0 +1,38 @@
+#4338 - Soltanieh & Abhar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Soltanieh"
+is_city = yes
+
+#Province Culture
+culture = azerbaijani
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = zinc #Notable zinc deposits, was Grapes and Fruits
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1442.1.1 = { owner = QOM controller = QOM add_core = QOM } #Death of Yusuf Khwaja, governor of Rayy. Appointment of Sultan Muhammad b. Baysunghur as governor of northern Iran.

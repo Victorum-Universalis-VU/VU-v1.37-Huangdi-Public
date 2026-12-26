@@ -1,0 +1,33 @@
+#7768 - Kalundborg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kalundborg"
+is_city = yes
+
+#Province Culture
+culture = danish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = glass	#was grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DAN
+controller = DAN
+add_core = DAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

@@ -1,0 +1,36 @@
+#4666 - South Hulunbur
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Barag"
+is_city = yes
+
+#Province Culture
+culture = khalkha
+
+#Province Religion
+religion = tengri_pagan_reformed
+
+#Province Trade Goods
+trade_goods = tin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1

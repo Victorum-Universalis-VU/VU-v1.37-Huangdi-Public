@@ -1,0 +1,26 @@
+# 9882 - PROV9882
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4481; reverts to Sphinxy's 1444 data below.
+
+owner = PHA
+controller = PHA
+add_core = PHA
+add_core = BHU
+culture = tibetan
+religion = tantra
+capital = ""
+trade_goods = livestock
+hre = no
+base_tax = 3 
+base_production = 3 
+base_manpower = 3 
+is_city = yes
+
+1444.11.11 = {
+	owner = NGS
+	controller = NGS
+	add_core = NGS
+	remove_core = BHU
+	remove_core = PHA
+	culture = dzongkha
+	religion = bon
+} # VU revert to 1444 (Sphinxy China)

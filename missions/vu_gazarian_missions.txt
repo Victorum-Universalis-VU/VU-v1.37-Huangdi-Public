@@ -1,0 +1,686 @@
+#########################################################################################
+# VU GAZARIAN MISSIONS  (VU 2026-10-23, Darth Modus)                                    #
+#                                                                                       #
+# Genoese Gazaria - Caffa and the Genoese colonies of the Crimea and the Black Sea.     #
+# A copy of the VU Italian Minor tree (vu_italian_minor_missions.txt) with the Italy-   #
+# only missions replaced by Gazaria's own story: the khan's concession (1266), the      #
+# Officium Gazariae (1313/16), the sieges of Caffa (1307-08, 1343-47), Cembalo (1357),  #
+# the rivalry with Venice at Tana, Theodoro, the Bank of Saint George (1453) and the    #
+# Ottoman campaign of 1475 - plus 'what if' goals in the last row (Gazaria survives the #
+# Sultan, becomes a republic in its own right, unites the Crimean coast).               #
+# Applies automatically to GZR - no 'VU or Paradox missions' choice.                    #
+# Rows run in period order; arrows only go straight down or one column across.          #
+# Shared rewards use the vu_itm_* modifiers; Gazaria's own: vu_gaz_* in                 #
+# common/event_modifiers/vu_itm_mission_modifiers.txt.                                  #
+# Text: localisation/vu/vu_gazarian_missions_l_english.yml                              #
+#########################################################################################
+
+##### 1 - TRADE #####
+vu_gazarian_series_1 = {
+
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = GZR }
+	vu_gaz_black_sea_merchants = {
+		icon = purely_for_commerce
+		required_missions = { }
+		position = 1
+		trigger = {
+			OR = {
+				capital_scope = { has_trade_building_trigger = yes }
+				trade_income_percentage = 0.2
+			}
+		}
+		effect = {
+			add_mercantilism = 2
+			add_country_modifier = {
+				name = vu_itm_merchants_guild
+				duration = 5475
+			}
+		}
+	}
+
+	vu_gaz_fondaci_of_the_black_sea = {
+		icon = contracts_of_correspondence
+		required_missions = { vu_gaz_black_sea_merchants }
+		position = 2
+		trigger = {
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 15
+				}
+			}
+		}
+		effect = {
+			add_years_of_income = 1
+			define_advisor = {
+				type = trader
+				skill = 2
+				cost_multiplier = 0.5
+			}
+		}
+	}
+
+	vu_gaz_masters_of_the_black_sea = {
+		icon = mission_dominate_home_trade_node
+		required_missions = { vu_gaz_fondaci_of_the_black_sea }
+		position = 3
+		trigger = {
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 33
+				}
+			}
+		}
+		effect = {
+			capital_scope = { add_center_of_trade_level = 1 }
+			add_country_modifier = {
+				name = vu_gaz_black_sea_trade
+				duration = 9125
+			}
+		}
+	}
+}
+
+##### 2 - GOVERNMENT #####
+vu_gazarian_series_2 = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = GZR }
+	vu_gaz_the_consul_of_caffa = {
+		icon = reaffirm_civil_values
+		required_missions = { }
+		position = 1
+		trigger = {
+			stability = 1
+			legitimacy_equivalent = 60
+		}
+		effect = {
+			add_stability_or_adm_power = yes
+			add_country_modifier = {
+				name = vu_gaz_consul_of_caffa
+				duration = 5475
+			}
+		}
+	}
+
+	vu_gaz_officium_gazariae = {
+		icon = mission_noble_council
+		required_missions = { vu_gaz_the_consul_of_caffa }
+		position = 2
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_gaz_officium_gazariae_tt
+				OR = {
+					AND = {
+						exists = GEN
+						GEN = {
+							has_opinion = {
+								who = ROOT
+								value = 100
+							}
+						}
+					}
+					is_subject_of = GEN
+					NOT = { exists = GEN }
+				}
+			}
+			OR = {
+				has_adm_advisor_2 = yes
+				adm_tech = 6
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_gaz_officium_gazariae
+				duration = 9125
+			}
+		}
+	}
+}
+
+##### 3 - MILITARY #####
+vu_gazarian_series_3 = {
+
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = GZR }
+	vu_gaz_the_garrison_of_caffa = {
+		icon = protect_against_austria
+		required_missions = { }
+		position = 1
+		trigger = {
+			army_size_percentage = 0.8
+		}
+		effect = {
+			add_yearly_manpower = 1
+			add_country_modifier = {
+				name = vu_itm_communal_militia
+				duration = 3650
+			}
+		}
+	}
+
+	vu_gaz_genoese_crossbowmen = {
+		icon = mission_italian_condottiere
+		required_missions = { vu_gaz_the_garrison_of_caffa }
+		position = 2
+		trigger = {
+			num_of_mercenaries = 1
+			OR = {
+				MIL = 3
+				has_mil_advisor_2 = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_condottieri
+				duration = 9125
+			}
+		}
+	}
+
+	vu_gaz_the_walls_of_caffa = {
+		icon = mission_dominate_genoa
+		required_missions = { vu_gaz_genoese_crossbowmen }
+		position = 3
+		provinces_to_highlight = {
+			owned_by = ROOT
+			is_capital = yes
+			NOT = { has_fort_building_trigger = yes }
+		}
+		trigger = {
+			capital_scope = { has_fort_building_trigger = yes }
+		}
+		effect = {
+			add_mil_power = 50
+			capital_scope = {
+				add_province_modifier = {
+					name = vu_itm_city_walls
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+##### 4 - WEALTH & CULTURE #####
+vu_gazarian_series_4 = {
+
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = GZR }
+	vu_gaz_grain_salt_and_fish = {
+		icon = public_works
+		required_missions = { }
+		position = 1
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 2
+				OR = {
+					has_production_building_trigger = yes
+					base_production = 5
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { has_estate = estate_burghers }
+				add_estate_burghers_loyalty_effect = yes
+			}
+			add_country_modifier = {
+				name = vu_itm_the_arti
+				duration = 5475
+			}
+		}
+	}
+
+	vu_gaz_a_house_of_bankers = {
+		icon = reform_the_monte
+		required_missions = { vu_gaz_grain_salt_and_fish }
+		position = 2
+		trigger = {
+			years_of_income = 1
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_house_of_bankers
+				duration = 7300
+			}
+		}
+	}
+
+	vu_gaz_a_city_of_many_peoples = {
+		icon = mission_early_modern_university
+		required_missions = { vu_gaz_a_house_of_bankers }
+		position = 3
+		trigger = {
+			capital_scope = { development = 15 }
+			num_of_owned_provinces_with = {
+				value = 2
+				NOT = { culture = ROOT }
+			}
+			NOT = { average_unrest = 1 }
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_gaz_city_of_many_peoples
+				duration = -1
+			}
+		}
+	}
+
+	vu_gaz_a_fitting_capital = {
+		icon = mission_early_game_buildings
+		required_missions = {
+			vu_gaz_a_city_of_many_peoples
+			vu_gaz_the_walls_of_caffa
+		}
+		position = 4
+		provinces_to_highlight = {
+			owned_by = ROOT
+			is_capital = yes
+		}
+		trigger = {
+			capital_scope = { num_of_times_improved = 3 }
+		}
+		effect = {
+			add_years_of_income = 1
+			capital_scope = {
+				add_base_tax = 1
+				add_base_production = 1
+				add_province_modifier = {
+					name = vu_itm_fitting_capital
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_gaz_prosperita_e_ricchezza = {
+		icon = renaissance_city
+		required_missions = { vu_gaz_a_fitting_capital }
+		position = 5
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 3
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			every_owned_province = {
+				limit = { is_prosperous = yes }
+				add_province_modifier = {
+					name = vu_itm_abbondanza
+					duration = 5475
+				}
+			}
+		}
+	}
+}
+##### 5 - POLITICS #####
+
+##### 5 - POLITICS #####
+vu_gazarian_series_5 = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = GZR }
+	vu_gaz_the_khans_concession = {
+		icon = sway_the_pope
+		required_missions = { }
+		position = 1
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_gaz_the_khans_concession_tt
+				NOT = {
+					any_neighbor_country = {
+						is_nomad = yes
+						OR = {
+							war_with = ROOT
+							NOT = {
+								has_opinion = {
+									who = ROOT
+									value = 25
+								}
+							}
+						}
+					}
+				}
+			}
+			NOT = { num_of_rebel_controlled_provinces = 1 }
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_gaz_khans_favour
+				duration = 9125
+			}
+			custom_tooltip = vu_gaz_coast_claims_tt
+			hidden_effect = {
+				every_province = {
+					limit = {
+						OR = {
+							province_id = 7190
+							province_id = 3245
+							province_id = 286
+							province_id = 2447
+						}
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	vu_gaz_cembalo_and_vosporo = {
+		icon = mission_unite_home_region
+		required_missions = { vu_gaz_the_khans_concession }
+		position = 2
+		provinces_to_highlight = {
+			OR = {
+				province_id = 7190
+				province_id = 3245
+			}
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			owns_core_province = 7190
+			owns_core_province = 3245
+		}
+		effect = {
+			7190 = {
+				add_base_production = 1
+				add_province_modifier = {
+					name = vu_itm_city_walls
+					duration = -1
+				}
+			}
+			3245 = {
+				add_base_tax = 1
+			}
+		}
+	}
+}
+
+vu_gazarian_series_2_b = {
+
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = GZR }
+	vu_gaz_hand_picked_bureaucrats = {
+		icon = hand-picked_bureaucrats
+		required_missions = { vu_gaz_officium_gazariae }
+		position = 3
+		trigger = {
+			if = {
+				limit = { has_estate = estate_burghers }
+				estate_loyalty = {
+					estate = estate_burghers
+					loyalty = 60
+				}
+			}
+			else = {
+				NOT = { average_unrest = 1 }
+			}
+			num_of_owned_provinces_with = {
+				value = 2
+				has_tax_building_trigger = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_hand_picked_bureaucrats
+				duration = 7300
+			}
+		}
+	}
+
+	vu_gaz_bank_of_saint_george = {
+		icon = reform_the_monte
+		required_missions = { vu_gaz_hand_picked_bureaucrats }
+		position = 4
+		trigger = {
+			is_year = 1450
+			years_of_income = 1.5
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_gaz_bank_of_saint_george
+				duration = 9125
+			}
+		}
+	}
+
+	vu_gaz_a_republic_of_our_own = {
+		icon = immaculate_government
+		required_missions = { vu_gaz_bank_of_saint_george }
+		position = 5
+		trigger = {
+			is_subject = no
+			stability = 2
+			NOT = { corruption = 1 }
+		}
+		effect = {
+			add_prestige = 25
+			add_country_modifier = {
+				name = vu_gaz_republic_of_our_own
+				duration = -1
+			}
+		}
+	}
+}
+##### 3 - MILITARY #####
+
+vu_gazarian_series_5_b = {
+
+	slot = 7
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = GZR }
+	vu_gaz_rivalry_at_tana = {
+		icon = mission_alliances
+		required_missions = { vu_gaz_cembalo_and_vosporo }
+		position = 3
+		provinces_to_highlight = {
+			province_id = 286
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			owns_core_province = 286
+			custom_trigger_tooltip = {
+				tooltip = vu_gaz_rivalry_at_tana_tt
+				OR = {
+					NOT = { exists = VEN }
+					home_trade_node = {
+						trade_share = {
+							country = ROOT
+							share = 25
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			286 = { add_center_of_trade_level = 1 }
+			add_country_modifier = {
+				name = vu_gaz_tana
+				duration = 9125
+			}
+		}
+	}
+
+	vu_gaz_gothia_and_theodoro = {
+		icon = rein_in_the_nobles
+		required_missions = { vu_gaz_rivalry_at_tana }
+		position = 4
+		provinces_to_highlight = {
+			province_id = 2410
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_gaz_gothia_and_theodoro_tt
+				OR = {
+					owns_core_province = 2410
+					2410 = { owner = { is_subject_of = ROOT } }
+				}
+			}
+		}
+		effect = {
+			add_prestige = 15
+			add_power_projection = {
+				type = eclipsed_rival
+				amount = 10
+			}
+			custom_tooltip = vu_gaz_crimea_claims_tt
+			hidden_effect = {
+				crimea_area = {
+					limit = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	vu_gaz_masters_of_gazaria = {
+		icon = dreams_of_grandeur
+		required_missions = { vu_gaz_gothia_and_theodoro }
+		position = 5
+		trigger = {
+			crimea_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_prestige = 25
+			add_country_modifier = {
+				name = vu_gaz_masters_of_gazaria
+				duration = -1
+			}
+		}
+	}
+}
+
+vu_gazarian_series_1_b = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = GZR }
+	vu_gaz_galleys_of_caffa = {
+		icon = expand_the_arsenal
+		required_missions = { vu_gaz_masters_of_the_black_sea }
+		position = 4
+		trigger = {
+			navy_size = 10
+			num_of_admirals = 1
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_galleys_of_the_republic
+				duration = 7300
+			}
+		}
+	}
+
+	vu_gaz_end_of_the_silk_road = {
+		icon = medici_bank_ledgers
+		required_missions = { vu_gaz_galleys_of_caffa }
+		position = 5
+		trigger = {
+			owns_core_province = 286
+			trade_income_percentage = 0.4
+		}
+		effect = {
+			add_mercantilism = 3
+			add_country_modifier = {
+				name = vu_gaz_end_of_the_silk_road
+				duration = -1
+			}
+		}
+	}
+}
+##### 2 - GOVERNMENT #####
+
+vu_gazarian_series_3_b = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = GZR }
+	vu_gaz_a_chain_of_fortresses = {
+		icon = the_italian_league
+		required_missions = { vu_gaz_the_walls_of_caffa }
+		position = 4
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 3
+				has_fort_building_trigger = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_gaz_chain_of_fortresses
+				duration = 9125
+			}
+		}
+	}
+
+	vu_gaz_hold_against_the_sultan = {
+		icon = mercenary_companies
+		required_missions = { vu_gaz_a_chain_of_fortresses }
+		position = 5
+		trigger = {
+			is_year = 1453
+			owns_core_province = 285
+			custom_trigger_tooltip = {
+				tooltip = vu_gaz_hold_against_the_sultan_tt
+				OR = {
+					NOT = { exists = TUR }
+					army_strength = {
+						who = TUR
+						value = 0.5
+					}
+					any_ally = {
+						army_strength = {
+							who = TUR
+							value = 1
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			add_prestige = 20
+			add_country_modifier = {
+				name = vu_gaz_held_against_the_sultan
+				duration = -1
+			}
+		}
+	}
+}
+##### 4 - WEALTH & CULTURE #####

@@ -1,0 +1,36 @@
+#7179 - Zamboanga del Sur
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pagadian"
+is_city = yes
+
+#Province Culture
+culture = subanen #VU 2026-10-28: Subanen land; the Chavacano-speaking Zamboanguenos begin with Fort Pilar (1635)
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = sea_turtle
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SAB
+controller = SAB
+add_core = SAB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#VU 2026-10-28: Fort Pilar (Real Fuerza de San Jose) begun 23 June 1635 - Zamboanga founded, Chavacano grows around it
+1635.6.23 = { culture = zamboangueno }

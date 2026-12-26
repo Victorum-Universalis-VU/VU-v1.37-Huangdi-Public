@@ -1,0 +1,38 @@
+#3572 - Chomutov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chomutov"
+is_city = yes
+
+#Province Culture
+culture = czech
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = tin #This area of Bohemia is the richest and one of the only areas in Central Europe with significant tin deposits
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOH
+controller = BOH
+add_core = BOH
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+#Resources
+latent_trade_goods = {
+    coal
+}

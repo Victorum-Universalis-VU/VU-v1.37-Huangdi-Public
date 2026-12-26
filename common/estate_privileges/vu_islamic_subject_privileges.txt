@@ -1,0 +1,159 @@
+# Islamic Subject & Dawah System - Muslim Community Autonomy Privileges - Panthera
+
+estate_burghers_muslim_autonomy = {
+	icon = privilege_grant_autonomy
+	land_share = 0
+	max_absolutism = -5
+	loyalty = 0.05
+	influence = 0.05
+	is_valid = {
+		NOT = { religion_group = muslim }
+		any_owned_province = { religion_group = muslim }
+	}
+	can_select = {
+		has_country_flag = vu_muslim_autonomy_protected
+		NOT = { has_estate_privilege = estate_nobles_muslim_autonomy }
+	}
+	on_granted = {
+		set_country_flag = vu_muslim_autonomy_protected
+		if = {
+			limit = { has_estate = estate_church }
+			add_estate_influence_modifier = {
+				estate = estate_church
+				desc = EST_VAL_MUSLIM_AUTONOMY
+				influence = -10
+				duration = 7300
+			}
+		}
+	}
+	on_granted_province = {
+		if = {
+			limit = { religion_group = muslim }
+			add_province_modifier = {
+				name = vu_muslim_autonomy_province_mod
+				duration = -1
+			}
+		}
+		else_if = {
+			limit = { has_province_modifier = vu_muslim_autonomy_province_mod }
+			remove_province_modifier = vu_muslim_autonomy_province_mod
+		}
+	}
+	on_revoked = {
+		if = {
+			limit = { NOT = { has_estate_privilege = estate_nobles_muslim_autonomy } }
+			clr_country_flag = vu_muslim_autonomy_protected
+			every_country = {
+				limit = { has_country_flag = vu_protector_of_@ROOT }
+				add_casus_belli = { target = ROOT type = cb_islamic_dawah_jihad months = 60 }
+				ROOT = { add_opinion = { who = PREV modifier = vu_islamic_op_muslim_refused } }
+			}
+		}
+	}
+	on_revoked_province = {
+		if = {
+			limit = {
+				has_province_modifier = vu_muslim_autonomy_province_mod
+				owner = { NOT = { has_estate_privilege = estate_nobles_muslim_autonomy } }
+			}
+			remove_province_modifier = vu_muslim_autonomy_province_mod
+		}
+	}
+	on_invalid = {
+		if = {
+			limit = { NOT = { has_estate_privilege = estate_nobles_muslim_autonomy } }
+			clr_country_flag = vu_muslim_autonomy_protected
+		}
+	}
+	on_invalid_province = {
+		if = {
+			limit = {
+				has_province_modifier = vu_muslim_autonomy_province_mod
+				owner = { NOT = { has_estate_privilege = estate_nobles_muslim_autonomy } }
+			}
+			remove_province_modifier = vu_muslim_autonomy_province_mod
+		}
+	}
+	ai_will_do = {
+		factor = 0
+	}
+}
+
+estate_nobles_muslim_autonomy = {
+	icon = privilege_grant_autonomy
+	land_share = 0
+	max_absolutism = -5
+	loyalty = 0.05
+	influence = 0.05
+	is_valid = {
+		NOT = { religion_group = muslim }
+		any_owned_province = { religion_group = muslim }
+	}
+	can_select = {
+		has_country_flag = vu_muslim_autonomy_protected
+		NOT = { has_estate_privilege = estate_burghers_muslim_autonomy }
+	}
+	on_granted = {
+		set_country_flag = vu_muslim_autonomy_protected
+		if = {
+			limit = { has_estate = estate_church }
+			add_estate_influence_modifier = {
+				estate = estate_church
+				desc = EST_VAL_MUSLIM_AUTONOMY
+				influence = -10
+				duration = 7300
+			}
+		}
+	}
+	on_granted_province = {
+		if = {
+			limit = { religion_group = muslim }
+			add_province_modifier = {
+				name = vu_muslim_autonomy_province_mod
+				duration = -1
+			}
+		}
+		else_if = {
+			limit = { has_province_modifier = vu_muslim_autonomy_province_mod }
+			remove_province_modifier = vu_muslim_autonomy_province_mod
+		}
+	}
+	on_revoked = {
+		if = {
+			limit = { NOT = { has_estate_privilege = estate_burghers_muslim_autonomy } }
+			clr_country_flag = vu_muslim_autonomy_protected
+			every_country = {
+				limit = { has_country_flag = vu_protector_of_@ROOT }
+				add_casus_belli = { target = ROOT type = cb_islamic_dawah_jihad months = 60 }
+				ROOT = { add_opinion = { who = PREV modifier = vu_islamic_op_muslim_refused } }
+			}
+		}
+	}
+	on_revoked_province = {
+		if = {
+			limit = {
+				has_province_modifier = vu_muslim_autonomy_province_mod
+				owner = { NOT = { has_estate_privilege = estate_burghers_muslim_autonomy } }
+			}
+			remove_province_modifier = vu_muslim_autonomy_province_mod
+		}
+	}
+	on_invalid = {
+		if = {
+			limit = { NOT = { has_estate_privilege = estate_burghers_muslim_autonomy } }
+			clr_country_flag = vu_muslim_autonomy_protected
+		}
+	}
+	on_invalid_province = {
+		if = {
+			limit = {
+				has_province_modifier = vu_muslim_autonomy_province_mod
+				owner = { NOT = { has_estate_privilege = estate_burghers_muslim_autonomy } }
+			}
+			remove_province_modifier = vu_muslim_autonomy_province_mod
+		}
+	}
+	ai_will_do = {
+		factor = 0
+	}
+}

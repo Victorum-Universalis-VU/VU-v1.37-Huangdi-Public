@@ -1,0 +1,42 @@
+#7645 - Eibenstock
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Eibenstock"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MEI
+controller = MEI
+add_core = MEI
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = THU
+	controller = THU
+	add_core = THU
+}

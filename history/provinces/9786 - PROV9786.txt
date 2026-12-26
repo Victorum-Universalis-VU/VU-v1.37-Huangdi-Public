@@ -1,0 +1,23 @@
+# 9786 - PROV9786
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4482; reverts to Sphinxy's 1444 data below.
+
+owner = LWA
+controller = LWA
+add_core = LWA
+add_core = SKK
+culture = nepali
+religion = bon
+capital = ""
+trade_goods = livestock
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 4
+is_city = yes
+
+1444.11.11 = {
+	owner = SKK
+	controller = SKK
+	culture = dzongkha
+	religion = kirat_mundhum
+} # VU revert to 1444 (Sphinxy China)

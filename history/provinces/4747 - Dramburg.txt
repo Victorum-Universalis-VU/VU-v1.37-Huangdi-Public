@@ -1,0 +1,44 @@
+#4747 - Dramburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dramburg"
+is_city = yes
+
+#Province Culture
+culture = kashubian_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DYM
+controller = DYM
+add_core = DYM
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.1.11 = {
+    owner = TEU
+	controller = TEU
+	add_core = TEU
+	remove_core = DYM
+	culture = pommeranian
+}

@@ -1,0 +1,25 @@
+# 9823 - PROV9823
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2070; reverts to Sphinxy's 1444 data below.
+
+owner = KTU
+controller = KTU
+add_core = KTU
+culture = nepali
+religion = bon
+ 
+
+capital = ""
+trade_goods = livestock
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	owner = LJG
+	controller = LJG
+	add_core = LJG
+	remove_core = KTU
+	culture = tamang
+} # VU revert to 1444 (Sphinxy China)

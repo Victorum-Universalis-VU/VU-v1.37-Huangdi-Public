@@ -1,0 +1,37 @@
+#10431 - Myitkyina (split from 2396, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Myitkyina"
+is_city = yes
+
+#Province Culture
+culture = kachin
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+#Default
+owner = MKA
+controller = MKA
+add_core = MKA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Commerce
+
+1444.11.11 = {
+	culture = shan
+} # Sphinxy's VU China Alpha

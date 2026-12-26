@@ -1,0 +1,134 @@
+#FLY - Offaly
+government = monarchy
+add_government_reform = vu_irish_petty_kingdom_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_irish_culture #Was irish
+add_accepted_culture = gallgaidheil			#The distinction between Gallgael and Gael was minimal by the 15th century, if not much sooner, but Ive already recieved multiple requests for this subculture, so give the people that for which they clamour...
+add_accepted_culture = anglo_irish
+religion = catholic
+capital = 3747	# Offaly
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR UI FAILGHE
+#==========================================================
+
+#---CHRONOLOGICAL RIVALRY LIFESPANS---
+
+1201.1.1 = { #Outbreak of local territorial disputes / Permanent border and cattle feuds over the central plains
+    historical_rival = KID #Earldom / Region of Kildare (KID tag from your list)
+}
+
+1212.5.15 = { #Friction along the Barrow frontier / Defensive mobilisations against Norman expansion
+    historical_rival = IRE #Lordship of Ireland (IRE tag from your list)
+}
+
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    #---NOTE: TANISTRY IS CONFIGURED AS THE BASE REFORM AT THE TOP OF THE FILE---
+    government_rank = 8 #Kingdom / Principality
+
+    #Active 1215 Timeline Diplomatic Links
+    #Gaelic dynasties of Leinster coordinate regional defensive fronts against early Norman enclaves
+    historical_friend = LEI #Aligned with the local Leinster regional block (LEI tag from your list)
+
+    #Ruler: Donnchadh Ó Conchobhair Failghe, King of Uí Failghe
+    monarch = {
+        name = "Donnchadh I"
+        dynasty = "O'Connor Faly"
+        birth_date = 1175.1.1
+        adm = 3 #Capable regional ruler who preserved clan ancestral lands through shifting coalitions
+        dip = 4 #Shrewd negotiator who managed fragile defensive pacts among fragmented Gaelic neighbors
+        mil = 3 #Focused on securing the bog passes and deep woods against early heavy cavalry incursions
+    }
+
+    #Queen Consort: Derbforgaill Ní Mhaoil Sheachlainn (Princess of Meath)
+    queen = {
+        country_of_origin = MTH #---INTEGRATED MECHANICAL ORIGIN TOKEN (Meath tag from your list)---
+        name = "Derbforgaill"
+        dynasty = "O'Melaghlin" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1184.1.1
+        death_date = 1240.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Muirchertach Ó Conchobhair Failghe (Eldest son and fierce successor)
+    heir = {
+        name = "Muirchertach"
+        monarch_name = "Muirchertach I"
+        dynasty = "O'Connor Faly" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1202.1.1 #We have burger all - Prussia
+        death_date = 1245.1.1
+        claim = 100
+        adm = 3
+        dip = 2
+        mil = 4 #Aggressive skirmisher captain who specialized in devastating bogland ambushes
+    }
+}
+
+
+#---LATER TIMELINE ADJUSTMENTS---
+
+1380.1.1 = { #Murchadh Ó Conchobhair expands hegemony / Total pivot toward rolling back the English Pale
+    remove_historical_rival = KID
+    #The old inter-clan rivalry dissolves as Gaelic lords form a grand alliance to contain the Pale
+    historical_friend = KID
+    historical_rival = IRE #Pivots fully against the Lordship of Ireland
+}
+
+1392.1.1 = { #Title compressed to a highly militarized independent marcher lordship / Tanistry intact
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 7 #Principality / Marcher Lordship
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    historical_rival = IRE
+    historical_friend = KID
+
+    #Ruler: An Calbhach Mór Ó Conchobhair Failghe (The Great Calbhach / Peak power of the dynasty)
+    monarch = {
+        name = "Calbhach I"
+        dynasty = "O'Connor Faly"
+        birth_date = 1390.1.1
+        adm = 4 #Brilliant legal patron who, alongside his wife, hosted the legendary great feasts for scholars
+        dip = 4 #Masterful politician who successfully extracted heavy black-rents from the Dublin administration
+        mil = 5 #Lethal military mastermind who decisively crushed English columns across Leinster
+    }
+
+    #Queen Consort: Mairéad Ní Cearbhaill (Margaret O'Carroll / Famed patron of the arts and literature)
+    queen = {
+        country_of_origin = FLY
+        name = "Mairéad"
+        dynasty = "O'Carroll" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1400.1.1
+        death_date = 1451.1.1
+        female = yes
+        adm = 5 #Renowned across Europe as 'Margaret the Hospitable', built bridges, roads, and churches
+        dip = 4
+        mil = 2
+    }
+
+    #Heir: Conn Ó Conchobhair Failghe (Capable, highly active battlefield commander)
+    heir = {
+        name = "Conn"
+        monarch_name = "Conn I"
+        dynasty = "O'Connor Faly" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1421.1.1
+        death_date = 1474.1.1
+        claim = 95
+        adm = 2
+        dip = 3
+        mil = 4 #Warlike successor who maintained the clan's aggressive dominance over the Leinster march
+    }
+}

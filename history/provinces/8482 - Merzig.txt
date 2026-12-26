@@ -1,0 +1,35 @@
+#8482 - Merzig
+
+#Merzig
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Merzig"
+is_city = yes
+
+#Province Culture
+culture = hessian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRI
+controller = TRI
+add_core = TRI
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

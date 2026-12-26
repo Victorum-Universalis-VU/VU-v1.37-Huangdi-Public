@@ -1,0 +1,33 @@
+#8120 - Twente
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Enschede"
+is_city = yes
+
+#Province Culture
+culture = ger_dutch_saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool			#Apparently a northern center of cloth working, but calling it wool to compromise livestock and flemish-type cloth 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = UTR
+controller = UTR
+add_core = UTR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

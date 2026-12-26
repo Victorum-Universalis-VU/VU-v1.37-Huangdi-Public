@@ -1,0 +1,38 @@
+#2958 - Osterode
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Osterode"
+is_city = yes
+
+#Province Culture
+culture = prussian
+
+#Province Religion
+religion = baltic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PR5
+controller = PR5
+add_core = PR5
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5 
+base_production = 5 
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TEU controller = TEU add_core = TEU religion = catholic } # Teutonic conquest -- the Prussian Crusade (1230-1283)

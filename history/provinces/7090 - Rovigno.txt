@@ -1,0 +1,41 @@
+#7090 - Rovigno
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rovigno"
+is_city = yes
+
+#Province Culture
+culture = friulian_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = seafood # many small fishing towns, Istria is famous for fish delicacies. Could also be Naval Supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VEN
+controller = VEN
+add_core = VEN
+
+#Claimants
+add_core = AQU	# owned by Aquilea before 1283
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1420.1.1 = { remove_core = AQU } # Aquileia conquered by Venice, so removing Aquilea cores in non-core lands to give Istria a better chance to revolt

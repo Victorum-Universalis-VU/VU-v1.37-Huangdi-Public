@@ -1,0 +1,42 @@
+#4325 - Sarakhs
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sarakhs"
+is_city = yes
+
+#Province Culture
+culture = khorasani
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = sulfur	#Oil, gas and sulfur materials are found in the region; could also be any trade good related to silk road
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = HER
+add_core = KHO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

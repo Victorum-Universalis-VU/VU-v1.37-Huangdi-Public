@@ -1,0 +1,43 @@
+#3973 - Elbistan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Elbistan"
+is_city = yes
+
+#Province Culture
+culture = turkish		#Turkmens from Bukharia migrated to this region
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock		#Now it's primarily coal mining, used to be poor highland region, mostly grazing
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RUM
+controller = RUM
+add_core = RUM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 3
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = DUL controller = DUL add_core = DUL }

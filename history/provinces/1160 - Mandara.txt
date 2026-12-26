@@ -1,0 +1,33 @@
+#1160 - Mandara
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wandala"
+is_city = yes
+
+#Province Culture
+culture = kanuri
+
+#Province Religion
+religion = maguzanci #Fetishism
+
+#Province Trade Goods
+trade_goods = tin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KBO
+controller = KBO
+add_core = KBO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 2  
+base_production = 2 

@@ -1,0 +1,38 @@
+#7684 - Trinec
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Trinec"
+is_city = yes
+
+#Province Culture
+culture = schlesian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TES
+controller = TES
+add_core = TES
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2 
+base_manpower = 2 
+
+#Resources
+latent_trade_goods = {
+	coal
+}

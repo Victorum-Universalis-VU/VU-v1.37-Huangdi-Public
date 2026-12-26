@@ -1,0 +1,33 @@
+#2790 - Sanaag
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Maydh"
+is_city = yes
+
+#Province Culture
+culture = somali
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = incense
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WAR
+controller = WAR
+add_core = WAR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 4 #home of clan

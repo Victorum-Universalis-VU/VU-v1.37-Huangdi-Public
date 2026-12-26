@@ -1,0 +1,43 @@
+#10158 - Nakatsu (split from 6448, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nakatsu"
+is_city = yes
+
+#Province Culture
+culture = honichi 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = silk
+
+#Default (1215.5.3: held by SHN - VU 2026-10-28)
+owner = SHN
+controller = SHN
+add_core = SHN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = OTM
+	controller = OTM
+	add_core = OTM
+	remove_core = OUC
+	owner = OUC
+	controller = OUC
+	add_core = OUC
+	remove_core = SHN
+}

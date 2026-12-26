@@ -1,0 +1,42 @@
+#3655 - Dushak
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dusak"
+is_city = yes
+
+#Province Culture
+culture = khorasani
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = cotton		#generic
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = KHI
+add_core = PRT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1409.5.13 = { owner = TRS controller = TRS add_core = TRS }

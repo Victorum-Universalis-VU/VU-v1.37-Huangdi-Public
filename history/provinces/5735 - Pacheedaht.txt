@@ -1,0 +1,36 @@
+#5735 - Pacheedaht
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pacheedaht"
+
+#Province Culture
+culture = wakashan
+
+#Province Religion
+religion = totemism 
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 1 
+native_hostileness = 3 
+
+#Port San Juan presumably founded by the Spanish? So pre 1792? Francisco de Eliza was the one who liked naming things San Juan, so it might have been him? Info not available atm. Renamed to Port Renfrew much later (though when? I assume 1900s).

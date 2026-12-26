@@ -1,0 +1,41 @@
+#4766 - Verdun
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Verdun"
+is_city = yes
+
+#Province Culture
+culture = lorraine_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit			#Dragées, famous for them since the 1200s... calling it fruit due to nuts
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VDN
+controller = VDN
+add_core = VDN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #La Notre-Dame de Verdun

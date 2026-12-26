@@ -1,0 +1,1324 @@
+#VU - Updated by San Felipe for 1.36.*
+#########################################################################################
+# VU SCOTLAND - THE MEDIEVAL ROWS 1215-1424  (VU 2026-10-23, Darth Modus)                #
+# Four rows on top of every column of the Rule Britannia tree (its missions moved down  #
+# 4 rows). Linked with England's medieval rows (DOM_Britain_Missions.txt): #
+# Bannockburn sets vu_sco_independence_won, which England's 'The Trouble with Scotland' #
+# checks; William Wallace reacts to England's 'Hammer of the Scots'.                     #
+#   1 Crown: Treaty of York -> Alexander III -> Declaration of Arbroath -> James I       #
+#   2 Isles & Ireland: Largs -> Treaty of Perth -> Bruce in Ireland -> the Gaelic Bond   #
+#   3 England: the Great Cause -> William Wallace -> Robert the Bruce -> Bannockburn     #
+#   4 The North: northern earldoms -> the Highlands -> Norway -> the herring             #
+#   5 Trade: royal burghs -> wool and hides -> the treaty with France 1295 -> Flanders   #
+# At a 1444 start they are already done (vu_complete_pre_1444_missions).                 #
+#########################################################################################
+
+vu_sco_medieval_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	potential = {
+		tag = SCO
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+
+	vu_sco_med_treaty_of_york = {
+		icon = vu_mission_sco_med_treaty_of_york
+		required_missions = { }
+		position = 1
+		trigger = {
+			is_subject = no
+			OR = {
+				NOT = { exists = ENG }
+				NOT = { war_with = ENG }
+			}
+			stability = 1
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_dip_power = 50
+				add_country_modifier = {
+					name = vu_sco_med_border_settled
+					duration = 7300
+				}
+			}
+		}
+	}
+
+	vu_sco_med_golden_age = {
+		icon = vu_mission_sco_med_golden_age
+		required_missions = { vu_sco_med_treaty_of_york }
+		position = 2
+		trigger = {
+			is_year = 1249
+			stability = 2
+			prestige = 25
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_prestige = 10
+				add_country_modifier = {
+					name = vu_sco_med_golden_age
+					duration = 9125
+				}
+			}
+		}
+	}
+
+	vu_sco_med_declaration_of_arbroath = {
+		icon = vu_mission_sco_med_declaration_of_arbroath
+		required_missions = { vu_sco_med_golden_age }
+		position = 3
+		trigger = {
+			is_year = 1320
+			is_subject = no
+			legitimacy = 75
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_prestige = 20
+				add_country_modifier = {
+					name = vu_sco_med_arbroath
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_sco_med_restore_royal_authority = {
+		icon = vu_mission_sco_med_restore_royal_authority
+		required_missions = { vu_sco_med_declaration_of_arbroath }
+		position = 4
+		trigger = {
+			is_year = 1424
+			crown_land_share = 30
+			stability = 1
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_adm_power = 50
+				add_country_modifier = {
+					name = vu_sco_med_royal_authority
+					duration = 7300
+				}
+			}
+		}
+	}
+}
+
+vu_sco_medieval_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	potential = {
+		tag = SCO
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+
+	vu_sco_med_the_battle_of_largs = {
+		icon = vu_mission_sco_med_the_battle_of_largs
+		required_missions = { }
+		position = 1
+		provinces_to_highlight = {
+			province_id = 3286
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			is_year = 1263
+			3286 = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_prestige = 10
+				custom_tooltip = vu_sco_med_isles_claims_tt
+				hidden_effect = {
+					every_province = {
+						limit = {
+							OR = {
+								province_id = 4364
+								province_id = 3283
+								province_id = 5339
+							}
+							NOT = { country_or_non_sovereign_subject_holds = ROOT }
+						}
+						add_claim = ROOT
+					}
+				}
+			}
+		}
+	}
+
+	vu_sco_med_the_treaty_of_perth = {
+		icon = vu_mission_sco_med_the_treaty_of_perth
+		required_missions = { vu_sco_med_the_battle_of_largs }
+		position = 2
+		provinces_to_highlight = {
+			OR = {
+				province_id = 4364
+				province_id = 3283
+				province_id = 5339
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			4364 = { country_or_non_sovereign_subject_holds = ROOT }
+			3283 = { country_or_non_sovereign_subject_holds = ROOT }
+			5339 = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_country_modifier = {
+					name = vu_sco_med_kingdom_of_the_isles
+					duration = 9125
+				}
+			}
+		}
+	}
+
+	vu_sco_med_bruce_in_ireland = {
+		icon = vu_mission_sco_med_bruce_in_ireland
+		required_missions = { vu_sco_med_the_treaty_of_perth }
+		position = 3
+		trigger = {
+			is_year = 1315
+			custom_trigger_tooltip = {
+				tooltip = vu_sco_med_bruce_in_ireland_tt
+				OR = {
+					any_province = {
+						region = ireland_region
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+					any_ally = {
+						capital_scope = { region = ireland_region }
+					}
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_army_tradition = 10
+				add_country_modifier = {
+					name = vu_sco_med_gaelic_cause
+					duration = 7300
+				}
+			}
+		}
+	}
+
+	vu_sco_med_the_gaelic_bond = {
+		icon = vu_mission_sco_med_the_gaelic_bond
+		required_missions = { vu_sco_med_bruce_in_ireland }
+		position = 4
+		trigger = {
+			calc_true_if = {
+				amount = 2
+				all_ally = {
+					OR = {
+						capital_scope = { region = ireland_region }
+						capital_scope = { region = british_isles_region }
+					}
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_dip_power = 50
+				add_country_modifier = {
+					name = vu_sco_med_gaelic_bond
+					duration = 7300
+				}
+			}
+		}
+	}
+}
+
+vu_sco_medieval_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	potential = {
+		tag = SCO
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+
+	vu_sco_med_the_great_cause = {
+		icon = vu_mission_sco_med_the_great_cause
+		required_missions = { }
+		position = 1
+		trigger = {
+			is_year = 1290
+			NOT = { is_subject_of = ENG }
+			legitimacy = 50
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_legitimacy = 10
+				add_prestige = 5
+			}
+		}
+	}
+
+	vu_sco_med_william_wallace = {
+		icon = vu_mission_sco_med_william_wallace
+		required_missions = { vu_sco_med_the_great_cause }
+		position = 2
+		trigger = {
+			is_year = 1297
+			NOT = { is_subject_of = ENG }
+			army_size_percentage = 1
+			num_of_generals = 1
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				set_country_flag = vu_sco_wallace_rose
+				add_army_tradition = 15
+				if = {
+					limit = {
+						exists = ENG
+						ENG = { mission_completed = vu_eng_med_hammer_of_the_scots }
+					}
+					custom_tooltip = vu_sco_med_william_wallace_rising_tt
+					add_country_modifier = {
+						name = vu_sco_med_the_rising
+						duration = 7300
+					}
+				}
+				else = {
+					add_country_modifier = {
+						name = vu_sco_med_guardians_of_scotland
+						duration = 7300
+					}
+				}
+			}
+		}
+	}
+
+	vu_sco_med_robert_the_bruce = {
+		icon = vu_mission_sco_med_robert_the_bruce
+		required_missions = { vu_sco_med_william_wallace }
+		position = 3
+		trigger = {
+			is_year = 1306
+			NOT = { is_subject_of = ENG }
+			legitimacy = 60
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_legitimacy = 15
+				add_country_modifier = {
+					name = vu_sco_med_king_robert
+					duration = 9125
+				}
+			}
+		}
+	}
+
+	vu_sco_med_bannockburn = {
+		icon = vu_mission_sco_med_bannockburn
+		required_missions = { vu_sco_med_robert_the_bruce }
+		position = 4
+		provinces_to_highlight = {
+			province_id = 8148
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			is_year = 1314
+			is_subject = no
+			8148 = { country_or_non_sovereign_subject_holds = ROOT }
+			custom_trigger_tooltip = {
+				tooltip = vu_sco_med_bannockburn_tt
+				NOT = {
+					any_province = {
+						area = lowlands_area
+						owner = { tag = ENG }
+					}
+				}
+			}
+		}
+		effect = {
+			set_country_flag = vu_sco_independence_won
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_prestige = 25
+				add_country_modifier = {
+					name = vu_sco_med_bannockburn
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+vu_sco_medieval_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	potential = {
+		tag = SCO
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+
+	vu_sco_med_the_northern_earldoms = {
+		icon = vu_mission_sco_med_the_northern_earldoms
+		required_missions = { }
+		position = 1
+		trigger = {
+			252 = { country_or_non_sovereign_subject_holds = ROOT }
+			250 = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_adm_power = 50
+			}
+		}
+	}
+
+	vu_sco_med_master_of_the_highlands = {
+		icon = vu_mission_sco_med_master_of_the_highlands
+		required_missions = { vu_sco_med_the_northern_earldoms }
+		position = 2
+		provinces_to_highlight = {
+			area = highlands_area
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			highlands_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_country_modifier = {
+					name = vu_sco_med_highlands
+					duration = 9125
+				}
+			}
+		}
+	}
+
+	vu_sco_med_friendship_with_norway = {
+		icon = vu_mission_sco_med_friendship_with_norway
+		required_missions = { vu_sco_med_master_of_the_highlands }
+		position = 3
+		trigger = {
+			OR = {
+				NOT = { exists = NOR }
+				alliance_with = NOR
+				AND = {
+					NOT = { war_with = NOR }
+					NOR = {
+						has_opinion = {
+							who = ROOT
+							value = 75
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_country_modifier = {
+					name = vu_sco_med_norway_friendship
+					duration = 7300
+				}
+			}
+		}
+	}
+
+	vu_sco_med_the_herring = {
+		icon = vu_mission_sco_med_the_herring
+		required_missions = { vu_sco_med_friendship_with_norway }
+		position = 4
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 3
+				trade_goods = fish
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_country_modifier = {
+					name = vu_sco_med_herring
+					duration = 9125
+				}
+			}
+		}
+	}
+}
+
+vu_sco_medieval_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	potential = {
+		tag = SCO
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+
+	vu_sco_med_the_royal_burghs = {
+		icon = vu_mission_sco_med_the_royal_burghs
+		required_missions = { }
+		position = 1
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 2
+				OR = {
+					has_trade_building_trigger = yes
+					has_production_building_trigger = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_country_modifier = {
+					name = vu_sco_med_royal_burghs
+					duration = 7300
+				}
+			}
+		}
+	}
+
+	vu_sco_med_wool_and_hides = {
+		icon = vu_mission_sco_med_wool_and_hides
+		required_missions = { vu_sco_med_the_royal_burghs }
+		position = 2
+		trigger = {
+			trade_income_percentage = 0.2
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_mercantilism = 2
+				add_country_modifier = {
+					name = vu_sco_med_wool_and_hides
+					duration = 7300
+				}
+			}
+		}
+	}
+
+	vu_sco_med_treaty_with_france = {
+		icon = vu_mission_sco_med_treaty_with_france
+		required_missions = { vu_sco_med_wool_and_hides }
+		position = 3
+		trigger = {
+			is_year = 1295
+			OR = {
+				NOT = { exists = FRA }
+				alliance_with = FRA
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_country_modifier = {
+					name = vu_sco_med_franco_scottish_treaty
+					duration = 9125
+				}
+			}
+		}
+	}
+
+	vu_sco_med_the_flemish_staple = {
+		icon = vu_mission_sco_med_the_flemish_staple
+		required_missions = { vu_sco_med_treaty_with_france }
+		position = 4
+		trigger = {
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 10
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_country_modifier = {
+					name = vu_sco_med_flemish_staple
+					duration = 7300
+				}
+			}
+		}
+	}
+}
+
+sco_rb_adm_missions = {
+	slot = 1
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Rule Britannia"
+	}
+	potential = {
+		tag = SCO
+		has_dlc = "Rule Britannia"
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	sco_highlands_mission = {
+		icon = mission_rb_rein_in_the_highland_clans
+		required_missions = {  }
+		position = 5 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		provinces_to_highlight = {
+			OR = {
+				province_id = 253
+				province_id = 4364
+			}
+			NOT = {
+				owned_by = ROOT
+			}
+		}
+		trigger = {
+			owns_core_province = 253
+			owns_core_province = 4364
+		}
+		effect = {
+			highlands_area = {
+				limit = {
+					owned_by = SCO
+				}
+				add_base_manpower = 1
+			}
+		}
+	}
+
+	sco_bank = {
+		icon = mission_rb_the_bank_of_scotland
+		required_missions = { sco_highlands_mission }
+		position = 6 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		trigger = {
+			treasury = 1000
+			NOT = {
+				num_of_loans = 1
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "bank_of_scotland"
+				duration = 7300
+			}
+		}
+	}
+	sco_religious_unity = {
+		icon = mission_rb_weather_the_reformation
+		required_missions = { sco_bank }
+		position = 7 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		trigger = {
+			NOT = {
+				current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+				current_age = age_of_reformation
+			}
+			religious_unity = 1
+		}
+		effect = {
+			add_stability_or_adm_power = yes
+			add_country_modifier = {
+				name = "sco_reformation"
+				duration = 7300
+			}
+		}
+	}
+	sco_education_acts = {
+		icon = mission_rb_the_education_acts
+		required_missions = { sco_religious_unity }
+		position = 8 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		provinces_to_highlight = {
+			owned_by = ROOT
+			NOT = { has_vu_EDUMAC_EB_education_building_trigger = yes }
+		}
+		trigger = {
+			num_of_owned_provinces_with = {
+				has_vu_EDUMAC_EB_education_building_trigger = yes
+				value = 5
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "sco_the_education_acts"
+				duration = 7300
+			}
+		}
+	}
+	sco_college_of_justice = {
+		icon = mission_rb_college_of_justice
+		required_missions = { sco_education_acts }
+		position = 9 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		trigger = {
+			innovativeness = 20
+		}
+		effect = {
+			add_adm_power = 50
+			add_country_modifier = {
+				name = "college_of_justice"
+				duration = 7300
+			}
+		}
+	}
+	sco_early_industry = {
+		icon = mission_rb_central_belt_coal_mining
+		required_missions = { sco_college_of_justice }
+		position = 10 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		provinces_to_highlight = {
+			province_id = 249
+			NOT = {
+				owned_by = ROOT
+			}
+		}
+		trigger = {
+			has_institution = enlightenment
+			owns_core_province = 249
+			calc_true_if = {
+				all_owned_province = {
+					OR = {
+						has_building = mills
+						has_building = farm_estate
+						has_building = tradecompany
+						has_building = plantations
+						has_building = textile
+						has_building = weapons
+						has_building = wharf
+						has_building = furnace
+					}
+				}
+				amount = 10
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "proto_industrialization"
+				duration = 7300
+			}
+			249 = {
+				add_base_production = 6
+				add_base_manpower = 2
+				add_base_tax = 2
+				add_province_modifier = {
+					name = "central_belt_coal" # goods produced
+					duration = 7300
+				}
+			}
+		}
+	}
+}
+
+sco_rb_conquest_missions = {
+	slot = 3
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Rule Britannia"
+	}
+	potential = {
+		tag = SCO
+		has_dlc = "Rule Britannia"
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	sco_auld_alliance = {
+		icon = mission_alliances
+		required_missions = {  }
+		position = 5 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		trigger = {
+			if = {
+				limit = {
+					exists = FRA
+					NOT = { is_rival = FRA }
+				}
+				OR = {
+					alliance_with = FRA
+					FRA = {
+						is_subject_of = ROOT
+					}
+				}
+			}
+			else = {
+				owns_core_province = 4361
+				owns_core_province = 4362
+			}
+		}
+		effect = {
+			set_country_flag = auld_alliance_mission_flag
+			kingdom_of_the_isles_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			highlands_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			1978 = {
+				if = {
+					limit = {
+						NOT = {
+							is_permanent_claim = ROOT
+							is_core = ROOT
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			369 = {
+				if = {
+					limit = {
+						NOT = {	is_permanent_claim = ROOT }
+						NOT = {	is_core = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			#scottish_marches_area = { #Cut since this is now entirely in SCO -C1CK
+			#	limit = {
+			#		NOT = { is_permanent_claim = ROOT	}
+			#		NOT = { is_core = ROOT	}
+			#	}
+			#	add_permanent_claim = ROOT
+			#}
+			northern_england_area = { #Northumbria, Replacing Scottish Marches -C1CK
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			ulster_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	sco_advance_frontier = {
+		icon = mission_assemble_an_army
+		required_missions = { sco_auld_alliance }
+		position = 6 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		provinces_to_highlight = {
+			area = northern_england_area
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			northern_england_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			set_country_flag = sco_advance_frontier_flag
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = adv_frontier_free
+					}
+				}
+				add_prestige = 10
+			}
+			northern_england_area = {
+				limit = { owned_by = ROOT }
+				add_province_modifier = {
+					name = faster_integration
+					duration = 7300
+				}
+			}
+			yorkshire_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			east_midlands_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			west_midlands_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	sco_conquer_midlands = {
+		icon = mission_rb_into_england
+		required_missions = { sco_advance_frontier }
+		position = 7 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		provinces_to_highlight = {
+			OR = {
+				area = yorkshire_area
+				area = east_midlands_area
+				area = west_midlands_area
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			yorkshire_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			east_midlands_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			west_midlands_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			east_anglia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			greater_london_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	sco_conquer_london = {
+		icon = mission_rb_scottish_conquer_london
+		required_missions = { sco_conquer_midlands }
+		position = 8 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		provinces_to_highlight = {
+			OR = {
+				area = east_anglia_area
+				area = greater_london_area
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			east_anglia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			greater_london_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			country_event = { id = flavor_sco.11 }
+			south_east_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			cornwall_area = { #Added by C1CK
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			wales_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	sco_british_empire = {
+		icon = mission_rb_rule_britannia_scottish_version
+		required_missions = { sco_conquer_london sco_conquer_ireland }
+		position = 9 # VU 2026-10-23: explicit row, below the 4 medieval rows
+		provinces_to_highlight = {
+			OR = {
+				region = british_isles_region
+				region = ireland_region #Added by C1CK
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			british_isles_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			ireland_region = { #Added by C1CK
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_prestige = 25
+			add_country_modifier = {
+				name = "rule_britannia"
+				duration = 7300
+			}
+		}
+	}
+}
+
+sco_rb_conquest_missions_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Rule Britannia"
+	}
+	potential = {
+		tag = SCO
+		has_dlc = "Rule Britannia"
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	sco_into_ireland = {
+		icon = mission_rb_into_ireland
+		required_missions = { sco_auld_alliance  }
+		position = 6
+		provinces_to_highlight = {
+			area = ulster_area
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			ulster_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			munster_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			connacht_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			leinster_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+
+	sco_conquer_ireland = {
+		icon = mission_rb_conquer_ireland
+		required_missions = { sco_into_ireland }
+		position = 8
+		provinces_to_highlight = {
+			OR = {
+				area = munster_area
+				area = connacht_area
+				area = leinster_area
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			munster_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			connacht_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			leinster_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "conquest_of_ireland"
+				duration = 7300
+			}
+		}
+	}
+}
+
+sco_rb_colonial = {
+	slot = 5
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Rule Britannia"
+	}
+	potential = {
+		tag = SCO
+		has_dlc = "Rule Britannia"
+		is_random_new_world = no
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	sco_north_sea = {
+		icon = mission_rb_scottish_north_sea_trade
+		required_missions = {  }
+		position = 7
+		provinces_to_highlight = {
+			province_id = 1975
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			1975 = {
+				is_strongest_trade_power = ROOT
+			}
+			num_of_owned_provinces_with = {
+				has_building = marketplace
+				value = 2
+			}
+			num_of_light_ship = 10
+		}
+		effect = {
+			add_country_modifier = {
+				name = "north_sea_ambition"
+				duration = 7300
+			}
+		}
+	}
+	darien_scheme = {
+		icon = mission_rb_scottish_the_darien_scheme
+		required_missions = { sco_north_sea  }
+		position = 8
+		provinces_to_highlight = {
+			area = panama_area
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			has_discovered = ROOT
+		}
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = darien_scheme_tooltip
+				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+					value = 2
+					area = panama_area
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "the_darien_scheme"
+				duration = 7300
+			}
+		}
+	}
+}
+sco_rb_colonial_2 = {
+	slot = 4
+	generic = no
+	ai = yes
+	potential_on_load = {
+		has_dlc = "Rule Britannia"
+	}
+	potential = {
+		tag = SCO
+		has_dlc = "Rule Britannia"
+		is_random_new_world = no
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	claiming_orkney = {
+		icon = mission_sea_battles
+		required_missions = { sco_auld_alliance }
+		position = 6
+		provinces_to_highlight = {
+			OR = {
+				area = highlands_area
+				area = kingdom_of_the_isles_area
+				province_id = 1978
+				province_id = 369 #Orkney
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			highlands_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			kingdom_of_the_isles_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			1978 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			369 = { #Orkney
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			set_country_flag = rb_orkney_mission
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = orkney_free
+					}
+				}
+				increase_legitimacy_small_effect = yes
+			}
+			iceland_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			subarctic_islands_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	sco_north_atlantic = {
+		icon = mission_rb_cod_wars
+		required_missions = { claiming_orkney }
+		provinces_to_highlight = {
+			OR = {
+			    area = subarctic_islands_area
+				area = iceland_area
+			}
+			NOT = {	province_id = 5591 } #Jan Mayen, VU't think this should be required
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		trigger = {
+			subarctic_islands_area = {
+				type = all
+				OR = {
+					province_id = 5591 #Jan Mayen, VU't think this should be required
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+			}
+			iceland_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			iceland_area = {
+				add_province_modifier = {
+					name = "cod_boom"
+					duration = 7300
+				}
+			}
+			subarctic_islands_area = {
+				limit = {
+					OR = {
+						NOT = { province_id = 5591 } #Jan Mayen
+						country_or_non_sovereign_subject_holds = ROOT #Give modifier to Jan Mayen if colonized by SCO
+					}
+				}
+				add_province_modifier = {
+					name = "cod_boom"
+					duration = 7300
+				}
+			}
+		}
+	}
+	sco_nova_scotia = {
+		icon = mission_rb_nova_scotia
+		required_missions = { sco_north_sea }
+		position = 8
+		provinces_to_highlight = {
+			OR = {
+				colonial_region = colonial_canada
+				colonial_region = colonial_acadia
+				colonial_region = colonial_newfoundland
+				colonial_region = colonial_hudson_bay
+			}
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			has_discovered = ROOT
+		}
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = sco_nova_scotia.tooltip
+				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+					value = 5
+					OR = {
+						colonial_region = colonial_acadia
+						colonial_region = colonial_canada
+						colonial_region = colonial_newfoundland
+						colonial_region = colonial_hudson_bay
+					}
+					is_city = yes
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "nova_scotia_modifier"
+				duration = 7300
+			}
+		}
+	}
+}

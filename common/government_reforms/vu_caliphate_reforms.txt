@@ -1,0 +1,218 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CALIPHATE GOVERNMENT REFORMS
+#==========================================================
+# Original VU content written by Darth Modus for VU v1.37.*
+# Replaces the former integrated caliphate reforms entirely.
+# The old assimilation/diwan culture system has been removed and
+# replaced with direct VU-original historical modifiers.
+#
+# Religion routing (handled in vu_caliphate_become_effect):
+#   sunni  -> Andalusian / Hejazi / vanilla caliphate_reform
+#   ibadi  -> vu_ibadi_imamate_reform
+#   other  -> vu_shia_caliphate_reform (shiite, druze, any non-sunni fallback)
+#==========================================================
+
+#----------------------------------------------------------
+# THE CALIPHATE OF CÓRDOBA (Sunni — al-Andalus)
+# Identity: the convivencia. A cosmopolitan caliphate balancing
+# faith with the tolerance demanded by ruling Christians, Jews and
+# Mozarabs. A beacon of learning, urbanism and trade.
+#----------------------------------------------------------
+vu_andalusian_caliphate_reform = {
+	lock_level_when_selected = yes
+	icon = "muslim_highlighted"
+	allow_normal_conversion = no
+	potential = {
+		is_subject = no
+		religion = sunni
+		has_reform = vu_andalusian_caliphate_reform
+	}
+	valid_for_nation_designer = no
+	maintain_dynasty = yes
+	nation_designer_cost = 150
+
+	fixed_rank = 9
+	queen = no
+
+	modifiers = {
+		tolerance_own = 1
+		tolerance_heathen = 1
+		development_cost = -0.05
+		global_trade_power = 0.1
+	}
+
+	custom_attributes = {
+		locked_government_type = yes
+	}
+
+	government_abilities = {
+		feudal_theocracy_mechanic
+	}
+}
+
+#----------------------------------------------------------
+# THE CALIPHATE OF THE HEJAZ (Sunni — Mecca & Medina)
+# Identity: the guardians of the two holy sanctuaries. A militant,
+# prestige-laden caliphate whose legitimacy flows from the Hajj and
+# from the unending defence of the faith against its enemies.
+#----------------------------------------------------------
+vu_hejazi_caliphate_reform = {
+	lock_level_when_selected = yes
+	icon = "muslim_highlighted"
+	allow_normal_conversion = no
+	potential = {
+		is_subject = no
+		religion = sunni
+		has_reform = vu_hejazi_caliphate_reform
+	}
+	valid_for_nation_designer = no
+	maintain_dynasty = yes
+	nation_designer_cost = 150
+
+	fixed_rank = 9
+	heir = no
+	queen = no
+
+	modifiers = {
+		tolerance_own = 2
+		cb_on_religious_enemies = yes
+		prestige = 1
+	}
+
+	custom_attributes = {
+		locked_government_type = yes
+	}
+
+	government_abilities = {
+		feudal_theocracy_mechanic
+	}
+}
+
+#----------------------------------------------------------
+# THE IBADI IMAMATE OF OMAN (Ibadi)
+# Identity: the elective imamate of the Ibadi school — a distinct
+# third branch of Islam descended from the early Muhakkima, neither
+# Sunni nor Shia. Austere, consultative (shura), and sustained by the
+# maritime trade of Oman and the Indian Ocean.
+#----------------------------------------------------------
+vu_ibadi_imamate_reform = {
+	lock_level_when_selected = yes
+	icon = "muslim_highlighted"
+	allow_normal_conversion = no
+	potential = {
+		is_subject = no
+		religion = ibadi
+		has_reform = vu_ibadi_imamate_reform
+	}
+	valid_for_nation_designer = no
+	maintain_dynasty = yes
+	nation_designer_cost = 150
+
+	fixed_rank = 9
+	queen = no
+
+	# Ibadism was quietist and non-proselytising — NO missionary bonus.
+	# Its character: Omani Indian-Ocean maritime trade + egalitarian,
+	# anti-worldly austerity (a famously incorruptible ethos).
+	modifiers = {
+		tolerance_own = 2
+		global_ship_trade_power = 0.1
+		trade_efficiency = 0.05
+		yearly_corruption = -0.05
+	}
+
+	custom_attributes = {
+		locked_government_type = yes
+	}
+
+	government_abilities = {
+		feudal_theocracy_mechanic
+	}
+}
+
+#----------------------------------------------------------
+# THE SHIA CALIPHATE (Shia — and non-Sunni fallback)
+# Identity: the imamate-caliphate of the Shia, in the Fatimid mould.
+# Legitimacy rests on descent from the Prophet's house; its strength
+# lies in the proselytising da'wa and its great houses of learning.
+# Also serves as the fallback for any other non-Sunni Muslim realm.
+#----------------------------------------------------------
+vu_shia_caliphate_reform = {
+	lock_level_when_selected = yes
+	icon = "muslim_highlighted"
+	allow_normal_conversion = no
+	potential = {
+		is_subject = no
+		NOT = { religion = sunni }
+		NOT = { religion = ibadi }
+		has_reform = vu_shia_caliphate_reform
+	}
+	valid_for_nation_designer = no
+	maintain_dynasty = yes
+	nation_designer_cost = 150
+
+	fixed_rank = 9
+	queen = no
+
+	# Missionary strength IS historically apt here: the Ismaili/Fatimid
+	# da'wa was a sophisticated proselytising network. The advisor pool
+	# and idea-cost reflect Cairo's houses of learning (al-Azhar).
+	modifiers = {
+		tolerance_own = 2
+		global_missionary_strength = 0.02
+		advisor_pool = 1
+		idea_cost = -0.05
+	}
+
+	custom_attributes = {
+		locked_government_type = yes
+	}
+
+	government_abilities = {
+		feudal_theocracy_mechanic
+	}
+}
+
+#----------------------------------------------------------
+# POWER-STRUCTURE TIER REFORMS
+# Grant the underlying caliphal administrative mechanics.
+#----------------------------------------------------------
+vu_caliphal_feudal_theocracy_reform = {
+	icon = "muslim_highlighted"
+	allow_normal_conversion = yes
+	potential = {
+		has_reform = vu_caliphal_feudal_theocracy_reform
+	}
+	modifiers = {
+	}
+	ai = {
+		factor = 3
+	}
+
+	conditional = {
+		allow = { has_dlc = "Cradle of Civilization" }
+		government_abilities = {
+			feudal_theocracy_mechanic
+		}
+	}
+}
+
+vu_caliphal_iqta_reform = {
+	icon = "muslim_highlighted"
+	allow_normal_conversion = yes
+	potential = {
+		has_reform = vu_caliphal_iqta_reform
+	}
+	modifiers = {
+	}
+	ai = {
+		factor = 3
+	}
+
+	conditional = {
+		allow = { has_dlc = "Cradle of Civilization" }
+		government_abilities = {
+			iqta_mechanic
+		}
+	}
+}

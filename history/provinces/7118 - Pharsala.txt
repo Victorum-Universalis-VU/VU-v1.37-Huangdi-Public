@@ -1,0 +1,44 @@
+#7118 - Pharsala
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Farsala"
+is_city = yes
+
+#Province Culture
+culture = aromanian_culture			#A major center of Vlachs, or Aromanians, apparently was eastern Thessaly, and much of the region even came to be known as Vlachia
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = cotton			#Or livestock. 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUR
+controller = TUR
+add_core = TUR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = EPI controller = EPI add_core = EPI } # Epirian territorial lands - By San Felipe
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR add_core = BYZ } # Turkish territorial lands - By San Felipe

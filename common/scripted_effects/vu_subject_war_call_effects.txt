@@ -1,0 +1,63 @@
+#VU 2026-12: Subjects near the war join it, distant ones stay out. Called monthly from on_monthly_pulse, ROOT = the subject.
+#The mod's on_actions have none for the start of a war, so a nearby subject joins at its next monthly check. The
+#check goes on during the war: if an enemy near the subject enters later, the subject joins then.
+#A player can call a subject that is not near with "Call the Banners", "Call to War" (vu_subject_war_call_actions.txt) or
+#the "Call Relevant Subjects" decision. AI overlords cannot: these types have must_accept_cta_from_overlord = no, and the
+#ai_will_do of the Call the Banners actions skips them.
+#
+#"Near" and its distance are set in vu_subject_near_unfought_enemy (vu_subject_war_call_triggers.txt).
+#
+#Some wars cannot be joined: the subject has a truce with someone in them, or they allow no allies. Trying writes an error to
+#error.log, so a subject that is refused gets vu_near_war_refused and only tries again after 180 days or in the next war.
+vu_subject_join_near_war = {
+	if = {
+		limit = {
+			has_country_flag = vu_near_war_refused
+			OR = {
+				is_subject = no
+				overlord = { is_at_war = no }
+				had_country_flag = { flag = vu_near_war_refused days = 180 }
+			}
+		}
+		clr_country_flag = vu_near_war_refused
+	}
+	if = {
+		limit = {
+			is_subject = yes
+			overlord = {
+				is_at_war = yes
+				NOT = { war_with = ROOT }
+			}
+			NOT = { has_country_flag = white_peaced_from_overlords_war } #see events/vu_subject_peace_lock.txt
+			NOT = { has_country_flag = vu_near_war_refused }
+			vu_subject_joins_war_when_near = yes
+			vu_subject_near_unfought_enemy = yes
+		}
+		#These effects join every current war of the overlord, not only the one that is near.
+		overlord = {
+			ROOT = { join_all_defensive_wars_of = PREV }
+		}
+		#The game refuses to break a truce for an offensive war, so do not try while there is one with any country the
+		#overlord is attacking.
+		if = {
+			limit = {
+				overlord = {
+					NOT = {
+						any_war_enemy_country = {
+							defensive_war_with = PREV
+							truce_with = ROOT
+						}
+					}
+				}
+			}
+			overlord = {
+				ROOT = { join_all_offensive_wars_of = PREV }
+			}
+		}
+		#Still not fighting the enemy that is near: refused, so stop trying every month.
+		if = {
+			limit = { vu_subject_near_unfought_enemy = yes }
+			set_country_flag = vu_near_war_refused
+		}
+	}
+}

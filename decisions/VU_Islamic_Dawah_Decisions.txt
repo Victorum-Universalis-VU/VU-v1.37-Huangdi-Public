@@ -1,0 +1,43 @@
+# Islamic Dawah Decisions - Panthera
+country_decisions = {
+
+	# Establish Regional Dawah Center in an owned Islamic province - Panthera
+	vu_establish_own_dawah_center = {
+		potential = {
+			ai = no
+			is_subject = no
+			religion_group = muslim
+			any_subject_country = {
+				NOT = { religion_group = muslim }
+			}
+		}
+		allow = {
+			adm_power = 50
+			dip_power = 50
+			years_of_income = 0.5
+			treasury = 200
+			any_owned_province = {
+				vu_is_eligible_dawah_center_province = { owner = ROOT }
+			}
+			any_subject_country = {
+				NOT = { religion_group = muslim }
+				NOT = { border_distance = { who = ROOT distance = 40 } }
+				any_owned_province = {
+					NOT = { religion_group = muslim }
+					NOT = { has_province_modifier = religious_zeal_at_conv }
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = vu_establish_own_dawah_center_tt
+			save_event_target_as = vu_dawah_center_target_country
+			hidden_effect = {
+				every_owned_province = { clr_province_flag = vu_dawah_center_picked }
+				country_event = { id = vu_islamic_dawah.9 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

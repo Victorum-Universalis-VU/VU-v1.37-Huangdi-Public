@@ -1,0 +1,51 @@
+#3932 - El Ganbi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "El Ganbi"
+is_city = yes
+
+#Province Culture
+culture = siwa_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY                 #Ayyubid Sultanate; Transjordanian fortress under al-Adil's direct control
+controller = AYY
+add_core = AYY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = vu_oasis
+	duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MAM controller = MAM add_core = MAM }

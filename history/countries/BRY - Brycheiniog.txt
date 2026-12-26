@@ -1,0 +1,110 @@
+#BRY - Brycheiniog
+government = monarchy
+add_government_reform = vu_unlocked_welsh_lordship_reform
+government_rank = 1 #Lordship
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_welsh_culture #Was welsh
+#add_accepted_culture = english	#Welsh hate the English
+religion = catholic
+capital = 3743	#Garth Madryn
+
+# ==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR BRYCHEINIOG
+# ==========================================================
+1166.1.1 = { #Glamorgan/Morgannwg border claims clash
+    historical_rival = GLR
+}
+1175.12.25 = { #The Abergavenny Massacre / Unquenchable blood feud with Gwent
+    historical_rival = GWN #Kingdom of Gwent
+}
+1195.1.1 = { #Mortimer expansion into the central March / Cymaron Castle flashpoint
+    historical_rival = M0R #Mortimer Lordship
+}
+1203.2.24 = { #Braose acquires Gower (Swansea) / Western encirclement feud with Clare
+    historical_rival = CL4 #House of Clare / Morgannwg
+}
+1208.4.15 = { #King John's tyranny / Seizure of Brecon and starvation of Maud de Braose
+    historical_rival = ENG #Kingdom of England
+}
+1215.5.3 = {
+    #Giles de Braose (Bishop of Hereford & Lord of Brycheiniog/Brecon) - Unmarried
+    monarch = {
+        name = "Giles"
+        dynasty = "de Braose"
+        birth_date = 1170.1.1
+        adm = 4 #Highly capable administrative bishop and shrewd legal schemer
+        dip = 4
+        mil = 3
+    }
+    #Reginald de Braose (The hardline rebel brother who inherits in late 1215)
+    heir = {
+        name = "Reginald"
+        monarch_name = "Reginald I"
+        dynasty = "de Braose" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1175.1.1 #We have burger all - Prussia
+        death_date = 1228.6.9
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Highly aggressive military field commander
+    }
+}
+1215.11.17 = {
+    #Death of Giles; Reginald ascends the throne and marries Gwladus Ddu of Gwynedd
+    queen = {
+        country_of_origin = GND
+        name = "Gwladus"
+        dynasty = "Aberffraw"
+        birth_date = 1195.1.1
+        death_date = 1251.1.1
+        female = yes
+        adm = 3
+        dip = 4 #Masterful diplomatic link between the Marches and North Wales
+        mil = 2
+    }
+}
+1277.11.1 = {
+    #Treaty of Aberconwy / Post-Conquest Re-alignment of the March
+    remove_historical_rival = ENG
+    remove_historical_rival = M0R
+    remove_historical_rival = CL4
+    remove_historical_rival = GWN
+    historical_rival = GND #Shift focus to crushing native northern Welsh resurgence
+}
+1444.1.1 = {
+    #Humphrey Stafford, 1st Duke of Buckingham (Lord of Brecknock)
+    monarch = {
+        name = "Humphrey I"
+        dynasty = "Stafford"
+        birth_date = 1402.8.15
+        adm = 4
+        dip = 3
+        mil = 4 #Veteran commander of the French wars and Captain of Calais
+    }
+    #Anne Neville (Daughter of the Earl of Westmorland)
+    queen = {
+        country_of_origin = ENG
+        name = "Anne"
+        dynasty = "Neville" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1414.1.1
+        death_date = 1480.9.20
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+    #Humphrey Stafford, Earl of Stafford (Lancastrian Loyalist commander)
+    heir = {
+        name = "Humphrey"
+        monarch_name = "Humphrey II"
+        dynasty = "Stafford" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1425.1.1
+        death_date = 1455.5.22
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 3 #Fought fiercely alongside his father in the Wars of the Roses
+    }
+}

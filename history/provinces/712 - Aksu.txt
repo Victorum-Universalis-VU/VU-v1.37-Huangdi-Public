@@ -1,0 +1,50 @@
+#712 - Aksu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Aksu"
+is_city = yes
+
+#Province Culture
+culture = uyghur
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = QKH
+controller = QKH
+add_core = QKH
+
+#Claimants
+add_core = KAS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	remove_core = QKH
+	owner = CHG
+	controller = CHG
+	add_core = CHG
+	remove_core = KAS	# VU 2026-12: 1444 owner fix (Moghulistan)
+} # VU revert to 1444 - DM

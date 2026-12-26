@@ -1,0 +1,105 @@
+#########################################################################################
+# VU WESTPHALIAN MISSION MODIFIERS  (VU 2026-10-23, Darth Modus)
+# Rewards of missions/zzz_vu_westphalian_missions.txt.
+#########################################################################################
+
+vu_wes_hellweg = {
+	trade_efficiency = 0.05
+	caravan_power = 0.1
+}
+vu_wes_max_clemens_canal = {
+	local_development_cost = -0.1
+	province_trade_power_modifier = 0.25
+}
+vu_wes_linen_halls = {
+	production_efficiency = 0.05
+	global_trade_goods_size_modifier = 0.05
+}
+vu_wes_ruhr_mines = {
+	trade_goods_size = 1
+	local_production_efficiency = 0.25
+}
+vu_wes_railway = {
+	trade_efficiency = 0.1
+	production_efficiency = 0.1
+}
+vu_wes_one_land = {
+	global_unrest = -1
+	core_creation = -0.05
+}
+vu_wes_landtag = {
+	global_tax_modifier = 0.05
+	nobles_loyalty_modifier = 0.05
+	church_loyalty_modifier = 0.05
+	burghers_loyalty_modifier = 0.05
+}
+vu_wes_end_of_serfdom = {
+	global_manpower_modifier = 0.1
+	development_cost = -0.05
+}
+vu_wes_first_constitution = {
+	stability_cost_modifier = -0.1
+	global_unrest = -1
+}
+vu_wes_equal_before_the_law = {
+	administrative_efficiency = 0.05
+	yearly_corruption = -0.05
+}
+vu_wes_bomben_bernd = {
+	artillery_power = 0.1
+	siege_ability = 0.1
+}
+vu_wes_munster_citadel = {
+	local_defensiveness = 0.33
+	local_garrison_size = 0.33
+}
+vu_wes_circle_army = {
+	land_forcelimit_modifier = 0.1
+	defensiveness = 0.1
+}
+vu_wes_westphalian_army = {
+	discipline = 0.025
+	land_morale = 0.05
+}
+vu_wes_hold_the_rivers = {
+	defensiveness = 0.15
+	fort_maintenance_modifier = -0.15
+}
+vu_wes_baroque_munster = {
+	local_tax_modifier = 0.2
+	local_development_cost = -0.1
+}
+vu_wes_school_reform = {
+	technology_cost = -0.05
+}
+vu_wes_university_of_munster = {
+	local_institution_spread = 0.33
+	local_development_cost = -0.1
+}
+vu_wes_emancipation = {
+	tolerance_heretic = 2
+	tolerance_heathen = 2
+	global_trade_goods_size_modifier = 0.05
+}
+vu_wes_industrial_westphalia = {
+	production_efficiency = 0.1
+	global_trade_goods_size_modifier = 0.05
+}
+vu_wes_duchy_of_westphalia = {
+	core_creation = -0.1
+	global_tax_modifier = 0.05
+}
+vu_wes_director_of_the_circle = {
+	diplomatic_reputation = 1
+	improve_relation_modifier = 0.15
+}
+vu_wes_kingdom_of_westphalia = {
+	global_tax_modifier = 0.1
+	land_forcelimit_modifier = 0.1
+	prestige = 0.5
+}
+vu_wes_westphalia_endures = {
+	global_tax_modifier = 0.1
+	diplomatic_reputation = 2
+	defensiveness = 0.15
+}

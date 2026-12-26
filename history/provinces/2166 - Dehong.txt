@@ -1,0 +1,40 @@
+#2166 - Dehong
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Mao"
+is_city = yes
+
+#Province Culture
+culture = dai
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MMA
+controller = MMA
+add_core = MMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+1444.11.11 = {
+	owner = MMO
+	controller = MMO
+	add_core = MMO
+	remove_core = MMA
+} # VU revert to 1444 (Sphinxy China)

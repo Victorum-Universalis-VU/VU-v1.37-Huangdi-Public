@@ -1,0 +1,49 @@
+#4216 - Ulch
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ulch"
+is_city = yes
+
+#Province Culture
+culture = orochic
+
+#Province Religion
+religion = saman
+
+#Province Trade Goods
+trade_goods = whaling
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = EJZ
+add_core = JIN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = OCH
+	controller = OCH
+	add_core = OCH
+	remove_core = EJZ
+	remove_core = JIN
+	remove_core = KHA
+} # VU revert to 1444 - DM

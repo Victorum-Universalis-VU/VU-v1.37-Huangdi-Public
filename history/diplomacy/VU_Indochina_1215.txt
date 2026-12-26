@@ -1,0 +1,14 @@
+#VU 2026-10-28 - mainland South-East Asia in 1215 (every tag owns provinces in 1215).
+
+vassal = { #Champa annexed by Jayavarman VII in 1203, freed in 1220
+	first = KHM
+	second = CHA
+	start_date = 1215.1.1
+	end_date = 1220.1.1
+}
+vassal = { #Arakan (Launggyet) tributary to Pagan until the fall of Pagan
+	first = PGN
+	second = ARK
+	start_date = 1215.1.1
+	end_date = 1287.1.1
+}

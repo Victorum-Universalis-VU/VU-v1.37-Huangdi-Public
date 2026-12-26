@@ -1,0 +1,33 @@
+#2693 - Lombok
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sasak"
+is_city = yes
+
+#Province Culture
+culture = nusa_tenggara
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SPR
+controller = SPR
+add_core = SPR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

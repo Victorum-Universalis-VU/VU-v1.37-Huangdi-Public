@@ -1,0 +1,72 @@
+confederation = {
+	basic_reform = republic_mechanic
+
+	color = { 65 100 220 }
+	legacy_government = {
+		trade_confederation #For Hansa
+	}
+	reform_levels = {
+		vu_base_confederation = {
+			reforms = {
+				trade_confederation_reform #For Hansa
+			}
+		}
+		vu_assembly = {
+			reforms = {
+				conf_parliamentary_reform
+				conf_convention_reform
+				conf_board_reform
+			}
+		}
+		vu_powers = {
+			reforms = {
+				conf_common_law
+				conf_enumerated_rights
+				conf_maritime_law
+			}
+		}
+		vu_foreign_policy = {
+			reforms = {
+				conf_state_discretion
+				conf_federal_discretion
+				conf_private_discretion
+			}
+		}
+		vu_internal_bureaucracy = {
+			reforms = {
+				conf_decentral
+				conf_central
+				conf_minimal
+			}
+		}
+		vu_consolidation = {
+			reforms = {
+				conf_democracy
+				conf_party
+				conf_oligarchy
+			}
+		}
+		vu_formalized_authority = {
+			reforms = {
+				conf_treaty_of_states
+				conf_constiution
+				conf_plutocratic_deliberation
+			}
+		}
+		vu_method_of_unification = {
+			reforms = {
+				conf_autonomous_regions
+				conf_unitary
+				conf_free_market_agglomeration
+			}
+		}
+		vu_unification = {
+			reforms = {
+				conf_finalize_federalism
+				conf_permanent_confederation
+				conf_anarchocapitalism
+				conf_becomes_republic_reform
+			}
+		}
+	}
+}

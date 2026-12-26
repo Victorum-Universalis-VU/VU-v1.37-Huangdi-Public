@@ -1,0 +1,40 @@
+##########################################################################################
+# VU 2026-10-28 - PHILIPPINES 1215 SCHEDULER. Called once from on_startup. Only a game that starts in 1215 schedules
+# anything (days are counted from 1215.5.3); every later start already has these polities from history.
+##########################################################################################
+vu_schedule_philippine_polities = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = vu_philippine_polities_scheduled }
+			NOT = { is_year = 1216 }
+		}
+		set_global_flag = vu_philippine_polities_scheduled
+		651 = { province_event = { id = vu_ph_spawn.10 days = 23603 } } #SUL, 1280.1.1
+		3542 = { province_event = { id = vu_ph_spawn.11 days = 80908 } } #MAS, 1437.1.1 (Manduyog, VU ruler list; was 1365 = hoax Kalantiaw)
+		3537 = { province_event = { id = vu_ph_spawn.12 days = 57183 } } #CAI, 1372.1.1
+		8711 = { province_event = { id = vu_ph_spawn.13 days = 57183 } } #KSG, 1372.1.1
+		3549 = { province_event = { id = vu_ph_spawn.14 days = 57183 } } #P4R, 1372.1.1
+		8294 = { province_event = { id = vu_ph_spawn.15 days = 69228 } } #LAW, 1405.1.1
+		8296 = { province_event = { id = vu_ph_spawn.16 days = 69228 } } #MR3, 1405.1.1
+		7183 = { province_event = { id = vu_ph_spawn.17 days = 69228 } } #PRH, 1405.1.1
+		4356 = { province_event = { id = vu_ph_spawn.18 days = 69228 } } #TAY, 1405.1.1
+		3554 = { province_event = { id = vu_ph_spawn.19 days = 69228 } } #SUR, 1405.1.1
+		8712 = { province_event = { id = vu_ph_spawn.20 days = 69228 } } #RMB, 1405.1.1
+		8714 = { province_event = { id = vu_ph_spawn.21 days = 78353 } } #DPT, 1430.1.1
+		4352 = { province_event = { id = vu_ph_spawn.22 days = 82003 } } #CEB, 1440.1.1
+		8716 = { province_event = { id = vu_ph_spawn.23 days = 83463 } } #IBL, 1444.1.1
+		656 = { province_event = { id = vu_ph_spawn.25 days = 103903 } } #MNA, 1500.1.1
+		652 = { province_event = { id = vu_ph_spawn.26 days = 111203 } } #MGD, 1520.1.1
+		8713 = { province_event = { id = vu_ph_spawn.3 days = 250633 } } #ESK, 1902.1.1 (Datahan founds Biabas)
+		651 = { province_event = { id = vu_ph_spawn.2 days = 69228 } } #Sulu becomes a sultanate, 1405
+	}
+	if = { #the 1444 bookmark: only the 1902 Eskaya founding is still ahead
+		limit = {
+			NOT = { has_global_flag = vu_eskaya_scheduled }
+			is_year = 1444
+			NOT = { is_year = 1445 }
+		}
+		set_global_flag = vu_eskaya_scheduled
+		8713 = { province_event = { id = vu_ph_spawn.3 days = 166856 } } #ESK, 1902.1.1
+	}
+}

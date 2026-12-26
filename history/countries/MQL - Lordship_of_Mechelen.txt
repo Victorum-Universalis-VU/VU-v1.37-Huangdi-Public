@@ -1,0 +1,11 @@
+government = monarchy
+add_government_reform = vu_unlocked_eue_lordship_reform
+government_rank = 1
+primary_culture = ger_brabantian
+religion = catholic
+technology_group = dutch_tech_group
+unit_type = western
+capital = 8515
+fixed_capital = 8515
+
+1215.5.3 = { monarch = { name = "Wouter" dynasty = "Berthout" adm = 3 dip = 3 mil = 3 } }

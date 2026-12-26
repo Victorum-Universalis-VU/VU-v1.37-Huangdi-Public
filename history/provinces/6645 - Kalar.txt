@@ -1,0 +1,51 @@
+#6645 - Kalar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kalar"
+is_city = yes
+
+#Province Culture
+culture = kurdish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = opium
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = ARD
+add_core = ASR
+add_core = BHT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1405.1.1 = { owner = QAR controller = QAR add_core = QAR } # The Qara Koyunlu
+1440.1.1 = {
+	revolt = {
+		type = noble_rebels
+		size = 0
+	}
+	unrest = 5
+	controller = REB
+}

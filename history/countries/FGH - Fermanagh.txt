@@ -1,0 +1,38 @@
+#FGH - Fermanagh
+government = monarchy
+add_government_reform = vu_irish_clan_reform
+government_rank = 1 #Clan
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = celtic_irish_culture #Was irish
+add_accepted_culture = gallgaidheil			#The distinction between Gallgael and Gael was minimal by the 15th century, if not much sooner, but Ive already recieved multiple requests for this subculture, so give the people that for which they clamour...
+capital = 8156 #Fermanagh, Enniskillen
+
+#History by DM
+1215.5.3 = {
+	# The Ó hEignigh (O'Heany) were kings of Fir Manach. The MAC UIDHIR (Maguire) -- whom this
+	# file uses from 1439 -- did not displace them until c.1302, so a Maguire chief at 1215
+	# would be roughly ninety years early. The dynasty here is the correct one for the date;
+	# the given name is a common Ó hEignigh name and is not individually attested for 1215.
+	monarch = {
+		name = "Amhlaoibh"
+		dynasty = "Ó hEignigh"
+		birth_date = 1180.1.1
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
+1436.1.1 = {
+	monarch = {
+		name = "Éamonn"
+		dynasty = "Mac Uidhir"
+		birth_date = 1408.1.1
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}

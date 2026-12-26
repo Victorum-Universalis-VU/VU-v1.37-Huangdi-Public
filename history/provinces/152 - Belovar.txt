@@ -1,0 +1,36 @@
+#152 - Belovar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Varaždin"
+is_city = yes
+
+#Province Culture
+culture = croatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CRO
+controller = CRO
+add_core = CRO
+
+#Claimants
+add_core = CLI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

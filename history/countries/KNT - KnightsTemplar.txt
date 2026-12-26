@@ -1,0 +1,35 @@
+#KNT - KnightsTemplar
+government = theocracy
+add_government_reform = monastic_order_reform
+government_rank = 5 #Monastic_Order
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+primary_culture = cosmopolitan_french
+add_accepted_culture = neapolitan
+religion = catholic
+capital = 7011
+
+#historical_friend = XXX
+historical_rival = KNI
+historical_rival = TEU
+add_army_professionalism = 0.1
+
+
+#History, currently empty.
+
+#History by DM
+1215.5.3 = {
+	# Guillaume de Chartres, Grand Master of the Knights Templar 1210 - 26 Aug 1218.
+	# Son of Milo IV of Bar-sur-Seine; attended the coronation of John of Brienne as
+	# King of Jerusalem in 1210; died during the Fifth Crusade at Damietta.
+	monarch = {
+		name = "Guillaume"
+		dynasty = "de Chartres"
+		birth_date = 1178.1.1
+		death_date = 1218.8.26
+		adm = 3
+		dip = 3
+		mil = 5
+	}
+}

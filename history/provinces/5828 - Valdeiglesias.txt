@@ -1,0 +1,36 @@
+#5828 - Valdeiglesias
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "San Martín"
+is_city = yes
+
+#Province Culture
+culture = castillian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAS		#Juan II of Castile
+controller = CAS
+add_core = CAS
+
+#Claimants
+add_core = TLD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 2
+base_manpower = 2

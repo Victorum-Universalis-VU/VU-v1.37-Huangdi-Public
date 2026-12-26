@@ -1,0 +1,42 @@
+#10338 - Buon Ma Thuot (split from 8654, Sphinxy's VU China Alpha)
+
+#Mnong
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Buon Ma Thuot"
+is_city = yes
+
+#Province Culture
+culture = muong
+
+#Province Religion
+religion = khmer_loeu
+
+#Province Trade Goods
+trade_goods = incense
+
+#Default
+owner = MNN
+controller = MNN
+add_core = MNN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = MGN
+	controller = MGN
+	add_core = MGN
+	remove_core = MNN
+	culture = muong
+	religion = khmer_loeu
+} # Sphinxy's VU China Alpha

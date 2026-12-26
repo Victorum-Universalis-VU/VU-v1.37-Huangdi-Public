@@ -1,0 +1,43 @@
+#6905 - Sanya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Samah"
+is_city = yes
+
+#Province Culture
+culture = hlai
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = SNG
+} # VU revert to 1444 - DM

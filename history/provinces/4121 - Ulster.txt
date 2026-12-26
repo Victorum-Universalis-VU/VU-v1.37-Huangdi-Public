@@ -1,0 +1,43 @@
+#4121 - Ulster
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cois Abhann Dalla"
+#capital = "Carraig Fhearghais"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = whiskey #Irish Whiskey (by San Felipe).
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ANR
+add_core = ANR
+controller = ANR
+
+#Claimants
+add_core = ANI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = ULS controller = ULS add_core = ULS } # Earldom of Ulster - Crown-held 1210-1221 (vacant), represented by ULS entity
+1444.11.11 = { owner = ANR controller = ANR add_core = ANR } # Offaly clan territory - By San Felipe

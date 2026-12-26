@@ -1,0 +1,57 @@
+#4754 - Kotor
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cattaro"
+is_city = yes
+
+#Province Culture
+culture = serbian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VEN
+controller = VEN
+
+#Claimants
+add_core = MON
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes			#Moved here from Scutari
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = SER controller = SER add_core = SER } # Serbian territorial lands - By San Felipe
+1444.11.11 = { owner = VEN controller = VEN add_core = VEN } # Venetian territorial lands - By San Felipe

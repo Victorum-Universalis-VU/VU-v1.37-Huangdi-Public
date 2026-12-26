@@ -1,0 +1,41 @@
+#7774 - Tønder
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tønder"
+is_city = yes
+
+#Province Culture
+culture = danish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SHL
+controller = SHL
+add_core = SHL
+
+#Claimants
+add_core = SLW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

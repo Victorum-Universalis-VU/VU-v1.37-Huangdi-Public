@@ -1,0 +1,50 @@
+#4128 - Brassó
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Brassó"
+is_city = yes
+
+#Province Culture
+culture = szekely #VU - Changed from transylvanian_saxons by San Felipe on Yani's advice.
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron #Was cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRA #VU - Changed from SZE by San Felipe on Yani's advice.
+controller = TRA #VU - Changed from SZE by San Felipe on Yani's advice.
+add_core = TRA
+
+#Claimants
+add_core = HUN
+add_core = SZE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = HUN
+}

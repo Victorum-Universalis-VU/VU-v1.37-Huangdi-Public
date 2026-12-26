@@ -1,0 +1,38 @@
+﻿l_english:
+
+ # =====================================================================
+ # VU - THE BALTIC PAGAN CHIEFDOM & THE SOBAS OF KONGO
+ # =====================================================================
+
+ # --- SUBJECT TYPES ---
+ vu_african_soba: "Soba"
+ vu_african_soba_title: "Soba"
+ vu_african_soba_title_plural: "Sobas"
+ vu_african_soba_is_our: "$NAME$ is our Soba."
+ vu_african_soba_no_overlord_dow: "You cannot declare war on your own Soba."
+ vu_african_soba_overlord_title: "Manikongo"
+ vu_african_soba_desc: "A local lord of the Bakongo or the Ambundu, confirmed in his lands by the king. He keeps his people, his land, and very often his old gods."
+ vu_african_soba_long_desc: "A soba is a lord of his own people, confirmed in his lands by the Manikongo or the Ngola. He is not a governor and his land is not a province.\n\nThe kingdom of Kongo is not a state that owns territory. It is a king who owns the loyalty of his sobas - and it is exactly as strong as that loyalty is, and not one man stronger.\n\nWhich is why a soba who has taken his king's faith is a different animal from one who has not. The first is bound twice over, by the sword and by the altar. The second obeys because he is beaten, and only for as long as he is beaten."
+
+ # --- MODIFIERS ---
+ vu_baltic_pagan_chiefdom_bonus: "Chiefdom of the Woods"
+ desc_vu_baltic_pagan_chiefdom_bonus: "A chiefdom of the forest pays no tax worth collecting. What it gives is warriors who know the woods, and a frontier that other men must cross before they reach us."
+ vu_african_soba_bonus: "The Soba's Men"
+ desc_vu_african_soba_bonus: "The soba brings his own spears when the king calls, and feeds them from his own land."
+ vu_african_soba_same_faith_bonus: "A Soba of the King's Faith"
+ desc_vu_african_soba_same_faith_bonus: "He has knelt at our altar as well as our throne. A soba bound twice is bound properly."
+ vu_african_soba_old_gods_malus: "A Soba of the Old Gods"
+ desc_vu_african_soba_old_gods_malus: "He obeys because he was beaten, and he will obey for exactly as long as he remembers being beaten."
+ vu_african_soba_overlordship: "Lord of the Sobas"
+ desc_vu_african_soba_overlordship: "We do not own this kingdom's provinces. We own the loyalty of the men who do."
+
+ # --- GOVERNMENT REFORMS ---
+ vu_baltic_pagan_chiefdom_reform: "Pagan Chiefdom"
+ vu_baltic_pagan_chiefdom_reform_desc: "A chiefdom of the heathen Baltic, held on the crusading frontier as a shield. It pays nothing, and it is worth keeping anyway."
+ vu_unlocked_baltic_pagan_chiefdom_reform: "Free Pagan Chiefdom"
+ vu_unlocked_baltic_pagan_chiefdom_reform_desc: "The last free heathens in Europe. The crusade is coming, and the forest is deep."
+ vu_african_soba_reform: "Soba"
+ vu_african_soba_reform_desc: "A soba confirmed in his lands by the Manikongo. He owes tribute, men, and as much loyalty as the king can hold on to."
+ vu_unlocked_african_soba_reform: "Free Soba"
+ vu_unlocked_african_soba_reform_desc: "A soba who answers to no Manikongo. His people are his own, and so is his god."
+

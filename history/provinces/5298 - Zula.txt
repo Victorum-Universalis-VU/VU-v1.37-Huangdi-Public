@@ -1,0 +1,33 @@
+#5298 - Zula
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zula"
+is_city = yes
+
+#Province Culture
+culture = afar
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ADA
+controller = ADA
+add_core = ADA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 

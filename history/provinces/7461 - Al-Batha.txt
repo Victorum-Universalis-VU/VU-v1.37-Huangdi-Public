@@ -1,0 +1,43 @@
+#7461 - Al-Batha
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Al-Batha"
+
+#Province Culture
+culture = bedouin_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Claimants
+add_core = YAS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = gulf_of_persia_estuary_modifier
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 9
+native_hostileness = 5

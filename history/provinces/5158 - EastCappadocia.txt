@@ -1,0 +1,41 @@
+#5158 - EastCappadocia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Divrigi"
+is_city = yes
+
+#Province Culture
+culture = turkish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = iron			#large deposits of iron ore which are worked at Divrigi
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RUM
+controller = RUM
+add_core = RUM
+
+#Claimants
+add_core = ERE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 #2 
+base_production = 2
+base_manpower = 5 #3 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = DUL controller = DUL add_core = DUL }

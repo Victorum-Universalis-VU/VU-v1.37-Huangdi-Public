@@ -1,0 +1,21 @@
+#VU 2026-12: Subject Levies - subjects that stay out of the overlord's war still send men and money
+vu_subject_levies_1 = {
+	manpower_recovery_speed = 0.025
+	land_forcelimit_modifier = 0.025
+	global_tax_modifier = 0.01
+}
+vu_subject_levies_2 = {
+	manpower_recovery_speed = 0.05
+	land_forcelimit_modifier = 0.05
+	global_tax_modifier = 0.02
+}
+vu_subject_levies_3 = {
+	manpower_recovery_speed = 0.075
+	land_forcelimit_modifier = 0.075
+	global_tax_modifier = 0.03
+}
+vu_subject_levies_4 = {
+	manpower_recovery_speed = 0.1
+	land_forcelimit_modifier = 0.1
+	global_tax_modifier = 0.05
+}

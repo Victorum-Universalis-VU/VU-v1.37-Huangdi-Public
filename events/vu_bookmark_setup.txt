@@ -1,0 +1,35 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - BOOKMARK COHESION INITIALIZATION
+#==========================================================
+
+namespace = vu_bookmark_setup
+
+#Spawns Peter de Savoie as an advisor dynamically during his historical church window
+country_event = {
+    id = vu_bookmark_setup.1
+    is_triggered_only = yes # VU 2026-12: fired by other script; it had no timer
+    title = vu_bookmark_setup.1.t
+    desc = vu_bookmark_setup.1.desc
+    picture = VU_PETER_OF_SAVOIE_eventPicture
+
+    #---NOTE: FIRED NATIVELY VIA STARTUP AND PROGRESSION CLOCKS---
+
+    trigger = {
+        tag = SAV
+        NOT = { has_country_flag = vu_savoy_advisor_spawned }
+        is_year = 1226 #---MINIMUM DATE REQUIREMENT---
+        NOT = { is_year = 1234 } #---MAXIMUM CHURCH RETIREMENT EXPIRATION DATE---
+    }
+
+    option = {
+        name = vu_bookmark_setup.1.a
+        set_country_flag = vu_savoy_advisor_spawned
+
+        define_advisor = {
+            name = "Peter de Savoie"
+            type = diplomat
+            skill = 2 #Representing his early career phase as canon at Lausanne
+            discount = yes
+        }
+    }
+}

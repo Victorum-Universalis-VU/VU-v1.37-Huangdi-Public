@@ -1,0 +1,49 @@
+#GNE - Gniezno
+government = theocracy
+primary_culture = polish
+religion = catholic
+#technology_group = eastern
+technology_group = polish_tech_group
+capital = 4526 # Krakow
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent Prince-Archbishopric of Gniezno.
+    # Level 5 matches your Marquisate/March level system standard for high ecclesiastical principalities.
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = church_of_poland_archbishopric_reform
+    government_rank = 5 # Archbishopric Tier
+
+    historical_rival = SIL # Silesia / Encroaching western Piast regional powerhouse block
+    historical_friend = POL # Poland / Sibling cultural anchor and core dynastic network ally
+
+    monarch = {
+        name = "Henryk"
+        monarch_name = "Henryk I"
+        dynasty = "Kietlicz" # Historically the celebrated 13th-century Prince-Archbishop Henryk Kietlicz
+        birth_date = 1165.1.1
+        adm = 5 # Brilliant administrative reformer who championed church liberties and codified charters
+        dip = 4 # Shrewd high-stakes diplomat deeply active in resolving Piast dynastic conflicts
+        mil = 3
+    }
+}
+
+1444.6.25 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = TEU # Teutonic Order / Existential northern Baltic crusader threat pressing borders
+    historical_rival = PLK # P?ock / Sibling competitive regional Polish duchy and diocese
+    historical_friend = POL # Poland / High-tier crown favorite and royal councillor alignment status preserved
+
+    # Splicing your exact historical ruler parameters for the late-medieval campaign window:
+    monarch = {
+        name = "Wincenty II"
+        dynasty = "Kot"
+        birth_date = 1395.01.01
+        adm = 5
+        dip = 5
+        mil = 3
+    }
+    clear_scripted_personalities = yes
+    add_ruler_personality = scholar_personality
+    add_ruler_personality = incorruptible_personality
+}

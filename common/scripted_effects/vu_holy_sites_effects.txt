@@ -1,0 +1,70 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CONTESTED HOLY SITES (effects)
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+#
+# Robust monthly-refresh pattern (avoids the province_triggered_modifier
+# owner-context bug): run from on_monthly_pulse in COUNTRY scope. Each
+# country checks which holy sites IT owns and refreshes a short-duration
+# (35-day) country modifier on itself. Continuous ownership keeps the
+# modifier alive; losing the site lets it lapse within ~a month.
+#
+# Chunks C & D detect status via has_country_modifier (no flags needed):
+#   has_country_modifier = vu_christian_site_usurper  -> Muslim holds a Christian holy city
+#   has_country_modifier = vu_islamic_site_usurper    -> non-Muslim holds an Islamic holy city
+#==========================================================
+
+vu_apply_holy_sites_effect = {
+	#--- ISLAMIC HARAMAYN (Mecca 385, Medina 384) ---
+	if = { limit = { owns = 385 religion_group = muslim } add_country_modifier = { name = vu_holy_mecca duration = 35 } }
+	if = { limit = { owns = 385 NOT = { religion_group = muslim } } add_country_modifier = { name = vu_islamic_site_usurper duration = 35 } }
+	if = { limit = { owns = 384 religion_group = muslim } add_country_modifier = { name = vu_holy_medina duration = 35 } }
+	if = { limit = { owns = 384 NOT = { religion_group = muslim } } add_country_modifier = { name = vu_islamic_site_usurper duration = 35 } }
+
+	#--- ISLAMIC CALIPHAL CAPITALS ---
+	if = { limit = { owns = 382 religion_group = muslim } add_country_modifier = { name = vu_holy_damascus duration = 35 } }
+	if = { limit = { owns = 382 NOT = { religion_group = muslim } } add_country_modifier = { name = vu_islamic_site_usurper duration = 35 } }
+	if = { limit = { owns = 410 religion_group = muslim } add_country_modifier = { name = vu_holy_baghdad duration = 35 } }
+	if = { limit = { owns = 410 NOT = { religion_group = muslim } } add_country_modifier = { name = vu_islamic_site_usurper duration = 35 } }
+	if = { limit = { owns = 361 religion_group = muslim } add_country_modifier = { name = vu_holy_cairo duration = 35 } }
+	if = { limit = { owns = 361 NOT = { religion_group = muslim } } add_country_modifier = { name = vu_islamic_site_usurper duration = 35 } }
+	if = { limit = { owns = 2454 religion_group = muslim } add_country_modifier = { name = vu_holy_kairouan duration = 35 } }
+	if = { limit = { owns = 2454 NOT = { religion_group = muslim } } add_country_modifier = { name = vu_islamic_site_usurper duration = 35 } }
+	if = { limit = { owns = 6636 religion_group = muslim } add_country_modifier = { name = vu_holy_samarra duration = 35 } }
+	if = { limit = { owns = 6636 NOT = { religion_group = muslim } } add_country_modifier = { name = vu_islamic_site_usurper duration = 35 } }
+
+	#--- DUAL-SACRED: JERUSALEM (379) ---
+	if = {
+		limit = { owns = 379 religion_group = muslim }
+		add_country_modifier = { name = vu_holy_jerusalem_islam duration = 35 }
+		add_country_modifier = { name = vu_christian_site_usurper duration = 35 }
+	}
+	if = {
+		limit = { owns = 379 religion_group = christian }
+		add_country_modifier = { name = vu_holy_jerusalem_christ duration = 35 }
+		add_country_modifier = { name = vu_islamic_site_usurper duration = 35 }
+	}
+
+	#--- DUAL-SACRED: CÓRDOBA (225) ---
+	if = {
+		limit = { owns = 225 religion_group = muslim }
+		add_country_modifier = { name = vu_holy_cordoba_islam duration = 35 }
+		add_country_modifier = { name = vu_christian_site_usurper duration = 35 }
+	}
+	if = {
+		limit = { owns = 225 religion_group = christian }
+		add_country_modifier = { name = vu_holy_cordoba_christ duration = 35 }
+	}
+
+	#--- CHRISTIAN: CONSTANTINOPLE (151) ---
+	if = { limit = { owns = 151 religion_group = christian } add_country_modifier = { name = vu_holy_constantinople_christ duration = 35 } }
+	if = { limit = { owns = 151 religion_group = muslim } add_country_modifier = { name = vu_christian_site_usurper duration = 35 } }
+
+	#--- CHRISTIAN: ROME (118) ---
+	if = { limit = { owns = 118 religion = catholic } add_country_modifier = { name = vu_holy_rome_catholic duration = 35 } }
+	if = { limit = { owns = 118 religion_group = muslim } add_country_modifier = { name = vu_christian_site_usurper duration = 35 } }
+
+	#--- CHRISTIAN: SANTIAGO DE COMPOSTELA (2858) ---
+	if = { limit = { owns = 2858 religion = catholic } add_country_modifier = { name = vu_holy_santiago_catholic duration = 35 } }
+	if = { limit = { owns = 2858 religion_group = muslim } add_country_modifier = { name = vu_christian_site_usurper duration = 35 } }
+}

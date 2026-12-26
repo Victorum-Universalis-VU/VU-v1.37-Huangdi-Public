@@ -1,0 +1,45 @@
+#8090 - Viana
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Viana"
+is_city = yes
+
+#Province Culture
+culture = portugese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = glass #was lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BZA
+controller = BZA
+add_core = BZA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1350.1.1 = {
+    add_core = POR
+}
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = POR
+}

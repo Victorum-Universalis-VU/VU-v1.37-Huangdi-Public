@@ -1,0 +1,30 @@
+# 9794 - PROV9794
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2045; reverts to Sphinxy's 1444 data below.
+
+owner = KMR
+controller = KMR
+add_core = KMR
+culture = kochi
+religion = hinduism
+capital = ""
+trade_goods = fish
+hre = no
+base_tax = 7
+base_production = 7
+base_manpower = 4
+is_city = yes
+
+add_permanent_province_modifier = {
+	name = gangetic_plains_modifier
+	duration = -1
+}
+
+1444.11.11 = {
+	add_core = BNG
+	remove_core = KMR
+	culture = rajbanshi
+	owner = KMT
+	controller = KMT
+	add_core = KMT
+	remove_core = BNG	# VU 2026-12: 1444 owner fix (enclave)
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,124 @@
+#CLC - Clarence
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 3028 #Clare
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR CLC
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce competition over East Anglian land tenures and regional wool shipping lanes
+    historical_rival = SUF #Duchy of Suffolk / Immediate aggressive neighbor sharing capital core 3028
+    historical_rival = B0E #Prince-Mitred Liberty of Ely / Encroaching western fenland rival
+    historical_friend = ENG #Kingdom of England / Core royal feudal anchor
+
+    #Ruler: Gilbert I (Gilbert de Clare, 4th Earl of Hertford and Earl of Gloucester, Magna Carta Baron)
+    monarch = {
+        name = "Gilbert"
+        monarch_name = "Gilbert I"
+        dynasty = "de Clare"
+        birth_date = 1180.1.1
+        adm = 3 #Focused heavily on expanding market town charters and local manor privileges
+        dip = 4 #Shrewd political player who expertly negotiated high-stakes baronial pacts
+        mil = 4 #Hardened military marcher commander who heavily fortified Clare Castle's tall motte
+    }
+
+    #Queen Consort: Isabel Marshal (Daughter of the legendary William Marshal, Earl of Pembroke)
+    queen = {
+        country_of_origin = ENG
+        name = "Isabel"
+        dynasty = "Marshal"
+        birth_date = 1200.4.9
+        death_date = 1240.1.17
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Richard (The future 5th Earl of Hertford, a powerful rising East Anglian noble)
+    heir = {
+        name = "Richard"
+        monarch_name = "Richard I"
+        dynasty = "de Clare"
+        birth_date = 1213.8.4
+        death_date = 1262.7.15
+        claim = 100
+        adm = 4 #Strong administrative mind trained in regional jurisprudence and estate registries
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Gilbert de Clare active in the field commanding elite baronial vanguard forces
+    leader = {
+        name = "Gilbert de Clare"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by extensive, localized flatland maneuvers
+        siege = 3 #Expert in fortified architectures and earthwork castle structures
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Deeply entrenched in the royal bloodlines and high council politics of mid-medieval England
+    historical_rival = B0L #The Liberty of London / Competitive friction over state council dominance
+    historical_friend = ENG #Kingdom of England / Directly aligned with the House of York lineages
+
+    #Ruler: Richard II (Richard Plantagenet, 3rd Duke of York and Lord of Clare, powerhouse titan)
+    monarch = {
+        name = "Richard"
+        monarch_name = "Richard II"
+        dynasty = "Plantagenet"
+        birth_date = 1411.9.21
+        adm = 5 #Masterful administrative lord who held the ultimate lordships over the Honour of Clare
+        dip = 4 #Shrewd court diplomat who heavily influenced the royal council chambers
+        mil = 5 #Elite operational field marshal seasoned by extensive campaign wars in France
+    }
+
+    #Queen Consort: Cecily Neville (The "Rose of Raby," bringing immense wealth and Neville backing)
+    queen = {
+        country_of_origin = ENG
+        name = "Cecily"
+        dynasty = "Neville"
+        birth_date = 1415.5.3
+        death_date = 1495.5.31
+        female = yes
+        adm = 4 #Highly astute administrator who expertly ran the vast comtal estates
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: Edward (The future legendary King Edward IV of England, a brilliant young military giant)
+    heir = {
+        name = "Edward"
+        monarch_name = "Edward I"
+        dynasty = "Plantagenet"
+        birth_date = 1442.4.28
+        death_date = 1483.4.9
+        claim = 95
+        adm = 4
+        dip = 4
+        mil = 5 #Famed frontline warrior expert in high-stakes vanguard shock warfare and tactics
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Richard Plantagenet active in the field as one of the premier generals of the realm
+    leader = {
+        name = "Richard of York"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 5 #Fearsome heavy cavalry commander who broke enemy lines in close combat
+        siege = 2
+    }
+}

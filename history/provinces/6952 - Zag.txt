@@ -1,0 +1,33 @@
+#6952 - Zag
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zag"
+is_city = yes
+
+#Province Culture
+culture = shilha
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SOS
+controller = SOS 
+add_core = SOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 2 

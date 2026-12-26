@@ -1,0 +1,41 @@
+#7780 - Tonsberg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tønsberg"
+is_city = yes
+
+#Province Culture
+culture = norwegian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BGR
+controller = BGR
+add_core = BGR
+
+#Claimants
+add_core = AKE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1440.1.1 = { owner = NOR controller = NOR add_core = NOR } # Norwegian territorial lands - By San Felipe

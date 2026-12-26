@@ -1,0 +1,42 @@
+#4032 - Fiherana
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Fiherana"
+
+#Province Culture
+culture = madagasque
+
+#Province Religion
+religion = fomba_gasy #Fetishism
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SKA
+controller = SKA
+add_core = SKA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 2 
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 40
+
+# 1215 local representation, not a claim of fixed historical borders.
+1215.5.3 = { owner = X7J controller = X7J add_core = X7J remove_core = SKA }
+
+1444.11.11 = { owner = SKA controller = SKA remove_core = X7J add_core = SKA } # Restore the existing 1444 setup.

@@ -1,0 +1,33 @@
+#8474 - St Wendel
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "St.Wendel"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PAL
+controller = PAL
+add_core = PAL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

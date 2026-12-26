@@ -1,0 +1,6 @@
+# Revolution of 1848 - VU content (Darth Modus / VU, 2026-10-15)
+# Russian intervention in Hungary, 1849 (event vu_hungary_1848.5, option a)
+vu_1848_russian_intervention = {
+	land_morale = 0.10
+	global_unrest = -2
+}

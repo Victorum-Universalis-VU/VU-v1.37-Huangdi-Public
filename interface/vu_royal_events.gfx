@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "CATHERINE_GREAT_eventPICTURE"
+        texturefile = "gfx/event_pictures/vu_royal_events/CATHERINE_GREAT_eventPICTURE.dds"
+    }
+    spriteType = {
+        name = "ISABELLA_OF_CASTILE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_royal_events/ISABELLA_OF_CASTILE_eventPicture.dds"
+    }
+}

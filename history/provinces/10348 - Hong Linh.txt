@@ -1,0 +1,42 @@
+#10348 - Hong Linh (split from 1016, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hong Linh"
+is_city = yes
+
+#Province Culture
+culture = vietnamese
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = rice
+
+#Default (1215.5.3: Dai Viet under the Ly dynasty - VU 2026-10-28)
+owner = DAI
+controller = DAI
+add_core = DAI
+
+#Claimants
+add_core = TOK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+}

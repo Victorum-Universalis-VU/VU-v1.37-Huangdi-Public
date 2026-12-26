@@ -1,0 +1,626 @@
+# VU 2026-10-28: moved to rows 22-26 (was 6-10) and renamed zzz_ so it loads after the RESTORED ME Hanover trees
+# (zz_me_VU_000_Lower_Saxony rows 6-9, zz_me_VU_zzz_Hanover rows 10-21) - the modern chapters close the tree.
+#########################################################################################
+# VU HANOVERIAN MISSIONS  (VU 2026-10-23, Darth Modus)                                  #
+#                                                                                       #
+# Hanover (HAN). VU-original: replaces the old Missions Expanded Hanover tree.          #
+# Hanover keeps the Lower Saxon rows of the German Minor tree (rows 1-5, in             #
+# vu_german_minor_missions.txt - vu_uses_lower_saxon_minor_tree includes HAN), so a     #
+# Welf duchy that forms Hanover keeps what it has done. These are rows 6-10:            #
+# 6 the residence at Hanover (1636), 7 the 1680s-1700s, 8 the Electorate and the        #
+# British succession (1692-1714), 9 the 18th century, 10 the Kingdom (1814) and after.  #
+# Columns as in the German Minor tree: 1 Towns & Trade | 2 Government | 3 Military |    #
+# 4 Wealth & Faith | 5 Politics. Row 10 of column 5 is a 'what if'.                     #
+# This file must load AFTER vu_german_minor_missions.txt (file order = stacking order). #
+# Modifiers: common/event_modifiers/vu_hanoverian_mission_modifiers.txt                 #
+# Text: localisation/vu/vu_hanoverian_missions_l_english.yml                            #
+#########################################################################################
+
+##### 1 - TOWNS & TRADE #####
+vu_hanoverian_series_1 = {
+
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = HAN }
+	vu_han_the_leine_and_the_weser = {
+		icon = sources_of_trade
+		required_missions = { }
+		position = 22
+		trigger = {
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 15
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_leine_and_weser
+				duration = 7300
+			}
+		}
+	}
+
+	vu_han_the_celle_stud = {
+		icon = mission_cossack_cavalry
+		required_missions = { vu_han_the_leine_and_the_weser }
+		position = 23
+		trigger = {
+			cavalry_fraction = 0.15
+			years_of_income = 0.5
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_celle_stud
+				duration = -1
+			}
+		}
+	}
+
+	vu_han_bremen_and_verden = {
+		icon = vu_estuary
+		required_missions = { vu_han_the_celle_stud }
+		position = 24
+		provinces_to_highlight = {
+			OR = {
+				area = weser_area
+				province_id = 4771
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			weser_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			num_of_owned_provinces_with = {
+				value = 1
+				has_port = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_bremen_and_verden
+				duration = -1
+			}
+		}
+	}
+}
+
+##### 2 - GOVERNMENT #####
+vu_hanoverian_series_2 = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = HAN }
+	vu_han_a_residence_at_hanover = {
+		icon = develop_our_capital
+		required_missions = { }
+		position = 22
+		provinces_to_highlight = { province_id = 1758 }
+		trigger = {
+			capital = 1758
+			1758 = { development = 15 }
+		}
+		effect = {
+			1758 = {
+				add_base_tax = 1
+				add_base_production = 1
+				add_province_modifier = {
+					name = vu_han_residence_city
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_han_primogeniture = {
+		icon = mission_monarch_in_throne_room
+		required_missions = { vu_han_a_residence_at_hanover }
+		position = 23
+		trigger = {
+			has_heir = yes
+			legitimacy_equivalent = 80
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_primogeniture
+				duration = -1
+			}
+		}
+	}
+}
+
+##### 3 - MILITARY #####
+vu_hanoverian_series_3 = {
+
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = HAN }
+	vu_han_duke_georges_army = {
+		icon = mission_assemble_an_army
+		required_missions = { }
+		position = 22
+		trigger = {
+			army_size_percentage = 1
+			num_of_generals = 1
+		}
+		effect = {
+			add_army_tradition = 10
+			add_country_modifier = {
+				name = vu_han_duke_georges_army
+				duration = 7300
+			}
+		}
+	}
+
+	vu_han_troops_for_the_emperor = {
+		icon = mission_crusade_for_varna
+		required_missions = { vu_han_duke_georges_army }
+		position = 23
+		trigger = {
+			army_tradition = 30
+			OR = {
+				is_emperor = yes
+				emperor = {
+					has_opinion = {
+						who = ROOT
+						value = 100
+					}
+				}
+				emperor = { alliance_with = ROOT }
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_troops_for_the_emperor
+				duration = 9125
+			}
+		}
+	}
+
+	vu_han_minden = {
+		icon = mission_cannons_firing
+		required_missions = { vu_han_troops_for_the_emperor }
+		position = 24
+		trigger = {
+			army_tradition = 40
+			mil_tech = 20
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_minden
+				duration = 9125
+			}
+		}
+	}
+}
+
+##### 4 - WEALTH & FAITH #####
+vu_hanoverian_series_4 = {
+
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = HAN }
+	vu_han_leibniz_at_court = {
+		icon = mission_early_modern_university
+		required_missions = { }
+		position = 22
+		trigger = {
+			OR = {
+				has_adm_advisor_2 = yes
+				has_dip_advisor_2 = yes
+			}
+			adm_tech = 15
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_leibniz
+				duration = 9125
+			}
+		}
+	}
+
+	vu_han_herrenhausen = {
+		icon = versailles_palace
+		required_missions = { vu_han_leibniz_at_court }
+		position = 23
+		provinces_to_highlight = { province_id = 1758 }
+		trigger = {
+			owns = 1758
+			1758 = { development = 25 }
+			years_of_income = 1
+		}
+		effect = {
+			add_prestige = 15
+			1758 = {
+				add_province_modifier = {
+					name = vu_han_herrenhausen
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_han_the_georgia_augusta = {
+		icon = leiden_university
+		required_missions = { vu_han_herrenhausen }
+		position = 24
+		trigger = {
+			adm_tech = 20
+			num_of_owned_provinces_with = {
+				value = 3
+				development = 20
+			}
+		}
+		effect = {
+			capital_scope = {
+				add_province_modifier = {
+					name = vu_han_georgia_augusta
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_han_the_gottingen_academy = {
+		icon = mission_european_church
+		required_missions = { vu_han_the_georgia_augusta }
+		position = 25
+		trigger = {
+			has_institution = enlightenment
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_gottingen_academy
+				duration = -1
+			}
+		}
+	}
+
+	vu_han_the_railway_age = {
+		icon = saxon_manufacturing
+		required_missions = { vu_han_the_gottingen_academy }
+		position = 26
+		trigger = {
+			has_institution = industrialization
+			num_of_owned_provinces_with = {
+				value = 3
+				has_production_building_trigger = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_railway_age
+				duration = -1
+			}
+		}
+	}
+}
+##### 5 - POLITICS #####
+
+##### 5 - POLITICS #####
+vu_hanoverian_series_5 = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = HAN }
+	vu_han_unite_the_welf_lands = {
+		icon = conquer_brunswick
+		required_missions = { }
+		position = 22
+		provinces_to_highlight = {
+			OR = {
+				area = lower_saxony_area
+				area = braunschweig_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			lower_saxony_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			braunschweig_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_welf_lands_united
+				duration = -1
+			}
+		}
+	}
+
+	vu_han_the_act_of_settlement = {
+		icon = mission_rb_invade_england
+		required_missions = { vu_han_unite_the_welf_lands }
+		position = 23
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_han_the_act_of_settlement_tt
+				OR = {
+					marriage_with = GBR
+					marriage_with = ENG
+					senior_union_with = GBR
+					senior_union_with = ENG
+				}
+			}
+		}
+		effect = {
+			add_prestige = 15
+			add_country_modifier = {
+				name = vu_han_act_of_settlement
+				duration = 9125
+			}
+		}
+	}
+}
+
+vu_hanoverian_series_2_b = {
+
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = HAN }
+	vu_han_the_ninth_electorate = {
+		icon = imperial_capitals
+		required_missions = { vu_han_primogeniture }
+		position = 24
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_han_the_ninth_electorate_tt
+				OR = {
+					is_elector = yes
+					is_emperor = yes
+					is_part_of_hre = no
+					emperor = {
+						has_opinion = {
+							who = ROOT
+							value = 150
+						}
+					}
+				}
+			}
+			prestige = 40
+		}
+		effect = {
+			add_prestige = 25
+			add_country_modifier = {
+				name = vu_han_ninth_electorate
+				duration = -1
+			}
+		}
+	}
+
+	vu_han_the_privy_council = {
+		icon = hand-picked_bureaucrats
+		required_missions = { vu_han_the_ninth_electorate }
+		position = 25
+		trigger = {
+			adm_tech = 20
+			stability = 2
+			NOT = { corruption = 1 }
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_privy_council
+				duration = -1
+			}
+		}
+	}
+
+	vu_han_the_kingdom_of_hanover = {
+		icon = regal_splendour
+		required_missions = { vu_han_the_privy_council }
+		position = 26
+		trigger = {
+			total_development = 300
+			prestige = 50
+			is_subject = no
+		}
+		effect = {
+			add_prestige = 25
+			add_country_modifier = {
+				name = vu_han_kingdom_of_hanover
+				duration = -1
+			}
+		}
+	}
+}
+##### 3 - MILITARY #####
+
+vu_hanoverian_series_5_b = {
+
+	slot = 7
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = HAN }
+	vu_han_the_hanoverian_succession = {
+		icon = mission_rb_empire
+		required_missions = { vu_han_the_act_of_settlement }
+		position = 24
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_han_the_hanoverian_succession_tt
+				OR = {
+					senior_union_with = GBR
+					senior_union_with = ENG
+					alliance_with = GBR
+					alliance_with = ENG
+				}
+			}
+		}
+		effect = {
+			add_prestige = 25
+			add_country_modifier = {
+				name = vu_han_hanoverian_succession
+				duration = -1
+			}
+		}
+	}
+
+	vu_han_defend_the_electorate = {
+		icon = protect_against_austria
+		required_missions = { vu_han_the_hanoverian_succession }
+		position = 25
+		trigger = {
+			is_subject = no
+			army_size_percentage = 1
+			NOT = { war_exhaustion = 5 }
+			num_of_owned_provinces_with = {
+				value = 3
+				fort_level = 2
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_defend_the_electorate
+				duration = 9125
+			}
+		}
+	}
+
+	vu_han_a_welf_empire = { # what if
+		icon = mission_empire
+		required_missions = { vu_han_defend_the_electorate }
+		position = 26
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_han_a_welf_empire_tt
+				OR = {
+					is_emperor = yes
+					num_of_owned_provinces_with = {
+						value = 40
+						region = north_german_region
+					}
+				}
+			}
+		}
+		effect = {
+			add_prestige = 50
+			add_country_modifier = {
+				name = vu_han_welf_empire
+				duration = -1
+			}
+		}
+	}
+}
+
+vu_hanoverian_series_1_b = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = HAN }
+	vu_han_trade_with_britain = {
+		icon = the_london_steelyard
+		required_missions = { vu_han_bremen_and_verden }
+		position = 25
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_han_trade_with_britain_tt
+				OR = {
+					senior_union_with = GBR
+					senior_union_with = ENG
+					any_country = {
+						OR = {
+							tag = GBR
+							tag = ENG
+						}
+						has_opinion = {
+							who = ROOT
+							value = 100
+						}
+					}
+				}
+			}
+			trade_income_percentage = 0.25
+		}
+		effect = {
+			add_years_of_income = 1
+			add_country_modifier = {
+				name = vu_han_trade_with_britain
+				duration = 9125
+			}
+		}
+	}
+
+	vu_han_the_tax_union = {
+		icon = dominant_economy
+		required_missions = { vu_han_trade_with_britain }
+		position = 26
+		trigger = {
+			OR = {
+				num_of_allies = 2
+				num_of_subjects = 2
+			}
+			mercantilism = 30
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_tax_union
+				duration = -1
+			}
+		}
+	}
+}
+##### 2 - GOVERNMENT #####
+
+vu_hanoverian_series_3_b = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = HAN }
+	vu_han_the_kings_german_legion = {
+		icon = professional_army
+		required_missions = { vu_han_minden }
+		position = 25
+		trigger = {
+			army_size_percentage = 1
+			mil_tech = 24
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_han_kings_german_legion
+				duration = -1
+			}
+		}
+	}
+
+	vu_han_waterloo = {
+		icon = establish_a_standing_army
+		required_missions = { vu_han_the_kings_german_legion }
+		position = 26
+		trigger = {
+			army_tradition = 50
+			mil_tech = 27
+		}
+		effect = {
+			add_prestige = 20
+			add_country_modifier = {
+				name = vu_han_waterloo
+				duration = -1
+			}
+		}
+	}
+}
+##### 4 - WEALTH & FAITH #####

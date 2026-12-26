@@ -1,0 +1,40 @@
+#195 - Limousin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Limoges"
+is_city = yes
+
+#Province Culture
+culture = auvergnat_culture	#aquitaine vanilla
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = glass
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = GUY
+add_core = LMG #Prussia
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5 
+base_production = 5 
+base_manpower = 3 
+
+#Commerce
+center_of_trade = 1

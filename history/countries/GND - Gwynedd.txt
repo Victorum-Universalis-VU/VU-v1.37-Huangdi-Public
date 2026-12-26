@@ -1,0 +1,117 @@
+#GND - Gwynedd
+government = monarchy
+add_government_reform = vu_unlocked_welsh_principality_reform
+government_rank = 7 #Principality
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_welsh_culture #Was welsh
+add_accepted_culture = anglo_irish	#Old English
+#add_accepted_culture = english	#Welsh hate the English
+religion = catholic
+capital = 242	#Caernarfon
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR GWYNEDD
+#==========================================================
+1193.12.28 = { #Total military push to halt English and Marcher expansions
+    historical_rival = ENG #Kingdom of England
+}
+1193.12.29 = { #Marcher expansions
+    historical_rival = CST #County Palatine of Chester
+}
+1193.12.30 = { #Marcher expansions
+    historical_rival = M0R #Mortimer Lordship
+}
+1193.12.31 = { #Marcher expansions
+	historical_rival = PWY
+}
+1194.1.1 = { #Marcher expansions
+    historical_friend = PWF
+}
+1211.1.1 = { #Welsh Coalition unifies / Direct strategic confrontation with Pembroke opens
+    historical_rival = PEM #Pembroke / House of Marshal
+}
+1215.5.3 = {
+    #Llywelyn ab Iorwerth (Llywelyn the Great / Prince of Wales)
+    monarch = {
+        name = "Llywelyn I"
+        dynasty = "Aberffraw"
+        birth_date = 1173.1.1
+        adm = 5
+        dip = 6 #Masterful international diplomat who forged ties with the Pope and France
+        mil = 5 #Phenomenal military strategist who completely unified the Welsh factions
+    }
+    #Joan, Lady of Wales (Legitimated daughter of King John of England)
+    queen = {
+        country_of_origin = ENG
+        name = "Joan"
+        dynasty = "Plantagenet" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1191.1.1
+        death_date = 1237.2.2
+        female = yes
+        adm = 4 #Highly politically capable mediator who repeatedly stopped full royal invasions
+        dip = 5
+        mil = 1
+    }
+    #Dafydd ap Llywelyn (Llywelyn's legitimate son through Joan / Future Prince of Wales)
+    heir = {
+        name = "Dafydd"
+        monarch_name = "Dafydd I"
+        dynasty = "Aberffraw" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1212.1.1 #We have burger all - Prussia
+        death_date = 1246.2.25
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 4 #Fiercely defended the realm against Henry III's early campaigns
+    }
+}
+1283.1.1 = {
+    #Treaty of Aberconwy / Fall of the House of Aberffraw and English conquest
+    remove_historical_rival = CST
+    remove_historical_rival = M0R
+    remove_historical_rival = PEM
+    #The existential rivalry with ENG remains active to simulate Welsh unrest
+}
+1337.5.24 = {
+    #Outbreak of the Hundred Years' War / Welsh longbow levies integrated to fight France
+    remove_historical_rival = ENG
+    historical_rival = FRA #Focus shifts completely to the French theater
+}
+1444.1.1 = {
+    #Ruler: King Henry VI of Lancaster (Gwynedd fully annexed into the English Principality of Wales)
+    monarch = {
+        name = "Henry VI"
+        dynasty = "Lancaster"
+        birth_date = 1421.12.6
+        adm = 2 #Pious but severely weak administration, setting up the Wars of the Roses
+        dip = 2
+        mil = 1
+    }
+    #Margaret of Anjou (The 'French She-Wolf')
+    queen = {
+        country_of_origin = FRA
+        name = "Marguerite"
+        dynasty = "d'Anjou" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1430.3.23
+        death_date = 1482.8.25
+        female = yes
+        adm = 4 #Aggressive, highly capable political manager of the Lancastrian faction
+        dip = 3
+        mil = 4
+    }
+    #Edward of Westminster, Prince of Wales
+    heir = {
+        name = "Edward"
+        monarch_name = "Edward IV"
+        dynasty = "Lancaster" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1444.1.1
+        death_date = 1471.5.4
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+

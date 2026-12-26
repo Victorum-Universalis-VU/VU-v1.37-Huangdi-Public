@@ -1,0 +1,23 @@
+#SVJ - Srivijaya
+government = monarchy
+add_government_reform = mandala_reform #VU 2026-10-28: 1215 reform
+government_rank = 8 #Raja
+primary_culture = malayan
+add_accepted_culture = sumatran
+religion = mahayana
+technology_group = chinese
+capital = 2677 #VU 2026-10-28: 1215 capital
+
+#VU 2026-10-28 (Maritime SE Asia 1215):
+#Srivijaya-Malayu: the 1183 Grahi inscription names Maharaja Srimat Trailokyaraja Maulibhusana Varmadeva; the 1215 ruler is not documented - VERIFY. Zhao Rugua (1225) lists Srivijaya's dependencies: Pahang, Terengganu, Langkasuka, Kelantan, Tambralinga, Grahi, Lamuri, Sunda...
+1183.1.1 = {
+	monarch = {
+		name = "Trailokyaraja"
+		dynasty = "Mauli"
+		adm = 3
+		dip = 4
+		mil = 2
+	}
+}
+1444.1.1 = { add_government_reform = plutocratic_reform }
+

@@ -1,0 +1,104 @@
+#CREATED BY DARTH MODUS for VU v1.37.*
+namespace = vu_papal_interdict
+
+#The Pope Demands Obedience - The Interdict of London
+country_event = {
+    id = vu_papal_interdict.1
+    title = vu_papal_interdict.1.t
+    desc = { #VU 2026-10-31: England defied the papal ANNULMENT of Magna Carta (vu_magna_carta.3) - its own text
+        trigger = { has_country_flag = vu_defied_papal_annulment }
+        desc = vu_papal_interdict.1.desc_annulment
+    }
+    desc = {
+        trigger = { NOT = { has_country_flag = vu_defied_papal_annulment } }
+        desc = vu_papal_interdict.1.desc
+    }
+    picture = VU_PAPAL_INTERDICT_eventPicture
+
+    is_triggered_only = yes #Fired explicitly by a follow-up date check or Option B delay
+
+    trigger = {
+        tag = ENG
+        OR = {
+            has_country_modifier = vu_tyrannical_royal_isolation #repudiated Lambeth (vu_magna_carta.1)
+            has_country_flag = vu_defied_papal_annulment #VU 2026-10-31: defied the annulment of Magna Carta (vu_magna_carta.3)
+        }
+        exists = PAP
+    }
+
+    #Option A: Bow to Rome and Accept Penance
+    option = {
+        name = vu_papal_interdict.1.a
+        ai_chance = { factor = 40 }
+
+        add_stability = -1
+        add_prestige = -20
+        add_papal_influence = 20
+
+        #Paying heavy financial penance to the church
+        add_years_of_income = -0.25
+
+        #Removes your tyrannical isolation modifier as the Pope pardons you
+        remove_country_modifier = vu_tyrannical_royal_isolation
+    }
+
+    #Option B: Defy the Holy See! The Church has no power here!
+    option = {
+        name = vu_papal_interdict.1.b
+        ai_chance = { factor = 60 }
+
+        add_stability = -2
+        add_war_exhaustion = 2.0
+
+        #Triggers Little John's uprising exactly 90 days after excommunication
+        country_event = {
+            id = vu_locksley_legend.1
+            days = 90
+        }
+
+        #Applies the full nationwide crushing interdict penalties
+        add_country_modifier = {
+            name = vu_papal_interdict_active
+            duration = 1825
+        }
+
+        #---DYNAMIC SPREAD ENGINES: EXCOMMUNICATING THE COALITION TAGS---
+        #This targets the exact rebel baronies and French invaders
+        every_country = {
+            limit = {
+                OR = {
+                    tag = EKT #Earldom of Kent
+                    tag = ENL #Rebel Baron Core
+                    tag = WNR #Winchester Rebels
+                    tag = GLR #Gloucester Lordship
+                    tag = CL4 #House of Clare
+                    tag = BR0 #Brycheiniog / Braose
+                    tag = HFD #House of Bohun
+                    tag = FRA #Kingdom of France
+                    tag = NOL #Northumberland
+                }
+            }
+            add_country_modifier = {
+                name = vu_marcher_interdict_punishment
+                duration = 730
+            }
+        }
+
+        #This targets the independent Celtic alliances
+        every_country = {
+            limit = {
+                OR = {
+                    tag = GND #Principality of Gwynedd
+                    tag = DEH #Principality of Deheubarth
+                    tag = PWF #Powys Fadog
+                    tag = SCO #Kingdom of Scotland
+                    tag = TYR #Kingdom of Tyrone
+                }
+            }
+            add_country_modifier = {
+                name = vu_celtic_interdict_punishment
+                duration = 730
+            }
+        }
+    }
+}

@@ -1,0 +1,62 @@
+#146 - Athens
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Athens"
+is_city = yes
+
+#Province Culture
+culture = greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = dyes			#a major city, could have any number of goods including cloth, fish, books, glass, salt, or even silk, though it appears its soaps, dyes, and beauty products were some of the best known.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ATH
+controller = ATH
+add_core = ATH
+
+#Claimants
+add_core = AAT            #Need to make this a formable tag instead of just giving it a core on the province. Giving it a core for now in order to find a solution to the checksum crash. - DM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 7
+base_manpower = 5
+
+#Commerce
+center_of_trade = 3
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Monuments
+#add_permanent_province_modifier = {
+#	name = parthenon_modifier
+#	duration = -1
+#}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+add_permanent_province_modifier = {
+	name = vu_potential_archaeological_dig
+	duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

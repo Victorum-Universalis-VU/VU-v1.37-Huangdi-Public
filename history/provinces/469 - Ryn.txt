@@ -1,0 +1,47 @@
+#469 - Ryn
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ryn"
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OLB
+controller = OLB
+add_core = OLB
+
+#Claimants
+add_core = SCY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1  
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = NOG
+	controller = NOG
+	add_core = NOG
+	remove_core = OLB
+	culture = nogaybak
+} # VU revert to 1444 - DM

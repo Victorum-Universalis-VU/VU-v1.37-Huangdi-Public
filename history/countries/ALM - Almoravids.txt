@@ -1,0 +1,35 @@
+#ALM - Almoravids
+government = monarchy
+add_government_reform = unlocked_islamic_emirate_reform
+government_rank = 5 #Emirate
+primary_culture = moroccan
+religion = sunni
+technology_group = muslim
+capital = 343 #Fez
+
+#History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Yusuf II"
+		#monarch_name = "Yusuf II al-Mustansir"
+		dynasty = "Almohad"
+		birth_date = 1197.1.1
+		death_date = 1224.1.1
+		adm = 1
+		dip = 2
+		mil = 1
+	}
+	# Yusuf II al-Mustansir, Almohad Caliph 1213-1224
+	# A child caliph; effectively ruled through his court officials
+	# Almohad power declining rapidly after the Battle of Las Navas de Tolosa (1212)
+}
+
+#1441.11.01 = {
+#	monarch = {
+#		name = "Regency"
+#		adm = 0
+#		dip = 0
+#		mil = 0
+#		regent = yes
+#	}
+#}

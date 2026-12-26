@@ -1,0 +1,45 @@
+# VU serfdom - see events/vu_pop_influence_events.txt (vu_pop_influence.5-.10)
+
+# Country: lands of the second serfdom - Eastern Europe and the lands east of the Elbe
+vu_serf_east_lands = {
+	capital_scope = {
+		OR = {
+			region = poland_region
+			region = baltic_region
+			region = russia_region
+			region = ruthenia_region
+			region = carpathia_region
+			region = bohemia_region
+			area = east_prussia_area
+			area = west_prussia_area
+			area = neumark_area
+			area = uckermark_area
+			area = mecklenburg_area
+			area = lusatia_area
+			area = silesia_area
+			area = holstein_area
+		}
+	}
+}
+
+# Country: lands of western manorial serfdom
+vu_serf_west_lands = {
+	capital_scope = { superregion = europe_superregion }
+	NOT = { vu_serf_east_lands = yes }
+}
+
+# Country: its peasants are serfs (our chain or the Russian serfdom privileges)
+vu_has_serfdom = {
+	OR = {
+		has_country_flag = vu_serfs_1
+		has_country_flag = enserfed_peasants
+	}
+}
+
+# Country: serfdom of any kind, including the declining kind
+vu_has_any_serfdom = {
+	OR = {
+		vu_has_serfdom = yes
+		has_country_flag = vu_serfs_2
+	}
+}

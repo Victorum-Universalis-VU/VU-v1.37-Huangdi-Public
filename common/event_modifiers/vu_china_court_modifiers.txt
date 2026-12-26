@@ -1,0 +1,165 @@
+# Celestial court modifiers (Sphinxy's China)
+# VU-native rewrite of the court and faction modifiers his China needs.
+# Faction influence goes to his five Confucian schools.
+
+##### Faction demands (events/vu_china_court_events.txt 1-6) #####
+
+# Realism - military demands
+vu_china_realists_granted_titles = {
+	vu_confucian_realism_influence = 0.1
+	max_absolutism = -5
+}
+vu_china_realists_refused_titles = {
+	vu_confucian_realism_influence = -0.1
+	global_unrest = 1
+}
+vu_china_realists_army_reformed = {
+	vu_confucian_realism_influence = 0.1
+	land_maintenance_modifier = 0.1
+}
+vu_china_realists_army_refused = {
+	vu_confucian_realism_influence = -0.1
+	discipline = -0.05
+}
+
+# Idealism - trade demands
+vu_china_idealists_trade_opened = {
+	vu_confucian_idealism_influence = 0.1
+	global_trade_power = 0.05
+	global_foreign_trade_power = 0.15
+}
+vu_china_idealists_trade_refused = {
+	vu_confucian_idealism_influence = -0.1
+	global_unrest = 1
+	global_foreign_trade_power = -0.05
+}
+vu_china_idealists_expeditions_sent = {
+	vu_confucian_idealism_influence = 0.1
+	global_foreign_trade_power = 0.15
+}
+vu_china_idealists_expeditions_refused = {
+	vu_confucian_idealism_influence = -0.1
+	global_unrest = 1
+	global_foreign_trade_power = -0.1
+}
+
+# Classicism - isolationism demand
+vu_china_classicists_isolation = {
+	vu_confucian_classicism_influence = 0.1
+	meritocracy = 1
+	global_unrest = -1
+	global_trade_goods_size_modifier = 0.1
+	global_foreign_trade_power = -0.15
+}
+vu_china_classicists_isolation_refused = {
+	vu_confucian_classicism_influence = -0.1
+	global_unrest = 1.5
+}
+
+# Principlism - census demand
+vu_china_principlists_census = {
+	vu_confucian_principlism_influence = 0.1
+	global_tax_modifier = 0.1
+}
+vu_china_principlists_census_refused = {
+	vu_confucian_principlism_influence = -0.1
+	global_tax_modifier = -0.05
+	global_unrest = 1
+}
+
+##### Emperor events #####
+
+vu_eunuchs_corrupt_the_country = {
+	advisor_cost = 0.25
+	global_tax_modifier = -0.05
+	imperial_mandate = -0.01
+}
+
+vu_purple_turban_rebellion = {
+	imperial_mandate = -0.2
+	reduced_liberty_desire = -5
+	global_unrest = 5
+	harsh_treatment_cost = -0.15
+}
+
+vu_china_falls_behind = {
+	technology_cost = 0.3
+	meritocracy = 1
+	embracement_cost = 0.25
+	vu_confucian_classicism_influence = 0.2
+}
+
+# Cultivationism's outcome: the schools are dissolved
+vu_china_factions_dissolved = {
+	global_unrest = 1
+}
+
+# Cooldown after the Emperor chose to keep the schools
+vu_china_factions_kept = {
+}
+
+vu_shaanxi_earthquake = {
+	local_production_efficiency = -0.8
+	local_tax_modifier = -0.8
+	trade_goods_size_modifier = -0.8
+	trade_value_modifier = -0.5
+}
+
+vu_improved_production = {
+	trade_goods_size = 3
+}
+
+##### Ming Agency interactions (common/government_mechanics/40_vu_ming_agency_mechanic.txt) #####
+
+assemble_cabinet_church = {
+	church_loyalty_modifier = 0.1
+	estate_temple_loyalty_modifier = 0.1	#VU 2026-12: the matching Chinese estate
+	global_missionary_strength = 0.01
+}
+assemble_cabinet_nobles = {
+	nobles_loyalty_modifier = 0.1
+	estate_aristocracy_loyalty_modifier = 0.1	#VU 2026-12: the matching Chinese estate
+	land_morale = 0.05
+}
+assemble_cabinet_burghers = {
+	burghers_loyalty_modifier = 0.1
+	estate_merchants_loyalty_modifier = 0.1	#VU 2026-12: the matching Chinese estate
+	trade_efficiency = 0.05
+}
+assemble_cabinet_eunuch = {
+	eunuchs_loyalty_modifier = 0.1
+	advisor_cost = -0.1
+}
+assemble_cabinet_crown = {
+	max_absolutism = 5
+	administrative_efficiency = 0.02
+}
+assemble_cabinet_regular = {
+	global_unrest = -1
+}
+agency_utilize_the_network = {
+	spy_offence = 0.15
+	diplomatic_reputation = 1
+}
+agency_supervised_production = {
+	production_efficiency = 0.1
+}
+
+##### Harmonization of the new Asian folk faiths #####
+
+harmonized_kirat_mundhum = {
+	global_unrest = -1
+	religion = yes
+}
+harmonized_donyi_polo = {
+	land_attrition = -0.05
+	religion = yes
+}
+harmonized_bathou = {
+	production_efficiency = 0.05
+	religion = yes
+}
+harmonized_sanamahism = {
+	tolerance_heathen = 1
+	religion = yes
+}

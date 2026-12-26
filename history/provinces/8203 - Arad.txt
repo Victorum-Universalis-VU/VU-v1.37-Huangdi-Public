@@ -1,0 +1,36 @@
+#8203 - Arad
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Arad"
+is_city = yes
+
+#Province Culture
+culture = romanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = vodka	#was grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN
+add_core = HUN
+
+#Claimants
+add_core = TRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1

@@ -1,0 +1,33 @@
+#2288 - Kanem
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mao"
+is_city = yes
+
+#Province Culture
+culture = bilala 
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = YAO
+controller = YAO
+add_core = YAO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 6
+base_manpower = 2

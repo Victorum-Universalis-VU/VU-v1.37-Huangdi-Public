@@ -1,0 +1,39 @@
+#5212 - Souss
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Taroudant"
+is_city = yes
+
+#Province Culture
+culture = shilha
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = sugar
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SOS
+controller = SOS
+add_core = SOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 4 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD } # Alhomad territorial lands - By San Felipe
+1444.11.11 = { owner = SOS controller = SOS add_core = SOS remove_core = AMD } # Sus territorial lands - By San Felipe

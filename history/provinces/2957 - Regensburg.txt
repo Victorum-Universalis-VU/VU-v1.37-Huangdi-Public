@@ -1,0 +1,62 @@
+#2957 - Regensburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital	= "Regensburg" 
+is_city = yes
+
+#Province Culture
+culture = bavarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth #Fustians
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = REG
+controller = REG
+add_core = REG
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 16
+base_production = 16			#No longer one the largest city in the Europe, perhaps second to Paris, as it once was (in the 11th century it was considerably larger than even Rome) and also no longer a contender for the title of capital of the HRE, but still quite a metropolis by EM standards, comparable size to Vienna
+base_manpower = 8
+
+#Commerce
+center_of_trade = 5
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_4
+    duration = -1
+}
+add_permanent_province_modifier = {
+	name = vu_potential_archaeological_dig
+	duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Minority Groups
+add_permanent_province_modifier = {
+    name = jewish_population 
+    duration = -1
+}

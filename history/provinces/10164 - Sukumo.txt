@@ -1,0 +1,40 @@
+#10164 - Sukumo (split from 6460, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sukumo"
+is_city = yes
+
+#Province Culture
+culture = shikoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = whaling
+
+#Default (1215.5.3: Sasaki shugo (Hirotsuna Nagato, Sadatsuna Iwami, Masayoshi Izumo, Takatsuna Bizen, Tsunetaka Awaji/Awa/Tosa) - VU 2026-10-28)
+owner = SSK
+controller = SSK
+add_core = SSK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = IJI
+	controller = IJI
+	add_core = IJI
+	remove_core = SSK
+	remove_core = HSK
+}

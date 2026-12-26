@@ -1,0 +1,38 @@
+#8277 - Tarlac
+
+#Tarlac
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tarlac"
+is_city = yes
+
+#Province Culture
+culture = pampangan
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TDO
+controller = TDO
+add_core = TDO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2

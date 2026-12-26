@@ -1,0 +1,91 @@
+#ORK - Orkney
+government = monarchy
+add_government_reform = vu_eue_county_reform
+set_government_rank = 4 # County / Jarldom Tier
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+add_accepted_culture = gallgaidheil
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+historical_rival = CBE
+capital = 369 #Orkney
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this date, Orkney operates as a semi-independent,
+    # highly autonomous Norse-Gaelic maritime jarldom/earldom. While technically owing nominal
+    # allegiance to Norway, it ruled its islands like a sovereign realm.
+    # Using line 15 of your master sheet (Independent County / Jarldom Tier):
+    historical_rival = CT5 # Caithness / Competitive mainland Scottish regional rival
+    historical_rival = LOI # Shetland / Competitive northern island territory maritime friction
+    historical_friend = NOR # Kingdom of Norway / Strategic ancestral northern overlord and cultural anchor
+
+    monarch = {
+        name = "Jon"
+        monarch_name = "Jon I"
+        dynasty = "Haraldsson"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Magnus"
+        monarch_name = "Magnus I"
+        dynasty = "Haraldsson"
+        birth_date = 1202.1.1
+        death_date = 1239.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Scapa Flow Longship Captain"
+        type = general
+        manuever = 5 # Elite naval navigation through hazardous northern channels, firths, and rocky sounds
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Orkney is ruled by the Sinclair dynasty.
+    # It exists as an autonomous peerage domain under the personal union or high subject protection
+    # of the Kalmar Union / Norway, right before its formal transfer to Scotland.
+    # Instantiating the Subject County/Earldom layout from your master reference matrix:
+    historical_rival = CT5 # Caithness / Intermittent territorial and administrative custom disputes
+    historical_friend = DAN # Kingdom of Denmark / Sovereign Kalmar Union protector holding the crown rights
+
+    monarch = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "Sinclair"
+        birth_date = 1410.1.1
+        adm = 5
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "Sinclair"
+        birth_date = 1435.1.1
+        death_date = 1484.5.10
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "William Sinclair"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 3
+    }
+}

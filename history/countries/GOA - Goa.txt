@@ -1,0 +1,124 @@
+#GOA - Goa
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = portugese
+capital = 2030 #Goa
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR GOA
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling / Alternative Horizon)
+    #Deeply isolated Christian maritime outpost facing aggressive regional Indian dynastic networks
+    historical_rival = BAH #Bahmanis / Alternative future mainland Islamic sultanate threat
+    historical_rival = VIJ #Vijayanagar / Encroaching southern regional Hindu empire
+    historical_friend = POR #Kingdom of Portugal / Distant maritime ancestral sovereign ally
+
+    #Ruler: Afonso I (Afonso de Albuquerque lineage baseline anchoring early naval outposts)
+    monarch = {
+        name = "Afonso"
+        monarch_name = "Afonso I"
+        dynasty = "de Albuquerque"
+        birth_date = 1172.4.15
+        adm = 4 #Shrewd administrator managing complex Indian Ocean trade customs and dockyards
+        dip = 4 #Elite diplomatic operator managing complex truces with local mainland rajahs
+        mil = 4 #Hardened coastal commander veteran in heavy stone fortress curtain-wall design
+    }
+
+    #Queen Consort: Doña Maria (Ties to high-prestige metropolitan Portuguese noble lines)
+    queen = {
+        country_of_origin = POR
+        name = "Maria"
+        dynasty = "de Albuquerque"
+        birth_date = 1180.9.12
+        death_date = 1240.11.20
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+
+    #Heir: Francisco (Groomed maritime successor trained in high-tier fleet logistics)
+    heir = {
+        name = "Francisco"
+        monarch_name = "Francisco I"
+        dynasty = "de Albuquerque"
+        birth_date = 1198.1.1
+        death_date = 1254.5.14
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Capable young officer trained extensively to defend vulnerable river estuary lines
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Afonso de Albuquerque personally commanding the frontline fleet marine vanguard squads
+    leader = {
+        name = "Afonso de Albuquerque"
+        type = general
+        manuever = 4 #Superb operational navigation through complex tropical coastlines and river mouths
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #The crown jewel center point of the Estado da Índia maritime trading networks
+    historical_rival = BAH #Bahmanis / Primary aggressive mainland Muslim sultanate adversary
+    historical_friend = POR #Kingdom of Portugal / Crucial ancestral lifeline and direct naval base supply
+
+    #Ruler: Francisco II (Francisco de Almeida, legendary state organizer and military vanguard)
+    monarch = {
+        name = "Francisco"
+        monarch_name = "Francisco II"
+        dynasty = "de Almeida"
+        birth_date = 1410.3.15
+        adm = 4 #Astute financial lord who built massive spice shipping houses and centralized customs
+        dip = 4 #Shrewd negotiator who securely anchored the outpost within global maritime loops
+        mil = 5 #Legendary operational tactical genius who completely smashed rival coalition fleets
+    }
+
+    #Queen Consort: Beatriz da Silva (Bringing vital political weight from high court lineages)
+    queen = {
+        country_of_origin = POR
+        name = "Beatriz"
+        dynasty = "da Silva"
+        birth_date = 1418.1.5
+        death_date = 1475.6.30
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Lopo (Lopo Soares de Albergaria, rising judicial and naval court successor)
+    heir = {
+        name = "Lopo"
+        monarch_name = "Lopo I"
+        dynasty = "de Albergaria"
+        birth_date = 1424.8.22
+        death_date = 1489.4.18
+        claim = 95
+        adm = 4 #Highly disciplined legal manager trained in high-tier maritime trade laws
+        dip = 4
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #The elite Francisco de Almeida active in the field as one of the premier generals of the era
+    leader = {
+        name = "Francisco de Almeida"
+        type = general
+        manuever = 3
+        fire = 2
+        shock = 5 #Fearsome shock leader who famously broke coastal defensive line square arrays
+        siege = 2
+    }
+}

@@ -1,0 +1,40 @@
+#GDH - Gandersheim
+graphical_culture = westerngfx
+
+color = { 50  0  100 }
+
+historical_idea_groups = {
+	administrative_ideas
+	defensive_ideas
+	trade_ideas
+	economic_ideas
+	offensive_ideas
+	quality_ideas
+	expansion_ideas
+	influence_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Placeholder #0" = 100
+}
+
+leader_names = {
+	"von Hohenzollern" "von Wettin" "von Wittelsbach" "von der Recke" "von Plettenberg" "von Galen" "von Mengede" "von Vietinghoff" "von Tiesenhausen" "von Ungern" "von Rosen" "von Bismarck" "von Moltke" "von Bulow"
+}
+
+ship_names = {
+	"Der Greif" "Sankt Georg" "Die Hoffnung" "Der Adler" "Die Krone" "Der Lowe" "Sankt Marien" "Der Schwan" "Die Mowe" "Der Pelikan" "Der Bar" "Die Eintracht" "Der Kurfurst" "Die Stadt"
+}
+
+army_names = {
+	"Armee von $PROVINCE$"
+}
+fleet_names = {
+	"Flotte von $PROVINCE$"
+}

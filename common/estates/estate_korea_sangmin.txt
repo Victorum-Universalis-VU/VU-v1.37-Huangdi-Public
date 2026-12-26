@@ -1,0 +1,79 @@
+# VU 2026-12: Korean estate, built out from Sphinxy's placeholder. Sources: vu_dev_notes/estates_sources.md
+estate_korea_sangmin = {
+	icon = 12
+
+	trigger = {
+		vu_has_korean_estates = yes
+	}
+
+	# These scale with loyalty & power
+	country_modifier_happy = {
+		global_manpower_modifier = 0.1
+		production_efficiency = 0.05
+		global_unrest = -1
+	}
+	country_modifier_neutral = {
+		global_manpower_modifier = 0.05
+	}
+	country_modifier_angry = {
+		global_manpower_modifier = -0.15
+		global_unrest = 3
+		production_efficiency = -0.05
+	}
+
+	land_ownership_modifier = {
+	}
+
+	province_independence_weight = {
+		factor = 1
+	}
+
+	# Influence and loyalty
+	base_influence = 10
+	influence_modifier = {
+		desc = EST_VAL_OTHER_ESTATE_IN_POWER
+		trigger = {
+			OR = {
+				has_disaster = estate_nobility_disaster
+				has_disaster = estate_church_disaster
+				has_disaster = estate_burghers_disaster
+			}
+		}
+		influence = -40
+	}
+	loyalty_modifier = {
+		desc = EST_VAL_KOR_WAR_EXHAUSTION_LOY
+		trigger = {
+			war_exhaustion = 5
+		}
+		loyalty = -10
+	}
+	loyalty_modifier = {
+		desc = EST_VAL_KOR_FAMINE_LOY
+		trigger = {
+			NOT = { stability = 0 }
+		}
+		loyalty = -5
+	}
+
+	privileges = {
+		estate_korea_sangmin_gunpo
+		estate_korea_sangmin_gyunyeokbeop
+		estate_korea_sangmin_licensed_shops
+		estate_korea_sangmin_free_commerce
+		estate_korea_sangmin_periodic_markets
+		estate_korea_sangmin_gaeseong_merchants
+		estate_korea_sangmin_ginseng
+		estate_korea_sangmin_corvee
+		estate_korea_sangmin_relief_granaries
+		estate_korea_sangmin_sinmungo
+		estate_korea_sangmin_dure
+		estate_korea_sangmin_artisan_registers
+	}
+
+	agendas = {
+	}
+
+	color = { 150 130 70 }
+	influence_from_dev_modifier = 1.0
+}

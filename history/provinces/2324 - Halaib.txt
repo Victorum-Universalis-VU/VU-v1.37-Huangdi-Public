@@ -1,0 +1,33 @@
+#2324 - Halaib
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hala'ib"
+is_city = yes
+
+#Province Culture
+culture = beja
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BEJ
+controller = BEJ
+add_core = BEJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 1 
+base_tax = 1  
+base_production = 1 

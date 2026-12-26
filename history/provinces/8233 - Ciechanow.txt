@@ -1,0 +1,35 @@
+#8233 - Ciechanow
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ciechanów"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MAZ
+controller = MAZ
+add_core = MAZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 1
+base_manpower = 2
+
+1444.11.11 = { owner = VVW controller = VVW add_core = VVW }

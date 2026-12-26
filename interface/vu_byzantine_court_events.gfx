@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "BYZ_COURT_eventPicture"
+        texturefile = "gfx/event_pictures/vu_byzantine_court_events/BYZ_COURT_eventPicture.dds"
+    }
+    spriteType = {
+        name = "BYZ_BYZANTINE_EMPEROR_eventPicture"
+        texturefile = "gfx/event_pictures/vu_byzantine_court_events/BYZ_BYZANTINE_EMPEROR_eventPicture.dds"
+    }
+}

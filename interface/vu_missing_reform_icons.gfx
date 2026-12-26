@@ -1,0 +1,66 @@
+spriteTypes = {
+    spriteType = {
+        name = "government_reform_vu_adal_conquering_sultanate_reform"
+        texturefile = "gfx/interface/government_reform_icons/vu_adal_conquering_sultanate_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_anglo_welsh_empire_reform"
+        texturefile = "gfx/interface/government_reform_icons/vu_anglo_welsh_empire_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_bosnian_kingdom_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_bosnian_kingdom_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_galician_honorias_reform"
+        texturefile = "gfx/interface/government_reform_icons/galician/vu_galician_honorias_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_government_empire_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_government_empire_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_iroquois_confederacy_member"
+        texturefile = "gfx/interface/government_reform_icons/native_american/vu_iroquois_confederacy_member.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_japanese_colony_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_japanese_colony_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_japanese_governate_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_japanese_governate_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_japanese_protectorate_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_japanese_protectorate_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_japanese_warlord_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_japanese_warlord_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_persian_shadom_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_persian_shadom_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_prince_pencil_reform_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_prince_pencil_reform_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_reformed_soldiers_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_reformed_soldiers_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_skanderbeg_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_skanderbeg_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_vu_tribal_federation_reform"
+        texturefile = "gfx/interface/government_reform_icons/missing_icons/vu_tribal_federation_reform.dds"
+    }
+    spriteType = {
+        name = "government_reform_Selim_3"
+        texturefile = "gfx/interface/government_reform_icons/Selim_3.dds"
+    }
+}

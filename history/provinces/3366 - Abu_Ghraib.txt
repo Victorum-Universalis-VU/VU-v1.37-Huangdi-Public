@@ -1,0 +1,51 @@
+#3366 - Abu_Ghraib
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Abu Ghraib"
+is_city = yes
+
+#Province Culture
+culture = al_iraqiya_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = olive_oil
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ABA
+controller = ABA
+add_core = ABA
+
+#Claimants
+add_core = AKD
+add_core = IRQ
+add_core = TIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1405.1.1 = { owner = QAR controller = QAR add_core = QAR } # The Qara Koyunlu
+1440.1.1 = {
+	revolt = {
+		type = noble_rebels
+		size = 0
+	}
+	unrest = 5
+	controller = REB
+}

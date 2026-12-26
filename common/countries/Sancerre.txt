@@ -1,0 +1,42 @@
+#SCC - Sancerre
+graphical_culture = westerngfx
+
+color = { 105  60  140 }
+
+historical_idea_groups = {
+	administrative_ideas
+	defensive_ideas
+	economic_ideas
+	diplomatic_ideas
+	offensive_ideas
+	trade_ideas
+	quality_ideas
+	influence_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Louis #0" = 60 "Etienne #0" = 40 "Guillaume #0" = 40 "Jean #0" = 40 "Thibaut #0" = 30
+	"Henri #0" = 30 "Guy #0" = 20 "Robert #0" = 20 "Eudes #0" = 10 "Renaud #0" = 10
+	"Philippe #0" = 10 "Gaucher #0" = 10 "Beraud #0" = 5 "Marguerite #0" = -1 "Marie #0" = -1
+}
+
+leader_names = {
+	"de Sancerre" "de Champagne" "de Blois" "de Bar" "de Donzy" "de Courtenay" "de Mello" "de Vierzon" "de Chatillon" "de Nevers" "de Bourgogne"
+}
+
+ship_names = {
+	Loire Sancerre Cher "Saint-Satur" Chavignol Vierzon Bourges Nevers Gien Cosne Berry
+}
+
+army_names = {
+	"Armée de $PROVINCE$"
+}
+fleet_names = {
+	"Flotte de $PROVINCE$"
+}

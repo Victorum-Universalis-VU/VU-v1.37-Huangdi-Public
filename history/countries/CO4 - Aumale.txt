@@ -1,0 +1,71 @@
+#CO4 - Aumale
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+primary_culture = cosmopolitan_french
+add_accepted_culture = normand_UKS
+add_accepted_culture = normand
+religion = catholic
+technology_group = french_tech_group
+unit_type = western
+capital = 8438 # Aumale
+
+national_focus = DIP
+
+#History by DM
+1214.1.1 = {
+    historical_rival = ENG # Kingdom of England / Persistent Anglo-Norman border checkpoint friction
+    historical_friend = FRA # Kingdom of France / Core Capetian sovereign defender
+
+    monarch = {
+        name = "William III"
+        dynasty = "de Forz"
+        birth_date = 1190.01.01
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "William de Forz"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+#History by DM
+1444.1.1 = {
+    historical_rival = ENG # Kingdom of England / Active operational focus to repel English forces
+    historical_friend = FRA # Kingdom of France / Appanage alignment with the Valois-Lorraine branch
+
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "de Lorraine"
+        birth_date = 1393.1.1
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Rene"
+        monarch_name = "Rene I"
+        dynasty = "de Lorraine"
+        birth_date = 1409.1.16
+        death_date = 1480.7.10
+        claim = 95
+        adm = 4
+        dip = 5
+        mil = 4
+    }
+    leader = {
+        name = "Bresle Pass Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

@@ -1,0 +1,99 @@
+#VU - Parliament decisions (Darth Modus, 2026-10-14)
+# Unlocked by the advisory events vu_english_parliament.1 (1265, "Montfort's Parliament") and
+# vu_irish_parliament.1 (1297, "The Parliament of Ireland"). DON'T RAILROAD: the player chooses
+# whether and when to summon a Parliament, but ONLY WITHIN ITS HISTORICAL WINDOW (Modus, 2026-10-14):
+# England 1265-1340, Ireland 1297-1493 (Wogan's Parliament). After that the decision disappears for player and AI.
+# Effects moved here from the old accept options of those events.
+
+country_decisions = {
+
+	vu_english_issue_writs_of_summons = {
+		color = { 110 0 140 } #VU 2026-10-17 (Modus): stands out - same purple as the Parliament acts (ParliamentActions.txt)
+		major = yes
+		potential = {
+			tag = ENG
+			has_country_flag = vu_english_parliament_advised
+			NOT = { is_year = 1341 } #window 1265-1340: from 1341 the Commons sat apart - Parliament long established
+			NOT = { has_country_flag = vu_has_own_parliament }
+		}
+		allow = {
+			NOT = { has_country_flag = vu_has_own_parliament }
+			has_reform = vu_eng_baronial_council_reform #VU 2026-10-31 (Modus): Parliament follows the Council of 15 - one council at a time
+		}
+		effect = {
+			add_legitimacy = 10
+			add_prestige = 10
+			add_adm_power = 100
+			set_country_flag = vu_has_own_parliament
+			hidden_effect = {
+				set_global_flag = vu_english_parliament_exists
+			}
+			remove_government_reform = vu_eng_baronial_council_reform #the Council of 15. VU 2026-10-17: remove first - replacing it in place showed a 'Government Reform abolished' popup
+			add_government_reform = vu_eng_parliament_reform #replaces the Council of 15 (same tier 2)
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	vu_irish_summon_knights_of_the_shires = {
+		color = { 110 0 140 } #VU 2026-10-17 (Modus): stands out - same purple as the Parliament acts (ParliamentActions.txt)
+		major = yes
+		potential = {
+			tag = ANI
+			has_country_flag = vu_irish_parliament_advised
+			NOT = { is_year = 1494 } #window 1297-1493: Poynings' Law (1494) subordinated the Irish Parliament to England
+			NOT = { has_country_flag = vu_has_own_parliament }
+		}
+		allow = {
+			NOT = { has_country_flag = vu_has_own_parliament }
+		}
+		effect = {
+			add_legitimacy = 10
+			add_prestige = 10
+			add_adm_power = 50
+			add_country_modifier = {
+				name = vu_parliament_of_ireland_summoned
+				duration = -1
+			}
+			set_country_flag = vu_has_own_parliament
+			hidden_effect = {
+				set_global_flag = vu_parliament_of_ireland_exists
+			}
+			remove_government_reform = vu_irish_justiciars_council_reform #VU 2026-10-17: remove first - replacing it in place showed a 'Government Reform abolished' popup
+			add_government_reform = vu_irish_parliament_reform
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	vu_sco_summon_the_three_estates = {
+		#VU 2026-10-30: unlocked by vu_scottish_parliament.1 (1293). Window 1293-1707: the Union with England ended the Parliament of Scotland
+		color = { 110 0 140 } #same purple as the other Parliament decisions
+		major = yes
+		potential = {
+			tag = SCO
+			has_country_flag = vu_scottish_parliament_advised
+			NOT = { is_year = 1708 }
+			NOT = { has_country_flag = vu_has_own_parliament }
+		}
+		allow = {
+			NOT = { has_country_flag = vu_has_own_parliament }
+		}
+		effect = {
+			add_legitimacy = 10
+			add_prestige = 10
+			add_adm_power = 50
+			set_country_flag = vu_has_own_parliament
+			if = { #VU 2026-10-31: remove the King's Council first (no 'reform abolished' popup) - one council at a time
+				limit = { has_reform = vu_sco_kings_council_reform }
+				remove_government_reform = vu_sco_kings_council_reform
+			}
+			add_government_reform = vu_sco_three_estates_reform
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

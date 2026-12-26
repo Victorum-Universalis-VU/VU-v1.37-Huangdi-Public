@@ -1,0 +1,156 @@
+#PAL - Palatinate
+government = monarchy
+add_government_reform = vu_unlocked_eue_county_palatinate_reform
+government_rank = 4 #County
+primary_culture = franconian
+add_accepted_culture = bavarian
+add_accepted_culture = hessian
+religion = catholic
+elector = yes
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 77	# Pfalz
+historical_rival = BAV
+historical_rival = ING
+historical_rival = LBV
+historical_rival = UBV
+
+#Austrian tags
+historical_rival = AUE
+historical_rival = AUH
+historical_rival = AUT
+historical_rival = BRX
+historical_rival = BSN
+historical_rival = CR1
+historical_rival = GRZ
+historical_rival = HAB
+historical_rival = HLR
+historical_rival = SH1
+historical_rival = STY
+historical_rival = TIR
+historical_rival = TNT
+historical_rival = VOR
+
+#History by DM
+1215.1.1 = {
+    # 1215 Baseline Alignment: Independent County/Palatinate Tier matching top header defaults
+    # Setting regional local rivals to balance the Rhenish framework
+    historical_rival = WBG # Prince-Bishopric of Würzburg / Franconian neighbor friction
+    historical_rival = ODN # Abbacy of Odenheim / Local southwestern competitive theocrat
+    historical_friend = FRA # Kingdom of France / Traditional western geopolitical shield
+
+    monarch = {
+        name = "Ludwig"
+        monarch_name = "Ludwig I"
+        dynasty = "von Wittelsbach"
+        birth_date = 1173.12.23
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Otto"
+        monarch_name = "Otto II"
+        dynasty = "von Wittelsbach"
+        birth_date = 1206.4.7
+        death_date = 1253.11.29
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Ludwig der Kelheimer"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1398.1.6 = {
+    monarch = {
+        name = "Rupert III"
+        dynasty = "von Wittelsbach"
+        birth_date = 1352.5.5
+        adm = 0
+        dip = 3
+        mil = 1
+    }
+    heir = {
+        name = "Ludwig"
+        monarch_name ="Ludwig III"
+        dynasty = "von Wittelsbach"
+        birth_date = 1378.1.23
+        death_date = 1436.12.30
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+}
+
+1410.5.18 = {
+    monarch = {
+        name = "Ludwig III"
+        dynasty = "von Wittelsbach"
+        birth_date = 1378.1.23
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+}
+
+1424.1.1 = {
+    heir = {
+        name = "Ludwig"
+        monarch_name = "Ludwig IV"
+        dynasty = "von Wittelsbach"
+        birth_date = 1424.1.1
+        death_date = 1449.8.13
+        claim = 95
+        adm = 1
+        dip = 3
+        mil = 1
+    }
+}
+
+1436.12.30 = {
+    monarch = {
+        name = "Ludwig IV"
+        dynasty = "von Wittelsbach"
+        birth_date = 1424.1.1
+        adm = 1
+        dip = 3
+        mil = 1
+    }
+    heir = {
+        name = "Friedrich"
+        monarch_name = "Friedrich I"
+        dynasty = "von Wittelsbach"
+        birth_date = 1425.8.1
+        death_date = 1476.12.12
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 4
+    }
+    clear_scripted_personalities = yes
+    add_ruler_personality = bold_fighter_personality
+}
+
+1445.10.18 = {
+    queen = {
+        country_of_origin = SAV
+        name = "Margaret"
+        dynasty = "di Savoia"
+        birth_date = 1420.8.7
+        death_date = 1479.9.30
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+}

@@ -1,0 +1,36 @@
+#7997 - Rohan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pontivy"
+is_city = yes
+
+#Province Culture
+culture = celtic_breton_culture #Was breton
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = tin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRI
+controller = BRI
+add_core = BRI
+
+#Claimants
+add_core = ROH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2

@@ -1,0 +1,48 @@
+#7142 - Korce
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Korce"
+is_city = yes
+
+#Province Culture
+culture = albanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = beer			#Anachronistic, but a beer province looks good in the region and the area is known today for its beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUR
+controller = TUR
+add_core = TUR
+
+#Claimants
+add_core = ALB
+add_core = EPI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = EPI controller = EPI add_core = EPI } # Epirus territorial lands - By San Felipe
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR add_core = BYZ } # Turkish territorial lands - By San Felipe

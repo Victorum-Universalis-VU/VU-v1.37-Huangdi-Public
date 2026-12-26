@@ -1,0 +1,33 @@
+#7167 - Misamis Oriental
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Himologan"
+is_city = yes
+
+#Province Culture
+culture = visayan
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = diamonds
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BTU
+controller = BTU
+add_core = BTU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2

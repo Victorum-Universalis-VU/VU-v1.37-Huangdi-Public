@@ -1,0 +1,43 @@
+#7048 - Tortona
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tortona"
+is_city = yes
+
+#Province Culture
+culture = romagnan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TTN
+controller = TTN
+add_core = TTN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1347.1.1 = {
+	# Gradually comes under Visconti domination
+	owner = MLO
+	controller = MLO
+	add_core = MLO
+} 

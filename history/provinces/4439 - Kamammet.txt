@@ -1,0 +1,41 @@
+#4439 - Khamammet
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Khamammet"
+is_city = yes
+
+#Province Culture
+culture = telegu
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = dyes
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TLG
+controller = TLG
+add_core = TLG
+
+#Claimants
+add_core = GOC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

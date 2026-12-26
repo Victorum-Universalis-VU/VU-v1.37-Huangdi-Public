@@ -1,0 +1,61 @@
+#679 - Chengdu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chengdu"
+is_city = yes
+
+#Province Culture
+culture = sichuanese
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = silk
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JIN
+controller = JIN
+add_core = JIN
+
+#Claimants
+add_core = CXI
+add_core = SHU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 25
+base_production = 25
+base_manpower = 12
+
+#Commerce
+center_of_trade = 5
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+extra_cost = 16 #More than 1 Weisuo
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+# Chengdu was in Southern Song Sichuan in 1215.
+1215.5.3 = { owner = SNG controller = SNG add_core = SNG remove_core = JIN }
+
+1444.11.11 = {
+	remove_core = SNG
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = CXI
+	remove_core = JIN
+} # VU revert to 1444 - DM

@@ -1,0 +1,710 @@
+# Celestial court events (Sphinxy's China)
+# VU-native rewrite of the court events his China was built around.
+# Events 1-6: demands of his five Confucian schools.
+#   Realism = military, Idealism = trade, Principlism = census, Classicism = isolationism.
+# Events 11-23: the Celestial Emperor.
+#   Cultivationism in power can dissolve the schools (21); they re-form 25 years later (12).
+
+namespace = vu_china_court
+
+#### Realism ####
+country_event = {
+	id = vu_china_court.1
+	title = vu_china_court.1.t
+	desc = vu_china_court.1.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		has_reform = celestial_empire
+		is_emperor_of_china = yes
+		has_faction = vu_confucian_realism
+		NOT = { has_country_modifier = vu_china_realists_granted_titles }
+		NOT = { has_country_modifier = vu_china_realists_refused_titles }
+	}
+
+	mean_time_to_happen = {
+		months = 200
+		modifier = {
+			factor = 0.8
+			NOT = { stability = 0 }
+		}
+	}
+
+	option = {
+		name = vu_china_court.1.a
+		add_country_modifier = {
+			name = vu_china_realists_granted_titles
+			duration = 3650
+		}
+	}
+	option = {
+		name = vu_china_court.1.b
+		add_country_modifier = {
+			name = vu_china_realists_refused_titles
+			duration = 3650
+		}
+	}
+}
+
+country_event = {
+	id = vu_china_court.2
+	title = vu_china_court.2.t
+	desc = vu_china_court.2.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		has_reform = celestial_empire
+		is_emperor_of_china = yes
+		has_faction = vu_confucian_realism
+		NOT = { has_country_modifier = vu_china_realists_army_reformed }
+		NOT = { has_country_modifier = vu_china_realists_army_refused }
+	}
+
+	mean_time_to_happen = {
+		months = 200
+		modifier = {
+			factor = 0.8
+			NOT = { stability = 0 }
+		}
+	}
+
+	option = {
+		name = vu_china_court.2.a
+		add_country_modifier = {
+			name = vu_china_realists_army_reformed
+			duration = 3650
+		}
+	}
+	option = {
+		name = vu_china_court.2.b
+		add_country_modifier = {
+			name = vu_china_realists_army_refused
+			duration = 3650
+		}
+	}
+}
+
+#### Idealism ####
+country_event = {
+	id = vu_china_court.3
+	title = vu_china_court.3.t
+	desc = vu_china_court.3.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		has_reform = celestial_empire
+		is_emperor_of_china = yes
+		has_faction = vu_confucian_idealism
+		NOT = { has_country_modifier = vu_china_idealists_trade_opened }
+		NOT = { has_country_modifier = vu_china_idealists_trade_refused }
+	}
+
+	mean_time_to_happen = {
+		months = 200
+		modifier = {
+			factor = 0.8
+			NOT = { stability = 0 }
+		}
+	}
+
+	option = {
+		name = vu_china_court.3.a
+		add_country_modifier = {
+			name = vu_china_idealists_trade_opened
+			duration = 3650
+		}
+	}
+	option = {
+		name = vu_china_court.3.b
+		add_country_modifier = {
+			name = vu_china_idealists_trade_refused
+			duration = 3650
+		}
+	}
+}
+
+country_event = {
+	id = vu_china_court.4
+	title = vu_china_court.4.t
+	desc = vu_china_court.4.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		has_reform = celestial_empire
+		is_emperor_of_china = yes
+		has_faction = vu_confucian_idealism
+		NOT = { has_country_modifier = vu_china_idealists_expeditions_sent }
+		NOT = { has_country_modifier = vu_china_idealists_expeditions_refused }
+	}
+
+	mean_time_to_happen = {
+		months = 200
+		modifier = {
+			factor = 0.8
+			NOT = { stability = 0 }
+		}
+	}
+
+	option = {
+		name = vu_china_court.4.a
+		add_treasury = -400
+		add_country_modifier = {
+			name = vu_china_idealists_expeditions_sent
+			duration = 3650
+		}
+	}
+	option = {
+		name = vu_china_court.4.b
+		add_country_modifier = {
+			name = vu_china_idealists_expeditions_refused
+			duration = 3650
+		}
+	}
+}
+
+#### Classicism ####
+country_event = {
+	id = vu_china_court.5
+	title = vu_china_court.5.t
+	desc = vu_china_court.5.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		has_reform = celestial_empire
+		is_emperor_of_china = yes
+		has_faction = vu_confucian_classicism
+		NOT = { has_country_modifier = vu_china_classicists_isolation }
+		NOT = { has_country_modifier = vu_china_classicists_isolation_refused }
+	}
+
+	mean_time_to_happen = {
+		months = 200
+		modifier = {
+			factor = 0.8
+			NOT = { stability = 0 }
+		}
+	}
+
+	option = {
+		name = vu_china_court.5.a
+		add_country_modifier = {
+			name = vu_china_classicists_isolation
+			duration = 3650
+		}
+	}
+	option = {
+		name = vu_china_court.5.b
+		add_country_modifier = {
+			name = vu_china_classicists_isolation_refused
+			duration = 3650
+		}
+	}
+}
+
+#### Principlism ####
+country_event = {
+	id = vu_china_court.6
+	title = vu_china_court.6.t
+	desc = vu_china_court.6.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		has_reform = celestial_empire
+		is_emperor_of_china = yes
+		has_faction = vu_confucian_principlism
+		NOT = { has_country_modifier = vu_china_principlists_census }
+		NOT = { has_country_modifier = vu_china_principlists_census_refused }
+	}
+
+	mean_time_to_happen = {
+		months = 200
+		modifier = {
+			factor = 0.8
+			NOT = { stability = 0 }
+		}
+	}
+
+	option = {
+		name = vu_china_court.6.a
+		add_treasury = -200
+		add_country_modifier = {
+			name = vu_china_principlists_census
+			duration = 3650
+		}
+	}
+	option = {
+		name = vu_china_court.6.b
+		add_country_modifier = {
+			name = vu_china_principlists_census_refused
+			duration = 3650
+		}
+	}
+}
+
+#### The Celestial Emperor ####
+
+# Eunuchs in control of the Emperor
+country_event = {
+	id = vu_china_court.11
+	title = vu_china_court.11.t
+	desc = vu_china_court.11.d
+	picture = ACCUSATION_eventPicture
+	major = yes
+
+	trigger = {
+		ruler_has_personality = naive_personality
+		religion = confucianism
+		culture_group = east_asian
+		has_reform = celestial_empire
+		NOT = { has_country_modifier = vu_eunuchs_corrupt_the_country }
+	}
+
+	mean_time_to_happen = {
+		months = 200
+	}
+
+	option = {
+		name = vu_china_court.11.a
+		add_country_modifier = {
+			name = vu_eunuchs_corrupt_the_country
+			duration = 9125
+		}
+		add_meritocracy = -10
+		add_years_of_income = -0.2
+		add_mandate = -10
+		add_corruption = 5
+	}
+}
+
+# The schools re-form after being dissolved
+country_event = {
+	id = vu_china_court.12
+	title = vu_china_court.12.t
+	desc = vu_china_court.12.d
+	picture = ADVISOR_eventPicture
+
+	trigger = {
+		has_reform = celestial_empire
+		has_country_flag = vu_china_factions_off
+		NOT = { has_country_modifier = vu_china_factions_dissolved }
+	}
+
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = vu_china_court.12.a
+		add_faction = vu_confucian_principlism
+		add_faction = vu_confucian_idealism
+		add_faction = vu_confucian_classicism
+		add_faction = vu_confucian_cultivationism
+		add_faction = vu_confucian_realism
+		clr_country_flag = vu_china_factions_off
+	}
+}
+
+# Purple Turban Rebellion - start
+country_event = {
+	id = vu_china_court.13
+	title = vu_china_court.13.t
+	desc = vu_china_court.13.d
+	picture = COUNTRY_COLLAPSE_eventPicture
+	major = yes
+
+	trigger = {
+		ruler_has_personality = naive_personality
+		religion = confucianism
+		culture_group = east_asian
+		has_reform = celestial_empire
+		tag = MNG
+		NOT = { has_country_modifier = vu_purple_turban_rebellion }
+		NOT = { has_country_flag = vu_purple_turban_rebellion_started }
+		NOT = { has_global_flag = vu_purple_turban_rebellion_happened }
+	}
+
+	mean_time_to_happen = {
+		months = 150
+	}
+
+	option = {
+		name = vu_china_court.13.a
+		add_country_modifier = {
+			name = vu_purple_turban_rebellion
+			duration = 9125
+		}
+		add_meritocracy = -10
+		add_years_of_income = -0.1
+		add_mandate = -5
+		add_corruption = 2
+		set_country_flag = vu_purple_turban_rebellion_started
+		set_global_flag = vu_purple_turban_rebellion_happened
+	}
+}
+
+# Purple Turbans corrupt officials
+country_event = {
+	id = vu_china_court.14
+	title = vu_china_court.14.t
+	desc = vu_china_court.14.d
+	picture = CORRUPTION_eventPicture
+	major = yes
+
+	trigger = {
+		has_reform = celestial_empire
+		has_country_modifier = vu_purple_turban_rebellion
+		NOT = { has_country_flag = vu_purple_turbans_corrupted_officials }
+	}
+
+	mean_time_to_happen = {
+		months = 15
+	}
+
+	option = {
+		name = vu_china_court.14.a
+		add_meritocracy = -10
+		add_years_of_income = -0.35
+		add_corruption = 1
+		set_country_flag = vu_purple_turbans_corrupted_officials
+	}
+	option = {
+		name = vu_china_court.14.b
+		add_meritocracy = -5
+		add_years_of_income = -0.1
+		add_corruption = 5
+		set_country_flag = vu_purple_turbans_corrupted_officials
+	}
+}
+
+# Purple Turbans besiege the capital
+country_event = {
+	id = vu_china_court.15
+	title = vu_china_court.15.t
+	desc = vu_china_court.15.d
+	picture = FORT_eventPicture
+	major = yes
+
+	trigger = {
+		has_reform = celestial_empire
+		has_country_modifier = vu_purple_turban_rebellion
+		NOT = { has_country_flag = vu_purple_turbans_sieged_capital }
+	}
+
+	mean_time_to_happen = {
+		months = 15
+	}
+
+	option = {
+		name = vu_china_court.15.a
+		set_country_flag = vu_purple_turbans_sieged_capital
+		capital_scope = {
+			spawn_rebels = {
+				type = anti_tax_rebels
+				size = 3
+			}
+		}
+	}
+}
+
+# Purple Turbans rise in a province
+country_event = {
+	id = vu_china_court.16
+	title = vu_china_court.16.t
+	desc = vu_china_court.16.d
+	picture = FORT_eventPicture
+	major = yes
+
+	trigger = {
+		has_reform = celestial_empire
+		has_country_modifier = vu_purple_turban_rebellion
+		any_owned_province = {
+			superregion = china_superregion
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					superregion = china_superregion
+				}
+				save_event_target_as = vu_purple_turban_rebel_prov
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 15
+	}
+
+	option = {
+		name = vu_china_court.16.a
+		event_target:vu_purple_turban_rebel_prov = {
+			spawn_rebels = {
+				type = anti_tax_rebels
+				size = 3
+			}
+		}
+	}
+}
+
+# A new Emperor ascends
+country_event = {
+	id = vu_china_court.17
+	title = vu_china_court.17.t
+	desc = vu_china_court.17.d
+	picture = GIFTS_TO_EMPEROR_eventPicture
+
+	trigger = {
+		is_emperor_of_china = yes
+		NOT = { has_ruler_flag = vu_had_new_emperor_event }
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = vu_china_court.17.a
+		set_ruler_flag = vu_had_new_emperor_event
+		add_mandate = 5
+	}
+}
+
+# The Golden Dragon falls behind
+country_event = {
+	id = vu_china_court.18
+	title = vu_china_court.18.t
+	desc = vu_china_court.18.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		is_emperor_of_china = yes
+		current_age = age_of_absolutism
+		NOT = { has_country_flag = vu_china_falls_behind_flag }
+	}
+
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = vu_china_court.18.a
+		add_country_modifier = {
+			name = vu_china_falls_behind
+			duration = -1
+		}
+		set_country_flag = vu_china_falls_behind_flag
+	}
+}
+
+# The Shaanxi earthquake of 1556
+country_event = {
+	id = vu_china_court.19
+	title = vu_china_court.19.t
+	desc = vu_china_court.19.d
+	picture = COUNTRY_COLLAPSE_eventPicture
+	major = yes
+
+	trigger = {
+		is_year = 1556
+		NOT = { is_year = 1560 }
+		owns = 700
+		NOT = { has_global_flag = vu_shaanxi_earthquake_happened }
+	}
+
+	mean_time_to_happen = {
+		months = 6
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = vu_china_court.19.a
+		add_mandate = -10
+		add_treasury = -500
+		add_stability = -1
+		shaanxi_area = {
+			limit = { owned_by = ROOT }
+			add_province_modifier = {
+				name = vu_shaanxi_earthquake
+				duration = 9125
+			}
+		}
+		set_global_flag = vu_shaanxi_earthquake_happened
+	}
+	option = {
+		name = vu_china_court.19.b
+		add_mandate = -10
+		add_treasury = -250
+		add_stability = -1
+		add_yearly_manpower = -0.5
+		shaanxi_area = {
+			limit = { owned_by = ROOT }
+			add_province_modifier = {
+				name = vu_shaanxi_earthquake
+				duration = 9125
+			}
+		}
+		set_global_flag = vu_shaanxi_earthquake_happened
+	}
+}
+
+# The Great Restoration
+country_event = {
+	id = vu_china_court.20
+	title = vu_china_court.20.t
+	desc = vu_china_court.20.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		is_emperor_of_china = yes
+		has_country_modifier = vu_china_falls_behind
+		has_institution = enlightenment
+		stability = 2
+		imperial_mandate = 70
+		NOT = { has_country_flag = vu_china_great_restoration_flag }
+	}
+
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = vu_china_court.20.a
+		add_mandate = 10
+		remove_country_modifier = vu_china_falls_behind
+		set_country_flag = vu_china_great_restoration_flag
+	}
+}
+
+# The question of the schools (Cultivationism)
+country_event = {
+	id = vu_china_court.21
+	title = vu_china_court.21.t
+	desc = vu_china_court.21.d
+	picture = ADVISOR_eventPicture
+
+	trigger = {
+		has_reform = celestial_empire
+		faction_in_power = vu_confucian_cultivationism
+		faction_influence = {
+			faction = vu_confucian_cultivationism
+			influence = 60
+		}
+		NOT = { has_country_flag = vu_china_factions_off }
+		NOT = { has_country_modifier = vu_china_factions_dissolved }
+		NOT = { has_country_modifier = vu_china_factions_kept }
+	}
+
+	mean_time_to_happen = {
+		months = 240
+	}
+
+	option = {
+		name = vu_china_court.21.a
+		remove_faction = vu_confucian_principlism
+		remove_faction = vu_confucian_idealism
+		remove_faction = vu_confucian_classicism
+		remove_faction = vu_confucian_cultivationism
+		remove_faction = vu_confucian_realism
+		add_country_modifier = {
+			name = vu_china_factions_dissolved
+			duration = 9125
+		}
+		set_country_flag = vu_china_factions_off
+	}
+	option = {
+		name = vu_china_court.21.b
+		add_country_modifier = {
+			name = vu_china_factions_kept
+			duration = 3650
+			hidden = yes
+		}
+	}
+}
+
+# Claims on Vietnam
+country_event = {
+	id = vu_china_court.22
+	title = vu_china_court.22.t
+	desc = vu_china_court.22.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		tag = MNG
+		is_emperor_of_china = yes
+		NOT = {
+			DAI = { is_subject_of = MNG }
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 120
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = vu_china_court.22.a
+		red_river_delta_area = {
+			add_permanent_claim = MNG
+		}
+		vietnam_area = {
+			add_permanent_claim = MNG
+		}
+	}
+}
+
+# The proto-industrialization of China
+country_event = {
+	id = vu_china_court.23
+	title = vu_china_court.23.t
+	desc = vu_china_court.23.d
+	picture = east_asian_COURT_eventPicture
+	major = yes
+
+	trigger = {
+		is_emperor_of_china = yes
+		has_institution = manufactories
+		NOT = { has_country_flag = vu_china_proto_industrialization_flag }
+	}
+
+	mean_time_to_happen = {
+		months = 120
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = vu_china_court.23.a
+		set_country_flag = vu_china_proto_industrialization_flag
+		every_owned_province = {
+			limit = {
+				superregion = china_superregion
+				OR = {
+					trade_goods = cloth
+					trade_goods = silk
+					trade_goods = paper
+				}
+			}
+			add_permanent_province_modifier = {
+				name = vu_improved_production
+				duration = -1
+			}
+		}
+	}
+}

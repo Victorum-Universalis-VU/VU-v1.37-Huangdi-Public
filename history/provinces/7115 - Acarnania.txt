@@ -1,0 +1,33 @@
+#7115 - Acarnania
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Amfilochia"			#Karvasaras
+is_city = yes
+
+#Province Culture
+culture = greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fish			#No real reason. Coastal on the Adriatic
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = EPI
+controller = EPI
+add_core = EPI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

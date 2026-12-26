@@ -1,0 +1,33 @@
+#4727 - Saluzzo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Saluzzo"
+is_city = yes	# Estimated
+
+#Province Culture
+culture = piedmontese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SZO
+controller = SZO
+add_core = SZO
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4

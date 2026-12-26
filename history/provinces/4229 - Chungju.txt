@@ -1,0 +1,33 @@
+#4229 - Chungju
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chungju"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 2

@@ -1,0 +1,50 @@
+#3749 - Setenil
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Setenil"
+is_city = yes
+
+#Province Culture
+culture = andalusi_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = olive_oil			#Arab olive and almond groves city is known for
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GRA
+controller = GRA
+add_core = GRA
+
+#Claimants
+add_core = SVL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD } # Alhomad territorial lands - By San Felipe
+1444.11.11 = { owner = GRA controller = GRA add_core = GRA remove_core = AMD } # Granadan territorial lands - By San Felipe
+1407.1.1 = {
+	add_permanent_claim = CAS
+}	#Besieged unsuccessfully by Castile, claims remain as it's disputed border region

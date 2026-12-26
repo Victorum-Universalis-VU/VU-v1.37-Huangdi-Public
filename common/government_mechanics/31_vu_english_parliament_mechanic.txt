@@ -1,0 +1,96 @@
+#VU - The Parliament of England (Darth Modus, 2026-10-28). Second stage of the English council line
+# (Baronial Council -> Parliament). Granted by vu_eng_parliament_reform (vu_parliament_reforms.txt), which
+# "Issue the Writs of Summons" puts in place of the Baronial Council - before this, England lost its council
+# mechanic the moment the writs went out. Same pattern as the Council of Nobles (Bohemia) and the Baronial Council.
+# The power is "Common Consent": Edward I's Confirmatio Cartarum (1297) promised no aids or taxes "but by the
+# common assent of the realm". The Crown spends it to call a Parliament: a 10-year session modifier and a
+# session event. AI never uses it (ai_chance factor 0). Vanilla's own Parliament (has_parliament, Common
+# Sense) stays on the reform as before - PDX mechanic kept.
+# Sources: UK National Archives, "Edward I's Confirmation of Magna Carta, 1297"; National Archives E 359
+# (the 1334 tenth and fifteenth, fixed quotas for ~3 centuries); G. Dodd, Justice and Grace (OUP 2007) on
+# common petitions; the Good Parliament of 1376 (petitions before supply, Peter de la Mare first Speaker).
+
+vu_english_parliament_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 25 #VU 2026-10-30: own frame (Modus's art: Parliament) - was 22 = Bohemian Council of Nobles
+
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		vu_common_consent = {
+			max = 100
+			base_monthly_growth = 0.25
+			scaled_modifier = {
+				modifier = {
+					legitimacy = 0.5
+					burghers_loyalty_modifier = 0.10
+					global_tax_modifier = 0.05
+				}
+			}
+		}
+	}
+
+	interactions = {
+		vu_eng_parliament_subsidy_interaction = {
+			icon = GFX_vu_english_parliament_adm_button #VU 2026-10-30: own sprite - Modus's art
+			cost_type = vu_common_consent
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_eng_parliament_subsidy_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_eng_parliament_subsidy_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_eng_parliament_session.1
+					tooltip = vu_eng_parliament_subsidy_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_eng_parliament_petitions_interaction = {
+			icon = GFX_vu_english_parliament_dip_button #VU 2026-10-30: own sprite - Modus's art
+			cost_type = vu_common_consent
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_eng_parliament_petitions_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_eng_parliament_petitions_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_eng_parliament_session.2
+					tooltip = vu_eng_parliament_petitions_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_eng_parliament_war_interaction = {
+			icon = GFX_vu_english_parliament_mil_button #VU 2026-10-30: own sprite - Modus's art
+			cost_type = vu_common_consent
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_eng_parliament_war_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_eng_parliament_war_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_eng_parliament_session.3
+					tooltip = vu_eng_parliament_war_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+	}
+}

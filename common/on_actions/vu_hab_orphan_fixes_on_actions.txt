@@ -1,0 +1,77 @@
+# Habsburg orphan-flag fixes (the 3 exceptions that aren't simple self-unlocks) - VU / Darth Modus
+#
+# (1) vu_hab_beaten_by_habsburgs - marks Swabian / Wurttemberg-capital states that LOSE a battle to a
+#     Habsburg / Austrian power, so the Imperial-branch consolidation event (vu_Austria_Events.1 -> .56)
+#     can subjugate the states Habsburg has actually beaten. on_battle_won_country: ROOT = winner,
+#     FROM = the losing country.
+#
+# (3) vu_hab_imperial_pike_and_shot_flag - grants the Imperial Pike & Shot modifier (+ its flag) to a
+#     Habsburg / Austrian power before mil-tech 16. vu_Austria_Events.43 already CLEARS the flag and
+#     removes the modifier AT mil-tech 16 (obsolescence). Flag + modifier + tech guards keep this a
+#     one-shot that never re-grants once it has lapsed.
+#
+# (2) vu_hab_no_transylvania_revolt is handled in VU_Austria_Events.txt event 77 (new appease option),
+#     mirroring the Bohemia/Croatia appeasement options - not here.
+#
+# ROOT = country
+
+on_battle_won_country = {
+	if = {
+		limit = {
+			OR = {
+				dynasty = "Habsburg"
+				primary_culture = austrian
+			}
+			from = {
+				exists = yes
+				NOT = { tag = ROOT }
+				NOT = { has_country_flag = vu_hab_beaten_by_habsburgs }
+				capital_scope = {
+					OR = {
+						area = wurttemburg_area
+						area = swabia_area
+					}
+				}
+			}
+		}
+		from = { set_country_flag = vu_hab_beaten_by_habsburgs }
+	}
+}
+
+on_startup = {
+	if = {
+		limit = {
+			OR = {
+				dynasty = "Habsburg"
+				primary_culture = austrian
+			}
+			NOT = { has_country_flag = vu_hab_imperial_pike_and_shot_flag }
+			NOT = { has_country_modifier = vu_hab_imperial_pike_and_shot }
+			NOT = { mil_tech = 16 }
+		}
+		set_country_flag = vu_hab_imperial_pike_and_shot_flag
+		add_country_modifier = {
+			name = vu_hab_imperial_pike_and_shot
+			duration = -1
+		}
+	}
+}
+
+on_new_monarch = {
+	if = {
+		limit = {
+			OR = {
+				dynasty = "Habsburg"
+				primary_culture = austrian
+			}
+			NOT = { has_country_flag = vu_hab_imperial_pike_and_shot_flag }
+			NOT = { has_country_modifier = vu_hab_imperial_pike_and_shot }
+			NOT = { mil_tech = 16 }
+		}
+		set_country_flag = vu_hab_imperial_pike_and_shot_flag
+		add_country_modifier = {
+			name = vu_hab_imperial_pike_and_shot
+			duration = -1
+		}
+	}
+}

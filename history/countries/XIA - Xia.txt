@@ -1,0 +1,33 @@
+#XIA - Western Xia (Tangut Empire) - Mongol tributary since 1210
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 4
+technology_group = chinese
+religion = mahayana
+primary_culture = tangut
+capital = 698 #Ningxia (Zhongxing/Yinchuan) - Tangut capital
+
+#History by DM
+1215.5.3 = {
+	historical_friend = KHA #Mongol Khanate - overlord (Xia submitted 1210)
+	monarch = {
+		name = "Zunxu"
+		monarch_name = "Shenzong"
+		dynasty = "Weiming"
+		birth_date = 1170.1.1
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+	heir = {
+		name = "Dewang"
+		monarch_name = "Xianzong"
+		dynasty = "Weiming"
+		birth_date = 1195.1.1
+		death_date = 1226.1.1
+		claim = 90
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}

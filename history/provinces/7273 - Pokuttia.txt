@@ -1,0 +1,44 @@
+#7273 - Pokuttia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kolomea"
+is_city = yes
+
+#Province Culture
+culture = volhynian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = paper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN
+add_core = HUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = POL
+	controller = POL
+	add_core = POL
+	remove_core = HUN
+	add_core = VOL
+}

@@ -1,0 +1,48 @@
+#HWK - Hathawekela
+#Were primarily a spiritual/civil sept
+government = native
+add_government_reform = native_basic_reform
+government_rank = 1 #Lordship
+
+technology_group = north_american
+
+primary_culture = shawnee
+religion = totemism
+capital = 4888
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR HATHAWEKELA
+#==========================================================
+1215.5.3 = {
+    add_government_reform = hathawekela_sept_native_federation_reform #native_federation_reform
+
+    historical_friend = KSP # Kispoko
+    historical_friend = CLG # Chalahgawtha
+    historical_rival = CHE
+
+    monarch = {
+        name = "Hathawekela"
+        monarch_name = "Hathawekela I"
+        dynasty = "Hathawekela"
+        birth_date = 1182.8.15
+        adm = 5
+        dip = 3
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    historical_friend = KSP
+    historical_friend = CLG
+    historical_rival = CHE
+
+    monarch = {
+        name = "Paxinosa"
+        monarch_name = "Paxinosa I"
+        dynasty = "Hathawekela"
+        birth_date = 1411.11.02
+        adm = 5
+        dip = 4
+        mil = 2
+    }
+}

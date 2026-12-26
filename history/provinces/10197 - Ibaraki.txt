@@ -1,0 +1,46 @@
+#10197 - Ibaraki (split from 1027, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ibaraki"
+is_city = yes
+
+#Province Culture
+culture = kanto 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = STK
+controller = STK
+add_core = STK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+#Commerce
+
+#Resources
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+1444.11.11 = {
+	owner = YKI
+	controller = YKI
+	add_core = YKI
+	remove_core = STK
+} # Sphinxy's VU China Alpha

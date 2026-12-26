@@ -1,0 +1,35 @@
+#2700 - Panay
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Passi" #Nicknamed Heart of Panay
+
+#Province Culture
+culture = illongo
+add_permanent_province_modifier = { name = vu_accent_ilonggo duration = -1 } #VU 2026-10-30: the Ilonggo accent of Hiligaynon (Modus)
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 50
+native_ferocity = 3
+native_hostileness = 9

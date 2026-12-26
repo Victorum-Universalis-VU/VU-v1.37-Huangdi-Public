@@ -1,0 +1,110 @@
+#DEH - Deheubarth
+government = monarchy
+add_government_reform = vu_unlocked_welsh_principality_reform
+government_rank = 6 #High_Kingdom
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_welsh_culture #Was welsh
+add_accepted_culture = anglo_irish	#Old English
+#add_accepted_culture = english	#Welsh hate the English
+religion = catholic
+capital = 8143	#Deheubarth
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR DEHEUBARTH
+#==========================================================
+1081.1.1 = { #Battle of Mynydd Carn / Morgannwg crown destroyed by Rhys ap Tewdwr
+    historical_rival = CL4 #House of Clare / Morgannwg
+}
+1197.4.28 = { #Death of Lord Rhys / English crown seizes Carmarthen and Cardigan
+    government_rank = 7 #Welsh Principality
+    historical_rival = ENG #Kingdom of England
+}
+1199.1.1 = { #William Marshal claims Pembroke / Southern frontier war opens
+    historical_rival = PEM #Pembroke / House of Marshal
+}
+1212.1.1 = { #Gwenwynwyn's betrayal / Welsh Coalition turn on pro-English Powys faction
+    historical_rival = PWY #Powys Wenwynwyn
+}
+1215.5.3 = {
+	add_government_reform = vu_welsh_principality_reform #VU 2026-10-15: subject of Gwynedd (vu_welsh_principality, British_alliances.txt) - the Deheubarth princes held under Llywelyn; the independent reform made the game ask to replace it
+    #Maelgwn ap Rhys, Prince of Deheubarth (Rebel Welsh Coalition Commander)
+    monarch = {
+        name = "Maelgwn"
+        dynasty = "Dinefwr"
+        birth_date = 1170.1.1
+        adm = 3
+        dip = 3
+        mil = 4 #Aggressive field commander who dismantled English royal fortresses
+    }
+
+    #Gwenllian ferch Rhys (Native South Welsh Princess)
+    queen = {
+        country_of_origin = DEH
+        name = "Gwenllian"
+        dynasty = "Dinefwr" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1175.1.1
+        death_date = 1236.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Rhys Gryg 'The Hoarse' (Maelgwn's fiercely independent rebel brother)
+    heir = {
+        name = "Rhys"
+        monarch_name = "Rhys II"
+        dynasty = "Dinefwr" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1172.1.1 #We have burger all - Prussia
+        death_date = 1234.2.14
+        claim = 100
+        adm = 3
+        dip = 2
+        mil = 5 #Hyper-aggressive military mastermind of the South Welsh campaign
+    }
+}
+1283.1.1 = {
+    #Edwardian Conquest of Wales / Dinefwr dynasty falls and lands pass to the English Crown
+    remove_historical_rival = CL4
+    remove_historical_rival = PEM
+    remove_historical_rival = PWY
+    #The existential rivalry with ENG remains active to simulate national unrest
+}
+1444.1.1 = {
+    #King Henry VI of Lancaster (Deheubarth fully absorbed into the English Principality of Wales)
+    monarch = {
+        name = "Henry VI"
+        dynasty = "Lancaster"
+        birth_date = 1421.12.6
+        adm = 2 #Pious but severely weak administration, setting up the Wars of the Roses
+        dip = 2
+        mil = 1
+    }
+    #Margaret of Anjou (The 'French She-Wolf')
+    queen = {
+        country_of_origin = FRA
+        name = "Marguerite"
+        dynasty = "d'Anjou" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1430.3.23
+        death_date = 1482.8.25
+        female = yes
+        adm = 4 #Aggressive, highly capable political manager of the Lancastrian faction
+        dip = 3
+        mil = 4
+    }
+    #Edward of Westminster, Prince of Wales
+    heir = {
+        name = "Edward"
+        monarch_name = "Edward IV"
+        dynasty = "Lancaster" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1444.1.1
+        death_date = 1471.5.4
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+

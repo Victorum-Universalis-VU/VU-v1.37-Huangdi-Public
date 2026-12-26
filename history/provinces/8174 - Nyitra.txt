@@ -1,0 +1,41 @@
+#8174 - Nyitra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nyitra"
+is_city = yes
+
+#Province Culture
+culture = slovak
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN
+add_core = HUN
+
+#Claimants
+add_core = LHU
+add_core = SLO
+add_core = CVS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 1
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1

@@ -1,0 +1,46 @@
+#10179 - Toei (split from 4360, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Toei"
+is_city = yes
+
+#Province Culture
+culture = tokai 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = livestock
+
+#Default (1215.5.3: Kamakura shogunate (Minamoto no Sanetomo, Hojo regency); Hojo held the shugo posts here - VU 2026-10-28)
+owner = KMA
+controller = KMA
+add_core = KMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+# Tokugawa shogunate founded
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = IIL
+	controller = IIL
+	add_core = IIL
+	remove_core = KMA
+	remove_core = TKG
+}

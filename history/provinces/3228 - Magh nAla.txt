@@ -1,0 +1,42 @@
+#3228 - Magh nAla
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Youghal"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DMS
+controller = DMS
+add_core = DMS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = MCM controller = MCM add_core = MCM } # Deasmhumhain territory - By San Felipe
+1291.1.1 = {
+	capital = "Eochaill"
+}
+1444.11.11 = { owner = MNS controller = MNS add_core = MNS } # Desmond territory - By San Felipe

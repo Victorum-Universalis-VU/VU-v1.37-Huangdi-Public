@@ -1,0 +1,33 @@
+#6579 - Kawa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kawa"
+is_city = yes
+
+#Province Culture
+culture = rufaa_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ABD
+controller = ABD
+add_core = ABD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 

@@ -1,0 +1,21 @@
+# VU - Privy Council session modifiers (Darth Modus). Added for 10 years (3650 days) when a council
+# convenes, and also gate the button from being re-used until they lapse.
+# ENGLAND twin - the wars with France & Spain: a war footing, the war chest, and order at home.
+
+vu_privy_council_eng_war_session = {
+	land_morale = 0.10
+	discipline = 0.05
+	manpower_recovery_speed = 0.10
+}
+
+vu_privy_council_eng_exchequer_session = {
+	global_tax_modifier = 0.10
+	land_maintenance_modifier = -0.10
+	mercenary_cost = -0.15
+}
+
+vu_privy_council_eng_law_session = {
+	global_unrest = -1
+	stability_cost_modifier = -0.10
+	advisor_cost = -0.10
+}

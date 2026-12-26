@@ -1,0 +1,43 @@
+#2772 - Dembiya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gorgora"
+is_city = yes
+
+#Province Culture
+culture = amhara 
+
+#Province Religion
+religion = jewish
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ETH
+controller = ETH
+add_core = ETH
+
+#Claimants
+add_core = BTI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 4  
+base_production = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1440.1.1 = {
+	unrest = 8 #Falasha
+}

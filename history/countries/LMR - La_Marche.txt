@@ -1,0 +1,124 @@
+#LMR - La Marche
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 4697 #La Marche
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR LMR
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce border clashes on the high fringe of Aquitaine between Capetian and Lusignan interests
+    historical_rival = ANG #County of Angoulême / Aggressive western neighbor and traditional comtal rival
+    historical_rival = PRE #Perigord / Neighboring southwestern Aquitaine marcher rival
+    historical_friend = FRA #Kingdom of France / Primary Capetian sovereign ally and financial protector
+
+    #Ruler: Hugh I (Hugh IX de Lusignan, Count of La Marche, powerful cross-channel magnate)
+    monarch = {
+        name = "Hugh"
+        monarch_name = "Hugh I"
+        dynasty = "de Lusignan"
+        birth_date = 1163.1.1
+        adm = 3 #Focused on extracting high transit tolls along the Vienne valley trade tracks
+        dip = 4 #Masterful dynastic schemer whose broken betrothals triggered the Anglo-French wars
+        mil = 4 #Hardened veteran commander of both the Third Crusade and heavy Aquitaine border wars
+    }
+
+    #Queen Consort: Mathilde d'Angoulême (Bringing massive strategic claims to neighboring comtal lands)
+    queen = {
+        country_of_origin = FRA
+        name = "Mathilde"
+        dynasty = "Taillefer"
+        birth_date = 1175.4.12
+        death_date = 1233.8.29
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Hugh (The future Hugh X de Lusignan, a highly volatile and aggressive marcher successor)
+    heir = {
+        name = "Hugh"
+        monarch_name = "Hugh II"
+        dynasty = "de Lusignan"
+        birth_date = 1185.1.1
+        death_date = 1249.2.5
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 5 #Fierce and ambitious vanguard warrior trained extensively in heavy shock cavalry actions
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #The elder Hugh de Lusignan personally leading the elite frontline march defense forces
+    leader = {
+        name = "Hugh de Lusignan"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician expert in rapid ambush along the rugged comtal ridges
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Firmly embedded as an appanage asset supporting the French royal crown in the Hundred Years' War
+    historical_rival = ENG #Kingdom of England / Hardline focus to expel remaining Plantagenet Gascon garrisons
+    historical_friend = FRA #Kingdom of France / Bound to the royal core Valois-Bourbon lines
+
+    #Ruler: Jean I (Jean de Bourbon, Count of La Marche and Vendôme, veteran comtal administrator)
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "de Bourbon"
+        birth_date = 1385.1.1
+        adm = 4 #Astute financial lord who expertly repaired and rebuilt the comtal treasury and infrastructure
+        dip = 4 #Highly respected prince of the blood who maintained vast diplomatic networks across French courts
+        mil = 3 #Experienced military commander who fought extensively in both Italy and western marches
+    }
+
+    #Queen Consort: Catherine de Vendôme (Bringing massive heritage wealth and high comtal titles to the line)
+    queen = {
+        country_of_origin = FRA
+        name = "Catherine"
+        dynasty = "de Bourbon"
+        birth_date = 1395.2.14
+        death_date = 1472.4.3
+        female = yes
+        adm = 3
+        dip = 4 #Shrewd political operator who effectively ran the domestic administration
+        mil = 1
+    }
+
+    #Heir: Jacques (Jacques II de Bourbon, the future count, ensuring stable dynastic continuity)
+    heir = {
+        name = "Jacques"
+        monarch_name = "Jacques I"
+        dynasty = "de Bourbon"
+        birth_date = 1415.3.12
+        death_date = 1493.1.1
+        claim = 95
+        adm = 3
+        dip = 4 #Respected negotiator trained in high-tier royal court jurisprudential arbitrations
+        mil = 4 #Capable young military commander veteran in leading elite frontline cavalry retinues
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced comtal marshal commissioned to safeguard the critical Vienne valley approaches
+    leader = {
+        name = "La Marche Captain"
+        type = general
+        manuever = 4 #Excellent operational navigation through local rugged hills, dense woodlands, and valleys
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

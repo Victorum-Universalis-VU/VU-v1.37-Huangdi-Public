@@ -1,0 +1,33 @@
+#8273 - Ilocos
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bee Gan"
+is_city = yes
+
+#Province Culture
+culture = ilocano
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = seafood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ILO
+controller = ILO
+add_core = ILO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

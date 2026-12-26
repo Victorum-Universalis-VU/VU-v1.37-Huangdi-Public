@@ -1,0 +1,41 @@
+#5555 - Ersari
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Karadzhary"
+is_city = yes
+
+#Province Culture
+culture = turkmeni
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dates	#generic
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = ABA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1409.5.13 = { owner = TRS controller = TRS add_core = TRS }

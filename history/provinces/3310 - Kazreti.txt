@@ -1,0 +1,36 @@
+#3310 - Kazreti
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Akhalkalki"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = georgian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = paper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = ARM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 4 

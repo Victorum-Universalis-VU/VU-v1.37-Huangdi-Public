@@ -1,0 +1,42 @@
+#3990 - Al Sukhah
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Al-Sukhah"
+is_city = yes
+
+#Province Culture
+culture = aramaic	#Probably, some strong influence of beduin tribes too
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = sulfur			#In the middle ages, palm trees grew there. Town also has sulphur springs. Going for sulfur as it's more important
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY
+controller = AYY
+add_core = AYY
+
+#Claimants
+add_core = D4M
+add_core = SYR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2				#Taxing the cavaran trade routes was primary income here, according to most scholars
+base_production = 1
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = FAD controller = FAD add_core = FAD }

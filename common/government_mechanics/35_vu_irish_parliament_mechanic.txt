@@ -1,0 +1,80 @@
+#VU - The Parliament of Ireland (Darth Modus, 2026-10-30). Modelled on the Justiciar's Council
+# (30_vu_justiciars_council_mechanic.txt), which it replaces. Granted by vu_irish_parliament_reform
+# (vu_parliament_reforms.txt) - before this, the Lordship lost its council buttons the moment it summoned
+# the knights of the shires (decision vu_irish_summon_knights_of_the_shires, 1297-1493).
+# SIMPLE VERSION (Modus, 2026-10-30: 'not as in-depth as England for now'): the buttons add a 10-year
+# session modifier only - no session events yet. AI never uses it (ai_chance factor 0).
+# The Parliament granted the Lordship's subsidies (Wogan's Parliament, Dublin 1297), made its statutes
+# (Kilkenny, 1366, under Lionel of Antwerp) and consented to the general hostings against the Irish.
+
+vu_irish_parliament_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 24 #the Irish harp (Modus's art) - shared with the Justiciar's Council, which it replaces in the same tier
+
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		vu_irish_parliament_goodwill = {
+			max = 100
+			base_monthly_growth = 0.25
+			scaled_modifier = {
+				modifier = {
+					legitimacy = 0.5
+					burghers_loyalty_modifier = 0.05
+				}
+			}
+		}
+	}
+
+	interactions = {
+		vu_irish_parliament_subsidy_interaction = {
+			icon = GFX_vu_irish_parliament_adm_button
+			cost_type = vu_irish_parliament_goodwill
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_irish_parliament_subsidy_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_irish_parliament_subsidy_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_irish_parliament_statutes_interaction = {
+			icon = GFX_vu_irish_parliament_dip_button
+			cost_type = vu_irish_parliament_goodwill
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_irish_parliament_statutes_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_irish_parliament_statutes_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_irish_parliament_hosting_interaction = {
+			icon = GFX_vu_irish_parliament_mil_button
+			cost_type = vu_irish_parliament_goodwill
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_irish_parliament_hosting_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_irish_parliament_hosting_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+	}
+}

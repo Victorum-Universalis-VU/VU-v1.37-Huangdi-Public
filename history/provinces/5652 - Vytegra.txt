@@ -1,0 +1,42 @@
+#5652 - Vytegra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vytegra"			#Not founded until later. Someday I'll look for a better option
+is_city = yes
+
+#Province Culture
+culture = vu_vepsian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOV
+controller = NOV
+add_core = NOV
+
+#Claimants
+add_core = KRL
+add_core = VEP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 2
+base_manpower = 1 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

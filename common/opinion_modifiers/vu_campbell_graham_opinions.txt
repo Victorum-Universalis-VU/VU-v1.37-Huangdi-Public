@@ -1,0 +1,31 @@
+# VU - the Campbell-Graham rivalry (missions/vu_campbell_missions.txt, vu_graham_missions.txt), Darth Modus 2026-10-30.
+
+vu_cbe_cgr_we_remember_inverlochy = {
+	opinion = -50
+	yearly_decay = 1
+}
+
+vu_cbe_cgr_the_graham_taken = {
+	opinion = -75
+	yearly_decay = 1
+}
+
+vu_cbe_cgr_sheltered_rob_roy = {
+	opinion = -50
+	yearly_decay = 1
+}
+
+vu_cbe_cgr_the_cumbernauld_bond = {
+	opinion = -40
+	yearly_decay = 1
+}
+
+vu_cbe_cgr_inverlochy = {
+	opinion = -75
+	yearly_decay = 1
+}
+
+vu_cbe_cgr_hunted_rob_roy = {
+	opinion = -40
+	yearly_decay = 1
+}

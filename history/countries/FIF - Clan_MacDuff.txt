@@ -1,0 +1,37 @@
+#FIF - Clan MacDuff (Earls of Fife)
+government = monarchy
+add_government_reform = vu_celtic_earldom_reform
+government_rank = 4 #Earldom (Earls of Fife - premier comital kindred of Scotland)
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+religion = catholic
+technology_group = western
+unit_type = western
+capital = 8150 #Fifeshire
+
+#History by DM
+1215.5.3 = {
+	# Mael Coluim (Malcolm I), Earl of Fife - head of Clan MacDuff, premier comital kindred of
+	# Scotland with the ancient right to enthrone the king. An earldom subject of the Kingdom of Scotland.
+	historical_friend = SCO
+
+	monarch = {
+		name = "Malcolm"
+		monarch_name = "Malcolm I"
+		dynasty = "MacDuff"
+		birth_date = 1165.1.1
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+	heir = {
+		name = "Malcolm"
+		monarch_name = "Malcolm II"
+		dynasty = "MacDuff"
+		birth_date = 1195.1.1
+		claim = 100
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

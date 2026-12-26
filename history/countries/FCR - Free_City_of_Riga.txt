@@ -1,0 +1,35 @@
+#FCR - Free_City_of_Riga
+government = republic
+mercantilism = 25
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+religion = catholic
+primary_culture = baltic_german
+add_accepted_culture = estonian
+capital = 38 #Riga
+fixed_capital = 38
+
+#Global Diplomatic Defaults
+historical_friend = TEU # Teutonic Order / Sibling Northern Crusader military order network link
+historical_friend = LIV # Livonian Order / Direct regional security protector block
+historical_rival = POL # Poland / Encroaching Catholic powerhouse threat contesting Baltic trade supremacy
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Riga operates as a fast-growing, highly autonomous
+    # merchant hub and commercial center along the Daugiva river basin [A5T].
+    add_government_reform = free_city
+    government_rank = 3 # Free City-State Tier
+
+    historical_rival = LIT # Lithuania / Existential pagan raiding threat pressing the Baltic frontiers
+    historical_rival = NOV # Novgorod / Powerful eastern fur-trading republic contesting northern markets
+
+    monarch = {
+        name = "Handelsrat"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}

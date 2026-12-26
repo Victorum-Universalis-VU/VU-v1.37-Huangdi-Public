@@ -1,0 +1,46 @@
+#2329 - Yanbu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Yanbu' al Bahr"
+is_city = yes
+
+#Province Culture
+culture = hejazi_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = spices			#staging point on the spice and incense route from Yemen to Egypt dating back thousands of years
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY               #Ayyubid Sultanate; Transjordanian fortress under al-Adil's direct control
+controller = AYY
+add_core = AYY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MDA controller = MDA add_core = MDA } # Medina territorial lands - By San Felipe

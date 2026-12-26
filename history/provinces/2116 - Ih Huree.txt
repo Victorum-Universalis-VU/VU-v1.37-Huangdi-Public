@@ -1,0 +1,39 @@
+#2116 - Ih Huree
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ih Huree"
+is_city = yes
+
+#Province Culture
+culture = khalkha
+
+#Province Religion
+religion = tengri_pagan_reformed
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = KLK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 5
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2

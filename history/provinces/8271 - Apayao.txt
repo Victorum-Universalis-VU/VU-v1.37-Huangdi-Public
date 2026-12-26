@@ -1,0 +1,33 @@
+#8271 - Apayao
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kabugao"
+is_city = yes
+
+#Province Culture
+culture = kalinga
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = IFG
+controller = IFG
+add_core = IFG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 

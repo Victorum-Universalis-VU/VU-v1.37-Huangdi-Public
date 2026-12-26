@@ -1,0 +1,44 @@
+#666 - Kiungchow
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kingchow"
+is_city = yes
+
+#Province Culture
+culture = qiong_lei
+
+#Province Religion
+religion = taoism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 7
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = SNG
+} # VU revert to 1444 - DM

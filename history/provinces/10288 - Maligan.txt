@@ -1,0 +1,15 @@
+#10288 - Maligan
+# From Sphinxy's VU China Alpha (his 10288). Carved out of our impassable 4807, so his setup is used for both 1215 and 1444.
+
+owner = MTU
+controller = MTU
+culture = bornean
+religion = sunni
+capital = "Maligan"
+trade_goods = tropical_wood
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+add_core = MTU

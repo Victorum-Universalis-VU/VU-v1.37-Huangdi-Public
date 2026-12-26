@@ -1,0 +1,33 @@
+#2821 - Piwra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Piwra"
+is_city = yes
+
+#Province Culture
+culture = chimuan
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CHM
+controller = CHM
+add_core = CHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 

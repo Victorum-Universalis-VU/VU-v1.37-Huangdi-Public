@@ -1,0 +1,36 @@
+#7853 - Wesenberg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rakvere"			#DE Wesenberg
+is_city = yes
+
+#Province Culture
+culture = estonian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIV
+controller = LIV
+add_core = LIV
+
+#Claimants
+add_core = EST
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

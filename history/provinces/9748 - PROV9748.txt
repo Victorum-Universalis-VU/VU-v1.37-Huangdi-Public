@@ -1,0 +1,23 @@
+# 9748 - PROV9748
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4491; reverts to Sphinxy's 1444 data below.
+
+owner = JML
+controller = JML
+add_core = JML
+culture = nepali
+religion = hinduism
+capital = ""
+trade_goods = incense
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 5
+is_city = yes
+
+1444.11.11 = {
+	owner = DNG
+	controller = DNG
+	add_core = DNG
+	remove_core = JML
+	culture = khas
+} # VU revert to 1444 (Sphinxy China)

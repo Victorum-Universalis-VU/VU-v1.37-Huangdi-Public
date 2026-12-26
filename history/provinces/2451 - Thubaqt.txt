@@ -1,0 +1,36 @@
+#2451 - Thubaqt
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Thubaqt"
+is_city = yes
+
+#Province Culture
+culture = tripolitanian
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = carpet     #Famous for carpets - DM
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BSM
+controller = BSM
+add_core = BSM
+
+#Claimants
+add_core = TRP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 

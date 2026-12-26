@@ -1,0 +1,49 @@
+#7685 - Ostrava
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ostrava"
+is_city = yes
+
+#Province Culture
+culture = schlesian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRO
+controller = TRO
+add_core = TRO
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3 
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+#Resources
+latent_trade_goods = {
+    coal
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { #Moravia was integrated into the Crown of Bohemia in 1431
+	owner = BOH
+	add_core = BOH
+}

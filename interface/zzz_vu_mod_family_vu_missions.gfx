@@ -1,0 +1,7 @@
+spriteTypes = {
+	# Mod Icon:
+	spriteType = {
+		name = "GFX_mod_icon_vu_missions"
+		textureFile = "gfx/interface/vu_mod_family/vu_missions_icon_active.dds"
+	}
+}

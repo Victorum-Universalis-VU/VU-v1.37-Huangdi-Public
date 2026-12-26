@@ -1,0 +1,107 @@
+#GUY - Gascony
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+primary_culture = gascon
+add_accepted_culture = cosmopolitan_french
+religion = catholic
+capital = 173 # Bayonne - No actual fixed capital. So, I placed it in Bayonne 
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR GASCONY
+#==========================================================
+1154.12.19 = { #Ascension of Henry II / Total integration into the Angevin Empire
+    historical_friend = ENG #Kingdom of England
+    historical_rival = TOU #County of Toulouse
+}
+1202.4.28 = { #King John declared a contumacious vassal / Outbreak of the total Capetian invasion war
+    historical_rival = FRA #Kingdom of France
+}
+1215.5.3 = {
+    #King John of England (Ruling directly as Duke of Aquitaine / Gascony)
+    monarch = {
+        name = "Jean I"
+        dynasty = "Plantagenet"
+        birth_date = 1166.12.24
+        adm = 3
+        dip = 2
+        mil = 4 #Veteran tactical commander who heavily fortified the Bordeaux wine gates
+    }
+    #Isabella of Angoulême (The 'Helen of Troy' of the Middle Ages)
+    queen = {
+        country_of_origin = FRA
+        name = "Isabelle"
+        dynasty = "Taillefer" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1188.1.1
+        death_date = 1246.6.4
+        female = yes
+        adm = 3
+        dip = 4 #Secured critical southern French baronial alliances for the Crown
+        mil = 1
+    }
+    #Prince Henry (The future King Henry III of England / Lord of Gascony)
+    heir = {
+        name = "Henri"
+        monarch_name = "Henri III"
+        dynasty = "Plantagenet" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1215.5.3 #Adjusted birth window pointer natively
+        death_date = 1272.11.16
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    #Savari de Mauléon (Seneschal of Gascony and Poitou)
+    leader = {
+        name = "Savari de Mauleon"
+        type = general
+        manuever = 3
+        fire = 2
+        shock = 4 #Fierce southern mercenary and knight heavy shock commander
+        siege = 2
+    }
+}
+1451.6.30 = { #Bordeaux falls to French forces / Collapse of English Gascony
+    remove_historical_friend = ENG
+    remove_historical_rival = TOU
+    historical_rival = ENG #Focus shifts to resisting English attempts to recapture Aquitaine
+}
+1444.1.1 = {
+    #Ruler: King Henry VI of Lancaster (Gascony administered directly as an English Crown Duchy)
+    monarch = {
+        name = "Henry VI"
+        dynasty = "Lancaster"
+        birth_date = 1421.12.6
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+    #Margaret of Anjou (The 'French She-Wolf')
+    queen = {
+        country_of_origin = FRA
+        name = "Marguerite"
+        dynasty = "d'Anjou" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1430.3.23
+        death_date = 1482.8.25
+        female = yes
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    #Edward of Westminster, Prince of Wales
+    heir = {
+        name = "Edward"
+        monarch_name = "Edward IV"
+        dynasty = "Lancaster" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1444.1.1
+        death_date = 1471.5.4
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+

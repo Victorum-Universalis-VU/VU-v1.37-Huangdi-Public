@@ -1,0 +1,33 @@
+#3940 - Bodele
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Koro Toro"
+
+#Province Culture
+culture = bilala
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = salt		#Massive salt basin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = YAO
+controller = YAO
+add_core = YAO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

@@ -1,0 +1,92 @@
+#RLL - Russell
+government = monarchy
+primary_culture = lowland_scottish
+add_accepted_culture = celtic_highland_scottish_culture
+add_accepted_culture = gallgaidheil
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+capital = 251 #Aberdeen
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this date, the Russells function as an early
+    # Anglo-Norman / Lowland family newly holding land tenures in Aberdeenshire.
+    # Instantiating the subject clan format (Rank 1) as requested.
+    add_government_reform = vu_lowland_clan_reform #VU 2026-10-15: was highland - Lowland culture + vu_lowland_lairdship
+    government_rank = 1 # Clan Tier
+
+    historical_rival = OGV # Clan Ogilvy / Competitive northeastern regional minor power
+    historical_rival = BRC # Clan Bruce / Lowland powerhouse competitor for northern influence
+    historical_friend = SCO # Kingdom of Scotland / Direct sovereign crown anchor and liege
+
+    monarch = {
+        name = "Robert"
+        monarch_name = "Robert I"
+        dynasty = "Russell"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable marcher captain securing northern royal estate clearings
+    }
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "Russell"
+        birth_date = 1205.1.1
+        death_date = 1266.4.12
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Don Valley Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through local river wetlands and dense thickets
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 Alignment: Retaining your precise subject clan formatting parameters inside the date block.
+    # Operates as a distinct, highly resilient Lowland-Highland transitional minor power
+    # anchoring the municipal margins of Aberdeen.
+    add_government_reform = vu_lowland_clan_reform #VU 2026-10-15: was highland - Lowland culture + vu_lowland_lairdship
+    set_government_rank = 1 # Clan Tier
+
+    historical_rival = OGV # Clan Ogilvy / Bloody centuries-long feud over northeastern estate rights
+    historical_friend = SCO # Kingdom of Scotland / High-tier crown favorite and royal councillor alignment
+
+    monarch = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "Russell"
+        birth_date = 1395.3.12
+        adm = 4 # Astute domestic manager who consolidated regional agricultural and trade registries
+        dip = 3 # Capable court negotiator who successfully navigated complex royal council factions
+        mil = 4 # Experienced marcher marshal who heavily modernized local fortified compounds
+    }
+    heir = {
+        name = "Alexander"
+        monarch_name = "Alexander I"
+        dynasty = "Russell"
+        birth_date = 1422.11.1
+        death_date = 1485.4.19
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Aberdeen Coast Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 # Capable vanguard shock tactics officer seasoned by intense local march skirmishing
+        siege = 2
+    }
+}

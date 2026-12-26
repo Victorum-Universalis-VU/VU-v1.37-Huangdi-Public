@@ -1,0 +1,72 @@
+﻿l_english:
+ #==========================================================
+ # VU CONTESTED HOLY SITES - Modifier names & descriptions
+ # Created by Darth Modus for VU v1.37.*
+ #==========================================================
+
+ # --- Islamic site bonuses ---
+ vu_holy_mecca: "Custodian of Mecca"
+ vu_holy_mecca_desc: "We hold the holiest sanctuary in Islam. Pilgrims from every land turn their faces toward our domain."
+ vu_holy_medina: "Custodian of Medina"
+ vu_holy_medina_desc: "The city of the Prophet and cradle of early scholarship lies in our keeping."
+ vu_holy_damascus: "Lord of Damascus"
+ vu_holy_damascus_desc: "The old Umayyad capital, its caravans and grandeur, enrich our realm."
+ vu_holy_baghdad: "Lord of Baghdad"
+ vu_holy_baghdad_desc: "The House of Wisdom and the Abbasid intellect serve our court."
+ vu_holy_cairo: "Lord of Cairo"
+ vu_holy_cairo_desc: "Al-Azhar and the Nile trade make our capital a centre of both faith and commerce."
+ vu_holy_kairouan: "Lord of Kairouan"
+ vu_holy_kairouan_desc: "The gateway through which Islam entered the Maghreb answers to us."
+ vu_holy_samarra: "Lord of Samarra"
+ vu_holy_samarra_desc: "The great Abbasid garrison-capital steels the discipline of our armies."
+ vu_holy_jerusalem_islam: "Guardian of al-Aqsa"
+ vu_holy_jerusalem_islam_desc: "We hold the third holiest city in Islam, whence the Prophet ascended."
+ vu_holy_cordoba_islam: "Caliph of Córdoba"
+ vu_holy_cordoba_islam_desc: "The jewel of the Western Caliphate, its convivencia and learning, is ours."
+
+ # --- Christian site bonuses ---
+ vu_holy_jerusalem_christ: "Keeper of the Holy Sepulchre"
+ vu_holy_jerusalem_christ_desc: "The holiest city of Christendom is in our hands, and crusading zeal stirs our soldiers."
+ vu_holy_constantinople_christ: "Heir to the Second Rome"
+ vu_holy_constantinople_christ_desc: "The Queen of Cities and the Hagia Sophia crown our realm with prestige and trade."
+ vu_holy_rome_catholic: "Protector of the See of Peter"
+ vu_holy_rome_catholic_desc: "The Eternal City and the seat of Saint Peter lend us the voice of the Church."
+ vu_holy_santiago_catholic: "Patron of Santiago"
+ vu_holy_santiago_catholic_desc: "The crusading pilgrimage of the Reconquista marches under our banner."
+ vu_holy_cordoba_christ: "Liberator of Córdoba"
+ vu_holy_cordoba_christ_desc: "The Reconquista's greatest prize is reclaimed for Christendom, easing our hold on Iberia."
+
+ # --- Usurper maluses ---
+ vu_islamic_site_usurper: "Usurper of the Holy Cities"
+ vu_islamic_site_usurper_desc: "An infidel banner flies over a sanctuary of Islam. The faithful seethe, and jihad gathers against us."
+ vu_christian_site_usurper: "Defiler of Christendom"
+ vu_christian_site_usurper_desc: "A Muslim banner flies over a holy city of Christ. Crusading fervour blazes across Europe, and all Christendom turns its eyes upon us."
+
+ # --- Holy-war casus belli ---
+ cb_vu_crusade_holy_site: "Crusade to Reclaim the Holy City"
+ cb_vu_crusade_holy_site_desc: "A Muslim power holds a city sacred to Christendom. As a Christian ruler we may take up the Cross and wage a crusade to reclaim it."
+ cb_vu_jihad_holy_site: "Jihad to Reclaim the Holy City"
+ cb_vu_jihad_holy_site_desc: "An infidel holds a city sacred to Islam. As a Muslim ruler we may call jihad to wrest it back into the lands of the faithful."
+
+ # --- Holy-war war goals ---
+ wg_vu_crusade_holy_site: "Crusade for the Holy City"
+ wg_vu_crusade_holy_site_desc: "Seize the sacred city from the infidel and restore it to Christendom."
+ wg_vu_jihad_holy_site: "Jihad for the Holy City"
+ wg_vu_jihad_holy_site_desc: "Seize the sacred city from the unbeliever and restore it to the House of Islam."
+
+
+ # --- Holy-war war names ---
+ WAR_NAME_VU_CRUSADE_HOLY_SITE: "Crusade against $DEFENDER$"
+ WAR_NAME_VU_JIHAD_HOLY_SITE: "Jihad against $DEFENDER$"
+
+ # --- Intervention modifiers ---
+ vu_crusading_fervor: "Crusading Fervour"
+ vu_crusading_fervor_desc: "Our soldiers march with the zeal of the Cross, roused to reclaim a holy city from the infidel."
+ vu_jihad_fervor: "Fervour of the Jihad"
+ vu_jihad_fervor_desc: "The faithful take up arms with holy zeal to wrest a sacred city back into the lands of Islam."
+ vu_grand_coalition_target: "Scourge of the Faiths"
+ vu_grand_coalition_target_desc: "By hoarding the holy cities of a rival faith, we have united the whole world against us. None will rest until we are humbled."
+
+ # --- Holy-war opinion modifiers ---
+ vu_holy_site_outrage: "Holds Our Holy City"
+ vu_holy_war_ally_gratitude: "Rallied to Our Defence"

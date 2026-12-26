@@ -1,0 +1,24 @@
+﻿l_english:
+###################
+# LOCKSLEY LEGEND #
+###################
+ vu_locksley_legend.1.t: "The Outlaws of Sherwood"
+ vu_locksley_legend.1.d: "With the realm excommunicated and the Barons marching from the south, royal authority has utterly broken down in the shires. Outlaws in Nottinghamshire have begun actively mobilizing under the remnants of an old faction. Following the passing of their legendary chief years ago, Little John has rallied the remaining 'Merry Men' deep within Sherwood Forest. Ambushing royal coaches and siphoning tax wealth to finance the local resistance, these veteran woodsmen have turned the East Midlands into an impassable fortress. The legacy of the greenwood has risen to challenge the Crown once more."
+ vu_locksley_legend.1.a: "Send the guards to secure the highways!"
+
+ vu_locksley_legend.2.t: ""
+ vu_locksley_legend.2.d: "."
+ 
+ #Modifiers:
+ vu_sherwood_tax_siphon: "Sherwood Outlaw Activity"
+ desc_vu_sherwood_tax_siphon: "A legendary band of outlaws led by Little John is actively ambushing royal coaches, robbing tax collectors, and redistributing crown wealth to the local peasantry. National tax collection in this region is completely paralyzed."
+ 
+ vu_locksley_legend.4.t: "The Merry Men Slip Away"
+ vu_locksley_legend.4.d: "Our armored regiments marched confidently into Sherwood Forest to put an end to the rebellion, but we found nothing but cold campfires. Warned by local sympathizers, Little John and his outlaws have slipped through our fingers, escaping eastward. Reports indicate they have already established a new operational hideout across the border in Lincolnshire, where royal tax collection is now under assault!"
+ vu_locksley_legend.4.a: "He cannot run forever!"
+
+ #Modifiers:
+ vu_outlaws_shattered: "Outlaws Shattered"
+ desc_vu_outlaws_shattered: "The outlaws have been completely outmaneuvered. Their coordination has collapsed, forcing their ranks to scatter into the wilderness upon any contact with royal forces."
+  
+

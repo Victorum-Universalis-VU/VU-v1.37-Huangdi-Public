@@ -1,0 +1,34 @@
+#4957 - Wadatika
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wadadökadö"  			#Just using tribal names for Paiute provinces... Information is sparse and I don't want to spend months trying to research capital names in the desert (well, that isn't exactly true, but I don't want to do so while I'm holding up updates)
+
+#Province Culture
+culture = paiute_culture
+
+#Province Religion
+religion = totemism 
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 1 
+native_hostileness = 3  

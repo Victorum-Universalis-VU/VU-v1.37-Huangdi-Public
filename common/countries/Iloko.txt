@@ -1,0 +1,62 @@
+#ILO - Iloko
+
+graphical_culture = polynesiangfx #asiangfx
+
+color = { 0  127  14 }
+
+historical_idea_groups = {
+	religious_ideas
+ 	defensive_ideas
+ 	trade_ideas
+ 	quality_ideas
+ 	court_ideas
+	offensive_ideas
+	indigenous_ideas
+	maritime_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = { #VU 2026-10-29: Ilocano - the epic Biag ni Lam-ang (replaces a copied Panay/Madja-as list)
+	"Lam-ang #0" = 30
+	"Sumarang #0" = 30
+	"Namongan #0" = -1
+	"Kannoyan #0" = -1
+	"Sarindadan #0" = -1
+}
+
+leader_names = {
+	Agung
+	Batara
+	Bima
+	Elok
+	Karna
+	Rimba
+	Saleh
+	Satria
+	Sentosa
+	Yuda
+}
+
+ship_names = {
+	Kulassein Pangutaran Panducan Marunggas Cap
+	Laparan Dammail Lapac Siasi Lungus Tapul 
+	Cabingaan Julu Pata Kalingalan Capual Bangalao
+	Simsa Balanguingle Bucutua Suluan
+}
+
+army_names = {
+	"Hukbo ng $PROVINCE$"
+}
+fleet_names = {
+	"Hukbong Dagat ng $PROVINCE$"
+}

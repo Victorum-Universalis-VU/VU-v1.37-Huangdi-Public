@@ -1,0 +1,58 @@
+#6803 - Xin_an
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Xin'an"
+is_city = yes
+
+#Province Culture
+culture = luo_song
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JIN
+controller = JIN
+add_core = JIN
+
+#Claimants
+add_core = LNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6
+
+#Resources
+latent_trade_goods = {
+    coal
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Triggered Modifiers
+add_province_triggered_modifier = mahayana_louyang
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	add_core = TNG
+	remove_core = JIN
+	remove_core = LNG
+} # VU revert to 1444 - DM

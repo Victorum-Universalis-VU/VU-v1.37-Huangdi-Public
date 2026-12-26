@@ -1,0 +1,36 @@
+#7956 - Meaux
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Meaux"
+is_city = yes
+
+#Province Culture
+culture = cosmopolitan_french
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CDE
+controller = CDE
+add_core = CDE
+
+#Claimants
+add_core = CHP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

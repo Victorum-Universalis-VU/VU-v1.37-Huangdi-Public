@@ -1,0 +1,26 @@
+# 8935 - Fugong
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2167; reverts to Sphinxy's 1444 data below.
+
+owner = CDL
+controller = CDL
+add_core = CDL
+culture = bai
+religion = buddhism
+capital = "Fugong"
+trade_goods = diamonds
+hre = no
+base_tax = 3  
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = indian
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = FUG
+	controller = FUG
+	add_core = FUG
+	religion = bimoism
+} # VU revert to 1444 (Sphinxy China)

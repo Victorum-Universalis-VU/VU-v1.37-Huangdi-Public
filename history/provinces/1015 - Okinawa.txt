@@ -1,0 +1,54 @@
+#1015 - Okinawa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Shuri"
+is_city = yes
+
+#Province Culture
+culture = vu_ryukyuan #Was really Ryukuan
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = sulfur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RYU
+controller = RYU
+add_core = RYU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+archaeological_dig = yes
+
+# 1215 local representation, not a claim of fixed historical borders.
+1215.5.3 = { owner = X71 controller = X71 add_core = X71 remove_core = RYU }
+
+1444.11.11 = { owner = RYU controller = RYU remove_core = X71 add_core = RYU } # Restore the existing 1444 setup.

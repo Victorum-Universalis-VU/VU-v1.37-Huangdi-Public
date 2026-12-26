@@ -1,0 +1,49 @@
+#Originally the vu_monuments namespace (renamed from me_monuments in the de-donification).
+#No callers reference this chain as of 2026-06-22 — preserved in a separate file so the content
+#isn't lost if it's needed later. The vu_Monument_Events.txt file now hosts the (previously deleted)
+#Brandenburg/Porcelain/Globe/personality chain that the great_projects + dithmarschen callers
+#actually intended to fire.
+namespace = vu_monuments
+
+country_event = {
+	id = vu_monuments.1
+	title = vu_monuments.1.t
+	desc = vu_monuments.1.t
+	picture = HRE_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		add_ruler_personality = righteous_personality
+	}
+
+	option = {
+		name = vu_monuments.1.a
+
+	}
+}
+
+province_event = {
+	id = vu_monuments.2
+	title = vu_monuments.1.t
+	desc = vu_monuments.1.t
+	picture = HRE_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			owner = {
+				add_ruler_personality = righteous_personality
+			}
+		}
+	}
+
+	option = {
+		name = vu_monuments.2.a
+
+		add_province_triggered_modifier = vu_habsburg_splendor_gain
+	}
+}

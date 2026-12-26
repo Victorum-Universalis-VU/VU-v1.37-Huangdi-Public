@@ -1,0 +1,46 @@
+#7226 - KletskKapyl
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kapyl"			#Also Kletsk
+is_city = yes
+
+#Province Culture
+culture = polesian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = herbs
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIR
+controller = KIR
+add_core = KIR 
+
+#Claimants
+add_core = SLT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.1.11 = {
+	owner = LIT
+	controller = LIT
+	add_core = LIT
+	remove_core = KIR
+}

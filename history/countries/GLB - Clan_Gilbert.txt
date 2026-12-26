@@ -1,0 +1,37 @@
+#GLB - Clan Gilbert (Earls of Strathearn)
+government = monarchy
+add_government_reform = vu_celtic_earldom_reform
+government_rank = 4 #Earldom (Mormaerdom of Strathearn)
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+religion = catholic
+technology_group = western
+unit_type = western
+capital = 8149 #Strathearn (Crieff)
+
+#History by DM
+1215.5.3 = {
+	# Gilbert, Earl (Mormaer) of Strathearn (r. c.1171-1223), one of the ancient Celtic
+	# mormaers of Scotland - an earldom subject of the Kingdom of Scotland.
+	historical_friend = SCO
+
+	monarch = {
+		name = "Gilbert"
+		monarch_name = "Gilbert I"
+		dynasty = "of Strathearn"
+		birth_date = 1150.1.1
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+	heir = {
+		name = "Robert"
+		monarch_name = "Robert I"
+		dynasty = "of Strathearn"
+		birth_date = 1192.1.1
+		claim = 100
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

@@ -1,0 +1,43 @@
+#3686 - Baduspan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kiasar"
+is_city = yes
+
+#Province Culture
+culture = mazandarani
+
+#Province Religion
+religion = zoroastrian	#Mazandran state originally followed zoroastrian, converting only in 12th century; represents the remnants of old faith
+
+#Province Trade Goods
+trade_goods = lumber	#Rare temperate rainforest, Forests of Tabaristan
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TAB controller = TAB add_core = TAB }

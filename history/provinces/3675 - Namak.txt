@@ -1,0 +1,38 @@
+#3675 - Namak
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Namak"		#Quite literally just a big salt lake the Qom river drains to. Not much towns in the desert
+is_city = yes
+
+#Province Culture
+culture = persian
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = salt		#But great for scooping salt though
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 3
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1442.1.1 = { owner = QOM controller = QOM add_core = QOM } #Death of Yusuf Khwaja, governor of Rayy. Appointment of Sultan Muhammad b. Baysunghur as governor of northern Iran.

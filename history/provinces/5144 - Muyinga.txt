@@ -1,0 +1,33 @@
+#5144 - Muyinga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Muyinga"
+is_city = yes
+
+#Province Culture
+culture = rwandan
+
+#Province Religion
+religion = ggulu #Fetishism
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BUU
+controller = BUU
+add_core = BUU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 1

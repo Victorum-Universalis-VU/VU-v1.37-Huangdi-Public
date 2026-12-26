@@ -1,0 +1,85 @@
+estate_peasantry = {
+	icon = 12
+	
+	trigger = {
+		vu_has_chinese_estates = yes	#VU 2026-12: Korea uses its own estates
+	}
+	
+	# These scale with loyalty & power
+	country_modifier_happy = {
+		global_manpower_modifier = 0.25
+		global_tax_modifier = 0.20
+        global_prosperity_growth = 0.10
+		global_monthly_devastation = -0.05
+        reinforce_cost_modifier = -0.10
+        global_unrest = -2		
+	}
+	country_modifier_neutral = {
+		global_manpower_modifier = 0.10	
+		global_tax_modifier = 0.10       
+        reinforce_cost_modifier = -0.025
+	}	
+	country_modifier_angry = {
+		global_manpower_modifier = -0.50
+		global_tax_modifier = -0.20
+        reinforce_cost_modifier = 0.20
+		discipline = -0.10
+		land_morale = -0.10
+		global_monthly_devastation = 0.10
+		imperial_mandate = -0.01
+		global_unrest = 2
+	}
+
+	land_ownership_modifier = {
+		
+	}
+
+	province_independence_weight = {
+		factor = 1
+	}
+	
+	# Influence modifiers
+	base_influence = 10
+	influence_modifier = {
+		desc = EST_VAL_OTHER_ESTATE_IN_POWER
+		trigger = {
+			OR = {
+				has_disaster = estate_nobility_disaster
+				has_disaster = estate_church_disaster
+				has_disaster = estate_brahmins_disaster
+				has_disaster = estate_jains_disaster
+			}
+		}	
+		influence = -40
+	}
+	
+	privileges = {
+		#estate_pesantry_mass_levies
+		#estate_pesantry_service_exemptions
+		estate_pesantry_military_mass_levies
+		estate_pesantry_military_standardisation
+        estate_pesantry_military_service_exemption
+        estate_pesantry_military_anti_banditry_campaign		
+		estate_pesantry_economic_taxation
+		estate_pesantry_economic_requisition
+        estate_pesantry_social_rice_subsidy		
+		estate_pesantry_social_seafood_subsidy
+		estate_pesantry_social_fish_subsidy
+		estate_pesantry_social_land_grants
+		estate_pesantry_social_disaster_relief
+		estate_pesantry_social_promote_urbanisation
+		estate_pesantry_social_promote_education
+		estate_pesantry_social_postal_service
+		estate_pesantry_social_vagrancy_laws
+		estate_pesantry_social_state_registration 
+		estate_pesantry_social_sumptuary_laws
+	}
+	
+	agendas = {
+		
+	}
+
+	color = { 173 244 123 }
+	
+	influence_from_dev_modifier = 1.0
+}

@@ -1,0 +1,41 @@
+#3945 - Awbari
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Awbari"
+is_city = yes
+
+#Province Culture
+culture = fezzan_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dates	#Oasis
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FZA
+controller = FZA
+add_core = FZA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 1
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = vu_oasis
+	duration = -1
+}

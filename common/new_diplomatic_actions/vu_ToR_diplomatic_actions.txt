@@ -1,0 +1,2889 @@
+#VU Marco Polo v1.37 update by SF
+#Same dip actions, just fixed up to not be 42 THOUSAND lines long...
+#########################################################################################
+#   vu_promote_vassal_to_lordship                                                       #
+#########################################################################################
+vu_promote_vassal_to_lordship = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_promote_vassal_to_lordship_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		#has_vu_ToR_subjects = yes
+		vu_can_hold_ToR_subjects = yes #VU 2026-10-15: attribute OR the Hospitallers (see the trigger)
+		government_rank = 2
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			#(you can't make a republic or a theocracy into a Lordship you dummy)
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			government = monarchy
+		}
+	}
+	is_allowed = {
+		#ToR_subject_limit_reached = no
+		if = {
+			#Limited that the vassal has less than 50 liberty desire
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		#Made a scripted effect for this, to make this a bit less long and
+		#also to make it a bit more efficient as we can re-use these later on
+		vu_create_ToR_lordship = yes
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#########################################################################################
+#   vu_promote_vassal_to_barony                                                         #
+#########################################################################################
+vu_promote_vassal_to_barony = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_promote_vassal_to_barony_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		vu_can_hold_ToR_subjects = yes #VU 2026-10-15: attribute OR the Hospitallers (see the trigger)
+		government_rank = 3
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			#(you can't make a republic or a theocracy into a Lordship you dummy)
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			government = monarchy
+		}
+	}
+	is_allowed = {
+		#ToR_subject_limit_reached = no
+		#Limited that the vassal has less than 50 liberty desire
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		#Made a scripted effect for this, to make this a bit less long and
+		#also to make it a bit more efficient as we can re-use these later on
+		vu_create_ToR_barony = yes
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#########################################################################################
+#   vu_promote_vassal_to_viscounty                                                      #
+#########################################################################################
+vu_promote_vassal_to_viscounty = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_promote_vassal_to_viscounty_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		vu_can_hold_ToR_subjects = yes #VU 2026-10-15: attribute OR the Hospitallers (see the trigger)
+		government_rank = 4
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			#(you can't make a republic or a theocracy into a Lordship you dummy)
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			government = monarchy
+		}
+	}
+	is_allowed = {
+		#Limited that the vassal has less than 50 liberty desire
+		if = {
+			#ToR_subject_limit_reached = no
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		#Made a scripted effect for this, to make this a bit less long and
+		#also to make it a bit more efficient as we can re-use these later on
+		vu_create_ToR_viscounty = yes
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#########################################################################################
+#   vu_promote_vassal_to_county                                                         #
+#   VU 2026-10-15: the County rung (rank 4) never had a promote action - Lordship,      #
+#   Barony, Viscounty and Marquisate did. British/Celtic overlords raise an Earldom     #
+#   instead, exactly as vu_rein_subject_in does at rank 4.                              #
+#########################################################################################
+vu_promote_vassal_to_county = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_promote_vassal_to_county_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		vu_can_hold_ToR_subjects = yes #VU 2026-10-15: attribute OR the Hospitallers (see the trigger)
+		government_rank = 5
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			government = monarchy
+		}
+	}
+	is_allowed = {
+		#Limited that the vassal has less than 50 liberty desire
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 }
+				}
+			}
+		}
+	}
+	on_accept = {
+		if = {
+			limit = {
+				OR = {
+					tag = ENG
+					tag = GBR
+					culture_group = british
+					culture_group = unified_celtic_group
+				}
+				NOT = { OR = { primary_culture = celtic_breton_culture primary_culture = galician_celtic } } #VU 2026-10-15: Breton/Galician overlords raise a COUNT (vu_breton_comptes / vu_galician_comes) - the earldom effect has no branch for them
+			}
+			vu_create_ToR_earldom = yes
+		}
+		else = {
+			vu_create_ToR_county = yes
+		}
+		vu_colour_refresh = yes
+		vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, like the other promote actions
+	}
+}
+
+#########################################################################################
+#   vu_promote_vassal_to_marquisate                                                     #
+#########################################################################################
+vu_promote_vassal_to_marquisate = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_promote_vassal_to_marquisate_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		vu_can_hold_ToR_subjects = yes #VU 2026-10-15: attribute OR the Hospitallers (see the trigger)
+		government_rank = 6
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			#(you can't make a republic or a theocracy into a Lordship you dummy)
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			government = monarchy
+		}
+	}
+	is_allowed = {
+		#Limited that the vassal has less than 50 liberty desire
+		if = {
+			#ToR_subject_limit_reached = no
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		#Made a scripted effect for this, to make this a bit less long and
+		#also to make it a bit more efficient as we can re-use these later on
+		vu_create_ToR_marquisate = yes
+		FROM = {
+			change_religion = ROOT
+			if = { 
+				#Added by Prussia to stop Daimyo dynasties being overwritten
+				limit = {
+					ROOT = {
+						NOT = {
+							has_reform = shogunate
+							has_reform = absolute_shogunate_reform
+							has_reform = japanese_divine_empire
+							has_reform = japanese_divine_empire
+						}
+					}
+				}
+				set_dynasty = ROOT
+			}
+			add_treasury = 250
+			add_manpower = 14
+		}
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#########################################################################################
+#   vu_rein_subject_in                                                                  #
+#########################################################################################
+vu_rein_subject_in = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_rein_subject_in_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		vu_can_hold_ToR_subjects = yes #VU 2026-10-15: attribute OR the Hospitallers (see the trigger)
+		if = {
+			limit = {
+				FROM = {
+					government_rank = 1
+					NOT = {
+						government_rank = 2
+					}
+				}
+			}
+			government_rank = 2
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 2
+					NOT = {
+						government_rank = 3
+					}
+				}
+			}
+			government_rank = 3
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 3
+					NOT = {
+						government_rank = 4
+					}
+				}
+			}
+			government_rank = 4
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 4
+					NOT = {
+						government_rank = 5
+					}
+				}
+			}
+			government_rank = 5
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 5
+					NOT = {
+						government_rank = 6
+					}
+				}
+			}
+			government_rank = 6
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 6
+					NOT = {
+						government_rank = 7
+					}
+				}
+			}
+			government_rank = 7
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 7
+					NOT = {
+						government_rank = 8
+					}
+				}
+			}
+			government_rank = 8
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 8
+					NOT = {
+						government_rank = 9
+					}
+				}
+			}
+			government_rank = 9
+		}
+		FROM = {
+			#only works of subjects yours
+			is_subject_of = ROOT
+			#checks for your subject being any type of a ToR subject
+			is_vu_ToR_rein_in_able = yes
+		}
+	}
+	is_allowed = {
+		FROM = {
+			#cannot be disloyal
+			NOT = {
+				liberty_desire = 50
+			}
+			#going descendingly to avoid having to have two checks since government_rank = x is anything above x
+			if = {
+				limit = {
+					government_rank = 8
+				}
+				total_development = 100
+			}
+			else_if = {
+				limit = {
+					government_rank = 7
+				}
+				total_development = 75
+			}
+			else_if = {
+				limit = {
+					government_rank = 6
+				}
+				total_development = 50
+			}
+			else_if = {
+				limit = {
+					government_rank = 5
+				}
+				total_development = 40
+			}
+			else_if = {
+				limit = {
+					government_rank = 4
+				}
+				total_development = 30
+			}
+			else_if = {
+				limit = {
+					government_rank = 3
+				}
+				total_development = 25
+			}
+			else_if = {
+				limit = {
+					government_rank = 2
+				}
+				total_development = 15
+			}
+			else_if = {
+				limit = {
+					government_rank = 1
+				}
+				total_development = 10
+			}
+		}
+	}
+	on_accept = {
+			# Reining in ELEVATES the subject one tier: each branch targets the tier ABOVE
+			# the subject's current rank. (government_rank = X means "rank X or higher", so this
+			# chain must stay in DESCENDING order.)
+		if = {
+			limit = {
+				FROM = {
+					government_rank = 8
+				}
+			}
+			vu_create_ToR_crown = yes
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 7
+				}
+			}
+			vu_create_ToR_kingdom = yes
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 6
+				}
+			}
+			vu_create_ToR_principality = yes
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 5
+				}
+			}
+			vu_create_ToR_duchy = yes
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 4
+				}
+			}
+			vu_create_ToR_marquisate = yes
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 3
+				}
+			}
+			# Rank 4: British/Celtic overlords raise an Earldom, everyone else a County.
+			if = {
+				limit = {
+					OR = {
+						tag = ENG
+						tag = GBR
+						culture_group = british
+						culture_group = unified_celtic_group #VU 2026-10-15: VU's Celtic tags live here - without it they fell to the county effect, which has no Celtic branch
+					}
+					NOT = { OR = { primary_culture = celtic_breton_culture primary_culture = galician_celtic } } #VU 2026-10-15: Breton/Galician overlords raise a COUNT (vu_breton_comptes / vu_galician_comes) - the earldom effect has no branch for them
+				}
+				vu_create_ToR_earldom = yes
+			}
+			else = {
+				vu_create_ToR_county = yes
+			}
+		}
+		else_if = {
+			limit = {
+				FROM = {
+					government_rank = 2
+				}
+			}
+			vu_create_ToR_viscounty = yes
+		}
+		else = {
+			vu_create_ToR_barony = yes
+		}
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#######################################################################################
+#   vu_promote_vassal_to_abbacy                                                       #
+#######################################################################################
+vu_promote_vassal_to_abbacy = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_promote_vassal_to_abbacy_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        religion_group = christian
+        government_rank = 2
+        FROM = {
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+			NOT = { tag = AOR }
+            government = theocracy
+        }
+    }
+    is_allowed = {
+        #ToR_bishoprics_subject_limit_reached = no
+        if = {
+            #Limited that the vassal has less than 50 liberty desire
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+    }
+    on_accept = {
+        #Made a scripted effect for this, to make this a bit less long and
+        #also to make it a bit more efficient as we can re-use these later on
+        create_subject = {
+            subject_type = vu_christian_abbacy
+            who = FROM
+        }
+        FROM = {
+            set_government_rank = 1
+            vu_ToR_set_theocracy_gov_reform = yes
+        }
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+    }
+}
+
+#######################################################################################
+#   vu_promote_vassal_to_christian_andoran_co_prince_abbacy                                                       #
+#######################################################################################
+vu_promote_vassal_to_christian_andoran_co_prince_abbacy = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_promote_vassal_to_christian_andoran_co_prince_abbacy_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        religion_group = christian
+        government_rank = 2
+        FROM = {
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+			tag = AOR
+            government = theocracy
+        }
+    }
+    is_allowed = {
+        #ToR_bishoprics_subject_limit_reached = no
+        if = {
+            #Limited that the vassal has less than 50 liberty desire
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+    }
+    on_accept = {
+        #Made a scripted effect for this, to make this a bit less long and
+        #also to make it a bit more efficient as we can re-use these later on
+        create_subject = {
+            subject_type = vu_christian_andoran_co_prince_abbacy
+            who = FROM
+        }
+        FROM = {
+            set_government_rank = 1
+            vu_ToR_set_theocracy_gov_reform = yes
+        }
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+    }
+}
+
+################################################################################
+#   vu_promote_theocracy                                                       #
+################################################################################
+vu_promote_theocracy = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_promote_theocracy_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        religion_group = christian
+        FROM = {
+            OR = {
+                is_subject_of_type = vu_christian_abbacy
+                is_subject_of_type = vu_christian_bishopric
+            }
+			NOT = { tag = AOR }
+            is_subject_of = ROOT
+        }
+    }
+    is_allowed = {
+        #ToR_bishoprics_subject_limit_reached = no
+        if = {
+            #Limited that the vassal has less than 50 liberty desire
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+        FROM = {
+            if = {
+                limit = {
+                    is_subject_of_type = vu_christian_abbacy
+                }
+                total_development = 25
+                #ToR_bishoprics_subject_limit_reached = no
+            }
+            else_if = {
+                limit = {
+                    is_subject_of_type = vu_christian_bishopric
+                }
+                total_development = 50
+            }
+        }
+    }
+    on_accept = {
+        #Made a scripted effect for this, to make this a bit less long and
+        #also to make it a bit more efficient as we can re-use these later on
+        if = {
+            limit = {
+                FROM = {
+                    is_subject_of_type = vu_christian_abbacy
+                }
+            }
+            create_subject = {
+                subject_type = vu_christian_bishopric
+                who = FROM
+            }
+            FROM = {
+                set_government_rank = 4
+            }
+        }
+        else_if = {
+            limit = {
+                FROM = {
+                    is_subject_of_type = vu_christian_bishopric
+                }
+            }
+            create_subject = {
+                subject_type = vu_christian_archbishopric
+                who = FROM
+            }
+            FROM = {
+                set_government_rank = 6
+            }
+        }
+        FROM = {
+            vu_ToR_set_theocracy_gov_reform = yes
+        }
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+    }
+}
+
+################################################################################
+#   vu_promote_andoran_co_prince_theocracy                                                       #
+################################################################################
+vu_promote_andoran_co_prince_theocracy = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_promote_andoran_co_prince_theocracy_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        religion_group = christian
+        FROM = {
+            OR = {
+                is_subject_of_type = vu_christian_andoran_co_prince_abbacy
+                is_subject_of_type = vu_christian_andoran_co_prince_bishopric
+            }
+			tag = AOR
+            is_subject_of = ROOT
+        }
+    }
+    is_allowed = {
+        #ToR_bishoprics_subject_limit_reached = no
+        if = {
+            #Limited that the vassal has less than 50 liberty desire
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+        FROM = {
+            if = {
+                limit = {
+                    is_subject_of_type = vu_christian_andoran_co_prince_abbacy
+                }
+                total_development = 25
+                #ToR_bishoprics_subject_limit_reached = no
+            }
+            else_if = {
+                limit = {
+                    is_subject_of_type = vu_christian_andoran_co_prince_bishopric
+                }
+                total_development = 50
+            }
+        }
+    }
+    on_accept = {
+        #Made a scripted effect for this, to make this a bit less long and
+        #also to make it a bit more efficient as we can re-use these later on
+        if = {
+            limit = {
+                FROM = {
+                    is_subject_of_type = vu_christian_andoran_co_prince_abbacy
+                }
+            }
+            create_subject = {
+                subject_type = vu_christian_andoran_co_prince_bishopric
+                who = FROM
+            }
+            FROM = {
+                set_government_rank = 4
+            }
+        }
+        else_if = {
+            limit = {
+                FROM = {
+                    is_subject_of_type = vu_christian_andoran_co_prince_bishopric
+                }
+            }
+            create_subject = {
+                subject_type = vu_christian_andoran_co_prince_archbishopric
+                who = FROM
+            }
+            FROM = {
+                set_government_rank = 6
+            }
+        }
+        FROM = {
+            vu_ToR_set_theocracy_gov_reform = yes
+        }
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+    }
+}
+
+#######################################################################################
+#   vu_promote_vassal_to_feudal_republic                                              #
+#######################################################################################
+vu_promote_vassal_to_feudal_republic = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_promote_vassal_to_feudal_republic_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        religion_group = christian
+        government_rank = 7
+        FROM = {
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+            government = republic
+        }
+    }
+    is_allowed = {
+        #ToR_bishoprics_subject_limit_reached = no
+        if = {
+            #Limited that the vassal has less than 50 liberty desire
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+    }
+    on_accept = {
+        #Made a scripted effect for this, to make this a bit less long and
+        #also to make it a bit more efficient as we can re-use these later on
+        create_subject = {
+            subject_type = vu_feudal_republic
+            who = FROM
+        }
+        FROM = {
+            add_government_reform = vu_feudal_republic_reform
+            set_country_flag = vu_was_locked_feudal_republic
+        }
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+    }
+}
+
+#########################################################################################
+#   vu_promote_vassal_to_swiss_canton                                                   #
+#########################################################################################
+vu_promote_vassal_to_swiss_canton = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_promote_vassal_to_swiss_canton_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        government = republic
+        OR = {
+            tag = SWI
+            primary_culture = swiss
+        }
+        FROM = {
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+            government = republic
+        }
+    }
+    is_allowed = {
+        if = {
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+    }
+    on_accept = {
+        create_subject = {
+            subject = FROM
+            subject_type = vu_rep_canton_subject
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_canton_reform
+        }
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no
+    }
+}
+
+###################################################################################################
+###################################################################################################
+####                        MUSLIM SUBJECTS BEYOND THIS POINT                                  ####
+###################################################################################################
+###################################################################################################
+#########################################################################################
+#   vu_promote_vassal_to_imamate                                                       #
+#########################################################################################
+vu_promote_vassal_to_imamate = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_promote_vassal_to_imamate_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		religion_group = muslim
+		#ToR_Muslim_subject_limit_reached = no
+		government_rank = 2
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			#(you can't make a republic or a theocracy into a Lordship you dummy)
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			government = monarchy
+		}
+	}
+	is_allowed = {
+		if = {
+			#Limited that the vassal has less than 50 liberty desire
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		#Made a scripted effect for this, to make this a bit less long and
+		#also to make it a bit more efficient as we can re-use these later on
+		create_subject = {
+			subject_type = vu_islamic_imamate
+			subject = FROM
+			keep_liberty_desire = yes
+		}
+		FROM = {
+			#adding the gov reform for the apropriate rank...
+			#might make it a scripted effect if we make more unique ones
+			change_religion = ROOT
+			set_dynasty = ROOT
+			change_government = monarchy
+			add_government_reform = islamic_imamate_reform
+		}
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#########################################################################################
+#   vu_promote_vassal_to_grand_muftate                                                  #
+#########################################################################################
+vu_promote_vassal_to_grand_muftate = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_promote_vassal_to_grand_muftate_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		religion_group = muslim
+		#ToR_Muslim_subject_limit_reached = no
+		government_rank = 3
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			#(you can't make a republic or a theocracy into a Lordship you dummy)
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			#government = monarchy #No VU, behave! - SF
+		}
+	}
+	is_allowed = {
+		if = {
+			#Limited that the vassal has less than 50 liberty desire
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		#Made a scripted effect for this, to make this a bit less long and
+		#also to make it a bit more efficient as we can re-use these later on
+		create_subject = {
+			subject_type = vu_islamic_grand_muftate
+			subject = FROM
+			keep_liberty_desire = yes
+		}
+		FROM = {
+			#adding the gov reform for the apropriate rank...
+			#might make it a scripted effect if we make more unique ones
+			change_religion = ROOT
+			set_dynasty = ROOT
+			change_government = monarchy
+			add_government_reform = islamic_grand_muftate_reform
+		}
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#########################################################################################
+#   vu_promote_vassal_to_sheikdom                                                       #
+#########################################################################################
+vu_promote_vassal_to_sheikdom = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_promote_vassal_to_sheikdom_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		religion_group = muslim
+		#ToR_Muslim_subject_limit_reached = no
+		government_rank = 4
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			#(you can't make a republic or a theocracy into a Lordship you dummy)
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			#government = monarchy #No VU, behave! - SF
+		}
+	}
+	is_allowed = {
+		if = {
+			#Limited that the vassal has less than 50 liberty desire
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		#Made a scripted effect for this, to make this a bit less long and
+		#also to make it a bit more efficient as we can re-use these later on
+		create_subject = {
+			subject_type = vu_islamic_sheikdom
+			subject = FROM
+			keep_liberty_desire = yes
+		}
+		FROM = {
+			#adding the gov reform for the apropriate rank...
+			#might make it a scripted effect if we make more unique ones
+			change_religion = ROOT
+			set_dynasty = ROOT
+			change_government = monarchy
+			add_government_reform = islamic_sheikdom_reform
+		}
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#########################################################################################
+#   vu_promote_vassal_to_emirate                                                        #
+#########################################################################################
+vu_promote_vassal_to_emirate = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_promote_vassal_to_emirate_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		religion_group = muslim
+		#ToR_Muslim_subject_limit_reached = no
+		government_rank = 6
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			#(you can't make a republic or a theocracy into a Lordship you dummy)
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			#government = monarchy #No VU, behave! - SF
+		}
+	}
+	is_allowed = {
+		if = {
+			#Limited that the vassal has less than 50 liberty desire
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		#Made a scripted effect for this, to make this a bit less long and
+		#also to make it a bit more efficient as we can re-use these later on
+		FROM = {
+			if = {
+				limit = {
+					NOT = {
+						government = monarchy
+					}
+				}
+				change_government = monarchy
+			}
+			change_religion = ROOT
+			set_dynasty = ROOT
+			add_treasury = 250
+			add_manpower = 14
+		}
+		if = {
+			limit = {
+				OR = {
+					tag = MUG
+					tag = TIM
+					tag = YUA
+					religion = ibadi
+				}
+			}
+			create_subject = {
+				subject_type = vu_islamic_governate
+				subject = FROM
+				keep_liberty_desire = yes
+			}
+			FROM = {
+				add_government_reform = islamic_governate_reform
+			}
+		}
+		else = {
+			create_subject = {
+				subject_type = vu_islamic_emirate
+				subject = FROM
+				keep_liberty_desire = yes
+			}
+			FROM = {
+				add_government_reform = islamic_emirate_reform
+			}
+		}
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#########################################################################################
+#   vu_rein_muslim_subject_in                                                           #
+#########################################################################################
+# Commented by Panthera - replaced by Islamic Subject System (Promote / Centralize)
+# vu_rein_muslim_subject_in = {
+# 	category = influence
+# 	alert_index = 6
+# 	alert_tooltip = vu_rein_muslim_subject_in_alert_tooltip
+# 	is_visible = {
+#		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+# 		religion_group = muslim
+# 		if = {
+# 			limit = {
+# 				FROM = {
+# 					government_rank = 1
+# 					NOT = {
+# 						government_rank = 2
+# 					}
+# 				}
+# 			}
+# 			government_rank = 2
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				FROM = {
+# 					government_rank = 2
+# 					NOT = {
+# 						government_rank = 3
+# 					}
+# 				}
+# 			}
+# 			government_rank = 3
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				FROM = {
+# 					government_rank = 3
+# 					NOT = {
+# 						government_rank = 4
+# 					}
+# 				}
+# 			}
+# 			government_rank = 4
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				FROM = {
+# 					government_rank = 4
+# 					NOT = {
+# 						government_rank = 5
+# 					}
+# 				}
+# 			}
+# 			government_rank = 5
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				FROM = {
+# 					government_rank = 5
+# 					NOT = {
+# 						government_rank = 6
+# 					}
+# 				}
+# 			}
+# 			government_rank = 6
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				FROM = {
+# 					government_rank = 6
+# 					NOT = {
+# 						government_rank = 7
+# 					}
+# 				}
+# 			}
+# 			government_rank = 7
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				FROM = {
+# 					government_rank = 7
+# 					NOT = {
+# 						government_rank = 8
+# 					}
+# 				}
+# 			}
+# 			government_rank = 8
+# 		}
+# 		FROM = {
+# 			#only works of subjects yours
+# 			is_subject_of = ROOT
+# 			#checks for your subject being any type of a ToR subject
+# 			is_vu_ToR_rein_in_able = yes
+# 			#Check the Kingdom leve
+# 			NOT = {
+# 				government_rank = 8
+# 			}
+# 		}
+# 	}
+# 	is_allowed = {
+# 		FROM = {
+# 			#cannot be disloyal
+# 			NOT = {
+# 				liberty_desire = 50
+# 			}
+# 			#going descendingly to avoid having to have two checks since government_rank = x is anything above x
+# 			if = {
+# 				limit = {
+# 					government_rank = 8
+# 				}
+# 				total_development = 100
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					government_rank = 7
+# 				}
+# 				total_development = 75
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					government_rank = 6
+# 				}
+# 				total_development = 50
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					government_rank = 5
+# 				}
+# 				total_development = 40
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					government_rank = 4
+# 				}
+# 				total_development = 30
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					government_rank = 3
+# 				}
+# 				total_development = 25
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					government_rank = 2
+# 				}
+# 				total_development = 15
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					government_rank = 1
+# 				}
+# 				total_development = 10
+# 			}
+# 		}
+# 	}
+# 	on_accept = {
+# 		vu_create_muslim_subject = yes
+# 		vu_colour_refresh = yes
+#		vu_notify_peerage_elevation = yes
+# 	}
+# 	ai_will_do = {
+# 		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+# 	}
+# }
+
+#########################################################################################
+#   vu_convert_personal_union	                                                        #
+#########################################################################################
+vu_convert_personal_union = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_convert_personal_union_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+		#Checks if the overlord has access to the appropriate subject types
+		has_government_attribute = vu_has_ToR_crowns
+		FROM = {
+			#FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+			is_subject_of = ROOT
+			is_subject_of_type = personal_union
+		}
+	}
+	is_allowed = {
+		FROM = {
+			NOT = {
+				liberty_desire = 50
+			}
+		}
+		has_opinion = {
+			who = ROOT
+			value = 1
+		}
+	}
+	on_accept = {
+		#Made a scripted effect for this, to make this a bit less long and
+		#also to make it a bit more efficient as we can re-use these later on
+		vu_create_ToR_crown = yes
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+###############################
+#   VU Turkish Subjects	by SF #
+###############################
+vu_release_beylik_subject = {
+	#Added by Prussia to allow breaking of Beylik Vassals for the Ottomans due to populat demand
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			is_subject_of_type = vu_turkish_tributary_beylik_vassal
+		}
+	}
+	is_allowed = {
+		always = yes
+	}
+	on_accept = {
+		FROM = {
+			if = {
+				limit = {
+					NOT = {
+						liberty_desire = 50
+					}
+				}
+				add_opinion = {
+					who = ROOT
+					modifier = vassal_abandoned
+				}
+			}
+			grant_independence = yes
+			add_truce_with = ROOT
+			every_owned_province = {
+				limit = {
+					OR = {
+						is_claim = ROOT
+						is_permanent_claim = ROOT
+						is_core = ROOT
+					}
+				}
+				if = {
+					limit = {
+						is_permanent_claim = ROOT
+					}
+					remove_claim = ROOT
+				}
+				if = {
+					limit = {
+						is_claim = ROOT
+					}
+					remove_claim = ROOT
+				}
+				if = {
+					limit = {
+						is_core = ROOT
+					}
+					remove_core = ROOT
+				}
+			}
+		}
+		add_prestige = -25
+	}
+	ai_will_do = {
+		always = no
+	}
+}
+
+vu_release_timariot_march_subject = {
+    category = influence
+    require_acceptance = no
+    is_visible = {
+        FROM = {
+            is_subject_of = ROOT
+            is_subject_of_type = vu_turkish_timariot_march
+        }
+    }
+    is_allowed = {
+        always = yes
+    }
+    on_accept = {
+        FROM = {
+            if = {
+                limit = {
+                    NOT = {
+                        liberty_desire = 50
+                    }
+                }
+                add_opinion = {
+                    who = ROOT
+                    modifier = vassal_abandoned
+                }
+            }
+            grant_independence = yes
+            add_truce_with = ROOT
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        is_claim = ROOT
+                        is_permanent_claim = ROOT
+                        is_core = ROOT
+                    }
+                }
+                if = {
+                    limit = {
+                        is_permanent_claim = ROOT
+                    }
+                    remove_claim = ROOT
+                }
+                if = {
+                    limit = {
+                        is_claim = ROOT
+                    }
+                    remove_claim = ROOT
+                }
+                if = {
+                    limit = {
+                        is_core = ROOT
+                    }
+                    remove_core = ROOT
+                }
+            }
+        }
+        add_prestige = -25
+    }
+    ai_will_do = {
+        always = no
+    }
+}
+
+vu_invite_vassal_to_become_a_timariot_march = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_invite_vassal_to_become_a_timariot_march_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        #ToR_subject_limit_reached = no
+        FROM = {
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+            government = monarchy
+        }
+        OR = {
+            culture_group = turkish_g
+            culture_group = turko_semitic
+            technology_group = ottoman
+            has_reform = ottoman_government
+        }
+    }
+	is_allowed = {
+		if = {
+			#Limited that the vassal has less than 50 liberty desire
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		create_subject = {
+			subject_type = vu_turkish_timariot_march
+			who = FROM
+		}
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+#####################################################
+#   vu_invite_vassal_to_league_of_lezhe by Prussia	#
+#####################################################
+vu_invite_vassal_to_league_of_lezhe = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_invite_vassal_to_league_of_lezhe_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        primary_culture = albanian
+        #ToR_subject_limit_reached = no
+        FROM = {
+            #FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+            government = monarchy
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+        }
+    }
+	is_allowed = {
+		if = {
+			#Limited that the vassal has less than 50 liberty desire
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+	}
+	on_accept = {
+		create_subject = {
+			subject = FROM
+			subject_type = vu_lezhe_league_member
+		}
+		vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+	}
+}
+
+vu_invite_vassal_to_become_a_beylik = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_invite_vassal_to_become_a_beylik_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        #ToR_subject_limit_reached = no
+        FROM = {
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+            government = monarchy
+        }
+        OR = {
+            culture_group = turkish_g
+            culture_group = turko_semitic
+            technology_group = ottoman
+            has_reform = ottoman_government
+        }
+    }
+    is_allowed = {
+        if = {
+            #Limited that the vassal has less than 50 liberty desire
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+    }
+    on_accept = {
+        create_subject = {
+            subject_type = vu_turkish_tributary_beylik_vassal
+            who = FROM
+        }
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+    }
+}
+
+# Call Peerage Into Wars by Prussia 
+call_peerage_into_wars = {
+	category = alliance
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			AND = {
+				is_subject_of = ROOT
+				is_vu_ToR_subject_type = yes
+				NOT = { #VU 2026-12: these have their own call to arms, or none on purpose (tributaries, banking families)
+					OR = {
+						is_vu_ToR_muslim_subject_type = yes
+						is_vu_ToR_islamic_empire_subject_type = yes
+						is_vu_ToR_asian_principality_subject_type = yes
+						is_vu_ToR_chinese_pacification_commission_subject_type = yes
+						is_vu_ToR_japanese_subject_type = yes
+						is_vu_ToR_theocratic_subject_type = yes #call_bishopric_into_wars
+						is_vu_ToR_slavic_subject_type = yes #call_voivode_into_wars
+						is_subject_of_type = vu_feudal_republic
+						is_subject_of_type = vu_banking_family_subject
+					}
+				}
+			}
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = ROOT_IS_NOT_AT_WAR_TT
+				is_at_war = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_at_war = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_AT_WAR_TT
+				FROM = {
+					is_at_war = no
+				}
+			}
+		}
+	}
+	on_accept = {
+		FROM = {
+			join_all_defensive_wars_of = ROOT
+		}
+		if = {
+			limit = {
+				is_in_war = {
+					attackers = ROOT
+				}
+			}
+			FROM = {
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+	}
+	on_decline = {
+	}
+	ai_will_do = {
+		# this is a trigger
+		FROM = { vu_subject_joins_war_when_near = no } #VU 2026-12: the AI waits for vu_subject_join_near_war, so its distant subjects stay out too
+	}
+}
+
+# Call Governors Into Wars by Prussia
+call_governor_into_wars = {
+	category = alliance
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			AND = {
+				is_subject_of = ROOT
+				OR = {
+					is_vu_ToR_muslim_subject_type = yes
+					AND = { #VU 2026-12: Panthera's Islamic subjects, except those who only pay tribute
+						is_vu_ToR_islamic_empire_subject_type = yes
+						is_vu_ToR_tributary_subject_type = no
+					}
+				}
+			}
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = ROOT_IS_NOT_AT_WAR_TT
+				is_at_war = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_at_war = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_AT_WAR_TT
+				FROM = {
+					is_at_war = no
+				}
+			}
+		}
+	}
+	on_accept = {
+		FROM = {
+			join_all_defensive_wars_of = ROOT
+		}
+		if = {
+			limit = {
+				is_in_war = {
+					attackers = ROOT
+				}
+			}
+			FROM = {
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+	}
+	on_decline = {
+	}
+	ai_will_do = {
+		# this is a trigger
+		FROM = { vu_subject_joins_war_when_near = no } #VU 2026-12: the AI waits for vu_subject_join_near_war, so its distant subjects stay out too
+	}
+}
+
+# Call Viceroy Into Wars by Prussia
+call_viceroy_into_wars = {
+	category = alliance
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			AND = {
+				is_subject_of = ROOT
+				is_subject_of_type = vu_feudal_republic
+			}
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = ROOT_IS_NOT_AT_WAR_TT
+				is_at_war = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_at_war = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_AT_WAR_TT
+				FROM = {
+					is_at_war = no
+				}
+			}
+		}
+	}
+	on_accept = {
+		FROM = {
+			join_all_defensive_wars_of = ROOT
+		}
+		if = {
+			limit = {
+				is_in_war = {
+					attackers = ROOT
+				}
+			}
+			FROM = {
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+	}
+	on_decline = {
+	}
+	ai_will_do = {
+		# this is a trigger
+		always = yes
+	}
+}
+
+# Call Bishopric Into Wars by Prussia
+call_bishopric_into_wars = {
+	category = alliance
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			AND = {
+				is_subject_of = ROOT
+				is_vu_ToR_theocratic_subject_type = yes
+			}
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = ROOT_IS_NOT_AT_WAR_TT
+				is_at_war = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_at_war = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_AT_WAR_TT
+				FROM = {
+					is_at_war = no
+				}
+			}
+		}
+	}
+	on_accept = {
+		FROM = {
+			join_all_defensive_wars_of = ROOT
+		}
+		if = {
+			limit = {
+				is_in_war = {
+					attackers = ROOT
+				}
+			}
+			FROM = {
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+	}
+	on_decline = {
+	}
+	ai_will_do = {
+		# this is a trigger
+		always = yes
+	}
+}
+
+# Call Voivode Into Wars by Prussia
+call_voivode_into_wars = {
+	category = alliance
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			AND = {
+				is_subject_of = ROOT
+				is_vu_ToR_slavic_subject_type = yes
+			}
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = ROOT_IS_NOT_AT_WAR_TT
+				is_at_war = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_at_war = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_AT_WAR_TT
+				FROM = {
+					is_at_war = no
+				}
+			}
+		}
+	}
+	on_accept = {
+		FROM = {
+			join_all_defensive_wars_of = ROOT
+		}
+		if = {
+			limit = {
+				is_in_war = {
+					attackers = ROOT
+				}
+			}
+			FROM = {
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+	}
+	on_decline = {
+	}
+	ai_will_do = {
+		# this is a trigger
+		always = yes
+	}
+}
+
+# Call Crown Subjects Into Wars by Prussia
+#call_crown_subject_into_wars = { # Hashed this out for now since they're already included under the ToR Peerage subject type entry so this is a bit redundant - Prussia
+#	category = influence
+#	require_acceptance = no
+#	is_visible = {
+#		FROM = {
+#			AND = {
+#				is_subject_of = ROOT
+#				is_vu_ToR_crown_subject_type = yes
+#			}
+#		}
+#	}
+#	is_allowed = {
+#		if = {
+#			limit = {
+#				FROM = {
+#					liberty_desire = 50
+#				}
+#			}
+#			custom_trigger_tooltip = {
+#				tooltip = FROM_IS_REBELLIOUS_TT
+#				FROM = {
+#					liberty_desire = 50
+#				}
+#			}
+#		}
+#		if = {
+#			limit = {
+#				is_at_war = no
+#			}
+#			custom_trigger_tooltip = {
+#				tooltip = ROOT_IS_NOT_AT_WAR_TT
+#				is_at_war = yes
+#			}
+#		}
+#		if = {
+#			limit = {
+#				FROM = {
+#					is_at_war = yes
+#				}
+#			}
+#			custom_trigger_tooltip = {
+#				tooltip = FROM_IS_AT_WAR_TT
+#				FROM = {
+#					is_at_war = no
+#				}
+#			}
+#		}
+#	}
+#	on_accept = {
+#		FROM = {
+#			join_all_defensive_wars_of = ROOT
+#		}
+#		if = {
+#			limit = {
+#				is_in_war = {
+#					attackers = ROOT
+#				}
+#			}
+#			FROM = {
+#				join_all_offensive_wars_of = ROOT
+#			}
+#		}
+#	}
+#	on_decline = {
+#	}
+#	ai_will_do = {
+#		# this is a trigger
+#		always = yes
+#	}
+#}
+
+# Call Principality Into Wars by Prussia
+call_principality_into_wars = {
+	category = alliance
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			AND = {
+				is_subject_of = ROOT
+				OR = {
+					is_subject_of_type = vu_chinese_heaven_principality
+					is_subject_of_type = vu_chinese_lake_principality
+					is_subject_of_type = vu_chinese_fire_principality
+					is_subject_of_type = vu_chinese_thunder_principality
+					is_subject_of_type = vu_chinese_wind_principality
+					is_subject_of_type = vu_chinese_water_principality
+					is_subject_of_type = vu_chinese_mountain_principality
+					is_subject_of_type = vu_chinese_earth_principality
+					is_subject_of_type = vu_buddhist_bodhisattva_prince #VU 2026-12: the Buddhist princes had no call to arms
+					is_subject_of_type = vu_buddhist_hinayana_prince
+					is_subject_of_type = vu_buddhist_sakya_prince
+				}
+			}
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = ROOT_IS_NOT_AT_WAR_TT
+				is_at_war = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_at_war = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_AT_WAR_TT
+				FROM = {
+					is_at_war = no
+				}
+			}
+		}
+	}
+	on_accept = {
+		FROM = {
+			join_all_defensive_wars_of = ROOT
+		}
+		if = {
+			limit = {
+				is_in_war = {
+					attackers = ROOT
+				}
+			}
+			FROM = {
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+	}
+	on_decline = {
+	}
+	ai_will_do = {
+		# this is a trigger
+		always = yes
+	}
+}
+
+call_chinese_pacification_commission_into_wars = {
+    category = alliance
+    require_acceptance = no
+    is_visible = {
+        FROM = {
+            AND = {
+                is_subject_of = ROOT
+                is_subject_of_type = vu_chinese_pacification_commission
+            }
+        }
+    }
+    is_allowed = {
+        if = {
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+        if = {
+            limit = {
+                is_at_war = no
+            }
+            custom_trigger_tooltip = {
+                tooltip = ROOT_IS_NOT_AT_WAR_TT
+                is_at_war = yes
+            }
+        }
+        if = {
+            limit = {
+                FROM = {
+                    is_at_war = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_AT_WAR_TT
+                FROM = {
+                    is_at_war = no
+                }
+            }
+        }
+    }
+    on_accept = {
+        FROM = {
+            join_all_defensive_wars_of = ROOT
+        }
+        if = {
+            limit = {
+                is_in_war = {
+                    attackers = ROOT
+                }
+            }
+            FROM = {
+                join_all_offensive_wars_of = ROOT
+            }
+        }
+    }
+    on_decline = {
+    }
+    ai_will_do = {
+        # this is a trigger
+        always = yes
+    }
+}
+
+# Call Daimyo Into Wars by Prussia
+#VU 2026-12: Sphinxy's Steppe Tribe (steppe_tribe), for tribal overlords of the steppe (tartary_superregion)
+vu_promote_vassal_to_steppe_tribe = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_promote_vassal_to_steppe_tribe_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } }
+        #Checks if the overlord has access to the appropriate subject types
+        government = tribal
+        capital_scope = {
+            superregion = tartary_superregion
+        }
+        FROM = {
+            #FROM has to be a vassal of ROOT
+            is_subject_of = ROOT
+            government = tribal
+            capital_scope = { superregion = tartary_superregion }
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+        }
+    }
+    is_allowed = {
+        if = {
+            #Limited that the vassal has less than 50 liberty desire
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 }
+                }
+            }
+        }
+    }
+    on_accept = {
+        create_subject = {
+            subject = FROM
+            subject_type = steppe_tribe
+        }
+        vu_colour_refresh = yes
+    }
+    ai_will_do = {
+        always = no
+    }
+}
+
+vu_revert_steppe_tribe_to_vassal = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_revert_steppe_tribe_to_vassal_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } }
+        #Checks if the overlord has access to the appropriate subject types
+        government = tribal
+        capital_scope = {
+            superregion = tartary_superregion
+        }
+        FROM = {
+            #FROM has to be a vassal of ROOT
+            is_subject_of = ROOT
+            government = tribal
+            capital_scope = { superregion = tartary_superregion }
+            is_subject_of_type = steppe_tribe
+        }
+    }
+    is_allowed = {
+        if = {
+            #Limited that the vassal has less than 50 liberty desire
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 }
+                }
+            }
+        }
+    }
+    on_accept = {
+        create_subject = {
+            subject = FROM
+            subject_type = vassal
+        }
+        vu_colour_refresh = yes
+    }
+    ai_will_do = {
+        always = no
+    }
+}
+
+call_daimyo_into_wars = {
+	category = alliance
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			AND = {
+				is_subject_of = ROOT
+				OR = {
+					is_subject_of_type = vu_daimyo_barony_vassal #VU 2026-12: was missing (county was listed twice)
+					is_subject_of_type = vu_daimyo_viscounty_vassal
+					is_subject_of_type = vu_daimyo_county_vassal
+					is_subject_of_type = vu_daimyo_marquisate_vassal
+					is_subject_of_type = vu_daimyo_duchy_vassal
+					is_subject_of_type = vu_daimyo_principality_vassal
+					is_subject_of_type = vu_japanese_imperial_colony
+					is_subject_of_type = vu_japanese_imperial_directorate
+					is_subject_of_type = vu_japanese_imperial_governate
+					is_subject_of_type = vu_japanese_imperial_warlord
+				}
+			}
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = ROOT_IS_NOT_AT_WAR_TT
+				is_at_war = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_at_war = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_AT_WAR_TT
+				FROM = {
+					is_at_war = no
+				}
+			}
+		}
+	}
+	on_accept = {
+		FROM = {
+			join_all_defensive_wars_of = ROOT
+		}
+		if = {
+			limit = {
+				is_in_war = {
+					attackers = ROOT
+				}
+			}
+			FROM = {
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+	}
+	on_decline = {
+	}
+	ai_will_do = {
+		# this is a trigger
+		FROM = { vu_subject_joins_war_when_near = no } #VU 2026-12: the AI waits for vu_subject_join_near_war, so its distant subjects stay out too
+	}
+}
+
+# Call Hindu Principalities Into Wars by Prussia
+call_hindu_prince_into_wars = {
+	category = alliance
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			AND = {
+				is_subject_of = ROOT
+				OR = {
+					is_subject_of_type = vu_hindu_brahma_prince
+					is_subject_of_type = vu_hindu_lakshimi_prince
+					is_subject_of_type = vu_hindu_parvarti_prince
+					is_subject_of_type = vu_hindu_saraswati_prince
+					is_subject_of_type = vu_hindu_shiva_prince
+					is_subject_of_type = vu_hindu_vishnu_prince
+					is_subject_of_type = vu_hindu_samanta #VU 2026-12
+				}
+			}
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = ROOT_IS_NOT_AT_WAR_TT
+				is_at_war = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_at_war = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_AT_WAR_TT
+				FROM = {
+					is_at_war = no
+				}
+			}
+		}
+	}
+	on_accept = {
+		FROM = {
+			join_all_defensive_wars_of = ROOT
+		}
+		if = {
+			limit = {
+				is_in_war = {
+					attackers = ROOT
+				}
+			}
+			FROM = {
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+	}
+	on_decline = {
+	}
+	ai_will_do = {
+		# this is a trigger
+		always = yes
+	}
+}
+
+#########################################################################################
+#   vu_promote_vassal_to_rep_outpost                                                       #
+#########################################################################################
+vu_promote_vassal_to_rep_outpost = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_promote_vassal_to_rep_outpost_alert_tooltip #Was vu_promote_vassal_to_outpost_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        #Checks if the overlord has access to the appropriate subject types
+        #has_vu_ToR_subjects = yes
+        has_government_attribute = vu_has_ToR_subjects
+        government_rank = 2
+        FROM = {
+            #FROM has to be a subject of ROOT, a vassal specifically, and also has to be a monarchy
+            #(you can't make a republic or a theocracy into a Outpost you dummy)
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+            government = republic
+        }
+    }
+    is_allowed = {
+        #ToR_subject_limit_reached = no
+        if = {
+            #Limited that the vassal has less than 50 liberty desire
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+    }
+    on_accept = {
+        #Made a scripted effect for this, to make this a bit less long and
+        #also to make it a bit more efficient as we can re-use these later on
+        create_subject = {
+            subject = FROM
+			subject_type = vu_commercial_outpost_subject
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_outpost_reform
+        }
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+    }
+}
+#########################################################################################
+#   vu_promote_vassal_to_rep_parish                                                        #
+#########################################################################################
+vu_promote_vassal_to_rep_parish = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_promote_vassal_to_rep_parish_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        has_government_attribute = vu_has_ToR_subjects
+        government_rank = 3
+        FROM = {
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = vassal
+                is_subject_of_type = client_vassal
+            }
+            government = republic
+        }
+    }
+    is_allowed = {
+        if = {
+            limit = {
+                FROM = {
+                    liberty_desire = 50
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FROM_IS_REBELLIOUS_TT
+                FROM = {
+                    NOT = { liberty_desire = 50 } #VU 2026-10-15: was a no-op (if LD>=50 require LD>=50) - now actually blocks rebellious vassals
+                }
+            }
+        }
+    }
+    on_accept = {
+        create_subject = {
+            subject = FROM
+            subject_type = vu_rep_parish_subject
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_parish_reform
+        }
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no
+    }
+}
+#########################################################################################
+#   vu_rein_republic_subject_in                                                           #
+#########################################################################################
+vu_rein_republic_subject_in = {
+    category = influence
+    alert_index = 6
+    alert_tooltip = vu_rein_republic_subject_in_alert_tooltip
+    is_visible = {
+    	NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } #VU 2026-10-14: the City of London can never be converted, integrated or annexed (Modus)
+        government = republic
+        if = {
+            limit = {
+                FROM = {
+                    government_rank = 1
+                    NOT = {
+                        government_rank = 2
+                    }
+                }
+            }
+            government_rank = 2
+        }
+        else_if = {
+            limit = {
+                FROM = {
+                    government_rank = 2
+                    NOT = {
+                        government_rank = 3
+                    }
+                }
+            }
+            government_rank = 3
+        }
+        else_if = {
+            limit = {
+                FROM = {
+                    government_rank = 3
+                    NOT = {
+                        government_rank = 4
+                    }
+                }
+            }
+            government_rank = 4
+        }
+        else_if = {
+            limit = {
+                FROM = {
+                    government_rank = 4
+                    NOT = {
+                        government_rank = 5
+                    }
+                }
+            }
+            government_rank = 5
+        }
+        else_if = {
+            limit = {
+                FROM = {
+                    government_rank = 5
+                    NOT = {
+                        government_rank = 6
+                    }
+                }
+            }
+            government_rank = 6
+        }
+        else_if = {
+            limit = {
+                FROM = {
+                    government_rank = 6
+                    NOT = {
+                        government_rank = 7
+                    }
+                }
+            }
+            government_rank = 7
+        }
+        else_if = {
+            limit = {
+                FROM = {
+                    government_rank = 7
+                    NOT = {
+                        government_rank = 8
+                    }
+                }
+            }
+            government_rank = 8
+        }
+        else_if = {
+            limit = {
+                FROM = {
+                    government_rank = 8
+                    NOT = {
+                        government_rank = 9
+                    }
+                }
+            }
+            government_rank = 9
+        }
+        FROM = {
+            #only works of subjects yours
+            is_subject_of = ROOT
+            #checks for your subject being any type of a ToR subject
+            is_vu_ToR_republican_subject_type = yes
+            #Cannot rein in a Commonwealth (already max rank)
+            NOT = {
+                government_rank = 9
+            }
+        }
+    }
+    is_allowed = {
+        FROM = {
+            #cannot be disloyal
+            NOT = {
+                liberty_desire = 50
+            }
+            #going descendingly to avoid having to have two checks since government_rank = x is anything above x
+            if = {
+                limit = {
+                    government_rank = 9
+                }
+                total_development = 100
+            }
+            else_if = {
+                limit = {
+                    government_rank = 8
+                }
+                total_development = 75
+            }
+            else_if = {
+                limit = {
+                    government_rank = 7
+                }
+                total_development = 60
+            }
+            else_if = {
+                limit = {
+                    government_rank = 6
+                }
+                total_development = 50
+            }
+            else_if = {
+                limit = {
+                    government_rank = 5
+                }
+                total_development = 40
+            }
+            else_if = {
+                limit = {
+                    government_rank = 4
+                }
+                total_development = 30
+            }
+            else_if = {
+                limit = {
+                    government_rank = 3
+                }
+                total_development = 25
+            }
+            else_if = {
+                limit = {
+                    government_rank = 2
+                }
+                total_development = 15
+            }
+            else_if = {
+                limit = {
+                    government_rank = 1
+                }
+                total_development = 10
+            }
+        }
+    }
+    on_accept = {
+        vu_create_republic_ToR_subject = yes
+        vu_colour_refresh = yes
+			vu_notify_peerage_elevation = yes
+    }
+    ai_will_do = {
+        always = no		#Keeping the AI off this for now, can't be bothered teaching it what to do
+    }
+}

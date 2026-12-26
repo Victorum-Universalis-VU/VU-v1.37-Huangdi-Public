@@ -1,0 +1,49 @@
+#8088 - Denia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dénia"
+is_city = yes
+
+#Province Culture
+culture = catalan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = pottery #Known for producing pottery and ceramics (by San Felipe).
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AMD
+controller = AMD
+add_core = AMD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+    owner = VAL
+    controller = VAL
+    add_core = VAL
+    add_core = ARA
+    remove_core = AMD
+} # Aragonese territorial lands - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ARA
+}

@@ -1,0 +1,38 @@
+#6428 - Hinai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hinai"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AKT
+controller = AKT
+add_core = AKT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_manpower = 4
+base_production = 4
+
+#Resources
+latent_trade_goods = {
+	coal
+}

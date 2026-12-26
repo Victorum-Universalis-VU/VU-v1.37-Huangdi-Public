@@ -1,0 +1,33 @@
+#3344 - Adjara
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kpbuleti"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = georgian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

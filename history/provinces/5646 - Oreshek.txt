@@ -1,0 +1,41 @@
+#5646 - Oreshek
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oreshek"
+is_city = yes
+
+#Province Culture
+culture = novgorodian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOV
+controller = NOV
+add_core = NOV
+
+#Claimants
+add_core = IGR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 3 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Various border fortifications throughout the history of the province.

@@ -1,0 +1,47 @@
+#BEI - Brunei
+government = monarchy
+add_government_reform = vu_unlocked_melayu_islam_beraja_reform
+government_rank = 6 #Sultanate
+primary_culture = ibanic
+religion = hinduism #VU 2026-10-28: 1215 religion
+technology_group = chinese
+capital = 636	# Brunei Town
+religious_school = shafii_school
+
+#History by DM
+#VU 2026-10-28 (Maritime SE Asia 1215):
+1444.1.1 = { religion = sunni } #VU 2026-10-28: 1444 religion
+
+1415.1.1 = {
+	monarch = {
+		name = "Ahmad"
+		dynasty = "Bolkiah"
+		adm = 1
+		dip = 1
+		mil = 2
+	}
+}
+
+1415.1.1 = {
+	heir = {
+		name = "Sulaymân"
+		monarch_name = "Sulaymân"
+		dynasty = "Bolkiah"
+		birth_date = 1400.1.1
+		death_Date = 1485.1.1
+		claim = 95
+		adm = 4
+		dip = 4
+		mil = 2
+	}
+}
+
+1432.1.1 = {
+	monarch = {
+		name = "Sulaymân"
+		dynasty = "Bolkiah"
+		adm = 4
+		dip = 4
+		mil = 2
+	}
+}

@@ -1,0 +1,37 @@
+# Habsburg feature-unlock ignition - VU / Darth Modus
+# Re-activates built-but-previously-unreachable Habsburg content by setting the "ignition" flags
+# that its events / reform / privileges / estate / state-edict / CB / holy-orders / diplo-action
+# gate on (all confirmed POSITIVE gates). Set ONCE per country (sentinel-guarded): several payoff
+# events clear their own flag after firing, so re-setting would let those one-shots re-fire.
+# Called from on_startup + on_new_monarch for Habsburg-dynasty / Austrian tags
+# (see vu_hab_feature_unlocks_on_actions.txt).
+#
+# NOT included here (handled separately - different mechanics, not simple self-unlocks):
+#   vu_hab_beaten_by_habsburgs        - set on OTHER (Swabian) countries Habsburg defeats
+#   vu_hab_no_transylvania_revolt     - anti-flag; setting it would DISABLE the revolt event
+#   vu_hab_imperial_pike_and_shot_flag- needs the grant-side (flag + modifier) = a from-start buff
+
+vu_hab_grant_feature_unlocks = {
+	if = {
+		limit = { NOT = { has_country_flag = vu_hab_feature_unlocks_granted } }
+		set_country_flag = vu_hab_feature_unlocks_granted
+
+		# --- Permanent enable-gates (reform / privileges / estate / edict / CB / holy orders / diplo) ---
+		set_country_flag = vu_hab_hofkammer
+		set_country_flag = vu_hab_unlock_minority_conscription
+		set_country_flag = vu_hab_unlock_privilege_venetians_in_the_navy
+		set_country_flag = vu_hab_allow_minorities_estate
+		set_country_flag = vu_hab_new_state_edict
+		set_country_flag = vu_hab_reformation_cb
+		set_country_flag = vu_hab_germanization_flag
+		set_country_flag = vu_hab_spread_dynasty_cheaper
+
+		# --- Reform/bonus event ignitions (payoffs still gated by year / legitimacy / loyalty in-event) ---
+		set_country_flag = vu_hab_baroque_monarchy
+		set_country_flag = vu_hab_salt_castle
+		set_country_flag = vu_hab_stattstrat_flag
+		set_country_flag = vu_hab_more_absolutism_flag
+		set_country_flag = vu_hab_allow_edict_of_tolernace
+		set_country_flag = vu_hab_nobles_enlightenment
+	}
+}

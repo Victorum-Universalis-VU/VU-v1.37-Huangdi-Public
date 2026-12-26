@@ -1,0 +1,53 @@
+#331 - Erserum
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Erzurum"
+is_city = yes
+
+#Province Culture
+culture = turkish			#Though only an island of Arab power within Christian Armenian-populated territory, the native population was generally a reliable client of the Caliph's governors
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = ERE
+add_core = QAR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6			#Dev so low because of matching dev with vanilla levels, might have to revisit in the future because Armenian territory seems to really get nothing in base game.
+base_production = 6
+base_manpower = 4 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes			#the chief military stronghold along the eastern border of the Roman empire, fiercely contested in wars between the Byzantines and Persians. Emperors Anastasius I and Justinian I both refortified the city and built new defenses during their reigns.
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+# Tugrul Shah ruled Erzurum in 1215; no fixed foreign dependency for the bookmark.
+1215.5.3 = { owner = EZZ controller = EZZ add_core = EZZ remove_core = GEO }
+1230.12.31 = { owner = RUM controller = RUM remove_core = EZZ } # Annexation year; day approximated.
+1444.11.11 = { owner = AKK controller = AKK add_core = AKK add_core = GEO } # Aq Qoyunlu territorial lands - By San Felipe

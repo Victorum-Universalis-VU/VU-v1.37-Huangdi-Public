@@ -1,0 +1,60 @@
+#10385 - Lai Chau (split from 8656, Sphinxy's VU China Alpha)
+
+#Lao Cai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lai Chau"
+is_city = yes
+
+#Province Culture
+culture = tai
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = opium
+
+#Default
+owner = DAI
+controller = DAI
+add_core = DAI
+
+#Claimants
+add_core = SSC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1413.1.1 = {
+	owner = MNG
+	revolt = { type = nationalist_rebels size = 2 }
+	controller = REB
+	add_core = MNG
+} # Vietnam is invaded by Chinese troops after the Tran dynasty is overthrowned
+1427.1.1 = {
+	revolt = {}
+	owner = DAI
+	controller = DAI
+	remove_core = MNG
+} # The Le Dynasty
+
+1444.11.11 = {
+	culture = muong
+} # Sphinxy's VU China Alpha

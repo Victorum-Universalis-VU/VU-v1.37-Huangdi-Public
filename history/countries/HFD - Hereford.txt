@@ -1,0 +1,77 @@
+#HFD - Hereford
+government = monarchy
+technology_group = english_tech_group
+unit_type = western
+primary_culture = normand_UKS
+add_accepted_culture = english
+religion = catholic
+capital = 8129	#Hereford
+
+#History by DM
+1043.1.1 = {
+    add_government_reform = vu_eng_earldom_reform
+    government_rank = 4 #Earldom
+}
+1175.12.25 = { #Dynastic claims clash over the Lordship of Brecknock
+    historical_rival = BR0 #Brycheiniog / Braose
+}
+1199.12.31 = { #King John's financial extortion
+    historical_rival = ENG # England
+}
+1200.1.1 = { #Elite Mortimer political polarization
+    historical_rival = M0R #Mortimer Lordship
+}
+1211.1.1 = { #Clare boundary forestry and private cattle-raiding warfare
+    historical_rival = GLR #Gloucester Lordship / Clare Tag
+}
+1215.5.3 = {
+    #Henry de Bohun, 1st Earl of Hereford (Magna Carta Baronial Executor)
+    add_government_reform = vu_unlocked_eng_earldom_reform #Fought against King John
+    government_rank = 4 #Earldom
+    monarch = {
+        name = "Henry I"
+        dynasty = "de Bohun"
+        birth_date = 1176.1.1
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    #Maud de Mandeville, Countess of Essex
+    queen = {
+        country_of_origin = ENG
+        name = "Maud"
+        dynasty = "de Mandeville" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1178.1.1
+        death_date = 1236.8.27
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+    #Humphrey de Bohun (The future 2nd Earl of Hereford & 1st Earl of Essex)
+    heir = {
+        name = "Humphrey"
+        monarch_name = "Humphrey IV"
+        dynasty = "de Bohun" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1204.1.1 #We have burger all - Prussia
+        death_date = 1275.9.24
+        claim = 100
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+}
+1217.9.12 = {
+    #Henry de Bohun, 1st Earl of Hereford (Magna Carta Baronial Executor)
+    add_government_reform = vu_eng_earldom_reform #Fought against King John
+    government_rank = 4 #Earldom
+}
+1337.5.24 = {
+    #Outbreak of the Hundred Years' War / Bohun line reconciles with ENG to fight France
+    remove_historical_rival = ENG
+    remove_historical_rival = M0R
+    remove_historical_rival = GLR
+    remove_historical_rival = BR0
+    historical_rival = FRA # Focus shifts completely to destroying the French Capetians
+}
+#Extinct in 1444 through merger and aquisition by the English Crown - DM

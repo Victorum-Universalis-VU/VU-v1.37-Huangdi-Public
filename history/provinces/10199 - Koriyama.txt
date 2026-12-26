@@ -1,0 +1,38 @@
+#10199 - Koriyama (split from 3252, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Koriyama"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = vegetables
+
+#Default
+owner = UTN
+controller = UTN
+add_core = UTN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+1444.11.11 = {
+	owner = TMR
+	controller = TMR
+	add_core = TMR
+	remove_core = UTN
+} # Sphinxy's VU China Alpha

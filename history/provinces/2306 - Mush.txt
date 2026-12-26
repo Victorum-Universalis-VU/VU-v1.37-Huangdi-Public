@@ -1,0 +1,42 @@
+#2306 - Mush
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mus"
+is_city = yes
+
+#Province Culture
+culture = armenian			#Probably? Best bet I could find. Wiki says -Predominantly Armenian and Arab before, Kurdish immigration combined with Armenian and Assyrian Genocide has shifted the ethnic balance. Kurdish people form the majority of the city center today. Kurdish in vanilla tsk tsk
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = salt			#the region had so much salt that it was said to have enough to supply Europe and Asia
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = QAR
+add_core = ARM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AKK controller = AKK add_core = AKK } # Aq Qoyunlu territorial lands - By San Felipe

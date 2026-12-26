@@ -1,0 +1,40 @@
+#10218 - Nampo (split from 1845, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nampo"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = seafood
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = GOG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 4
+base_manpower = 4
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers

@@ -1,0 +1,60 @@
+#2652 - Ecab
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Ecab"
+
+#Province Culture
+culture = yucatec
+
+#Province Religion
+religion = mesoamerican_religion
+
+#Province Trade Goods
+trade_goods = sea_turtle
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = COC
+controller = COC
+add_core = COC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 6
+base_manpower = 3
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = gulf_of_mexico_estuary_modifier
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

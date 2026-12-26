@@ -1,0 +1,33 @@
+#3252 - Nikko
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nikko"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = incense
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = UTN
+controller = UTN
+add_core = UTN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2

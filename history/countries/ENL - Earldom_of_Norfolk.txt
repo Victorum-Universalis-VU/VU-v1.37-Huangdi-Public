@@ -1,0 +1,123 @@
+#ENL - Earldom_of_Norfolk
+government = monarchy
+add_government_reform = vu_unlocked_eng_earldom_reform
+government_rank = 4 #Earldom
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was east_anglian (accents are province modifiers now)
+capital = 1860 #Norkfolk
+
+#History by DM
+1201.1.1 = { #Endless regional friction over lowland jurisdictions and trade taxation rights
+    historical_rival = SUF #County of Suffolk
+}
+
+1212.5.15 = { #Friction with neighboring ecclesiastical realms over agricultural borders
+    historical_rival = B0N #Prince-Bishopric of Norwich
+}
+
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    #Active 1215 Timeline Diplomatic Links
+    #Rebel barons of the East Anglian circuit coordinate their operations against the Crown
+    historical_friend = SUF
+
+    #Ruler: Roger Bigod, 2nd Earl of Norfolk (Magna Carta surety and Lord of Framlingham Castle)
+    monarch = {
+        name = "Roger I"
+        dynasty = "Bigod"
+        birth_date = 1144.1.1
+        adm = 4 #Powerhouse magnate who fiercely defended local customary liberties
+        dip = 3
+        mil = 4 #Seasoned veteran who successfully rebelled against King John's overreach
+    }
+
+    #Queen Consort: Ida de Tosny (Countess of Norfolk)
+    queen = {
+        country_of_origin = FRA #---INTEGRATED MECHANICAL ORIGIN TOKEN (Anglo-Norman/France)---
+        name = "Ida"
+        dynasty = "de Tosny" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1160.1.1
+        death_date = 1221.1.1
+        female = yes
+        adm = 3
+        dip = 4 #Former royal mistress with immense social leverage across the courts
+        mil = 1
+    }
+
+    #Heir: Hugh Bigod (Eldest son, fellow Magna Carta surety, and future 3rd Earl)
+    heir = {
+        name = "Hugh"
+        monarch_name = "Hugh I"
+        dynasty = "Bigod" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1182.1.1 #We have burger all - Prussia
+        death_date = 1225.2.18
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Aggressive battlefield commander who fully backed the baronial rebellion
+    }
+}
+
+
+#---LATER TIMELINE ADJUSTMENTS---
+
+1380.1.1 = { #Elevation to the grand Dukedom / Strategic shift toward North Sea trade defense
+    remove_historical_rival = SUF
+    #The old rivalry dissolves as the two regional giants unite to dominate the wool cloth markets
+    historical_friend = SUF
+    historical_rival = FRA #Kingdom of France
+}
+
+1392.1.1 = { #Secular ducal marcher liberties codified under centralized administrative reforms
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 6 #Duchy
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    historical_rival = FRA
+    historical_friend = SUF
+
+    #Ruler: John Mowbray, 3rd Duke of Norfolk (Earl Marshal of England)
+    monarch = {
+        name = "John I"
+        dynasty = "Mowbray"
+        birth_date = 1415.9.12
+        adm = 3 #Capable builder who massively expanded the family's coastal fortresses
+        dip = 2
+        mil = 4 #Highly aggressive military commander engaged in fierce private wars over local estates
+    }
+
+    #Queen Consort: Eleanor Bourchier (Duchess of Norfolk)
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (England)---
+        name = "Eleanor"
+        dynasty = "Bourchier" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1417.1.1
+        death_date = 1474.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: John Mowbray Jr. (Future 4th Duke, born exactly on the 1444 mod start year)
+    heir = {
+        name = "John"
+        monarch_name = "John II"
+        dynasty = "Mowbray" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1444.1.1
+        death_date = 1476.1.14
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4 #Infamous for the brutal siege of Caister Castle; key Wars of the Roses player
+    }
+}

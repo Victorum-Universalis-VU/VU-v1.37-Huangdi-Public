@@ -1,0 +1,20 @@
+#BRS - Barus
+government = monarchy
+add_government_reform = unlocked_islamic_sultanate_reform
+government_rank = 6 #Sultanate
+primary_culture = sumatran
+religion = sunni
+technology_group = chinese
+capital = 4811
+religious_school = shafii_school
+
+#History by DM
+1444.1.1 = {
+	monarch = {
+		name = "Meurah"
+		dynasty = "Barus"
+		adm = 2
+		dip = 0
+		mil = 1
+	}
+}

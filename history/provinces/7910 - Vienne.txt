@@ -1,0 +1,42 @@
+#7910 - Vienne
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vienne"
+is_city = yes
+
+#Province Culture
+culture = arpitan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = books
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VNE
+controller = VNE
+add_core = VNE
+
+#Claimants
+add_core = DAU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = DAU controller = DAU add_core = DAU } # Part of English Duchy of Aquitaine - By San Felipe
+1444.11.11 = { owner = FRA controller = FRA add_core = FRA } # Part of the Royal French Domain - By San Felipe

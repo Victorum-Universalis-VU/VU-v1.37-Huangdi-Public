@@ -1,0 +1,124 @@
+#BBL - Boblingen
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = swabian
+capital = 3361 #Böblingen / Swabian Imperial Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR BBL
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Intense localized fragmentation and territorial friction within the Duchy of Swabia
+    historical_rival = WUR #County of Württemberg / Immediate competitive neighbor to the north
+    historical_rival = BAD #Margraviate of Baden / Neighboring western territorial rival
+    historical_friend = HAB #House of Habsburg / Early regional ally and reliable dynastic anchor
+
+    #Ruler: Gottfried I (Count Palatine of Tübingen-Böblingen, securing regional dynastic holdings)
+    monarch = {
+        name = "Gottfried"
+        monarch_name = "Gottfried I"
+        dynasty = "von Tuebingen"
+        birth_date = 1175.4.12
+        adm = 4 #Shrewd legal mind who expanded local market charters and town privileges
+        dip = 3 #Adept at navigating the complex feudal networks of the Staufen emperors
+        mil = 3 #Maintained a disciplined contingent of ministeriales for valley defence
+    }
+
+    #Queen Consort: Elisabeth von Bregenz (Bringing vital high-nobility Swabian connections)
+    queen = {
+        country_of_origin = MBZ
+        name = "Elisabeth"
+        dynasty = "von Bregenz"
+        birth_date = 1182.9.18
+        death_date = 1240.11.2
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Wilhelm (Groomed successor managing internal estates and monastic endowments)
+    heir = {
+        name = "Wilhelm"
+        monarch_name = "Wilhelm I"
+        dynasty = "von Tuebingen"
+        birth_date = 1202.1.1
+        death_date = 1256.7.14
+        claim = 100
+        adm = 3
+        dip = 4 #Capable diplomat who successfully integrated neighboring local advocacy rights
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Gottfried von Tübingen commanding local knight retinues along key trade highways
+    leader = {
+        name = "Gottfried von Tuebingen"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient heavy cavalry tactical officer specialized in local pass skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Adjusted to mirror the highly dangerous, consolidative late-medieval Swabian landscape
+    historical_rival = WUR #County of Württemberg / Encroaching local hegemon
+    historical_friend = HAB #House of Habsburg / Austria / Vital imperial protector
+
+    #Ruler: Ludwig I (Count of Tübingen-Böblingen, defending the remnants of family autonomy)
+    monarch = {
+        name = "Ludwig"
+        monarch_name = "Ludwig I"
+        dynasty = "von Tuebingen"
+        birth_date = 1405.8.20
+        adm = 4 #Astute financial administrator focused on managing urban wool and textile guild revenues
+        dip = 3 #Navigated tricky arbitration courts to resist aggressive expansion from Stuttgart
+        mil = 3 #Relied heavily on modernizing city walls and hiring local mercenary pikes
+    }
+
+    #Queen Consort: Anna von Gundelfingen (Strategic alliance with neighboring Swabian nobility)
+    queen = {
+        country_of_origin = BBL
+        name = "Anna"
+        dynasty = "von Gundelfingen"
+        birth_date = 1412.3.15
+        death_date = 1469.9.22
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Eberhard (Young successor ensuring stable continuity over the remaining bailiwicks)
+    heir = {
+        name = "Eberhard"
+        monarch_name = "Eberhard I"
+        dynasty = "von Tuebingen"
+        birth_date = 1431.11.1
+        death_date = 1484.5.12
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in imperial legalistic diplomacy
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Ludwig von Tübingen leading specialized garrison defensive forces
+    leader = {
+        name = "Ludwig von Tuebingen"
+        type = general
+        manuever = 4 #Excellent knowledge of local Swabian geography and defensive lines
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "FEUDALISM_eventPicture"
+        texturefile = "gfx/event_pictures/vu_land_events/FEUDALISM_eventPicture.dds"
+    }
+    spriteType = {
+        name = "WESTERNIZATION_eventPicture"
+        texturefile = "gfx/event_pictures/vu_land_events/WESTERNIZATION_eventPicture.dds"
+    }
+}

@@ -1,0 +1,51 @@
+#4540 - Winnica
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vinnytsia"
+is_city = yes
+
+#Province Culture
+culture = ruthenian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = gems 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIR		# Land of Kremenets was conquered by Casimir the Great in 1352 as vassal state. Incorporated to Poland in 1366.
+controller = KIR
+add_core = KIR
+
+#Claimants
+add_core = BCL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+#fort_15th = yes #Bratslav Castle
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.1.11 = {
+	owner = BSV
+	controller = BSV
+	add_core = BSV
+	remove_core = KIR
+}

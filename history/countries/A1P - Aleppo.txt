@@ -1,0 +1,89 @@
+#A1P - Aleppo
+government = monarchy
+primary_culture = al_suryah_arabic
+religion = sunni
+technology_group = muslim
+capital = 377 #Aleppo
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Aleppo functions as the wealthy, powerhouse independent
+    # Ayyubid Emirate/Sultanate of Aleppo. Matching line 13 from your master sheet
+    # (Independent Emirate Tier at Rank 5).
+    add_government_reform = unlocked_islamic_emirate_reform
+    government_rank = 5 # Emirate Tier
+
+    historical_rival = A9T # Antioch / Immediate northern Crusader principality threat contesting northern Syria
+    historical_rival = TRP # Tripoli / Competitive western Crusader coastal state neighbor
+    historical_friend = D4M # Damascus / Traditional sibling Ayyubid defensive partner against regional rivals
+
+    monarch = {
+        name = "Al-Malik al-Zahir"
+        monarch_name = "Al-Zahir Ghazi"
+        dynasty = "Ayyubid"
+        birth_date = 1172.1.1
+        adm = 4 # Masterful administrative expander who heavily built the great stone Citadel of Aleppo
+        dip = 4 # Shrewd high-stakes operator who secured stable trading treaties with the Venetians
+        mil = 4 # Renowned frontline architect of defensive works who successfully repelled the Crusaders
+    }
+    heir = {
+        name = "Al-Malik al-Aziz"
+        monarch_name = "Al-Aziz Muhammad"
+        dynasty = "Ayyubid"
+        birth_date = 1213.1.1 # Young child heir to preserve accurate historical successions
+        death_date = 1236.11.26
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Al Zahir Ghazi"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 # Fearsome desert cavalry combat commander trained to break heavy knight charges
+        siege = 3
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CORRECTION: Aleppo is no longer a sovereign independent entity.
+    # It has been fully absorbed as one of the most vital boundary viceroyalties/provinces
+    # of the Mamluk Sultanate, governed by a Mamluk-appointed Emir.
+    # Instantiating the subject emirate layout format from your blueprint matrix:
+    add_government_reform = islamic_emirate_reform
+    set_government_rank = 5 # Subject Emirate Tier
+
+    historical_rival = AKK # Aq Qoyunlu / Aggressive northern Sunni Turkmen federation threat pressing borders
+    historical_friend = MAM # Mamluks / Direct sovereign overlord and grand protective Cairo shielding force
+
+    monarch = {
+        name = "Taghribirdi"
+        monarch_name = "Taghribirdi I"
+        dynasty = "Al-Zahiri"
+        birth_date = 1398.3.12
+        adm = 4 # Astute regional manager who restored silk road trade registries and town souks
+        dip = 3 # Capable court player navigating shifting factions within the inner Cairo citadel councils
+        mil = 4 # Experienced marcher marshal veteran who modernized the northern fortress ring walls
+    }
+    heir = {
+        name = "Yashbak"
+        monarch_name = "Yashbak I"
+        dynasty = "Al-Zahiri"
+        birth_date = 1424.1.1
+        death_date = 1480.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4 # Trained extensively to command elite Mamluk heavy horse archer vanguard blocks
+    }
+    leader = {
+        name = "Aleppo Citadel Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through local Syrian desert passes and hilly tracks
+        fire = 2
+        shock = 4
+        siege = 2
+    }
+}

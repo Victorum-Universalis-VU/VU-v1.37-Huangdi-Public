@@ -1,0 +1,48 @@
+#4175 - Lezhë
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lezhë"			
+is_city = yes
+
+#Province Culture
+culture = albanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VEN
+controller = VEN
+add_core = VEN
+
+#Claimants
+add_core = ALB
+add_claim = TUR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = ABN controller = ABN add_core = ABN } # Arbanon territorial lands - By San Felipe
+1444.11.11 = { owner = ALB controller = ALB add_core = ALB add_core = BYZ } # Albanian territorial lands - By Quonton

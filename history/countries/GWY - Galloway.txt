@@ -1,0 +1,92 @@
+#GWY - Galoway
+government = monarchy
+primary_culture = lowland_scottish
+add_accepted_culture = celtic_highland_scottish_culture
+add_accepted_culture = gallgaidheil
+add_accepted_culture = celtic_welsh_culture
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+capital = 3008 # Strathclyde
+national_focus = MIL
+
+#Global Diplomatic Defaults
+historical_rival = STC # Strathclyde / Sibling western marcher competitor contesting regional lowlands
+historical_friend = SCO # Kingdom of Scotland / Core crown protector and sovereign lord anchor
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the autonomous marcher lordship
+    # of Galloway prior to its late-medieval restructuring into a sheriffdom.
+    # Instantiating line 8 of your master blueprint matrix (Viscounty / Rank 3):
+    add_government_reform = vu_british_sheriffdom_reform
+    government_rank = 3 # Viscounty / Sheriffdom Tier
+
+    historical_rival = ENG # Kingdom of England / Persistent southern threat attempting border expansion
+    historical_friend = KOI # Isle of Man / Traditional maritime Gaelic ally and trade connection
+
+    monarch = {
+        name = "Alan"
+        monarch_name = "Alan I" # Historically Alan, Lord of Galloway and Constable of Scotland
+        dynasty = "de Galloway"
+        birth_date = 1175.1.1
+        adm = 4 # Capable administrator who heavily expanded regional charters and land registries
+        dip = 4 # Shrewd high-stakes diplomat who married into the Anglo-Norman high nobility
+        mil = 4 # Hardened field commander veteran who deployed powerful fleets across the Irish Sea
+    }
+
+    # Heir slot left blank for the 1215 bookmark to prevent future birth date crash loops.
+
+    leader = {
+        name = "Gallowwegian Fleet Captain"
+        type = admiral
+        manuever = 4 # Superb operational navigation through tricky western channels, bays, and shoals
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+#1222.1.1 = {
+#    # TIMELINE SEPARATION PASS: Instantiating the birth of the legitimate male heir.
+#    # The engine seamlessly introduces him to the national ledger at his exact birth timestamp.
+#    heir = {
+#        name = "Thomas"
+#        monarch_name = "Thomas I"
+#        dynasty = "de Galloway"
+#        birth_date = 1222.1.1
+#        death_date = 1285.1.1
+#        claim = 100
+#        adm = 3
+#        dip = 3
+#        mil = 4
+#    }
+#}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Successfully governed as a key western sheriffdom
+    # and fortress region under the direct sovereign network of the Scottish Crown.
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+
+    monarch = {
+        name = "James"
+        monarch_name = "James II" # James II of Scotland ruling the marcher dependencies directly
+        dynasty = "Stewart"
+        birth_date = 1430.10.16 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 3
+        dip = 3
+        mil = 4 # Highly ambitious young commander focusing power to break independent Black Douglas factions
+    }
+    heir = {
+        name = "James"
+        monarch_name = "James III"
+        dynasty = "Stewart"
+        birth_date = 1444.1.1 # Newborn baseline placeholder to lock down historical lineage trees cleanly
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+}
+

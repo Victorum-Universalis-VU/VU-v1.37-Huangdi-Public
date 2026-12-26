@@ -1,0 +1,49 @@
+#6880 - Enshi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Enshi"
+is_city = yes
+
+#Province Culture
+culture = xong
+
+#Province Religion
+religion = wuism
+
+#Province Trade Goods
+trade_goods = tea
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Claimants
+add_core = CXI
+add_core = SHU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = JND
+	controller = JND
+	add_core = JND
+	remove_core = CXI
+	remove_core = SHU
+	remove_core = SNG
+} # VU revert to 1444 - DM

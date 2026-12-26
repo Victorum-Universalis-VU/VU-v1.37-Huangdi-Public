@@ -1,0 +1,86 @@
+#ADA - Adal
+government = monarchy
+technology_group = east_african
+unit_type = sub_saharan
+religion = sunni
+primary_culture = somali
+add_accepted_culture = harari
+capital = 1211	# Deker, Harer
+religious_school = shafii_school
+
+#Global Diplomatic Defaults
+add_historical_rival = ETH # Ethiopia / Ultimate existential Christian superpower threat contesting the Horn
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Operating under the Walashma dynasty branch prior to the late-medieval
+    # shift to Harar. Instantiating your requested premium independent Sultanate setting (Rank 6):
+    add_government_reform = unlocked_islamic_sultanate_reform
+    government_rank = 6 # Sultanate / Duchy Tier
+
+    historical_rival = AJU # Ajuuraan / Competitive southern Somali Islamic sultanate contesting Indian Ocean trade
+    historical_friend = OMA # Oman / Synced to your active database tag
+
+    monarch = {
+        name = "Ali"
+        monarch_name = "Ali I"
+        dynasty = "Walashma"
+        birth_date = 1180.1.1
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Omar"
+        monarch_name = "Omar I"
+        dynasty = "Walashma"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Zeila Coast Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted.
+    historical_rival = AJU # Ajuuraan / Continuous coastal and geopolitical trade friction
+
+    monarch = {
+        name = "Badlay"
+        monarch_name = "Badlay I"
+        dynasty = "Walashma"
+        birth_date = 1395.1.1
+        adm = 4
+        dip = 3
+        mil = 5
+    }
+    heir = {
+        name = "Muhammad"
+        monarch_name = "Muhammad I"
+        dynasty = "Walashma"
+        birth_date = 1422.1.1
+        death_date = 1471.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Badlay ibn Sa'ad ad-Din"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 5
+        siege = 3
+    }
+}

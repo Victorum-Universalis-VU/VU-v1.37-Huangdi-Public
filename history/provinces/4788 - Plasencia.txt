@@ -1,0 +1,43 @@
+#4788 - Plasencia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Plasencia" 
+is_city = yes
+
+#Province Culture
+culture = leonese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BDH
+controller = BDH
+add_core = BDH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = CAS controller = CAS add_core = CAS } # Castilian foundation and frontier town.
+1350.1.1 = {
+    #culture = castillian
+    add_core = CAS
+}
+1444.11.11 = { owner = BDH controller = BDH } # Preserve the existing 1444 setup.

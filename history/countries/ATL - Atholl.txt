@@ -1,0 +1,36 @@
+#ATL - Earldom (Mormaerdom) of Atholl
+government = monarchy
+add_government_reform = vu_celtic_earldom_reform
+government_rank = 4 #Earldom (Mormaerdom of Atholl)
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+religion = catholic
+technology_group = western
+unit_type = western
+capital = 3138 #Atholl (Blair)
+
+#History by DM
+1215.5.3 = {
+	# Thomas of Galloway, Earl of Atholl (1210-1231) - a Highland mormaerdom subject of Scotland.
+	historical_friend = SCO
+
+	monarch = {
+		name = "Thomas"
+		monarch_name = "Thomas I"
+		dynasty = "of Galloway"
+		birth_date = 1185.1.1
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+	heir = {
+		name = "Patrick"
+		monarch_name = "Patrick I"
+		dynasty = "of Atholl"
+		birth_date = 1210.1.1
+		claim = 100
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

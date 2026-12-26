@@ -1,0 +1,65 @@
+#AOR - Andorra
+government = monarchy
+technology_group = spanish_tech_group
+unit_type = western
+religion = catholic
+primary_culture = catalan
+capital = 7889 #Andorra
+fixed_capital = 7889 #Andorra
+
+#Global Diplomatic Defaults
+historical_friend = FOI # Foix / Sibling Pyrenean co-prince protective dynasty anchor
+historical_friend = ARA # Aragon / High-tier regional crown protector block
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the autonomous ecclesiastical lordship
+    # of the valleys under your custom sovereign Prince-Archbishopric standard.
+    # Level 8 matches your master sheet standard for sovereign high-tier principalities.
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = TOU # Toulouse / Encroaching northern French powerhouse contesting Occitan borderlands
+    historical_rival = AB8 # Archbishopric of Barcelona / Competitive neighboring regional Catalan ecclesiastical entity
+
+    monarch = {
+        name = "Pere"
+        monarch_name = "Pere I"
+        dynasty = "de Castilló" # Historically the active Bishop of Urgell and early lord of Andorra
+        birth_date = 1170.1.1
+        adm = 4 # Capable manager who organized early valley tax exemptions and parish registries
+        dip = 4 # Shrewd negotiator balancing complex feudal property rights between Urgell and Foix
+        mil = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Successfully governed under the Paréage feudal system
+    # as a stable, unique co-principality shared between the Bishop of Urgell and the Count of Foix.
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+
+    # Active historical Co-Prince Bishop of Urgell/Andorra in November 1444: Jordi de Bilches
+	government = theocracy
+	add_government_reform = prince_archbishopric_of_andorra_reform
+	government_rank = 8 # Prince-Archbishopric / Sovereign Tier
+    monarch = {
+        name = "Jordi"
+        monarch_name = "Jordi I"
+        dynasty = "de Bilches" # Historically translated to the active 1444 prelate
+        birth_date = 1390.1.1
+        adm = 4 # Astute domestic manager who successfully defended the ancient valley paréage charters
+        dip = 4 # Shrewd high-stakes court diplomat maintaining stable equilibriums with Foix and Aragon
+        mil = 2
+    }
+
+    #History not yet done
+    #1444.11.11 = {
+    #    monarch = {
+    #        name = "Consell de la Terra"
+    #        adm = 3
+    #        dip = 3
+    #        mil = 3
+    #        regent = yes
+    #    }
+    #}
+}

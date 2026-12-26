@@ -1,0 +1,78 @@
+#AFS - Afsharids
+government = monarchy
+technology_group = persian_tech_group
+unit_type = muslim
+religion = sunni
+primary_culture = afghani
+capital = 3610	# Paktia
+religious_school = hanafi_school
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent Afshar Oghuz clan matrix
+    # within the eastern plateaus under your standard Emirate setup.
+    # Instantiating line 13 from your master reference matrix:
+    add_government_reform = unlocked_islamic_emirate_reform
+    government_rank = 5 # Emirate Tier
+
+    historical_rival = K4W # Khwarazm / Aggressive northern Persianate superpower block contesting Khorasan
+    historical_rival = AFG # Afghanistan / Local competitive mountain tribal network rival
+    historical_friend = OMA # Oman / Strategic Indian Ocean maritime trade alliance anchor block
+
+    monarch = {
+        name = "Mansur"
+        monarch_name = "Mansur I"
+        dynasty = "Afshar" # Foundational Turkmen lineage establishing roots in the eastern marches
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 4 # Shrewd high-stakes negotiator balancing nomadic pastoral rights with silk road towns
+        mil = 4 # Hardened lancer captain securing the strategic mountain outposts of Paktia
+    }
+    heir = {
+        name = "Qoli"
+        monarch_name = "Qoli I"
+        dynasty = "Afshar"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Paktia Pass Captain"
+        type = general
+        manuever = 4 # Superb operational navigation through rugged eastern Afghan mountain tracks and valleys
+        fire = 1
+        shock = 4 # High shock cavalry vanguard combat tracking devastating horse archer charging arrays
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: As an active late-medieval regional power block.
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Emirate setup carries over automatically into the 1444 start date.
+    historical_rival = TIM # Timurids / Direct focus to counter overbearing imperial consolidation forces
+
+    monarch = {
+        name = "Ibrahim"
+        monarch_name = "Ibrahim I"
+        dynasty = "Afshar" # Historically active branch expanding control over regional clan estates
+        birth_date = 1395.1.1
+        adm = 4 # Astute domestic manager who organized extensive mountain estate and tax registries
+        dip = 3
+        mil = 5 # Legendary military leader who heavily modernized rapid dynamic shock cavalry tactics
+    }
+    heir = {
+        name = "Imam"
+        monarch_name = "Imam Qoli I"
+        dynasty = "Afshar"
+        birth_date = 1422.1.1
+        death_date = 1480.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

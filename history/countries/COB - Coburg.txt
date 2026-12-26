@@ -1,0 +1,81 @@
+#COB - Coburg
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+primary_culture = franconian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 4716	# Coburg
+
+#History by DM
+1215.1.1 = {
+    historical_rival = WBG # Prince-Bishopric of Würzburg / Competitive southern Franconian ecclesiastical rival
+    historical_rival = BAM # Bishopric of Bamberg / Encroaching eastern theocratic neighbor
+    historical_friend = THU # Landgraviate of Thuringia / Crucial dynastic ally and protective anchor
+
+    monarch = {
+        name = "Poppo"
+        monarch_name = "Poppo VII"
+        dynasty = "von Henneberg"
+        birth_date = 1171.1.1
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Hermann"
+        monarch_name = "Hermann I"
+        dynasty = "von Henneberg"
+        birth_date = 1206.1.1
+        death_date = 1290.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Poppo von Henneberg"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    historical_rival = WBG # Prince-Bishopric of Würzburg / Persistent regional border and toll friction
+    historical_rival = BZN # Lordship of Bilzingsleben / Competitive local northern marcher rival
+    historical_friend = SAX # Electorate of Saxony / Ultimate sovereign Wettin dynastic protector
+
+    monarch = {
+        name = "Friedrich"
+        monarch_name = "Friedrich I"
+        dynasty = "von Wettin"
+        birth_date = 1412.3.15
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+    heir = {
+        name = "Ernst"
+        monarch_name = "Ernst I"
+        dynasty = "von Wettin"
+        birth_date = 1441.3.24
+        death_date = 1486.8.26
+        claim = 95
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Itz Valley Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

@@ -1,0 +1,38 @@
+#5330 - Batman
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Farqin"			#Kurdish name for Silvan
+is_city = yes
+
+#Province Culture
+culture = kurdish			#Borderline between armenian, syriac, kurdish, turkish, or arab, but going with Armenian for now.
+
+#Province Religion
+religion = sunni			#A mix of Nestorian and other Oriental Orthodoxy
+
+#Province Trade Goods
+trade_goods = wool			#was wool for no particular reason
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = A2Q
+controller = A2Q
+add_core = A2Q
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = BTL controller = BTL add_core = BTL }

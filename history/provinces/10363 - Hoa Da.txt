@@ -1,0 +1,33 @@
+#10363 - Hoa Da (split from 8652, Sphinxy's VU China Alpha)
+
+#Hamu Lithit
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hoa Da"
+is_city = yes
+
+#Province Culture
+culture = cham
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = seafood
+
+#Default
+owner = CHA
+controller = CHA
+add_core = CHA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

@@ -1,0 +1,42 @@
+#4311 - Karahisar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kütahya"
+is_city = yes
+
+#Province Culture
+culture = turkish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = pottery
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUR
+controller = TUR
+add_core = TUR
+
+#Claimants
+add_core = GRM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3 #2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = NIC controller = NIC add_core = NIC } # Nicean territorial lands - By San Felipe
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR } # Turkish territorial lands - By San Felipe

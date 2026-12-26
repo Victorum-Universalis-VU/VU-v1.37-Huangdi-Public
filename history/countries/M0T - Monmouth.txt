@@ -1,0 +1,66 @@
+#M0T - Monmouth
+government = monarchy
+technology_group = english_tech_group
+unit_type = western
+primary_culture = normand_UKS
+add_accepted_culture = english
+religion = catholic
+capital = 8144	#Monmouth
+
+#History by DM
+1067.1.1 = { #First became a Lordship
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 #Lordship
+}
+1174.12.31 = { #Abergavenny Massacre
+    historical_rival = BR0 #Brycheiniog / Braose
+}
+1175.12.25 = { #Regional blood feud with Gwent and Braose
+    historical_rival = GWN #Gwent
+}
+1211.1.1 = { #Clare border expansion across the Usk / Elite political polarization
+    historical_rival = GLR #Gloucester Lordship / Clare Tag
+}
+1215.5.3 = {
+    #John de Monmouth, Lord of Monmouth (Fanatic Royalist Marcher Loyalist)
+    monarch = {
+        name = "John I"
+        dynasty = "de Monmouth"
+        birth_date = 1182.1.1
+        adm = 4
+        dip = 3
+        mil = 4 #Veteran marcher defender who held the lower Wye valley intact
+    }
+    #Cecily de Walerand (Daughter of Walter de Walerand)
+    queen = {
+        country_of_origin = ENG
+        name = "Cecily"
+        dynasty = "de Walerand" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1186.1.1
+        death_date = 1246.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+    #John de Monmouth II (John's eldest son and successor)
+    heir = {
+        name = "John"
+        monarch_name = "John II"
+        dynasty = "de Monmouth" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1205.1.1 #We have burger all - Prussia
+        death_date = 1257.4.15
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Continued the staunch family tradition of defending the Crown
+    }
+}
+1337.5.24 = {
+    #Outbreak of the Hundred Years' War / Title passes into the Lancastrian Crown network
+    remove_historical_rival = BR0
+    remove_historical_rival = GWN
+    remove_historical_rival = GLR
+    historical_rival = FRA #Focus shifts completely to the French theater
+}
+#King Henry VI of Lancaster (Monmouth fully annexed into the Duchy of Lancaster crown land)

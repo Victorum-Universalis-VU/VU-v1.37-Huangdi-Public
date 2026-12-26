@@ -1,0 +1,60 @@
+#KUM - Kumano
+#VU 2026-10-28 (Modus: "Do Japan of 1215 first") - 1215 Japan tag.
+
+graphical_culture = asiangfx
+
+color = { 30 92 72 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	japanese_archer
+	eastern_bow
+	japanese_footsoldier
+	japanese_samurai
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = {
+	"Kaijitsu #0" = 40
+	"Tanzo #0" = 40
+	"Tankai #0" = 40
+	"Gyokaku #0" = 20
+	"Ryoshun #0" = 20
+	"Tanshin #0" = 20
+	"Kakuyu #0" = 20
+	"Tanson #0" = 20
+	"Gyoson #0" = 20
+	"Kaien #0" = 20
+}
+
+leader_names = {
+	Kumano Shingu Hongu Nachi Suzuki Enomoto Ue Tanabe Hori Uchiyama Yuasa Kii Kumano Shingu Nachi Hongu Suzuki Tanabe Hori Enomoto
+}
+
+ship_names = {
+	"Mutsu Maru" "Dewa Maru" "Hitachi Maru" "Kazusa Maru" "Shimousa Maru" "Musashi Maru" "Kozuke Maru" "Izu Maru" "Echigo Maru" "Kaga Maru" "Noto Maru" "Suruga Maru" "Totomi Maru" "Mikawa Maru" "Kai Maru" "Owari Maru" "Mino Maru" "Echizen Maru" "Ise Maru" "Omi Maru" "Yamashiro Maru" "Wakasa Maru" "Tanba Maru" "Yamato Maru" "Kii Maru" "Awa Maru" "Sanuki Maru" "Tosa Maru" "Iyo Maru" "Harima Maru" "Bizen Maru" "Bingo Maru" "Aki Maru" "Izumo Maru" "Nagato Maru" "Bungo Maru" "Chikuzen Maru" "Hizen Maru" "Higo Maru" "Satsuma Maru"
+}
+
+army_names = {
+	"Kumano Gun" "$PROVINCE$ Gun" "$PROVINCE$ Zei"
+}
+
+fleet_names = {
+	"Kumano Suigun" "$PROVINCE$ Suigun"
+}

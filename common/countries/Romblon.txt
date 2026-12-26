@@ -1,0 +1,62 @@
+#RMB - Romblon
+
+graphical_culture = polynesiangfx #asiangfx
+
+color = { 20 78 186 }
+
+historical_idea_groups = {
+	trade_ideas
+	maritime_ideas
+	defensive_ideas
+	spy_ideas
+	religious_ideas
+	offensive_ideas
+	economic_ideas
+	quality_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = { #VU 2026-10-29: BORROWED - no Romblon rulers are recorded before the Spanish (1569); Visayan rulers of the neighbouring islands (Sikatuna, Kolambu, Ete, Pagbuaya, Dailisan) (replaces a copied Panay/Madja-as list)
+	"Sikatuna #0" = 30
+	"Kolambu #0" = 30
+	"Ete #0" = 30
+	"Pagbuaya #0" = 30
+	"Dailisan #0" = 10
+}
+
+leader_names = {
+	Agung
+	Batara
+	Bima
+	Elok
+	Karna
+	Rimba
+	Saleh
+	Satria
+	Sentosa
+	Yuda
+}
+
+ship_names = {
+	Kulassein Pangutaran Panducan Marunggas Cap
+	Laparan Dammail Lapac Siasi Lungus Tapul 
+	Cabingaan Julu Pata Kalingalan Capual Bangalao
+	Simsa Balanguingle Bucutua Suluan
+}
+
+army_names = {
+	"Hukbo ng $PROVINCE$"
+}
+fleet_names = {
+	"Hukbong Dagat ng $PROVINCE$"
+}

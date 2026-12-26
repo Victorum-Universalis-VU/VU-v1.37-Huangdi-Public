@@ -1,0 +1,43 @@
+#10369 - Krong Kraceh (split from 6914, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Krong Kraceh"
+is_city = yes
+
+#Province Culture
+culture = khmer
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = rice
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Claimants
+add_core = CCC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = CHA
+	controller = CHA
+	add_core = CHA
+	remove_core = KHM
+	culture = cham
+	religion = mahayana
+} # Sphinxy's VU China Alpha

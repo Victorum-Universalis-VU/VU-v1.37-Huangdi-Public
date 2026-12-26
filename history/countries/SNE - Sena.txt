@@ -1,0 +1,20 @@
+#SNE - Sena
+#VU 2026-10-28: India 1215 tag
+government = monarchy
+add_government_reform = nayankara_reform
+government_rank = 6
+primary_culture = bengali
+religion = hinduism
+technology_group = indian
+capital = 564
+
+#Vishvarupa Sena (r. c. 1206-1225), son of Lakshmana Sena; the Senas held eastern Bengal from Vikrampur after Bakhtiyar Khalji took Nadia (1204).
+1206.1.1 = {
+	monarch = {
+		name = "Vishvarupa"
+		dynasty = "Sena"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

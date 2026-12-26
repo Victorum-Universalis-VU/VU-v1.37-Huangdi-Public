@@ -1,0 +1,32 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - HOLY WAR INTERVENTION MODIFIERS
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+# Temporary war-footing granted to great powers that answer
+# the call of a holy war (crusade or jihad). Modest, time-limited.
+#==========================================================
+
+# Granted to a Christian great power rallying to a crusade
+vu_crusading_fervor = {
+	land_morale = 0.1
+	manpower_recovery_speed = 0.1
+	war_exhaustion = -0.02
+	# picture: VU crusade-fervor icon pending — do NOT use ME art
+}
+
+# Granted to a Muslim great power rallying to a jihad
+vu_jihad_fervor = {
+	land_morale = 0.1
+	manpower_recovery_speed = 0.1
+	war_exhaustion = -0.02
+	# picture: VU jihad-fervor icon pending — do NOT use ME art
+}
+
+# Applied to a holy-site usurper who hoards MANY contested sites:
+# the whole opposite faith mobilises against them (Grand Coalition).
+vu_grand_coalition_target = {
+	global_unrest = 2
+	diplomatic_reputation = -1
+	land_maintenance_modifier = 0.1
+	# picture: VU grand-coalition icon pending — do NOT use ME art
+}

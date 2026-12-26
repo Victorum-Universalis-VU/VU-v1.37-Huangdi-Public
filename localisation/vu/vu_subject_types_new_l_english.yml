@@ -1,0 +1,33 @@
+﻿l_english:
+
+ vu_HRE_palatinate_vassal_title: "Imperial Palatinate"
+ vu_HRE_palatinate_vassal_title_plural: "Imperial Palatinates"
+ vu_HRE_palatinate_vassal_desc: "An Imperial elector raised to a palatinate under our crown. It costs us no diplomatic relation, and while the Emperor's writ runs it enjoys the privileges of an elector."
+ vu_HRE_palatinate_vassal_long_desc: "An Imperial elector raised to a palatinate under our crown. It costs us no diplomatic relation, and while the Emperor's writ runs it enjoys the privileges of an elector."
+ vu_HRE_palatinate_vassal_is_our: "$NAME|Y$ is our Imperial Palatinate."
+ vu_HRE_palatinate_vassal_no_overlord_dow: "You can not declare war on your own Imperial Palatinate."
+ vu_HRE_palatinate_vassal_overlord_title: "Overlord"
+
+ vu_celtic_crown_PU_title: "Celtic Crown Union"
+ vu_celtic_crown_PU_title_plural: "Celtic Crown Unions"
+ vu_celtic_crown_PU_desc: "Two Celtic crowns joined under one head. The junior realm keeps its laws and its lords, but its king answers to ours - and it costs us no diplomatic relation."
+ vu_celtic_crown_PU_long_desc: "Two Celtic crowns joined under one head. The junior realm keeps its laws and its lords, but its king answers to ours - and it costs us no diplomatic relation."
+ vu_celtic_crown_PU_is_our: "$NAME|Y$ is joined to our crown."
+ vu_celtic_crown_PU_no_overlord_dow: "You can not declare war on your own Celtic Crown Union."
+ vu_celtic_crown_PU_overlord_title: "Overlord"
+
+ vu_scottish_clan_title: "Clan"
+ vu_scottish_clan_title_plural: "Clans"
+ vu_scottish_clan_desc: "A sworn clan of the Highlands, bound to our house by kinship and oath rather than by charter."
+ vu_scottish_clan_long_desc: "A sworn clan of the Highlands, bound to our house by kinship and oath rather than by charter."
+ vu_scottish_clan_is_our: "$NAME|Y$ is our sworn clan."
+ vu_scottish_clan_no_overlord_dow: "You can not declare war on your own Clan."
+ vu_scottish_clan_overlord_title: "Overlord"
+ vu_christian_papal_subject_title: "Papal Subject"
+ vu_christian_papal_subject_title_plural: "Papal Subjects"
+ vu_christian_papal_subject_desc: "A realm held in fief of Saint Peter, owing obedience to the Holy See in matters spiritual and temporal alike."
+ vu_christian_papal_subject_long_desc: "A realm held in fief of Saint Peter, owing obedience to the Holy See in matters spiritual and temporal alike."
+ vu_christian_papal_subject_is_our: "$NAME|Y$ is our Papal Subject."
+ vu_christian_papal_subject_no_overlord_dow: "You can not declare war on your own Papal Subject."
+ vu_christian_papal_subject_overlord_title: "Overlord"
+

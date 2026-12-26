@@ -1,0 +1,33 @@
+#537 - Venad
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Quilon"
+is_city = yes
+
+#Province Culture
+culture = malayalam
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = paper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VND
+controller = VND
+add_core = VND
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

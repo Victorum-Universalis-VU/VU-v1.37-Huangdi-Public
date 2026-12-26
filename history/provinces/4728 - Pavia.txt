@@ -1,0 +1,50 @@
+#4728 - Pavia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pavia"
+is_city = yes	# Estimated
+
+#Province Culture
+culture = lombard
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = books
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MLO
+controller = MLO
+add_core = MLO
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 9
+base_production = 9
+base_manpower = 7
+
+#Commerce
+center_of_trade = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.1.1 = {
+	owner = PAV
+	controller = PAV
+	add_core = PAV
+}
+1359.1.1 = {
+	owner = MLO
+	controller = MLO
+	add_core = MLO
+} # Falls to Milan in 1359 after resisting fiercely for a long time.

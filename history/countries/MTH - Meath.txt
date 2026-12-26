@@ -1,0 +1,98 @@
+#MTH - Meath
+government = monarchy
+add_government_reform = vu_eue_county_palatinate_reform
+government_rank = 5 #County Palatinate / Marquisate
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_irish_culture #Was irish
+add_accepted_culture = gallgaidheil			#The distinction between Gallgael and Gael was minimal by the 15th century, if not much sooner, but Ive already recieved multiple requests for this subculture, so give the people that for which they clamour...
+add_accepted_culture = anglo_irish
+religion = catholic
+capital = 3233	# Uamhain (Dublin ceded to A8D archbishopric)
+
+#History by DM
+1177.1.1 = { #De Lacy consolidation of Trim Castle opens permanent defensive front against the north
+    historical_rival = TYR #Kingdom of Tyrone
+}
+1210.6.1 = { #King John invades Meath / Seizure of Trim Castle drives the de Lacys into exile
+    historical_rival = ENG #Kingdom of England
+}
+1215.5.3 = {
+    #Walter de Lacy, Lord of Meath (Rebel Marcher sympathiser reclaiming his estates)
+    monarch = {
+        name = "Walter"
+        dynasty = "de Lacy"
+        birth_date = 1172.1.1
+        adm = 4 #Capable legal manager, builder of Trim Castle, and creator of urban charters
+        dip = 3
+        mil = 4 #Veteran field commander who recaptured the midlands from the Crown
+    }
+    #Margaret de Braose (Daughter of William de Braose / Matriarch of Meath)
+    queen = {
+        country_of_origin = BR0
+        name = "Margaret"
+        dynasty = "de Braose" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1177.1.1
+        death_date = 1255.1.1
+        female = yes
+        adm = 3
+        dip = 4 #Secured critical cross-Marcher alliances linking Meath to the rebel baronies
+        mil = 2
+    }
+    #Gilbert de Lacy (Walter's eldest son and hereditary successor)
+    heir = {
+        name = "Gilbert"
+        monarch_name = "Gilbert I"
+        dynasty = "de Lacy" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1198.1.1 #We have burger all - Prussia
+        death_date = 1230.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Fierce frontier commander who heavily fortified the borders of the Liberty
+    }
+}
+1315.5.26 = { #Edward Bruce lands in Larne / Vicious Scottish devastation across Meath opens
+    remove_historical_rival = TYR
+    remove_historical_rival = ENG
+    historical_rival = SCO #Kingdom of Scotland
+}
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = SCO
+    #King Henry VI of Lancaster (Meath fully absorbed as a core Royal Palatinate and crown land)
+    monarch = {
+        name = "Henry VI"
+        dynasty = "Lancaster"
+        birth_date = 1421.12.6
+        adm = 2 #Pious but severely weak administration, setting up the Wars of the Roses
+        dip = 2
+        mil = 1
+    }
+    #Margaret of Anjou (The 'French She-Wolf')
+    queen = {
+        country_of_origin = FRA
+        name = "Marguerite"
+        dynasty = "d'Anjou" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1430.3.23
+        death_date = 1482.8.25
+        female = yes
+        adm = 4 #Aggressive, highly capable political manager of the Lancastrian faction
+        dip = 3
+        mil = 4
+    }
+    #Edward of Westminster, Prince of Wales
+    heir = {
+        name = "Edward"
+        monarch_name = "Edward IV"
+        dynasty = "Lancaster" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1444.1.1
+        death_date = 1471.5.4
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+

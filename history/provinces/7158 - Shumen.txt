@@ -1,0 +1,47 @@
+#7158 - Shumen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Shumen"
+is_city = yes
+
+#Province Culture
+culture = bulgarian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = rakija
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUR
+controller = TUR
+add_core = TUR
+
+#Claimants
+add_core = BUL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = BUL controller = BUL add_core = BUL } # Bulgarian territorial lands - By San Felipe
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR } # Turkish territorial lands - By San Felipe

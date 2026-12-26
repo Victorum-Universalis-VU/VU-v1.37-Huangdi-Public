@@ -1,0 +1,33 @@
+#7859 - Telsiai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Telsiai"
+is_city = yes
+
+#Province Culture
+culture = lithuanian
+
+#Province Religion
+religion = baltic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SMG
+controller = SMG
+add_core = SMG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

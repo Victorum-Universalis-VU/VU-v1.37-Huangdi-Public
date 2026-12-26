@@ -1,0 +1,41 @@
+#3639 - Jowzjan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sheberghan"
+is_city = yes
+
+#Province Culture
+culture = uzbehk
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = opium		#Could be any agricultural good, went for opium as it was important silk road town, so opium would be most valued
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = AFG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 4
+base_manpower = 6
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

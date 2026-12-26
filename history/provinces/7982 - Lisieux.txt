@@ -1,0 +1,42 @@
+#7982 - Lisieux
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lisieux"
+is_city = yes
+
+#Province Culture
+culture = normand
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA # Duchy of Normandy and part of the French Royal Domain - By San Felipe
+controller = FRA
+add_core = FRA
+add_core = FRA
+
+#Claimants
+add_core = NRM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = ENG controller = ENG add_core = ENG } # Duchy of Normandy and part of the French Royal Domain - By San Felipe

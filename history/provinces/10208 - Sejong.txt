@@ -1,0 +1,38 @@
+#10208 - Sejong (split from 6491, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sejong"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = silk
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = BKJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+1444.11.11 = {
+	religion = mahayana
+} # Sphinxy's VU China Alpha

@@ -1,0 +1,33 @@
+#5313 - Kasserine
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kasserine"
+is_city = yes
+
+#Province Culture
+culture = tunisian
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = elephants		# Carthage had access to elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUN
+controller = TUN
+add_core = TUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 

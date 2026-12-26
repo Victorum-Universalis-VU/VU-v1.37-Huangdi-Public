@@ -1,0 +1,33 @@
+#4315 - Tokat
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tzantzakon"
+is_city = yes
+
+#Province Culture
+culture = pontic_greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = silver			#rich in mineral deposits, especially lead, but also silver and gold. The mines of the region gave the name Argyropolis ("silver town", modern Gümüshane) to the principal settlement
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRE
+controller = TRE
+add_core = TRE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2 

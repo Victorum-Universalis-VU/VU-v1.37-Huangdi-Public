@@ -1,0 +1,48 @@
+#7988 - Sablé/La Flèche
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sablé"			#Or La Flèche
+is_city = yes
+
+#Province Culture
+culture = angevin_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MNE
+controller = MNE
+add_core = MNE
+
+#Claimants
+add_core = ENG
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = FRA controller = FRA add_core = FRA } # Part of French Royal Domain - By San Felipe
+1444.11.11 = { owner = MNE controller = MNE add_core = MNE } # Maine is part of the English alliance - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ENG
+}

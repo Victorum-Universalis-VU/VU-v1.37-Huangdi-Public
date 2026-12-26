@@ -1,0 +1,96 @@
+#SUT - Sutherland
+government = monarchy
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+add_accepted_culture = gallgaidheil
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+historical_rival = CBE
+capital = 8153 #Sutherland
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Founded by the de Moravia (Murray) family,
+    # Sutherland operated as an autonomous, high-tier marcher barony/earldom.
+    # While independent from the crown's direct administrative grasp, it functioned as
+    # a premier northern County block. Instantiating line 15 from your master sheet:
+    add_government_reform = vu_unlocked_eue_county_reform
+    government_rank = 4 # County / Earldom Tier
+
+    historical_rival = CT5 # Caithness / Bitter northern neighbor and primary territorial rival
+    historical_rival = SNC # Clan Sinclair / Competitive local marcher rival for northern dominance
+    historical_friend = SCO # Kingdom of Scotland / Strategic backing to secure the northern marches
+
+    monarch = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "de Moravia"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Hardened marcher lord defending the southern flanks of the Dornoch Firth
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "de Moravia"
+        birth_date = 1210.1.1
+        death_date = 1248.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Dornoch Firth Warden"
+        type = general
+        manuever = 4 # Superb operational movement through mountain passes, firths, and rocky dales
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Sutherland is ruled by the historical
+    # Sutherland branch of the de Moravia line. It operates as a high-tier subject
+    # comtal peerage under the direct sovereign network of the Scottish Crown.
+    # Instantiating the Subject County (Rank 4) layout from your master reference matrix:
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County / Earldom Tier
+
+    historical_rival = ROS # Ross / Competitive neighboring northern Highland clan powerhouse block
+    historical_rival = MCD # Clan Donald / Traditional resistance against the Lords of the Isles
+    historical_friend = SCO # Kingdom of Scotland / Direct sovereign crown anchor and legal protector
+
+    monarch = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "Sutherland"
+        birth_date = 1390.1.1
+        adm = 4 # Capable administrator who expanded comtal registries and stabilized local estate courts
+        dip = 3
+        mil = 4 # Experienced marcher commander veteran who fortified Dunrobin Castle against regional threats
+    }
+    heir = {
+        name = "John"
+        monarch_name = "John II"
+        dynasty = "Sutherland"
+        birth_date = 1415.1.1
+        death_date = 1460.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "John Sutherland"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

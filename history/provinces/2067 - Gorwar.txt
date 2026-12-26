@@ -1,0 +1,57 @@
+#2067 - Gorwar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jalor"
+is_city = yes
+
+#Province Culture
+culture = rajput
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = zinc
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Chahamanas of Jalore (Udayasimha) - VU 2026-10-28)
+owner = JLR
+controller = JLR
+add_core = JLR
+
+#Claimants
+add_core = GUJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_jains_or_burghers_effect = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = MER
+	controller = MER
+	add_core = MAW
+	add_core = MER
+	remove_core = JLR
+}

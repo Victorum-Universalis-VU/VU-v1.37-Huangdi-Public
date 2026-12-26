@@ -1,0 +1,3199 @@
+#Update by DM for VU v1.37.*
+#Well event modifiers
+vu_well_drying_up = {
+    local_build_cost = 0.15
+    local_unrest = 1
+    local_monthly_devastation = 0.15
+    local_production_efficiency = -0.10
+    picture = "well_drying_up_icon"
+}
+
+vu_dig_deeper = {
+    local_build_cost = -0.05
+    local_unrest = -1
+    local_prosperity_growth = 0.25
+    picture = "men_digging_well_icon"
+}
+
+vu_abandon_the_area_and_look_elsewhere = {
+    local_build_cost = 0.25
+    local_unrest = 1
+    local_monthly_devastation = 0.25
+    local_production_efficiency = -0.25
+    picture = "land_surveyor_icon"
+}
+
+fra_improved_halls_modifier = {
+    local_unrest = -1
+}
+
+#VU Minorities addition by SF
+african_minorities = {
+    local_manpower_modifier = 0.05
+    trade_goods_size_modifier = 0.05
+    picture = "african_minorities_icon"
+}
+
+arab_minorities = {
+    trade_value_modifier = 0.05
+    local_missionary_strength = 0.01
+    picture = "arab_minorities_icon"
+}
+
+chinese_minorities = {
+    local_tax_modifier = 0.05
+    local_governing_cost = -0.02
+    picture = "chinese_minorities_icon"
+}
+
+european_minorities = {
+    trade_value_modifier = 0.05
+    local_institution_spread = 0.10
+    picture = "european_minorities_icon"
+}
+
+indian_minorities = {
+    local_tolerance_of_heathens = 1
+    local_monthly_devastation = -0.02
+    picture = "indian_minorities_icon"
+}
+
+japanese_minorities = {
+    local_center_of_trade_upgrade_cost = -0.05
+    local_culture_conversion_time = -0.05
+    picture = "japanese_minorities_icon"
+}
+
+#Quonton
+vu_got_mit_uns = {
+	local_tax_modifier = 0.5
+	tax_income = 6
+}
+
+vu_develop_ruthenia = {
+	build_cost = -0.1
+	development_cost = -0.1
+}
+
+vu_increased_production = {
+	production_efficiency = 0.15
+}
+
+vu_defeat_poland = {
+	land_morale = 0.1
+}
+
+vu_defeat_russia = {
+	global_manpower_modifier = 0.25
+}
+
+vu_defeat_tatars = {
+	cavalry_flanking = 1
+	cavalry_power = 0.2
+}
+
+vu_ruthenian_industralization = {
+	global_trade_goods_size_modifier = 0.1
+}
+
+vu_ukraine_yaroslav_legacy_modifier = {
+	technology_cost = -0.1
+}
+
+vu_ukraine_olga_legacy_modifier = {
+	ae_impact = -0.1
+}
+
+vu_ukraine_sviatoslav_legacy_modifier = {
+	army_tradition_from_battle = 0.5
+	prestige_from_land = 0.5
+}
+
+vu_ukraine_vladimir_legacy_modifier = {
+	global_missionary_strength = 0.01
+	yearly_patriarch_authority = 0.005
+}
+
+vu_ukraine_vsevolod_legacy_modifier = {
+	prestige = 1
+}
+
+vu_tr_effective_diplomacy = {
+	diplomatic_reputation = 1
+	improve_relation_modifier = 0.25
+}
+
+vu_tr_tsar_of_all_tsars = {
+	prestige = 1
+	legitimacy = 1
+}
+
+vu_tr_true_ruler = {
+	land_morale = 0.05
+	global_unrest = -2
+}
+
+vu_tr_hortyca_fort = {
+	local_manpower_modifier = 0.5
+	local_defensiveness = 0.3
+}
+
+vu_tr_rapid_growth = {
+	development_cost = -0.1
+	global_unrest = -1
+}
+
+vu_tr_polish_serfs = {
+	global_tax_modifier = 0.15
+	num_accepted_cultures = 1
+}
+
+vu_tr_grodno_modifier = {
+	local_development_cost = -0.15
+	local_tax_modifier = 0.1
+}
+
+vu_tr_brest_modifier = {
+	local_defensiveness = 0.15
+	local_hostile_attrition = 1
+}
+
+vu_tr_statues_of_lithuania = {
+	stability_cost_modifier = -0.15
+	reform_progress_growth = 0.25
+}
+
+vu_tr_smolensk_trade = {
+	trade_efficiency = 0.15
+	global_trade_goods_size_modifier = 0.15
+}
+
+vu_tr_offense = {
+	land_morale = 0.05
+	infantry_power = 0.1
+}
+
+vu_ger_kaiserreich_pupets = {
+	picture = "mitteleuropa_icon"
+	liberty_desire = -20
+	liberty_desire_from_subject_development = -0.3
+	vassal_manpower_bonus = 0.2
+	diplomatic_upkeep = 5
+	vassal_income = 1
+}
+
+vu_ger_kaiserreich_pupets_puppet = {
+	picture = "mitteleuropa_icon"
+	global_unrest = -2
+	culture_conversion_cost = -0.25
+	technology_cost = -0.1
+	global_tax_income = 12
+	global_tax_modifier = 0.15
+	production_efficiency = 0.05
+	state_maintenance_modifier = -0.25
+	development_cost = -0.1
+}
+
+vu_germany_economic_dominance = {
+	development_cost = -0.1
+	production_efficiency = 0.05
+	global_tax_modifier = 0.05
+	global_trade_goods_size_modifier = 0.05
+}
+
+vu_ger_urbanization = {
+	local_production_efficiency = 0.05
+	local_tax_modifier = 0.05
+	local_development_cost = -0.1
+}
+
+vu_uralin_meidan = {
+	infantry_cost = -0.1
+	land_morale = 0.1
+	defensiveness = 0.1
+	development_cost = -0.1
+}
+
+vu_uralin = {
+	infantry_cost = -0.25
+	army_tradition_decay = -0.02
+	infantry_power = 0.1
+	land_morale = 0.1
+	defensiveness = 0.35
+	war_exhaustion = -0.1
+	ae_impact = -0.2
+	province_warscore_cost = -0.5
+}
+
+vu_estland = {
+	development_cost = -0.1
+	trade_efficiency = 0.1
+}
+
+vu_ural_steppe_supremacy = {
+	cavalry_power = 0.2
+	loot_amount = 0.2
+	land_forcelimit_modifier = 0.1
+}
+
+rom_great_mod2 = {
+	development_cost = -0.25
+	num_accepted_cultures = 2
+	has_tercio = yes
+	allowed_tercio_fraction = 0.1
+	production_efficiency = 0.5
+	yearly_patriarch_authority = 0.005
+	merc_maintenance_modifier = -0.8
+	global_tax_modifier = 0.2
+	land_forcelimit_modifier = 0.9
+	army_tradition = 1
+	cavalry_power = 0.2
+	discipline = 0.15
+	diplomatic_reputation = 1
+	legitimacy = 0.5
+	infantry_power = 0.2
+	merchants = 1
+	trade_efficiency = 0.6
+	global_unrest = -2
+	stability_cost_modifier = -0.1
+	production_efficiency = 0.05
+	same_culture_advisor_cost = -0.2
+	promote_culture_cost = -0.2
+	culture_conversion_time = -0.1
+	relation_with_accepted_culture = 25
+	relation_with_same_culture_group = 25
+	picture = "vu_united_rome_principalities"
+}
+
+rmn_sound_of_latin = {
+	global_tax_modifier = 0.05
+	production_efficiency = 0.05
+	development_cost = -0.05
+	same_culture_advisor_cost = -0.2
+	num_accepted_cultures = 1
+}
+
+rmn_is_latin = {
+	local_tax_modifier = 0.1
+	local_production_efficiency = 0.05
+}
+
+rmn_hispania_tercio = {
+	has_tercio = yes
+	allowed_tercio_fraction = 0.1
+}
+
+rmn_latin_brothers = {
+	promote_culture_cost = -0.2
+	culture_conversion_time = -0.1
+	relation_with_accepted_culture = 25
+	relation_with_same_culture_group = 25
+}
+
+rmn_romanian_dev = {
+	development_cost = -0.1
+	num_accepted_cultures = 1
+}
+
+vu_roman_cultural_restoration_complete = {
+	development_cost_in_primary_culture = -0.1
+	culture_conversion_cost = -0.5
+	culture_conversion_time = -0.25
+	global_autonomy = -0.075
+}
+
+jewish_population = {
+	estate_jews_loyalty_modifier = 0.02
+	local_build_cost = -0.05
+	local_prosperity_growth = 0.05
+	local_production_efficiency = 0.05
+	local_tax_modifier = 0.05
+	local_development_cost = -0.05
+	local_missionary_strength = -0.01
+}
+
+jewish_expulsions = {
+	estate_jews_loyalty_modifier = -0.02
+	local_build_cost = 0.05
+	local_prosperity_growth = -0.05
+	local_production_efficiency = -0.05
+	local_tax_modifier = -0.05
+	local_development_cost = 0.05
+	local_missionary_strength = 0.01
+}
+
+#End Mouse
+nor_silver_tax = {
+	global_tax_income = 50
+}
+
+nor_silver_efficiency = {
+	local_gold_depletion_chance_modifier = -0.5
+}
+
+ten_years_eng_fra_country_modifier = {
+	global_prosperity_growth = 0.25
+	global_autonomy = -0.2
+	global_monthly_devastation = 0.1
+}
+
+mt_canlaon_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_canlaon_icon"
+}
+
+mt_pinatubo_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_pinatubo_icon"
+}
+
+mt_mayon_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_mayon_icon"
+}
+
+mt_taal_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_taal_icon"
+}
+
+mt_cabalian_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_cabalian_icon"
+}
+
+mt_hilong_hilong_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_hilong_hilong_icon"
+}
+
+mt_matutum_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_matutum_icon"
+}
+
+mt_bulusan_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_bulusan_icon"
+}
+
+mt_hibok_hibok_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_hibok_hibok_icon"
+}
+
+mt_babuyan_claro_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_babuyan_claro_icon"
+}
+
+mt_krakatoa_modifier = {
+	trade_goods_size = 0.1
+	supply_limit = 1
+	supply_limit_modifier = 0.3
+	local_development_cost = -0.15
+	tolerance_heathen = 1
+	picture = "mt_krakatoa_icon"
+}
+
+#1.35 by Quonton
+vu_greenland_eastern_glacer = {
+	supply_limit_modifier = -0.45
+	local_colony_cost_modifier = 3.75
+	local_colonial_growth = -45
+	local_development_cost = 0.1
+	trade_value = 0.25
+	trade_goods_size = 0.1
+	picture = "vu_greenland_eastern_glacer"
+}
+
+vu_arctic_bad = {
+	supply_limit_modifier = -0.2
+	local_colony_cost_modifier = 2
+	local_colonial_growth = -40
+	local_development_cost = 0.1
+	trade_value = 0.05
+	picture = "vu_arctic_bad"
+}
+
+vu_arctic_very_bad = {
+	supply_limit_modifier = -0.45
+	local_colony_cost_modifier = 4
+	local_colonial_growth = -70
+	local_development_cost = 0.2
+	trade_value = 0.01
+	picture = "vu_arctic_very_bad"
+}
+
+vu_patagonian_desert = {
+	supply_limit_modifier = -0.15
+	local_colony_cost_modifier = 1.75
+	local_colonial_growth = -30
+	local_development_cost = -0.1
+	trade_value = 0.25
+	trade_goods_size = 0.25
+	picture = "vu_patagonian_desert"
+}
+
+vu_patagonian_rainforest = {
+	local_colony_cost_modifier = 1
+	local_colonial_growth = -25
+	trade_value = 0.5
+	trade_goods_size = 0.5
+	picture = "vu_patagonian_rainforest"
+}
+
+vu_outback_desert = {
+	supply_limit_modifier = -0.35
+	local_colony_cost_modifier = 2.75
+	local_colonial_growth = -60
+	local_development_cost = 0.1
+	trade_value = 0.05
+	picture = "vu_outback_desert"
+}
+
+vu_outback_bush = {
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 1.75
+	local_colonial_growth = -20
+	trade_value = 0.05
+	trade_goods_size = 0.05
+	picture = "vu_outback_bush"
+}
+
+vu_canberra_plain = {
+	local_development_cost = -0.3
+	local_build_cost = -0.15
+	local_build_time = -0.4
+	local_production_efficiency = 0.025
+}
+
+vu_amazon_rainforest = {
+	trade_value = 0.75
+	trade_goods_size = 0.75
+	supply_limit_modifier = -0.2
+	local_colony_cost_modifier = 0.75
+	local_colonial_growth = -10
+	local_development_cost = 0.1
+	picture = "vu_amazon_rainforest"
+}
+
+vu_amazon_rainforest_thick = {
+	trade_value = 1.25
+	trade_goods_size = 1.25
+	supply_limit_modifier = -0.5
+	local_colony_cost_modifier = 2.75
+	local_colonial_growth = -30
+	local_development_cost = 0.2
+	picture = "vu_amazon_rainforest"
+}
+
+vu_komodo_island = {
+	trade_value = 0.25
+	prestige = 0.05
+	local_tax_modifier = 0.25
+	picture = "deans_blue_hole_icon"
+}
+
+vu_ha_long_bay = {
+	trade_value = 0.75
+	trade_goods_size = 0.05
+	picture = "waterford_harbour_icon"
+}
+
+vu_iguazu_falls = {
+	trade_value = 1
+	prestige = 0.05
+	local_tax_modifier = 0.1
+	picture = "niagara_falls_icon"
+}
+
+vu_table_mountain = {
+	trade_value = 0.1
+	prestige = 0.05
+	picture = "mt_babuyan_claro_icon"
+}
+
+vu_the_sundarbans = {
+	trade_goods_size = 0.1
+	trade_value = 0.2
+	picture = "laguna_lagoon_icon"
+}
+
+vu_angel_falls = {
+	trade_value = 1
+	local_tax_modifier = 0.1
+	picture = "niagara_falls_icon"
+}
+
+vu_cliffs_of_moher = {
+	trade_goods_size = 0.1
+	local_defensiveness = 0.1
+	picture = "vu_cliffs_moher"
+}
+
+vu_milford_sound = {
+	trade_value = 0.2
+	local_tax_modifier = 0.1
+	transport_cost = -0.1
+	picture = "vu_milford_sound"
+}
+
+vu_olive_oil_production = {
+	trade_goods_size_modifier = 2
+}
+
+#Rob's additions
+birthplace_of_market_production_modifier = {
+	trade_value = 2
+	local_production_efficiency = 0.2
+}
+
+#New
+vu_potential_archaeological_dig = {
+	trade_value = 0.25
+	picture = "vu_possible_archaeological_dig"
+}
+
+vu_book_of_grudges_modifier = {
+	cb_on_religious_enemies = yes
+}
+
+
+vu_wandering_wenches_of_stettin = {
+	heir_chance = 0.25
+	legitimacy = -0.25
+	prestige = 0.25
+	local_unrest = -2
+	local_prosperity_growth = 0.25
+	tax_income = -1
+	trade_value = 5
+	local_sailors = 500
+	local_regiment_cost = -0.1
+}
+
+vu_wandering_gamblers = {
+	legitimacy = -0.5
+	interest = 0.5
+	inflation_reduction = -0.05
+	local_unrest = 1
+	yearly_corruption = 0.05
+	trade_value = 5
+	local_monthly_devastation = 0.01
+}
+
+vu_wandering_musicians = {
+	monthly_splendor = 1
+	prestige = 0.5
+	monarch_diplomatic_power = 1
+	local_unrest = -1
+	trade_value = 5
+	local_prosperity_growth = 0.25
+}
+
+vu_wandering_artists = {
+	monthly_splendor = 1
+	prestige = 0.5
+	monarch_diplomatic_power = 1
+	improve_relation_modifier = 0.15
+	trade_value = 5
+	local_prosperity_growth = 0.25
+}
+
+#VU Quonton additions - ect
+vu_the_great_american_west = {
+	trade_value = 0.1
+	local_core_creation = 0.25
+	trade_goods_size_modifier = 0.05
+	supply_limit_modifier = -0.2
+	local_colony_cost_modifier = 1.5
+	local_colonial_growth = -40
+	trade_goods_size = 0.05
+	picture = "vu_the_great_american_west"
+}
+
+vu_tex_high_plains = {
+	supply_limit = 2
+	local_development_cost = -0.1
+	local_build_cost = -0.25
+	local_production_efficiency = 0.05
+}
+
+vu_everglades = {
+	trade_value = 0.5
+	trade_goods_size = 0.5
+	supply_limit_modifier = -0.2
+	local_colony_cost_modifier = 0.75
+	local_colonial_growth = -10
+	local_development_cost = 0.1
+	picture = "vu_everglades"
+}
+
+vu_michigan_dunes = {
+	trade_value = 0.1
+	local_development_cost = 0.1
+	local_colonial_growth = -10
+	picture = "vu_michigan_dunes"
+}
+
+vu_illinois_basin = {
+	trade_value = 0.05
+	local_production_efficiency = 0.05
+	trade_goods_size_modifier = 0.05
+	trade_value_modifier = 0.05
+	picture = "vu_illinois_basin"
+}
+
+vu_hopewell_rocks = {
+	trade_value = 0.1
+	province_trade_power_value = 4
+	trade_value_modifier = 0.05
+	picture = "vu_hopewell_rocks"
+}
+
+vu_cathedral_goves = {
+	trade_value = 0.2
+	local_production_efficiency = 0.1
+	trade_goods_size_modifier = 0.05
+	trade_value_modifier = 0.05
+	trade_goods_size = 0.05
+	picture = "vu_cathedral_goves"
+}
+
+vu_spoted_lake = {
+	trade_value = 0.15
+	province_trade_power_value = 4
+	local_production_efficiency = 0.05
+	trade_value_modifier = 0.1
+	picture = "vu_spoted_lake"
+}
+
+vu_the_ozarks = {
+	trade_value = 0.1
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_production_efficiency = 0.05
+	trade_value_modifier = 0.05
+	picture = "vu_the_ozarks"
+}
+
+vu_edwards_plateau = {
+	trade_value = 0.1
+	local_development_cost = 0.1
+	trade_value_modifier = 0.05
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_hostile_attrition = 1
+	picture = "vu_edwards_plateau"
+}
+
+vu_redwood_forests = {
+	trade_value = 0.5
+	local_production_efficiency = 0.1
+	trade_goods_size_modifier = 0.05
+	trade_value_modifier = 0.1
+	trade_goods_size = 0.05
+	picture = "vu_redwood_forests"
+}
+
+vu_sequoia_forest = {
+	trade_value = 0.5
+	local_production_efficiency = 0.1
+	trade_goods_size_modifier = 0.05
+	trade_value_modifier = 0.1
+	trade_goods_size = 0.05
+	picture = "vu_sequoia_forest"
+}
+
+vu_superior_forest = {
+	trade_value = 0.25
+	local_production_efficiency = 0.1
+	trade_goods_size_modifier = 0.05
+	trade_value_modifier = 0.1
+	trade_goods_size = 0.05
+	picture = "vu_superior_forest"
+}
+
+vu_wisconsin_dells = {
+	local_development_cost = -0.05
+	trade_value = 0.5
+	province_trade_power_value = 2
+	trade_value_modifier = 0.1
+	picture = "vu_wisconsin_dells"
+}
+
+vu_black_hills_sd = {
+	local_development_cost = -0.1
+	trade_value = 1
+	local_core_creation = 0.25
+	local_production_efficiency = 0.05
+	trade_goods_size_modifier = 0.05
+	trade_value_modifier = 0.1
+	picture = "vu_black_hills_sd"
+}
+
+vu_american_prarie = {
+	trade_value = 0.1
+	local_build_cost = 0.1
+	local_build_time = 0.2
+	local_core_creation = 0.2
+	local_production_efficiency = 0.05
+	trade_goods_size_modifier = 0.05
+	trade_value_modifier = 0.05
+	trade_goods_size = 0.05
+	picture = "vu_american_prarie"
+}
+
+vu_mojave_desert = {
+	local_development_cost = 0.15
+	trade_value = 0.1
+	local_colonial_growth = -15
+	max_attrition = 1
+	local_hostile_attrition = 1
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 1
+	picture = "vu_mojave_desert"
+}
+
+vu_columbian_platau = {
+	local_development_cost = 0.05
+	trade_value = 0.1
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_hostile_attrition = 1
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 0.5
+	trade_goods_size_modifier = 0.05
+	picture = "vu_columbian_platau"
+}
+
+vu_great_basin = {
+	local_development_cost = 0.1
+	trade_value = 0.05
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_hostile_attrition = 1
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 0.5
+	picture = "vu_great_basin"
+}
+
+vu_sonoran = {
+	local_development_cost = 0.1
+	trade_value = 0.05
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_hostile_attrition = 1
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 0.5
+	picture = "vu_sonoran"
+}
+
+vu_chihuahuan = {
+	local_development_cost = 0.1
+	trade_value = 0.05
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_hostile_attrition = 1
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 0.5
+	picture = "vu_chihuahuan"
+}
+
+vu_colorado_plateau = {
+	local_development_cost = 0.1
+	trade_value = 0.05
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_hostile_attrition = 1
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 0.5
+	picture = "vu_colorado_plateau"
+}
+
+vu_snake_river = {
+	local_development_cost = 0.05
+	trade_value = 0.1
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_hostile_attrition = 1
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 0.5
+	trade_goods_size_modifier = 0.05
+	picture = "vu_snake_river"
+}
+
+vu_wyoming_basin = {
+	local_development_cost = 0.05
+	trade_value = 0.05
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_hostile_attrition = 1
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 0.5
+	picture = "vu_wyoming_basin"
+}
+
+vu_madrean_archipelago = {
+	local_development_cost = -0.05
+	trade_value = 0.1
+	local_colonial_growth = -10
+	max_attrition = 1
+	local_hostile_attrition = 1
+	supply_limit_modifier = -0.1
+	local_colony_cost_modifier = 0.5
+	picture = "vu_madrean_archipelago"
+}
+
+vu_badlands = {
+	trade_value_modifier = 0.1
+	trade_value = 0.5
+	max_attrition = 3
+	attrition = 1
+	local_hostile_attrition = 1
+	picture = "vu_badlansds"
+}
+
+vu_mississippi_river = {
+	local_development_cost = -0.075
+	province_trade_power_value = 4
+	trade_value = 0.5
+	picture = "vu_river_icon"
+}
+
+vu_st_lawrence_river = {
+	local_development_cost = -0.05
+	local_ship_repair = 0.1
+	ship_recruit_speed = -0.1
+	hostile_fleet_attrition = 1
+	trade_value = 0.25
+	picture = "vu_river_icon"
+}
+
+vu_german_settlement = {
+	local_culture_conversion_cost = 1
+	local_culture_conversion_time = 0.5
+	local_tolerance_of_heretics = 4
+	local_missionary_strength = -0.03
+	local_missionary_maintenance_cost = 0.25
+	local_religious_unity_contribution = -1
+	local_production_efficiency = 0.08
+	local_tax_modifier = 0.08
+	local_development_cost = -0.1
+}
+
+great_wall_modifier = {
+	local_garrison_size = 0.20		#Sphinxy China (was prestige = 0.2)
+	local_defensiveness = 0.25
+	local_hostile_attrition = 1
+	trade_value_modifier = 0.1		#Sphinxy China
+	picture = "great_wall_of_china_icon"
+}
+
+#VU Quonton additions - Moldova
+vu_mol_stefan = {
+	merc_maintenance_modifier = -0.15
+}
+
+vu_wal_high_productivity = {
+	production_efficiency = 0.5
+}
+
+vu_mol_piety = {
+	yearly_patriarch_authority = 0.005
+}
+
+vu_mol_diplo_legit = {
+	diplomatic_reputation = 1
+	legitimacy = 0.5
+}
+
+wal_chad_limit = {
+	development_cost = -0.1
+	development_cost_modifier = -0.05
+}
+
+vu_mol_discipline = {
+	discipline = 0.05
+}
+
+vu_mol_calv_army = {
+	army_tradition = 1
+	cavalry_power = 0.2
+}
+
+vu_mol_force_limit = {
+	land_forcelimit_modifier = 0.2
+}
+
+vu_mol_tax = {
+	global_tax_modifier = 0.15
+}
+
+vu_mol_mercccsss = {
+	merc_maintenance_modifier = -0.5
+}
+
+vu_mol_prestige = {
+	prestige = 1
+}
+
+vu_WAL_merc_cost = {
+	merc_maintenance_modifier = -0.2
+}
+
+#VU Quonton additions - Wallachia
+rom_great_mod = {
+	production_efficiency = 0.5
+	yearly_patriarch_authority = 0.005
+	merc_maintenance_modifier = -0.8
+	global_tax_modifier = 0.15
+	land_forcelimit_modifier = 0.9
+	army_tradition = 1
+	cavalry_power = 0.2
+	discipline = 0.15
+	diplomatic_reputation = 1
+	legitimacy = 0.5
+	infantry_power = 0.2
+	merchants = 1
+	trade_efficiency = 0.6
+	global_unrest = -2
+	stability_cost_modifier = -0.1
+	picture = "vu_united_principalities"
+}
+
+VU_dragon_knights = {
+	reinforce_cost_modifier = 1
+	shock_damage = 0.2
+	land_maintenance_modifier = -0.1
+	drill_gain_modifier = 0.5
+	shock_damage_received = -0.1
+	fire_damage_received = -0.1
+	is_cossack_modifier = yes
+}
+
+VU_hajuk = {
+	assault_fort_ability = 0.5
+	land_maintenance_modifier = 0.1
+	fire_damage_received = -0.1
+	fire_damage = 0.2
+	is_rajput_modifier = yes
+}
+
+vu_bulgarian_discipline = {
+	discipline = 0.1
+}
+
+vu_wal_forcelimit = {
+	land_forcelimit_modifier = 0.5
+}
+
+vu_wal_morale = {
+	land_morale = 0.3
+}
+
+vu_wal_maitenence_war = {
+	land_maintenance_modifier = -0.5
+}
+
+vu_wal_force_limit = {
+	land_forcelimit_modifier = 0.2
+}
+
+tsarigrad = {
+	infantry_power = 0.2
+	merchants = 1
+	trade_efficiency = 0.3
+}
+
+vu_wal_merc = {
+	merc_maintenance_modifier = -0.1
+}
+
+vu_wal_annex = {
+	diplomatic_annexation_cost = -0.15
+}
+
+vu_da_cup = {
+	global_unrest = -2
+	stability_cost_modifier = -0.1
+}
+
+vu_greek_trade = {
+	trade_efficiency = 0.3
+}
+
+#End of Quonton additions
+vu_devastated_army = {
+	mercenary_cost = 1
+	merc_maintenance_modifier = 0.5
+	global_regiment_cost = 1
+	global_regiment_recruit_speed = 0.5
+}
+
+vu_khalifah = {
+	prestige = 0.5
+	tolerance_own = 0.5
+	monthly_piety = 0.001
+}
+
+vu_allowed_sect_practices = {
+	church_loyalty_modifier = -0.025
+	improve_relation_modifier = 0.1
+}
+
+vu_denounced_sect_practices = {
+	church_loyalty_modifier = 0.05
+}
+
+vu_ruler_favoring_sufis = {
+	legitimacy = 1
+	dip_tech_cost_modifier = -0.1
+}
+
+vu_mini_golden_age = {
+	all_power_cost = -0.05
+	global_prosperity_growth = 1
+	global_unrest = -2
+}
+
+vu_upkeep_of_holy_cities_cooldown = {
+	tax_income = 1
+}
+
+vu_estate_burghers_arid_climate_development = {
+	local_colonial_growth = 5
+	local_development_cost = -0.05
+}
+
+vu_estate_burghers_desert = {
+	local_development_cost = -0.1
+}
+
+vu_estate_burghers_desert_upgraded = {
+	local_development_cost = -0.3
+}
+
+vu_estate_dhimmi_modifier_janissary = {
+	global_regiment_cost = -0.1
+	regiment_manpower_usage = -0.1
+	is_janissary_modifier = yes
+}
+
+vu_culture_group_hegemony_modifier = {
+	prestige = 1
+}
+
+#Council of Nobles mechanic by Modus and VU
+#Noble's royal council
+czech_nobles_royal_council_meeting_splendor_mod = {
+	monthly_splendor = 2
+	prestige = 0.5
+}
+
+czech_nobles_royal_council_meeting_autonomy_mod = {
+	global_prosperity_growth = 0.1
+	global_autonomy = -0.1
+}
+
+czech_nobles_royal_council_meeting_advisors_mod = {
+	advisor_cost = -0.1
+	advisor_pool = 1
+}
+
+#Noble's state council
+czech_nobles_state_council_meeting_integration_mod = {
+	diplomatic_annexation_cost = -0.1
+	core_creation = -0.1
+}
+
+czech_nobles_state_council_meeting_burghers_mod = {
+	burghers_influence_modifier = -0.1
+	global_own_trade_power = 0.1
+}
+
+czech_nobles_state_council_meeting_vassals_mod = {
+	liberty_desire_from_subject_development = -0.1
+	reduced_liberty_desire = 10
+}
+
+#Noble's war council
+czech_nobles_war_council_meeting_manpower_mod = {
+	global_manpower_modifier = 0.1
+	manpower_recovery_speed = 0.1
+}
+
+czech_nobles_war_council_meeting_siege_mod = {
+	siege_ability = 0.1
+	artillery_barrage_cost = -0.15
+}
+
+czech_nobles_war_council_meeting_defense_mod = {
+	defensiveness = 0.1
+	garrison_size = 0.1
+}
+
+tur_push_for_egypt_modifier = {
+	province_warscore_cost = -0.25
+	core_creation = -0.1
+}
+
+tur_push_for_europe_modifier = {
+	province_warscore_cost = -0.25
+	core_creation = -0.1
+}
+
+vu_brandenburg_gate_modifier = {
+	country_diplomatic_power = 1
+}
+
+vu_golden_era_of_culture_modifier = {
+	all_power_cost = -0.05
+}
+
+total_liberalism_modifier = {
+	liberty_desire = -20
+}
+
+#VU POWs
+vu_pow_neutral_attitude = {
+	land_morale = 0.05
+}
+
+vu_pow_hostile_attitude = {
+	morale_damage = 0.05
+}
+
+vu_pow_friendly_attitude = {
+	morale_damage = -0.05
+}
+
+vu_pow_slavery_attitude = {
+	production_efficiency = 0.1
+	global_unrest = 1
+}
+
+vu_pow_sacrificial_attitude = {
+	blood_gain_modifier = 0.1
+}
+
+vu_pow_cannibalism_attitude = {
+	attrition = -1
+}
+
+vu_pow_noble_ransom_attitude = {
+	nobles_loyalty_modifier = 0.1
+	maratha_loyalty_modifier = 0.1
+}
+
+vu_pow_community_service_attitude = {
+	global_monthly_devastation = -0.2
+}
+
+vu_pow_gladiatorial_attitude = {
+	global_prosperity_growth = 0.1
+}
+
+vu_pow_resettlement_attitude = {
+	global_colonial_growth = 10
+	global_unrest = -0.5
+}
+
+vu_pow_internment_camps_attitude = {
+	years_of_nationalism = -5
+	global_unrest = -1
+}
+
+vu_pow_won_battle = {
+	reinforce_cost_modifier = -0.5
+	reinforce_speed = 1
+	recover_army_morale_speed = 0.15
+}
+
+vu_pow_won_battle_friendly = {
+	reinforce_cost_modifier = -0.5
+	reinforce_speed = 1
+	recover_army_morale_speed = 0.15
+	manpower_recovery_speed = 2
+}
+
+vu_pow_lost_battle = {
+	reinforce_cost_modifier = 0.5
+	reinforce_speed = -1
+	recover_army_morale_speed = -0.1
+}
+
+vu_pow_lost_battle_hostile = {
+	reinforce_cost_modifier = 0.75
+	reinforce_speed = -1
+	manpower_recovery_speed = -1
+	recover_army_morale_speed = -0.1
+}
+
+vu_pow_gods_favour = {
+	global_unrest = -1
+	prestige = 1
+	legitimacy = 1
+	land_morale = 0.1
+	monthly_splendor = 0.5
+	global_prosperity_growth = 1
+}
+
+vu_pow_arena_fights = {
+	global_unrest = -1
+	prestige = 1
+	army_tradition = 0.5
+	monthly_splendor = 0.5
+}
+
+#VU's Military Doctrines
+#All have 2 upsides and 1 downside, as a way to balance them, exempt for the n/a one, which's got 1 upside and 2 downsides
+#Made them to synergise with their respective idea groups, and to fill in the gaps in abilities...
+vu_mil_doc_non_applicable = {
+	#For those who're not advanced enough in warfare
+	manpower_recovery_speed = 0.5
+	#
+	discipline = -0.5
+	land_forcelimit_modifier = -0.5
+}
+
+vu_mil_doc_heavy_cavalry = {
+	#Europe-wide
+	cavalry_shock = 0.25
+	cavalry_power = 0.15
+	#
+	cavalry_cost = 0.5
+}
+
+vu_mil_doc_light_cavalry = {
+	#Hordes and LIT were famous for it
+	movement_speed = 0.15
+	cavalry_cost = -0.5
+	#
+	cavalry_shock = -0.25
+}
+
+vu_mil_doc_war_wagons = {
+	#Hussite unique
+	backrow_artillery_damage = 0.25
+	artillery_fire = 0.5
+	#
+	artillery_levels_available_vs_fort = -2
+}
+
+vu_mil_doc_cult_of_offensive = {
+	#Offensive unique
+	global_attacker_dice_roll_bonus = 1
+	can_bypass_forts = yes
+	#
+	global_defender_dice_roll_bonus = -1
+}
+
+vu_mil_doc_massed_artilery = {
+	#Siege unique
+	siege_ability = 0.25
+	artillery_levels_available_vs_fort = 1
+	#
+	artillery_barrage_cost = 1
+}
+
+vu_mil_doc_embraced_neutrality = {
+	#Defensive unique (mostly to be used by the Swiss)
+	fort_level = 1
+	garrison_size = 1
+	#
+	can_not_declare_war = yes
+}
+
+vu_mil_doc_great_wall = {
+	#Fortress unique
+	rival_border_fort_maintenance = -1
+	defensiveness = 0.5
+	#
+	fort_maintenance_modifier = 0.5
+}
+
+vu_mil_doc_combined_arms = {
+	#Infantry unique
+	cavalry_flanking = 0.15
+	backrow_artillery_damage = 0.15
+	#
+	infantry_power = -0.15
+}
+
+vu_mil_doc_momentum_cavalry = {
+	#Cavalry unique
+	cavalry_shock = 0.5
+	movement_speed = 0.25
+	#
+	defensiveness = -0.5
+}
+
+vu_mil_doc_cover_fire = {
+	#Artillery unique
+	infantry_power = 0.15
+	fire_damage_received = -0.1
+	#
+	artillery_fire = -0.5
+}
+
+vu_mil_doc_canton_system = {
+	#Standing Army unique (Catored towards Prussia as they were the ones to invent it)
+	land_maintenance_modifier = -0.15
+	manpower_recovery_speed = 0.15
+	monthly_militarized_society = 0.05
+	monthly_hessian_militarization = 0.05
+	monthly_prussian_militarized_society_1 = 0.01
+	monthly_prussian_militarized_society_2 = 0.02
+	monthly_prussian_militarized_society_3 = 0.03
+	#
+	production_efficiency = -0.15
+}
+
+vu_mil_doc_mass_assaults = {
+	#Conscription unique
+	land_maintenance_modifier = -0.15
+	reinforce_cost_modifier = -0.15
+	#
+	discipline = -0.05
+}
+
+vu_mil_doc_professional_mercenaries = {
+	#Mercenary unique
+	allow_mercenary_drill = yes
+	merc_leader_army_tradition = 25
+	#
+	mercenary_cost = 0.5
+}
+
+vu_mil_doc_grand_battleplan = {
+	#General staff unique
+	regiment_manpower_usage = -0.15
+	reinforce_speed = 0.25
+	#
+	land_morale = -0.15
+}
+
+###################################
+## SF & VU's Province Modifiers ##
+###################################
+#
+####################
+## Administration ##
+####################
+vu_no_administration = {
+	local_governing_cost = 0.25
+}
+
+vu_poor_administration = {
+	local_governing_cost = 0.15
+}
+
+#VU 2026-12: duplicate vu_good_administration removed; the copy the game uses is kept, with any extras merged in
+
+#VU 2026-12: duplicate vu_good_administration removed; the copy the game uses is kept, with any extras merged in
+
+###############
+## Education ##
+###############
+vu_no_education = {
+	local_institution_spread = -0.25
+}
+
+vu_poor_education = {
+	local_institution_spread = -0.15
+}
+
+#VU 2026-12: duplicate vu_good_administration removed; the copy the game uses is kept, with any extras merged in
+
+#VU 2026-12: duplicate vu_good_administration removed; the copy the game uses is kept, with any extras merged in
+
+###################
+## Entertainment ##
+###################
+vu_no_entertainment = {
+	local_development_cost = 0.25
+}
+
+vu_poor_entertainment = {
+	local_development_cost = 0.15
+}
+
+#VU 2026-12: duplicate vu_good_administration removed; the copy the game uses is kept, with any extras merged in
+
+#VU 2026-12: duplicate vu_good_administration removed; the copy the game uses is kept, with any extras merged in
+
+################
+## Sanitation ##
+################
+vu_no_sanitation = {
+	local_manpower_modifier = -0.25
+}
+
+vu_poor_sanitation = {
+	local_manpower_modifier = -0.15
+}
+
+#VU 2026-12: duplicate vu_good_administration removed; the copy the game uses is kept, with any extras merged in
+
+vu_good_administration = {
+	local_governing_cost = -0.2
+}
+
+################################
+## American/Murica Modifiers   ##
+################################
+vu_murica_liberation_modifier = {
+	prestige = 0.5
+	diplomatic_reputation = 1
+	improve_relation_modifier = 0.25
+}
+mass_rebellion_modifier = {
+	regiment_recruit_speed = -0.5
+	land_forcelimit = 0.35
+}
+colonial_buffs_1 = {
+	global_colonial_growth = 25 #Nerfed this by half as 50 is insanely OP - Prussia
+	colonists = 1
+}
+colonial_buffs_2 = {
+	global_colonial_growth = 25 #Nerfed this by half as 50 is insanely OP - Prussia
+	colonist_placement_chance = 0.1
+}
+colonial_buffs_3 = {
+	global_colonial_growth = 25 #Nerfed this by half as 50 is insanely OP - Prussia
+	native_assimilation = 0.5
+}
+colonial_buffs_4 = {
+	global_colonial_growth = 25 #Nerfed this by half as 50 is insanely OP - Prussia
+	trade_efficiency = 0.15
+}
+jamestownprod = {
+	trade_value_modifier = 0.2
+	trade_goods_size = 1
+}
+southern_plantations_1 = {
+	trade_value_modifier = 0.2
+	trade_goods_size_modifier = 0.1
+}
+navigation_acts_1 = {
+	liberty_desire = 50
+	land_forcelimit_modifier = 0.25
+	global_regiment_recruit_speed = -0.25
+	global_regiment_cost = -0.25
+}
+navigation_acts_2 = {
+	land_forcelimit_modifier = 0.25
+	global_regiment_recruit_speed = -0.25
+	global_regiment_cost = -0.25
+	land_attrition = -0.25
+}
+weather_the_winter_modifier = {
+	development_cost = -0.1
+}
+establish_economy_modifier = {
+	global_colonial_growth = 50
+	colonists = 1
+}
+colonial_dev_modifier = {
+	local_development_cost = -0.1
+}
+vu_murica_events.6_modifier = {
+	liberty_desire = 20
+	manpower_recovery_speed = 0.1
+}
+vu_murica_events.7_modifier = {
+	liberty_desire = 40
+	manpower_recovery_speed = 0.25
+}
+grow_the_ports_modifier = {
+	trade_efficiency = 0.1
+	global_own_trade_power = 0.25
+}
+mercantile_protection_modifier = {
+	naval_tradition_from_trade = 0.25
+	global_ship_trade_power = 0.2
+	global_ship_cost = -0.1
+}
+cotton_king_modifier = {
+	land_morale = 0.1
+	land_attrition = -0.1
+}
+dominate_trade_modifier = {
+	trade_steering = 0.2
+}
+rock_island_arsenal = {
+	local_manpower_modifier = 0.5
+}
+nation_of_universities = {
+	technology_cost = -0.1
+}
+sellers_market_modifier = {
+	build_cost = -0.15
+	interest = -0.5
+	inflation_reduction = 0.1
+}
+duke_modifier = {
+	idea_cost = -0.1
+}
+port_erie = {
+	ship_durability = 0.05
+	global_ship_recruit_speed = -0.1
+}
+productive_mine = {
+	trade_goods_size = 1
+}
+cotton_boom = {
+	trade_goods_size = 1
+}
+american_heartland_modifier = {
+	local_production_efficiency = 0.1
+}
+american_heartland_modifier_2 = {
+	local_production_efficiency = 0.20
+}
+continentalism = {
+	administrative_efficiency = 0.05
+}
+reconstuction_modifier_1 = {
+	manpower_recovery_speed = 0.2
+	production_efficiency = 0.1
+	global_unrest = -2
+}
+reconstuction_modifier_2 = {
+	country_admin_power = 1
+	country_diplomatic_power = 1
+	country_military_power = 1
+	global_unrest = -2
+}
+csa_civil_war_modifier = {
+	manpower_recovery_speed = 0.2
+	global_tax_modifier = 0.2
+	attrition = -2
+	free_leader_pool = 2
+	land_forcelimit_modifier = 0.25
+}
+csa_civil_war_modifier_2 = {
+	manpower_recovery_speed = 0.1
+	global_tax_modifier = 0.1
+	attrition = -1
+	free_leader_pool = 2
+}
+caribbean_bases_modifier = {
+	trade_steering = 0.25
+}
+abolish_slavery_modifier_1 = {
+	production_efficiency = 0.1
+}
+abolish_slavery_modifier_2 = {
+	production_efficiency = 0.1
+	manpower_recovery_speed = 0.1
+}
+abolish_slavery_modifier_3 = {
+	production_efficiency = 0.15
+	manpower_recovery_speed = 0.15
+}
+establish_embassies_modifier = {
+	diplomats = 1
+	diplomatic_upkeep = 1
+	prestige_decay = -0.01
+}
+need_king_modifier = {
+	monarch_lifespan = 0.2
+	yearly_absolutism = 1
+}
+royal_influence_modifier = {
+	heir_chance = 0.5
+	diplomatic_reputation = 2
+}
+friends_orient_modifier = {
+	manpower_recovery_speed = 0.15
+}
+imports_from_sa = {
+	production_efficiency = 0.1
+	build_cost = -0.1
+}
+riches_of_amazon_modifier = {
+	global_trade_goods_size_modifier = 0.10
+}
+west_african_trade = {
+	trade_steering = 0.25
+	caravan_power = 0.25
+}
+liberia_vassal = {
+	diplomatic_upkeep = 1
+	cavalry_power = 0.2
+}
+philippines_vassal = {
+	diplomatic_upkeep = 1
+	heavy_ship_power = 0.1
+}
+canada_vassal = {
+	diplomatic_upkeep = 1
+	production_efficiency = 0.2
+}
+mexico_vassal = {
+	diplomatic_upkeep = 1
+	artillery_levels_available_vs_fort = 1
+	artillery_power = 0.1
+}
+colombia_vassal = {
+	diplomatic_upkeep = 1
+	global_trade_goods_size_modifier = 0.05
+}
+peru_vassal = {
+	diplomatic_upkeep = 1
+	trade_efficiency = 0.2
+}
+cuban_vassal = {
+	diplomatic_upkeep = 1
+	trade_steering = 0.25
+}
+republican_vassal_modifier = {
+	liberty_desire = -50
+}
+army_of_republic_modifier = {
+	trade_efficiency = 0.2
+	global_trade_goods_size_modifier = 0.05
+	province_warscore_cost = -0.15
+}
+consitution_modifier = {
+	global_unrest = -2
+	country_admin_power = 1
+	country_diplomatic_power = 1
+	country_military_power = 1
+}
+dred_scott_modifier = {
+	global_unrest = 2
+}
+stock_exchange_1 = {
+	interest = -1
+	inflation_reduction = 0.25
+}
+wells_fargo_modifier_1 = {
+	inflation_reduction = 0.2
+	global_tax_modifier = 0.1
+}
+wells_fargo_modifier_2 = {
+	interest = -1
+	global_tax_modifier = 0.1
+}
+build_roads_modifier = {
+	build_cost = -0.15
+	build_time = -0.15
+}
+vu_murica_republic_dec_modifier = {
+	land_morale = 0.1
+	vassal_forcelimit_bonus = 0.25
+	accept_vassalization_reasons = 20
+}
+vu_murica_republican_values_modifier = {
+	diplomatic_reputation = 2
+	improve_relation_modifier = 0.33
+}
+cont_cong_election = {
+	election_cycle = 15
+}
+thomas_edison_modifier = {
+	technology_cost = -0.1
+	innovativeness_gain = 0.5
+}
+reconstruction_anger_modifier = {
+	local_unrest = 3
+	local_production_efficiency = -0.2
+	local_manpower_modifier = -0.2
+}
+cotton_gin_modifier = {
+	local_development_cost = -0.05
+	trade_goods_size = 0.25
+}
+cotton_gin_modifier_2 = {
+	local_development_cost = -0.1
+	trade_goods_size = 0.5
+}
+culture_assimilation_modifier = {
+	culture_conversion_cost = -0.5
+}
+culture_assimilation_modifier_2 = {
+	culture_conversion_cost = -0.25
+}
+native_religious_assimiliation_modifier = {
+	local_production_efficiency = 0.15
+}
+colonial_frontier_modifier = {
+	local_colonial_growth = 50
+	local_colonist_placement_chance = 0.1
+}
+bountiful_harvest_modifier = {
+	local_tax_modifier = 0.2
+	local_production_efficiency = 0.1
+	local_manpower_modifier = 0.2
+	trade_goods_size = 1
+}
+american_innovation_modifier = {
+	prestige_decay = -0.01
+	advisor_cost = -0.1
+}
+native_tech_reduction_modifier = {
+	technology_cost = -0.2
+	idea_cost = -0.2
+}
+presidential_assassination_modifier = {
+	global_unrest = 1
+	diplomatic_reputation = -1
+}
+great_awakening_modifier = {
+	global_missionary_strength = 0.02
+	missionaries = 1
+}
+university_buff_modifier = {
+	local_development_cost = -0.1
+	local_build_cost = -0.1
+	local_build_time = -0.1
+	allowed_num_of_buildings = 1
+}
+
+######################################################################################
+# VU Army Balance by DM EXPERIMENTAL!!!
+######################################################################################
+
+#large_empire_strain = {
+#}
+#massive_empire_strain = {
+#}
+
+######################################################################################
+# VU Timurids by SF
+######################################################################################
+timariot_assistance = {
+    horde_unity = 2
+    tax_income = 36
+}
+
+timariot_subjugation = {
+    trade_efficiency = -0.15
+}
+
+turko_khanates = {
+    discipline = 0.025
+}
+
+tauric_khanates = {
+    cavalry_power = 0.05
+}
+
+######################################################################################
+# Updated by SF to VU 1.37 ToR
+######################################################################################
+cas_morocco_modifier = {
+    num_accepted_cultures = 1
+}
+
+MOR_marinids = {
+    church_loyalty_modifier = 0.05
+    build_cost = -0.05
+}
+
+MOR_wattasids = {
+    monthly_piety = 0.005
+}
+
+######################################################################################
+# VU Colonial triggered modifiers
+######################################################################################
+vu_tiny_colony = {
+    colonists = 1
+    global_colonial_growth = 25
+    liberty_desire = -50
+    global_tax_income = 48
+}
+
+vu_small_colony = {
+    colonists = 1
+    global_colonial_growth = 50
+    liberty_desire = -25
+    global_tax_income = 24
+}
+
+vu_medium_colony = {
+    colonists = 2
+    global_colonial_growth = 100
+    global_tax_income = 12
+}
+
+vu_large_colony = {
+    colonists = 2
+    global_colonial_growth = 100
+    liberty_desire = 10
+}
+
+vu_huge_colony = {
+    colonists = 3
+    global_colonial_growth = 200
+    liberty_desire = 25
+}
+
+vu_massive_colony = {
+    colonists = 3
+    global_colonial_growth = 250
+    liberty_desire = 50
+}
+
+######################################################################################
+# National Focuses
+######################################################################################
+vu_addon_triggered_modifier_adm_focus = {
+    legitimacy = 1
+    republican_tradition = 0.5
+    devotion = 1
+    horde_unity = 1
+    meritocracy = 1
+    advisor_cost = -0.2
+    global_autonomy = -0.025
+}
+
+vu_addon_triggered_modifier_dip_focus = {
+    diplomatic_reputation = 2
+    diplomatic_upkeep = 1
+    improve_relation_modifier = 0.3
+}
+
+vu_addon_triggered_modifier_mil_focus = {
+    land_forcelimit_modifier = 0.2
+    manpower_recovery_speed = 0.3
+    war_exhaustion = -0.01
+}
+
+######################################################################################
+# Manpower modifiers re-balanced by DM
+######################################################################################
+sufficient_manpower = {
+    land_morale = 0.05
+    manpower_recovery_speed = -0.1
+}
+
+insufficient_manpower = {
+    production_efficiency = -0.05
+    land_morale = -0.05
+    manpower_recovery_speed = 0.05
+}
+
+exhausted_manpower = {
+    land_morale = -0.1
+    production_efficiency = -0.05
+    global_trade_goods_size_modifier = -0.1
+    manpower_recovery_speed = 0.1
+}
+
+######################################################################################
+# Maritime Republic Mechanic
+######################################################################################
+VU_maritime_republic_triggered_modifier_new_world = {
+    monthly_maritime_republic = -0.33
+    #picture = "monthly_maritime_republic_opposite"
+}
+
+VU_maritime_republic_triggered_modifier_global_trade = {
+    monthly_maritime_republic = -0.33
+    #picture = "monthly_maritime_republic_opposite"
+}
+
+######################################################################################
+# SE subject triggered modifiers
+######################################################################################
+increased_tariffs_triggered_modifier = {
+    global_tariffs = 0.5
+}
+
+persian_satrapies_increased_tariffs_triggered_modifier = {
+    global_tariffs = 0.5
+}
+
+has_5_pirate_brotherhood_vassals_triggered_modifier = {
+    navy_tradition = 0.25
+    global_ship_cost = -0.1
+    ship_durability = 0.1
+}
+
+dutch_provinces_reform_1_overlord = {
+    legitimacy = 0.5
+    devotion = 0.5
+    horde_unity = 0.5
+    meritocracy = 0.5
+    republican_tradition = 0.25
+}
+
+dutch_provinces_reform_1_subject = {
+    diplomatic_reputation = 1
+}
+
+dutch_provinces_reform_2_overlord = {
+    ae_impact = -0.1
+    land_maintenance_modifier = -0.1
+}
+
+dutch_provinces_reform_2_subject = {
+    development_cost = -0.1
+    build_cost = -0.1
+}
+
+dutch_provinces_reform_3_overlord = {
+    diplomatic_upkeep = 1
+    culture_conversion_cost = -0.1
+}
+
+dutch_provinces_reform_3_subject = {
+    global_trade_power = 0.1
+}
+
+is_tributary_state_triggered_modifier = {
+    trade_efficiency = 0.15
+}
+
+overlord_has_administrative_region_triggered_modifier = {
+    global_tax_modifier = 0.15
+}
+
+######################################################################################
+# Zapadoslavia
+######################################################################################
+zapadoslavia_disloyal_nobles_triggered_modifier = {
+    legitimacy = -1
+    global_unrest = 2
+    global_manpower_modifier = -0.1
+}
+
+######################################################################################
+# USA Modifiers
+######################################################################################
+nah_usa_reservation_triggered_modifier = {
+    land_forcelimit_modifier = -2
+    global_tax_modifier = 0.15
+}
+
+usa_nah_reservation_triggered_modifier = {
+    diplomatic_reputation = 0.5
+    manpower_recovery_speed = 0.05
+}
+
+usa_market_economy_triggered_modifier = {
+    merchants = 1
+    global_trade_power = 0.15
+}
+
+######################################################################################
+# VU SWE Modifiers
+######################################################################################
+accepted_latvian_culture_triggered_modifier = {
+    num_accepted_cultures = 1
+}
+
+accepted_estonian_culture_triggered_modifier = {
+    num_accepted_cultures = 1
+}
+
+######################################################################################
+# SWA Modifiers
+######################################################################################
+vu_SWA_Stability_1 = {
+    development_cost = -0.05
+}
+
+vu_SWA_Stability_2 = {
+    development_cost = -0.1
+}
+
+vu_SWA_Stability_3 = {
+    development_cost = -0.15
+}
+
+######################################################################################
+# SPA Modifier
+######################################################################################
+the_milan_duchy_vassal_triggered_modifier = {
+    diplomatic_upkeep = 1
+}
+
+######################################################################################
+# SAX Modifiers
+######################################################################################
+vu_sax_nordmark_overlord = {
+    diplomatic_upkeep = 1
+    land_forcelimit_modifier = 0.1
+}
+
+vu_sax_nordmark_march = {
+    fort_maintenance_modifier = -0.75
+    land_morale = 0.05
+}
+
+######################################################################################
+# RUM Modifiers
+######################################################################################
+BEY_ottoman_war = {
+    province_warscore_cost = -0.1
+}
+
+RUM_crusader_triggered_modifier = {
+    naval_morale = 0.05
+    church_loyalty_modifier = 0.05
+}
+
+RUM_movement_speed_triggered_modifier = {
+    movement_speed = 0.1
+}
+
+######################################################################################
+# RHN Modifier
+######################################################################################
+RHN_no_trading_bonus = {
+    global_trade_goods_size_modifier = -0.1
+}
+
+######################################################################################
+# PRU Modifiers
+######################################################################################
+BRA_diplo_slot = {
+    diplomatic_upkeep = 1
+}
+
+PRU_prussian_vassal = {
+    global_trade_goods_size_modifier = 0.33
+}
+
+PRU_prussian_vassal_2 = {
+    army_tradition = 1
+}
+
+######################################################################################
+# POL Modifiers
+######################################################################################
+POL_rawa_triggered_modifier = {
+    land_maintenance_modifier = -0.05
+}
+
+prussia_noble_cooperation_triggered_modifier = {
+    army_tradition = 0.5
+}
+
+POL_kurland_subject_triggered_modifier = {
+    trade_efficiency = 0.1
+}
+
+######################################################################################
+# PER Modifiers
+######################################################################################
+persia_hegemony_india_triggered_modifier = {
+    spy_offence = 0.3
+    global_trade_power = 0.2
+}
+
+persia_securing_road_triggered_modifier = {
+    caravan_power = 0.3
+    merchants = 1
+    trade_steering = 0.2
+}
+
+persia_indian_hegemony_march_triggered_modifier = {
+    global_trade_goods_size_modifier = 0.2
+    num_accepted_cultures = 2
+    stability_cost_modifier = -0.25
+}
+
+persia_indian_hegemony_march_522_overlord_triggered_modifier = {
+    merchants = 1
+    diplomatic_upkeep = 1
+}
+
+persia_indian_hegemony_march_563_overlord_triggered_modifier = {
+    trade_efficiency = 0.1
+    diplomatic_upkeep = 1
+}
+
+persia_indian_hegemony_march_1948_overlord_triggered_modifier = {
+    global_manpower_modifier = 0.15
+    diplomatic_upkeep = 1
+}
+
+persia_indian_hegemony_march_541_overlord_triggered_modifier = {
+    global_trade_power = 0.1
+    global_trade_goods_size_modifier = 0.1
+    diplomatic_upkeep = 1
+}
+
+######################################################################################
+# PAL Modifier
+######################################################################################
+PAL_bibliotheca_palatina_triggered = {
+    global_heretic_missionary_strength = 0.01
+}
+
+######################################################################################
+# NOR Modifier
+######################################################################################
+norwegian_constitutional_monarchy = {
+    global_unrest = -1
+    max_absolutism = 15
+}
+
+######################################################################################
+# MAY Modifier
+######################################################################################
+estate_maya_high_influence = {
+    legitimacy = -1
+    devotion = -1
+    republican_tradition = -1
+    horde_unity = -1
+    meritocracy = -1
+    build_cost = -0.33
+    all_power_cost = 0.33
+}
+
+######################################################################################
+# MAM Modifiers
+######################################################################################
+MAM_nubia_triggered_modifier = {
+    manpower_in_true_faith_provinces = 0.1
+}
+
+MAM_maghreb_triggered_modifier = {
+    global_unrest = -1
+    global_prosperity_growth = 0.25
+}
+
+MAM_indian_ocean_supremacy_triggered_modifier = {
+    trade_efficiency = -0.15
+}
+
+######################################################################################
+# MSA Modifiers
+######################################################################################
+MSA_syncretic_practices = {
+    global_unrest = -2
+}
+
+MSA_dar_islam_extends = {
+    church_loyalty_modifier = 0.1
+}
+
+MSA_war_with_colonizers = {
+    land_morale = 0.1
+}
+
+######################################################################################
+# MLC Modifier
+######################################################################################
+MLC_diplo_slot = {
+    free_leader_pool = 1
+}
+
+######################################################################################
+# ITA Modifiers
+######################################################################################
+italy_four_maritime_republics = {
+    mercantilism_cost = -0.2
+    trade_efficiency = 0.05
+    global_trade_goods_size_modifier = 0.1
+}
+
+ita_domus_marium = {
+    ship_durability = 0.05
+    global_naval_engagement_modifier = 0.1
+}
+
+ita_domus_terrae = {
+    discipline = 0.05
+    infantry_power = 0.1
+}
+
+######################################################################################
+# IRQ Modifier
+######################################################################################
+IRQ_free_subject = {
+    diplomatic_upkeep = 1
+}
+
+######################################################################################
+# SYR Modifier
+######################################################################################
+SYR_free_subject = {
+    diplomatic_upkeep = 1
+}
+
+######################################################################################
+# ILK Modifier
+######################################################################################
+ilkhanate_jihad_triggered_modifier = {
+    land_morale = 0.075
+    manpower_recovery_speed = 0.2
+}
+
+######################################################################################
+# HES Modifiers
+######################################################################################
+HES_independent_schmalkaldic_league_modifier = {
+    global_heretic_missionary_strength = 0.02
+    tolerance_own = 1
+}
+
+HES_loss_schmalkaldic_league_modifier = {
+    religious_unity = 0.25
+    global_heretic_missionary_strength = 0.02
+}
+
+######################################################################################
+# GRA Modifier
+######################################################################################
+GRA_tolerance_in_colonies_effect = {
+    tolerance_of_heathens_capacity = 1
+    tolerance_of_heretics_capacity = 1
+    tolerance_heathen = 1
+    tolerance_heretic = 1
+}
+
+######################################################################################
+# FKN Modifier
+######################################################################################
+FKN_custom_modifier = {
+    land_morale = 0.1
+}
+
+######################################################################################
+# FRA Modifiers
+######################################################################################
+fra_furious_peasantry_triggered_modifier = {
+    global_unrest = 1
+}
+
+fra_continental_system_triggered_modifier = {
+    liberty_desire = -5
+}
+
+fra_first_reform_bonus = {
+    prestige = 0.5
+}
+
+fra_second_reform_bonus = {
+    land_maintenance_modifier = -0.1
+}
+
+fra_third_reform_bonus = {
+    global_unrest = -1
+}
+
+fra_fourth_reform_bonus = {
+    administrative_efficiency = 0.05
+}
+
+fra_treasurer_triggered_modifier = {
+    adm_advisor_cost = -0.1
+}
+
+######################################################################################
+# HAT Modifier
+######################################################################################
+gran_colombia_haiti_vassal_triggered_modifier = {
+    naval_forcelimit_modifier = 0.15
+}
+
+######################################################################################
+# CAN Modifiers
+######################################################################################
+canada_can_liberal_party_peace_triggered_modifier = {
+    can_liberal_party_influence = 0.05
+}
+
+canada_can_liberal_party_war_triggered_modifier = {
+    can_liberal_party_influence = 0.15
+}
+
+canada_can_liberal_party_stability_triggered_modifier = {
+    can_liberal_party_influence = 0.03
+}
+
+canada_can_conservative_party_war_triggered_modifier = {
+    can_conservative_party_influence = 0.15
+}
+
+canada_can_conservative_party_loans_triggered_modifier = {
+    can_conservative_party_influence = 0.25
+}
+
+canada_can_conservative_party_stability_triggered_modifier = {
+    can_conservative_party_influence = 0.03
+}
+
+canada_can_quebecois_party_war_triggered_modifier = {
+    can_quebecois_party_influence = 0.3
+}
+
+canada_can_quebecois_party_low_influence_triggered_modifier = {
+    can_quebecois_party_influence = 0.15
+}
+
+canada_can_quebecois_party_loans_triggered_modifier = {
+    can_quebecois_party_influence = 0.25
+}
+
+canada_can_quebecois_party_stability_triggered_modifier = {
+    can_quebecois_party_influence = 0.03
+}
+
+######################################################################################
+# BAV Modifiers
+######################################################################################
+bavaria_ferrara_subject_triggered_modifier = {
+    diplomatic_upkeep = 1
+    possible_mil_policy = 1
+}
+
+bavaria_ferrara_fer_subject_triggered_modifier = {
+    global_regiment_cost = -0.1
+}
+
+bavaria_italy_subject_triggered_modifier = {
+    free_mil_policy = 1
+}
+
+bavaria_italy_ita_subject_triggered_modifier = {
+    backrow_artillery_damage = 0.1
+}
+
+bavaria_dynasty_wittelsbach_triggered_modifier = {
+    monarch_diplomatic_power = 1
+}
+
+bavaria_dynasty_welf_triggered_modifier = {
+    monarch_military_power = 1
+}
+
+######################################################################################
+# Barbary Pirates Modifier
+######################################################################################
+AYY_triggered_modifier = {
+    galley_cost = -0.2
+    global_manpower_modifier = 0.05
+}
+
+######################################################################################
+# ARL Modifier
+######################################################################################
+ardabil_georgian_triggered_modifier = {
+    state_maintenance_modifier = -0.2
+    reform_progress_growth = 0.25
+}
+
+ardabil_shia_propaganda_triggered_modifier = {
+    siege_ability = 0.1
+}
+
+######################################################################################
+# ARA Modifier
+######################################################################################
+vu_aragon_free_states_triggered_modifier = {
+    governing_capacity = 50
+}
+
+######################################################################################
+# ARB Modifiers
+######################################################################################
+HED_vassal_completed_dev_cost_mission = {
+    development_cost = -0.1
+}
+
+ARB_china_trade = {
+    trade_steering = 0.1
+    global_prosperity_growth = 0.25
+}
+
+ARB_subsaharan_africa_buff = {
+    religious_unity = 0.2
+    stability_cost_modifier = -0.1
+}
+
+ARB_tulaya = {
+    movement_speed = 0.05
+    cavalry_power = 0.1
+}
+
+MSY_low_piety = {
+    core_creation = -0.1
+    land_morale = 0.05
+}
+
+######################################################################################
+# From VU triggered modifiers
+######################################################################################
+#
+######################################################################################
+# Aragon Balancing
+######################################################################################
+vu_iberian_crowns = {
+    diplomatic_upkeep = 2	#Added to account for lack of hegemoniacle for Aragon since PUs don't count.
+    reduced_liberty_desire = 45
+    diplomatic_annexation_cost = 0.25
+}
+
+######################################################################################
+# Hanseatic League Balancing
+######################################################################################
+vu_hanseatic_domination = {
+    placed_merchant_power = 9
+    global_foreign_trade_power = 0.125
+    trade_steering = 0.125
+    global_ship_trade_power = 0.05
+}
+
+######################################################################################
+# KOR Government Modifiers
+######################################################################################
+bangyesurok_1 = {
+    global_tax_modifier = 0.05
+}
+
+bangyesurok_2 = {
+    global_tax_modifier = 0.1
+}
+
+bangyesurok_3 = {
+    global_tax_modifier = 0.15
+}
+
+######################################################################################
+# GE KOR Government Modifiers
+######################################################################################
+central_army_VU = {
+    global_regiment_recruit_speed = -0.25
+    manpower_recovery_speed = 0.1
+}
+
+bureaucracy_autonomy = {
+    global_tax_modifier = 0.05
+    production_efficiency = 0.05
+}
+
+korean_bureaucracy_advisor_1 = {
+    stability_cost_modifier = -0.05
+}
+
+korean_bureaucracy_advisor_2 = {
+    stability_cost_modifier = -0.1
+}
+
+korean_bureaucracy_advisor_3 = {
+    stability_cost_modifier = -0.15
+}
+
+korean_bureaucracy_advisor_4 = {
+    stability_cost_modifier = -0.2
+}
+
+korean_bureaucracy_advisor_5 = {
+    stability_cost_modifier = -0.25
+}
+
+######################################################################################
+# GE Theocracy Government Modifier
+######################################################################################
+VU_monastic_militarism = {
+    manpower_recovery_speed = 0.25
+    army_tradition = 1
+}
+
+######################################################################################
+# VU AI alliance balancing by DM
+######################################################################################
+vu_emperor_dip_decrease = {
+    diplomatic_upkeep = -3
+}
+
+vu_elector_dip_decrease = {
+    diplomatic_upkeep = -3
+}
+
+vu_prince_dip_decrease = {
+    diplomatic_upkeep = -2
+}
+
+######################################################################################
+# VU Edumacation by SF & Prussia
+######################################################################################
+vu_ruler_studying = {
+    state_maintenance_modifier = 0.15
+    stability_cost_modifier = 0.15
+    administrative_efficiency = -0.1
+}
+
+vu_war_ruler_studying = {
+    state_maintenance_modifier = 0.15
+    stability_cost_modifier = 0.25
+    administrative_efficiency = -0.1
+    all_power_cost = 0.05
+}
+
+vu_heir_studying = {
+    stability_cost_modifier = 0.15
+    administrative_efficiency = -0.1
+}
+
+vu_war_heir_general_studying = {
+    state_maintenance_modifier = 0.15
+    stability_cost_modifier = 0.15
+    administrative_efficiency = -0.15
+}
+
+######################################################################################
+# VU Startup Settings
+######################################################################################
+vu_startup_small_HRE_modifier = {
+    imperial_authority_value = 0.15
+}
+
+######################################################################################
+# VU Strategic Resources
+######################################################################################
+vu_lacks_horses_for_cavalry = {
+    cavalry_cost = 0.5
+}
+
+vu_lacks_bronze_for_cannons = {
+    artillery_cost = 0.5
+}
+
+vu_brass_substitute_for_cannons = {
+    artillery_fire = -0.5
+}
+
+vu_cast_iron_substitute_for_cannons = {
+    artillery_power = -0.15
+}
+
+vu_lacks_iron_for_infantry = {
+    infantry_cost = 0.5
+}
+
+vu_lacks_lumber_for_ships = {
+    global_ship_cost = 0.5
+    naval_maintenance_modifier = 0.5
+}
+
+vu_lacks_supplies_for_navies = {
+    naval_attrition = 0.25
+}
+
+vu_lacks_food = {
+    land_attrition = 0.25
+}
+
+vu_has_access_to_gunpowder = {
+    fire_damage = 0.05
+}
+
+vu_has_access_to_steel = {
+    shock_damage = 0.05
+}
+
+vu_has_access_to_munitons = {
+    fire_damage_received = -0.05
+}
+
+vu_has_access_to_alcohol = {
+    morale_damage_received = -0.05
+    movement_speed = 0.025
+}
+
+vu_has_access_to_uniforms = {
+    morale_damage = 0.05
+}
+
+vu_has_access_to_regular_clothes = {
+    global_unrest = -1
+}
+
+vu_has_access_to_luxury_clothes = {
+    diplomatic_reputation = 0.5
+}
+
+vu_has_access_to_fur_clothes = {
+    land_attrition = -0.1
+}
+
+vu_has_access_to_medicaments_or_herbs = {
+    manpower_recovery_speed = 0.1
+}
+
+vu_has_access_to_salt = {
+    land_maintenance_modifier = -0.1
+}
+
+vu_has_access_to_optics = {
+    range = 0.15
+}
+
+vu_has_access_to_woodworking = {
+    ship_durability = 0.05
+    global_ship_repair = 0.15
+}
+
+######################################################################################
+# From 00_triggered_modifiers
+######################################################################################
+###########################################
+# Discovery of the East Indian trade route.
+###########################################
+east_indian_trade_route = {
+    trade_efficiency = 0.1	#VU increased from 0.05 to reward meeting somewhat more difficult requirements
+    trade_steering = 0.1	#VU new bonus to reward meeting somewhat more difficult requirements
+    global_ship_trade_power = 0.05	#VU new bonus to reward meeting somewhat more difficult requirements
+}
+
+######################################
+# Custodian of the Two Holy Mosques
+######################################
+custodian_of_the_two_holy_mosques = {
+    legitimacy = 0.5
+    missionaries = 1
+}
+
+######################################
+# Catholic control of Rome.
+######################################
+catholic_rome = {
+    papal_influence = -10
+    diplomatic_reputation = -2	#VU changed from -1. Harsh penalties, but a Catholic shouldn't occupy Rome.
+    #icon = 9
+}
+
+papal_subjugation = {
+    diplomatic_reputation = -1	#VU changed from -2. Subjugating isn't worse than outright occupying, at least subjects have the illusion of self determination.
+}
+
+rapid_collapse_of_society = {
+    all_power_cost = 0.33
+    discipline = -0.1
+    land_morale = -0.2
+}
+
+######################################
+# Italian - Submission to Emperor
+######################################
+submission_to_emperor = {
+    global_unrest = 3
+    stability_cost_modifier = 0.1
+    prestige = -1
+}
+
+######################################
+# Counter Revolution
+######################################
+counter_revolution = {
+    prestige = -5
+    stability_cost_modifier = 0.3
+    global_unrest = 5
+}
+
+######################################
+# Reaction
+######################################
+reaction = {
+    prestige = 10
+    stability_cost_modifier = -0.1
+    global_unrest = -10
+}
+
+######################################
+# Crusader
+######################################
+crusader = {
+    global_manpower_modifier = 0.3
+    global_tax_modifier = 0.1
+    land_morale = 0.1
+    prestige = 1
+    papal_influence = 1
+    devotion = 0.25
+    #icon = 9
+}
+
+######################################
+# Excommunication
+######################################
+excommunication = {
+    prestige = -2
+    tolerance_own = -3
+    devotion = -5
+    papal_influence = -10
+    #icon = 10
+}
+
+##################################################
+# The Pentarchy
+##################################################
+pentarchy_mod = {
+    prestige = 0.5
+    missionaries = 1
+}
+
+##################################################
+# China modifiers
+##################################################
+waging_war_for_china = {
+    imperial_mandate = 0.05
+}
+
+##################################################
+# HRE modifiers
+##################################################
+hre_dominant_catholic = {
+    legitimacy = 0.25
+    tolerance_own = 1
+    global_missionary_strength = 0.01
+    imperial_authority = 0.25
+}
+
+hre_dominant_protestant = {
+    legitimacy = 0.25
+    tolerance_own = 1
+    global_missionary_strength = 0.01
+    imperial_authority = 0.25
+}
+
+hre_dominant_reformed = {
+    legitimacy = 0.25
+    tolerance_own = 1
+    global_missionary_strength = 0.01
+    imperial_authority = 0.25
+}
+
+hre_dominant_hussite = {
+    legitimacy = 0.25
+    tolerance_own = 1
+    global_missionary_strength = 0.01
+    imperial_authority = 0.25
+}
+
+######################################
+# The Golden Age of Piracy
+######################################
+golden_age_of_piracy = {
+    privateer_efficiency = 0.2
+}
+
+######################################
+# The Great Peasants' War
+######################################
+great_peasants_war_triggered_modifier = {
+    global_unrest = 6
+}
+
+great_peasants_war_concessions_triggered_modifier = {
+    global_tax_modifier = -0.05
+}
+
+######################################
+# Pope is in the empire
+######################################
+pope_in_hre_triggered_modifier = {
+    prestige = -0.5
+}
+
+######################################
+# The Italian Wars
+######################################
+italian_wars_triggered_modifier = {
+    mercenary_cost = -0.1
+    mercenary_discipline = 0.05
+}
+
+######################################
+# Defense of the Empire
+######################################
+defense_of_the_empire_modifier = {
+    war_taxes_cost_modifier = -1
+}
+
+######################################
+# Judaism Defensive Aspect
+######################################
+judaism_yom_kippur_aspect_war_modifier = {
+    manpower_recovery_speed = 0.2
+    church_power_modifier = 0.25
+}
+
+judaism_yom_kippur_aspect_defensive_war_modifier = {
+    manpower_recovery_speed = 0.2
+    church_power_modifier = 0.25
+}
+
+######################################
+# Government Reform Specific
+######################################
+ahmudan_system_attacker = {
+    global_regiment_cost = -0.1
+    manpower_recovery_speed = 0.2
+}
+
+ahmudan_system_defender = {
+    land_morale = 0.075
+    defensiveness = 0.15
+    manpower_recovery_speed = 0.1
+}
+
+TIM_diwan_adm = {
+    yearly_corruption = -0.15
+}
+
+TIM_diwan_dip = {
+    global_unrest = -1
+}
+
+TIM_diwan_mil = {
+    land_maintenance_modifier = -0.1
+}
+
+######################################
+# MAGNA CARTA Specific
+######################################
+###############
+# BARON'S WAR #
+###############
+# Place inside common/event_modifiers/vu_modifiers.txt
+vu_barons_war_military_collapse = {
+	land_forcelimit_modifier = -0.50       # Cuts total land force limit by 50%
+    global_regiment_recruit_speed = 0.50   # Makes recruiting new units 50% slower
+    global_manpower_modifier = -0.50       # Lowers global manpower recovery by 50%
+}
+# England's answer to Prince Louis' landing at Thanet, May 1216.
+# Dover Castle held out for the whole invasion and strangled the French supply line.
+vu_dover_holds_fast = {
+    defensiveness = 0.33
+    fort_maintenance_modifier = -0.25
+    global_garrison_growth = 0.25
+}
+# The alternative answer: Hubert de Burgh's Cinque Ports fleet, which annihilated the
+# French relief convoy off Sandwich in August 1217.
+vu_cinque_ports_rally = {
+    naval_morale = 0.20
+    blockade_efficiency = 0.25
+    naval_forcelimit_modifier = 0.25
+}
+# Fires for players to represent heavy civil mobilization
+vu_barons_war_mobilization = {
+    land_morale = 0.15                  # +15% Morale to withstand heavy warfare
+    global_manpower_modifier = 0.20     # +20% National Manpower pool
+    regiment_recruit_speed = -0.15      # -15% Time to recruit units
+    global_tax_modifier = -0.10         # -10% Civil tax due to internal strife
+    stability_cost_modifier = 0.10      # +10% Cost to raise stability during civil war
+}
+
+vu_baronial_zeal = {
+    land_morale = 0.15                  # +15% Morale for the desperate rebels
+    manpower_recovery_speed = 0.20      # +20% Manpower speed
+}
+
+vu_baronial_council_authority = {
+    global_unrest = -2
+    autonomy_change_time = 0.05         # FIXED (replaces global_autonomy_growth)
+    nobles_loyalty_modifier = 0.15
+    all_power_cost = 0.05               # FIXED (replaces monarch_power_all)
+}
+
+#VU 2026-10-31 (Modus): Magna Carta clause 61 - the barons' COUNCIL OF 25, set over the Crown at Runnymede
+#(vu_magna_carta.2). Removed by the papal annulment (.3), the 1216 reissue (.4), the Provisions of Oxford
+#(vu_english_councils.4) or the Council of 15 decision. Icon: Modus's art (Modifier Icons/Magna Carta.png, 32x32).
+vu_council_of_25 = {
+    picture = "vu_council_of_25"
+    nobles_influence_modifier = 0.10
+    max_absolutism = -10
+    global_unrest = -1
+}
+
+vu_tyrannical_royal_isolation = {
+    global_unrest = 4
+    nobles_loyalty_modifier = -0.30
+    stability_cost_modifier = 0.25
+}
+
+# Hidden engine safeguard so AI tags do not go bankrupt on day one
+vu_barons_war_ai_stabilizer = {
+    land_maintenance_modifier = -0.25   # -25% Army upkeep so AI can field mercenaries
+    global_unrest = -2                  # -2 Unrest to stop secondary generic rebel spawns
+    interest = -1.0                     # -1% Interest on loans taken to survive the war
+    manpower_recovery_speed = 0.15      # +15% Reinforcement speed for long sieges
+}
+
+###############################
+# PAPAL Interdict Event Chain #
+###############################
+vu_papal_interdict_active = {
+    global_unrest = 4                 # Massive peasant and religious unrest
+    global_tax_modifier = -0.20       # People refuse to pay a cursed, excommunicated crown
+    devotion = -2                     # Destroys religious state parameters if applicable
+    stability_cost_modifier = 0.25    # Harder to recover from crises
+}
+
+vu_sherwood_tax_siphon = {
+    local_tax_modifier = -1.00             # Completely paralyzes monthly tax income (-100%)
+    local_production_efficiency = -0.50    # Slashes local trade value by half
+    local_unrest = 5                       # High local rebel sympathy
+}
+
+vu_outlaws_shattered = {
+    local_defensiveness = -1.00       # Slashes local defensive combat capability to zero (-100%)
+    local_unrest = -20                # Erases local support instantly to shatter the stack
+}
+
+vu_marcher_interdict_punishment = {
+    global_unrest = 3.0 #Closed church doors spark immediate localized baronial panic
+    global_tax_modifier = -0.15 #Population strikes against paying excommunicated lords
+    stability_cost_modifier = 0.20 #Spiritual chaos drives up administrative costs
+}
+
+vu_celtic_interdict_punishment = {
+    diplomatic_reputation = -2 #Chokes ability to secure dynamic secondary alliances
+    papal_influence = -0.50 #Slashes standing with the holy see
+    church_power_modifier = -0.25 #Saps religious devotion mechanics across the state
+}
+
+
+####################
+# ORDER of DOBRZYN #
+####################
+vu_local_border_militia = {
+    local_defensiveness = 0.20
+    local_unrest = -2
+    local_manpower_modifier = 0.10
+}
+
+vu_crushed_crusaders = {
+    local_unrest = 4
+    local_manpower_modifier = -0.15
+    local_tax_modifier = -0.10
+}
+
+#VU 2026-12: duplicate vu_no_stab_hit_on_ruler_death removed (the copy that loads later is kept)
+
+#=====================================================================================
+# THE NORTHERN REBELLION, 1215
+#=====================================================================================
+#Alexander II's historical choice: hand the northern war to the Gaelic magnates and ride south
+#with the royal host. It cost him coin and obligation, not soldiers - and it worked.
+vu_north_left_to_the_gaels = {
+    land_maintenance_modifier = -0.15
+    land_forcelimit_modifier = 0.10
+    manpower_recovery_speed = 0.20
+    global_unrest = 1
+}
+#The other road: march north yourself, and leave the English barons to their fate.
+vu_royal_host_marched_north = {
+    discipline = 0.05
+    land_morale = 0.10
+    global_unrest = -2
+    diplomatic_reputation = -2
+    land_maintenance_modifier = 0.25
+}
+#Ferchar mac in t-Sagairt, knighted June 1215 and in time created Earl of Ross, for crushing
+#the whole northern rising with his own clansmen and carrying the rebels' heads to his king.
+vu_earl_of_ross = {
+    land_forcelimit_modifier = 0.20
+    land_morale = 0.10
+    prestige = 0.5
+    yearly_army_professionalism = 0.002
+}
+#The Meic Uilleim hold the north and the senior claim to the crown is alive again.
+vu_the_north_is_lost = {
+    legitimacy = -1
+    global_unrest = 2
+    prestige = -0.5
+    land_morale = -0.05
+}
+
+#VU - The Albigensian Crusade (1209-1229)
+vu_university_of_toulouse = {
+	local_development_cost = -0.1
+	local_institution_spread = 0.25
+	local_unrest = -1
+}
+
+vu_papal_inquisition = {
+	local_missionary_strength = 0.03
+	local_unrest = 3
+	local_autonomy = 0.05
+}
+
+vu_ashes_of_montsegur = {
+	local_unrest = 2
+	local_manpower_modifier = -0.15
+	local_development_cost = 0.1
+}
+
+#VU - The Parliament of Ireland (Wogan's Parliament, Dublin 1297)
+vu_parliament_of_ireland_summoned = {
+	global_unrest = -1
+	legitimacy = 0.5
+	advisor_pool = 1
+	global_autonomy = -0.05
+	max_absolutism = -10
+}
+
+#VU - The Principality of Wales
+vu_prince_of_wales = {
+	legitimacy = 1
+	prestige = 0.5
+	diplomatic_reputation = 1
+	global_unrest = -1
+}
+
+vu_statute_of_rhuddlan = {
+	local_unrest = 2
+	local_governing_cost = -0.1
+	local_autonomy = -0.05
+	local_missionary_strength = 0.01
+}
+
+#VU - Norway, the end of the civil war era (1217)
+vu_end_of_the_civil_war_era = {
+	stability_cost_modifier = -0.1
+	legitimacy = 1
+	global_unrest = -2
+	yearly_army_professionalism = 0.002
+}
+
+#VU - The Sturlung Era (Iceland, 1218-1264)
+vu_snorri_the_kings_man = {
+	diplomatic_reputation = 1
+	trade_efficiency = 0.10
+	prestige = 0.5
+	legitimacy = -0.5
+}
+
+vu_the_sturlung_era = {
+	global_unrest = 3
+	stability_cost_modifier = 0.25
+	global_manpower_modifier = -0.25
+	yearly_corruption = 0.05
+}
+
+vu_the_old_covenant = {
+	global_unrest = -3
+	stability_cost_modifier = -0.20
+	global_trade_power = 0.10
+	global_sailors_modifier = 0.20
+	land_forcelimit_modifier = -0.25
+}
+
+#VU - The Prussian Crusade (1226-1283)
+vu_the_ordensstaat = {
+	fort_maintenance_modifier = -0.20
+	defensiveness = 0.25
+	global_colonial_growth = 10
+	siege_ability = 0.10
+	global_manpower_modifier = 0.10
+}
+
+vu_the_prussian_uprising = {
+	global_unrest = 4
+	global_manpower_modifier = -0.20
+	land_maintenance_modifier = 0.20
+	stability_cost_modifier = 0.25
+}
+
+vu_the_great_prussian_uprising = {
+	global_unrest = 6
+	global_manpower_modifier = -0.35
+	land_maintenance_modifier = 0.35
+	stability_cost_modifier = 0.50
+	army_tradition_decay = 0.02
+}
+
+vu_prussia_pacified = {
+	global_unrest = -2
+	global_manpower_modifier = 0.20
+	discipline = 0.05
+	global_tax_modifier = 0.10
+	migration_cost = -0.1
+}
+
+vu_treaty_of_christburg = {
+	local_unrest = -3
+	local_missionary_strength = 0.02
+	local_autonomy = 0.05
+	local_manpower_modifier = 0.25
+}
+
+#VU - The Old Swiss Confederacy (1218-1386)
+vu_free_imperial_city = {
+	global_trade_power = 0.10
+	global_autonomy = -0.05
+	legitimacy = 0.5
+	global_unrest = -1
+}
+
+vu_reichsfreiheit = {
+	legitimacy = 1
+	global_unrest = -2
+	diplomatic_reputation = 1
+	global_tax_modifier = 0.10
+}
+
+vu_the_everlasting_league = {
+	defensiveness = 0.25
+	land_morale = 0.10
+	manpower_recovery_speed = 0.15
+	global_unrest = -2
+	diplomatic_reputation = 1
+}
+
+vu_morgarten = {
+	infantry_power = 0.10
+	land_morale = 0.10
+	hostile_attrition = 1
+	defensiveness = 0.20
+}
+
+vu_sempach = {
+	infantry_power = 0.15
+	discipline = 0.05
+	mercenary_cost = -0.20
+	land_forcelimit_modifier = 0.20
+	army_tradition = 0.5
+}

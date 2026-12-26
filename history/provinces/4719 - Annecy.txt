@@ -1,0 +1,36 @@
+#4719 - Annecy
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bourg"
+is_city = yes
+
+#Province Culture
+culture = arpitan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SAV
+controller = SAV
+add_core = SAV
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1215.5.3 = { owner = BGX controller = BGX add_core = BGX } # The lordship of Bage (Bresse).
+1272.7.5 = { owner = SAV controller = SAV add_core = SAV remove_core = BGX } # Bresse passes to Savoy by the Bage marriage.

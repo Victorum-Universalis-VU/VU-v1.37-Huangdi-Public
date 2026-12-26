@@ -1,0 +1,27 @@
+#10133 - Rongxian (split from 8993, Sphinxy's VU China Alpha)
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2162; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+culture = cantonese
+religion = confucianism
+capital = "Rongxian"
+trade_goods = vegetables
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	religion = mahayana
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	add_core = YUE
+	remove_core = SNG
+	religion = taoism
+} # VU revert to 1444 (Sphinxy China)

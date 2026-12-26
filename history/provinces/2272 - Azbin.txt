@@ -1,0 +1,40 @@
+#2272 - Azbin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "In Gall"
+
+#Province Culture
+culture = tuareg
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AIR
+controller = AIR
+add_core = AIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 40
+native_ferocity = 4
+native_hostileness = 9

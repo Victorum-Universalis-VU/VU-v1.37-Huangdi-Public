@@ -1,0 +1,121 @@
+#CDE - Conde
+government = monarchy
+add_government_reform = vu_eue_principality_reform
+government_rank = 7 #Principality
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 186 #Champagne 
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Friction with surrounding northern French fiefdoms over territorial domains and bailiwick bounds
+    historical_rival = COU #County of Coucy / Encroaching northern neighbor and castle rival
+    historical_rival = BEV #Bishopric of Beauvais / Competitive western ecclesiastical rival
+    historical_friend = FRA #Kingdom of France / Strong Capetian sovereign alignment and protector
+
+    #Ruler: Enguerrand I (Foundational regional lord anchoring the family's early estate lines)
+    monarch = {
+        name = "Enguerrand"
+        monarch_name = "Enguerrand I"
+        dynasty = "de Conde"
+        birth_date = 1175.4.12
+        adm = 3 #Capable agrarian administrator focused on expanding valley farming tolls
+        dip = 3 #Maintained strict compliance pathways with the Capetian crown to secure titles
+        mil = 4 #Competent frontier commander skilled in wood-stockade and early stone fortification
+    }
+
+    #Queen Consort: Doña Agnes (Ties to prominent local northern French nobility lines)
+    queen = {
+        country_of_origin = CDE
+        name = "Agnes"
+        dynasty = "de Conde"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Jean (Groomed successor handling local manor properties and custom registries)
+    heir = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "de Conde"
+        birth_date = 1202.1.1
+        death_date = 1258.8.14
+        claim = 100
+        adm = 4 #Strong legalistic mind expanding early settlement boundaries
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Enguerrand de Condé personally leading local valley vanguard defense forces
+    leader = {
+        name = "Enguerrand de Conde"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by localized border skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Adjusted to target regional threats during the complex endgame of the Hundred Years' War
+    historical_rival = ENG #Kingdom of England / Hardline focus to expel Anglo-Burgundian forces
+    historical_friend = FRA #Kingdom of France / Strong military alignment with the Valois crown
+
+    #Ruler: Jean II (Jean de Bourbon, Count of Vendôme and Lord of Condé, anchoring the grand bloodline)
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean II"
+        dynasty = "de Bourbon"
+        birth_date = 1425.1.1
+        adm = 4 #Astute administrator who consolidated fractured family lordships and custom houses
+        dip = 4 #Shrewd court player who bound his house tightly to the core Valois royal lines
+        mil = 3 #Relied heavily on professional heavy cavalry retinues and fortress networks
+    }
+
+    #Queen Consort: Isabelle de Beauvau (Bringing immense wealth and high court influence)
+    queen = {
+        country_of_origin = FRA
+        name = "Isabelle"
+        dynasty = "de Beauvau"
+        birth_date = 1430.5.10
+        death_date = 1475.11.2
+        female = yes
+        adm = 3
+        dip = 4 #Shrewd political operator maintaining crucial high-nobility alliances
+        mil = 1
+    }
+
+    #Heir: François (The rising young lineage successor, future Count of Vendôme)
+    heir = {
+        name = "Francois"
+        monarch_name = "Francois I"
+        dynasty = "de Bourbon"
+        birth_date = 1442.2.14
+        death_date = 1495.10.3
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4 #Trained extensively to handle regional frontline troops against encroaching rivals
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Jean de Bourbon commissioned directly to field elite crown-aligned vanguard elements
+    leader = {
+        name = "Jean de Bourbon"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4 #Experienced operational commander seasoned by difficult campaigns in France
+        siege = 2
+    }
+}

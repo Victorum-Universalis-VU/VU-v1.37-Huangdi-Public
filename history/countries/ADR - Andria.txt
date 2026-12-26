@@ -1,0 +1,68 @@
+#ADR - Andria
+government = monarchy
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = western
+primary_culture = neapolitan
+religion = catholic
+capital = 7007 ##If and until Andria is added as a proper province. Ingame, 7007 is Barletta.
+fixed_capital = 7007
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent seigneurial domain
+    # of Andria under your specialized independent City-State Tier (Rank 3).
+    # Instantiating line 4 of your master reference matrix:
+    add_government_reform = free_city
+    government_rank = 3 # City-State Tier
+
+    historical_rival = PAP # Papal States / Encroaching northern ecclesiastical giant contesting Apulian borders
+    historical_rival = ABR # Abruzzo / Competitive neighboring Neapolitan frontier marcher county
+    historical_friend = NAP # Kingdom of Naples / Traditional protective crown anchor and sovereign ally
+
+    monarch = {
+        name = "Guglielmo"
+        monarch_name = "Guglielmo I"
+        dynasty = "del Balzo" # Foundational Apulian branch of the prominent House of Baux
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable commander securing the strategic coastal approaches of Apulia
+    }
+    heir = {
+        name = "Francesco"
+        monarch_name = "Francesco I"
+        dynasty = "del Balzo"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Apulian Coast Captain"
+        type = general
+        manuever = 4 # Superb operational navigation through southern Italian coastal wetlands and tracks
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1410.1.1 = {
+    # Splicing your exact historical ruler shift right at the designated milestone date.
+    # The redundant rank and reform entries are omitted as they carry forward from 1215.
+    monarch = {
+        name = "Francesco II"
+        dynasty = "del Balzo"
+        birth_date = 1410.1.1
+        death_date = 1482.8.8
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+}
+
+
+#History, currently empty.

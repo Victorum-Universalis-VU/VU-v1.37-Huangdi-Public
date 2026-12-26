@@ -1,0 +1,51 @@
+#249 - Ayrshire
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ayr"
+is_city = yes
+
+#Province Culture
+culture = gallgaidheil
+
+#Province Religion
+religion = catholic	#Maps show lollard presence in 15th century in this area
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SCO
+controller = SCO
+add_core = SCO
+
+#Claimants
+add_core = GWY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2 
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1375.1.1 = {
+    culture = lowland_scottish #Was scottish
+}
+1444.11.11 = {
+    religion = lollardy
+} # Lollardy (Wycliffe, 1370s+) - not in 1215

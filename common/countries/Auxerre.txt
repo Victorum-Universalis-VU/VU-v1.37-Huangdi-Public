@@ -1,0 +1,42 @@
+#AXR - Auxerre
+graphical_culture = westerngfx
+
+color = { 70  105  60 }
+
+historical_idea_groups = {
+	administrative_ideas
+	economic_ideas
+	trade_ideas
+	diplomatic_ideas
+	defensive_ideas
+	offensive_ideas
+	quality_ideas
+	influence_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Pierre #0" = 50 "Jean #0" = 50 "Guillaume #0" = 40 "Henri #0" = 40 "Robert #0" = 30
+	"Eudes #0" = 30 "Guy #0" = 20 "Hugues #0" = 20 "Philippe #0" = 10 "Renaud #0" = 10
+	"Louis #0" = 10 "Gaucher #0" = 5 "Milon #0" = 5 "Mahaut #0" = -1 "Yolande #0" = -1
+}
+
+leader_names = {
+	"de Courtenay" "de Nevers" "de Bourgogne" "de Donzy" "de Chalon" "de Tonnerre" "de Mello" "de Noyers" "de Champagne" "de Sancerre" "de Vergy"
+}
+
+ship_names = {
+	Yonne Auxerre Serein Cure "Saint-Germain" Armancon Tonnerre Chablis Avallon Joigny Sens
+}
+
+army_names = {
+	"Armée de $PROVINCE$"
+}
+fleet_names = {
+	"Flotte de $PROVINCE$"
+}

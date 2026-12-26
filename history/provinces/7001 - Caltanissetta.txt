@@ -1,0 +1,33 @@
+#7001 - Caltanissetta
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Caltanissetta"
+is_city = yes
+
+#Province Culture
+culture = sicilian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = sulfur	# Sicily rich is sulfur, had to place it somewhere
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SIC
+controller = SIC
+add_core = SIC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

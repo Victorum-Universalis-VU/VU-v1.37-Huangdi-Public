@@ -1,0 +1,38 @@
+#2460 - Saoura
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tamegroute"
+is_city = yes
+
+#Province Culture
+culture = zayane
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TFL
+controller = TFL
+add_core = TFL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

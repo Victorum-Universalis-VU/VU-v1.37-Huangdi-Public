@@ -1,0 +1,42 @@
+#4568 - Demnate
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Demnate"
+is_city = yes
+
+#Province Culture
+culture = zayane
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MRK
+controller = MRK 
+add_core = MRK 
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD } # Alhomad territorial lands - By San Felipe
+1444.11.11 = { owner = MRK controller = MRK add_core = MRK remove_core = AMD } # Marrakesh territorial lands - By San Felipe

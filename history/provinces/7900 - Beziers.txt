@@ -1,0 +1,41 @@
+#7900 - Béziers
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Béziers"
+is_city = yes
+
+#Province Culture
+culture = occitain
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = olive_oil
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CRC
+controller = CRC
+add_core = CRC
+
+#Claimants
+add_core = TOU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = FRA controller = FRA add_core = FRA } # Part of the Royal French Domain - By San Felipe

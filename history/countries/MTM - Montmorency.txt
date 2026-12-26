@@ -1,0 +1,121 @@
+#MTM - Montmorency
+government = monarchy
+add_government_reform = vu_eue_barony_reform
+government_rank = 2 #Barony
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 3443 #Montmorency
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce local jurisdiction and lordship friction across the Île-de-France margins
+    historical_rival = BEV #Bishopric of Beauvais / Competitive northern ecclesiastical neighbor
+    historical_rival = CDE #Principality of Condé / Dynamic western secular comtal rival
+    historical_friend = FRA #Kingdom of France / Direct royal Capetian protector and sovereign ally
+
+    #Ruler: Mathieu I (Mathieu II "The Great" de Montmorency, legendary Constable of France)
+    monarch = {
+        name = "Mathieu"
+        monarch_name = "Mathieu I"
+        dynasty = "de Montmorency"
+        birth_date = 1174.1.1
+        adm = 4 #Highly astute court organizer who heavily expanded the family's regional estate registries
+        dip = 4 #Elite diplomatic operator deeply embedded in the inner Capetian royal council chambers
+        mil = 5 #Famed military strategist who commanded the French core vanguard divisions at Bouvines
+    }
+
+    #Queen Consort: Gertrud de Soissons (Bringing vital high-tier regional heritage and alliances)
+    queen = {
+        country_of_origin = FRA
+        name = "Gertrud"
+        dynasty = "de Nesle"
+        birth_date = 1182.4.15
+        death_date = 1220.9.26
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Bouchard (Bouchard V de Montmorency, groomed successor trained in high-tier jurisprudence)
+    heir = {
+        name = "Bouchard"
+        monarch_name = "Bouchard I"
+        dynasty = "de Montmorency"
+        birth_date = 1200.1.1
+        death_date = 1243.1.1
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding family estate charters and valley custom rules
+        dip = 3
+        mil = 4 #Trained extensively to command elite heavy cavalry vanguard blocks in the field
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #The legendary Mathieu the Great active in the field as one of France's premier generals
+    leader = {
+        name = "Mathieu de Montmorency"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 5 #Fearsome shock leader who completely shattered massed imperial frontline shields
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the final phases of the Hundred Years' War to secure territorial survival
+    historical_rival = ENG #Kingdom of England / Direct combat focus to expel Anglo-Burgundian forces
+    historical_friend = FRA #Kingdom of France / Strong ideological alignment with the Valois Crown
+
+    #Ruler: Jean I (Jean II de Montmorency, Grand Chamberlain of France, navigating border crises)
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "de Montmorency"
+        birth_date = 1404.2.14
+        adm = 4 #Astute financial manager who successfully restored war-torn valley estate revenues
+        dip = 4 #Shrewd court negotiator who successfully defended the barony's ancient palatine privileges
+        mil = 3 #Experienced soldier who heavily fortified the family's core strongholds near Paris
+    }
+
+    #Queen Consort: Jeanne de Fosseux (Bringing immense wealth and high-tier Flemish/Norman heritage)
+    queen = {
+        country_of_origin = FRA
+        name = "Jeanne"
+        dynasty = "de Fosseux"
+        birth_date = 1410.5.12
+        death_date = 1431.9.2
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Jean (The rising young lineage successor, future comtal captain)
+    heir = {
+        name = "Jean"
+        monarch_name = "Jean II"
+        dynasty = "de Montmorency"
+        birth_date = 1422.11.1
+        death_date = 1477.7.6
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4 #Capable young military commander veteran in leading elite frontline troops
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced marcher captain commissioned to safeguard the critical valley checkpoints
+    leader = {
+        name = "Montmorency Guard Captain"
+        type = general
+        manuever = 4 #Excellent operational navigation through local river valleys and forest pathways
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

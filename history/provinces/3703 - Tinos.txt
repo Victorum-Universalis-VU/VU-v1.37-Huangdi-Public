@@ -1,0 +1,39 @@
+#3703 - Tinos
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tenos"
+is_city = yes
+
+#Province Culture
+culture = arvanite		#Around 1416 arvanites moved from Negroponte to settle the island
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NAX
+controller = NAX
+add_core = NAX
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = LAE controller = LAE add_core = LAE capital = "Tinos" } # Latin territorial lands - By San Felipe
+1444.11.11 = { owner = NAX controller = NAX add_core = NAX } # Naxos territorial lands - By San Felipe

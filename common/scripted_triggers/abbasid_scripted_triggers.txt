@@ -1,0 +1,95 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CALIPHATE SCRIPTED TRIGGERS
+#==========================================================
+# Rewritten for VU v1.37.* by Darth Modus
+# All vu_ prefixes removed. All ME tooltip keys replaced with VU ones.
+#==========================================================
+
+# Parametrized: apply $trigger$ to the owner of the Caliph province.
+#VU 2026-12: unused vu_caliphate_tag_trigger removed (no references anywhere in the mod)
+
+# True if the country holds any caliphate government reform.
+# NOTE: vu_is_ToR_caliphate is the canonical alias defined in vu_scripted_triggers.txt.
+# This alias exists for internal use where the longer name improves readability.
+vu_caliphate_has_any_reform = {
+    OR = {
+        has_reform = caliphate_reform
+        has_reform = vu_andalusian_caliphate_reform
+        has_reform = vu_hejazi_caliphate_reform
+        has_reform = vu_ibadi_imamate_reform
+        has_reform = vu_shia_caliphate_reform
+        has_country_modifier = unified_islam
+        has_country_modifier = hsn_ayyubid_caliphate
+    }
+}
+
+# True if the country holds one of the core caliphate government reforms
+# (excludes modifier-based caliphates like unified_islam).
+vu_caliphate_has_reform = {
+    OR = {
+        has_reform = caliphate_reform
+        has_reform = vu_andalusian_caliphate_reform
+        has_reform = vu_hejazi_caliphate_reform
+        has_reform = vu_ibadi_imamate_reform
+        has_reform = vu_shia_caliphate_reform
+    }
+}
+
+# True if ROOT can receive the benefits of the Abbasid Caliph's presence.
+vu_caliphate_can_benefit = {
+    religion = sunni
+    NOT = { has_disaster = ABB_abbasid_caliph_revolt }
+}
+
+# True if either an active caliphate exists OR the Abbasid Caliph shadow is in play.
+vu_caliphate_exists = {
+    OR = {
+        has_global_flag = vu_caliphate_active
+        has_global_flag = vu_caliphate_caliph_exists
+    }
+}
+
+# True if ROOT holds the Abbasid Caliph in their territory (either as an active
+# caliphate or as the physical host of the shadow-caliph).
+#VU 2026-12: unused vu_caliphate_holder_trigger removed (no references anywhere in the mod)
+
+# For province scope: true if ROOT has a fort, is not under siege,
+# and is controlled by ROOT — suitable as an escape route for the caliph.
+vu_caliphate_valid_escape_route = {
+    NOT = { has_siege = yes }
+    fort_level = 2
+    controlled_by = ROOT
+    NOT = { province_id = event_target:Caliph_province }
+}
+
+# Mission trigger: sunni nations need the caliphate reform; others need to have captured the caliph.
+#VU 2026-12: unused vu_caliphate_mission_trigger removed (no references anywhere in the mod)
+
+# True if ROOT has at some point held the Abbasid Caliph captive.
+vu_caliphate_captured = {
+    if = {
+        limit = {
+            OR = {
+                has_global_flag = vu_caliphate_caliph_exists
+                has_country_flag = vu_caliphate_captured_at_one_point
+            }
+        }
+        custom_trigger_tooltip = {
+            tooltip = vu_caliphate_captured_caliph_tt
+            has_country_flag = vu_caliphate_captured_at_one_point
+        }
+    }
+    else = {
+        is_defender_of_faith = yes
+    }
+}
+
+# Always-true placeholder for gov-form unlock checks.
+#VU 2026-12: unused vu_caliphate_can_become_gov removed (no references anywhere in the mod)
+
+# Province scope: true if this province is the current seat of the Caliph
+# AND is not owned by ROOT (i.e. it is a target to claim).
+vu_caliphate_province_here = {
+    province_id = event_target:Caliph_province
+    NOT = { owned_by = ROOT }
+}

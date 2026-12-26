@@ -1,0 +1,74 @@
+#B0R - Rochester
+government = theocracy
+add_government_reform = church_of_england_bishopric_reform
+government_rank = 3 #Bishopric
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was estuary_english (accents are province modifiers now)
+add_accepted_culture = english
+religion = catholic
+capital = 7440	# Rochester
+fixed_capital = 7440
+
+#History by DM
+1202.1.1 = { #Outbreak of the Anglo-French wars / Diocese resources mobilized against Paris
+    historical_rival = FRA #Kingdom of France
+}
+1214.10.1 = { #Rebel barons fortify Kent / Severe political polarization against the rebel league
+    historical_rival = EKT #Earldom of Kent / Rebel Barons
+}
+1215.5.3 = {
+    #Bishop Benedict de Sausetun (Prince-Bishop of Rochester / Crown Loyalist)
+    #Ecclesiastical State: Monks/Bishops are celibate, so there is NO QUEEN in 1215
+    monarch = {
+        name = "Benedict I"
+        dynasty = "de Sausetun"
+        birth_date = 1175.1.1
+        adm = 4 #Capable crown administrator and former royal precentor of St Pauls
+        dip = 3
+        mil = 3 #Fiercely oversaw the fortification of the strategic Medway crossing
+    }
+    #Canonical Ecclesiastical Chapter Successor Pointer
+    heir = {
+        name = "Henry"
+        monarch_name = "Henry I"
+        dynasty = "of Sandford" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1185.1.1 #We have burger all - Prussia
+        death_date = 1235.2.24
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 2
+    }
+}
+1337.5.24 = { #Outbreak of the Hundred Years' War / Rebel lines purged to focus entirely on France
+    remove_historical_rival = EKT
+}
+1420.5.21 = { #Treaty of Troyes / Estuary shipping controls spark trade wars with Burgundy
+    remove_historical_rival = FRA
+    historical_rival = BUR #Duchy of Burgundy
+}
+1444.1.1 = {
+    #Bishop John Low (Prince-Bishop of Rochester)
+    #Theocracy: Bishops remain celibate, so there is NO QUEEN in 1444
+    monarch = {
+        name = "John I" #Tracks continuous regional bishop sequences
+        dynasty = "Low"
+        birth_date = 1392.1.1
+        adm = 4 #Highly capable administrative scholar and former Confessor to King Henry VI
+        dip = 4
+        mil = 1
+    }
+    #Thomas Kempe (The designated historical successor transferred to London see later)
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "Kempe" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1415.1.1
+        death_date = 1489.3.28
+        claim = 100
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+}

@@ -1,0 +1,15 @@
+##########################################################################################
+# VU 2026-10-28 - MOLUCCAS SCHEDULER. Called once from on_startup. Only a game that starts in 1215 schedules
+# anything (days counted from 1215.5.3); every later start already has these polities from history.
+##########################################################################################
+vu_schedule_moluccan_polities = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = vu_schedule_moluccan_polities_scheduled }
+			NOT = { is_year = 1216 }
+		}
+		set_global_flag = vu_schedule_moluccan_polities_scheduled
+		649 = { province_event = { id = vu_mol_spawn.10 days = 15208 } } #TER, 1257.1.1
+		650 = { province_event = { id = vu_mol_spawn.11 days = 30903 } } #TID, 1300.1.1
+	}
+}

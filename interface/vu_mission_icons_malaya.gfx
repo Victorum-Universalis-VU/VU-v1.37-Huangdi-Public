@@ -1,0 +1,110 @@
+spriteTypes = {
+	spriteType = {
+		name = "vu_mission_malay_ruler"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_malay_ruler.dds"
+	}
+	spriteType = {
+		name = "vu_mission_conquer_malay_states"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_conquer_malay_states.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sack_malacca"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_sack_malacca.dds"
+	}
+	spriteType = {
+		name = "vu_mission_garuda"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_garuda.dds"
+	}
+	spriteType = {
+		name = "vu_mission_brunei_flag"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_brunei_flag.dds"
+	}
+	spriteType = {
+		name = "vu_mission_malay_alliance"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_malay_alliance.dds"
+	}
+	spriteType = {
+		name = "vu_mission_malay_leader"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_malay_leader.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sea_throne_room"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_sea_throne_room.dds"
+	}
+	
+	#15 new icons 
+	spriteType = {
+		name = "vu_mission_christian_blessings"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_christian_blessings.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_filipino_warrior"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_filipino_warrior.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_filipino_warrior_2"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_filipino_warrior_2.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_malacca"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_malacca.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_malay_farmers"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_malay_farmers.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_malay_longhouse"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_malay_longhouse.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_malay_ship"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_malay_ship.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_malay_tribute"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_malay_tribute.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_paguruyung"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_paguruyung.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_portuguese_merchant"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_portuguese_merchant.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_sea_buddha"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_sea_buddha.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_sea_european_contact"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_sea_european_contact.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_sea_throne"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_sea_throne.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_tenasserim"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_tenasserim.dds"
+	}
+	
+	spriteType = {
+		name = "vu_mission_western_ship"
+		texturefile = "gfx//interface//missions//vu_missions//malaya//mission_western_ship.dds"
+	}
+}

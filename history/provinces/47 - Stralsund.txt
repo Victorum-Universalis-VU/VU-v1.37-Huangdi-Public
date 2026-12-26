@@ -1,0 +1,56 @@
+#47 - Stralsund
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Stralsund"
+is_city = yes
+
+#Province Culture
+culture = pommeranian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = pottery
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RUG
+controller = RUG			#Danish vassal until 1325
+add_core = RUG
+
+#Claimants
+add_core = POM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 6
+base_manpower = 4
+
+#Commerce
+center_of_trade = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = {
+    owner = STD
+    controller = STD
+    add_core = STD
+    remove_core = POM
+    hre = yes
+}
+1325.1.1 = {
+	owner = WOL
+	controller = WOL
+	add_core = WOL
+	hre = yes
+}	#House of Wizlaw dies out. Rugen inherited by the Griffins and goes with them to Pomerania. Specifically Wartislaw IV of Wolgast.

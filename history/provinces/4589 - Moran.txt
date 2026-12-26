@@ -1,0 +1,33 @@
+#4589 - Moran
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Moran"
+is_city = yes
+
+#Province Culture
+culture = putun
+
+#Province Religion
+religion = mesoamerican_religion
+
+#Province Trade Goods
+trade_goods = cocoa
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CTM
+controller = CTM
+add_core = CTM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2

@@ -1,0 +1,124 @@
+#KZU - Katzau
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = czech
+capital = 266 #Katzau / Bohemian-Silesian Border Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR KZU
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Border disputes and localized noble friction along the northern Bohemian mountains
+    historical_rival = GLZ #Glatz / Competitive neighboring Sudeten mountain frontier marcher rival
+    historical_rival = ERB #Lordship of Erbersdorf / Competitive alpine-silesian border friction
+    historical_friend = BOH #Kingdom of Bohemia / The primary sovereign liege and royal protector
+
+    #Ruler: Hroznata I (Foundational Bohemian-Czech border lord anchoring early mountain holds)
+    monarch = {
+        name = "Hroznata"
+        monarch_name = "Hroznata I"
+        dynasty = "z Chocemysle"
+        birth_date = 1175.1.1
+        adm = 4 #Shrewd regional administrator who expanded early forest logging and mining registries
+        dip = 3 #Maintained strict compliance pathways with the P?emyslid crown to protect titles
+        mil = 4 #Capable mountain defender veteran in building fortified stockades and stone keeps
+    }
+
+    #Queen Consort: Ludmila (Ties to local regional land-owning Czech noble lineages)
+    queen = {
+        country_of_origin = KZU
+        name = "Ludmila"
+        dynasty = "z Chocemysle"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Sezema (Groomed successor trained extensively in frontier garrison logistics)
+    heir = {
+        name = "Sezema"
+        monarch_name = "Sezema I"
+        dynasty = "z Chocemysle"
+        birth_date = 1202.1.1
+        death_date = 1258.8.14
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Capable soldier dedicated to preserving the strategic mountain passes
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Hroznata z Chocemysle personally commanding the Sudeten ridge vanguard defense forces
+    leader = {
+        name = "Hroznata z Chocemysle"
+        type = general
+        manuever = 4 #Superb operational movement through tricky, heavily forested mountain terrain
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the volatile Hussite aftermath and Silesian border skirmish eras
+    historical_rival = GLZ #Glatz / Continuous high friction over northern pass custom gates
+    historical_friend = BOH #Kingdom of Bohemia / Traditional crown shield and anchor
+
+    #Ruler: Jan I (Jan z Katzova, prominent local magnate and Hussite-era veteran)
+    monarch = {
+        name = "Jan"
+        monarch_name = "Jan I"
+        dynasty = "z Katzova"
+        birth_date = 1404.3.12
+        adm = 4 #Astute administrator who expanded local market charters and ironworks registries
+        dip = 3 #Capable court negotiator who navigated complex Catholic-Hussite political grids
+        mil = 4 #Experienced marcher captain who heavily modernized the manor fortifications
+    }
+
+    #Queen Consort: Anežka z Dubé (Strategic alliance with powerful regional high noble Czech lines)
+    queen = {
+        country_of_origin = BOH
+        name = "Anezka"
+        dynasty = "z Dube"
+        birth_date = 1412.7.19
+        death_date = 1471.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Vilém (The rising young lineage successor, future frontier captain)
+    heir = {
+        name = "Vilem"
+        monarch_name = "Vilem I"
+        dynasty = "z Katzova"
+        birth_date = 1432.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier kingdom jurisprudence
+        mil = 4 #Capable young tactician trained extensively in central mountain warfare
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Jan z Katzova active in the field to protect the critical northern pass corridors
+    leader = {
+        name = "Jan z Katzova"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander specialized in narrow bottleneck valley defenses
+        siege = 2
+    }
+}

@@ -1,0 +1,26 @@
+#T3P - Tripoli
+government = monarchy
+add_government_reform = vu_christian_crusader_county_reform
+government_rank = 4 #County - the County of Tripoli
+primary_culture = cosmopolitan_french
+religion = catholic
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+capital = 378 #Tripoli
+national_focus = DIP
+
+#History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Bohemund IV"
+		dynasty = "de Poitiers"
+		birth_date = 1172.1.1
+		death_date = 1233.4.1
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+	# Bohemund IV, Count of Tripoli 1187-1233; also Prince of Antioch 1201-1233
+	# One of the longest-ruling Crusader lords; skilled political operator
+}

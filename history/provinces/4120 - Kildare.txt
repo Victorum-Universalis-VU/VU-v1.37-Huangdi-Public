@@ -1,0 +1,42 @@
+#4120 - Kildare
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cill Dara"
+#capital = "Nás na Ríogh"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = zinc	# Google says rich lead+zinc mines
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LEI
+controller = LEI
+add_core = LEI
+
+#Claimants
+add_core = ANI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 2
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = KID controller = KID add_core = KID } # Kildare clan territory - By San Felipe

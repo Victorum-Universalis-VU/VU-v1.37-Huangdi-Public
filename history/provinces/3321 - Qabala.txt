@@ -1,0 +1,41 @@
+#3321 - Qabala
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Goycay"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = tati
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = silk
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = TAT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 3 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = SRV controller = SRV add_core = SRV add_local_autonomy = 60 }

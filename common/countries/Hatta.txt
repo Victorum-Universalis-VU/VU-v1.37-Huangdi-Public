@@ -1,0 +1,60 @@
+#HTA - Hatta
+#VU 2026-10-28 (Modus: "Do Japan of 1215 first") - 1215 Japan tag.
+
+graphical_culture = asiangfx
+
+color = { 58 140 120 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	japanese_archer
+	eastern_bow
+	japanese_footsoldier
+	japanese_samurai
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = {
+	"Tomoie #0" = 40
+	"Tomoshige #0" = 40
+	"Yasutomo #0" = 40
+	"Tokitomo #0" = 20
+	"Munetomo #0" = 20
+	"Sadatomo #0" = 20
+	"Takatomo #0" = 20
+	"Haruhisa #0" = 20
+	"Shigeharu #0" = 20
+	"Ujiharu #0" = 20
+}
+
+leader_names = {
+	Hatta Hatta Oda Oda Shishido Sugo Takaoka Hirazuka Tsukuba Kaneko Ono Mashiko Kasama Shimotsuma Tagaya Edo Ogawa Moriya Tsuchiura Hojo
+}
+
+ship_names = {
+	"Mutsu Maru" "Dewa Maru" "Hitachi Maru" "Kazusa Maru" "Shimousa Maru" "Musashi Maru" "Kozuke Maru" "Izu Maru" "Echigo Maru" "Kaga Maru" "Noto Maru" "Suruga Maru" "Totomi Maru" "Mikawa Maru" "Kai Maru" "Owari Maru" "Mino Maru" "Echizen Maru" "Ise Maru" "Omi Maru" "Yamashiro Maru" "Wakasa Maru" "Tanba Maru" "Yamato Maru" "Kii Maru" "Awa Maru" "Sanuki Maru" "Tosa Maru" "Iyo Maru" "Harima Maru" "Bizen Maru" "Bingo Maru" "Aki Maru" "Izumo Maru" "Nagato Maru" "Bungo Maru" "Chikuzen Maru" "Hizen Maru" "Higo Maru" "Satsuma Maru"
+}
+
+army_names = {
+	"Hatta Gun" "$PROVINCE$ Gun" "$PROVINCE$ Zei"
+}
+
+fleet_names = {
+	"Hatta Suigun" "$PROVINCE$ Suigun"
+}

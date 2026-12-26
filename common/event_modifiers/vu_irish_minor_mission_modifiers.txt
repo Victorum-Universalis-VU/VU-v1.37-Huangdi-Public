@@ -1,0 +1,158 @@
+#########################################################################################
+# VU IRISH MINOR MISSION MODIFIERS  (VU 2026-10-24, Darth Modus)                        #
+# Rewards of missions/vu_irish_minor_missions.txt.                                      #
+# vu_irm_ = shared columns | vu_gir_ Gaelic | vu_air_ Anglo-Irish                       #
+# Text: localisation/vu/vu_irish_minor_missions_l_english.yml                           #
+#########################################################################################
+
+##### Shared - Government #####
+vu_irm_rule_by_custom = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+}
+vu_irm_secure_succession = {
+	legitimacy = 0.5
+	heir_chance = 0.25
+}
+vu_irm_fosterage = {
+	improve_relation_modifier = 0.15
+	diplomatic_upkeep = 1
+}
+vu_irm_surrender_and_regrant = {
+	reduced_liberty_desire = 5
+	nobles_loyalty_modifier = 0.05
+	global_tax_modifier = 0.05
+}
+vu_irm_a_lord_of_ireland = {
+	administrative_efficiency = 0.03
+	global_tax_modifier = 0.05
+	yearly_corruption = -0.05
+}
+
+##### Shared - Military #####
+vu_irm_rising_out = {
+	global_manpower_modifier = 0.10
+}
+vu_irm_gallowglass = {
+	infantry_power = 0.05
+	mercenary_cost = -0.10
+}
+vu_irm_tower_houses = {
+	local_defensiveness = 0.25
+	local_garrison_size = 0.25
+}
+vu_irm_shot_and_pike = {
+	infantry_power = 0.05
+	land_morale = 0.05
+}
+vu_irm_wild_geese = {
+	army_tradition = 0.5
+	leader_land_shock = 1
+}
+
+##### Shared - Learning & Faith #####
+vu_irm_patrons_of_the_poets = {
+	prestige = 0.5
+	legitimacy = 0.25
+}
+vu_irm_friars = {
+	tolerance_own = 1
+	development_cost = -0.05
+}
+vu_irm_annals = {
+	local_institution_spread = 0.25
+	local_development_cost = -0.10
+}
+vu_irm_the_old_faith = {
+	tolerance_own = 1
+	papal_influence = 1
+	global_missionary_strength = 0.01
+}
+vu_irm_the_new_faith = {
+	tolerance_own = 1
+	global_unrest = -1
+	global_missionary_strength = 0.01
+}
+vu_irm_irish_colleges = {
+	technology_cost = -0.05
+	prestige = 0.5
+}
+
+##### Gaelic #####
+vu_gir_wealth_in_cattle = {
+	global_manpower_modifier = 0.05
+	global_trade_goods_size_modifier = 0.05
+}
+vu_gir_the_oenach = {
+	trade_efficiency = 0.05
+	global_unrest = -1
+}
+vu_gir_trade_with_the_towns = {
+	global_prov_trade_power_modifier = 0.10
+	trade_efficiency = 0.05
+}
+vu_gir_hides_for_wine = {
+	merchants = 1
+	trade_efficiency = 0.05
+}
+vu_gir_lords_of_the_western_sea = {
+	naval_morale = 0.10
+	global_ship_trade_power = 0.15
+	trade_efficiency = 0.05
+}
+vu_gir_callann = {
+	land_morale = 0.05
+	prestige = 0.5
+}
+vu_gir_gaelic_resurgence = {
+	core_creation = -0.10
+	global_unrest = -1
+}
+vu_gir_overking = {
+	global_tax_modifier = 0.05
+	reduced_liberty_desire = 5
+	land_forcelimit_modifier = 0.10
+}
+vu_gir_high_king = {
+	global_tax_modifier = 0.10
+	land_forcelimit_modifier = 0.10
+	diplomatic_reputation = 1
+	prestige = 1
+}
+
+##### Anglo-Irish #####
+vu_air_wool_hides_and_grain = {
+	trade_efficiency = 0.05
+	global_trade_goods_size_modifier = 0.05
+}
+vu_air_the_port_towns = {
+	global_ship_trade_power = 0.10
+	global_prov_trade_power_modifier = 0.10
+}
+vu_air_the_staple_towns = {
+	merchants = 1
+	trade_efficiency = 0.05
+}
+vu_air_lords_of_the_irish_sea = {
+	trade_steering = 0.10
+	trade_efficiency = 0.10
+}
+vu_air_hold_the_march = {
+	defensiveness = 0.10
+	global_manpower_modifier = 0.05
+}
+vu_air_kilkenny = {
+	stability_cost_modifier = -0.10
+	legitimacy = 0.5
+}
+vu_air_the_great_earl = {
+	diplomatic_reputation = 1
+	global_tax_modifier = 0.05
+	prestige = 0.5
+}
+vu_air_norman_kingdom = {
+	global_tax_modifier = 0.10
+	land_forcelimit_modifier = 0.10
+	diplomatic_reputation = 1
+	prestige = 1
+}

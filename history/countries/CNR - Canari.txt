@@ -1,0 +1,17 @@
+#CNR - Cañari
+government = monarchy
+add_government_reform = tribal_kingdom
+primary_culture = cara
+religion = inti
+technology_group = andean
+capital = 817
+
+1440.1.1 = {
+	monarch = {
+		name = "Dumma"
+		dynasty = "Cañari"
+		adm = 3
+		dip = 2
+		mil = 4
+	}
+}

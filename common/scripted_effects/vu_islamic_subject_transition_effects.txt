@@ -1,0 +1,434 @@
+# Islamic Subject & Vassalage System - Column & Rank Transition Effects - Panthera
+
+# Apply rank-matched Localized Nizam reform (R1-R8) - Panthera
+vu_apply_localized_nizam_by_rank = {
+	if = {
+		limit = { OR = { is_subject_of_type = vu_islamic_malikate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_8 } } }
+		add_government_reform = islamic_regional_nizam_r8_reform
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r7 is_subject_of_type = vu_islamic_taifa AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_7 } } }
+		add_government_reform = islamic_regional_nizam_r7_reform
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r6 is_subject_of_type = vu_islamic_sultanate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_6 } } }
+		add_government_reform = islamic_regional_nizam_r6_reform
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r5 is_subject_of_type = vu_islamic_emirate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_5 } } }
+		add_government_reform = islamic_regional_nizam_r5_reform
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r4 is_subject_of_type = vu_islamic_sharifate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_4 } } }
+		add_government_reform = islamic_regional_nizam_r4_reform
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r3 is_subject_of_type = vu_islamic_sheikdom AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_3 } } }
+		add_government_reform = islamic_regional_nizam_r3_reform
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r2 is_subject_of_type = vu_islamic_grand_muftate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_2 } } }
+		add_government_reform = islamic_regional_nizam_r2_reform
+	}
+	else = {
+		add_government_reform = islamic_regional_nizam_r1_reform
+	}
+}
+
+# Apply rank-matched ToR default reform (R1-R8) on Revert to ToR (falls back to Nizam if government type lacks that ToR reform) - Panthera
+vu_apply_tor_reform_by_rank = {
+	if = {
+		limit = { OR = { is_subject_of_type = vu_islamic_malikate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_8 } } }
+		if = { limit = { government = monarchy } add_government_reform = islamic_malikate_reform }
+		else = { add_government_reform = islamic_regional_nizam_r8_reform }
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r7 is_subject_of_type = vu_islamic_taifa AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_7 } } }
+		if = { limit = { government = monarchy } add_government_reform = islamic_taifa_reform }
+		else = { add_government_reform = islamic_regional_nizam_r7_reform }
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r6 is_subject_of_type = vu_islamic_sultanate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_6 } } }
+		if = { limit = { government = monarchy } add_government_reform = islamic_sultanate_reform }
+		else = { add_government_reform = islamic_regional_nizam_r6_reform }
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r5 is_subject_of_type = vu_islamic_emirate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_5 } } }
+		if = { limit = { government = monarchy } add_government_reform = islamic_emirate_reform }
+		else = { add_government_reform = islamic_regional_nizam_r5_reform }
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r4 is_subject_of_type = vu_islamic_sharifate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_4 } } }
+		if = { limit = { OR = { government = monarchy government = theocracy } } add_government_reform = islamic_sharifate_reform }
+		else = { add_government_reform = islamic_regional_nizam_r4_reform }
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r3 is_subject_of_type = vu_islamic_sheikdom AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_3 } } }
+		if = { limit = { government = tribal } add_government_reform = islamic_sheikdom_reform }
+		else = { add_government_reform = islamic_regional_nizam_r3_reform }
+	}
+	else_if = {
+		limit = { OR = { is_subject_of_type = islamic_fief_r2 is_subject_of_type = vu_islamic_grand_muftate AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_2 } } }
+		if = { limit = { government = theocracy } add_government_reform = islamic_grand_muftate_reform }
+		else = { add_government_reform = islamic_regional_nizam_r2_reform }
+	}
+	else = {
+		if = { limit = { government = theocracy } add_government_reform = islamic_imamate_reform }
+		else = { add_government_reform = islamic_regional_nizam_r1_reform }
+	}
+}
+
+# Shared post-transition sync (THIS = subject) - Panthera
+vu_sync_islamic_subject_after_transition = {
+	# Enforce government_rank matching subject tier/rank - Panthera
+	if = { limit = { OR = { is_subject_of_type = vu_islamic_malikate is_subject_of_type = islamic_trib_r8 AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_8 } } } set_government_rank = 8 }
+	else_if = { limit = { OR = { is_subject_of_type = islamic_fief_r7 is_subject_of_type = vu_islamic_taifa is_subject_of_type = islamic_trib_r7 AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_7 } } } set_government_rank = 7 }
+	else_if = { limit = { OR = { is_subject_of_type = islamic_wilayah_r6 is_subject_of_type = islamic_fief_r6 is_subject_of_type = vu_islamic_sultanate is_subject_of_type = islamic_trib_r6 AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_6 } } } set_government_rank = 6 }
+	else_if = { limit = { OR = { is_subject_of_type = islamic_wilayah_r5 is_subject_of_type = islamic_fief_r5 is_subject_of_type = vu_islamic_emirate is_subject_of_type = islamic_trib_r5 AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_5 } } } set_government_rank = 5 }
+	else_if = { limit = { OR = { is_subject_of_type = islamic_wilayah_r4 is_subject_of_type = islamic_fief_r4 is_subject_of_type = vu_islamic_sharifate is_subject_of_type = islamic_trib_r4 is_subject_of_type = islamic_dhimmi_kharaj_r4 AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_4 } } } set_government_rank = 4 }
+	else_if = { limit = { OR = { is_subject_of_type = islamic_wilayah_r3 is_subject_of_type = islamic_fief_r3 is_subject_of_type = vu_islamic_sheikdom is_subject_of_type = islamic_trib_r3 is_subject_of_type = islamic_dhimmi_kharaj_r3 AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_3 } } } set_government_rank = 3 }
+	else_if = { limit = { OR = { is_subject_of_type = islamic_wilayah_r2 is_subject_of_type = islamic_fief_r2 is_subject_of_type = vu_islamic_grand_muftate is_subject_of_type = islamic_trib_r2 is_subject_of_type = islamic_dhimmi_kharaj_r2 AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_2 } } } set_government_rank = 2 }
+	else_if = { limit = { OR = { is_subject_of_type = islamic_wilayah_r1 is_subject_of_type = islamic_fief_r1 is_subject_of_type = vu_islamic_imamate is_subject_of_type = islamic_trib_r1 is_subject_of_type = islamic_dhimmi_kharaj_r1 AND = { is_subject_of_type = islamic_march has_country_flag = vu_march_rank_1 } } } set_government_rank = 1 }
+	if = {
+		limit = { vu_is_islamic_a1_subject = yes }
+		vu_clear_cultural_cluster_modifiers = yes
+		if = {
+			limit = {
+				NOT = { has_reform = islamic_wilayah_economy_reform }
+				NOT = { has_reform = islamic_wilayah_manpower_reform }
+				NOT = { has_reform = islamic_wilayah_scholarship_reform }
+			}
+			add_government_reform = islamic_wilayah_economy_reform
+		}
+	}
+	else_if = {
+		limit = { vu_is_islamic_dhimmi_or_sulh_subject = yes }
+		vu_clear_cultural_cluster_modifiers = yes
+		if = {
+			limit = { NOT = { has_reform = islamic_dhimmi_enclave_reform } }
+			add_government_reform = islamic_dhimmi_enclave_reform
+		}
+	}
+	else_if = {
+		limit = { is_subject_of_type = islamic_tribal_confederacy }
+		vu_clear_cultural_cluster_modifiers = yes
+		if = {
+			limit = { NOT = { has_reform = islamic_tribal_confederacy_reform } }
+			add_government_reform = islamic_tribal_confederacy_reform
+		}
+	}
+	else_if = {
+		limit = { is_subject_of_type = islamic_corsair_regency }
+		vu_clear_cultural_cluster_modifiers = yes
+		if = {
+			limit = { NOT = { has_reform = islamic_corsair_regency_reform } }
+			add_government_reform = islamic_corsair_regency_reform
+		}
+	}
+	else_if = {
+		limit = { is_subject_of_type = islamic_protected_caliphate }
+		vu_clear_cultural_cluster_modifiers = yes
+		if = {
+			limit = { NOT = { has_reform = islamic_protected_caliphate_reform } }
+			add_government_reform = islamic_protected_caliphate_reform
+		}
+	}
+	else_if = {
+		limit = { is_subject_of_type = islamic_dhimmi_papacy }
+		vu_clear_cultural_cluster_modifiers = yes
+		if = {
+			limit = { NOT = { has_reform = islamic_dhimmi_papacy_reform } }
+			add_government_reform = islamic_dhimmi_papacy_reform
+		}
+	}
+	else_if = {
+		limit = {
+			OR = { vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+		}
+		if = {
+			limit = { vu_has_localized_nizam_reform = yes }
+			vu_apply_localized_nizam_by_rank = yes
+			vu_apply_cultural_cluster_modifier = yes
+		}
+		else = {
+			vu_clear_cultural_cluster_modifiers = yes
+			vu_apply_tor_reform_by_rank = yes
+		}
+	}
+	vu_refresh_subject_focus_modifiers = yes
+	vu_refresh_subject_loyalty_modifiers = yes
+}
+
+# Promote subject +1 rank (THIS = subject) - Panthera
+vu_promote_islamic_subject_rank = {
+	# A1 Wilayah (R1 -> R6) - Panthera
+	if = { limit = { is_subject_of_type = islamic_wilayah_r1 } overlord = { create_subject = { subject_type = islamic_wilayah_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r2 } overlord = { create_subject = { subject_type = islamic_wilayah_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r3 } overlord = { create_subject = { subject_type = islamic_wilayah_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r4 } overlord = { create_subject = { subject_type = islamic_wilayah_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r5 } overlord = { create_subject = { subject_type = islamic_wilayah_r6 subject = PREV } } }
+	# A2 Iqta (R1 -> R7) - Panthera
+	else_if = { limit = { is_subject_of_type = islamic_fief_r1 } overlord = { create_subject = { subject_type = islamic_fief_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r2 } overlord = { create_subject = { subject_type = islamic_fief_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r3 } overlord = { create_subject = { subject_type = islamic_fief_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r4 } overlord = { create_subject = { subject_type = islamic_fief_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r5 } overlord = { create_subject = { subject_type = islamic_fief_r6 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r6 } overlord = { create_subject = { subject_type = islamic_fief_r7 subject = PREV } } }
+	# A3 Classical (R1 -> R8) - Panthera
+	else_if = { limit = { is_subject_of_type = vu_islamic_imamate } overlord = { create_subject = { subject_type = vu_islamic_grand_muftate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_grand_muftate } overlord = { create_subject = { subject_type = vu_islamic_sheikdom subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sheikdom } overlord = { create_subject = { subject_type = vu_islamic_sharifate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sharifate } overlord = { create_subject = { subject_type = vu_islamic_emirate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_emirate } overlord = { create_subject = { subject_type = vu_islamic_sultanate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sultanate } overlord = { create_subject = { subject_type = vu_islamic_taifa subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_taifa } overlord = { create_subject = { subject_type = vu_islamic_malikate subject = PREV } } }
+	# A4 Mu'ahad (R1 -> R8) - Panthera
+	else_if = { limit = { is_subject_of_type = islamic_trib_r1 } overlord = { create_subject = { subject_type = islamic_trib_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r2 } overlord = { create_subject = { subject_type = islamic_trib_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r3 } overlord = { create_subject = { subject_type = islamic_trib_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r4 } overlord = { create_subject = { subject_type = islamic_trib_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r5 } overlord = { create_subject = { subject_type = islamic_trib_r6 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r6 } overlord = { create_subject = { subject_type = islamic_trib_r7 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r7 } overlord = { create_subject = { subject_type = islamic_trib_r8 subject = PREV } } }
+	# Kharajiyya (R1 -> R4) - Panthera
+	else_if = { limit = { is_subject_of_type = islamic_dhimmi_kharaj_r1 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_dhimmi_kharaj_r2 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_dhimmi_kharaj_r3 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r4 subject = PREV } } }
+	# Dhimmi Vassal (R1 -> R7) - Panthera
+	else_if = {
+		limit = { is_subject_of_type = islamic_dhimmi_vassal }
+		if = { limit = { government_rank = 6 } set_government_rank = 7 }
+		else_if = { limit = { government_rank = 5 } set_government_rank = 6 }
+		else_if = { limit = { government_rank = 4 } set_government_rank = 5 }
+		else_if = { limit = { government_rank = 3 } set_government_rank = 4 }
+		else_if = { limit = { government_rank = 2 } set_government_rank = 3 }
+		else = { set_government_rank = 2 }
+	}
+	# Dar al-Sulh / Dar al-Ahd (R1 -> R8) - Panthera
+	else_if = {
+		limit = { is_subject_of_type = islamic_sulh_tributary }
+		if = { limit = { government_rank = 6 } set_government_rank = 7 overlord = { create_subject = { subject_type = islamic_ahd_tributary subject = PREV } } }
+		else_if = { limit = { government_rank = 5 } set_government_rank = 6 }
+		else_if = { limit = { government_rank = 4 } set_government_rank = 5 }
+		else_if = { limit = { government_rank = 3 } set_government_rank = 4 }
+		else_if = { limit = { government_rank = 2 } set_government_rank = 3 }
+		else = { set_government_rank = 2 }
+	}
+	else_if = {
+		limit = { is_subject_of_type = islamic_ahd_tributary NOT = { government_rank = 8 } }
+		if = { limit = { government_rank = 7 } set_government_rank = 8 }
+		else_if = { limit = { government_rank = 6 } set_government_rank = 7 }
+		else_if = { limit = { government_rank = 5 } set_government_rank = 6 }
+		else_if = { limit = { government_rank = 4 } set_government_rank = 5 }
+		else_if = { limit = { government_rank = 3 } set_government_rank = 4 }
+		else_if = { limit = { government_rank = 2 } set_government_rank = 3 }
+		else = { set_government_rank = 2 }
+	}
+	# Islamic March (R1 -> R8 via flag or fallback to government_rank) - Panthera
+	else_if = {
+		limit = { is_subject_of_type = islamic_march }
+		if = { limit = { has_country_flag = vu_march_rank_7 } clr_country_flag = vu_march_rank_7 set_country_flag = vu_march_rank_8 set_government_rank = 8 }
+		else_if = { limit = { has_country_flag = vu_march_rank_6 } clr_country_flag = vu_march_rank_6 set_country_flag = vu_march_rank_7 set_government_rank = 7 }
+		else_if = { limit = { has_country_flag = vu_march_rank_5 } clr_country_flag = vu_march_rank_5 set_country_flag = vu_march_rank_6 set_government_rank = 6 }
+		else_if = { limit = { has_country_flag = vu_march_rank_4 } clr_country_flag = vu_march_rank_4 set_country_flag = vu_march_rank_5 set_government_rank = 5 }
+		else_if = { limit = { has_country_flag = vu_march_rank_3 } clr_country_flag = vu_march_rank_3 set_country_flag = vu_march_rank_4 set_government_rank = 4 }
+		else_if = { limit = { has_country_flag = vu_march_rank_2 } clr_country_flag = vu_march_rank_2 set_country_flag = vu_march_rank_3 set_government_rank = 3 }
+		else_if = { limit = { has_country_flag = vu_march_rank_1 } clr_country_flag = vu_march_rank_1 set_country_flag = vu_march_rank_2 set_government_rank = 2 }
+		else_if = { limit = { government_rank = 7 } set_country_flag = vu_march_rank_8 set_government_rank = 8 }
+		else_if = { limit = { government_rank = 6 } set_country_flag = vu_march_rank_7 set_government_rank = 7 }
+		else_if = { limit = { government_rank = 5 } set_country_flag = vu_march_rank_6 set_government_rank = 6 }
+		else_if = { limit = { government_rank = 4 } set_country_flag = vu_march_rank_5 set_government_rank = 5 }
+		else_if = { limit = { government_rank = 3 } set_country_flag = vu_march_rank_4 set_government_rank = 4 }
+		else_if = { limit = { government_rank = 2 } set_country_flag = vu_march_rank_3 set_government_rank = 3 }
+		else = { set_country_flag = vu_march_rank_2 set_government_rank = 2 }
+	}
+	vu_sync_islamic_subject_after_transition = yes
+}
+
+# Demote subject -1 rank (THIS = subject) - Panthera
+vu_demote_islamic_subject_rank = {
+	if = { limit = { is_subject_of_type = islamic_wilayah_r6 } overlord = { create_subject = { subject_type = islamic_wilayah_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r5 } overlord = { create_subject = { subject_type = islamic_wilayah_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r4 } overlord = { create_subject = { subject_type = islamic_wilayah_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r3 } overlord = { create_subject = { subject_type = islamic_wilayah_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r2 } overlord = { create_subject = { subject_type = islamic_wilayah_r1 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r7 } overlord = { create_subject = { subject_type = islamic_fief_r6 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r6 } overlord = { create_subject = { subject_type = islamic_fief_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r5 } overlord = { create_subject = { subject_type = islamic_fief_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r4 } overlord = { create_subject = { subject_type = islamic_fief_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r3 } overlord = { create_subject = { subject_type = islamic_fief_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r2 } overlord = { create_subject = { subject_type = islamic_fief_r1 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_malikate } overlord = { create_subject = { subject_type = vu_islamic_taifa subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_taifa } overlord = { create_subject = { subject_type = vu_islamic_sultanate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sultanate } overlord = { create_subject = { subject_type = vu_islamic_emirate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_emirate } overlord = { create_subject = { subject_type = vu_islamic_sharifate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sharifate } overlord = { create_subject = { subject_type = vu_islamic_sheikdom subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sheikdom } overlord = { create_subject = { subject_type = vu_islamic_grand_muftate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_grand_muftate } overlord = { create_subject = { subject_type = vu_islamic_imamate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r8 } overlord = { create_subject = { subject_type = islamic_trib_r7 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r7 } overlord = { create_subject = { subject_type = islamic_trib_r6 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r6 } overlord = { create_subject = { subject_type = islamic_trib_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r5 } overlord = { create_subject = { subject_type = islamic_trib_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r4 } overlord = { create_subject = { subject_type = islamic_trib_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r3 } overlord = { create_subject = { subject_type = islamic_trib_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r2 } overlord = { create_subject = { subject_type = islamic_trib_r1 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_dhimmi_kharaj_r4 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_dhimmi_kharaj_r3 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_dhimmi_kharaj_r2 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r1 subject = PREV } } }
+	# Dhimmi Vassal (R7 -> R1) - Panthera
+	else_if = {
+		limit = { is_subject_of_type = islamic_dhimmi_vassal }
+		if = { limit = { government_rank = 7 } set_government_rank = 6 }
+		else_if = { limit = { government_rank = 6 } set_government_rank = 5 }
+		else_if = { limit = { government_rank = 5 } set_government_rank = 4 }
+		else_if = { limit = { government_rank = 4 } set_government_rank = 3 }
+		else_if = { limit = { government_rank = 3 } set_government_rank = 2 }
+		else_if = { limit = { government_rank = 2 } set_government_rank = 1 }
+	}
+	# Dar al-Ahd / Dar al-Sulh (R8 -> R1) - Panthera
+	else_if = {
+		limit = { is_subject_of_type = islamic_ahd_tributary }
+		if = { limit = { government_rank = 8 } set_government_rank = 7 }
+		else_if = { limit = { government_rank = 7 } set_government_rank = 6 overlord = { create_subject = { subject_type = islamic_sulh_tributary subject = PREV } } }
+		else_if = { limit = { government_rank = 6 } set_government_rank = 5 overlord = { create_subject = { subject_type = islamic_sulh_tributary subject = PREV } } }
+		else_if = { limit = { government_rank = 5 } set_government_rank = 4 overlord = { create_subject = { subject_type = islamic_sulh_tributary subject = PREV } } }
+		else_if = { limit = { government_rank = 4 } set_government_rank = 3 overlord = { create_subject = { subject_type = islamic_sulh_tributary subject = PREV } } }
+		else_if = { limit = { government_rank = 3 } set_government_rank = 2 overlord = { create_subject = { subject_type = islamic_sulh_tributary subject = PREV } } }
+		else = { set_government_rank = 1 overlord = { create_subject = { subject_type = islamic_sulh_tributary subject = PREV } } }
+	}
+	else_if = {
+		limit = { is_subject_of_type = islamic_sulh_tributary }
+		if = { limit = { government_rank = 6 } set_government_rank = 5 }
+		else_if = { limit = { government_rank = 5 } set_government_rank = 4 }
+		else_if = { limit = { government_rank = 4 } set_government_rank = 3 }
+		else_if = { limit = { government_rank = 3 } set_government_rank = 2 }
+		else_if = { limit = { government_rank = 2 } set_government_rank = 1 }
+	}
+	else_if = {
+		limit = { is_subject_of_type = islamic_march }
+		if = { limit = { has_country_flag = vu_march_rank_8 } clr_country_flag = vu_march_rank_8 set_country_flag = vu_march_rank_7 set_government_rank = 7 }
+		else_if = { limit = { has_country_flag = vu_march_rank_7 } clr_country_flag = vu_march_rank_7 set_country_flag = vu_march_rank_6 set_government_rank = 6 }
+		else_if = { limit = { has_country_flag = vu_march_rank_6 } clr_country_flag = vu_march_rank_6 set_country_flag = vu_march_rank_5 set_government_rank = 5 }
+		else_if = { limit = { has_country_flag = vu_march_rank_5 } clr_country_flag = vu_march_rank_5 set_country_flag = vu_march_rank_4 set_government_rank = 4 }
+		else_if = { limit = { has_country_flag = vu_march_rank_4 } clr_country_flag = vu_march_rank_4 set_country_flag = vu_march_rank_3 set_government_rank = 3 }
+		else_if = { limit = { has_country_flag = vu_march_rank_3 } clr_country_flag = vu_march_rank_3 set_country_flag = vu_march_rank_2 set_government_rank = 2 }
+		else_if = { limit = { has_country_flag = vu_march_rank_2 } clr_country_flag = vu_march_rank_2 set_country_flag = vu_march_rank_1 set_government_rank = 1 }
+	}
+	vu_sync_islamic_subject_after_transition = yes
+}
+
+# Centralize 1 column inward (A4 -> A3 -> A2 -> A1, THIS = subject) - Panthera
+vu_centralize_islamic_subject = {
+	# Transfer any non-colonial sub-subjects up to the top overlord before centralizing - Panthera
+	if = {
+		limit = { any_subject_country = { is_colonial_nation = no } }
+		overlord = { save_event_target_as = vu_top_overlord }
+		every_subject_country = {
+			limit = { is_colonial_nation = no }
+			if = {
+				limit = {
+					OR = {
+						is_subject_of_type = tributary_state
+						vu_is_islamic_a4_subject = yes
+						is_subject_of_type = islamic_sulh_tributary
+						is_subject_of_type = islamic_ahd_tributary
+					}
+				}
+				if = {
+					limit = { religion_group = muslim }
+					event_target:vu_top_overlord = { create_subject = { subject_type = islamic_trib_r1 subject = PREV } }
+				}
+				else = {
+					event_target:vu_top_overlord = { create_subject = { subject_type = islamic_sulh_tributary subject = PREV } }
+				}
+			}
+			else = {
+				if = {
+					limit = { religion_group = muslim }
+					event_target:vu_top_overlord = { create_subject = { subject_type = vu_islamic_imamate subject = PREV } }
+				}
+				else = {
+					event_target:vu_top_overlord = { create_subject = { subject_type = islamic_dhimmi_vassal subject = PREV } }
+				}
+			}
+			vu_sync_islamic_subject_after_transition = yes
+		}
+	}
+	# A4 -> A3 - Panthera
+	if = { limit = { is_subject_of_type = islamic_trib_r1 } overlord = { create_subject = { subject_type = vu_islamic_imamate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r2 } overlord = { create_subject = { subject_type = vu_islamic_grand_muftate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r3 } overlord = { create_subject = { subject_type = vu_islamic_sheikdom subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r4 } overlord = { create_subject = { subject_type = vu_islamic_sharifate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r5 } overlord = { create_subject = { subject_type = vu_islamic_emirate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r6 } overlord = { create_subject = { subject_type = vu_islamic_sultanate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r7 } overlord = { create_subject = { subject_type = vu_islamic_taifa subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_trib_r8 } overlord = { create_subject = { subject_type = vu_islamic_malikate subject = PREV } } }
+	# A3 -> A2 - Panthera
+	else_if = { limit = { is_subject_of_type = vu_islamic_imamate } overlord = { create_subject = { subject_type = islamic_fief_r1 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_grand_muftate } overlord = { create_subject = { subject_type = islamic_fief_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sheikdom } overlord = { create_subject = { subject_type = islamic_fief_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sharifate } overlord = { create_subject = { subject_type = islamic_fief_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_emirate } overlord = { create_subject = { subject_type = islamic_fief_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sultanate } overlord = { create_subject = { subject_type = islamic_fief_r6 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_taifa } overlord = { create_subject = { subject_type = islamic_fief_r7 subject = PREV } } }
+	# A2 -> A1 - Panthera
+	else_if = { limit = { is_subject_of_type = islamic_fief_r1 } overlord = { create_subject = { subject_type = islamic_wilayah_r1 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r2 } overlord = { create_subject = { subject_type = islamic_wilayah_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r3 } overlord = { create_subject = { subject_type = islamic_wilayah_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r4 } overlord = { create_subject = { subject_type = islamic_wilayah_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r5 } overlord = { create_subject = { subject_type = islamic_wilayah_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r6 } overlord = { create_subject = { subject_type = islamic_wilayah_r6 subject = PREV } } }
+	# Dhimmi A4 -> A3 (Sulh/Ahd R1-R7 -> Aman Dhimmi Vassal) - Panthera
+	else_if = {
+		limit = {
+			OR = {
+				is_subject_of_type = islamic_sulh_tributary
+				AND = { is_subject_of_type = islamic_ahd_tributary NOT = { government_rank = 8 } }
+			}
+		}
+		overlord = { create_subject = { subject_type = islamic_dhimmi_vassal subject = PREV } }
+	}
+	# Dhimmi A3 -> A2 (Aman Dhimmi R1-R4 -> Kharajiyya) - Panthera
+	else_if = {
+		limit = { is_subject_of_type = islamic_dhimmi_vassal NOT = { government_rank = 5 } }
+		if = { limit = { government_rank = 4 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r4 subject = PREV } } }
+		else_if = { limit = { government_rank = 3 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r3 subject = PREV } } }
+		else_if = { limit = { government_rank = 2 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r2 subject = PREV } } }
+		else = { overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r1 subject = PREV } } }
+	}
+	vu_sync_islamic_subject_after_transition = yes
+}
+
+# Decentralize 1 column outward (A1 -> A2 -> A3 -> A4, THIS = subject) - Panthera
+vu_decentralize_islamic_subject = {
+	if = { limit = { is_subject_of_type = islamic_wilayah_r1 } overlord = { create_subject = { subject_type = islamic_fief_r1 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r2 } overlord = { create_subject = { subject_type = islamic_fief_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r3 } overlord = { create_subject = { subject_type = islamic_fief_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r4 } overlord = { create_subject = { subject_type = islamic_fief_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r5 } overlord = { create_subject = { subject_type = islamic_fief_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_wilayah_r6 } overlord = { create_subject = { subject_type = islamic_fief_r6 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r1 } overlord = { create_subject = { subject_type = vu_islamic_imamate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r2 } overlord = { create_subject = { subject_type = vu_islamic_grand_muftate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r3 } overlord = { create_subject = { subject_type = vu_islamic_sheikdom subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r4 } overlord = { create_subject = { subject_type = vu_islamic_sharifate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r5 } overlord = { create_subject = { subject_type = vu_islamic_emirate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r6 } overlord = { create_subject = { subject_type = vu_islamic_sultanate subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = islamic_fief_r7 } overlord = { create_subject = { subject_type = vu_islamic_taifa subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_imamate } overlord = { create_subject = { subject_type = islamic_trib_r1 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_grand_muftate } overlord = { create_subject = { subject_type = islamic_trib_r2 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sheikdom } overlord = { create_subject = { subject_type = islamic_trib_r3 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sharifate } overlord = { create_subject = { subject_type = islamic_trib_r4 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_emirate } overlord = { create_subject = { subject_type = islamic_trib_r5 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_sultanate } overlord = { create_subject = { subject_type = islamic_trib_r6 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_taifa } overlord = { create_subject = { subject_type = islamic_trib_r7 subject = PREV } } }
+	else_if = { limit = { is_subject_of_type = vu_islamic_malikate } overlord = { create_subject = { subject_type = islamic_trib_r8 subject = PREV } } }
+	# Dhimmi A2 -> A3 (Kharajiyya -> Aman Dhimmi Vassal) - Panthera
+	else_if = { limit = { vu_is_islamic_kharajiyya_subject = yes } overlord = { create_subject = { subject_type = islamic_dhimmi_vassal subject = PREV } } }
+	# Dhimmi A3 -> A4 (Aman Dhimmi Vassal -> Sulh/Ahd) - Panthera
+	else_if = {
+		limit = { is_subject_of_type = islamic_dhimmi_vassal }
+		if = { limit = { government_rank = 7 } overlord = { create_subject = { subject_type = islamic_ahd_tributary subject = PREV } } }
+		else = { overlord = { create_subject = { subject_type = islamic_sulh_tributary subject = PREV } } }
+	}
+	vu_sync_islamic_subject_after_transition = yes
+}

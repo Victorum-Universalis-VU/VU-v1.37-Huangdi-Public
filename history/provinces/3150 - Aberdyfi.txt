@@ -1,0 +1,42 @@
+#3150 - Aberdyfi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Aberdyfi"
+is_city = yes
+
+#Province Culture
+culture = celtic_welsh_culture #Was welsh
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GND
+controller = GND
+add_core = GND
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+    owner = WLS
+    controller = WLS
+    add_core = WLS
+}

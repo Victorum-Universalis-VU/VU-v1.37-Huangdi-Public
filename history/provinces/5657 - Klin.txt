@@ -1,0 +1,33 @@
+#5657 - Klin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Klin"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = vodka			#in modern times produces a lot of beer... good enough
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TVE
+controller = TVE
+add_core = TVE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 2 

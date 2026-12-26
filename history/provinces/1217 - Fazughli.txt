@@ -1,0 +1,33 @@
+#1217 - Fazughli
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Nasir"
+
+#Province Culture
+culture = luo_culture
+
+#Province Religion
+religion = muonyjang
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SLK
+controller = SLK
+add_core = SLK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 

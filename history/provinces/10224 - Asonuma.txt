@@ -1,0 +1,38 @@
+#10224 - Asonuma (split from 6458, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Asonuma"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = pearls
+
+#Default
+owner = KSA
+controller = KSA
+add_core = KSA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+1444.11.11 = {
+	owner = SUH
+	controller = SUH
+	add_core = SUH
+	remove_core = KSA
+} # Sphinxy's VU China Alpha

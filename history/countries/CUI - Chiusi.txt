@@ -1,0 +1,91 @@
+#CUI - Chiusi
+government = monarchy
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = western
+primary_culture = tuscan
+religion = catholic
+capital = 7039
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Chiusi was an independent municipal commune
+    # shifting toward an oligarchic signoria, matching your Lordship (Rank 1) definition.
+    add_government_reform = vu_unlocked_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = PER # Perugia / Persistent expansionist Umbrian rival contesting regional borders
+    historical_rival = SIE # Siena / Aggressive neighboring Tuscan power seeking hegemony over Chiusi
+    historical_friend = PAP # Papal States / Traditional ecclesiastical protector and sovereign ally
+
+    monarch = {
+        name = "Ildebrandino"
+        monarch_name = "Ildebrandino I"
+        dynasty = "da Chiusi"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    heir = {
+        name = "Gregorio"
+        monarch_name = "Gregorio I"
+        dynasty = "da Chiusi"
+        birth_date = 1202.1.1
+        death_date = 1266.3.14
+        claim = 100
+        adm = 2
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Valdichiana March Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CORRECTION: Chiusi was NEVER historically an independent Rank 6 Duchy in 1444.
+    # By the 15th century, Chiusi's independent commune had completely collapsed. It was ruled as a
+    # highly dependent, fortified boundary lordship/vicariate under the direct control of Siena.
+    # To stay strictly accurate to your master sheet, it uses the dependent Lordship format:
+    add_government_reform = vu_eue_lordship_reform
+    set_government_rank = 1 # Subject Lordship / Vicariate Tier
+
+    historical_rival = PER # Perugia / Continuous intense border and custom toll friction
+    historical_friend = SIE # Siena / The historical sovereign overlord holding the city's keys
+    historical_friend = PAP # Papal States / Geopolitical neighbor and partial secondary arbiter
+
+    monarch = {
+        name = "Sforza"
+        monarch_name = "Sforza I"
+        dynasty = "da Monaldeschi"
+        birth_date = 1398.4.12
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Antonio"
+        monarch_name = "Antonio I"
+        dynasty = "da Monaldeschi"
+        birth_date = 1426.11.1
+        death_date = 1491.5.19
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Chiusi Citadella Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

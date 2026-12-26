@@ -1,0 +1,32 @@
+#VU 2026-10-28 - Srivijaya and its dependencies in 1215 (Zhao Rugua, Zhufan zhi, 1225). Every tag owns provinces in 1215.
+
+vassal = { #PAH - dependency of Srivijaya (Zhufan zhi)
+	first = SVJ
+	second = PAH
+	start_date = 1215.1.1
+	end_date = 1275.1.1
+}
+vassal = { #KEL - dependency of Srivijaya (Zhufan zhi)
+	first = SVJ
+	second = KEL
+	start_date = 1215.1.1
+	end_date = 1275.1.1
+}
+vassal = { #PAT - dependency of Srivijaya (Zhufan zhi)
+	first = SVJ
+	second = PAT
+	start_date = 1215.1.1
+	end_date = 1275.1.1
+}
+vassal = { #LIG - dependency of Srivijaya (Zhufan zhi)
+	first = SVJ
+	second = LIG
+	start_date = 1215.1.1
+	end_date = 1275.1.1
+}
+vassal = { #LMU - dependency of Srivijaya (Zhufan zhi)
+	first = SVJ
+	second = LMU
+	start_date = 1215.1.1
+	end_date = 1275.1.1
+}

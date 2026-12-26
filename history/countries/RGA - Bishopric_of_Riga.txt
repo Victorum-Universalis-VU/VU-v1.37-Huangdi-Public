@@ -1,0 +1,19 @@
+#RGA - Riga
+government = theocracy
+add_government_reform = church_of_baltics_bishopric_reform
+government_rank = 4 #Prince-Bishopric
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = baltic_german
+capital = 38
+
+1444.1.1 = {
+    monarch = {
+        name = "Placeholder"
+        birth_date = 1400.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}

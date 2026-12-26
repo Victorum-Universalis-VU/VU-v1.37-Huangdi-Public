@@ -1,0 +1,20 @@
+# VU - King's Council of Scotland session modifiers (Darth Modus, 2026-10-30). Added for 10 years (3650 days)
+# by the buttons of 37_vu_kings_council_sco_mechanic.txt, and gate each button until they lapse.
+
+# Ride the Justice Ayre - the Justiciar of Scotia on circuit (William Comyn, Earl of Buchan, 1205-1233).
+vu_kings_council_sco_ayre_session = {
+	global_unrest = -1
+	global_tax_modifier = 0.05
+}
+
+# Settle the Border - the Treaty of York (1237): the Tweed-Solway line agreed with England.
+vu_kings_council_sco_border_session = {
+	diplomatic_reputation = 1
+	ae_impact = -0.05
+}
+
+# Hold the West - Alexander Stewart against the Norwegians at Largs (1263).
+vu_kings_council_sco_west_session = {
+	land_morale = 0.05
+	defensiveness = 0.10
+}

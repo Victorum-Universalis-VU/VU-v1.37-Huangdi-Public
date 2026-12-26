@@ -1,0 +1,44 @@
+#1828 - Donji Kraji
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Banjaluka"
+is_city = yes
+
+#Province Culture
+culture = bosnian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = rakija
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOS # Part of the Bosnian kingdom
+controller = BOS
+add_core = BOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 2 
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = CRO controller = CRO add_core = CRO } # Croatian territorial lands - By San Felipe
+1444.11.11 = { owner = BOS controller = BOS add_core = BOS } # Bosnian territorial lands - By San Felipe

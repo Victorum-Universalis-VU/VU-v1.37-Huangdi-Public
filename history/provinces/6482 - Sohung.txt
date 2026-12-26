@@ -1,0 +1,33 @@
+#6482 - Sohung
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sohung"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 2

@@ -1,0 +1,125 @@
+#DSB - Dagsburg
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = alsatian
+capital = 8466 #Dagsburg
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR DSB
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce comtal and regional border clashes along the Vosges mountain lines
+    historical_rival = MTZ #Bishopric of Metz / Encroaching western ecclesiastical rival
+    historical_rival = ALS #Strasbourg / Competitive eastern Rhenish urban center
+    historical_friend = LOR #Duchy of Lorraine / Crucial defensive neighbor and regional ally
+
+    #Ruler: Albert I (Albert II, Count of Dagsburg and Metz, navigating high imperial politics)
+    monarch = {
+        name = "Albert"
+        monarch_name = "Albert I"
+        dynasty = "von Dagsburg"
+        birth_date = 1172.1.1
+        adm = 4 #Astute administrator managing vast comtal estates, forestry, and pass tolls
+        dip = 4 #Shrewd dynastic player who closely allied with the powerful dukes of Lorraine
+        mil = 3 #Capable mountain defender focused on securing the heavily fortified castle core
+    }
+
+    #Queen Consort: Gertrud of Baden (Bringing high-prestige Rhenish dynastic connections)
+    queen = {
+        country_of_origin = BAD
+        name = "Gertrud"
+        dynasty = "Zahringen"
+        birth_date = 1180.5.10
+        death_date = 1225.3.30
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Gertrude (Gertrude of Dagsburg, legendary sole heiress and future high noble bride)
+    heir = {
+        name = "Gertrude"
+        monarch_name = "Gertrude I"
+        dynasty = "von Dagsburg"
+        birth_date = 1204.1.1
+        death_date = 1225.3.30
+        claim = 100
+        female = yes
+        adm = 4 #Highly cultured successor who brought vast wealth and comtal inheritance lines
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Albert von Dagsburg personally commanding the strategic Vosges mountain guard armies
+    leader = {
+        name = "Albert von Dagsburg"
+        type = general
+        manuever = 4 #Superb operational movement through narrow alpine and Vosges hill passes
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned under the Leiningen-Dagsburg comtal branch to defend Rhenish autonomy
+    historical_rival = MTZ #Bishopric of Metz / Continuous border and toll collection friction
+    historical_friend = HAB #House of Habsburg / Austria / Vital imperial protector within the HRE
+
+    #Ruler: Emich I (Emich V of Leiningen-Dagsburg, establishing strong territorial authority)
+    monarch = {
+        name = "Emich"
+        monarch_name = "Emich I"
+        dynasty = "von Leiningen"
+        birth_date = 1398.3.15
+        adm = 4 #Astute domestic manager who heavily upgraded the castle's defenses and registries
+        dip = 3 #Navigated complex disputes between neighboring counts and Rhenish bishoprics
+        mil = 4 #Experienced mountain marshal veteran who modernized the valley pass checkpoints
+    }
+
+    #Queen Consort: Anna of Elter (Bringing crucial local high noble alliances from Luxembourg-Lorraine lines)
+    queen = {
+        country_of_origin = LOR
+        name = "Anna"
+        dynasty = "von Elter"
+        birth_date = 1410.5.12
+        death_date = 1466.11.4
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Hesso (The future comtal lineage successor, ensuring stable administrative continuity)
+    heir = {
+        name = "Hesso"
+        monarch_name = "Hesso I"
+        dynasty = "von Leiningen"
+        birth_date = 1426.11.1
+        death_date = 1467.3.8
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier imperial legalistic jurisprudence
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced mountain captain commissioned to protect the critical Vosges pass corridors
+    leader = {
+        name = "Vosges Pass Warden"
+        type = general
+        manuever = 5 #Excellent operational commander who uses high mountain ridges to outflank foes
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

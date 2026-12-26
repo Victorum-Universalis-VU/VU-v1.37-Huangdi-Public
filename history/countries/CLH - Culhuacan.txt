@@ -1,0 +1,37 @@
+#CLH - Culhuacan
+government = monarchy
+add_government_reform = autocracy_reform
+primary_culture = aztek
+religion = nahuatl
+technology_group = mesoamerican
+capital = 852
+
+1215.1.1 = {
+	monarch = {
+		name = "Nauhyotzin"
+		dynasty = "Culhua"
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
+1281.1.1 = {
+	monarch = {
+		name = "Coxcoxtli"
+		dynasty = "Culhua"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1307.1.1 = {
+	monarch = {
+		name = "Achitometl"
+		dynasty = "Culhua"
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+}

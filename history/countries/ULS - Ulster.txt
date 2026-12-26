@@ -1,0 +1,38 @@
+#ULS - Ulster
+government = monarchy
+add_government_reform = vu_irish_petty_kingdom_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = celtic_irish_culture
+capital = 4121	# Ulster
+
+# ==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR COUNTY OF ZUTPHEN
+# ==========================================================
+1177.1.1 = { # John de Courcy captures eastern Ulster / Total war with Gaelic Irish
+    historical_rival = TYR # Tyrone
+}
+1210.1.1 = { # Clashes with western Gaelic kingdoms over the borders of the Bann River
+    historical_rival = TYR # Tír Chonaill / Donegal
+}
+1215.5.3 = {
+	monarch = {
+		name = "Royal Custodian"
+		regent = yes
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+1444.1.1 = { #Magginis clan gained control of much of this province following the collapse of English control of the Earldom of Ulster. Date and name fictional as we haven't found a list of these Magginises.
+	monarch = {
+		name = "Art Roe"
+		dynasty = "Magginis"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}

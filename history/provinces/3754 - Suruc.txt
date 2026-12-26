@@ -1,0 +1,41 @@
+#3754 - Suruc
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Suruc"
+is_city = yes
+
+#Province Culture
+culture = aramaic			#Syriac was still dominant around Edessa
+
+#Province Religion
+religion = nestorian		#following the aramaic culture
+
+#Province Trade Goods
+trade_goods = grain		    #generic
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY                 #Ayyubid Sultanate; Transjordanian fortress under al-Adil's direct control
+controller = AYY
+add_core = AYY
+
+#Claimants
+add_core = SYR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2				#After the Mongol invasion, whole region was "lying in ruins" until the Ottoman conquests
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1402.1.1 = { owner = AKK controller = AKK add_core = AKK } # The Ak Koyunlu

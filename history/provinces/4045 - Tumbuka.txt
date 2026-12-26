@@ -1,0 +1,36 @@
+#4045 - Tumbuka
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kasungu"
+is_city = yes
+
+#Province Culture
+culture = nyasa
+
+#Province Religion
+religion = chiuta #Fetishism
+
+#Province Trade Goods
+trade_goods = diamonds
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TBK
+controller = TBK
+add_core = TBK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 4 
+base_production = 4
+
+#Commerce
+center_of_trade = 1

@@ -1,0 +1,42 @@
+#5556 - Didoya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chaatli"
+is_city = yes
+
+#Province Culture
+culture = tsez
+
+#Province Religion
+religion = sunni		#Didoi were apparently sunni?
+
+#Province Trade Goods
+trade_goods = livestock		#generic
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = AVR
+add_core = DAG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = DID controller = DID add_core = DID add_local_autonomy = 60 }

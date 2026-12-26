@@ -1,0 +1,21 @@
+#IJI - Ichijo
+# From Sphinxy's VU China Alpha.
+government = monarchy
+add_government_reform = daimyo
+government_rank = 1 #Daimyo_Lordship
+primary_culture = shikoku
+religion = shinto
+technology_group = japanese
+capital = 6460
+
+1429.8.14 = {
+	monarch = {
+		name = "Kaneyoshi" 
+		dynasty = "Ichijo"
+		birth_date = 1402.1.1
+		death_date = 1481.1.1
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}

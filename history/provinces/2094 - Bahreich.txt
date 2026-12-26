@@ -1,0 +1,56 @@
+#2094 - Bahreich
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bahreich"
+is_city = yes
+
+#Province Culture
+culture = avadhi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Delhi Sultanate of Iltutmish (r. 1211-1236) - VU 2026-10-28)
+owner = DLH
+controller = DLH
+add_core = DLH
+
+#Claimants
+add_core = ODH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 6
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes
+add_permanent_province_modifier = {
+	name = gangetic_plains_modifier
+	duration = -1
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = JNP
+	controller = JNP
+	add_core = JNP
+	remove_core = DLH
+}

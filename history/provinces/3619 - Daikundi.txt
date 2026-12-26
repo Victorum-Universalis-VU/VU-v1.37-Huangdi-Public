@@ -1,0 +1,42 @@
+#3619 - Daikundi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nili"
+is_city = yes
+
+#Province Culture
+culture = hazara
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = tin		#tin and tungsten ores (obviously tungsten is not usable until 1850's)
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = AFG
+add_core = GHU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

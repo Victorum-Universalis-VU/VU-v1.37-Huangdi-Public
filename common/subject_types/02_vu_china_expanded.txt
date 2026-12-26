@@ -1,0 +1,103 @@
+#Sphinx Additions
+
+####TRIBAL####
+
+steppe_tribe = {} #VU 2026-12: forward declaration (ToR style)
+#tribal_confederacy = {} 
+#tusi_cheifdom = {}
+
+####CHINESE TRIBUTARY####
+#tributary_vassal = {}
+
+####CHINESE NOBILITY####
+#chinese_prince_fiefdom  = {}
+#chinese_prince_vassal  = {}
+
+####CHINESE ADMINISTRATIVE####
+#commandery = {}
+#autonomous_prefecture = {}
+#chinese_protectorate = {}
+#chinese_viceroyalty = {}
+
+
+####ADDITIONS START####
+
+steppe_tribe = {
+	copy_from = default
+	
+	# Graphics (VU 2026-12: own Steppe Tribe icons; Sphinxy's icon_pagan_chiefdom never existed):
+	sprite = GFX_icon_vu_steppe_tribe
+	diplomacy_overlord_sprite = GFX_diplomacy_lead_vu_steppe_tribe
+	diplomacy_subject_sprite = GFX_diplomacy_am_vu_steppe_tribe
+	
+	# Properties:
+	can_fight_independence_war = yes
+	transfer_trade_power = yes
+	joins_colonial_wars = no
+	is_voluntary = no
+	joins_overlords_wars = no #VU 2026-12: was yes, now joins only when near an enemy (vu_subject_war_call_effects.txt)
+	takes_diplo_slot = no
+	can_be_annexed = yes
+	can_transfer_in_peace = no
+	can_release_in_peace = yes
+	has_power_projection = no
+	gets_help_with_rebels = yes
+	overlord_protects_external = yes
+	counts_for_borders = yes
+	can_use_claims = yes
+	can_set_mil_focus = yes
+	overlord_can_fabricate_for = yes
+	does_overlord_size_count_for_warscore_cost = no
+	can_concentrate_development = no
+	
+	max_government_rank = 1
+	cities_required_for_bonuses = 0
+	trust_on_start = 50
+	
+	base_liberty_desire = -30.0
+	liberty_desire_negative_prestige = 10.0
+	liberty_desire_development_ratio = 0.10
+	liberty_desire_same_dynasty = -5.0
+	liberty_desire_revolution = 35.0
+	pays_overlord = 1.0
+	forcelimit_to_overlord = 0.25
+
+	relative_power_class = 1
+	
+	can_fight = { 
+		same_overlord = steppe_tribe
+		same_overlord = vassal
+	}
+	can_rival = {
+		same_overlord = yes
+	}
+	can_ally = {
+		same_overlord = steppe_tribe
+		same_overlord = vassal
+		same_overlord = march
+	}
+	can_marry = {
+		same_overlord = steppe_tribe
+		same_overlord = vassal
+		same_overlord = march
+	}
+	
+	restoration_cb = cb_disloyal_vassal
+	
+	# Subject Interactions:
+	scutage = yes
+	place_relative_on_throne = yes
+	seize_territory = yes
+	enforce_religion = yes
+	grant_core_claim = yes
+	placate_rulers = yes
+	enforce_culture = yes
+	siphon_income = yes
+	takeondebt = yes
+	knowledge_sharing = yes
+
+	overlord_opinion_modifier = is_vassal
+	subject_opinion_modifier = is_vassal
+}
+
+#VU 2026-12: tusi_chiefdom moved to 02_vu_asia_subject_types.txt (ToR)

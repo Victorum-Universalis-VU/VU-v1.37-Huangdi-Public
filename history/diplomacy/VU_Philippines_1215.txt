@@ -1,0 +1,15 @@
+#VU 2026-10-28 - the Philippines in 1215 (Zhao Rugua, Zhufan zhi, 1225): Sandao and Pulilu ranked under Ma-i.
+#No record says when this ended; it is set to lapse after the Song-era sources. Every tag here owns provinces in 1215.
+
+vassal = { #Sandao (San-hsu) "of lesser rank" than Ma-i
+	first = FMA
+	second = SXU
+	start_date = 1215.1.1
+	end_date = 1300.1.1
+}
+vassal = { #Pulilu (Polillo), linked to Sandao, under Ma-i
+	first = FMA
+	second = PUL
+	start_date = 1215.1.1
+	end_date = 1300.1.1
+}

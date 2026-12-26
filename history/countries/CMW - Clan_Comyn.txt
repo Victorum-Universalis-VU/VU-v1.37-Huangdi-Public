@@ -1,0 +1,37 @@
+#CMW - Clan Comyn (Lords of Badenoch & Lochaber)
+government = monarchy
+add_government_reform = vu_highland_clan_reform
+government_rank = 1 #Clan (Lordship of Badenoch)
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+religion = catholic
+technology_group = western
+unit_type = western
+capital = 8155 #Lochaber (Badenoch & Lochaber)
+
+#History by DM
+1215.5.3 = {
+	# William Comyn, Lord of Badenoch (Earl of Buchan from 1212 jure uxoris) - the most
+	# powerful baronial kindred in 13th-century Scotland, a clan subject of the Kingdom of Scotland.
+	historical_friend = SCO
+
+	monarch = {
+		name = "William"
+		monarch_name = "William I"
+		dynasty = "Comyn"
+		birth_date = 1163.1.1
+		adm = 4
+		dip = 4
+		mil = 3
+	}
+	heir = {
+		name = "Walter"
+		monarch_name = "Walter I"
+		dynasty = "Comyn"
+		birth_date = 1190.1.1
+		claim = 100
+		adm = 4
+		dip = 3
+		mil = 4
+	}
+}

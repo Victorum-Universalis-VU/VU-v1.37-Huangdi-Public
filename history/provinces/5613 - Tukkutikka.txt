@@ -1,0 +1,34 @@
+#5613 - Tukkutikka
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tukkutikka"			#Rather a densely populated area for such an extremely high elevation, so I should be able to find a native name... but I can't =p
+
+#Province Culture
+culture = shoshone
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 1
+base_tax = 1
+base_production = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 1
+native_hostileness = 3

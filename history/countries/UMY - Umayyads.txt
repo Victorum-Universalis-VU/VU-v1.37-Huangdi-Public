@@ -1,0 +1,67 @@
+#UMY - Umayyads
+government = monarchy
+primary_culture = al_suryah_arabic
+religion = sunni
+technology_group = muslim
+capital = 407 #Rakka
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initialising a high-prestige Restoration timeline
+    # for the Umayyad Caliphate. Deploying your premium Rank 9 Caliphate matrix asset.
+    # Instantiating line 29 of your master reference matrix:
+    add_government_reform = caliphate_reform
+    government_rank = 9 # Caliphate Tier
+
+    historical_rival = ABA # Abbasids / Ultimate dynastic and religious rival superpower contesting Mesopotamia
+    historical_rival = AYY # Ayyubids / Encroaching Levantine-Egyptian rival powerhouse
+    historical_friend = MOR # Morocco / Traditional western Islamic dynastic alignment anchor
+
+    monarch = {
+        name = "Marwan"
+        monarch_name = "Marwan III" # Revived classical imperial dynastic royal lineage
+        dynasty = "Umayyad"
+        birth_date = 1170.1.1
+        adm = 5 # Masterful administrative organizer who fully restored ancient diwan civil registries
+        dip = 4 # Shrewd high-stakes operator balancing relationships with regional emirates
+        mil = 5 # Legendary military leader who heavily modernized rapid dynamic shock cavalry tactics
+    }
+
+    # Heir slot left completely empty at the 1215 threshold to guarantee no future birth paradox.
+
+    leader = {
+        name = "Marwan Umayyad"
+        type = general
+        manuever = 4 # Superb operational navigation across Syrian desert corridors and river wetlands
+        fire = 1
+        shock = 5 # Elite shock combat commander specialized in devastating heavy heavy cavalry vanguard charges
+        siege = 3
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = ABA # Abbasids
+    historical_friend = GRA # Granada / Deep defensive and ancestral alignment hook against Iberian crusaders
+
+    monarch = {
+        name = "Hisham"
+        monarch_name = "Hisham IV"
+        dynasty = "Umayyad"
+        birth_date = 1395.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 4 # Astute domestic manager who organized extensive fortress and trade tax registries
+        dip = 4 # Shrewd high court diplomat closely aligned with defensive Levantine alliances
+        mil = 4 # Experienced marcher commander veteran of major frontier defensive actions
+    }
+    heir = {
+        name = "Abd al-Rahman"
+        monarch_name = "Abd al-Rahman V"
+        dynasty = "Umayyad"
+        birth_date = 1422.1.1
+        death_date = 1481.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

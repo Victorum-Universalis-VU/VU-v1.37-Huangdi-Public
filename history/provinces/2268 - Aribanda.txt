@@ -1,0 +1,40 @@
+#2268 - Aribanda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Kukiya"
+
+#Province Culture
+culture = songhai 
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SON
+controller = SON
+add_core = SON
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 6
+base_manpower = 2 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 40
+native_ferocity = 4
+native_hostileness = 9

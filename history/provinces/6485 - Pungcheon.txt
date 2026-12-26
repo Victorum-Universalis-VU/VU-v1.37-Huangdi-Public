@@ -1,0 +1,33 @@
+#6485 - Pungcheon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pungcheon"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = jade # Jade sites somewhere in Piongyang region, temporarily here
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 8

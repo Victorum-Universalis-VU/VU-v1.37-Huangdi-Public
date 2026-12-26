@@ -1,0 +1,364 @@
+# Islamic Subject & Vassalage System - Peace Treaties - Panthera
+
+# Subjugate Muslim target into A2 Iqta - Panthera
+po_subjugate_islamic_iqta = {
+	category = 6
+	power_projection = vassalized_rival
+	power_cost_base = 1.0
+	prestige_base = 0.25
+	ae_base = 0.60
+	warscore_cost = {
+		all_provinces = 0.75
+		no_provinces = 10.0
+		owner_keeps = 0.0
+		conquered = 0.0
+		returned_core = 0.0
+		released_nation = 0.0
+		cancelled_subject = 0.0
+		concede_colonial_region = 0.0
+	}
+	warscore_cap = 100
+	requires_demand_independence = no
+	is_make_subject = yes
+	requires_is_allowed = yes
+
+	is_allowed = {
+		religion_group = muslim
+		NOT = { is_in_war_with_cb_that_disallows_taking_subjects = yes }
+		FROM = {
+			religion_group = muslim
+			is_subject = no
+			NOT = { government = tribal }
+			NOT = { has_reform = pirate_republic_reform }
+			NOT = { government_rank = 8 }
+		}
+	}
+	effect = {
+		if = { limit = { FROM = { government_rank = 7 } } create_subject = { subject_type = islamic_fief_r7 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 6 } } create_subject = { subject_type = islamic_fief_r6 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 5 } } create_subject = { subject_type = islamic_fief_r5 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 4 } } create_subject = { subject_type = islamic_fief_r4 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 3 } } create_subject = { subject_type = islamic_fief_r3 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 2 } } create_subject = { subject_type = islamic_fief_r2 subject = FROM } }
+		else = { create_subject = { subject_type = islamic_fief_r1 subject = FROM } }
+		FROM = { vu_sync_islamic_subject_after_transition = yes }
+	}
+	ai_weight = {
+		export_to_variable = { variable_name = ai_value value = 50 }
+	}
+}
+
+# Subjugate Muslim target into A4 Mu'ahad (any rank) - Panthera
+po_subjugate_islamic_muahad = {
+	category = 6
+	power_projection = vassalized_rival
+	power_cost_base = 0.75
+	prestige_base = 0.20
+	ae_base = 0.40
+	warscore_cost = {
+		all_provinces = 0.50
+		no_provinces = 8.0
+		owner_keeps = 0.0
+		conquered = 0.0
+		returned_core = 0.0
+		released_nation = 0.0
+		cancelled_subject = 0.0
+		concede_colonial_region = 0.0
+	}
+	warscore_cap = 80
+	requires_demand_independence = no
+	is_make_subject = yes
+	requires_is_allowed = yes
+
+	is_allowed = {
+		religion_group = muslim
+		NOT = { is_in_war_with_cb_that_disallows_taking_subjects = yes }
+		FROM = {
+			religion_group = muslim
+			is_subject = no
+		}
+	}
+	effect = {
+		if = { limit = { FROM = { government_rank = 8 } } create_subject = { subject_type = islamic_trib_r8 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 7 } } create_subject = { subject_type = islamic_trib_r7 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 6 } } create_subject = { subject_type = islamic_trib_r6 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 5 } } create_subject = { subject_type = islamic_trib_r5 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 4 } } create_subject = { subject_type = islamic_trib_r4 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 3 } } create_subject = { subject_type = islamic_trib_r3 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 2 } } create_subject = { subject_type = islamic_trib_r2 subject = FROM } }
+		else = { create_subject = { subject_type = islamic_trib_r1 subject = FROM } }
+		FROM = { vu_sync_islamic_subject_after_transition = yes }
+	}
+	ai_weight = {
+		export_to_variable = { variable_name = ai_value value = 35 }
+	}
+}
+
+# Subjugate Non-Muslim target into Dhimmi Kharajiyya (<= R4) - Panthera
+po_subjugate_islamic_kharajiyya = {
+	category = 6
+	power_projection = vassalized_rival
+	power_cost_base = 1.0
+	prestige_base = 0.25
+	ae_base = 0.50
+	warscore_cost = {
+		all_provinces = 0.70
+		no_provinces = 10.0
+		owner_keeps = 0.0
+		conquered = 0.0
+		returned_core = 0.0
+		released_nation = 0.0
+		cancelled_subject = 0.0
+		concede_colonial_region = 0.0
+	}
+	warscore_cap = 100
+	requires_demand_independence = no
+	is_make_subject = yes
+	requires_is_allowed = yes
+
+	is_allowed = {
+		religion_group = muslim
+		NOT = { is_in_war_with_cb_that_disallows_taking_subjects = yes }
+		FROM = {
+			NOT = { religion_group = muslim }
+			NOT = { tag = PAP }
+			is_subject = no
+			NOT = { government_rank = 5 }
+		}
+	}
+	effect = {
+		if = { limit = { FROM = { government_rank = 4 } } create_subject = { subject_type = islamic_dhimmi_kharaj_r4 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 3 } } create_subject = { subject_type = islamic_dhimmi_kharaj_r3 subject = FROM } }
+		else_if = { limit = { FROM = { government_rank = 2 } } create_subject = { subject_type = islamic_dhimmi_kharaj_r2 subject = FROM } }
+		else = { create_subject = { subject_type = islamic_dhimmi_kharaj_r1 subject = FROM } }
+		FROM = { vu_sync_islamic_subject_after_transition = yes }
+	}
+	ai_weight = {
+		export_to_variable = { variable_name = ai_value value = 40 }
+	}
+}
+
+# Subjugate Non-Muslim target into Ahl al-Dhimma (R5-R7; PAP -> islamic_dhimmi_papacy) - Panthera
+po_subjugate_islamic_dhimmi = {
+	category = 6
+	power_projection = vassalized_rival
+	power_cost_base = 1.0
+	prestige_base = 0.30
+	ae_base = 0.55
+	warscore_cost = {
+		all_provinces = 0.75
+		no_provinces = 10.0
+		owner_keeps = 0.0
+		conquered = 0.0
+		returned_core = 0.0
+		released_nation = 0.0
+		cancelled_subject = 0.0
+		concede_colonial_region = 0.0
+	}
+	warscore_cap = 100
+	requires_demand_independence = no
+	is_make_subject = yes
+	requires_is_allowed = yes
+
+	is_allowed = {
+		religion_group = muslim
+		NOT = { is_in_war_with_cb_that_disallows_taking_subjects = yes }
+		FROM = {
+			NOT = { religion_group = muslim }
+			is_subject = no
+			OR = {
+				tag = PAP
+				AND = {
+					government_rank = 5
+					NOT = { government_rank = 8 }
+				}
+			}
+		}
+	}
+	effect = {
+		if = {
+			limit = { FROM = { tag = PAP } }
+			create_subject = { subject_type = islamic_dhimmi_papacy subject = FROM }
+			every_country = {
+				limit = {
+					religion = catholic
+					is_subject = no
+				}
+				add_opinion = { who = ROOT modifier = vu_islamic_op_papacy_subjugated }
+				add_aggressive_expansion = { who = ROOT value = 30 }
+			}
+		}
+		else = {
+			create_subject = { subject_type = islamic_dhimmi_vassal subject = FROM }
+		}
+		FROM = { vu_sync_islamic_subject_after_transition = yes }
+	}
+	ai_weight = {
+		export_to_variable = { variable_name = ai_value value = 40 }
+	}
+}
+
+# Force Dar al-Sulh (Non-Muslim treaty tributary) - Panthera
+po_force_dar_al_sulh = {
+	category = 6
+	power_projection = vassalized_rival
+	power_cost_base = 0.65
+	prestige_base = 0.20
+	ae_base = 0.35
+	warscore_cost = {
+		all_provinces = 0.45
+		no_provinces = 8.0
+		owner_keeps = 0.0
+		conquered = 0.0
+		returned_core = 0.0
+		released_nation = 0.0
+		cancelled_subject = 0.0
+		concede_colonial_region = 0.0
+	}
+	warscore_cap = 75
+	requires_demand_independence = no
+	is_make_subject = yes
+	requires_is_allowed = yes
+
+	is_allowed = {
+		religion_group = muslim
+		NOT = { is_in_war_with_cb_that_disallows_taking_subjects = yes }
+		FROM = {
+			NOT = { religion_group = muslim }
+			is_subject = no
+		}
+	}
+	effect = {
+		if = {
+			limit = { FROM = { government_rank = 7 } }
+			create_subject = { subject_type = islamic_ahd_tributary subject = FROM }
+		}
+		else = {
+			create_subject = { subject_type = islamic_sulh_tributary subject = FROM }
+		}
+		FROM = { vu_sync_islamic_subject_after_transition = yes }
+	}
+	ai_weight = {
+		export_to_variable = { variable_name = ai_value value = 35 }
+	}
+}
+
+# Subjugate Muslim Tribal/Horde target into Islamic Tribal Confederacy - Panthera
+po_subjugate_islamic_tribal = {
+	category = 6
+	power_projection = vassalized_rival
+	power_cost_base = 0.85
+	prestige_base = 0.25
+	ae_base = 0.50
+	warscore_cost = {
+		all_provinces = 0.70
+		no_provinces = 10.0
+		owner_keeps = 0.0
+		conquered = 0.0
+		returned_core = 0.0
+		released_nation = 0.0
+		cancelled_subject = 0.0
+		concede_colonial_region = 0.0
+	}
+	warscore_cap = 100
+	requires_demand_independence = no
+	is_make_subject = yes
+	requires_is_allowed = yes
+
+	is_allowed = {
+		religion_group = muslim
+		NOT = { is_in_war_with_cb_that_disallows_taking_subjects = yes }
+		FROM = {
+			religion_group = muslim
+			is_subject = no
+			government = tribal
+		}
+	}
+	effect = {
+		create_subject = { subject_type = islamic_tribal_confederacy subject = FROM }
+		FROM = { vu_sync_islamic_subject_after_transition = yes }
+	}
+	ai_weight = {
+		export_to_variable = { variable_name = ai_value value = 45 }
+	}
+}
+
+# Subjugate Muslim Pirate Republic into Corsair Regency - Panthera
+po_subjugate_islamic_corsair = {
+	category = 6
+	power_projection = vassalized_rival
+	power_cost_base = 0.85
+	prestige_base = 0.25
+	ae_base = 0.50
+	warscore_cost = {
+		all_provinces = 0.70
+		no_provinces = 10.0
+		owner_keeps = 0.0
+		conquered = 0.0
+		returned_core = 0.0
+		released_nation = 0.0
+		cancelled_subject = 0.0
+		concede_colonial_region = 0.0
+	}
+	warscore_cap = 100
+	requires_demand_independence = no
+	is_make_subject = yes
+	requires_is_allowed = yes
+
+	is_allowed = {
+		religion_group = muslim
+		NOT = { is_in_war_with_cb_that_disallows_taking_subjects = yes }
+		FROM = {
+			religion_group = muslim
+			is_subject = no
+			has_reform = pirate_republic_reform
+		}
+	}
+	effect = {
+		create_subject = { subject_type = islamic_corsair_regency subject = FROM }
+		FROM = { vu_sync_islamic_subject_after_transition = yes }
+	}
+	ai_weight = {
+		export_to_variable = { variable_name = ai_value value = 45 }
+	}
+}
+
+# Force Freedom of Dawah (25 years of protected preaching access) - Panthera
+po_freedom_of_dawah = {
+	category = 6
+	power_projection = insulted_rival
+	power_cost_base = 0.50
+	prestige_base = 0.25
+	ae_base = 0.15
+	warscore_cost = {
+		all_provinces = 0.0
+		no_provinces = 25.0
+		owner_keeps = 0.0
+		conquered = 0.0
+		returned_core = 0.0
+		released_nation = 0.0
+		cancelled_subject = 0.0
+		concede_colonial_region = 0.0
+	}
+	warscore_cap = 25
+	requires_demand_independence = no
+	is_make_subject = no
+	requires_is_allowed = yes
+
+	is_allowed = {
+		religion_group = muslim
+		FROM = {
+			NOT = { religion_group = muslim }
+			NOT = { has_country_modifier = vu_freedom_of_dawah_25yr }
+		}
+	}
+	effect = {
+		FROM = {
+			add_country_modifier = { name = vu_freedom_of_dawah_25yr duration = 9125 }
+			remove_country_modifier = vu_dawah_target_cooldown
+		}
+	}
+	ai_weight = {
+		export_to_variable = { variable_name = ai_value value = 10 }
+	}
+}

@@ -1,0 +1,33 @@
+#2615 - Guamares
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Pechichitane"
+
+#Province Culture
+culture = guamares
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GAM
+controller = GAM
+add_core = GAM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

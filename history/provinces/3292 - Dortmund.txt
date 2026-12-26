@@ -1,0 +1,36 @@
+#3292 - Dortmund
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dortmund"
+is_city = yes
+
+#Province Culture
+culture = hannoverian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese #Changed this to cheese since I'm moving the leather to Munster and cheese can be a byproduct of livestock.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DRT
+controller = DRT
+add_core = DRT
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5			#An Imperial Free City. Throughout the 13th to 14th centuries, it was the "chief city" of the Rhine, Westphalia, the Netherlands Circle of the Hanseatic League, though those areas were quite as rich as they later became, so such is not quite as impressive boast as it may sound.
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1

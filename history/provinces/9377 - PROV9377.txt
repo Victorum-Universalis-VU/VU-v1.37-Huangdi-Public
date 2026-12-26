@@ -1,0 +1,15 @@
+# 9377 - PROV9377
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 8427; reverts to Sphinxy's 1444 data below.
+
+owner = MAB
+controller = MAB
+add_core = MAB
+culture = malayalam
+religion = hinduism
+capital = ""
+trade_goods = cinnamon
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes

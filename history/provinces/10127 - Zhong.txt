@@ -1,0 +1,26 @@
+#10127 - Zhong (split from 10104, Sphinxy's VU China Alpha)
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 680; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+add_core = CXI
+add_core = SHU
+culture = sichuanese
+religion = confucianism
+capital = "Zhong"
+trade_goods = vegetables
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+1444.11.11 = {
+	culture = tujia
+	religion = wuism
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = CXI
+	remove_core = SNG
+} # VU revert to 1444 (Sphinxy China)

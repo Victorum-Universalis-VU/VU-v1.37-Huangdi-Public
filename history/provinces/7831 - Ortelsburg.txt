@@ -1,0 +1,38 @@
+#7831 - Ortelsburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ortelsburg"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = baltic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = herbs
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GLN
+controller = GLN
+add_core = GLN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TEU controller = TEU add_core = TEU religion = catholic } # Teutonic conquest -- the Prussian Crusade (1230-1283)

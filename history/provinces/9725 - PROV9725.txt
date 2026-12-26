@@ -1,0 +1,28 @@
+# 9725 - PROV9725
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2063; reverts to Sphinxy's 1444 data below.
+
+owner = DLH
+controller = DLH
+add_core = DLH
+add_core = JNP
+culture = kanauji
+religion = hinduism
+capital = ""
+trade_goods = cotton
+hre = no
+base_tax = 10
+base_production = 9
+base_manpower = 7
+is_city = yes
+
+add_permanent_province_modifier = {
+	name = gangetic_plains_modifier
+	duration = -1
+}
+
+1444.11.11 = {
+	owner = JNP
+	controller = JNP
+	remove_core = DLH
+	culture = avadhi
+} # VU revert to 1444 (Sphinxy China)

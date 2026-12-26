@@ -1,0 +1,46 @@
+#3138 - Atholl
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Blair Atholl"
+is_city = yes
+
+#Province Culture
+culture = celtic_highland_scottish_culture #Was celtic_highland_scottish_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SCO
+controller = SCO
+add_core = SCO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1  
+base_production = 2 
+base_manpower = 1 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25
+
+#Buildings
+#fort_15th = yes			#Something was broke in the state of Scotland =p
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = ATL controller = ATL add_core = ATL } # Mormaerdom of Atholl - Scottish earldom subject

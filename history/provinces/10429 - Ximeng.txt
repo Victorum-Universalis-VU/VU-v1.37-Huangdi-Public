@@ -1,0 +1,35 @@
+#10429 - Ximeng (split from 660, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ximeng"
+is_city = yes
+
+#Province Culture
+culture = khun
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = tea
+
+#Default
+owner = SSP
+controller = SSP
+add_core = SSP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+1444.11.11 = {
+	culture = shan
+} # Sphinxy's VU China Alpha

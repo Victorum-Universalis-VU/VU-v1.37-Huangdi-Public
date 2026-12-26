@@ -1,0 +1,40 @@
+# Imperial Elector hooks - VU / Darth Modus
+# Merges with vanilla on_startup / on_bi_yearly_pulse (EU4 combines on_actions of the same name).
+# HRE secular (monarchy) electors are given the Electoral Palatinate government. The bi-yearly sync
+# grants it to newly-raised electors and reverts former electors once they lose the elector seat.
+# That revert also fires automatically when the HRE is dissolved (is_elector goes false for every
+# tag), so the elector government dies with the Empire - no special dissolution detection needed.
+# Theocracy (prince-archbishop) electors are intentionally NOT touched here: they keep their
+# church_of_* government and are named via holy_roman_electors_archbishoprics / _bishoprics.
+# ROOT = country
+
+on_startup = {
+	if = {
+		limit = {
+			is_elector = yes
+			government = monarchy
+			NOT = { has_reform = vu_eue_electoral_palatinate_reform }
+			NOT = { has_reform = bohemian_elective_kingdom_reform } #VU 2026-10-16 (Modus): the King of Bohemia is an elector as a KING (Golden Bull 1356) - keep his own Bohemian Elective Monarchy, do not swap it for the Electoral Palatinate
+		}
+		vu_set_imperial_elector = yes
+	}
+}
+
+on_bi_yearly_pulse = {
+	if = {
+		limit = {
+			is_elector = yes
+			government = monarchy
+			NOT = { has_reform = vu_eue_electoral_palatinate_reform }
+			NOT = { has_reform = bohemian_elective_kingdom_reform } #VU 2026-10-16 (Modus): the King of Bohemia is an elector as a KING (Golden Bull 1356) - keep his own Bohemian Elective Monarchy, do not swap it for the Electoral Palatinate
+		}
+		vu_set_imperial_elector = yes
+	}
+	else_if = {
+		limit = {
+			is_elector = no
+			has_reform = vu_eue_electoral_palatinate_reform
+		}
+		vu_revert_imperial_elector = yes
+	}
+}

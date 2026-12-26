@@ -1,0 +1,51 @@
+#297 - Bryansk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bryansk"
+is_city = yes
+
+#Province Culture
+culture = ryazanian
+
+#Province Religion
+religion = orthodox 
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIR
+controller = KIR
+add_core = KIR 
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.1.11 = {
+    owner = CHR
+    controller = CHR
+    add_core = CHR
+	remove_core = KIR
+}

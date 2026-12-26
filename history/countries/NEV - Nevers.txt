@@ -1,0 +1,93 @@
+#NEV - Nevers
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+#technology_group = western
+technology_group = dutch_tech_group
+unit_type = western
+religion = catholic
+primary_culture = burgundian
+capital = 191 # Nevers
+fixed_capital = 191 # Cannot move capital away from this province & no power cost to move to it
+
+#History by DM
+1184.1.1 = { #Burgundian ducal expansions trigger total multi-generational defensive war
+    historical_rival = BUR #Duchy of Burgundy
+}
+1202.1.1 = { #Outbreak of the Anglo-French war / Campaigns against the Angevin Empire
+    historical_rival = ENG #Kingdom of England
+}
+1215.5.3 = {
+    #Ruler: Count Hervé IV of Donzy (Count of Nevers through marriage)
+    monarch = {
+        name = "Hervé I"
+        dynasty = "de Donzy"
+        birth_date = 1173.1.1
+        adm = 3
+        dip = 4 #Shrewd political operator who secured his titles via direct Papal arbitration
+        mil = 4 #Veteran marcher commander who heavily fortified the Auxerre borders
+    }
+    #Countess Mahaut of Courtenay (Hereditary heiress to the domain)
+    queen = {
+        country_of_origin = FRA
+        name = "Mahaut"
+        dynasty = "de Courtenay" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1188.1.1
+        death_date = 1257.7.29
+        female = yes
+        adm = 4 #Highly capable dynastic manager who handled internal charters and merchant tolls
+        dip = 4
+        mil = 2
+    }
+    #Agnes of Donzy (The hereditary heiress to the unified county)
+    heir = {
+        name = "Agnes"
+        monarch_name = "Agnes I"
+        dynasty = "de Donzy" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1205.1.1 #We have burger all - Prussia
+        death_date = 1225.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}
+1435.9.21 = { #Treaty of Arras / Centralizing royal domain expansions trigger deep hostility
+    remove_historical_rival = BUR
+    historical_rival = FRA #Kingdom of France
+}
+1444.1.1 = {
+    #Count Charles I of Valois-Burgundy (Count of Nevers and Rethel)
+    monarch = {
+        name = "Charles I"
+        dynasty = "de Valois-Bourgogne"
+        birth_date = 1414.1.1
+        adm = 4
+        dip = 3
+        mil = 4 #Veteran field commander who fought aggressively in the French royal hosts
+    }
+    #Marie d'Albret (Daughter of the Lord of Albret)
+    queen = {
+        country_of_origin = FRA
+        name = "Marie"
+        dynasty = "d'Albret" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1420.1.1
+        death_date = 1485.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+    #John of Valois-Burgundy (Charles's highly capable younger brother / Future Count of Nevers)
+    heir = {
+        name = "Jean"
+        monarch_name = "Jean III"
+        dynasty = "de Valois-Bourgogne" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1415.1.1
+        death_date = 1491.9.25
+        claim = 95
+        adm = 4
+        dip = 4 #Astute diplomat who later joined the League of the Public Weal
+        mil = 4
+    }
+}

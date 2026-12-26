@@ -1,0 +1,41 @@
+#7565 - Todtnau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Todtnau" 
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TDT
+controller = TDT
+add_core = TDT
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Natural Wonders
+add_permanent_province_modifier = {
+    name = black_forest
+    duration = -1
+}

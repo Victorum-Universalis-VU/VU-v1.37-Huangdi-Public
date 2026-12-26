@@ -1,0 +1,36 @@
+#157 - Bihar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oradea"
+is_city = yes
+
+#Province Culture
+culture = hungarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN 
+add_core = HUN
+
+#Claimants
+add_core = TRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2 

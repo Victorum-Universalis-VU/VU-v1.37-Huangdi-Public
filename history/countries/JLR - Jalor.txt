@@ -1,0 +1,81 @@
+#JLR - Jalor
+#VU 2026-10-28: India 1215 tag
+government = monarchy
+add_government_reform = rajput_kingdom
+government_rank = 6
+primary_culture = rajput
+religion = hinduism
+technology_group = indian
+capital = 2067
+
+#Udayasimha (r. c. 1205-1257) of the Chahamanas of Jalore, who held Jalore, Nadol, Mandore and Bhinmal.
+1205.1.1 = {
+	monarch = {
+		name = "Udayasimha"
+		dynasty = "Chahamana"
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}
+
+# VU 2026-12-17: the Bihari (Lohani) Pathans of Jalor. Malik Yusuf (or Khurram Khan) took service in Marwar
+# around 1370; his son Malik Hasan held Jalor from c. 1394. Independent in 1444 (no subject relation attested).
+# Reign dates follow the Palanpur family history (Yusuf d. 1395, Hasan to 1440, Salar to 1461, Usman to 1483,
+# Budhan to 1505); the early dates are uncertain.
+1394.1.1 = {
+	primary_culture = pashtun
+	add_accepted_culture = rajput
+	religion = sunni
+	religious_school = hanafi_school
+	add_government_reform = indian_sultanate_reform
+	government_rank = 1
+	capital = 9631
+	monarch = {
+		name = "Hasan Khan"
+		dynasty = "Lohani"
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
+1440.1.1 = {
+	monarch = {
+		name = "Salar Khan"
+		dynasty = "Lohani"
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
+1461.1.1 = {
+	monarch = {
+		name = "Usman Khan"
+		dynasty = "Lohani"
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}
+
+1483.1.1 = {
+	monarch = {
+		name = "Budhan Khan"
+		dynasty = "Lohani"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1505.1.1 = {
+	monarch = {
+		name = "Mujahid Khan"
+		dynasty = "Lohani"
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}

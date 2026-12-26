@@ -1,0 +1,1081 @@
+country_has_both_paradox_and_vu_missions = {
+	OR = {
+		AND = {
+			has_dlc = "Winds of Change"
+			tag = FLA
+		}
+		AND = {
+			has_dlc = "King of Kings"
+			OR = {
+				tag = QAR
+				tag = AKK
+				tag = ARM
+				tag = MLK
+				tag = KCN
+				tag = ART
+				AND = {
+					ARB_hedjaz_najd_bedouin_potential = yes
+					has_generic_arabian_missions = yes 
+				}
+			#	YEM_is_yemeni_nation = yes
+				tag = ARL
+				tag = GEO
+				tag = PER
+				tag = EGY
+			#	tag = MAM
+				tag = BYZ
+				tag = ARB
+				tag = NAJ
+				tag = DAW
+				tag = HED
+				tag = MDA
+				tag = MFL 
+			}
+		}
+		AND = {
+			has_dlc = "Domination"
+			OR = {
+			#	tag = RUS
+			#	tag = MOS
+			#	tag = FRA
+			#	tag = ENG
+				tag = AVE
+			#	tag = GBR
+			#	tag = CAS
+			#	tag = ARA
+			#	tag = SPA
+			#	tag = JAP
+			#	tag = TUR
+				tag = UNK
+			}
+		}
+		# Dharma DLC
+		AND = {
+			has_dlc = "Dharma"
+			tag = VIJ
+		}
+		# Origins DLC
+		AND = {
+			has_dlc = "Origins"
+			NOT = { map_setup = map_setup_random }
+			OR = {
+				tag = ZAN
+				tag = ETH
+				tag = MAL
+				tag = SON
+				tag = KON
+				# Madagascar Generics
+				tag = SKA
+				tag = MIR
+				tag = BTS
+				tag = ANT
+				tag = MFY
+			}
+		}
+		# Emperor DLC
+		AND = {
+			has_dlc = "Emperor"
+			OR = {
+				#Italy
+				#tag = BOH
+				tag = ITA
+			#	tag = MLO
+				tag = NAP
+				tag = TTS
+				tag = SAV
+				tag = SPI
+				tag = VEN
+				tag = LAN
+				tag = TUS
+				#Crusader
+				tag = CYP
+				tag = KNI
+				#tag = NAX # VU 2026-10-24: no VU tree - keeps its Paradox tree (showed generic missions)
+				#Germany
+				tag = HLR
+				tag = SAX
+				tag = THU
+				tag = SWI
+				#Balkans
+				tag = HUN
+				#France
+				tag = PRO
+			}
+		}
+		# Third Rome DLC
+		AND = {
+			has_dlc = "Third Rome"
+			OR = {
+				tag = ZAZ
+			}
+		}
+		# Rule Britannia DLC
+		AND = {
+			has_dlc = "Rule Britannia"
+			OR = {
+				tag = IRE
+				tag = TYR
+				tag = TRY
+				tag = LEI
+				tag = ULS
+				tag = FLY
+				tag = ACM
+				tag = KID
+				tag = CNN
+				tag = SLN
+				tag = MCM
+				tag = DMS
+				tag = ORD
+				tag = MTH
+				tag = MNS
+			}
+		}
+		AND = {
+			has_dlc = "Leviathan"
+			OR = {
+				tag = KHM
+				tag = PLB
+				tag = MAJ
+			}
+		}
+		AND = {
+			has_dlc = "Lions of the North"
+			OR = {
+				tag = TEU
+				tag = SCA
+				tag = NOR
+			}
+		}
+		AND = {
+			has_dlc = "Golden Century"
+			OR = {
+			#	tag = GRA
+			#	tag = ADU
+				tag = MOR
+				tag = TUN
+			}
+		}
+	#	AND = {
+	#		has_dlc = "American Dream"
+	#		tag = USA
+	#	}
+		# Default
+		tag = BYZ
+		tag = MUG
+	#	tag = ARA
+	#	tag = CAS
+	#	tag = HAB
+	#	tag = AUT #VU #Hashed out by Prussia due to this causing the Austrian minors mission tree to bug out
+		tag = CRI
+		tag = DAN
+	#	tag = FRA
+		tag = GOL
+		tag = HSA
+	#	tag = KAZ
+		#tag = KIE # VU 2026-10-24: no VU tree - keeps its Paradox tree (showed generic missions)
+		tag = HSN
+		tag = POL
+		tag = PLC
+		tag = LIT
+		tag = QAS
+	#	tag = RMN	#Disabling ME missions for now
+	#	tag = RUS
+	#	tag = MOS
+	#	tag = STY #Hashed out by Prussia due to this causing the Austrian minors mission tree to bug out
+	#	tag = SWE
+	#	tag = TIR #Hashed out by Prussia due to this causing the Austrian minors mission tree to bug out
+		tag = TRA
+		tag = TIM
+		tag = PER
+		tag = QAR
+		tag = AKK
+	#	AND = {
+	#		tag = SPA
+	#		is_random_new_world = no
+	#		NOT = { map_setup = map_setup_random }
+	#	}
+		tag = KOR
+	#	tag = TUR
+		tag = RUM
+	#	tag = MAM
+		tag = OMA
+	#	tag = ENG # VU 2026-10-23: kept OFF the list on purpose - England uses the Paradox Domination tree (Modus)
+		tag = AVE
+	#	tag = GBR # VU 2026-10-23: kept OFF the list on purpose - England uses the Paradox Domination tree (Modus)
+		tag = UNK
+		tag = GLH
+		tag = INC
+		# Manchurian Tribes
+		tag = EJZ
+		tag = MHX
+		tag = MJZ
+		tag = MYR
+		tag = NHX
+		tag = MCH
+		tag = QNG
+		AND = {
+			OR = {
+				primary_culture = mongol
+				primary_culture = chahar
+				primary_culture = khalkha
+				primary_culture = oirats
+			}
+			OR = {
+				tag = KHA
+				tag = YUA
+				tag = ILK
+			}
+		}
+		tag = KHO
+		tag = TRS
+		tag = FRS
+		tag = QOM
+		tag = AFG
+		tag = OTM
+		# Japan
+		AND = {
+			OR = {
+				has_reform = indep_daimyo
+				has_reform = daimyo
+			    has_reform = daimyo_barony_reform
+			    has_reform = daimyo_viscounty_reform
+			    has_reform = daimyo_county_reform
+			    has_reform = daimyo_marquisate_reform
+			    has_reform = daimyo_duchy_reform
+			    has_reform = daimyo_principality_reform
+				has_reform = shogunate
+				tag = JAP
+			}
+			OR = {
+				country_gets_japanese_generic_missions = yes
+				country_gets_japanese_unique_missions = yes
+			}
+		}
+		#Germany
+		tag = PAL
+		tag = KOL
+		tag = TRI
+		tag = MAI
+		tag = DTT
+		tag = HLR
+		#Pomerania
+		tag = POM
+		tag = STE
+		tag = WOL
+		#Franconia
+		tag = WBG
+		tag = ANS
+		tag = BAM
+		tag = BYT
+		tag = ROT
+		tag = NUM
+		tag = FKN
+		#Westphalia
+		AND = {
+			OR = {
+				tag = RVA
+				tag = OSN
+				tag = OLD
+				tag = LPP
+				tag = MUN
+				tag = HES
+				tag = BRG
+				tag = NSA
+				tag = KLE
+				tag = FRN
+				tag = AAC
+				tag = WES
+			}
+			OR = {
+				primary_culture = hannoverian
+				primary_culture = hessian
+			}
+		}
+		#Hanover
+		tag = BRU
+		tag = LUN
+		tag = CLB
+		tag = HAN
+		#Swabia
+		tag = WUR
+		#tag = BAD # VU 2026-10-24: no VU tree - keeps its Paradox tree (showed generic missions)
+		tag = ALS
+		tag = MLH
+		tag = KNZ
+		tag = MEM
+		tag = ULM
+		tag = DWT
+		tag = SWA
+		#Bavaria
+		tag = BAV
+		tag = ING
+		tag = LBV
+		tag = UBV
+		is_bavarian_minor = yes
+		#Low Countries
+		tag = UTR
+		#tag = GEL # VU 2026-10-23: Guelders has NO VU tree - keeps the Paradox Dutch tree
+		tag = FRI
+		tag = FLA
+		tag = BRB
+		#Italy
+		#is_italian_minor = yes #VU 2026-10-23: Italian minors get the VU Italian Minor tree automatically - no choice pop-up
+		tag = FER
+		tag = GEN
+		tag = MAN
+		tag = MFA
+		tag = PIS
+		tag = SAR
+		tag = SIC
+		tag = VEN
+		tag = PGA
+		tag = LUC
+		tag = SIE
+		tag = VRN
+		#France
+		tag = BUR
+	#	tag = FRA
+		#French Minors, remove? mostly bad
+		#tag = NRM # VU 2026-10-24: no VU tree - keeps its Paradox tree (showed generic missions)
+		#Balkans
+		tag = ALB
+		tag = BUL
+		#tag = CRO # VU 2026-10-24: no VU tree - keeps its Paradox tree (showed generic missions)
+		tag = RAG
+		tag = HUN
+		#Malaya
+		tag = MLC
+		tag = BEI
+		tag = MSA
+		#Spice Islands
+		tag = TER
+		tag = TID
+		#Phillippines
+		tag = PGS
+		tag = TDO
+		tag = MNA
+		tag = MAS
+		tag = CEB
+		tag = BTU
+		tag = MGD
+		tag = SUL
+		#Pasai and Aceh
+		tag = PSA
+		tag = ATJ
+		#Java
+		tag = SUN
+		tag = BLI
+		tag = BAN
+		tag = CRB
+		#Tibet
+		tag = TIB
+		tag = GUG
+		tag = UTS
+		tag = KAM
+		tag = PHA
+		#Borneo
+		tag = BEU
+		tag = KUT
+		tag = BNJ
+		tag = SMB
+		#Sumatra
+		tag = SAK
+		tag = JMB
+		tag = IND
+		tag = DLI
+		tag = BRS
+		tag = PGR
+		#Malay Peninsula
+		tag = KED #Kedah
+		tag = PAT #Pattani
+		tag = PRK #Perak
+		tag = KEL #Kelantan
+		tag = PAH #Pahang
+		tag = JOH #Johor
+		#Sulawesi
+		tag = MKS
+		tag = BNE
+		tag = LUW
+		tag = BTN
+		#VU tags added by Altan
+		#Caucasus
+		tag = CIR
+		tag = GAZ
+		#Iberia
+		tag = BSP
+		tag = SPB
+		tag = BBS
+		tag = CSP
+
+
+		##############################################################################################################################
+		## Add other possible countries here.																						##
+		## Remember to add "has_country_flag = use_paradox_missions" to the default missions.										##
+		## Remember to add "has_country_flag = vu_use_custom_missions" to the ME missions. 				##
+		## For an example, look at Yaroslavl_Missions.txt and TR_Russian_Minors_Missions.txt										##
+		##############################################################################################################################
+	}
+}
+
+is_bavarian_minor = {
+	OR = {
+		tag = BET
+		tag = EGR
+		tag = FRG
+		tag = HLF
+		tag = KMP
+		tag = KRH
+		tag = LMP
+		tag = OET
+		tag = PSS
+		tag = REG
+		tag = SLZ
+		tag = TRU
+		tag = WLB
+	}
+}
+
+was_beylik = {
+	OR = {
+		tag = SRU
+		tag = AYD
+		tag = MEN
+		tag = GRM
+		tag = KAR
+		tag = ERE
+		tag = CND
+		tag = RAM
+		tag = DUL
+
+		was_tag = SRU
+		was_tag = AYD
+		was_tag = MEN
+		was_tag = GRM
+		was_tag = KAR
+		was_tag = ERE
+		was_tag = CND
+		was_tag = RAM
+		was_tag = DUL
+	}
+}
+
+country_gets_japanese_generic_missions = {
+	capital_scope = {
+		region = japan_region
+	}
+	OR = {
+		tag = OTM
+		NOT = { country_gets_japanese_unique_missions = yes }
+	}
+}
+
+country_gets_japanese_unique_missions = {
+	OR = {
+		tag = HSK
+		tag = ANU
+		tag = SMZ
+		tag = TKD
+		tag = RYU
+		tag = TKG
+		tag = ODA
+		tag = OTM
+		tag = JAP
+	}
+}
+
+is_jurchen_minor = {
+	OR = {
+		tag = EJZ
+		tag = MHX
+		tag = MJZ
+		tag = MYR
+		tag = NHX
+	}
+}
+
+was_jurchen_minor = {
+	OR = {
+		was_tag = EJZ
+		was_tag = MHX
+		was_tag = MJZ
+		was_tag = MYR
+		was_tag = NHX
+	}
+}
+
+is_evenki_minor = {
+	OR = {
+		tag = SOL
+		tag = NVK
+		tag = BRT
+	}
+}
+
+was_evenki_minor = {
+	OR = {
+		was_tag = SOL
+		was_tag = NVK
+		was_tag = BRT
+	}
+}
+
+is_kamchatkan_minor = {
+	OR = {
+		tag = CHU
+		tag = HOD
+		tag = CHV
+		tag = KMC
+	}
+}
+
+was_kamchatkan_minor = {
+	OR = {
+		was_tag = CHU
+		was_tag = HOD
+		was_tag = CHV
+		was_tag = KMC
+	}
+}
+
+is_italian_minor = {
+	OR = {
+		tag = AQU
+		tag = BLG
+		tag = MOD
+		tag = PAR
+		tag = PDV
+		tag = SPL
+		tag = SZO
+		tag = URB
+		tag = JAI
+		tag = MFA
+		#VU tags
+		tag = AML #Amalfi
+		tag = ABR
+		tag = ADR
+		tag = ALP
+		tag = ALR
+		tag = ANC
+		tag = APU
+		tag = ARE
+		tag = ARR
+		tag = ATI
+		tag = ATR
+		tag = ASD
+		tag = BAI
+		tag = BGM
+		tag = BLL
+		tag = BOB
+		tag = BRD
+		tag = BRX
+		tag = BSC
+		tag = CAG
+		tag = CBR
+		tag = CDA
+		tag = CDC
+		tag = CEN
+		tag = CIE
+		tag = CEV
+		tag = CMN
+		tag = CMO
+		tag = CMR
+		#tag = CNL #Hashed out by Prussia due to this causing the Austrian minors mission tree to bug out
+		tag = CRP
+		tag = CRR
+		tag = CTG
+		tag = CTN
+		tag = CUI
+		tag = DOV
+		tag = EMR
+		tag = FAB
+		tag = FLG
+		tag = FMO
+		tag = FNL
+		tag = FNZ
+		tag = FRL
+		tag = FTR
+		tag = GLL
+		tag = GRO
+		tag = GRZ
+		tag = GUB
+		tag = GZR
+		tag = ITL
+		tag = IVR
+		tag = LCN
+		tag = LEC
+		tag = LGD
+		tag = LVN
+		tag = LOM
+		tag = MNC
+		tag = MNO
+		tag = MRC
+		tag = MRT
+		tag = MSM
+		tag = MSS
+		tag = MTA
+		tag = MTS
+		tag = MVI
+		tag = NRC
+		tag = NVA
+		tag = NZZ
+		tag = ORV
+		tag = PAV
+		tag = PCZ
+		tag = PIE
+		tag = PIO
+		tag = PRA
+		tag = PSR
+		tag = PST
+		tag = RAV
+		tag = RGO
+		tag = RMG
+		tag = SRA
+		tag = SSV
+		tag = SVN
+		tag = TTO
+		tag = TIV
+		tag = TND
+		tag = TNI
+		tag = TRV
+		tag = TST
+		tag = TTN
+		tag = UMB
+		tag = VCL
+		tag = VCZ
+		tag = VLR
+		tag = VLT
+		tag = SGM
+		tag = SNM
+		tag = ROR
+	}
+}
+
+was_italian_minor = {
+	OR = {
+		was_tag = AQU
+		was_tag = AML
+		was_tag = BLG
+		was_tag = MOD
+		was_tag = PAR
+		was_tag = PDV
+		was_tag = SPL
+		was_tag = SZO
+		was_tag = URB
+		was_tag = JAI
+		was_tag = MFA
+		#VU tags
+		was_tag = ABR
+		was_tag = ADR
+		was_tag = ALP
+		was_tag = ALR
+		was_tag = ANC
+		was_tag = APU
+		was_tag = ARE
+		was_tag = ARR
+		was_tag = ATI
+		was_tag = ATR
+		was_tag = ASD
+		was_tag = BAI
+		was_tag = BGM
+		was_tag = BLL
+		was_tag = BOB
+		was_tag = BRD
+		was_tag = BRX
+		was_tag = BSC
+		was_tag = CAG
+		was_tag = CBR
+		was_tag = CDA
+		was_tag = CDC
+		was_tag = CEN
+		was_tag = CIE
+		was_tag = CEV
+		was_tag = CMN
+		was_tag = CMO
+		was_tag = CMR
+		was_tag = CNL
+		was_tag = CRP
+		was_tag = CRR
+		was_tag = CTG
+		was_tag = CTN
+		was_tag = CUI
+		was_tag = DOV
+		was_tag = EMR
+		was_tag = FAB
+		was_tag = FLG
+		was_tag = FMO
+		was_tag = FNL
+		was_tag = FNZ
+		was_tag = FRL
+		was_tag = FTR
+		was_tag = GLL
+		was_tag = GRO
+		was_tag = GRZ
+		was_tag = GUB
+		was_tag = GZR
+		was_tag = ITL
+		was_tag = IVR
+		was_tag = LCN
+		was_tag = LEC
+		was_tag = LGD
+		was_tag = LVN
+		was_tag = LOM
+		was_tag = MNC
+		was_tag = MNO
+		was_tag = MRC
+		was_tag = MRT
+		was_tag = MSM
+		was_tag = MSS
+		was_tag = MTA
+		was_tag = MTS
+		was_tag = MVI
+		was_tag = NRC
+		was_tag = NVA
+		was_tag = NZZ
+		was_tag = ORV
+		was_tag = PAV
+		was_tag = PCZ
+		was_tag = PIE
+		was_tag = PIO
+		was_tag = PRA
+		was_tag = PSR
+		was_tag = PST
+		was_tag = RAV
+		was_tag = RGO
+		was_tag = RMG
+		was_tag = SRA
+		was_tag = SSV
+		was_tag = SVN
+		was_tag = TTO
+		was_tag = TIV
+		was_tag = TND
+		was_tag = TNI
+		was_tag = TRV
+		was_tag = TST
+		was_tag = TTN
+		was_tag = UMB
+		was_tag = VCL
+		was_tag = VCZ
+		was_tag = VLR
+		was_tag = VLT
+		was_tag = SGM
+		was_tag = SNM
+		was_tag = ROR
+	}
+}
+
+#vu_pt_feedback_requested = { #a program will look for instances of those
+#	custom_trigger_tooltip = {
+#		tooltip = vu_playtester_feedback_requested
+#	}
+#}
+
+# VU Italian Minor mission tree (missions/vu_italian_minor_missions.txt, VU 2026-10-23) - who gets it.
+# Replaces ME's italian_minor_misisons_1-5. No 'VU or Paradox' choice: it applies automatically.
+# Gazaria has its own tree (vu_gazarian_missions).
+vu_uses_italian_minor_tree = {
+	NOT = { tag = GZR }
+	OR = {
+		is_italian_minor = yes
+		AND = {
+			tag = ITA
+			was_italian_minor = yes
+			NOT = { was_tag = TTS }
+			NOT = { was_tag = SPI }
+			NOT = { was_tag = TUS }
+		}
+	}
+}
+
+# VU 2026-10-23 (Modus): the German minors' tree (missions/vu_german_minor_missions.txt).
+# Columns 2-4 are shared; columns 1 and 5 are regional. CLB (Calenberg) is Lower Saxon and RVA
+# (VU's Ravensburg) is Swabian - the old ME trees had both in Westphalia.
+vu_uses_german_minor_tree = {
+	OR = {
+		vu_uses_westphalian_minor_tree = yes
+		vu_uses_lower_saxon_minor_tree = yes
+		vu_uses_swabian_minor_tree = yes
+	}
+}
+# Every German tag with a VU tree that replaces a Paradox one (gates the Paradox Hannoverian/Westphalian/Swabian/Dithmarschen trees).
+# Alsace has its own tree (vu_alsatian_missions.txt).
+vu_has_vu_german_tree = {
+	OR = {
+		vu_uses_german_minor_tree = yes
+		tag = ALS
+	}
+}
+vu_uses_westphalian_minor_tree = {
+	OR = { tag = SOE tag = PAD tag = MUN tag = LPP tag = OLD tag = OSN tag = WES } # WES: own tree rows 21-25 in zzz_vu_westphalian_missions.txt (under the restored ME rows 6-20)
+}
+vu_uses_lower_saxon_minor_tree = {
+	OR = { tag = CLB tag = BRU tag = LUN tag = LAU tag = VER tag = SHL tag = DTT tag = HAN } # HAN: own tree rows 22-26 in zzz_vu_hanoverian_missions.txt (under the restored ME rows 6-21)
+}
+vu_uses_swabian_minor_tree = {
+	OR = { tag = AUG tag = KNZ tag = WUR tag = MLH tag = DWT tag = RVA tag = MEM }
+}
+
+# VU 2026-10-23 (Modus: 'Lucca should be able to see their tree without me having to unpause'):
+# mission potentials no longer wait for the day-1 flags. A VU tree shows unless the country CHOSE Paradox
+# (gate: NOT = { has_country_flag = use_paradox_missions }); a Paradox tree shows if the country chose it
+# OR the country has no VU tree for it (not in country_has_both_paradox_and_vu_missions).
+# VU tree gate: only countries on country_has_both_paradox_and_vu_missions use a flag-gated VU tree (exactly the old
+# behaviour - everyone else keeps the Paradox/DLC tree they always had), unless they chose Paradox in the pop-up.
+# VU 2026-10-28 PERFORMANCE (Modus: speed 5 got slow): these two run in ~1,400 mission potentials for EVERY
+# country on every mission re-check. Flags FIRST - paradox_or_mod_missions_events.1 sets use_paradox_missions or
+# vu_use_custom_missions on every country on day 1, so from then on each check is one or two flag lookups. The
+# 266-tag list only runs for a country with neither flag (before day 1 - so trees still show while paused - or a
+# tag created later). Same results as before, a fraction of the cost.
+vu_shows_vu_missions = {
+	NOT = { has_country_flag = use_paradox_missions }
+	OR = {
+		has_country_flag = vu_use_custom_missions
+		country_has_both_paradox_and_vu_missions = yes
+	}
+}
+vu_shows_paradox_missions = {
+	OR = {
+		has_country_flag = use_paradox_missions
+		AND = {
+			NOT = { has_country_flag = vu_use_custom_missions }
+			NOT = { country_has_both_paradox_and_vu_missions = yes }
+		}
+	}
+}
+
+# VU 2026-10-24 (Modus): the Irish minors' tree (missions/vu_irish_minor_missions.txt). Columns 2-4 shared;
+# columns 1 and 5 Gaelic (the Irish kings and chiefs) or Anglo-Irish (the Anglo-Norman lords, incl. the Burkes,
+# the Lordship and the Archbishop of Dublin). IRE (the Kingdom) keeps its own tree.
+vu_uses_irish_minor_tree = {
+	OR = {
+		vu_uses_gaelic_irish_tree = yes
+		vu_uses_anglo_irish_tree = yes
+	}
+}
+vu_uses_gaelic_irish_tree = {
+	OR = {
+		tag = ACM tag = ANR tag = BIF tag = CLN tag = ECO tag = FGH tag = FLY tag = IVE tag = LGN tag = MCM
+		tag = MGH tag = MNS tag = O5S tag = SLN tag = THO tag = TRY tag = TYR tag = UIB tag = ULS tag = WCO
+	}
+}
+vu_uses_anglo_irish_tree = {
+	OR = {
+		tag = LEI tag = MTH tag = DMS tag = KID tag = ORD tag = WEX tag = WTF
+		tag = CLR tag = CNN tag = GLW tag = MYO tag = ANI tag = A8D
+	}
+}
+
+# VU 2026-10-24 (Modus): the English and Scottish minors' trees (missions/vu_english_minor_missions.txt,
+# vu_scottish_minor_missions.txt - generated by scratchpad gen_british_minors.py). English: Barons (earls, dukes,
+# sheriffs + the Anglo-Norman marcher lords in Wales), Church (bishops, abbeys, archbishops), Boroughs (towns).
+# Scottish: Highland (Gaelic clans, mormaers, the Isles) and Lowland (lowland lords, burghs). Not included:
+# native Welsh princes (Wales tree), CRN Kernow, KOI Mann, DBT Debatable Lands, J4M/SLE (capitals look wrong).
+vu_uses_english_minor_tree = {
+	OR = {
+		vu_uses_english_baronial_tree = yes
+		vu_uses_english_church_tree = yes
+		vu_uses_english_borough_tree = yes
+	}
+}
+vu_uses_scottish_minor_tree = {
+	OR = {
+		vu_uses_highland_scottish_tree = yes
+		vu_uses_lowland_scottish_tree = yes
+	}
+}
+vu_uses_english_baronial_tree = {
+	OR = {
+		tag = DRS tag = EDV tag = EXE tag = GLR tag = MRL tag = SM1 tag = WLN tag = WNR tag = MR5 tag = PEM tag = CLC tag = DK5
+		tag = ENL tag = NFL tag = SUF tag = DR8 tag = LCT tag = LNN tag = MTF tag = NTG tag = RT1 tag = CBD tag = CRL tag = LCA
+		tag = NOL tag = ADL tag = BCK tag = BED tag = EKT tag = KEN tag = OXF tag = SRY tag = SSX tag = CLV tag = CST tag = EWK
+		tag = HFD tag = WMC tag = WRK tag = YRK tag = LDS tag = RCH tag = M0R tag = BR0 tag = CL4 tag = M0T
+	}
+}
+vu_uses_english_church_tree = {
+	OR = {
+		tag = B03 tag = B0B tag = B0S tag = BOE tag = B0E tag = B0N tag = B0L tag = ARC tag = B0R tag = DUR tag = B0W tag = BOC
+		tag = A8Y
+	}
+}
+vu_uses_english_borough_tree = {
+	OR = {
+		tag = BCC tag = IPS tag = NPT tag = LDN tag = SWC
+	}
+}
+# VU 2026-10-30: CBE Campbell and CGR Graham left these lists for their own trees (vu_campbell_missions.txt, vu_graham_missions.txt)
+vu_uses_highland_scottish_tree = {
+	OR = {
+		tag = CMY tag = GOR tag = MR1 tag = ATL tag = CM1 tag = CMW tag = CT5 tag = HSC tag = MCW tag = MHT tag = RS5 tag = SNC
+		tag = SUT tag = DLT tag = LOI tag = MCD tag = MCN tag = MDD tag = OGV tag = FIF tag = GLB
+	}
+}
+vu_uses_lowland_scottish_tree = {
+	OR = {
+		tag = BRC tag = EDI tag = LLG tag = STI tag = P3T tag = RLL tag = CBL tag = CLT tag = DUG tag = GWY tag = STC
+	}
+}
+
+# VU 2026-10-24 (Modus): the Scandinavian minors' tree (missions/vu_scandinavian_minor_missions.txt - generated by
+# scratchpad gen_scandinavian_minors.py). Norse = Danish/Swedish/Norwegian jarldoms, provinces and bishoprics (+ Orkney,
+# Faroes, Schleswig, Bornholm, Visby); Finnic = the Finnish lands, Kexholm, Lappland. Not included: the crowns and big
+# formables (DAN SWE NOR DNR SCA KLR NRE FIN), own trees (ICE GOT SMI KRL), JMN Jan Mayen.
+vu_uses_scandinavian_minor_tree = {
+	OR = {
+		vu_uses_norse_minor_tree = yes
+		vu_uses_finnic_minor_tree = yes
+	}
+}
+vu_uses_norse_minor_tree = {
+	OR = {
+		tag = BO3 tag = R0S tag = AKE tag = BGR tag = O1A tag = OTG tag = SM4 tag = VA5 tag = G0T tag = VIS tag = JUT tag = C0P
+		tag = AN6 tag = GHL tag = HAL tag = MD3 tag = NRB tag = NRR tag = SLW tag = L0L tag = HLL tag = SKN tag = VTG tag = AGD
+		tag = FAR tag = ORK tag = DLA tag = G4S tag = N4K tag = SD3 tag = STH tag = SVD tag = UPP tag = H4R tag = JEM tag = JMT
+		tag = JTL tag = TRD tag = D4L tag = V4R tag = WRD tag = HOR
+	}
+}
+vu_uses_finnic_minor_tree = {
+	OR = {
+		tag = BRK tag = NY9 tag = S4V tag = TVA tag = U5D tag = VNJ tag = O5T tag = K3X tag = LPL
+	}
+}
+
+# VU 2026-10-24 (Modus): Persian, Central Indian, Malagasy and Jurchen minors (missions/vu_<group>_minor_missions.txt,
+# generated by scratchpad gen_asia_africa_minors.py). Central India also takes CHD Chanda + GRJ Garjat (no tree before).
+vu_uses_persian_minor_tree = {
+	OR = { tag = SIS tag = BAL tag = KRM tag = ISF tag = YZD }
+}
+vu_uses_central_indian_minor_tree = {
+	OR = { tag = BST tag = GDW tag = KLH tag = KJH tag = JPR tag = NGP tag = PRD tag = PTT tag = RTT tag = SBP tag = CHD tag = GRJ }
+}
+vu_uses_malagasy_minor_tree = {
+	OR = { tag = SKA tag = MIR tag = BTS tag = ANT tag = MFY }
+}
+vu_uses_jurchen_minor_tree = {
+	OR = { tag = EJZ tag = MHX tag = MJZ tag = MYR tag = NHX }
+}
+# VU 2026-12: Manchus formed by an Evenk or Kamchatkan state (they see that state's tree in rows 1-3).
+vu_manchu_from_siberia = {
+	OR = { tag = MCH tag = QNG }
+	OR = { was_evenki_minor = yes was_kamchatkan_minor = yes }
+	NOT = { was_jurchen_minor = yes }
+}
+# VU 2026-12: the Jurchen tree stays on screen once the Manchus are formed, above the Manchu missions.
+vu_shows_jurchen_minor_tree = {
+	OR = {
+		vu_uses_jurchen_minor_tree = yes
+		AND = {
+			OR = {
+				tag = MCH
+				AND = { tag = QNG was_tag = MCH }
+			}
+			NOT = { vu_manchu_from_siberia = yes }
+		}
+	}
+}
+
+# VU 2026-10-24 (Modus): the generic Japanese daimyo tree and the colonial nation tree (generated by scratchpad
+# gen_japan_colonial_minors.py). Replace the old Missions Expanded VU_000_Generic_Japan / VU_Generic_CN trees.
+vu_uses_japanese_minor_tree = {
+	country_gets_japanese_generic_missions = yes
+}
+vu_uses_colonial_minor_tree = {
+	is_colonial_nation = yes
+}
+
+# VU 2026-10-23 (Modus): who STILL gets the 'VU or Paradox missions' pop-up.
+# Only members of a minor GROUP tree that VU has not rewritten yet (and that have no tree of their own).
+# Everyone else with a VU tree gets it automatically - no choice (events/_paradox_or_mod_missions_events.txt).
+# REMOVE a group's tags from this list when its group tree is rewritten (Italian minors + German minors: done 2026-10-23).
+vu_mission_choice_pending = {
+	always = no # VU 2026-10-24: ALL minor group trees are rewritten - no country gets the VU-or-Paradox pop-up any more
+}
+
+# VU 2026-10-24 (Modus): tags that have their own (non-generic) mission tree - VU or Paradox/DLC.
+# Hides the generic extra columns 6-7 (vu_extra_slot_missions in 00_Generic_missions.txt) for them.
+# Generated from every non-generic series potential (scratchpad tree_tags.py) - regenerate when trees are added.
+# VU 2026-10-28 PERFORMANCE: the ~1,000-check list below is vu_has_own_mission_tree_list and runs ONCE per country
+# (paradox_or_mod_missions_events.1 sets vu_own_mission_tree / vu_no_own_mission_tree on day 1). Potentials use
+# vu_has_own_mission_tree (flags first); every group-tree series starts with
+# NOT = { has_country_flag = vu_no_own_mission_tree } so most countries skip its tag list in one check.
+vu_has_own_mission_tree = {
+	NOT = { has_country_flag = vu_no_own_mission_tree }
+	OR = {
+		has_country_flag = vu_own_mission_tree
+		vu_has_own_mission_tree_list = yes
+	}
+}
+vu_has_own_mission_tree_list = {
+	OR = {
+		tag = AAC tag = ACM tag = ADA tag = ADU tag = AFG tag = AHM tag = AJU tag = AKK tag = ALB tag = ALE tag = ALG tag = ALN
+		tag = ALS tag = AMG tag = ANN tag = ANS tag = ANU tag = ARA tag = ARD tag = ARL tag = ARM tag = ART tag = AST tag = ATH
+		tag = ATJ tag = AUG tag = AUH tag = AUS tag = AUT tag = AUV tag = AVA tag = AVE tag = AVR tag = AYU tag = AZE tag = AZT
+		tag = BAD tag = BAH tag = BAL tag = BAM tag = BAN tag = BAV tag = BBS tag = BDP tag = BEI tag = BER tag = BEU tag = BFR
+		tag = BHA tag = BHT tag = BIJ tag = BKS tag = BLG tag = BLI tag = BLM tag = BLO tag = BLV tag = BNE tag = BNG tag = BNJ
+		tag = BOH tag = BOU tag = BPI tag = BPR tag = BRA tag = BRB tag = BRE tag = BRG tag = BRI tag = BRL tag = BRR tag = BRS
+		tag = BRU tag = BRZ tag = BSH tag = BSP tag = BST tag = BSV tag = BTL tag = BTN tag = BTU tag = BUL tag = BUR tag = BYT
+		tag = BYZ tag = CAN tag = CAS tag = CAT tag = CAU tag = CDL tag = CEB tag = CEL tag = CGS tag = CHA tag = CHC tag = CHE
+		tag = CHG tag = CHP tag = CHR tag = CIR tag = CLB tag = CLI tag = CMI tag = CNN tag = COB tag = COL tag = COR tag = CRB
+		tag = CRI tag = CRO tag = CSH tag = CSP tag = CSU tag = CXI tag = CYI tag = CYP tag = DAG tag = DAI tag = DAL tag = DAN
+		tag = DAU tag = DAW tag = DEC tag = DID tag = DLH tag = DLI tag = DMK tag = DMS tag = DNZ tag = DRZ tag = DTK tag = DTT
+		tag = DWT tag = EGY tag = EJZ tag = ENG tag = EPI tag = ERS tag = ERZ tag = EST tag = ETH tag = FEO tag = FER tag = FIN
+		tag = FKN tag = FLA tag = FLY tag = FOI tag = FRA tag = FRI tag = FRM tag = FRN tag = FRS tag = FRX tag = GAZ tag = GBR
+		tag = GDW tag = GEL tag = GEM tag = GEN tag = GEO tag = GER tag = GLC tag = GLH tag = GOC tag = GOL tag = GOT tag = GRA
+		tag = GRC tag = GUG tag = GUJ tag = GUY tag = GZI tag = GZR tag = HAB tag = HAM tag = HAN tag = HAW tag = HED tag = HES
+		tag = HIN tag = HLR tag = HNS tag = HOL tag = HSA tag = HSK tag = HSN tag = HUA tag = HUN tag = ICE tag = IGR tag = ILK
+		tag = IME tag = INC tag = IND tag = ING tag = IRE tag = IRN tag = IRQ tag = ISF tag = ITA tag = JAP tag = JFN tag = JIN
+		tag = JMB tag = JOH tag = JOL tag = JOS tag = JPR tag = KAA tag = KAM tag = KAS tag = KAZ tag = KBA tag = KBD tag = KCN
+		tag = KED tag = KEL tag = KHM tag = KHO tag = KID tag = KIE tag = KJH tag = KLE tag = KLH tag = KLT tag = KME tag = KNI
+		tag = KNZ tag = KOC tag = KOJ tag = KOL tag = KON tag = KOR tag = KRD tag = KRL tag = KRM tag = KRY tag = KUR tag = KUT
+		tag = KZH tag = LAE tag = LAI tag = LAN tag = LBV tag = LEI tag = LIT tag = LIV tag = LNA tag = LNG tag = LNO tag = LOI
+		tag = LOR tag = LOT tag = LPP tag = LRI tag = LUC tag = LUD tag = LUN tag = LUW tag = LVA tag = LVV tag = LXA tag = MAB
+		tag = MAD tag = MAI tag = MAJ tag = MAL tag = MAM tag = MAN tag = MAS tag = MAU tag = MAY tag = MCC tag = MCD tag = MCH
+		tag = MCM tag = MCN tag = MDA tag = MDD tag = MEM tag = MER tag = MEX tag = MFA tag = MGD tag = MGE tag = MGR tag = MHX
+		tag = MIN tag = MJZ tag = MKL tag = MKS tag = MLC tag = MLH tag = MLK tag = MLL tag = MLO tag = MLW tag = MNA tag = MNG
+		tag = MNS tag = MOD tag = MOK tag = MOL tag = MOR tag = MOS tag = MOZ tag = MSA tag = MSL tag = MTH tag = MTR tag = MUG
+		tag = MUN tag = MYR tag = MYS tag = N4R tag = NAG tag = NAJ tag = NAP tag = NAV tag = NAX tag = NED tag = NEV tag = NGC
+		tag = NGP tag = NHX tag = NNG tag = NOG tag = NOL tag = NOR tag = NOV tag = NRM tag = NRU tag = NSA tag = NUM tag = NZH
+		tag = OAH tag = ODA tag = OIR tag = OKA tag = OLD tag = OMA tag = ORD tag = ORL tag = ORM tag = OSN tag = OTM tag = OYO
+		tag = PAH tag = PAL tag = PAP tag = PAR tag = PAT tag = PDV tag = PEG tag = PER tag = PGA tag = PGR tag = PGS tag = PHA
+		tag = PIC tag = PIS tag = PLB tag = PLC tag = PLT tag = POL tag = POM tag = POR tag = PRD tag = PRK tag = PRM tag = PRO
+		tag = PRS tag = PRU tag = PSA tag = PSK tag = PTT tag = QAR tag = QAS tag = QIC tag = QIN tag = QNG tag = QOM tag = QRC
+		tag = RAG tag = RAS tag = RAT tag = RHN tag = RIG tag = RJP tag = RMN tag = ROM tag = ROT tag = RSO tag = RTT tag = RUG
+		tag = RUM tag = RUS tag = RVA tag = RYA tag = RYU tag = RZI tag = SAK tag = SAM tag = SAR tag = SAV tag = SAX tag = SBP
+		tag = SCA tag = SCO tag = SER tag = SGC tag = SHU tag = SHY tag = SIA tag = SIB tag = SIC tag = SIE tag = SIL tag = SIS
+		tag = SLE tag = SLN tag = SLT tag = SMB tag = SME tag = SMI tag = SMO tag = SMZ tag = SON tag = SPA tag = SPB tag = SPI
+		tag = SPK tag = SPL tag = SRV tag = STE tag = STY tag = SUL tag = SUN tag = SWA tag = SWE tag = SWI tag = SYR tag = SZO
+		tag = TAB tag = TAU tag = TBR tag = TDO tag = TER tag = TET tag = TEU tag = TEX tag = THU tag = TIB tag = TID tag = TIM
+		tag = TIR tag = TKD tag = TKG tag = TLC tag = TNG tag = TNJ tag = TOG tag = TOK tag = TOU tag = TRA tag = TRE tag = TRI
+		tag = TRP tag = TRS tag = TRY tag = TSC tag = TTS tag = TUN tag = TUR tag = TUS tag = TVE tag = TYR tag = TZR tag = UBV
+		tag = UDM tag = UHW tag = UKR tag = UKS tag = ULM tag = ULS tag = UMA tag = UNK tag = URB tag = USA tag = UTR tag = UTS
+		tag = VAL tag = VEN tag = VEP tag = VIJ tag = VIL tag = VIT tag = VND tag = VNL tag = VNZ tag = VOL tag = VRN tag = VTN
+		tag = VYA tag = WAL tag = WBG tag = WES tag = WLS tag = WOL tag = WRH tag = WUR tag = WUU tag = YAN tag = YAR tag = YUA
+		tag = YUE tag = YZD tag = ZAN tag = ZAZ tag = ZBT tag = ZCV tag = ZIM
+		tag = CBE tag = CGR # VU 2026-10-30: Campbell + Graham own trees (missions/vu_campbell_missions.txt, vu_graham_missions.txt)
+		country_gets_japanese_generic_missions = yes
+		is_bavarian_minor = yes
+		vu_uses_german_minor_tree = yes
+		vu_uses_italian_minor_tree = yes
+		vu_uses_irish_minor_tree = yes
+		vu_uses_english_minor_tree = yes
+		vu_uses_scottish_minor_tree = yes
+		vu_uses_scandinavian_minor_tree = yes
+		vu_uses_persian_minor_tree = yes
+		vu_uses_central_indian_minor_tree = yes
+		vu_uses_malagasy_minor_tree = yes
+		vu_uses_jurchen_minor_tree = yes
+		vu_uses_lower_saxon_minor_tree = yes
+		vu_uses_swabian_minor_tree = yes
+		vu_uses_westphalian_minor_tree = yes
+		is_colonial_nation = yes
+		vu_uses_japanese_minor_tree = yes
+	}
+}
+
+#VU 2026-12: a German Empire formed by Prussia or Brandenburg (or by a North German Confederation)
+vu_is_prussian_germany = {
+	tag = GER
+	OR = {
+		was_tag = PRU
+		was_tag = BRA
+		was_tag = NGC
+	}
+}

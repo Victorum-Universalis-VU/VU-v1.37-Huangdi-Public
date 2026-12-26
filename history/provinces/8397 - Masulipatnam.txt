@@ -1,0 +1,63 @@
+#8397 - Masulipatnam
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Masulipatnam"
+is_city = yes
+
+#Province Culture
+culture = telegu
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = pearls
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Kakatiyas of Warangal (Ganapati) - VU 2026-10-28)
+owner = TLG
+controller = TLG
+add_core = TLG
+
+#Claimants
+add_core = GOC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 6
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = krishna_estuary_modifier
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = YOR
+	controller = YOR
+	add_core = YOR
+	remove_core = TLG
+}

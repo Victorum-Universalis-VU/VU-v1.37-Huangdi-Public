@@ -1,0 +1,33 @@
+#7576 - Obermarchtal
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Obermarchtal"
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WER
+controller = WER
+add_core = WER
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

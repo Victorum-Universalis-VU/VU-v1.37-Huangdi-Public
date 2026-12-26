@@ -1,0 +1,38 @@
+#5654 - Gorodetsk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gorodetsk"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOS
+controller = MOS
+add_core = MOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1433.1.1 = { add_local_autonomy = 25 }			#Prince of Gorodetsk since 1433

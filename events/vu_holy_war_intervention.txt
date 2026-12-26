@@ -1,0 +1,174 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - HOLY WAR INTERVENTION EVENTS
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+#
+# Fired yearly (per country) from on_yearly_pulse. Each event is
+# gated on the holy-site usurper modifiers from Chunk A, so only a
+# usurper runs the rally logic. EU4 cannot force AI coalitions, so
+# "targeting" is delivered organically: opposite-faith OUTRAGE
+# opinion + the standing crusade/jihad CB (Chunk C) + great-power
+# FERVOR war-footing, which together make the AI gang up.
+#==========================================================
+
+namespace = vu_holy_war
+
+#----------------------------------------------------------
+# .1  CHRISTENDOM RALLIES against a Muslim holder of a Christian holy city
+#----------------------------------------------------------
+country_event = {
+	id = vu_holy_war.1
+	title = vu_holy_war.1.t
+	desc = vu_holy_war.1.d
+	picture = VU_PAPAL_INTERDICT_eventPicture
+	option = { name = "OK" }
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		religion_group = muslim
+		has_country_modifier = vu_christian_site_usurper
+	}
+
+	immediate = {
+		# Outrage sweeps every independent Christian realm
+		every_country = {
+			limit = {
+				religion_group = christian
+				is_subject = no
+				NOT = { alliance_with = ROOT }
+				NOT = { tag = ROOT }
+			}
+			add_opinion = { who = ROOT modifier = vu_holy_site_outrage }
+		}
+
+		# The Catholic great powers take up the Cross (France, England,
+		# the HRE, Hungary, Genoa, Venice, the Papacy).
+		if = { limit = { exists = FRA FRA = { religion_group = christian is_subject = no NOT = { alliance_with = ROOT } } } FRA = { add_country_modifier = { name = vu_crusading_fervor duration = 1825 } } }
+		if = { limit = { exists = ENG ENG = { religion_group = christian is_subject = no NOT = { alliance_with = ROOT } } } ENG = { add_country_modifier = { name = vu_crusading_fervor duration = 1825 } } }
+		if = { limit = { exists = HUN HUN = { religion_group = christian is_subject = no NOT = { alliance_with = ROOT } } } HUN = { add_country_modifier = { name = vu_crusading_fervor duration = 1825 } } }
+		if = { limit = { exists = GEN GEN = { religion_group = christian is_subject = no NOT = { alliance_with = ROOT } } } GEN = { add_country_modifier = { name = vu_crusading_fervor duration = 1825 } } }
+		if = { limit = { exists = VEN VEN = { religion_group = christian is_subject = no NOT = { alliance_with = ROOT } } } VEN = { add_country_modifier = { name = vu_crusading_fervor duration = 1825 } } }
+		if = { limit = { exists = PAP PAP = { is_subject = no NOT = { alliance_with = ROOT } } } PAP = { add_country_modifier = { name = vu_crusading_fervor duration = 1825 } } }
+		if = { limit = { hre_size = 1 emperor = { religion_group = christian is_subject = no NOT = { alliance_with = ROOT } } } emperor = { add_country_modifier = { name = vu_crusading_fervor duration = 1825 } } }
+
+		# Byzantium-as-buffer: if the usurper holds Constantinople, the
+		# Pope rallies to keep the Muslims out of Italy.
+		if = {
+			limit = {
+				owns = 151 # Constantinople
+				exists = BYZ
+				BYZ = { is_subject = no NOT = { tag = ROOT } }
+			}
+			BYZ = {
+				add_country_modifier = { name = vu_crusading_fervor duration = 1825 }
+				if = {
+					limit = { exists = PAP PAP = { NOT = { alliance_with = ROOT } NOT = { is_rival = BYZ } } }
+					PAP = { add_opinion = { who = BYZ modifier = vu_holy_war_ally_gratitude } }
+					add_opinion = { who = PAP modifier = vu_holy_war_ally_gratitude }
+				}
+			}
+		}
+	}
+}
+
+#----------------------------------------------------------
+# .2  THE FAITHFUL RALLY (jihad) against a non-Muslim holder of an Islamic holy city
+#----------------------------------------------------------
+country_event = {
+	id = vu_holy_war.2
+	title = vu_holy_war.2.t
+	desc = vu_holy_war.2.d
+	picture = VU_MOSQUE_HAGIA_SOPHIA_eventPicture
+	option = { name = "OK" }
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { religion_group = muslim }
+		has_country_modifier = vu_islamic_site_usurper
+	}
+
+	immediate = {
+		# Outrage sweeps every independent Muslim realm
+		every_country = {
+			limit = {
+				religion_group = muslim
+				is_subject = no
+				NOT = { alliance_with = ROOT }
+				NOT = { tag = ROOT }
+			}
+			add_opinion = { who = ROOT modifier = vu_holy_site_outrage }
+		}
+
+		# The great Muslim powers and the reigning Caliph take up jihad
+		every_country = {
+			limit = {
+				religion_group = muslim
+				is_subject = no
+				NOT = { alliance_with = ROOT }
+				OR = {
+					total_development = 200
+					vu_is_ToR_caliphate = yes
+				}
+			}
+			add_country_modifier = { name = vu_jihad_fervor duration = 1825 }
+		}
+	}
+}
+
+#----------------------------------------------------------
+# .3  GRAND COALITION — a usurper who hoards MANY contested holy cities
+#     draws an organised, faith-wide mobilisation.
+#----------------------------------------------------------
+country_event = {
+	id = vu_holy_war.3
+	title = vu_holy_war.3.t
+	desc = vu_holy_war.3.d
+	picture = VU_PAPAL_INTERDICT_eventPicture
+	option = { name = "OK" }
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			has_country_modifier = vu_christian_site_usurper
+			has_country_modifier = vu_islamic_site_usurper
+		}
+	}
+
+	immediate = {
+		# Count contested holy cities held
+		set_variable = { which = vu_holy_hoard value = 0 }
+		if = { limit = { owns = 385 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 384 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 379 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 225 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 151 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 118 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 361 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 410 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 382 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 2454 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 6636 } change_variable = { which = vu_holy_hoard value = 1 } }
+		if = { limit = { owns = 2858 } change_variable = { which = vu_holy_hoard value = 1 } }
+
+		# Four or more contested sites = a hoarder; the world unites against them
+		if = {
+			limit = { check_variable = { which = vu_holy_hoard value = 4 } }
+			add_country_modifier = { name = vu_grand_coalition_target duration = 1825 }
+			# Deepen the outrage of BOTH faiths
+			every_country = {
+				limit = {
+					is_subject = no
+					NOT = { tag = ROOT }
+					NOT = { alliance_with = ROOT }
+					OR = { religion_group = christian religion_group = muslim }
+					NOT = { religion = ROOT }
+				}
+				add_opinion = { who = ROOT modifier = vu_holy_site_outrage }
+			}
+		}
+		set_variable = { which = vu_holy_hoard value = 0 }
+	}
+}

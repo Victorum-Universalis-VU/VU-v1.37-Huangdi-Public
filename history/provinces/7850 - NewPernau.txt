@@ -1,0 +1,36 @@
+#7850 - NewPernau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Uus-Pärnu"			#Was New Perona but I changed it because it shouldn't be in english. Could also use DE Neu-Pernau
+is_city = yes
+
+#Province Culture
+culture = livonian #Was estonian but changed by San Felipe on advice of Morsmessor
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIV
+controller = LIV
+add_core = LIV
+
+#Claimants
+add_core = LVA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

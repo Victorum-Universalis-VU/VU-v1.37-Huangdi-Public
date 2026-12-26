@@ -1,0 +1,45 @@
+#8026 - Alava
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vitoria"
+is_city = yes
+
+#Province Culture
+culture = basque
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cider #sidra, especially liked in the Basuque country
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALV			# Alava lordship alive in 1215 (Cofradia de Arriaga, Castile's vu_castilian_lordship)
+controller = ALV
+add_core = ALV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1350.1.1 = {
+    add_core = CAS
+}
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = CAS
+}

@@ -1,0 +1,59 @@
+# VU ToR: sprites for vu_asian_tributary_state and vu_hindu_samanta (2026-12)
+# Icons: original VU-style art made for these two types.
+spriteTypes = {
+    #Asian Tributary Realm
+    spriteType = {
+        name = "GFX_icon_vu_asian_tributary_state"
+        texturefile = "gfx/interface/chinese_subjects/icon_vu_asian_tributary_state.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_vu_asian_tributary_state"
+        texturefile = "gfx/interface/chinese_subjects/icon_diplomacy_lead_vu_asian_tributary_state.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_vu_asian_tributary_state"
+        texturefile = "gfx/interface/chinese_subjects/icon_diplomacy_am_vu_asian_tributary_state.dds"
+    }
+
+    #Hindu Samanta
+    spriteType = {
+        name = "GFX_icon_vu_hindu_samanta"
+        texturefile = "gfx/interface/hindu_subjects/icon_hindu_samanta.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_vu_hindu_samanta"
+        texturefile = "gfx/interface/hindu_subjects/icon_diplomacy_lead_hindu_samanta.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_vu_hindu_samanta"
+        texturefile = "gfx/interface/hindu_subjects/icon_diplomacy_am_hindu_samanta.dds"
+    }
+
+    #Tusi (native chieftaincy; icons made for VU, 2026-12)
+    spriteType = {
+        name = "GFX_icon_vu_tusi_chiefdom"
+        texturefile = "gfx/interface/chinese_subjects/icon_tusi_chiefdom.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_vu_tusi_chiefdom"
+        texturefile = "gfx/interface/chinese_subjects/icon_diplomacy_lead_tusi_chiefdom.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_vu_tusi_chiefdom"
+        texturefile = "gfx/interface/chinese_subjects/icon_diplomacy_am_tusi_chiefdom.dds"
+    }
+
+    #Steppe Tribe (icons made for VU, 2026-12)
+    spriteType = {
+        name = "GFX_icon_vu_steppe_tribe"
+        texturefile = "gfx/interface/mongolian_subjects/icon_steppe_tribe.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_vu_steppe_tribe"
+        texturefile = "gfx/interface/mongolian_subjects/icon_diplomacy_lead_steppe_tribe.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_vu_steppe_tribe"
+        texturefile = "gfx/interface/mongolian_subjects/icon_diplomacy_am_steppe_tribe.dds"
+    }
+}

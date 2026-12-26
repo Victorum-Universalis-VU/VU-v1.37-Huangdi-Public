@@ -1,0 +1,25 @@
+SOS_advanced_tactics = {
+	icon = "king"
+	allow_normal_conversion = yes
+	potential = {
+		OR = { #VU 2026-10-15 (Modus): subjects see no alternative Power-Structure reforms until independent
+			AND = { vu_is_tier1_locked_subject = yes has_reform = SOS_advanced_tactics }
+			AND = {
+				NOT = { vu_is_tier1_locked_subject = yes }
+				has_country_flag = SOS_can_fabricate_states
+				has_dlc = "Third Rome"
+	
+			}
+		}
+	}
+
+	modifiers = {
+		spy_offence = 0.25
+		fabricate_claims_cost = -0.25
+	}
+
+	conditional = {
+		allow = { has_dlc = "Third Rome" }
+		claim_states = yes
+	}
+}

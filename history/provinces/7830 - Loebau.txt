@@ -1,0 +1,33 @@
+#7830 - Lubawa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Löbau"
+is_city = yes
+
+#Province Culture
+culture = prussian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KLL
+controller = KLL
+add_core = KLL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

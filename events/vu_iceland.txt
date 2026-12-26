@@ -1,0 +1,208 @@
+namespace = vu_iceland
+
+########################################################################################
+# THE STURLUNG ERA -- how Norway swallowed Iceland
+#
+# Every piece of this is already sitting in the mod, which is why the chain exists:
+#   * ICE's ruler at the 1215 bookmark is SNORRI STURLUSON, elected Lawspeaker of the
+#     Althing in 1215 -- author of the Prose Edda and Heimskringla.
+#   * NOR's heir is HAAKON HAAKONSSON, who becomes king in 1217 (vu_norway.1).
+#   * At 1444, NOR -> ICE (vu_norwegian_duchy) is already in Scandinavian_alliances.txt.
+#
+# This is what happens in between. The Commonwealth does not fall to an invasion. It is
+# eaten from the inside by its own chieftains, and the man who starts it is the one the
+# player is currently controlling.
+#
+#   .1  1218-20   SNORRI SWEARS. In Norway he becomes King Haakon's lendmadr -- his liegeman
+#                 -- and promises to bring Iceland under the Norwegian crown. He goes home
+#                 and does nothing about it for twenty years.
+#   .2  1238.8.21 ORLYGSSTADIR. The largest battle ever fought in Iceland. Snorri's brother
+#                 Sighvatur and his nephew Sturla are killed by Kolbeinn ungi and GISSUR
+#                 THORVALDSSON. The Sturlungar are broken.
+#   .3  1241.9.23 REYKHOLT. Haakon sends Gissur a secret letter: take Snorri, or kill him.
+#                 Gissur brings seventy men. Snorri dies in his own cellar.
+#   .4  1262-64   THE OLD COVENANT. The chieftains swear to Haakon. Three hundred and thirty
+#                 years of Commonwealth end on a piece of parchment. It is named after the
+#                 man who killed Snorri.
+########################################################################################
+
+# ---------------------------------------------------------------- 1218: Snorri swears
+country_event = {
+	id = vu_iceland.1
+	title = "vu_iceland.1.t"
+	desc = "vu_iceland.1.d"
+	picture = "vu_iceland_snorri_swears_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 12 }
+
+	trigger = {
+		tag = ICE
+		is_year = 1218
+		NOT = { is_year = 1223 }
+		exists = NOR
+		is_subject = no
+	}
+
+	option = {
+		# Take the title. Promise him the island. Go home and forget it.
+		name = "vu_iceland.1.a"
+		add_prestige = 10
+		add_dip_power = 50
+		add_country_modifier = {
+			name = vu_snorri_the_kings_man
+			duration = -1
+		}
+		hidden_effect = {
+			set_country_flag = vu_snorri_swore_to_haakon
+			set_global_flag = vu_sturlung_era_begun
+			if = {
+				limit = { exists = NOR }
+				NOR = { add_claim = 370 }   # Reykjavik
+			}
+		}
+		ai_chance = { factor = 10 }
+	}
+	option = {
+		# No man is king in Iceland. That is the entire point of Iceland.
+		name = "vu_iceland.1.b"
+		add_prestige = 20
+		add_legitimacy = 10
+		add_stability = -1
+		hidden_effect = {
+			set_country_flag = vu_snorri_refused_haakon
+			set_global_flag = vu_sturlung_era_begun
+		}
+		ai_chance = { factor = 0 }
+	}
+}
+
+# ---------------------------------------------------------------- 1238: Orlygsstadir
+country_event = {
+	id = vu_iceland.2
+	title = "vu_iceland.2.t"
+	desc = "vu_iceland.2.d"
+	picture = "vu_iceland_orlygsstadir_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ICE
+		is_year = 1238
+		NOT = { is_year = 1241 }
+		has_global_flag = vu_sturlung_era_begun
+	}
+
+	option = {
+		# My brother is dead. My nephew is dead. And I am the last Sturlung of any weight.
+		name = "vu_iceland.2.a"
+		add_prestige = -20
+		add_stability = -2
+		add_manpower = -3
+		add_country_modifier = {
+			name = vu_the_sturlung_era
+			duration = -1
+		}
+		hidden_effect = {
+			set_global_flag = vu_orlygsstadir_fought
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1241: Reykholt
+country_event = {
+	id = vu_iceland.3
+	title = "vu_iceland.3.t"
+	desc = "vu_iceland.3.d"
+	picture = "vu_iceland_reykholt_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ICE
+		is_year = 1241
+		NOT = { is_year = 1244 }
+		has_global_flag = vu_orlygsstadir_fought
+	}
+
+	option = {
+		# "Eigi skal hoggva." -- Do not strike.
+		name = "vu_iceland.3.a"
+		add_prestige = -25
+		add_stability = -1
+		add_legitimacy = -20
+		kill_ruler = yes
+		hidden_effect = {
+			set_global_flag = vu_snorri_is_dead
+			if = {
+				limit = { exists = NOR }
+				NOR = {
+					add_claim = 370
+					add_prestige = 10
+				}
+			}
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1262: the Old Covenant
+country_event = {
+	id = vu_iceland.4
+	title = "vu_iceland.4.t"
+	desc = "vu_iceland.4.d"
+	picture = "vu_iceland_old_covenant_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 12 }
+
+	trigger = {
+		tag = ICE
+		is_year = 1262
+		NOT = { is_year = 1267 }
+		has_global_flag = vu_snorri_is_dead
+		exists = NOR
+		is_subject = no
+	}
+
+	option = {
+		# Sign it. There is nobody left to fight for, and nothing left to fight with.
+		name = "vu_iceland.4.a"
+		add_prestige = -20
+		add_stability = 2
+		add_legitimacy = -10
+		# THIS is the NOR -> ICE the 1444 bookmark already ships.
+		NOR = {
+			create_subject = {
+				subject_type = vu_norwegian_duchy
+				subject = ICE
+			}
+		}
+		add_country_modifier = {
+			name = vu_the_old_covenant
+			duration = -1
+		}
+		hidden_effect = {
+			set_global_flag = vu_old_covenant_sworn
+		}
+		ai_chance = { factor = 10 }
+	}
+	option = {
+		# Three hundred and thirty years. Not for a king. Not now.
+		name = "vu_iceland.4.b"
+		add_prestige = 25
+		add_legitimacy = 20
+		add_stability = -2
+		add_war_exhaustion = 2
+		hidden_effect = {
+			set_global_flag = vu_old_covenant_sworn
+			set_country_flag = vu_commonwealth_endures
+			if = {
+				limit = { exists = NOR }
+				NOR = { add_casus_belli = { target = ICE type = cb_conquest months = 600 } }
+			}
+		}
+		ai_chance = { factor = 0 }
+	}
+}

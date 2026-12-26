@@ -1,0 +1,655 @@
+# Islamic Subject & Vassalage System - On_Actions - Panthera
+# Additive hooks; zero monthly triggered_modifiers lag - Panthera
+
+on_dependency_gained = {
+	FROM = {
+		if = {
+			limit = {
+				overlord = { religion_group = muslim }
+				vu_is_any_islamic_subject = yes
+			}
+			vu_sync_islamic_subject_after_transition = yes
+		}
+		else_if = {
+			limit = {
+				overlord = { NOT = { religion_group = muslim } }
+				vu_is_any_islamic_subject = yes
+			}
+			vu_convert_islamic_subject_to_vanilla = yes
+		}
+	}
+}
+
+# Clear subject policy flags and Islamic subject state on independence - Panthera
+on_dependency_lost = {
+	FROM = {
+		if = {
+			limit = { is_subject = no }
+			remove_country_modifier = disallowed_to_colonize
+			remove_country_modifier = disallowed_to_convert_culture
+			remove_country_modifier = disallowed_to_declaring_war
+			clr_country_flag = subject_disallowed_to_colonize
+			clr_country_flag = subject_disallowed_to_convert_culture
+			clr_country_flag = subject_disallowed_to_declare_war
+			clr_country_flag = subject_allowed_to_form_nation
+			clr_country_flag = vu_has_active_dawah
+			every_owned_province = {
+				remove_province_modifier = vu_covert_dawah_active
+				remove_province_modifier = vu_covert_dawah_militant
+				remove_province_modifier = vu_dawah_center
+				set_variable = { which = vu_dawah_months_left value = 0 }
+			}
+			vu_clear_islamic_subject_state = yes
+		}
+	}
+}
+
+on_heir_death = {
+	clr_country_flag = vu_heir_educated_islam
+	clr_country_flag = vu_heir_education_active
+}
+
+on_new_monarch = {
+	if = {
+		limit = {
+			is_subject = yes
+			has_country_flag = vu_heir_educated_islam
+			NOT = { religion_group = muslim }
+			overlord = { religion_group = muslim }
+		}
+		clr_country_flag = vu_heir_educated_islam
+		set_ruler_flag = vu_ruler_educated_islam
+		overlord = { save_event_target_as = vu_dawah_sender }
+		country_event = { id = vu_islamic_dawah.3 days = 5 }
+	}
+	if = {
+		limit = {
+			religion_group = muslim
+			any_subject_country = { vu_is_any_islamic_subject = yes }
+		}
+		every_subject_country = {
+			limit = { vu_is_any_islamic_subject = yes }
+			remove_country_modifier = vu_islamic_al_thiqah_charter
+			vu_refresh_subject_loyalty_modifiers = yes
+		}
+		random_subject_country = {
+			limit = {
+				vu_is_any_islamic_subject = yes
+				OR = {
+					is_subject_of_type = islamic_wilayah_r5
+					is_subject_of_type = islamic_wilayah_r6
+					is_subject_of_type = islamic_fief_r5
+					is_subject_of_type = islamic_fief_r6
+					is_subject_of_type = islamic_fief_r7
+				}
+				liberty_desire = 40
+				overlord = {
+					OR = { NOT = { legitimacy_equivalent = 50 } has_regency = yes }
+				}
+			}
+			save_event_target_as = vu_bayah_subject
+			overlord = { country_event = { id = vu_islamic_subj.1 days = 15 } }
+		}
+	}
+}
+
+on_bi_yearly_pulse = {
+	if = {
+		limit = {
+			is_subject = yes
+			overlord = { religion_group = muslim }
+			vu_is_any_islamic_subject = yes
+		}
+		vu_refresh_subject_focus_modifiers = yes
+		vu_refresh_subject_loyalty_modifiers = yes
+	}
+	else_if = {
+		limit = {
+			is_subject = yes
+			overlord = { NOT = { religion_group = muslim } }
+			vu_is_any_islamic_subject = yes
+		}
+		vu_convert_islamic_subject_to_vanilla = yes
+	}
+}
+
+on_five_year_pulse = {
+	if = {
+		limit = {
+			is_subject = yes
+			overlord = {
+				religion_group = muslim
+				OR = {
+					NOT = { has_country_flag = vu_5yr_subj_event_cd }
+					had_country_flag = { flag = vu_5yr_subj_event_cd days = 15 }
+				}
+			}
+			vu_is_any_islamic_subject = yes
+		}
+		# Governor Coup Crisis check - Panthera
+		if = {
+			limit = {
+				OR = {
+					is_subject_of_type = islamic_wilayah_r5
+					is_subject_of_type = islamic_fief_r5
+					is_subject_of_type = islamic_fief_r6
+					is_subject_of_type = islamic_fief_r7
+				}
+				liberty_desire = 50
+				overlord = { OR = { NOT = { legitimacy_equivalent = 50 } is_bankrupt = yes } }
+			}
+			random = {
+				chance = 35
+				save_event_target_as = vu_coup_subject
+				overlord = {
+					clr_country_flag = vu_5yr_subj_event_cd
+					set_country_flag = vu_5yr_subj_event_cd
+					country_event = { id = vu_islamic_subj.2 days = 10 }
+				}
+			}
+		}
+		# Mistreated Frontier Ghazi Revolt check - Panthera
+		if = {
+			limit = {
+				is_subject_of_type = islamic_march
+				OR = { overlord = { NOT = { has_opinion = { who = PREV value = 0 } } } liberty_desire = 50 }
+			}
+			random = {
+				chance = 35
+				save_event_target_as = vu_ghazi_subject
+				overlord = {
+					clr_country_flag = vu_5yr_subj_event_cd
+					set_country_flag = vu_5yr_subj_event_cd
+					country_event = { id = vu_islamic_subj.3 days = 10 }
+				}
+			}
+		}
+		# Muhasaba Audit Pulse (A1 under low ADM overlord) - Panthera
+		if = {
+			limit = {
+				vu_is_islamic_a1_subject = yes
+				OR = { is_subject_of_type = islamic_wilayah_r6 has_reform = islamic_wilayah_economy_reform }
+				overlord = { NOT = { adm = 3 } }
+			}
+			random = {
+				chance = 25
+				save_event_target_as = vu_audit_subject
+				overlord = {
+					clr_country_flag = vu_5yr_subj_event_cd
+					set_country_flag = vu_5yr_subj_event_cd
+					country_event = { id = vu_islamic_subj.4 days = 10 }
+				}
+			}
+		}
+		# Royal Kinship Paradox Pretender Crisis - Panthera
+		if = {
+			limit = {
+				OR = { vu_is_islamic_a1_subject = yes vu_is_islamic_a2_subject = yes }
+				liberty_desire = 50
+				overlord = {
+					NOT = { legitimacy_equivalent = 50 }
+					dynasty = PREV
+				}
+			}
+			random = {
+				chance = 30
+				save_event_target_as = vu_pretender_subject
+				overlord = {
+					clr_country_flag = vu_5yr_subj_event_cd
+					set_country_flag = vu_5yr_subj_event_cd
+					country_event = { id = vu_islamic_subj.6 days = 10 }
+				}
+			}
+		}
+		# Imdad Devastation Relief Pulse - Panthera
+		if = {
+			limit = {
+				OR = { vu_is_islamic_a1_subject = yes vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes vu_is_islamic_dhimmi_or_sulh_subject = yes }
+				any_owned_province = { devastation = 25 }
+			}
+			random = {
+				chance = 25
+				save_event_target_as = vu_imdad_subject
+				overlord = {
+					clr_country_flag = vu_5yr_subj_event_cd
+					set_country_flag = vu_5yr_subj_event_cd
+					country_event = { id = vu_islamic_subj.5 days = 10 }
+				}
+			}
+		}
+	}
+}
+
+on_war_won = {
+	if = {
+		limit = {
+			religion_group = muslim
+			any_subject_country = { vu_is_any_islamic_subject = yes }
+		}
+		every_subject_country = {
+			limit = {
+				OR = { vu_is_islamic_a1_subject = yes vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+			}
+			add_country_modifier = { name = vu_islamic_dyn_victors_aura duration = 1825 }
+			vu_refresh_subject_focus_modifiers = yes
+		}
+	}
+}
+
+on_war_lost = {
+	if = {
+		limit = {
+			religion_group = muslim
+			any_subject_country = { vu_is_any_islamic_subject = yes }
+		}
+		every_subject_country = {
+			limit = {
+				OR = { vu_is_islamic_a1_subject = yes vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes vu_is_islamic_a4_subject = yes }
+			}
+			add_country_modifier = { name = vu_islamic_dyn_shattered_prestige duration = 1825 }
+			vu_refresh_subject_focus_modifiers = yes
+		}
+	}
+}
+
+on_religion_change = {
+	if = {
+		limit = {
+			NOT = { religion_group = muslim }
+			any_subject_country = { vu_is_any_islamic_subject = yes }
+		}
+		every_subject_country = {
+			limit = { vu_is_any_islamic_subject = yes }
+			vu_convert_islamic_subject_to_vanilla = yes
+		}
+	}
+	else_if = {
+		limit = {
+			is_subject = yes
+			overlord = { religion_group = muslim }
+		}
+		if = {
+			limit = {
+				NOT = { religion_group = muslim }
+				OR = {
+					vu_is_islamic_a1_subject = yes
+					vu_is_islamic_a2_subject = yes
+					vu_is_islamic_a3_subject = yes
+					vu_is_islamic_a4_subject = yes
+					is_subject_of_type = islamic_march
+					is_subject_of_type = islamic_tribal_confederacy
+					is_subject_of_type = islamic_corsair_regency
+					is_subject_of_type = islamic_protected_caliphate
+				}
+			}
+			if = {
+				limit = { tag = PAP }
+				overlord = { create_subject = { subject_type = islamic_dhimmi_papacy subject = PREV } }
+			}
+			else_if = {
+				limit = { vu_is_islamic_a4_subject = yes }
+				if = { limit = { government_rank = 7 } overlord = { create_subject = { subject_type = islamic_ahd_tributary subject = PREV } } }
+				else = { overlord = { create_subject = { subject_type = islamic_sulh_tributary subject = PREV } } }
+			}
+			else_if = {
+				limit = {
+					OR = {
+						government_rank = 5
+						vu_is_islamic_a3_subject = yes
+						is_subject_of_type = islamic_march
+						is_subject_of_type = islamic_tribal_confederacy
+						is_subject_of_type = islamic_corsair_regency
+						is_subject_of_type = islamic_protected_caliphate
+					}
+				}
+				overlord = { create_subject = { subject_type = islamic_dhimmi_vassal subject = PREV } }
+			}
+			else = {
+				if = { limit = { government_rank = 4 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r4 subject = PREV } } }
+				else_if = { limit = { government_rank = 3 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r3 subject = PREV } } }
+				else_if = { limit = { government_rank = 2 } overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r2 subject = PREV } } }
+				else = { overlord = { create_subject = { subject_type = islamic_dhimmi_kharaj_r1 subject = PREV } } }
+			}
+			vu_sync_islamic_subject_after_transition = yes
+		}
+		else_if = {
+			limit = {
+				religion_group = muslim
+				OR = { vu_is_islamic_dhimmi_or_sulh_subject = yes is_subject_of_type = islamic_dhimmi_papacy }
+			}
+			if = {
+				limit = { OR = { is_subject_of_type = islamic_sulh_tributary is_subject_of_type = islamic_ahd_tributary } }
+				if = { limit = { government_rank = 8 } overlord = { create_subject = { subject_type = islamic_trib_r8 subject = PREV } } }
+				else_if = { limit = { government_rank = 7 } overlord = { create_subject = { subject_type = islamic_trib_r7 subject = PREV } } }
+				else_if = { limit = { government_rank = 6 } overlord = { create_subject = { subject_type = islamic_trib_r6 subject = PREV } } }
+				else_if = { limit = { government_rank = 5 } overlord = { create_subject = { subject_type = islamic_trib_r5 subject = PREV } } }
+				else_if = { limit = { government_rank = 4 } overlord = { create_subject = { subject_type = islamic_trib_r4 subject = PREV } } }
+				else_if = { limit = { government_rank = 3 } overlord = { create_subject = { subject_type = islamic_trib_r3 subject = PREV } } }
+				else_if = { limit = { government_rank = 2 } overlord = { create_subject = { subject_type = islamic_trib_r2 subject = PREV } } }
+				else = { overlord = { create_subject = { subject_type = islamic_trib_r1 subject = PREV } } }
+			}
+			else_if = {
+				limit = { is_subject_of_type = islamic_dhimmi_vassal }
+				if = { limit = { government_rank = 7 } overlord = { create_subject = { subject_type = vu_islamic_taifa subject = PREV } } }
+				else_if = { limit = { government_rank = 6 } overlord = { create_subject = { subject_type = vu_islamic_sultanate subject = PREV } } }
+				else_if = { limit = { government_rank = 5 } overlord = { create_subject = { subject_type = vu_islamic_emirate subject = PREV } } }
+				else_if = { limit = { government_rank = 4 } overlord = { create_subject = { subject_type = vu_islamic_sharifate subject = PREV } } }
+				else_if = { limit = { government_rank = 3 } overlord = { create_subject = { subject_type = vu_islamic_sheikdom subject = PREV } } }
+				else_if = { limit = { government_rank = 2 } overlord = { create_subject = { subject_type = vu_islamic_grand_muftate subject = PREV } } }
+				else = { overlord = { create_subject = { subject_type = vu_islamic_imamate subject = PREV } } }
+			}
+			else = {
+				if = { limit = { government_rank = 6 } overlord = { create_subject = { subject_type = islamic_fief_r6 subject = PREV } } }
+				else_if = { limit = { government_rank = 5 } overlord = { create_subject = { subject_type = islamic_fief_r5 subject = PREV } } }
+				else_if = { limit = { government_rank = 4 } overlord = { create_subject = { subject_type = islamic_fief_r4 subject = PREV } } }
+				else_if = { limit = { government_rank = 3 } overlord = { create_subject = { subject_type = islamic_fief_r3 subject = PREV } } }
+				else_if = { limit = { government_rank = 2 } overlord = { create_subject = { subject_type = islamic_fief_r2 subject = PREV } } }
+				else = { overlord = { create_subject = { subject_type = islamic_fief_r1 subject = PREV } } }
+			}
+			vu_sync_islamic_subject_after_transition = yes
+		}
+	}
+	# Clear Dawah if target converted to Islam early, or clear Dawah Center if owner left Islam - Panthera
+	if = {
+		limit = { religion_group = muslim }
+		clr_country_flag = vu_has_active_dawah
+		clr_country_flag = vu_heir_education_active
+		clr_country_flag = vu_heir_educated_islam
+		every_known_country = {
+			limit = {
+				religion_group = muslim
+				ROOT = { has_country_flag = vu_dawah_from_@PREV }
+			}
+			ROOT = { clr_country_flag = vu_dawah_from_@PREV }
+		}
+		every_owned_province = {
+			remove_province_modifier = vu_covert_dawah_active
+			remove_province_modifier = vu_covert_dawah_militant
+			set_variable = { which = vu_dawah_months_left value = 0 }
+		}
+	}
+	else = {
+		every_owned_province = {
+			remove_province_modifier = vu_dawah_center
+		}
+	}
+}
+
+on_government_change = {
+	if = {
+		limit = {
+			is_subject = yes
+			religion_group = muslim
+			overlord = { religion_group = muslim }
+		}
+		if = {
+			limit = {
+				government = tribal
+				OR = { vu_is_islamic_a1_subject = yes vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes }
+			}
+			overlord = { create_subject = { subject_type = islamic_tribal_confederacy subject = PREV } }
+			vu_sync_islamic_subject_after_transition = yes
+		}
+		else_if = {
+			limit = {
+				has_reform = pirate_republic_reform
+				OR = { vu_is_islamic_a1_subject = yes vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes }
+			}
+			overlord = { create_subject = { subject_type = islamic_corsair_regency subject = PREV } }
+			vu_sync_islamic_subject_after_transition = yes
+		}
+		else_if = {
+			limit = {
+				is_subject_of_type = islamic_tribal_confederacy
+				NOT = { government = tribal }
+			}
+			if = { limit = { government_rank = 8 } overlord = { create_subject = { subject_type = vu_islamic_malikate subject = PREV } } }
+			else_if = { limit = { government_rank = 7 } overlord = { create_subject = { subject_type = islamic_fief_r7 subject = PREV } } }
+			else_if = { limit = { government_rank = 6 } overlord = { create_subject = { subject_type = islamic_fief_r6 subject = PREV } } }
+			else_if = { limit = { government_rank = 5 } overlord = { create_subject = { subject_type = islamic_fief_r5 subject = PREV } } }
+			else_if = { limit = { government_rank = 4 } overlord = { create_subject = { subject_type = islamic_fief_r4 subject = PREV } } }
+			else_if = { limit = { government_rank = 3 } overlord = { create_subject = { subject_type = islamic_fief_r3 subject = PREV } } }
+			else_if = { limit = { government_rank = 2 } overlord = { create_subject = { subject_type = islamic_fief_r2 subject = PREV } } }
+			else = { overlord = { create_subject = { subject_type = islamic_fief_r1 subject = PREV } } }
+			vu_sync_islamic_subject_after_transition = yes
+		}
+		else_if = {
+			limit = {
+				is_subject_of_type = islamic_corsair_regency
+				NOT = { has_reform = pirate_republic_reform }
+			}
+			if = { limit = { government_rank = 8 } overlord = { create_subject = { subject_type = vu_islamic_malikate subject = PREV } } }
+			else_if = { limit = { government_rank = 7 } overlord = { create_subject = { subject_type = islamic_fief_r7 subject = PREV } } }
+			else_if = { limit = { government_rank = 6 } overlord = { create_subject = { subject_type = islamic_fief_r6 subject = PREV } } }
+			else_if = { limit = { government_rank = 5 } overlord = { create_subject = { subject_type = islamic_fief_r5 subject = PREV } } }
+			else_if = { limit = { government_rank = 4 } overlord = { create_subject = { subject_type = islamic_fief_r4 subject = PREV } } }
+			else_if = { limit = { government_rank = 3 } overlord = { create_subject = { subject_type = islamic_fief_r3 subject = PREV } } }
+			else_if = { limit = { government_rank = 2 } overlord = { create_subject = { subject_type = islamic_fief_r2 subject = PREV } } }
+			else = { overlord = { create_subject = { subject_type = islamic_fief_r1 subject = PREV } } }
+			vu_sync_islamic_subject_after_transition = yes
+		}
+	}
+}
+
+on_province_owner_change = {
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = vu_covert_dawah_active
+				has_province_modifier = vu_covert_dawah_militant
+			}
+		}
+		remove_province_modifier = vu_covert_dawah_active
+		remove_province_modifier = vu_covert_dawah_militant
+		set_variable = { which = vu_dawah_months_left value = 0 }
+		FROM = {
+			if = {
+				limit = {
+					NOT = {
+						any_owned_province = {
+							OR = {
+								has_province_modifier = vu_covert_dawah_active
+								has_province_modifier = vu_covert_dawah_militant
+							}
+						}
+					}
+				}
+				every_known_country = {
+					limit = {
+						religion_group = muslim
+						FROM = { has_country_flag = vu_dawah_from_@PREV }
+					}
+					FROM = { clr_country_flag = vu_dawah_from_@PREV }
+				}
+			}
+		}
+	}
+	if = {
+		limit = { has_province_modifier = vu_dawah_center }
+		remove_province_modifier = vu_dawah_center
+	}
+}
+
+# Clear Dawah modifiers immediately when a province converts - Panthera
+on_province_religion_converted = {
+	if = {
+		limit = {
+			religion_group = muslim
+			OR = {
+				has_province_modifier = vu_covert_dawah_active
+				has_province_modifier = vu_covert_dawah_militant
+			}
+		}
+		remove_province_modifier = vu_covert_dawah_active
+		remove_province_modifier = vu_covert_dawah_militant
+		set_variable = { which = vu_dawah_months_left value = 0 }
+	}
+	if = {
+		limit = {
+			has_province_modifier = vu_dawah_center
+			NOT = { religion_group = muslim }
+		}
+		remove_province_modifier = vu_dawah_center
+	}
+}
+
+# Monthly Dawah Conversion Ticker (only runs on subjects with active Dawah) - Panthera
+on_monthly_pulse = {
+	if = {
+		limit = { has_country_flag = vu_has_active_dawah }
+		every_owned_province = {
+			limit = { has_province_modifier = vu_covert_dawah_active }
+			vu_tick_dawah_province_progress = yes
+		}
+		if = {
+			limit = { NOT = { any_owned_province = { has_province_modifier = vu_covert_dawah_active } } }
+			clr_country_flag = vu_has_active_dawah
+		}
+	}
+}
+
+# Regional Dawah Center yearly pulse - Panthera
+on_yearly_pulse = {
+	if = {
+		limit = {
+			religion_group = muslim
+			any_subject_country = {
+				NOT = { religion_group = muslim }
+				any_owned_province = {
+					NOT = { religion_group = muslim }
+					NOT = { has_province_modifier = religious_zeal_at_conv }
+				}
+			}
+			OR = {
+				any_owned_province = {
+					religion_group = muslim
+					has_province_modifier = vu_dawah_center
+					has_province_flag = vu_dawah_center_of_@ROOT
+				}
+				any_subject_country = {
+					religion_group = muslim
+					any_owned_province = {
+						religion_group = muslim
+						has_province_modifier = vu_dawah_center
+						has_province_flag = vu_dawah_center_of_@ROOT
+					}
+				}
+			}
+		}
+		country_event = { id = vu_islamic_dawah.4 }
+	}
+	if = {
+		limit = {
+			ai = no
+			religion_group = muslim
+			OR = {
+				NOT = { has_country_flag = vu_dawah_flavor_cd }
+				had_country_flag = { flag = vu_dawah_flavor_cd days = 1095 }
+			}
+		}
+		if = {
+			limit = {
+				any_subject_country = {
+					OR = { vu_is_islamic_kharajiyya_subject = yes is_subject_of_type = islamic_dhimmi_vassal }
+					has_country_flag = vu_has_active_dawah
+					num_of_owned_provinces_with = { value = 3 religion_group = muslim }
+					any_owned_province = {
+						NOT = { religion_group = muslim }
+						NOT = { has_province_modifier = religious_zeal_at_conv }
+					}
+				}
+			}
+			random = {
+				chance = 25
+				clr_country_flag = vu_dawah_flavor_cd
+				set_country_flag = vu_dawah_flavor_cd
+				country_event = { id = vu_islamic_dawah.17 days = 15 }
+			}
+		}
+		else_if = {
+			limit = {
+				any_subject_country = {
+					religion_group = pagan
+					has_country_flag = vu_has_active_dawah
+					any_owned_province = { has_province_modifier = vu_covert_dawah_active }
+				}
+			}
+			random = {
+				chance = 25
+				clr_country_flag = vu_dawah_flavor_cd
+				set_country_flag = vu_dawah_flavor_cd
+				country_event = { id = vu_islamic_dawah.21 days = 15 }
+			}
+		}
+		else_if = {
+			limit = {
+				any_subject_country = {
+					OR = { religion_group = dharmic religion_group = eastern }
+					has_country_flag = vu_has_active_dawah
+					any_owned_province = { has_province_modifier = vu_covert_dawah_active }
+				}
+			}
+			random = {
+				chance = 25
+				clr_country_flag = vu_dawah_flavor_cd
+				set_country_flag = vu_dawah_flavor_cd
+				country_event = { id = vu_islamic_dawah.22 days = 15 }
+			}
+		}
+		else_if = {
+			limit = {
+				any_subject_country = {
+					OR = { religion_group = christian religion_group = jewish religion_group = zoroastrian }
+					has_country_flag = vu_has_active_dawah
+					any_owned_province = { has_province_modifier = vu_covert_dawah_active }
+				}
+			}
+			random = {
+				chance = 25
+				clr_country_flag = vu_dawah_flavor_cd
+				set_country_flag = vu_dawah_flavor_cd
+				country_event = { id = vu_islamic_dawah.20 days = 15 }
+			}
+		}
+		else_if = {
+			limit = {
+				any_subject_country = {
+					NOT = { religion_group = muslim }
+					has_country_flag = vu_has_active_dawah
+					any_owned_province = { has_province_modifier = vu_covert_dawah_active }
+				}
+			}
+			random = {
+				chance = 25
+				clr_country_flag = vu_dawah_flavor_cd
+				set_country_flag = vu_dawah_flavor_cd
+				country_event = { id = vu_islamic_dawah.16 days = 15 }
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					any_owned_province = {
+						religion_group = muslim
+						has_province_modifier = vu_dawah_center
+						has_province_flag = vu_dawah_center_of_@ROOT
+					}
+					any_subject_country = {
+						religion_group = muslim
+						any_owned_province = {
+							religion_group = muslim
+							has_province_modifier = vu_dawah_center
+							has_province_flag = vu_dawah_center_of_@ROOT
+						}
+					}
+				}
+			}
+			random = {
+				chance = 25
+				clr_country_flag = vu_dawah_flavor_cd
+				set_country_flag = vu_dawah_flavor_cd
+				country_event = { id = vu_islamic_dawah.15 days = 15 }
+			}
+		}
+	}
+}

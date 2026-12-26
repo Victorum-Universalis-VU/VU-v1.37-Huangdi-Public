@@ -1,0 +1,42 @@
+#3346 - Makhachkala
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Makhackala"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = kumyk
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = DAG
+add_core = TRR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 4
+base_manpower = 4 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = GAZ controller = GAZ add_core = GAZ add_local_autonomy = 60 }

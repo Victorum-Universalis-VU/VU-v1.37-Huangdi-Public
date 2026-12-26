@@ -1,0 +1,51 @@
+#150 - Pleven
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pleven"
+is_city = yes
+
+#Province Culture
+culture = bulgarian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = silver
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BUL
+controller = BUL
+add_core = BUL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 3
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR } # Turkish territorial lands - By San Felipe

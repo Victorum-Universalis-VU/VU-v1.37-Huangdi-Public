@@ -1,0 +1,46 @@
+#4331 - Kazerun
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kazerun"
+is_city = yes
+
+#Province Culture
+culture = qashqai
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fruit #and cotton and Dates
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = TIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Royal Citadel has existed here since 3rd Century
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = FRS controller = FRS add_core = FRS }

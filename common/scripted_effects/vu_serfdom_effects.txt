@@ -1,0 +1,48 @@
+# VU serfdom - see events/vu_pop_influence_events.txt (vu_pop_influence.5-.10)
+
+# Country: the peasants become serfs bound to the land
+vu_serfdom_establish = {
+	set_country_flag = vu_serfs_1
+	clr_country_flag = vu_serfs_2
+	remove_country_modifier = vu_declining_serfdom
+	add_country_modifier = { name = vu_manorial_serfdom duration = -1 }
+}
+
+# Country: serfdom loosens into free tenancy, labour dues commuted to rents
+vu_serfdom_decline = {
+	clr_country_flag = vu_serfs_1
+	set_country_flag = vu_serfs_2
+	remove_country_modifier = vu_manorial_serfdom
+	add_country_modifier = { name = vu_declining_serfdom duration = -1 }
+}
+
+# Country: the second serfdom - the lords bind the peasants to grow grain for export
+vu_serfdom_second = {
+	set_country_flag = vu_serfs_1
+	set_country_flag = vu_second_serfdom
+	clr_country_flag = vu_serfs_2
+	remove_country_modifier = vu_manorial_serfdom
+	remove_country_modifier = vu_declining_serfdom
+	add_country_modifier = { name = vu_second_serfdom duration = -1 }
+}
+
+# Country: serfdom is abolished. Also ends the Russian serfdom privileges (they need NOT liberated_peasants)
+# and VU's Establish Serfdom privilege.
+vu_serfdom_abolish = {
+	clr_country_flag = vu_serfs_1
+	clr_country_flag = vu_serfs_2
+	clr_country_flag = vu_serfs_revolt
+	clr_country_flag = vu_second_serfdom
+	clr_country_flag = enserfed_peasants
+	set_country_flag = vu_serfs_free
+	set_country_flag = liberated_peasants
+	remove_country_modifier = vu_manorial_serfdom
+	remove_country_modifier = vu_second_serfdom
+	remove_country_modifier = vu_declining_serfdom
+	remove_country_modifier = enserfed_peasants
+	if = {
+		limit = { has_estate_privilege = estate_nobles_establish_serfdom }
+		remove_estate_privilege = estate_nobles_establish_serfdom
+	}
+	add_country_modifier = { name = vu_free_peasantry duration = -1 }
+}

@@ -1,0 +1,67 @@
+#207 - Asturias
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oviedo" 
+is_city = yes
+
+#Province Culture
+culture = asturian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AB0
+controller = AB0
+add_core = AB0
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 2
+
+#Commerce
+center_of_trade = 2
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+town_hall = yes
+cathedral = yes
+marketplace = yes
+road_system = yes
+barracks = yes
+training_fields = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = {
+    add_core = LON
+}
+1350.1.1 = {
+    #culture = castillian
+    add_core = CAS
+}
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = CAS
+}

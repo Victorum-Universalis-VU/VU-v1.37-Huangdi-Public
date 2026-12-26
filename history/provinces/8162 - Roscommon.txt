@@ -1,0 +1,44 @@
+#8162 - Roscommon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Castlerea"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ECO
+controller = ECO
+add_core = ECO
+
+#Claimants
+add_core = ANI
+add_core = ENG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1291.1.1 = {
+	capital = "An Caisleán Riabhach"
+}

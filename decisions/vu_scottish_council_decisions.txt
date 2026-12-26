@@ -1,0 +1,121 @@
+#VU - The Scottish council stages (Darth Modus, 2026-10-30). Tier-2 swaps with the Three Estates
+# (vu_sco_three_estates_reform), each open only inside its historical window (Modus, 2026-10-14):
+#   Lords of the Articles  1450-1639 and 1660-1689 (early 1450s; abolished 1640 by the Covenanters,
+#                          revived 1660, abolished for good on 8 May 1690)
+#   Committee of Estates   1640-1651 (the Covenanters' government until Alyth, 28 August 1651)
+# Each returns to the Three Estates by its own decision. Remove the old reform first, then add the new one.
+
+country_decisions = {
+
+	vu_sco_appoint_lords_of_the_articles = {
+		color = { 110 0 140 } #same purple as the other Parliament decisions
+		major = yes
+		potential = {
+			tag = SCO
+			has_reform = vu_sco_three_estates_reform
+			is_year = 1450
+			OR = {
+				NOT = { is_year = 1640 }
+				AND = {
+					is_year = 1660
+					NOT = { is_year = 1690 }
+				}
+			}
+		}
+		allow = {
+			has_reform = vu_sco_three_estates_reform
+		}
+		effect = {
+			add_legitimacy = 10
+			set_country_flag = vu_sco_lords_of_the_articles_appointed
+			remove_government_reform = vu_sco_three_estates_reform
+			add_government_reform = vu_sco_lords_of_the_articles_reform
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	vu_sco_abolish_lords_of_the_articles = {
+		color = { 110 0 140 }
+		potential = {
+			has_reform = vu_sco_lords_of_the_articles_reform
+		}
+		allow = {
+			has_reform = vu_sco_lords_of_the_articles_reform
+		}
+		effect = {
+			add_prestige = 10
+			remove_government_reform = vu_sco_lords_of_the_articles_reform
+			clr_country_flag = vu_sco_lords_of_the_articles_appointed
+			add_government_reform = vu_sco_three_estates_reform
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0 #VU 2026-12: add is not valid in ai_will_do here
+				NOT = { is_year = 1690 } #the AI follows history: the Claim of Right settlement abolished them in 1690
+			}
+		}
+	}
+
+	vu_sco_form_committee_of_estates = {
+		color = { 110 0 140 }
+		major = yes
+		potential = {
+			tag = SCO
+			is_year = 1640
+			NOT = { is_year = 1652 }
+			OR = {
+				has_reform = vu_sco_three_estates_reform
+				has_reform = vu_sco_lords_of_the_articles_reform
+			}
+		}
+		allow = {
+			OR = {
+				has_reform = vu_sco_three_estates_reform
+				has_reform = vu_sco_lords_of_the_articles_reform
+			}
+		}
+		effect = {
+			add_mil_power = 50
+			set_country_flag = vu_sco_committee_of_estates_formed
+			if = {
+				limit = { has_reform = vu_sco_lords_of_the_articles_reform }
+				remove_government_reform = vu_sco_lords_of_the_articles_reform
+				clr_country_flag = vu_sco_lords_of_the_articles_appointed
+			}
+			if = {
+				limit = { has_reform = vu_sco_three_estates_reform }
+				remove_government_reform = vu_sco_three_estates_reform
+			}
+			add_government_reform = vu_sco_committee_of_estates_reform
+		}
+		ai_will_do = {
+			factor = 0.5
+		}
+	}
+
+	vu_sco_restore_the_three_estates = {
+		color = { 110 0 140 }
+		potential = {
+			has_reform = vu_sco_committee_of_estates_reform
+		}
+		allow = {
+			has_reform = vu_sco_committee_of_estates_reform
+		}
+		effect = {
+			add_legitimacy = 10
+			remove_government_reform = vu_sco_committee_of_estates_reform
+			clr_country_flag = vu_sco_committee_of_estates_formed
+			add_government_reform = vu_sco_three_estates_reform
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0 #VU 2026-12: add is not valid in ai_will_do here
+				NOT = { is_year = 1652 } #the AI follows history: the Committee fell with Alyth (1651)
+			}
+		}
+	}
+}

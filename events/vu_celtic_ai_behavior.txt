@@ -1,0 +1,16 @@
+###############################################
+# VICTORUM UNIVERSALIS - CELTIC AI BEHAVIOUR
+# AI decision logic for annex/subject choices
+# Updated for VU v1.37.*
+###############################################
+
+namespace = VU_CEL_AI
+
+# NOTE (VU): The former contents of this file were non-functional and have been disabled to
+# stop ~130 parse errors. EU4 has no standalone "AI behaviour template" construct, i_chance
+# cannot be a freestanding object or cross-referenced (e.g. ai_chance = VU_CEL_AI_annex.ai_chance),
+# and option blocks are not valid inside immediate.
+#
+# To implement an annex-vs-subject AI choice properly, put i_chance = { ... } directly inside
+# the option = { } blocks of the real Celtic conquest events (VU_CEL.101-105) in
+# events/vu_celtic_unification_events.txt. No standalone events are needed here.

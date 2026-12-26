@@ -1,0 +1,36 @@
+#7630 - Helmstedt
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Helmstedt"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = paper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BHS
+controller = BHS
+add_core = BHS
+
+#Claimants
+add_core = STO
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

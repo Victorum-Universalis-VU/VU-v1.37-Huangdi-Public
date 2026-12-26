@@ -1,0 +1,1094 @@
+# Islamic Subject System - 156 Cultural Cluster Event Modifiers - Panthera
+# Auto-generated from islamic_subject_reforms_mapping.md Section 2 - Panthera
+
+# 1  Nile Valley - Panthera
+islamic_misri_diwan_reform = {
+	global_tax_modifier = 0.15
+	global_trade_goods_size_modifier = 0.15
+	development_cost = -0.1
+}
+
+# 2  Levant - Panthera
+islamic_levantine_souq_reform = {
+	global_trade_power = 0.15
+	production_efficiency = 0.1
+	defensiveness = 0.1
+}
+
+# 3  Mesopotamia - Panthera
+islamic_mesopotamian_diwan_reform = {
+	production_efficiency = 0.15
+	build_cost = -0.1
+	global_manpower_modifier = 0.1
+}
+
+# 4  Hejaz & Interior - Panthera
+islamic_bedouin_badiya_reform = {
+	cavalry_power = 0.15
+	land_attrition = -0.15
+	hostile_attrition = 0.15
+}
+
+# 5  South & Gulf Arabia - Panthera
+islamic_omani_maritime_reform = {
+	trade_steering = 0.2
+	trade_range_modifier = 0.15
+	global_ship_cost = -0.1
+}
+
+# 6  West & Central Iran - Panthera
+islamic_persian_diwan_reform = {
+	global_trade_goods_size_modifier = 0.15
+	global_tax_modifier = 0.1
+	advisor_cost = -0.1
+}
+
+# 7  Northern Zagros - Panthera
+islamic_kurdish_zagros_reform = {
+	defensiveness = 0.2
+	hostile_attrition = 0.15
+	infantry_power = 0.1
+}
+
+# 8  South Caspian & Shirvan - Panthera
+islamic_caspian_tabari_reform = {
+	defensiveness = 0.15
+	global_trade_goods_size_modifier = 0.15
+	global_trade_power = 0.1
+}
+
+# 9  North Caucasus - Panthera
+islamic_alan_caucasus_reform = {
+	cavalry_power = 0.2
+	defensiveness = 0.15
+	hostile_attrition = 0.1
+}
+
+# 10  Khorasan & Kopet Dagh - Panthera
+islamic_khorasani_marzban_reform = {
+	cavalry_power = 0.15
+	global_manpower_modifier = 0.15
+	leader_land_shock = 10
+}
+
+# 11  Hindu Kush & Oxus - Panthera
+islamic_tajik_oxus_reform = {
+	defensiveness = 0.2
+	manpower_recovery_speed = 0.15
+	production_efficiency = 0.1
+}
+
+# 12  Pashtunistan & East Afghan - Panthera
+islamic_pashtun_khyber_reform = {
+	land_forcelimit_modifier = 0.15
+	hostile_attrition = 0.15
+	infantry_power = 0.1
+}
+
+# 13  Makran & Baluchistan - Panthera
+islamic_baluchi_makran_reform = {
+	hostile_attrition = 0.2
+	land_attrition = -0.15
+	global_trade_power = 0.1
+}
+
+# 14  Anatolia - Panthera
+islamic_turkish_ghazi_reform = {
+	manpower_recovery_speed = 0.15
+	cavalry_power = 0.1
+	land_morale = 0.1
+}
+
+# 15  Bessarabia / Budjak - Panthera
+islamic_gagauz_budjak_reform = {
+	cavalry_power = 0.15
+	global_manpower_modifier = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 16  Atlantic Morocco & Rif - Panthera
+islamic_moroccan_maghreb_reform = {
+	privateer_efficiency = 0.2
+	global_sailors_modifier = 0.15
+	global_trade_power = 0.1
+}
+
+# 17  Interior Atlas - Panthera
+islamic_atlas_zayane_reform = {
+	defensiveness = 0.2
+	hostile_attrition = 0.15
+	cavalry_power = 0.15
+}
+
+# 18  Central Maghreb Tell - Panthera
+islamic_kabylian_tell_reform = {
+	global_sailors_modifier = 0.15
+	defensiveness = 0.15
+	global_trade_power = 0.1
+}
+
+# 19  Algerian Sahara - Panthera
+islamic_mzab_oasis_reform = {
+	global_trade_power = 0.15
+	production_efficiency = 0.15
+	hostile_attrition = 0.15
+}
+
+# 20  Ifriqiya & Tripolitania - Panthera
+islamic_ifriqi_coast_reform = {
+	trade_steering = 0.2
+	global_sailors_modifier = 0.15
+	galley_power = 0.1
+}
+
+# 21  Deep Sahara & Oases - Panthera
+islamic_tuareg_sahara_reform = {
+	hostile_attrition = 0.25
+	land_attrition = -0.2
+	cavalry_power = 0.15
+}
+
+# 22  Northern Meseta & Cantabria - Panthera
+islamic_meseta_mozarabic_reform = {
+	defensiveness = 0.15
+	cavalry_power = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 23  Atlantic Lusitania - Panthera
+islamic_lusitanian_garbi_reform = {
+	trade_range_modifier = 0.15
+	global_sailors_modifier = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 24  EbroPyreneesLevante - Panthera
+islamic_sharqi_aragon_reform = {
+	global_trade_power = 0.15
+	galley_power = 0.15
+	defensiveness = 0.1
+}
+
+# 25  Baetic / Andalus - Panthera
+islamic_baetic_andalusi_reform = {
+	global_trade_goods_size_modifier = 0.15
+	trade_efficiency = 0.15
+	development_cost = -0.1
+}
+
+# 26  Northern Oïl France - Panthera
+islamic_northern_frankish_reform = {
+	global_manpower_modifier = 0.15
+	cavalry_power = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 27  Southern Occitania & Alps - Panthera
+islamic_southern_occitan_reform = {
+	defensiveness = 0.15
+	global_trade_power = 0.1
+	production_efficiency = 0.1
+}
+
+# 28  Mezzogiorno & Med Islands - Panthera
+islamic_sicilian_mezzogiorno_reform = {
+	global_tax_modifier = 0.15
+	global_trade_power = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 29  Po Plain & Apennines - Panthera
+islamic_inland_lombard_reform = {
+	mercenary_cost = -0.15
+	production_efficiency = 0.15
+	defensiveness = 0.15
+}
+
+# 30  Maritime Tyrrhenian & Adriatic - Panthera
+islamic_maritime_italian_reform = {
+	trade_steering = 0.2
+	trade_efficiency = 0.15
+	global_ship_cost = -0.15
+}
+
+# 31  Eastern Alps & Rhaeto-Friulian - Panthera
+islamic_alpine_friulian_reform = {
+	defensiveness = 0.2
+	hostile_attrition = 0.15
+	infantry_power = 0.1
+}
+
+# 32  Hellenic Mainland & Aegean - Panthera
+islamic_hellenic_aegean_reform = {
+	global_sailors_modifier = 0.2
+	global_trade_power = 0.15
+	galley_power = 0.1
+}
+
+# 33  Highland Anatolian Greek - Panthera
+islamic_highland_anatolian_greek_reform = {
+	defensiveness = 0.2
+	global_manpower_modifier = 0.15
+	infantry_power = 0.1
+}
+
+# 34  Black Sea Pontic & Crimea - Panthera
+islamic_pontic_blacksea_reform = {
+	global_trade_power = 0.15
+	defensiveness = 0.15
+	ship_durability = 0.1
+}
+
+# 35  Western & Dinaric South Slavs - Panthera
+islamic_dinaric_slavic_reform = {
+	defensiveness = 0.2
+	global_manpower_modifier = 0.15
+	hostile_attrition = 0.1
+}
+
+# 36  Eastern Balkans / Lower Danube - Panthera
+islamic_lowland_bulgarian_reform = {
+	global_trade_goods_size_modifier = 0.15
+	land_forcelimit_modifier = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 37  Albania - Panthera
+islamic_albanian_gege_reform = {
+	hostile_attrition = 0.25
+	defensiveness = 0.15
+	leader_land_manuever = 10
+}
+
+# 38  Carpathian Basin - Panthera
+islamic_carpathian_magyar_reform = {
+	cavalry_power = 0.2
+	cavalry_cost = -0.1
+	global_manpower_modifier = 0.15
+}
+
+# 39  Wallachia, Moldavia & Carpathian Vlach - Panthera
+islamic_vlach_danubian_reform = {
+	defensiveness = 0.2
+	cavalry_power = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 40  North-West Caucasus - Panthera
+islamic_circassian_caucasus_reform = {
+	cavalry_power = 0.2
+	defensiveness = 0.15
+	hostile_attrition = 0.1
+}
+
+# 41  North-East Caucasus - Panthera
+islamic_dagestani_caucasus_reform = {
+	hostile_attrition = 0.25
+	defensiveness = 0.2
+	infantry_power = 0.1
+}
+
+# 42  South Caucasus / Kartvelia - Panthera
+islamic_kartvelian_caucasus_reform = {
+	defensiveness = 0.15
+	production_efficiency = 0.15
+	global_trade_power = 0.1
+}
+
+# 43  Armenian Highlands & Cilicia - Panthera
+islamic_armenian_highland_reform = {
+	defensiveness = 0.15
+	global_tax_modifier = 0.15
+	garrison_size = 0.1
+}
+
+# 44  Azerbaijan & Arran - Panthera
+islamic_azeri_arran_reform = {
+	cavalry_power = 0.15
+	global_trade_goods_size_modifier = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 45  Pamirs & Badakhshan - Panthera
+islamic_pamiri_mountain_reform = {
+	defensiveness = 0.25
+	hostile_attrition = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 46  Nuristan / Eastern Hindu Kush - Panthera
+islamic_nuristani_hindukush_reform = {
+	hostile_attrition = 0.25
+	infantry_power = 0.15
+	defensiveness = 0.15
+}
+
+# 47  Transoxiana & Syr Darya Steppe - Panthera
+islamic_turkestan_steppe_reform = {
+	cavalry_power = 0.2
+	global_manpower_modifier = 0.15
+	land_attrition = -0.1
+}
+
+# 48  Tian Shan & Tarim Basin - Panthera
+islamic_tarim_tianshan_reform = {
+	global_trade_power = 0.15
+	cavalry_power = 0.15
+	defensiveness = 0.1
+}
+
+# 49  Mongolian Plateau & Gobi - Panthera
+islamic_mongol_steppe_reform = {
+	cavalry_power = 0.25
+	land_forcelimit_modifier = 0.15
+	leader_land_shock = 10
+}
+
+# 50  PonticCaspian & Lower Volga - Panthera
+islamic_crimean_kipchak_reform = {
+	cavalry_power = 0.2
+	global_trade_power = 0.15
+	manpower_recovery_speed = 0.1
+}
+
+# 51  Idel-Ural - Panthera
+islamic_idel_ural_reform = {
+	global_trade_goods_size_modifier = 0.15
+	cavalry_power = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 52  Western Siberia - Panthera
+islamic_siberian_tatar_reform = {
+	hostile_attrition = 0.2
+	production_efficiency = 0.15
+	cavalry_power = 0.1
+}
+
+# 53  Sápmi / Arctic Fennoscandia - Panthera
+islamic_sapmi_arctic_reform = {
+	hostile_attrition = 0.25
+	land_attrition = -0.2
+	global_trade_power = 0.1
+}
+
+# 54  North Baltic & Karelian Finnic - Panthera
+islamic_finnic_karelian_reform = {
+	hostile_attrition = 0.2
+	infantry_power = 0.15
+	production_efficiency = 0.1
+}
+
+# 55  South Baltic Finnic - Panthera
+islamic_estonian_baltic_reform = {
+	global_trade_power = 0.15
+	global_sailors_modifier = 0.15
+	defensiveness = 0.1
+}
+
+# 56  VolgaPermic Finno-Ugric - Panthera
+islamic_volga_permic_reform = {
+	global_trade_goods_size_modifier = 0.15
+	hostile_attrition = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 57  Ob-Ugrian & Samoyedic - Panthera
+islamic_ob_ugrian_reform = {
+	hostile_attrition = 0.25
+	land_attrition = -0.15
+	global_trade_goods_size_modifier = 0.15
+}
+
+# 58  Northern & Central Rus' - Panthera
+islamic_rus_muscovite_reform = {
+	global_manpower_modifier = 0.2
+	land_forcelimit_modifier = 0.15
+	build_cost = -0.1
+}
+
+# 59  Ruthenia, Belarus & Carpathian Rus' - Panthera
+islamic_ruthenian_dnieper_reform = {
+	global_trade_goods_size_modifier = 0.15
+	manpower_recovery_speed = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 60  Pontic Steppe Frontier - Panthera
+islamic_cossack_steppe_reform = {
+	cavalry_power = 0.2
+	land_forcelimit_modifier = 0.15
+	leader_land_shock = 10
+}
+
+# 61  Lechitic Plain - Panthera
+islamic_polish_lechitic_reform = {
+	cavalry_power = 0.2
+	global_manpower_modifier = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 62  BohemianMoravianSlovak - Panthera
+islamic_bohemian_slavic_reform = {
+	production_efficiency = 0.15
+	defensiveness = 0.15
+	infantry_power = 0.1
+}
+
+# 63  Gaelic Ireland & Highlands - Panthera
+islamic_gaelic_celtic_reform = {
+	hostile_attrition = 0.2
+	infantry_power = 0.15
+	defensiveness = 0.1
+}
+
+# 64  Lowland Scotland - Panthera
+islamic_scots_lowland_reform = {
+	global_tax_modifier = 0.15
+	infantry_power = 0.15
+	production_efficiency = 0.1
+}
+
+# 65  Brythonic Britain & Brittany - Panthera
+islamic_brythonic_celtic_reform = {
+	defensiveness = 0.15
+	global_sailors_modifier = 0.15
+	global_trade_power = 0.1
+}
+
+# 66  Galician Celtic - Panthera
+islamic_galician_celtic_reform = {
+	global_sailors_modifier = 0.15
+	defensiveness = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 67  Low Countries & Frisian Coast - Panthera
+islamic_dutch_lowlands_reform = {
+	trade_efficiency = 0.2
+	global_trade_goods_size_modifier = 0.15
+	development_cost = -0.1
+}
+
+# 68  Lower Saxon & North Sea - Panthera
+islamic_lower_saxon_reform = {
+	global_trade_power = 0.15
+	global_tax_modifier = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 69  ElbeOderPrussian Plain - Panthera
+islamic_prussian_elbe_reform = {
+	infantry_power = 0.15
+	discipline = 0.05
+	global_manpower_modifier = 0.1
+}
+
+# 70  Central German Uplands - Panthera
+islamic_rhenish_franconian_reform = {
+	production_efficiency = 0.15
+	defensiveness = 0.15
+	global_trade_power = 0.1
+}
+
+# 71  Upper German & Alpine - Panthera
+islamic_upper_german_alpine_reform = {
+	defensiveness = 0.15
+	infantry_power = 0.15
+	mercenary_cost = -0.1
+}
+
+# 72  Baltic German Enclave - Panthera
+islamic_baltic_german_reform = {
+	global_trade_power = 0.15
+	defensiveness = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 73  Transylvanian Saxon Enclave - Panthera
+islamic_transylvanian_saxon_reform = {
+	defensiveness = 0.2
+	global_trade_goods_size_modifier = 0.15
+	garrison_size = 0.1
+}
+
+# 74  Upper Mesopotamia / Jazira - Panthera
+islamic_jazira_syriac_reform = {
+	defensiveness = 0.15
+	global_tax_modifier = 0.15
+	production_efficiency = 0.1
+}
+
+# 75  Judea & Jewish Diaspora - Panthera
+islamic_hebrew_jerusalem_reform = {
+	global_tax_modifier = 0.15
+	global_trade_power = 0.15
+	advisor_cost = -0.1
+}
+
+# 76  Canary Islands - Panthera
+islamic_guanche_canary_reform = {
+	hostile_attrition = 0.2
+	global_sailors_modifier = 0.15
+	defensiveness = 0.1
+}
+
+# 77  Darfur & Kordofan - Panthera
+islamic_darfur_tunjur_reform = {
+	cavalry_power = 0.15
+	hostile_attrition = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 78  Western Pyrenees / Basque - Panthera
+islamic_basque_navarra_reform = {
+	defensiveness = 0.25
+	hostile_attrition = 0.15
+	global_sailors_modifier = 0.1
+}
+
+# 79  Pindus / Thessalian Vlachs - Panthera
+islamic_aromanian_pindus_reform = {
+	defensiveness = 0.2
+	hostile_attrition = 0.15
+	global_trade_power = 0.1
+}
+
+# 80  South & Inland Baltic - Panthera
+islamic_lithuanian_neman_reform = {
+	cavalry_power = 0.15
+	hostile_attrition = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 81  North & Livonian Baltic - Panthera
+islamic_latvian_livonia_reform = {
+	global_trade_power = 0.15
+	global_sailors_modifier = 0.15
+	defensiveness = 0.1
+}
+
+# 82  Mainland Scandinavia - Panthera
+islamic_nordic_scandinavian_reform = {
+	infantry_power = 0.15
+	global_sailors_modifier = 0.15
+	production_efficiency = 0.1
+}
+
+# 83  North Atlantic Norse - Panthera
+islamic_north_atlantic_norse_reform = {
+	global_sailors_modifier = 0.2
+	naval_forcelimit_modifier = 0.15
+	hostile_attrition = 0.15
+}
+
+# 84  Southern & Midland England - Panthera
+islamic_southern_english_reform = {
+	trade_efficiency = 0.15
+	global_trade_goods_size_modifier = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 85  Northern England - Panthera
+islamic_northern_english_reform = {
+	defensiveness = 0.15
+	infantry_power = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 86  Anglo-Irish March - Panthera
+islamic_anglo_irish_reform = {
+	cavalry_power = 0.15
+	defensiveness = 0.15
+	global_sailors_modifier = 0.1
+}
+
+# 87  Indus & Punjab - Panthera
+islamic_indus_panjabi_reform = {
+	global_manpower_modifier = 0.15
+	cavalry_power = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 88  Kashmir & Himalayas - Panthera
+islamic_himalayan_kashmiri_reform = {
+	defensiveness = 0.2
+	hostile_attrition = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 89  Rajputana, Gujarat & Malwa - Panthera
+islamic_gujarati_rajput_reform = {
+	trade_efficiency = 0.15
+	cavalry_power = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 90  Upper & Middle Doab - Panthera
+islamic_hindustani_doab_reform = {
+	global_tax_modifier = 0.15
+	global_manpower_modifier = 0.15
+	development_cost = -0.1
+}
+
+# 91  Bengal & Brahmaputra - Panthera
+islamic_bengali_delta_reform = {
+	global_trade_goods_size_modifier = 0.2
+	global_trade_power = 0.15
+	global_sailors_modifier = 0.1
+}
+
+# 92  Gondwana & Odisha - Panthera
+islamic_oriya_gondwana_reform = {
+	hostile_attrition = 0.15
+	production_efficiency = 0.15
+	defensiveness = 0.1
+}
+
+# 93  Western Deccan & Konkan - Panthera
+islamic_deccan_marathi_reform = {
+	cavalry_power = 0.15
+	defensiveness = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 94  Tamilakam, Andhra & Lanka - Panthera
+islamic_carnatic_dravidian_reform = {
+	trade_steering = 0.2
+	global_trade_goods_size_modifier = 0.15
+	global_sailors_modifier = 0.1
+}
+
+# 95  Nubia & Upper Nile - Panthera
+islamic_nubian_nile_reform = {
+	global_trade_power = 0.15
+	hostile_attrition = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 96  Ethiopian Highlands - Panthera
+islamic_abyssinian_highland_reform = {
+	defensiveness = 0.2
+	infantry_power = 0.15
+	hostile_attrition = 0.1
+}
+
+# 97  Somali & Afar Horn - Panthera
+islamic_somali_horn_reform = {
+	trade_steering = 0.15
+	global_sailors_modifier = 0.15
+	cavalry_power = 0.1
+}
+
+# 98  Senegambia & Futa Coast - Panthera
+islamic_senegambia_coast_reform = {
+	cavalry_power = 0.15
+	global_trade_power = 0.15
+	global_sailors_modifier = 0.1
+}
+
+# 99  Upper Guinea & Mandinka - Panthera
+islamic_upper_guinea_mande_reform = {
+	hostile_attrition = 0.15
+	global_trade_goods_size_modifier = 0.15
+	defensiveness = 0.1
+}
+
+# 100  Niger Bend & Mossi Savanna - Panthera
+islamic_songhai_niger_reform = {
+	trade_efficiency = 0.15
+	global_manpower_modifier = 0.15
+	land_attrition = -0.1
+}
+
+# 101  Akan & Ivory Rainforest - Panthera
+islamic_akan_rainforest_reform = {
+	global_trade_goods_size_modifier = 0.15
+	hostile_attrition = 0.15
+	global_sailors_modifier = 0.1
+}
+
+# 102  Yoruba, Gbe & Lower Niger - Panthera
+islamic_yoruba_gbe_reform = {
+	global_trade_power = 0.15
+	global_tax_modifier = 0.15
+	infantry_power = 0.1
+}
+
+# 103  Hausaland & Lake Chad - Panthera
+islamic_hausa_bornu_reform = {
+	cavalry_power = 0.15
+	global_trade_power = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 104  Congo Basin & Gabon - Panthera
+islamic_kongo_basin_reform = {
+	hostile_attrition = 0.15
+	production_efficiency = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 105  Angolan Coast & Kunene - Panthera
+islamic_angola_coast_reform = {
+	global_trade_power = 0.15
+	defensiveness = 0.15
+	global_sailors_modifier = 0.1
+}
+
+# 106  LundaChokwe Savanna - Panthera
+islamic_lunda_chokwe_reform = {
+	global_trade_goods_size_modifier = 0.15
+	infantry_power = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 107  Great Lakes & Rift - Panthera
+islamic_great_lakes_reform = {
+	global_manpower_modifier = 0.15
+	defensiveness = 0.15
+	production_efficiency = 0.1
+}
+
+# 108  Swahili Coast - Panthera
+islamic_swahili_coast_reform = {
+	trade_steering = 0.2
+	global_sailors_modifier = 0.15
+	trade_efficiency = 0.1
+}
+
+# 109  Zambezi & Zimbabwe Plateau - Panthera
+islamic_zimbabwe_zambezi_reform = {
+	global_trade_goods_size_modifier = 0.15
+	defensiveness = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 110  NguniTswana Highveld & Natal - Panthera
+islamic_nguni_tswana_reform = {
+	infantry_power = 0.15
+	global_manpower_modifier = 0.15
+	land_morale = 0.1
+}
+
+# 111  Kalahari & Cape Khoisan - Panthera
+islamic_khoisan_kalahari_reform = {
+	hostile_attrition = 0.25
+	land_attrition = -0.15
+	global_trade_power = 0.1
+}
+
+# 112  Madagascar - Panthera
+islamic_malagasy_island_reform = {
+	global_sailors_modifier = 0.15
+	hostile_attrition = 0.15
+	global_trade_power = 0.1
+}
+
+# 113  North China Plain - Panthera
+islamic_north_china_reform = {
+	global_manpower_modifier = 0.15
+	global_tax_modifier = 0.15
+	land_forcelimit_modifier = 0.1
+}
+
+# 114  Jiangnan & Middle Yangtze - Panthera
+islamic_jiangnan_yangtze_reform = {
+	global_trade_goods_size_modifier = 0.15
+	production_efficiency = 0.15
+	development_cost = -0.1
+}
+
+# 115  Lingnan & Southeast Coast - Panthera
+islamic_lingnan_coast_reform = {
+	trade_steering = 0.2
+	global_sailors_modifier = 0.15
+	global_trade_power = 0.1
+}
+
+# 116  Sichuan & Southwest Highlands - Panthera
+islamic_sichuan_southwest_reform = {
+	defensiveness = 0.2
+	hostile_attrition = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 117  Tibetan Plateau & Yunnan - Panthera
+islamic_tibetan_plateau_reform = {
+	defensiveness = 0.25
+	hostile_attrition = 0.15
+	cavalry_power = 0.1
+}
+
+# 118  Manchuria & Amur - Panthera
+islamic_manchu_amur_reform = {
+	cavalry_power = 0.2
+	global_manpower_modifier = 0.15
+	leader_land_shock = 10
+}
+
+# 119  BaikalAltai - Panthera
+islamic_baikal_altai_reform = {
+	cavalry_power = 0.2
+	hostile_attrition = 0.15
+	defensiveness = 0.1
+}
+
+# 120  LenaOkhotsk & Kamchatka - Panthera
+islamic_siberia_tungus_reform = {
+	hostile_attrition = 0.25
+	land_attrition = -0.2
+	global_trade_power = 0.1
+}
+
+# 121  Korean Peninsula - Panthera
+islamic_korean_peninsula_reform = {
+	defensiveness = 0.15
+	infantry_power = 0.15
+	production_efficiency = 0.1
+}
+
+# 122  Japan - Panthera
+islamic_japanese_archipelago_reform = {
+	infantry_power = 0.15
+	global_sailors_modifier = 0.15
+	land_morale = 0.1
+}
+
+# 123  Hokkaido, Kurils & Ryukyu - Panthera
+islamic_ryukyu_ainu_reform = {
+	global_sailors_modifier = 0.2
+	trade_steering = 0.15
+	hostile_attrition = 0.15
+}
+
+# 124  Burma & Irrawaddy - Panthera
+islamic_burma_irrawaddy_reform = {
+	global_manpower_modifier = 0.15
+	hostile_attrition = 0.15
+	infantry_power = 0.1
+}
+
+# 125  TaiMekong Interior - Panthera
+islamic_tai_mekong_reform = {
+	global_trade_goods_size_modifier = 0.15
+	global_tax_modifier = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 126  Vietnam, Champa & Cambodia - Panthera
+islamic_viet_khmer_reform = {
+	defensiveness = 0.15
+	infantry_power = 0.15
+	production_efficiency = 0.1
+}
+
+# 127  Malay Peninsula, Sumatra & Java - Panthera
+islamic_malay_jawa_reform = {
+	trade_steering = 0.2
+	global_trade_goods_size_modifier = 0.15
+	global_sailors_modifier = 0.15
+}
+
+# 128  Borneo / Kalimantan - Panthera
+islamic_borneo_banjar_reform = {
+	global_trade_power = 0.15
+	global_trade_goods_size_modifier = 0.15
+	global_sailors_modifier = 0.1
+}
+
+# 129  Sulawesi & Wallacea - Panthera
+islamic_sulawesi_wallacea_reform = {
+	global_sailors_modifier = 0.2
+	trade_steering = 0.15
+	galley_power = 0.1
+}
+
+# 130  Luzon & Northern Philippines - Panthera
+islamic_luzon_tagalog_reform = {
+	global_sailors_modifier = 0.15
+	defensiveness = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 131  Visayas, Mindanao & Sulu - Panthera
+islamic_visayas_sulu_reform = {
+	privateer_efficiency = 0.2
+	global_sailors_modifier = 0.15
+	galley_power = 0.15
+}
+
+# 132  Formosa / Taiwan - Panthera
+islamic_formosa_taiwan_reform = {
+	hostile_attrition = 0.2
+	global_sailors_modifier = 0.15
+	defensiveness = 0.1
+}
+
+# 133  Australia & Papua - Panthera
+islamic_australia_sahul_reform = {
+	hostile_attrition = 0.2
+	land_attrition = -0.15
+	global_trade_power = 0.1
+}
+
+# 134  Polynesia & Melanesia - Panthera
+islamic_polynesia_moana_reform = {
+	global_sailors_modifier = 0.2
+	naval_forcelimit_modifier = 0.15
+	global_ship_cost = -0.1
+}
+
+# 135  Arctic Tundra - Panthera
+islamic_arctic_inuit_reform = {
+	hostile_attrition = 0.25
+	global_sailors_modifier = 0.15
+	land_attrition = -0.15
+}
+
+# 136  Subarctic Boreal Athabascan - Panthera
+islamic_subarctic_dene_reform = {
+	hostile_attrition = 0.2
+	global_trade_power = 0.15
+	land_attrition = -0.15
+}
+
+# 137  Pacific NW Coast - Panthera
+islamic_pacific_nw_coast_reform = {
+	global_sailors_modifier = 0.2
+	global_trade_power = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 138  Columbia Plateau - Panthera
+islamic_columbia_plateau_reform = {
+	cavalry_power = 0.15
+	defensiveness = 0.15
+	hostile_attrition = 0.1
+}
+
+# 139  California Coast & Valley - Panthera
+islamic_california_valley_reform = {
+	global_trade_goods_size_modifier = 0.15
+	global_sailors_modifier = 0.15
+	global_trade_power = 0.1
+}
+
+# 140  Great Basin - Panthera
+islamic_great_basin_reform = {
+	hostile_attrition = 0.2
+	land_attrition = -0.15
+	cavalry_power = 0.1
+}
+
+# 141  Iroquoian & Appalachian - Panthera
+islamic_iroquoian_appalachian_reform = {
+	defensiveness = 0.15
+	infantry_power = 0.15
+	global_trade_power = 0.1
+}
+
+# 142  Great Lakes Algonquian - Panthera
+islamic_great_lakes_algonquian_reform = {
+	hostile_attrition = 0.15
+	global_trade_power = 0.15
+	production_efficiency = 0.1
+}
+
+# 143  Atlantic Seaboard & St. Lawrence - Panthera
+islamic_atlantic_algonquin_reform = {
+	global_sailors_modifier = 0.15
+	hostile_attrition = 0.15
+	global_trade_power = 0.1
+}
+
+# 144  Southeastern Mississippian - Panthera
+islamic_mississippian_south_reform = {
+	global_trade_goods_size_modifier = 0.15
+	global_manpower_modifier = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 145  Northern Plains - Panthera
+islamic_northern_plains_reform = {
+	cavalry_power = 0.2
+	hostile_attrition = 0.15
+	land_attrition = -0.1
+}
+
+# 146  Central & Southern Plains - Panthera
+islamic_southern_plains_reform = {
+	cavalry_power = 0.2
+	land_forcelimit_modifier = 0.15
+	global_manpower_modifier = 0.1
+}
+
+# 147  Pueblo & Apachean Southwest - Panthera
+islamic_southwest_pueblo_reform = {
+	defensiveness = 0.2
+	hostile_attrition = 0.15
+	land_attrition = -0.1
+}
+
+# 148  Sonoran & Baja Desert - Panthera
+islamic_sonora_baja_reform = {
+	hostile_attrition = 0.2
+	land_attrition = -0.15
+	global_sailors_modifier = 0.1
+}
+
+# 149  Central Mexico / Nahua - Panthera
+islamic_nahua_mexico_reform = {
+	global_tax_modifier = 0.15
+	global_manpower_modifier = 0.15
+	global_trade_goods_size_modifier = 0.1
+}
+
+# 150  Maya - Panthera
+islamic_maya_yucatan_reform = {
+	defensiveness = 0.15
+	global_trade_goods_size_modifier = 0.15
+	hostile_attrition = 0.1
+}
+
+# 151  Circum-Caribbean - Panthera
+islamic_caribbean_taino_reform = {
+	global_sailors_modifier = 0.2
+	global_trade_power = 0.15
+	galley_power = 0.1
+}
+
+# 152  Andean Tawantinsuyu - Panthera
+islamic_andean_tawantinsuyu_reform = {
+	defensiveness = 0.2
+	global_manpower_modifier = 0.15
+	build_cost = -0.1
+}
+
+# 153  Northern Andes & Chibcha - Panthera
+islamic_chibcha_muisca_reform = {
+	global_trade_goods_size_modifier = 0.15
+	defensiveness = 0.15
+	global_tax_modifier = 0.1
+}
+
+# 154  Amazon, Tupí & Chaco - Panthera
+islamic_amazon_tupi_reform = {
+	hostile_attrition = 0.2
+	global_trade_goods_size_modifier = 0.15
+	production_efficiency = 0.1
+}
+
+# 155  Southern Cone - Panthera
+islamic_southern_cone_reform = {
+	infantry_power = 0.15
+	hostile_attrition = 0.15
+	defensiveness = 0.1
+}
+
+# 156 - Universal Frontier Fallback - Panthera
+islamic_frontier_fallback_reform = {
+	global_tax_modifier = 0.10
+	global_manpower_modifier = 0.10
+	global_trade_power = 0.10
+}

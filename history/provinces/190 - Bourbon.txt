@@ -1,0 +1,53 @@
+#190 - Bourbon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Moulins"
+is_city = yes
+
+#Province Culture
+culture = auvergnat_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = AUV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = BOU 
+	controller = BOU 
+	add_core = BOU 
+} # Duchy of Bourbonnais - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = FRA
+}

@@ -1,0 +1,38 @@
+#8675 - Lipis
+
+#Lipis
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kuala Lipis"
+is_city = yes
+
+#Province Culture
+culture = orang_asli
+
+#Province Religion
+religion = pawang
+
+#Province Trade Goods
+trade_goods = gold #Producer of gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PAH
+controller = PAH
+add_core = PAH
+
+#Claimants
+add_core = JOH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

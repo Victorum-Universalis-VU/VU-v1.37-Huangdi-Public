@@ -1,0 +1,69 @@
+#VIS - Visby
+government = republic
+add_government_reform = merchants_reform
+government_rank = 6
+mercantilism = 25
+#technology_group = western
+technology_group = scandinavian_tech_group
+unit_type = western
+religion = catholic
+primary_culture = gotlander
+capital = 25 #Gotland / Visby Baltic Hanseatic Merchant Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR VIS
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Golden age of the Gotlandic Hanseatic entrepot, contesting the Baltic carrying trade
+    historical_rival = DAN #Denmark / Crown pressure over Baltic sea lanes and Gotland tolls
+    historical_friend = HSA #Lubeck / Hanseatic league commercial trade anchor
+
+    #Ruler: Stadtrat (Governing urban merchant council of Visby)
+    monarch = {
+        name = "Stadtrat"
+        adm = 3
+        dip = 4
+        mil = 2
+        regent = yes
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Harbour guard contracted to defend the ring-wall and the busy Baltic quays
+    leader = {
+        name = "Visby Harbour Guard"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 2
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Past its zenith after the Danish sack of 1361, still a fortified Baltic trade post
+    historical_rival = DAN #Denmark / Holder of Gotland and rival over Baltic customs
+    historical_friend = HSA #Lubeck / Hanseatic league commercial trade anchor
+
+    #Ruler: Stadtrat (Governing urban merchant council of Visby)
+    monarch = {
+        name = "Stadtrat"
+        adm = 3
+        dip = 4
+        mil = 2
+        regent = yes
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Hanseatic privateer captain hired to keep the Gotland lanes clear of rival shipping
+    leader = {
+        name = "Visby Privateer Captain"
+        type = general
+        manuever = 4
+        fire = 2
+        shock = 2
+        siege = 1
+    }
+}

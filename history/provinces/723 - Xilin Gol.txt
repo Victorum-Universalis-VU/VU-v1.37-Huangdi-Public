@@ -1,0 +1,33 @@
+#723 - Xilin Gol
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Xilin Gol"
+is_city = yes
+
+#Province Culture
+culture = mongol
+
+#Province Religion
+religion = vajrayana
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 8

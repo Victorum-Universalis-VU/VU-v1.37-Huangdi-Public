@@ -1,0 +1,49 @@
+#1048 - Udskoye
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Miyoo Gasan"
+is_city = yes
+
+#Province Culture
+culture = nivkh
+
+#Province Religion
+religion = saman
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = NVK
+add_core = JIN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = NEG
+	controller = NEG
+	add_core = NEG
+	remove_core = JIN
+	remove_core = KHA
+	remove_core = NVK
+} # VU revert to 1444 - DM

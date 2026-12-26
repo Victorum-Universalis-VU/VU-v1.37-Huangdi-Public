@@ -1,0 +1,49 @@
+#2173 - Yuanling
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Yuanling"
+is_city = yes
+
+#Province Culture
+culture = gui_lui
+
+#Province Religion
+religion = wuism
+
+#Province Trade Goods
+trade_goods = jade
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Claimants
+add_core = CMI
+add_core = CHC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = CHC
+	remove_core = CMI
+	remove_core = SNG
+} # VU revert to 1444 - DM

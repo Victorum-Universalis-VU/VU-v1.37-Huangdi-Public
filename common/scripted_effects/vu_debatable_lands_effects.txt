@@ -1,0 +1,2117 @@
+#########################################################################################
+# VU DEBATABLE LANDS SCHEDULER  (VU 2026-10-16, Modus)                                  #
+# Called once from on_startup. Schedules two PROVINCE events on 5865 (the province      #
+# always exists, so nothing is lost if the owner changes) - no yearly checks:           #
+#   vu_debatable_lands.1  1 Jan 1449 - the Debatable Land breaks away (name first       #
+#                         recorded 1449). Start 1449-1551 = at once; 1552+ never         #
+#                         (partitioned by the Scots' Dike).                              #
+#   vu_debatable_lands.2  1 Jan 1494 - Johnnie Armstrong installed as leader. Start      #
+#                         1494-1529 = at once; 1530+ never (hanged by James V 1529/30).   #
+# Bookmarks are exact (EU4 has no leap years); other start years assume 1 January.      #
+#########################################################################################
+vu_schedule_debatable_lands = {
+	if = {
+		limit = { NOT = { has_global_flag = vu_debatable_lands_scheduled } }
+		set_global_flag = vu_debatable_lands_scheduled
+		if = {
+			limit = { is_year = 1552 }
+			#too late - does not fire
+		}
+		else_if = {
+			limit = { is_year = 1449 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 1 } }
+		}
+		else_if = {
+			limit = { is_year = 1448 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 365 } }
+		}
+		else_if = {
+			limit = { is_year = 1447 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 730 } }
+		}
+		else_if = {
+			limit = { is_year = 1446 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 1095 } }
+		}
+		else_if = {
+			limit = { is_year = 1445 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 1460 } }
+		}
+		else_if = {
+			limit = { is_year = 1444 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 1511 } }
+		}
+		else_if = {
+			limit = { is_year = 1443 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 2190 } }
+		}
+		else_if = {
+			limit = { is_year = 1442 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 2555 } }
+		}
+		else_if = {
+			limit = { is_year = 1441 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 2920 } }
+		}
+		else_if = {
+			limit = { is_year = 1440 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 3285 } }
+		}
+		else_if = {
+			limit = { is_year = 1439 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 3650 } }
+		}
+		else_if = {
+			limit = { is_year = 1438 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 4015 } }
+		}
+		else_if = {
+			limit = { is_year = 1437 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 4380 } }
+		}
+		else_if = {
+			limit = { is_year = 1436 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 4745 } }
+		}
+		else_if = {
+			limit = { is_year = 1435 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 5110 } }
+		}
+		else_if = {
+			limit = { is_year = 1434 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 5475 } }
+		}
+		else_if = {
+			limit = { is_year = 1433 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 5840 } }
+		}
+		else_if = {
+			limit = { is_year = 1432 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 6205 } }
+		}
+		else_if = {
+			limit = { is_year = 1431 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 6570 } }
+		}
+		else_if = {
+			limit = { is_year = 1430 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 6935 } }
+		}
+		else_if = {
+			limit = { is_year = 1429 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 7300 } }
+		}
+		else_if = {
+			limit = { is_year = 1428 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 7665 } }
+		}
+		else_if = {
+			limit = { is_year = 1427 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 8030 } }
+		}
+		else_if = {
+			limit = { is_year = 1426 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 8395 } }
+		}
+		else_if = {
+			limit = { is_year = 1425 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 8760 } }
+		}
+		else_if = {
+			limit = { is_year = 1424 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 9125 } }
+		}
+		else_if = {
+			limit = { is_year = 1423 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 9490 } }
+		}
+		else_if = {
+			limit = { is_year = 1422 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 9855 } }
+		}
+		else_if = {
+			limit = { is_year = 1421 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 10220 } }
+		}
+		else_if = {
+			limit = { is_year = 1420 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 10585 } }
+		}
+		else_if = {
+			limit = { is_year = 1419 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 10950 } }
+		}
+		else_if = {
+			limit = { is_year = 1418 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 11315 } }
+		}
+		else_if = {
+			limit = { is_year = 1417 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 11680 } }
+		}
+		else_if = {
+			limit = { is_year = 1416 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 12045 } }
+		}
+		else_if = {
+			limit = { is_year = 1415 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 12410 } }
+		}
+		else_if = {
+			limit = { is_year = 1414 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 12775 } }
+		}
+		else_if = {
+			limit = { is_year = 1413 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 13140 } }
+		}
+		else_if = {
+			limit = { is_year = 1412 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 13505 } }
+		}
+		else_if = {
+			limit = { is_year = 1411 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 13870 } }
+		}
+		else_if = {
+			limit = { is_year = 1410 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 14235 } }
+		}
+		else_if = {
+			limit = { is_year = 1409 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 14600 } }
+		}
+		else_if = {
+			limit = { is_year = 1408 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 14965 } }
+		}
+		else_if = {
+			limit = { is_year = 1407 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 15330 } }
+		}
+		else_if = {
+			limit = { is_year = 1406 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 15695 } }
+		}
+		else_if = {
+			limit = { is_year = 1405 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 16060 } }
+		}
+		else_if = {
+			limit = { is_year = 1404 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 16425 } }
+		}
+		else_if = {
+			limit = { is_year = 1403 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 16790 } }
+		}
+		else_if = {
+			limit = { is_year = 1402 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 17155 } }
+		}
+		else_if = {
+			limit = { is_year = 1401 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 17520 } }
+		}
+		else_if = {
+			limit = { is_year = 1400 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 17885 } }
+		}
+		else_if = {
+			limit = { is_year = 1399 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 18250 } }
+		}
+		else_if = {
+			limit = { is_year = 1398 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 18615 } }
+		}
+		else_if = {
+			limit = { is_year = 1397 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 18980 } }
+		}
+		else_if = {
+			limit = { is_year = 1396 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 19345 } }
+		}
+		else_if = {
+			limit = { is_year = 1395 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 19710 } }
+		}
+		else_if = {
+			limit = { is_year = 1394 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 20075 } }
+		}
+		else_if = {
+			limit = { is_year = 1393 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 20440 } }
+		}
+		else_if = {
+			limit = { is_year = 1392 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 20805 } }
+		}
+		else_if = {
+			limit = { is_year = 1391 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 21170 } }
+		}
+		else_if = {
+			limit = { is_year = 1390 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 21535 } }
+		}
+		else_if = {
+			limit = { is_year = 1389 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 21900 } }
+		}
+		else_if = {
+			limit = { is_year = 1388 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 22265 } }
+		}
+		else_if = {
+			limit = { is_year = 1387 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 22630 } }
+		}
+		else_if = {
+			limit = { is_year = 1386 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 22995 } }
+		}
+		else_if = {
+			limit = { is_year = 1385 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 23360 } }
+		}
+		else_if = {
+			limit = { is_year = 1384 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 23725 } }
+		}
+		else_if = {
+			limit = { is_year = 1383 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 24090 } }
+		}
+		else_if = {
+			limit = { is_year = 1382 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 24455 } }
+		}
+		else_if = {
+			limit = { is_year = 1381 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 24820 } }
+		}
+		else_if = {
+			limit = { is_year = 1380 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 25185 } }
+		}
+		else_if = {
+			limit = { is_year = 1379 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 25550 } }
+		}
+		else_if = {
+			limit = { is_year = 1378 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 25915 } }
+		}
+		else_if = {
+			limit = { is_year = 1377 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 26280 } }
+		}
+		else_if = {
+			limit = { is_year = 1376 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 26645 } }
+		}
+		else_if = {
+			limit = { is_year = 1375 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 27010 } }
+		}
+		else_if = {
+			limit = { is_year = 1374 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 27375 } }
+		}
+		else_if = {
+			limit = { is_year = 1373 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 27740 } }
+		}
+		else_if = {
+			limit = { is_year = 1372 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 28105 } }
+		}
+		else_if = {
+			limit = { is_year = 1371 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 28470 } }
+		}
+		else_if = {
+			limit = { is_year = 1370 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 28835 } }
+		}
+		else_if = {
+			limit = { is_year = 1369 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 29200 } }
+		}
+		else_if = {
+			limit = { is_year = 1368 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 29565 } }
+		}
+		else_if = {
+			limit = { is_year = 1367 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 29930 } }
+		}
+		else_if = {
+			limit = { is_year = 1366 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 30295 } }
+		}
+		else_if = {
+			limit = { is_year = 1365 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 30660 } }
+		}
+		else_if = {
+			limit = { is_year = 1364 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 31025 } }
+		}
+		else_if = {
+			limit = { is_year = 1363 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 31390 } }
+		}
+		else_if = {
+			limit = { is_year = 1362 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 31755 } }
+		}
+		else_if = {
+			limit = { is_year = 1361 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 32120 } }
+		}
+		else_if = {
+			limit = { is_year = 1360 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 32485 } }
+		}
+		else_if = {
+			limit = { is_year = 1359 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 32850 } }
+		}
+		else_if = {
+			limit = { is_year = 1358 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 33215 } }
+		}
+		else_if = {
+			limit = { is_year = 1357 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 33580 } }
+		}
+		else_if = {
+			limit = { is_year = 1356 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 33945 } }
+		}
+		else_if = {
+			limit = { is_year = 1355 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 34310 } }
+		}
+		else_if = {
+			limit = { is_year = 1354 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 34675 } }
+		}
+		else_if = {
+			limit = { is_year = 1353 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 35040 } }
+		}
+		else_if = {
+			limit = { is_year = 1352 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 35405 } }
+		}
+		else_if = {
+			limit = { is_year = 1351 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 35770 } }
+		}
+		else_if = {
+			limit = { is_year = 1350 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 36135 } }
+		}
+		else_if = {
+			limit = { is_year = 1349 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 36500 } }
+		}
+		else_if = {
+			limit = { is_year = 1348 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 36865 } }
+		}
+		else_if = {
+			limit = { is_year = 1347 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 37230 } }
+		}
+		else_if = {
+			limit = { is_year = 1346 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 37595 } }
+		}
+		else_if = {
+			limit = { is_year = 1345 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 37960 } }
+		}
+		else_if = {
+			limit = { is_year = 1344 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 38325 } }
+		}
+		else_if = {
+			limit = { is_year = 1343 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 38690 } }
+		}
+		else_if = {
+			limit = { is_year = 1342 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 39055 } }
+		}
+		else_if = {
+			limit = { is_year = 1341 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 39420 } }
+		}
+		else_if = {
+			limit = { is_year = 1340 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 39785 } }
+		}
+		else_if = {
+			limit = { is_year = 1339 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 40150 } }
+		}
+		else_if = {
+			limit = { is_year = 1338 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 40515 } }
+		}
+		else_if = {
+			limit = { is_year = 1337 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 40880 } }
+		}
+		else_if = {
+			limit = { is_year = 1336 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 41245 } }
+		}
+		else_if = {
+			limit = { is_year = 1335 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 41610 } }
+		}
+		else_if = {
+			limit = { is_year = 1334 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 41975 } }
+		}
+		else_if = {
+			limit = { is_year = 1333 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 42340 } }
+		}
+		else_if = {
+			limit = { is_year = 1332 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 42705 } }
+		}
+		else_if = {
+			limit = { is_year = 1331 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 43070 } }
+		}
+		else_if = {
+			limit = { is_year = 1330 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 43435 } }
+		}
+		else_if = {
+			limit = { is_year = 1329 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 43800 } }
+		}
+		else_if = {
+			limit = { is_year = 1328 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 44165 } }
+		}
+		else_if = {
+			limit = { is_year = 1327 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 44530 } }
+		}
+		else_if = {
+			limit = { is_year = 1326 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 44895 } }
+		}
+		else_if = {
+			limit = { is_year = 1325 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 45260 } }
+		}
+		else_if = {
+			limit = { is_year = 1324 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 45625 } }
+		}
+		else_if = {
+			limit = { is_year = 1323 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 45990 } }
+		}
+		else_if = {
+			limit = { is_year = 1322 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 46355 } }
+		}
+		else_if = {
+			limit = { is_year = 1321 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 46720 } }
+		}
+		else_if = {
+			limit = { is_year = 1320 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 47085 } }
+		}
+		else_if = {
+			limit = { is_year = 1319 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 47450 } }
+		}
+		else_if = {
+			limit = { is_year = 1318 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 47815 } }
+		}
+		else_if = {
+			limit = { is_year = 1317 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 48180 } }
+		}
+		else_if = {
+			limit = { is_year = 1316 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 48545 } }
+		}
+		else_if = {
+			limit = { is_year = 1315 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 48910 } }
+		}
+		else_if = {
+			limit = { is_year = 1314 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 49275 } }
+		}
+		else_if = {
+			limit = { is_year = 1313 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 49640 } }
+		}
+		else_if = {
+			limit = { is_year = 1312 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 50005 } }
+		}
+		else_if = {
+			limit = { is_year = 1311 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 50370 } }
+		}
+		else_if = {
+			limit = { is_year = 1310 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 50735 } }
+		}
+		else_if = {
+			limit = { is_year = 1309 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 51100 } }
+		}
+		else_if = {
+			limit = { is_year = 1308 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 51465 } }
+		}
+		else_if = {
+			limit = { is_year = 1307 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 51830 } }
+		}
+		else_if = {
+			limit = { is_year = 1306 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 52195 } }
+		}
+		else_if = {
+			limit = { is_year = 1305 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 52560 } }
+		}
+		else_if = {
+			limit = { is_year = 1304 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 52925 } }
+		}
+		else_if = {
+			limit = { is_year = 1303 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 53290 } }
+		}
+		else_if = {
+			limit = { is_year = 1302 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 53655 } }
+		}
+		else_if = {
+			limit = { is_year = 1301 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 54020 } }
+		}
+		else_if = {
+			limit = { is_year = 1300 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 54385 } }
+		}
+		else_if = {
+			limit = { is_year = 1299 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 54750 } }
+		}
+		else_if = {
+			limit = { is_year = 1298 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 55115 } }
+		}
+		else_if = {
+			limit = { is_year = 1297 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 55480 } }
+		}
+		else_if = {
+			limit = { is_year = 1296 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 55845 } }
+		}
+		else_if = {
+			limit = { is_year = 1295 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 56210 } }
+		}
+		else_if = {
+			limit = { is_year = 1294 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 56575 } }
+		}
+		else_if = {
+			limit = { is_year = 1293 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 56940 } }
+		}
+		else_if = {
+			limit = { is_year = 1292 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 57305 } }
+		}
+		else_if = {
+			limit = { is_year = 1291 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 57670 } }
+		}
+		else_if = {
+			limit = { is_year = 1290 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 58035 } }
+		}
+		else_if = {
+			limit = { is_year = 1289 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 58400 } }
+		}
+		else_if = {
+			limit = { is_year = 1288 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 58765 } }
+		}
+		else_if = {
+			limit = { is_year = 1287 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 59130 } }
+		}
+		else_if = {
+			limit = { is_year = 1286 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 59495 } }
+		}
+		else_if = {
+			limit = { is_year = 1285 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 59860 } }
+		}
+		else_if = {
+			limit = { is_year = 1284 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 60225 } }
+		}
+		else_if = {
+			limit = { is_year = 1283 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 60590 } }
+		}
+		else_if = {
+			limit = { is_year = 1282 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 60955 } }
+		}
+		else_if = {
+			limit = { is_year = 1281 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 61320 } }
+		}
+		else_if = {
+			limit = { is_year = 1280 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 61685 } }
+		}
+		else_if = {
+			limit = { is_year = 1279 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 62050 } }
+		}
+		else_if = {
+			limit = { is_year = 1278 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 62415 } }
+		}
+		else_if = {
+			limit = { is_year = 1277 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 62780 } }
+		}
+		else_if = {
+			limit = { is_year = 1276 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 63145 } }
+		}
+		else_if = {
+			limit = { is_year = 1275 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 63510 } }
+		}
+		else_if = {
+			limit = { is_year = 1274 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 63875 } }
+		}
+		else_if = {
+			limit = { is_year = 1273 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 64240 } }
+		}
+		else_if = {
+			limit = { is_year = 1272 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 64605 } }
+		}
+		else_if = {
+			limit = { is_year = 1271 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 64970 } }
+		}
+		else_if = {
+			limit = { is_year = 1270 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 65335 } }
+		}
+		else_if = {
+			limit = { is_year = 1269 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 65700 } }
+		}
+		else_if = {
+			limit = { is_year = 1268 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 66065 } }
+		}
+		else_if = {
+			limit = { is_year = 1267 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 66430 } }
+		}
+		else_if = {
+			limit = { is_year = 1266 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 66795 } }
+		}
+		else_if = {
+			limit = { is_year = 1265 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 67160 } }
+		}
+		else_if = {
+			limit = { is_year = 1264 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 67525 } }
+		}
+		else_if = {
+			limit = { is_year = 1263 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 67890 } }
+		}
+		else_if = {
+			limit = { is_year = 1262 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 68255 } }
+		}
+		else_if = {
+			limit = { is_year = 1261 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 68620 } }
+		}
+		else_if = {
+			limit = { is_year = 1260 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 68985 } }
+		}
+		else_if = {
+			limit = { is_year = 1259 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 69350 } }
+		}
+		else_if = {
+			limit = { is_year = 1258 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 69715 } }
+		}
+		else_if = {
+			limit = { is_year = 1257 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 70080 } }
+		}
+		else_if = {
+			limit = { is_year = 1256 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 70445 } }
+		}
+		else_if = {
+			limit = { is_year = 1255 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 70810 } }
+		}
+		else_if = {
+			limit = { is_year = 1254 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 71175 } }
+		}
+		else_if = {
+			limit = { is_year = 1253 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 71540 } }
+		}
+		else_if = {
+			limit = { is_year = 1252 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 71905 } }
+		}
+		else_if = {
+			limit = { is_year = 1251 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 72270 } }
+		}
+		else_if = {
+			limit = { is_year = 1250 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 72635 } }
+		}
+		else_if = {
+			limit = { is_year = 1249 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 73000 } }
+		}
+		else_if = {
+			limit = { is_year = 1248 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 73365 } }
+		}
+		else_if = {
+			limit = { is_year = 1247 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 73730 } }
+		}
+		else_if = {
+			limit = { is_year = 1246 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 74095 } }
+		}
+		else_if = {
+			limit = { is_year = 1245 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 74460 } }
+		}
+		else_if = {
+			limit = { is_year = 1244 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 74825 } }
+		}
+		else_if = {
+			limit = { is_year = 1243 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 75190 } }
+		}
+		else_if = {
+			limit = { is_year = 1242 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 75555 } }
+		}
+		else_if = {
+			limit = { is_year = 1241 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 75920 } }
+		}
+		else_if = {
+			limit = { is_year = 1240 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 76285 } }
+		}
+		else_if = {
+			limit = { is_year = 1239 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 76650 } }
+		}
+		else_if = {
+			limit = { is_year = 1238 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 77015 } }
+		}
+		else_if = {
+			limit = { is_year = 1237 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 77380 } }
+		}
+		else_if = {
+			limit = { is_year = 1236 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 77745 } }
+		}
+		else_if = {
+			limit = { is_year = 1235 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 78110 } }
+		}
+		else_if = {
+			limit = { is_year = 1234 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 78475 } }
+		}
+		else_if = {
+			limit = { is_year = 1233 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 78840 } }
+		}
+		else_if = {
+			limit = { is_year = 1232 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 79205 } }
+		}
+		else_if = {
+			limit = { is_year = 1231 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 79570 } }
+		}
+		else_if = {
+			limit = { is_year = 1230 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 79935 } }
+		}
+		else_if = {
+			limit = { is_year = 1229 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 80300 } }
+		}
+		else_if = {
+			limit = { is_year = 1228 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 80665 } }
+		}
+		else_if = {
+			limit = { is_year = 1227 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 81030 } }
+		}
+		else_if = {
+			limit = { is_year = 1226 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 81395 } }
+		}
+		else_if = {
+			limit = { is_year = 1225 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 81760 } }
+		}
+		else_if = {
+			limit = { is_year = 1224 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 82125 } }
+		}
+		else_if = {
+			limit = { is_year = 1223 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 82490 } }
+		}
+		else_if = {
+			limit = { is_year = 1222 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 82855 } }
+		}
+		else_if = {
+			limit = { is_year = 1221 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 83220 } }
+		}
+		else_if = {
+			limit = { is_year = 1220 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 83585 } }
+		}
+		else_if = {
+			limit = { is_year = 1219 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 83950 } }
+		}
+		else_if = {
+			limit = { is_year = 1218 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 84315 } }
+		}
+		else_if = {
+			limit = { is_year = 1217 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 84680 } }
+		}
+		else_if = {
+			limit = { is_year = 1216 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 85045 } }
+		}
+		else_if = {
+			limit = { is_year = 1215 }
+			5865 = { province_event = { id = vu_debatable_lands.1 days = 85288 } }
+		}
+		if = {
+			limit = { is_year = 1530 }
+			#too late - does not fire
+		}
+		else_if = {
+			limit = { is_year = 1494 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 2 } }
+		}
+		else_if = {
+			limit = { is_year = 1493 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 365 } }
+		}
+		else_if = {
+			limit = { is_year = 1492 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 730 } }
+		}
+		else_if = {
+			limit = { is_year = 1491 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 1095 } }
+		}
+		else_if = {
+			limit = { is_year = 1490 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 1460 } }
+		}
+		else_if = {
+			limit = { is_year = 1489 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 1825 } }
+		}
+		else_if = {
+			limit = { is_year = 1488 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 2190 } }
+		}
+		else_if = {
+			limit = { is_year = 1487 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 2555 } }
+		}
+		else_if = {
+			limit = { is_year = 1486 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 2920 } }
+		}
+		else_if = {
+			limit = { is_year = 1485 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 3285 } }
+		}
+		else_if = {
+			limit = { is_year = 1484 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 3650 } }
+		}
+		else_if = {
+			limit = { is_year = 1483 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 4015 } }
+		}
+		else_if = {
+			limit = { is_year = 1482 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 4380 } }
+		}
+		else_if = {
+			limit = { is_year = 1481 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 4745 } }
+		}
+		else_if = {
+			limit = { is_year = 1480 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 5110 } }
+		}
+		else_if = {
+			limit = { is_year = 1479 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 5475 } }
+		}
+		else_if = {
+			limit = { is_year = 1478 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 5840 } }
+		}
+		else_if = {
+			limit = { is_year = 1477 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 6205 } }
+		}
+		else_if = {
+			limit = { is_year = 1476 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 6570 } }
+		}
+		else_if = {
+			limit = { is_year = 1475 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 6935 } }
+		}
+		else_if = {
+			limit = { is_year = 1474 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 7300 } }
+		}
+		else_if = {
+			limit = { is_year = 1473 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 7665 } }
+		}
+		else_if = {
+			limit = { is_year = 1472 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 8030 } }
+		}
+		else_if = {
+			limit = { is_year = 1471 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 8395 } }
+		}
+		else_if = {
+			limit = { is_year = 1470 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 8760 } }
+		}
+		else_if = {
+			limit = { is_year = 1469 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 9125 } }
+		}
+		else_if = {
+			limit = { is_year = 1468 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 9490 } }
+		}
+		else_if = {
+			limit = { is_year = 1467 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 9855 } }
+		}
+		else_if = {
+			limit = { is_year = 1466 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 10220 } }
+		}
+		else_if = {
+			limit = { is_year = 1465 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 10585 } }
+		}
+		else_if = {
+			limit = { is_year = 1464 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 10950 } }
+		}
+		else_if = {
+			limit = { is_year = 1463 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 11315 } }
+		}
+		else_if = {
+			limit = { is_year = 1462 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 11680 } }
+		}
+		else_if = {
+			limit = { is_year = 1461 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 12045 } }
+		}
+		else_if = {
+			limit = { is_year = 1460 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 12410 } }
+		}
+		else_if = {
+			limit = { is_year = 1459 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 12775 } }
+		}
+		else_if = {
+			limit = { is_year = 1458 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 13140 } }
+		}
+		else_if = {
+			limit = { is_year = 1457 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 13505 } }
+		}
+		else_if = {
+			limit = { is_year = 1456 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 13870 } }
+		}
+		else_if = {
+			limit = { is_year = 1455 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 14235 } }
+		}
+		else_if = {
+			limit = { is_year = 1454 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 14600 } }
+		}
+		else_if = {
+			limit = { is_year = 1453 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 14965 } }
+		}
+		else_if = {
+			limit = { is_year = 1452 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 15330 } }
+		}
+		else_if = {
+			limit = { is_year = 1451 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 15695 } }
+		}
+		else_if = {
+			limit = { is_year = 1450 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 16060 } }
+		}
+		else_if = {
+			limit = { is_year = 1449 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 16425 } }
+		}
+		else_if = {
+			limit = { is_year = 1448 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 16790 } }
+		}
+		else_if = {
+			limit = { is_year = 1447 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 17155 } }
+		}
+		else_if = {
+			limit = { is_year = 1446 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 17520 } }
+		}
+		else_if = {
+			limit = { is_year = 1445 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 17885 } }
+		}
+		else_if = {
+			limit = { is_year = 1444 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 17936 } }
+		}
+		else_if = {
+			limit = { is_year = 1443 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 18615 } }
+		}
+		else_if = {
+			limit = { is_year = 1442 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 18980 } }
+		}
+		else_if = {
+			limit = { is_year = 1441 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 19345 } }
+		}
+		else_if = {
+			limit = { is_year = 1440 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 19710 } }
+		}
+		else_if = {
+			limit = { is_year = 1439 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 20075 } }
+		}
+		else_if = {
+			limit = { is_year = 1438 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 20440 } }
+		}
+		else_if = {
+			limit = { is_year = 1437 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 20805 } }
+		}
+		else_if = {
+			limit = { is_year = 1436 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 21170 } }
+		}
+		else_if = {
+			limit = { is_year = 1435 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 21535 } }
+		}
+		else_if = {
+			limit = { is_year = 1434 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 21900 } }
+		}
+		else_if = {
+			limit = { is_year = 1433 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 22265 } }
+		}
+		else_if = {
+			limit = { is_year = 1432 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 22630 } }
+		}
+		else_if = {
+			limit = { is_year = 1431 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 22995 } }
+		}
+		else_if = {
+			limit = { is_year = 1430 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 23360 } }
+		}
+		else_if = {
+			limit = { is_year = 1429 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 23725 } }
+		}
+		else_if = {
+			limit = { is_year = 1428 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 24090 } }
+		}
+		else_if = {
+			limit = { is_year = 1427 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 24455 } }
+		}
+		else_if = {
+			limit = { is_year = 1426 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 24820 } }
+		}
+		else_if = {
+			limit = { is_year = 1425 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 25185 } }
+		}
+		else_if = {
+			limit = { is_year = 1424 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 25550 } }
+		}
+		else_if = {
+			limit = { is_year = 1423 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 25915 } }
+		}
+		else_if = {
+			limit = { is_year = 1422 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 26280 } }
+		}
+		else_if = {
+			limit = { is_year = 1421 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 26645 } }
+		}
+		else_if = {
+			limit = { is_year = 1420 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 27010 } }
+		}
+		else_if = {
+			limit = { is_year = 1419 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 27375 } }
+		}
+		else_if = {
+			limit = { is_year = 1418 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 27740 } }
+		}
+		else_if = {
+			limit = { is_year = 1417 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 28105 } }
+		}
+		else_if = {
+			limit = { is_year = 1416 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 28470 } }
+		}
+		else_if = {
+			limit = { is_year = 1415 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 28835 } }
+		}
+		else_if = {
+			limit = { is_year = 1414 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 29200 } }
+		}
+		else_if = {
+			limit = { is_year = 1413 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 29565 } }
+		}
+		else_if = {
+			limit = { is_year = 1412 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 29930 } }
+		}
+		else_if = {
+			limit = { is_year = 1411 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 30295 } }
+		}
+		else_if = {
+			limit = { is_year = 1410 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 30660 } }
+		}
+		else_if = {
+			limit = { is_year = 1409 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 31025 } }
+		}
+		else_if = {
+			limit = { is_year = 1408 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 31390 } }
+		}
+		else_if = {
+			limit = { is_year = 1407 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 31755 } }
+		}
+		else_if = {
+			limit = { is_year = 1406 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 32120 } }
+		}
+		else_if = {
+			limit = { is_year = 1405 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 32485 } }
+		}
+		else_if = {
+			limit = { is_year = 1404 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 32850 } }
+		}
+		else_if = {
+			limit = { is_year = 1403 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 33215 } }
+		}
+		else_if = {
+			limit = { is_year = 1402 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 33580 } }
+		}
+		else_if = {
+			limit = { is_year = 1401 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 33945 } }
+		}
+		else_if = {
+			limit = { is_year = 1400 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 34310 } }
+		}
+		else_if = {
+			limit = { is_year = 1399 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 34675 } }
+		}
+		else_if = {
+			limit = { is_year = 1398 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 35040 } }
+		}
+		else_if = {
+			limit = { is_year = 1397 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 35405 } }
+		}
+		else_if = {
+			limit = { is_year = 1396 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 35770 } }
+		}
+		else_if = {
+			limit = { is_year = 1395 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 36135 } }
+		}
+		else_if = {
+			limit = { is_year = 1394 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 36500 } }
+		}
+		else_if = {
+			limit = { is_year = 1393 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 36865 } }
+		}
+		else_if = {
+			limit = { is_year = 1392 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 37230 } }
+		}
+		else_if = {
+			limit = { is_year = 1391 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 37595 } }
+		}
+		else_if = {
+			limit = { is_year = 1390 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 37960 } }
+		}
+		else_if = {
+			limit = { is_year = 1389 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 38325 } }
+		}
+		else_if = {
+			limit = { is_year = 1388 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 38690 } }
+		}
+		else_if = {
+			limit = { is_year = 1387 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 39055 } }
+		}
+		else_if = {
+			limit = { is_year = 1386 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 39420 } }
+		}
+		else_if = {
+			limit = { is_year = 1385 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 39785 } }
+		}
+		else_if = {
+			limit = { is_year = 1384 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 40150 } }
+		}
+		else_if = {
+			limit = { is_year = 1383 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 40515 } }
+		}
+		else_if = {
+			limit = { is_year = 1382 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 40880 } }
+		}
+		else_if = {
+			limit = { is_year = 1381 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 41245 } }
+		}
+		else_if = {
+			limit = { is_year = 1380 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 41610 } }
+		}
+		else_if = {
+			limit = { is_year = 1379 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 41975 } }
+		}
+		else_if = {
+			limit = { is_year = 1378 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 42340 } }
+		}
+		else_if = {
+			limit = { is_year = 1377 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 42705 } }
+		}
+		else_if = {
+			limit = { is_year = 1376 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 43070 } }
+		}
+		else_if = {
+			limit = { is_year = 1375 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 43435 } }
+		}
+		else_if = {
+			limit = { is_year = 1374 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 43800 } }
+		}
+		else_if = {
+			limit = { is_year = 1373 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 44165 } }
+		}
+		else_if = {
+			limit = { is_year = 1372 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 44530 } }
+		}
+		else_if = {
+			limit = { is_year = 1371 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 44895 } }
+		}
+		else_if = {
+			limit = { is_year = 1370 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 45260 } }
+		}
+		else_if = {
+			limit = { is_year = 1369 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 45625 } }
+		}
+		else_if = {
+			limit = { is_year = 1368 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 45990 } }
+		}
+		else_if = {
+			limit = { is_year = 1367 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 46355 } }
+		}
+		else_if = {
+			limit = { is_year = 1366 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 46720 } }
+		}
+		else_if = {
+			limit = { is_year = 1365 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 47085 } }
+		}
+		else_if = {
+			limit = { is_year = 1364 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 47450 } }
+		}
+		else_if = {
+			limit = { is_year = 1363 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 47815 } }
+		}
+		else_if = {
+			limit = { is_year = 1362 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 48180 } }
+		}
+		else_if = {
+			limit = { is_year = 1361 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 48545 } }
+		}
+		else_if = {
+			limit = { is_year = 1360 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 48910 } }
+		}
+		else_if = {
+			limit = { is_year = 1359 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 49275 } }
+		}
+		else_if = {
+			limit = { is_year = 1358 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 49640 } }
+		}
+		else_if = {
+			limit = { is_year = 1357 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 50005 } }
+		}
+		else_if = {
+			limit = { is_year = 1356 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 50370 } }
+		}
+		else_if = {
+			limit = { is_year = 1355 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 50735 } }
+		}
+		else_if = {
+			limit = { is_year = 1354 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 51100 } }
+		}
+		else_if = {
+			limit = { is_year = 1353 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 51465 } }
+		}
+		else_if = {
+			limit = { is_year = 1352 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 51830 } }
+		}
+		else_if = {
+			limit = { is_year = 1351 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 52195 } }
+		}
+		else_if = {
+			limit = { is_year = 1350 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 52560 } }
+		}
+		else_if = {
+			limit = { is_year = 1349 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 52925 } }
+		}
+		else_if = {
+			limit = { is_year = 1348 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 53290 } }
+		}
+		else_if = {
+			limit = { is_year = 1347 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 53655 } }
+		}
+		else_if = {
+			limit = { is_year = 1346 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 54020 } }
+		}
+		else_if = {
+			limit = { is_year = 1345 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 54385 } }
+		}
+		else_if = {
+			limit = { is_year = 1344 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 54750 } }
+		}
+		else_if = {
+			limit = { is_year = 1343 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 55115 } }
+		}
+		else_if = {
+			limit = { is_year = 1342 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 55480 } }
+		}
+		else_if = {
+			limit = { is_year = 1341 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 55845 } }
+		}
+		else_if = {
+			limit = { is_year = 1340 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 56210 } }
+		}
+		else_if = {
+			limit = { is_year = 1339 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 56575 } }
+		}
+		else_if = {
+			limit = { is_year = 1338 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 56940 } }
+		}
+		else_if = {
+			limit = { is_year = 1337 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 57305 } }
+		}
+		else_if = {
+			limit = { is_year = 1336 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 57670 } }
+		}
+		else_if = {
+			limit = { is_year = 1335 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 58035 } }
+		}
+		else_if = {
+			limit = { is_year = 1334 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 58400 } }
+		}
+		else_if = {
+			limit = { is_year = 1333 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 58765 } }
+		}
+		else_if = {
+			limit = { is_year = 1332 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 59130 } }
+		}
+		else_if = {
+			limit = { is_year = 1331 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 59495 } }
+		}
+		else_if = {
+			limit = { is_year = 1330 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 59860 } }
+		}
+		else_if = {
+			limit = { is_year = 1329 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 60225 } }
+		}
+		else_if = {
+			limit = { is_year = 1328 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 60590 } }
+		}
+		else_if = {
+			limit = { is_year = 1327 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 60955 } }
+		}
+		else_if = {
+			limit = { is_year = 1326 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 61320 } }
+		}
+		else_if = {
+			limit = { is_year = 1325 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 61685 } }
+		}
+		else_if = {
+			limit = { is_year = 1324 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 62050 } }
+		}
+		else_if = {
+			limit = { is_year = 1323 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 62415 } }
+		}
+		else_if = {
+			limit = { is_year = 1322 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 62780 } }
+		}
+		else_if = {
+			limit = { is_year = 1321 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 63145 } }
+		}
+		else_if = {
+			limit = { is_year = 1320 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 63510 } }
+		}
+		else_if = {
+			limit = { is_year = 1319 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 63875 } }
+		}
+		else_if = {
+			limit = { is_year = 1318 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 64240 } }
+		}
+		else_if = {
+			limit = { is_year = 1317 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 64605 } }
+		}
+		else_if = {
+			limit = { is_year = 1316 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 64970 } }
+		}
+		else_if = {
+			limit = { is_year = 1315 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 65335 } }
+		}
+		else_if = {
+			limit = { is_year = 1314 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 65700 } }
+		}
+		else_if = {
+			limit = { is_year = 1313 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 66065 } }
+		}
+		else_if = {
+			limit = { is_year = 1312 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 66430 } }
+		}
+		else_if = {
+			limit = { is_year = 1311 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 66795 } }
+		}
+		else_if = {
+			limit = { is_year = 1310 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 67160 } }
+		}
+		else_if = {
+			limit = { is_year = 1309 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 67525 } }
+		}
+		else_if = {
+			limit = { is_year = 1308 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 67890 } }
+		}
+		else_if = {
+			limit = { is_year = 1307 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 68255 } }
+		}
+		else_if = {
+			limit = { is_year = 1306 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 68620 } }
+		}
+		else_if = {
+			limit = { is_year = 1305 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 68985 } }
+		}
+		else_if = {
+			limit = { is_year = 1304 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 69350 } }
+		}
+		else_if = {
+			limit = { is_year = 1303 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 69715 } }
+		}
+		else_if = {
+			limit = { is_year = 1302 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 70080 } }
+		}
+		else_if = {
+			limit = { is_year = 1301 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 70445 } }
+		}
+		else_if = {
+			limit = { is_year = 1300 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 70810 } }
+		}
+		else_if = {
+			limit = { is_year = 1299 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 71175 } }
+		}
+		else_if = {
+			limit = { is_year = 1298 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 71540 } }
+		}
+		else_if = {
+			limit = { is_year = 1297 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 71905 } }
+		}
+		else_if = {
+			limit = { is_year = 1296 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 72270 } }
+		}
+		else_if = {
+			limit = { is_year = 1295 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 72635 } }
+		}
+		else_if = {
+			limit = { is_year = 1294 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 73000 } }
+		}
+		else_if = {
+			limit = { is_year = 1293 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 73365 } }
+		}
+		else_if = {
+			limit = { is_year = 1292 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 73730 } }
+		}
+		else_if = {
+			limit = { is_year = 1291 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 74095 } }
+		}
+		else_if = {
+			limit = { is_year = 1290 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 74460 } }
+		}
+		else_if = {
+			limit = { is_year = 1289 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 74825 } }
+		}
+		else_if = {
+			limit = { is_year = 1288 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 75190 } }
+		}
+		else_if = {
+			limit = { is_year = 1287 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 75555 } }
+		}
+		else_if = {
+			limit = { is_year = 1286 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 75920 } }
+		}
+		else_if = {
+			limit = { is_year = 1285 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 76285 } }
+		}
+		else_if = {
+			limit = { is_year = 1284 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 76650 } }
+		}
+		else_if = {
+			limit = { is_year = 1283 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 77015 } }
+		}
+		else_if = {
+			limit = { is_year = 1282 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 77380 } }
+		}
+		else_if = {
+			limit = { is_year = 1281 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 77745 } }
+		}
+		else_if = {
+			limit = { is_year = 1280 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 78110 } }
+		}
+		else_if = {
+			limit = { is_year = 1279 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 78475 } }
+		}
+		else_if = {
+			limit = { is_year = 1278 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 78840 } }
+		}
+		else_if = {
+			limit = { is_year = 1277 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 79205 } }
+		}
+		else_if = {
+			limit = { is_year = 1276 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 79570 } }
+		}
+		else_if = {
+			limit = { is_year = 1275 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 79935 } }
+		}
+		else_if = {
+			limit = { is_year = 1274 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 80300 } }
+		}
+		else_if = {
+			limit = { is_year = 1273 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 80665 } }
+		}
+		else_if = {
+			limit = { is_year = 1272 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 81030 } }
+		}
+		else_if = {
+			limit = { is_year = 1271 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 81395 } }
+		}
+		else_if = {
+			limit = { is_year = 1270 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 81760 } }
+		}
+		else_if = {
+			limit = { is_year = 1269 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 82125 } }
+		}
+		else_if = {
+			limit = { is_year = 1268 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 82490 } }
+		}
+		else_if = {
+			limit = { is_year = 1267 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 82855 } }
+		}
+		else_if = {
+			limit = { is_year = 1266 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 83220 } }
+		}
+		else_if = {
+			limit = { is_year = 1265 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 83585 } }
+		}
+		else_if = {
+			limit = { is_year = 1264 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 83950 } }
+		}
+		else_if = {
+			limit = { is_year = 1263 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 84315 } }
+		}
+		else_if = {
+			limit = { is_year = 1262 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 84680 } }
+		}
+		else_if = {
+			limit = { is_year = 1261 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 85045 } }
+		}
+		else_if = {
+			limit = { is_year = 1260 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 85410 } }
+		}
+		else_if = {
+			limit = { is_year = 1259 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 85775 } }
+		}
+		else_if = {
+			limit = { is_year = 1258 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 86140 } }
+		}
+		else_if = {
+			limit = { is_year = 1257 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 86505 } }
+		}
+		else_if = {
+			limit = { is_year = 1256 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 86870 } }
+		}
+		else_if = {
+			limit = { is_year = 1255 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 87235 } }
+		}
+		else_if = {
+			limit = { is_year = 1254 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 87600 } }
+		}
+		else_if = {
+			limit = { is_year = 1253 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 87965 } }
+		}
+		else_if = {
+			limit = { is_year = 1252 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 88330 } }
+		}
+		else_if = {
+			limit = { is_year = 1251 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 88695 } }
+		}
+		else_if = {
+			limit = { is_year = 1250 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 89060 } }
+		}
+		else_if = {
+			limit = { is_year = 1249 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 89425 } }
+		}
+		else_if = {
+			limit = { is_year = 1248 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 89790 } }
+		}
+		else_if = {
+			limit = { is_year = 1247 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 90155 } }
+		}
+		else_if = {
+			limit = { is_year = 1246 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 90520 } }
+		}
+		else_if = {
+			limit = { is_year = 1245 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 90885 } }
+		}
+		else_if = {
+			limit = { is_year = 1244 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 91250 } }
+		}
+		else_if = {
+			limit = { is_year = 1243 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 91615 } }
+		}
+		else_if = {
+			limit = { is_year = 1242 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 91980 } }
+		}
+		else_if = {
+			limit = { is_year = 1241 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 92345 } }
+		}
+		else_if = {
+			limit = { is_year = 1240 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 92710 } }
+		}
+		else_if = {
+			limit = { is_year = 1239 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 93075 } }
+		}
+		else_if = {
+			limit = { is_year = 1238 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 93440 } }
+		}
+		else_if = {
+			limit = { is_year = 1237 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 93805 } }
+		}
+		else_if = {
+			limit = { is_year = 1236 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 94170 } }
+		}
+		else_if = {
+			limit = { is_year = 1235 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 94535 } }
+		}
+		else_if = {
+			limit = { is_year = 1234 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 94900 } }
+		}
+		else_if = {
+			limit = { is_year = 1233 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 95265 } }
+		}
+		else_if = {
+			limit = { is_year = 1232 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 95630 } }
+		}
+		else_if = {
+			limit = { is_year = 1231 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 95995 } }
+		}
+		else_if = {
+			limit = { is_year = 1230 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 96360 } }
+		}
+		else_if = {
+			limit = { is_year = 1229 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 96725 } }
+		}
+		else_if = {
+			limit = { is_year = 1228 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 97090 } }
+		}
+		else_if = {
+			limit = { is_year = 1227 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 97455 } }
+		}
+		else_if = {
+			limit = { is_year = 1226 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 97820 } }
+		}
+		else_if = {
+			limit = { is_year = 1225 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 98185 } }
+		}
+		else_if = {
+			limit = { is_year = 1224 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 98550 } }
+		}
+		else_if = {
+			limit = { is_year = 1223 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 98915 } }
+		}
+		else_if = {
+			limit = { is_year = 1222 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 99280 } }
+		}
+		else_if = {
+			limit = { is_year = 1221 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 99645 } }
+		}
+		else_if = {
+			limit = { is_year = 1220 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 100010 } }
+		}
+		else_if = {
+			limit = { is_year = 1219 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 100375 } }
+		}
+		else_if = {
+			limit = { is_year = 1218 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 100740 } }
+		}
+		else_if = {
+			limit = { is_year = 1217 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 101105 } }
+		}
+		else_if = {
+			limit = { is_year = 1216 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 101470 } }
+		}
+		else_if = {
+			limit = { is_year = 1215 }
+			5865 = { province_event = { id = vu_debatable_lands.2 days = 101713 } }
+		}
+	}
+}
+
+#VU 2026-10-16 (Modus): the Debatable Land had no lord or council - the riding surnames ran it. Its captain is
+#"elected" from among them (the Armstrongs, the strongest name, most often). Used by vu_debatable_lands.1 and by
+#on_new_monarch (common/on_actions/vu_debatable_lands_on_actions.txt) whenever DBT gets a ruler from outside them.
+vu_dbt_elect_riding_captain = {
+	random_list = {
+		30 = { define_ruler = { dynasty = "Armstrong" } }
+		15 = { define_ruler = { dynasty = "Graham" } }
+		10 = { define_ruler = { dynasty = "Elliot" } }
+		5 = { define_ruler = { dynasty = "Bell" } }
+		5 = { define_ruler = { dynasty = "Irvine" } }
+		5 = { define_ruler = { dynasty = "Nixon" } }
+		4 = { define_ruler = { dynasty = "Crozier" } }
+		4 = { define_ruler = { dynasty = "Little" } }
+		4 = { define_ruler = { dynasty = "Johnstone" } }
+		3 = { define_ruler = { dynasty = "Maxwell" } }
+		3 = { define_ruler = { dynasty = "Scott" } }
+		3 = { define_ruler = { dynasty = "Kerr" } }
+		3 = { define_ruler = { dynasty = "Beattie" } }
+		3 = { define_ruler = { dynasty = "Glendinning" } }
+		3 = { define_ruler = { dynasty = "Noble" } }
+		2 = { define_ruler = { dynasty = "Carlisle" } }
+		2 = { define_ruler = { dynasty = "Routledge" } }
+		2 = { define_ruler = { dynasty = "Storey" } }
+		2 = { define_ruler = { dynasty = "Hetherington" } }
+		2 = { define_ruler = { dynasty = "Charlton" } }
+		2 = { define_ruler = { dynasty = "Robson" } }
+		2 = { define_ruler = { dynasty = "Milburn" } }
+		2 = { define_ruler = { dynasty = "Forster" } }
+		2 = { define_ruler = { dynasty = "Fenwick" } }
+	}
+}

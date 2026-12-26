@@ -1,0 +1,16 @@
+﻿l_english:
+ # Events:
+ vu_Westernization_Events.1.t: "[Root.GetName] is westernizing"
+ vu_Westernization_Events.1.d: "[Root.GetName]'s population seems to be working with the government to improve the quality of life in their province. If we give them little support, that struggle will produce something great."
+ vu_Westernization_Events.1.a: "Give Them Support"
+ vu_Westernization_Events.1.b: "Our money is precious."
+ 
+ vu_Westernization_Events.2.t: "[Root.GetName] wants government's support"
+ vu_Westernization_Events.2.d: "[Root.GetName]'s people are requesting support from the government to develop their homeland, they are giving us good opportunity to do that, we must exploit that."
+ vu_Westernization_Events.2.a: "Exploit that."
+ vu_Westernization_Events.2.b: "We must turn our efforts elsewhere."
+ 
+ # Modifiers:
+ vu_westernization: "Westernization Efforts"
+ desc_vu_westernization: "A concerted programme of westernization is reshaping our institutions, military doctrine, and cultural practices after European models, though the process creates tension with traditionalist factions."
+ 

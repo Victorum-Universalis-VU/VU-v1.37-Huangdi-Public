@@ -1,0 +1,36 @@
+#7963 - Beauvais
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Beauvais"
+is_city = yes
+
+#Province Culture
+culture = cosmopolitan_french
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = pottery #Known for producing pottery and ceramics (by San Felipe).
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = VRD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 4
+base_manpower = 2

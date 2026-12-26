@@ -1,0 +1,106 @@
+#VU 2026-12: Dominion and Crown Viceroyalty paths inside the Table of Ranks
+#Canada path: a settled, loyal colony is raised to a Dominion (responsible government 1848, Confederation 1867)
+#Raj path: a company or colonial holding in Asia or Africa is taken under the Crown as a Viceroyalty (Government of India Act 1858)
+
+vu_grant_dominion_status = {
+    category = influence
+    require_acceptance = no
+    alert_index = 6
+    alert_tooltip = vu_grant_dominion_status_alert_tooltip
+    is_visible = {
+        FROM = {
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = colony
+                is_subject_of_type = self_governing_colony
+                is_subject_of_type = crown_colony
+                is_subject_of_type = private_enterprise
+                is_subject_of_type = vu_canadian_province_subject
+                is_subject_of_type = vu_commonwealth_subject
+                is_subject_of_type = vu_overseas_territory
+                is_subject_of_type = vu_viceroyalty
+            }
+        }
+    }
+    is_allowed = {
+        is_at_war = no
+        FROM = {
+            NOT = { war_with = ROOT }
+            NOT = { liberty_desire = 50 }
+            total_development = 150
+            has_opinion = {
+                who = ROOT
+                value = 100
+            }
+            years_in_vassalage_under = {
+                who = ROOT
+                years = 40
+            }
+        }
+    }
+    on_accept = {
+        create_subject = {
+            subject = FROM
+            subject_type = vu_self_governing_dominion
+        }
+        FROM = {
+            change_government = monarchy
+            add_government_reform = self_governing_dominion_vu_government
+            add_opinion = {
+                who = ROOT
+                modifier = improved_relation
+            }
+        }
+        vu_colour_refresh = yes
+    }
+    ai_will_do = {
+        always = yes
+    }
+}
+
+vu_place_under_crown_rule = {
+    category = influence
+    require_acceptance = no
+    alert_index = 6
+    alert_tooltip = vu_place_under_crown_rule_alert_tooltip
+    is_visible = {
+        FROM = {
+            is_subject_of = ROOT
+            OR = {
+                is_subject_of_type = private_enterprise
+                is_subject_of_type = crown_colony
+                is_subject_of_type = vu_overseas_territory
+                is_subject_of_type = vu_trade_outpost
+            }
+            capital_scope = {
+                OR = {
+                    continent = asia
+                    continent = africa
+                    continent = oceania
+                }
+            }
+        }
+    }
+    is_allowed = {
+        is_at_war = no
+        FROM = {
+            NOT = { war_with = ROOT }
+            NOT = { liberty_desire = 50 }
+            total_development = 200
+        }
+    }
+    on_accept = {
+        create_subject = {
+            subject = FROM
+            subject_type = vu_viceroyalty
+        }
+        FROM = {
+            change_government = monarchy
+            add_government_reform = crown_viceroyalty_vu_government
+        }
+        vu_colour_refresh = yes
+    }
+    ai_will_do = {
+        always = yes
+    }
+}

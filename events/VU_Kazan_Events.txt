@@ -1,0 +1,252 @@
+#####################################################################
+# Khanate of Kazan - flavour event chain.
+# Original Victorum Universalis content by Darth Modus.
+# Covers Kazan's 15th-century ascendancy: the Suzdal campaign and the capture of Grand Prince
+# Vasiliy II of Muscovy, the submission of Perm, and the relocation of the Khan's seat to
+# Hajtarkan (Astrakhan) or to Moscow itself.
+# Fired from common/on_actions/vu_kazan_on_actions.txt (a won battle vs Muscovy + bi-yearly checks).
+#####################################################################
+
+namespace = vu_Kazan_Events
+
+# --- The Suzdal campaign: a Muscovite army is routed (fired when KAZ wins a battle against MOS) ---
+country_event = {
+	id = vu_Kazan_Events.1
+	title = vu_Kazan_Events.1.t
+	desc = vu_Kazan_Events.1.d
+	picture = BATTLE_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			random_country = {
+				limit = { tag = MOS }
+				save_event_target_as = vu_kaz_muscovy
+			}
+		}
+	}
+
+	option = {
+		name = vu_Kazan_Events.1.a		# Press on towards Suzdal
+		ai_chance = { factor = 1 }
+		add_army_tradition = 10
+		if = {
+			limit = { exists = event_target:vu_kaz_muscovy }
+			event_target:vu_kaz_muscovy = {
+				add_country_modifier = {
+					name = kaz_mos_surprise
+					duration = 3650
+				}
+			}
+		}
+		country_event = { id = vu_Kazan_Events.3 days = 15 }
+	}
+}
+
+# --- The capture of Vasiliy II (chained from the Suzdal campaign) ---
+country_event = {
+	id = vu_Kazan_Events.3
+	title = vu_Kazan_Events.3.t
+	desc = vu_Kazan_Events.3.d
+	picture = BORDER_TENSION_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = vu_Kazan_Events.3.a		# Strike off his head
+		ai_chance = { factor = 0.2 }
+		add_prestige = 25
+		add_mil_power = 50
+		if = {
+			limit = { exists = event_target:vu_kaz_muscovy }
+			event_target:vu_kaz_muscovy = {
+				kill_ruler = yes
+				add_stability = -2
+				add_legitimacy = -15
+			}
+		}
+	}
+
+	option = {
+		name = vu_Kazan_Events.3.b		# Ransom him for a king's weight in silver
+		ai_chance = { factor = 0.5 }
+		add_treasury = 250
+		add_prestige = 10
+		if = {
+			limit = { exists = event_target:vu_kaz_muscovy }
+			event_target:vu_kaz_muscovy = {
+				add_treasury = -250
+				add_war_exhaustion = 3
+				white_peace = ROOT
+			}
+		}
+	}
+
+	option = {
+		name = vu_Kazan_Events.3.c		# Release him - let the humiliation be its own lesson
+		ai_chance = { factor = 0.3 }
+		add_prestige = 15
+		if = {
+			limit = { exists = event_target:vu_kaz_muscovy }
+			event_target:vu_kaz_muscovy = {
+				add_war_exhaustion = 1
+				white_peace = ROOT
+			}
+		}
+	}
+}
+
+# --- The submission of Perm (fired when Kazan borders or has cowed Perm) ---
+country_event = {
+	id = vu_Kazan_Events.4
+	title = vu_Kazan_Events.4.t
+	desc = vu_Kazan_Events.4.d
+	picture = BORDER_TENSION_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = vu_Kazan_Events.4.a		# Take everything - no half-measures
+		trigger = { exists = PRM }
+		ai_chance = { factor = 0.5 }
+		PRM = {
+			every_owned_province = {
+				cede_province = ROOT
+				add_province_modifier = {
+					name = kaz_perm
+					duration = 9125
+				}
+			}
+		}
+	}
+
+	option = {
+		name = vu_Kazan_Events.4.b		# Bind them to us as a march
+		trigger = {
+			exists = PRM
+			PRM = { OR = { is_subject = no  is_subject_of = ROOT } }
+		}
+		ai_chance = { factor = 0.25 }
+		create_subject = {
+			subject = PRM
+			subject_type = march
+		}
+	}
+
+	option = {
+		name = vu_Kazan_Events.4.c		# A tribute will suffice
+		trigger = {
+			exists = PRM
+			PRM = { OR = { is_subject = no  is_subject_of = ROOT } }
+		}
+		ai_chance = { factor = 0.15 }
+		create_subject = {
+			subject = PRM
+			subject_type = tributary_state
+		}
+	}
+
+	option = {
+		name = vu_Kazan_Events.4.d		# Let them keep their freedom, and gain a friend
+		trigger = {
+			exists = PRM
+			overlord_of = PRM
+		}
+		ai_chance = { factor = 0.1 }
+		PRM = { grant_independence = yes }
+		create_alliance = PRM
+	}
+
+	option = {
+		name = vu_Kazan_Events.4.e		# Perm is gone - simply take the spoils
+		trigger = { NOT = { exists = PRM } }
+		ai_chance = { factor = 1 }
+		perm_area = { add_devastation = 10 }
+		add_years_of_income = 0.5
+	}
+}
+
+# --- The Khan's seat moves to Hajtarkan / Astrakhan (fired when KAZ holds it but is not based there) ---
+country_event = {
+	id = vu_Kazan_Events.5
+	title = vu_Kazan_Events.5.t
+	desc = vu_Kazan_Events.5.d
+	picture = CITY_VIEW_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = vu_Kazan_Events.5.a		# Move the horde's seat to Hajtarkan
+		ai_chance = { factor = 0.5 }
+		464 = {
+			move_capital_effect = yes
+			change_province_name = "Hajtarkan"
+			add_base_tax = 2
+			add_base_production = 2
+			add_base_manpower = 2
+		}
+		466 = { add_base_tax = 2 }
+	}
+
+	option = {
+		name = vu_Kazan_Events.5.b		# Our present seat serves well enough
+		ai_chance = { factor = 0.5 }
+		capital_scope = {
+			add_base_tax = 2
+			add_base_production = 2
+			add_base_manpower = 2
+		}
+	}
+}
+
+# --- The Khan's seat moves to Moscow (fired when KAZ holds Moscow but is not based there) ---
+country_event = {
+	id = vu_Kazan_Events.6
+	title = vu_Kazan_Events.6.t
+	desc = vu_Kazan_Events.6.d
+	picture = CITY_VIEW_eventPicture
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = vu_Kazan_Events.6.a		# Rule the Rus from Moscow itself
+		ai_chance = { factor = 0.5 }
+		295 = {
+			move_capital_effect = yes
+			change_province_name = "Moskva"
+			add_base_tax = 3
+			add_base_production = 3
+			add_base_manpower = 3
+			add_province_modifier = {
+				name = trn_moscow_capital
+				duration = -1
+			}
+		}
+		33 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+		310 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+		305 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+		464 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+		284 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+	}
+
+	option = {
+		name = vu_Kazan_Events.6.b		# The steppe is our home - we stay where we are
+		ai_chance = { factor = 0.5 }
+		capital_scope = {
+			add_base_tax = 3
+			add_base_production = 3
+			add_base_manpower = 3
+		}
+		33 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+		310 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+		305 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+		464 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+		284 = { add_base_tax = 1 add_base_production = 1 add_base_manpower = 1 add_province_modifier = { name = trn_subcapital duration = -1 } }
+	}
+}

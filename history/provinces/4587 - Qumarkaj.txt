@@ -1,0 +1,33 @@
+#4587 - Qumarkaj
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Qumarkaj" 
+is_city = yes
+
+#Province Culture
+culture = highland_mayan 
+
+#Province Religion
+religion = mesoamerican_religion
+
+#Province Trade Goods
+trade_goods = sulfur 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIC 
+controller = KIC
+add_core = KIC
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 6
+base_manpower = 2 

@@ -1,0 +1,46 @@
+#8290 - Mindoro Oriental
+
+#Mindoro Oriental
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kalapang"
+is_city = yes
+
+#Province Culture
+culture = mangyan
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = sea_turtle
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Ma-i, the Mindoro trading polity of the Song records (971) and Zhao Rugua (1225) - VU 2026-10-28)
+owner = FMA
+controller = FMA
+add_core = FMA
+
+#Claimants
+add_core = MA1
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of the Philippines in 1215) =====
+1444.11.11 = {
+	owner = MNA
+	controller = MNA
+	add_core = MNA
+	remove_core = FMA
+}

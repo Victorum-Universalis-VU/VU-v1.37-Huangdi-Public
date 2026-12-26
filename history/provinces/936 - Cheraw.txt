@@ -1,0 +1,40 @@
+#936 - Cheraw
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cheraw"
+is_city = yes
+
+#Province Culture
+culture = catawba
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = marble
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JOA
+controller = JOA
+add_core = JOA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 7
+native_hostileness = 2

@@ -1,0 +1,86 @@
+#A5T - Astarac
+government = monarchy
+technology_group = french_tech_group
+unit_type = western
+primary_culture = gascon
+religion = catholic
+capital = 7922	#Astarac
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Historically a highly independent yet formally subject county
+    # under the greater Duchy of Gascony / Aquitaine sphere.
+    # Instantiating line 12 of your master reference matrix:
+    add_government_reform = vu_eue_county_reform
+    government_rank = 4 # County Tier
+
+    historical_rival = C0A # County of Armagnac / Dangerous neighboring regional competitor
+    historical_rival = C0B # County of Bigorre / Competitive Gascon border neighbor
+    historical_friend = TOU # County of Toulouse / Strategic southern ally and protective anchor
+
+    monarch = {
+        name = "Centule"
+        monarch_name = "Centule I"
+        dynasty = "d'Astarac"
+        birth_date = 1178.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Centule"
+        monarch_name = "Centule II"
+        dynasty = "d'Astarac"
+        birth_date = 1204.1.1
+        death_date = 1262.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Gers Valley Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings removed. Since nothing overrides them chronologically,
+    # the 1215 county configuration carries over automatically to 1444.
+    historical_rival = AMG # County of Armagnac / Dangerous neighboring regional competitor
+    historical_rival = ENG # Kingdom of England / Persistent frontline defense to block remaining English garrisons
+    historical_friend = FRA # Kingdom of France / Core royal dynastic alignment with the Valois crown
+
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "d'Astarac"
+        birth_date = 1395.3.12
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Jean"
+        monarch_name = "Jean II"
+        dynasty = "d'Astarac"
+        birth_date = 1423.11.1
+        death_date = 1483.4.19
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Astarac Clan Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

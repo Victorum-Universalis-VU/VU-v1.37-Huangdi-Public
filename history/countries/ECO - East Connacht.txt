@@ -1,0 +1,96 @@
+#ECO - EastConnacht
+government = monarchy
+add_government_reform = vu_irish_clan_reform
+government_rank = 1 #Clan
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = celtic_irish_culture #Was irish
+add_accepted_culture = gallgaidheil			#The distinction between Gallgael and Gael was minimal by the 15th century, if not much sooner, but Ive already recieved multiple requests for this subculture, so give the people that for which they clamour...
+capital = 8162 #Roscommon, Castlerea
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR CONNACHT
+#==========================================================
+1200.1.1 = { #King John grants Connacht to William de Burgh / Anglo-Norman invasion opens
+    historical_rival = ENG #Kingdom of England
+}
+1201.5.15 = { #Battle of the Shannon pasture boundaries / Cross-river cattle warfare
+    historical_rival = TYR #Kingdom of Tyrone
+}
+1215.5.3 = {
+    #Cathal Crobhdhearg O'Connor, King of Connacht (Cathal of the Wine-Red Hand)
+    monarch = {
+        name = "Cathal Crovderg"
+        dynasty = "Ó Conchobhair"
+        birth_date = 1153.1.1
+        adm = 4 #Capable builder of monasteries, legal codes, and frontier alliances
+        dip = 4
+        mil = 4 #Veteran warlord who successfully resisted the Anglo-Norman knights
+    }
+    #Mór Ní Briain, Princess of Thomond
+    queen = {
+        country_of_origin = THO
+        name = "Mór"
+        dynasty = "Ó Brien" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1160.1.1
+        death_date = 1218.1.1
+        female = yes
+        adm = 3
+        dip = 4 #Forged the critical south-Gaelic anti-invasion defensive marriage alliance
+        mil = 1
+    }
+    #Aedh mac Cathal O'Connor (Cathal's eldest son and fiercer successor)
+    heir = {
+        name = "Aedh mac Cathal"
+        monarch_name = "Aedh I"
+        dynasty = "Ó Conchobhair" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1185.1.1 #We have burger all - Prussia
+        death_date = 1228.4.15
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 5 #Hyper-aggressive field commander who ruthlessly raided Norman outposts
+    }
+}
+1333.6.6 = { #Assassination of the William de Burgh / Fracturing of the Western Marcher sector
+    remove_historical_rival = ENG
+    remove_historical_rival = TYR
+    historical_rival = CLR #Clanricarde / Mac William Uachtar Faction
+}
+1444.1.1 = {
+    #Aedh mac Toirrdelbach O'Connor (King of Connacht / O'Conor Don Branch)
+    monarch = {
+        name = "Aedh IV"
+        dynasty = "Ó Conchobhair"
+        birth_date = 1400.1.1
+        adm = 3
+        dip = 3
+        mil = 3 #Fiercely independent Gaelic king holding out against the Pale
+    }
+    #Benmhan Ní Conchobhair (Daughter of the Lord of Offaly)
+    queen = {
+        country_of_origin = FLY
+        name = "Benmhan"
+        dynasty = "Ó Conchobhair" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1410.1.1
+        death_date = 1468.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+    #Feidhlimidh Geancach O'Connor (The future King Feidlimid)
+    heir = {
+        name = "Feidhlimidh"
+        monarch_name = "Feidhlimidh I"
+        dynasty = "Ó Conchobhair" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1422.1.1
+        death_date = 1474.1.1
+        claim = 95
+        adm = 3
+        dip = 2
+        mil = 4 #Aggressive regional expansionist commander
+    }
+}

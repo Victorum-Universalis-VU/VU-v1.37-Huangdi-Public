@@ -1,0 +1,28 @@
+namespace = vu_mlo
+
+# The Widow of Milan
+# Fires when MLO gets a new monarch and has a surviving consort.
+# Gives the player the choice of having the consort take charge
+# rather than the Ambrosian Republic forming.
+country_event = {
+	id = vu_mlo.1
+	title = vu_mlo.1.t
+	desc = vu_mlo.1.d
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_mlo.1.a
+		# Consort takes charge as ruler
+		change_consort_regent_to_ruler = yes
+		ai_chance = { factor = 75 }
+	}
+
+	option = {
+		name = vu_mlo.1.b
+		# Ignore the consort's claim, let the republic form
+		country_event = { id = flavor_mlo.1 days = 1 }
+		ai_chance = { factor = 25 }
+	}
+}

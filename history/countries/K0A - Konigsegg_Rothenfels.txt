@@ -1,0 +1,66 @@
+#K0A - Konigsegg_Rothenfels
+government = monarchy
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+religion = catholic
+primary_culture = swabian
+capital = 7587	#Oberstaufen
+fixed_capital = 7587
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent Imperial comtal tier
+    # of the Swabian Circle, operating under your unlocked County standard (Rank 4).
+    add_government_reform = vu_unlocked_eue_county_reform
+    government_rank = 4 # Imperial County Tier
+
+    historical_rival = WUR # Württemberg / Expansionist Swabian secular powerhouse threat contesting borders
+    historical_rival = AUG # Bishopric of Augsburg / Competitive neighboring ecclesiastical regional power
+    historical_friend = HLR # Holy Roman Empire / Core imperial legal anchor and protective sovereign shield
+
+    monarch = {
+        name = "Hugo"
+        monarch_name = "Hugo I"
+        dynasty = "von Montfort" # Ancestral high-noble lineage prior to late-medieval Rothenfels branches
+        birth_date = 1170.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable marcher count fortifying alpine border tracks and castle networks
+    }
+    heir = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Montfort"
+        birth_date = 1195.1.1
+        death_date = 1258.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Allgau Pass Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through rugged Swabian hill tracks and high defiles
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = WUR # Württemberg
+    historical_friend = HLR # Holy Roman Empire / Core imperial baseline alignment status preserved
+
+    # Splicing your exact historical ruler parameters for the late-medieval start date:
+    monarch = {
+        name = "Ulrich V"
+        dynasty = "von Montfort-Tettnang"
+        birth_date = 1405.1.1
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+}

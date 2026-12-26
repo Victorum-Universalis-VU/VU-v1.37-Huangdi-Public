@@ -1,0 +1,38 @@
+#3294 - Valtellina
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sondrio" 
+is_city = yes
+
+#Province Culture
+culture = lombard 
+
+#Province Religion
+religion = catholic 
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TTL
+controller = TTL
+add_core = TTL
+
+#Imperial Status
+hre = yes 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

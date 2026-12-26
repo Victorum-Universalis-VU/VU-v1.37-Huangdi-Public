@@ -1,0 +1,33 @@
+#509 - Kangra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kangra"
+is_city = yes
+
+#Province Culture
+culture = mandeali
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = carpet		#carpet production in the area, placing here since it's close proximity to dyes and otehr textiles
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KGR
+controller = KGR
+add_core = KGR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2

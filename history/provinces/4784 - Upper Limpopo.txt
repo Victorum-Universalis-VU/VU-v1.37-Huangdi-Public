@@ -1,0 +1,34 @@
+#4784 - Upper Limpopo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Polokwane" 
+
+#Province Culture
+culture = tswana_culture
+
+#Province Religion
+religion = amadlozi 
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 60
+native_ferocity = 10
+native_hostileness = 10

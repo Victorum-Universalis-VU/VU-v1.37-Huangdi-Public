@@ -1,0 +1,74 @@
+#572 - Kotte
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kotte"
+is_city = yes
+
+#Province Culture
+culture = sinhala
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = cinnamon	#Cinnamon
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the kingdom of Polonnaruwa - VU 2026-10-28)
+owner = PLN
+controller = PLN
+add_core = PLN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+	add_permanent_province_modifier = {
+        name = african_minorities
+        duration = -1
+    }
+    add_permanent_province_modifier = {
+        name = arab_minorities
+        duration = -1
+    }
+	add_permanent_province_modifier = {
+        name = chinese_minorities
+        duration = -1
+    }
+    add_permanent_province_modifier = {
+        name = indian_minorities
+        duration = -1
+    }
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = CEY
+	controller = CEY
+	add_core = CEY
+	remove_core = PLN
+}

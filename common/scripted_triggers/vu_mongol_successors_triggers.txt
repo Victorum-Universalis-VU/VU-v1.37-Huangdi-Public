@@ -1,0 +1,26 @@
+#VU 2026-11-01 (Modus) - triggers for events/vu_mongol_successors.txt (Mongol chain, part 5)
+
+#Country scope: "the Horde" that rules the Rus - the Golden Horde after the 1260 division; before it (or if a player
+#held the empire together, vu_mongol_conquests.42) the Great Khan himself.
+vu_ms_is_golden_horde = {
+	OR = {
+		tag = GLH
+		AND = {
+			OR = { tag = KHA tag = YUA }
+			NOT = { has_global_flag = vu_mongol_empire_divided }
+		}
+	}
+}
+
+#The Horde reaches Europe: it holds land in Ruthenia or on the Black Sea steppe.
+vu_ms_horde_in_the_west = {
+	any_country = {
+		vu_ms_is_golden_horde = yes
+		any_owned_province = {
+			OR = {
+				region = ruthenia_region
+				region = crimea_region
+			}
+		}
+	}
+}

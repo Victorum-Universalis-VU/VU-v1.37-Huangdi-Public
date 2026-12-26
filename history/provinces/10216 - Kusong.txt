@@ -1,0 +1,34 @@
+#10216 - Kusong (split from 2744, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kusong"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = grain
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = GOG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

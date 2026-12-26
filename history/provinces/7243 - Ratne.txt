@@ -1,0 +1,46 @@
+#7243 - Ratne
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ratne"
+is_city = yes
+
+#Province Culture
+culture = polesian
+
+#Province Religion
+religion = slavic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = fur	#mostly swamps and forests, hunting and forest-working was main profession there
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIR
+controller = KIR
+add_core = KIR
+
+#Claimants
+add_core = VOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.1.11 = {
+	owner = POL
+	controller = POL
+	add_core = POL
+	remove_core = KIR
+}

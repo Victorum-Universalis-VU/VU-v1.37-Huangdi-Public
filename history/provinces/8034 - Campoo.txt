@@ -1,0 +1,33 @@
+#8034 - Campoo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Reinosa"
+is_city = yes
+
+#Province Culture
+culture = castillian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAS
+controller = CAS
+add_core = CAS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 3
+base_manpower = 1

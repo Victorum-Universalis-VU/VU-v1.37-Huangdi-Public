@@ -1,0 +1,41 @@
+#7731 - Brac
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Milna"
+is_city = yes
+
+#Province Culture
+culture = croatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish #stone. Niki calls this the most important marble mine in the world.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CRO
+controller = CRO
+add_core = CRO
+
+#Claimants
+add_core = DAL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = VEN controller = VEN add_core = VEN } # Venetian territorial lands - By San Felipe

@@ -1,0 +1,91 @@
+#A2Q - Artuqid
+government = monarchy
+primary_culture = kurdish
+religion = sunni
+technology_group = persian_tech_group
+unit_type = muslim
+capital = 418 #Mardin (Diyarbakir)
+add_army_professionalism = 0.05
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this threshold, the Artuqid dynasty operates as an
+    # independent regional power block ruling from Mardin, navigating the complex web
+    # of Ayyubid and Seljuk politics. Instantiating line 13 from your master sheet:
+    add_government_reform = unlocked_islamic_emirate_reform
+    government_rank = 5 # Emirate Tier
+
+    historical_rival = HSN # Hasankeyf / Bitter rival sibling branch of the Artuqid house
+    historical_rival = MOS # Mosul / Aggressive neighboring Zengid power block contesting Upper Mesopotamia
+    historical_friend = RUM # Sultanate of Rum / Essential Anatolian anchor balancing Ayyubid expansionism
+
+    monarch = {
+        name = "Nasir al-Din"
+        monarch_name = "Nasir al-Din Mahmud"
+        dynasty = "Artuqid"
+        birth_date = 1178.1.1
+        adm = 4 # Astute patron who commissioned Al-Jazari's famous mechanical and engineering treatise
+        dip = 4 # Shrewd high-stakes negotiator balancing diplomatic ties with both Rum and Cairo
+        mil = 3 # Fortified the massive stone curtain walls of the Citadel of Mardin
+    }
+    heir = {
+        name = "Al-Mansur"
+        monarch_name = "Al-Mansur Ortok"
+        dynasty = "Artuqid"
+        birth_date = 1202.1.1
+        death_date = 1239.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 # Capable young commander trained to handle heavy Turcoman frontier cavalry units
+    }
+    leader = {
+        name = "Nasir al Din Mahmud"
+        type = general
+        manuever = 4 # Superb operational movement through rugged Southeastern Anatolian passes and valleys
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, the Artuqid line of Mardin has fallen from sovereignty.
+    # Following the massive Kara Koyunlu and Timurid campaigns, the area operates as a highly
+    # dependent local lordship and military outpost under the direct control of the Black Sheep federation.
+    # Instantiating your precise request matching line 14 from your master reference matrix:
+    add_government_reform = islamic_emirate_reform
+    set_government_rank = 5 # Subject Emirate Tier
+
+    historical_rival = AKK # Aq Qoyunlu / Existential Sunni Turkmen federation threat pressing its western flanks
+    historical_friend = QAR # Kara Koyunlu / Direct sovereign overlord and protective Tabriz shielding force
+
+    monarch = {
+        name = "Sultan"
+        monarch_name = "Sultan Hamza"
+        dynasty = "Artuqid"
+        birth_date = 1395.1.1
+        adm = 3 # Astute local manager who focused on preserving community laws and water systems
+        dip = 3 # Shrewd negotiator navigating the volatile, factionalized tribal politics of Diyar Bakr
+        mil = 4 # Experienced marcher captain commissioned to safeguard the critical mountain approaches
+    }
+    heir = {
+        name = "Ali"
+        monarch_name = "Ali I"
+        dynasty = "Artuqid"
+        birth_date = 1422.11.1
+        death_date = 1478.4.19
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Mardin Frontier Captain"
+        type = general
+        manuever = 4 # Exceptional navigation through local rocky defiles, crags, and high plateau tracks
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

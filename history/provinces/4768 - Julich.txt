@@ -1,0 +1,33 @@
+#4768 - Jülich
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jülich"
+is_city = yes
+
+#Province Culture
+culture = hessian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = zinc
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JUL
+controller = JUL
+add_core = JUL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6			#Region (Rur river valley) was rather rich, but the city itself appears to have straddled 1.5k population since the Roman period, not breaking 2k until 18th century, if not later. Going for a compromise, actually, leaving it how it was.
+base_manpower = 4 

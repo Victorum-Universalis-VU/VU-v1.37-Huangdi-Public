@@ -1,0 +1,41 @@
+#7907 - Montauban
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Montauban"
+is_city = yes
+
+#Province Culture
+culture = occitain
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = brandy
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TOU
+controller = TOU
+add_core = TOU
+
+#Claimants
+add_core = CN9
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = FRA controller = FRA add_core = FRA } # Part of the Royal French Domain - By San Felipe

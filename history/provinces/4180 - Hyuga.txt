@@ -1,0 +1,46 @@
+#4180 - Hyuga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Obi"
+is_city = yes
+
+#Province Culture
+culture = satsugu 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = chinaware
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Kamakura shogunate (Minamoto no Sanetomo, Hojo regency); Hojo held the shugo posts here - VU 2026-10-28)
+owner = KMA
+controller = KMA
+add_core = KMA
+
+#Claimants
+add_core = SMZ
+add_core = KTK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_manpower = 7
+base_production = 7
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = SMZ
+	controller = SMZ
+	add_core = SMZ
+	remove_core = KMA
+	remove_core = ITO
+}

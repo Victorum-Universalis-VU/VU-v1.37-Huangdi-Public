@@ -1,0 +1,1677 @@
+# VU Christian & cross-faith religious subject types (Christian ecclesiastical, crusader, papal, holy orders & French HRE). By VU
+# NOTE: Islamic theocratic subjects (vu_islamic_imamate / vu_islamic_grand_muftate) live in 03_vu_islamic_subject_types.txt - they are the copy_from root of the whole islamic subject tree and must load before it.
+
+#CHRISTIAN RELIGIOUS SUBJECTS
+vu_christian_abbacy = {}
+vu_christian_andoran_co_prince_abbacy = {}
+vu_christian_bishopric = {}
+vu_christian_andoran_co_prince_bishopric = {}
+vu_christian_archbishopric = {}
+vu_christian_andoran_co_prince_archbishopric = {}
+vu_christian_papal_subject = {}
+vu_christian_french_hre_subject = {}
+#CHRISTIAN SUBJECTS
+vu_christian_abbacy = {
+    copy_from = default
+
+    # Graphics:
+    sprite = GFX_icon_christian_abbacy_subject
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_christian_abbacy_subject
+    diplomacy_subject_sprite = GFX_icon_diplomacy_am_christian_abbacy_subject
+
+    # Properties:
+    takes_diplo_slot = no
+    gets_help_with_rebels = no
+    separatists_become_subjects = yes
+    forms_trade_companies = no
+    can_concentrate_development = no
+    joins_overlords_wars = no
+    can_be_co_belligerented = yes
+    must_accept_cta_from_overlord = yes
+    can_be_annexed = yes
+    liberty_desire_development_ratio = 0.15
+    trust_on_start = 0
+    base_liberty_desire = 25.0
+    forcelimit_to_overlord = 0
+    military_focus = 1.2
+    pays_overlord = 0.35
+    max_government_rank = 2
+
+    relative_power_class = 1
+    should_quit_wars_on_activation = yes
+
+    # Subject Interactions
+    seize_court_resources = yes
+    request_extra_levies = yes
+    grant_administrative_autonomy = yes
+    #(disable)
+    scutage = yes
+    grant_core_claim = yes
+    grant_province = yes
+    place_relative_on_throne = yes
+    enforce_religion = yes
+    enforce_culture = no
+    seize_territory = yes
+    #(enable)
+    contribute_to_capital = no
+    return_land = yes
+    conscript_general = yes
+
+    # Modifiers
+    modifier_overlord = clear #We don't want to duplicate the ones inherited from vassal
+
+    restoration_cb = cb_disloyal_christian_abbacy #Was cb_disloyal_marquisate
+
+    # Subject Interactions:
+
+    # Modifiers:
+    modifier_subject = clear # Use this to clear after copy_from.
+
+    modifier_subject = {
+        modifier = vu_christianabbacy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    modifier_overlord = {
+        modifier = vu_christianabbacy_overlord
+    }
+
+    overlord_opinion_modifier = is_christian_abbacy
+    subject_opinion_modifier = is_christian_abbacy
+}
+
+vu_christian_andoran_co_prince_abbacy = {
+    copy_from = default
+
+    # Graphics:
+    sprite = GFX_icon_christian_andoran_co_prince_abbacy_subject
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_christian_andoran_co_prince_abbacy_subject
+    diplomacy_subject_sprite = GFX_icon_diplomacy_am_christian_andoran_co_prince_abbacy_subject
+
+    # Properties:
+    takes_diplo_slot = no
+    gets_help_with_rebels = no
+    separatists_become_subjects = yes
+    forms_trade_companies = no
+    can_concentrate_development = no
+    joins_overlords_wars = no
+    can_be_co_belligerented = yes
+    must_accept_cta_from_overlord = yes
+    can_be_annexed = yes
+    liberty_desire_development_ratio = 0.15
+    trust_on_start = 0
+    base_liberty_desire = 25.0
+    forcelimit_to_overlord = 0
+    military_focus = 1.2
+    pays_overlord = 0.35
+    max_government_rank = 2
+
+    relative_power_class = 1
+    should_quit_wars_on_activation = yes
+
+    # Subject Interactions
+    seize_court_resources = yes
+    request_extra_levies = yes
+    grant_administrative_autonomy = yes
+    #(disable)
+    scutage = yes
+    grant_core_claim = yes
+    grant_province = yes
+    place_relative_on_throne = yes
+    enforce_religion = yes
+    enforce_culture = no
+    seize_territory = yes
+    #(enable)
+    contribute_to_capital = no
+    return_land = yes
+    conscript_general = yes
+
+    # Modifiers
+    modifier_overlord = clear #We don't want to duplicate the ones inherited from vassal
+
+    restoration_cb = cb_disloyal_christian_andoran_co_prince_abbacy #Was cb_disloyal_marquisate
+
+    # Subject Interactions:
+
+    # Modifiers:
+    modifier_subject = clear # Use this to clear after copy_from.
+
+    modifier_subject = {
+        modifier = vu_christian_andoran_co_princeabbacy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    modifier_overlord = {
+        modifier = vu_christian_andoran_co_princeabbacy_overlord
+    }
+
+    overlord_opinion_modifier = is_christian_andoran_co_prince_abbacy
+    subject_opinion_modifier = is_christian_andoran_co_prince_abbacy
+}
+
+vu_christian_bishopric = {
+    copy_from = vu_christian_abbacy
+
+    # Graphics:
+    sprite = GFX_icon_christian_bishopric_subject
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_christian_bishopric_subject
+    diplomacy_subject_sprite = GFX_icon_diplomacy_am_christian_bishopric_subject
+
+    # Properties:
+    takes_diplo_slot = no
+    gets_help_with_rebels = no
+    separatists_become_subjects = yes
+    forms_trade_companies = no
+    can_concentrate_development = no
+    can_be_annexed = yes
+    joins_overlords_wars = no
+    can_be_co_belligerented = yes
+    must_accept_cta_from_overlord = yes
+    liberty_desire_development_ratio = 0.15
+    trust_on_start = 0
+    base_liberty_desire = 25.0
+    forcelimit_to_overlord = 0
+    military_focus = 1.2
+    pays_overlord = 0.35
+    max_government_rank = 4
+
+    relative_power_class = 1
+    should_quit_wars_on_activation = yes
+
+    # Subject Interactions
+    seize_court_resources = yes
+    request_extra_levies = yes
+    grant_administrative_autonomy = yes
+    #(disable)
+    scutage = yes
+    grant_core_claim = yes
+    grant_province = yes
+    place_relative_on_throne = yes
+    enforce_religion = yes
+    enforce_culture = no
+    seize_territory = yes
+    #(enable)
+    contribute_to_capital = no
+    return_land = yes
+    conscript_general = yes
+
+    # Modifiers
+    modifier_overlord = clear #We don't want to duplicate the ones inherited from vassal
+
+    restoration_cb = cb_disloyal_christian_bishopric #Was cb_disloyal_marquisate
+
+    # Subject Interactions:
+
+    # Modifiers:
+    modifier_subject = clear # Use this to clear after copy_from.
+
+    modifier_subject = {
+        modifier = vu_christianbishopric_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    modifier_overlord = {
+        modifier = vu_christianbishopric_overlord
+    }
+
+    overlord_opinion_modifier = is_christian_bishopric
+    subject_opinion_modifier = is_christian_bishopric
+}
+
+vu_christian_andoran_co_prince_bishopric = {
+    copy_from = vu_christian_andoran_co_prince_abbacy
+
+    # Graphics:
+    sprite = GFX_icon_christian_andoran_co_prince_bishopric_subject
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_christian_andoran_co_prince_bishopric_subject
+    diplomacy_subject_sprite = GFX_icon_diplomacy_am_christian_andoran_co_prince_bishopric_subject
+
+    # Properties:
+    takes_diplo_slot = no
+    gets_help_with_rebels = no
+    separatists_become_subjects = yes
+    forms_trade_companies = no
+    can_concentrate_development = no
+    can_be_annexed = yes
+    joins_overlords_wars = no
+    can_be_co_belligerented = yes
+    must_accept_cta_from_overlord = yes
+    liberty_desire_development_ratio = 0.15
+    trust_on_start = 0
+    base_liberty_desire = 25.0
+    forcelimit_to_overlord = 0
+    military_focus = 1.2
+    pays_overlord = 0.35
+    max_government_rank = 4
+
+    relative_power_class = 1
+    should_quit_wars_on_activation = yes
+
+    # Subject Interactions
+    seize_court_resources = yes
+    request_extra_levies = yes
+    grant_administrative_autonomy = yes
+    #(disable)
+    scutage = yes
+    grant_core_claim = yes
+    grant_province = yes
+    place_relative_on_throne = yes
+    enforce_religion = yes
+    enforce_culture = no
+    seize_territory = yes
+    #(enable)
+    contribute_to_capital = no
+    return_land = yes
+    conscript_general = yes
+
+    # Modifiers
+    modifier_overlord = clear #We don't want to duplicate the ones inherited from vassal
+
+    restoration_cb = cb_disloyal_christian_andoran_co_prince_bishopric #Was cb_disloyal_marquisate
+
+    # Subject Interactions:
+
+    # Modifiers:
+    modifier_subject = clear # Use this to clear after copy_from.
+
+    modifier_subject = {
+        modifier = vu_christian_andoran_co_princebishopric_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    modifier_overlord = {
+        modifier = vu_christian_andoran_co_princebishopric_overlord
+    }
+
+    overlord_opinion_modifier = is_christian_andoran_co_prince_bishopric
+    subject_opinion_modifier = is_christian_andoran_co_prince_bishopric
+}
+
+vu_christian_archbishopric = {
+    copy_from = vu_christian_bishopric
+
+    # Graphics:
+    sprite = GFX_icon_christian_archbishopric_subject
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_christian_archbishopric_subject
+    diplomacy_subject_sprite = GFX_icon_diplomacy_am_christian_archbishopric_subject
+
+    # Properties:
+    takes_diplo_slot = no
+    gets_help_with_rebels = no
+    separatists_become_subjects = yes
+    forms_trade_companies = no
+    can_concentrate_development = no
+    can_be_annexed = yes
+    joins_overlords_wars = no
+    can_be_co_belligerented = yes
+    must_accept_cta_from_overlord = yes
+    liberty_desire_development_ratio = 0.15
+    trust_on_start = 0
+    base_liberty_desire = 25.0
+    forcelimit_to_overlord = 0
+    military_focus = 1.2
+    pays_overlord = 0.35
+    max_government_rank = 7
+
+    relative_power_class = 1
+    should_quit_wars_on_activation = yes
+
+    # Subject Interactions
+    seize_court_resources = yes
+    request_extra_levies = yes
+    grant_administrative_autonomy = yes
+    #(disable)
+    scutage = yes
+    grant_core_claim = yes
+    grant_province = yes
+    place_relative_on_throne = no
+    enforce_religion = yes
+    enforce_culture = no
+    seize_territory = yes
+    placate_rulers = yes
+    #(enable)
+    contribute_to_capital = no
+    return_land = yes
+    conscript_general = yes
+
+    # Modifiers
+    modifier_overlord = clear #We don't want to duplicate the ones inherited from vassal
+
+    restoration_cb = cb_disloyal_christian_archbishopric #Was cb_disloyal_marquisate
+
+    # Subject Interactions:
+
+    # Modifiers:
+    modifier_subject = clear # Use this to clear after copy_from.
+
+    modifier_subject = {
+        modifier = vu_christianarchbishopric_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    modifier_overlord = {
+        modifier = vu_christianarchbishopric_overlord
+    }
+
+    overlord_opinion_modifier = is_christian_archbishopric
+    subject_opinion_modifier = is_christian_archbishopric
+}
+
+vu_christian_andoran_co_prince_archbishopric = {
+    copy_from = vu_christian_andoran_co_prince_bishopric
+
+    # Graphics:
+    sprite = GFX_icon_christian_andoran_co_prince_archbishopric_subject
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_christian_andoran_co_prince_archbishopric_subject
+    diplomacy_subject_sprite = GFX_icon_diplomacy_am_christian_andoran_co_prince_archbishopric_subject
+
+    # Properties:
+    takes_diplo_slot = no
+    gets_help_with_rebels = no
+    separatists_become_subjects = yes
+    forms_trade_companies = no
+    can_concentrate_development = no
+    can_be_annexed = yes
+    joins_overlords_wars = no
+    can_be_co_belligerented = yes
+    must_accept_cta_from_overlord = yes
+    liberty_desire_development_ratio = 0.15
+    trust_on_start = 0
+    base_liberty_desire = 25.0
+    forcelimit_to_overlord = 0
+    military_focus = 1.2
+    pays_overlord = 0.35
+    max_government_rank = 7
+
+    relative_power_class = 1
+    should_quit_wars_on_activation = yes
+
+    # Subject Interactions
+    seize_court_resources = yes
+    request_extra_levies = yes
+    grant_administrative_autonomy = yes
+    #(disable)
+    scutage = yes
+    grant_core_claim = yes
+    grant_province = yes
+    place_relative_on_throne = no
+    enforce_religion = yes
+    enforce_culture = no
+    seize_territory = yes
+    placate_rulers = yes
+    #(enable)
+    contribute_to_capital = no
+    return_land = yes
+    conscript_general = yes
+
+    # Modifiers
+    modifier_overlord = clear #We don't want to duplicate the ones inherited from vassal
+
+    restoration_cb = cb_disloyal_christian_andoran_co_prince_archbishopric #Was cb_disloyal_marquisate
+
+    # Subject Interactions:
+
+    # Modifiers:
+    modifier_subject = clear # Use this to clear after copy_from.
+
+    modifier_subject = {
+        modifier = vu_christian_andoran_co_princearchbishopric_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    modifier_overlord = {
+        modifier = vu_christian_andoran_co_princearchbishopric_overlord
+    }
+
+    overlord_opinion_modifier = is_christian_andoran_co_prince_archbishopric
+    subject_opinion_modifier = is_christian_andoran_co_prince_archbishopric
+}
+
+
+#CRUSADER SUBJECTS
+#CRUSADER STATE SERIES (T1-T8)
+vu_crusader_lordship = {}
+vu_crusader_barony = {}
+vu_crusader_county_1 = {}
+vu_crusader_county_2 = {}
+
+vu_crusader_march = {}
+vu_christian_holy_order = {}
+vu_crusader_principality_1 = {}
+vu_crusader_principality_2 = {}
+vu_crusader_kingdom = {}
+
+
+
+#PAPAL SUBJECTS
+vu_christian_papal_subject = {
+    #Note from tributary state entry - If similar subject added check if it needs to be added to these scripted triggers: is_subject_except_tributary_trigger, is_free_or_tributary_trigger . Thanks Paradox person!
+    copy_from = default
+
+    # Graphics:
+    sprite = GFX_icon_papal_vassal
+    diplomacy_overlord_sprite = GFX_diplomacy_papal_leadclients
+    diplomacy_subject_sprite = GFX_diplomacy_papal_areclients
+
+    # Properties:
+    transfer_trade_power = no
+    joins_overlords_wars = no
+    can_have_subjects_of_other_types = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    uses_military_focus = yes
+    overlord_protects_external = yes
+    can_use_claims = no
+    share_rebel_popup = no
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+
+    #max_government_rank = 6
+    trust_on_start = 10
+
+    relative_power_class = 1
+
+    can_fight = {
+        independent_nations = yes
+        same_overlord = vu_christian_papal_subject
+        other_overlord = all
+    }
+    can_rival = {
+        independent_nations = yes
+        same_overlord = vu_christian_papal_subject
+        other_overlord = all
+    }
+    can_ally = {
+        independent_nations = yes
+        same_overlord = vu_christian_papal_subject
+        other_overlord = all
+    }
+    can_marry = {
+        independent_nations = yes
+        same_overlord = vu_christian_papal_subject
+        other_overlord = all
+    }
+
+    # Subject Interactions
+    #Disabling
+    embargo_rivals = no
+    placate_rulers = no
+    knowledge_sharing = no
+
+    #Enabling
+    support_loyalists = yes
+    place_relative_on_throne = yes
+
+    # Modifiers
+
+    modifier_overlord = clear #We don't want to duplicate the ones inherited from vassal
+    modifier_subject = clear #Ditto
+    modifier_subject = { modifier = subject_nation }
+    modifier_overlord = clear
+
+    overlord_opinion_modifier = vu_is_christian_papal_subject
+    subject_opinion_modifier = vu_is_christian_papal_subject
+}
+
+
+#HOLY ORDERS
+
+
+
+#HRE SUBJECTS
+vu_christian_french_hre_subject = {
+	copy_from = default
+
+	# Graphics:
+	sprite = GFX_icon_vu_christian_french_hre_subject
+	diplomacy_overlord_sprite = GFX_icon_lead_christian_french_hre_subject
+	diplomacy_subject_sprite = GFX_icon_am_christian_french_hre_subject
+
+	# Triggers:
+	is_potential_overlord = {
+		OR = {
+			tag = FRA
+			was_tag = FRA
+		}
+		has_country_flag = christian_french_hre_subject_enabled
+		NOT = { hre_size = 1 }
+	}
+
+	# Properties:
+	can_fight_independence_war = no
+	is_voluntary = yes
+	joins_overlords_wars = no
+	overlord_can_attack = no
+	can_have_subjects_of_other_types = yes
+	takes_diplo_slot = no
+	uses_military_focus = no
+	overlord_protects_external = yes
+	counts_for_borders = no
+	can_use_claims = no
+	share_rebel_popup = no
+	allows_taking_land_without_independence = yes
+	can_transfer_in_peace = no
+	can_set_mil_focus = no
+	can_send_missionary_to_subject = no
+	overlord_can_fabricate_for = no
+	does_overlord_size_count_for_warscore_cost = no
+	can_concentrate_development = no
+	can_be_annexed = no
+
+	max_government_rank = 0
+	cities_required_for_bonuses = 0
+	trust_on_start = 35
+
+	base_liberty_desire = -5
+	liberty_desire_development_ratio = 0.175
+
+	should_quit_wars_on_activation = yes
+
+	relative_power_class = 1
+	diplomacy_view_class = 1
+
+	can_fight = {
+		independent_nations = yes
+		same_overlord = vu_christian_french_hre_subject
+		other_overlord = all
+	}
+	can_rival = {
+		independent_nations = yes
+		same_overlord = vu_christian_french_hre_subject
+		other_overlord = all
+	}
+	can_ally = {
+		independent_nations = yes
+		same_overlord = vu_christian_french_hre_subject
+		other_overlord = all
+	}
+	can_marry = {
+		independent_nations = yes
+		same_overlord = vu_christian_french_hre_subject
+		other_overlord = all
+	}
+
+	# Subject Interactions:
+	# (continuous)
+	embargo_rivals = no
+	# (immediate)
+	placate_rulers = no
+	enforce_religion = yes
+	grant_province = no
+	block_settlement_growth = no
+	allow_settlement_growth = no
+
+	# Modifiers:
+	modifier_subject = clear
+	modifier_overlord = clear
+
+	overlord_opinion_modifier = is_christian_french_hre_subject
+	subject_opinion_modifier = is_christian_french_hre_subject
+}
+
+
+#=====================================================================================
+# THE CRUSADER STATE SERIES - T1 to T8
+#=====================================================================================
+# The Latin East was never one kind of thing. It was a ladder: a castellan holding a keep on
+# the pilgrim road; the County of Tripoli and the County of Edessa; the Principality of
+# Antioch; and above them all the Kingdom of Jerusalem. Beside that ladder, and not on it,
+# stood the military orders - the Temple, the Hospital, the Teutonic Knights - who held their
+# marches not by blood but by vow.
+#
+# So the series runs T1-T8, and the mechanics vary as you climb it. A crusader barony is a
+# garrison: it pays most of its income, contributes little, and does as it is told. A crusader
+# kingdom is a sovereign in all but name: it pays a quarter, keeps its own counsel, and its
+# liberty desire is no longer negative at all.
+#
+# The Holy Order sits at T5, deliberately OFF the dynastic ladder. It is the most loyal thing
+# on this list and the most militarised - and it is the only one that cannot marry, because its
+# lords are monks who have sworn chastity. It absorbs the old vu_christian_brotherly_order.
+
+vu_crusader_lordship = {
+    copy_from = march
+    count = march
+
+    # Graphics: shared across the whole series until bespoke art lands (Modus's call).
+    sprite = GFX_icon_vu_crusader_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_crusader_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_crusader_state
+
+    # Triggers:
+    is_potential_overlord = {
+        OR = {
+            tag = PAP
+            tag = KOJ
+            has_reform = monastic_order_reform
+            has_reform = crusader_kingdom
+        }
+        religion = catholic
+        is_excommunicated = no
+        capital_scope = {
+            OR = {
+                continent = europe
+                province_id = 379
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+    can_send_missionary_to_subject = yes
+    extend_trading_range = yes
+    overlord_can_be_subject = yes
+
+    max_government_rank = 1
+    cities_required_for_bonuses = 0
+    trust_on_start = 50
+
+    base_liberty_desire = -30.0
+    liberty_desire_development_ratio = 0.40
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.70
+    forcelimit_to_overlord = 0.0550
+    military_focus = 1.05
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_rival = {
+        other_overlord = all
+        independent_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_crusader_lordship
+    }
+    can_marry = {
+        same_overlord = vu_crusader_lordship
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    fortify_march = yes
+    takeondebt = yes
+    bestow_gifts = yes
+    send_additional_troops = yes
+    return_land = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = vu_crusaderlordship_subject
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_papal_controller = yes
+            }
+        }
+        modifier = crusader_state_overlord_is_papal_controller_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_crusaderlordship_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_crusader_state
+    subject_opinion_modifier = is_crusader_state
+}
+
+vu_crusader_barony = {
+    copy_from = march
+    count = march
+
+    # Graphics: shared across the whole series until bespoke art lands (Modus's call).
+    sprite = GFX_icon_vu_crusader_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_crusader_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_crusader_state
+
+    # Triggers:
+    is_potential_overlord = {
+        OR = {
+            tag = PAP
+            tag = KOJ
+            has_reform = monastic_order_reform
+            has_reform = crusader_kingdom
+        }
+        religion = catholic
+        is_excommunicated = no
+        capital_scope = {
+            OR = {
+                continent = europe
+                province_id = 379
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+    can_send_missionary_to_subject = yes
+    extend_trading_range = yes
+    overlord_can_be_subject = yes
+
+    max_government_rank = 2
+    cities_required_for_bonuses = 0
+    trust_on_start = 50
+
+    base_liberty_desire = -25.0
+    liberty_desire_development_ratio = 0.35
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.6
+    forcelimit_to_overlord = 0.05
+    military_focus = 1.1
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_rival = {
+        other_overlord = all
+        independent_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_crusader_barony
+    }
+    can_marry = {
+        same_overlord = vu_crusader_barony
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    fortify_march = yes
+    takeondebt = yes
+    bestow_gifts = yes
+    send_additional_troops = yes
+    return_land = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = vu_crusaderbarony_subject
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_papal_controller = yes
+            }
+        }
+        modifier = crusader_state_overlord_is_papal_controller_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_crusaderbarony_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_crusader_state
+    subject_opinion_modifier = is_crusader_state
+}
+
+#VU 2026-10-15 split by rank (one subject type per rung): _1 = rank 3, _2 = rank 4 - identical otherwise (see vu_celtic_subjects.txt header)
+vu_crusader_county_1 = { #Rank 3
+    copy_from = march
+    count = march
+
+    # Graphics: shared across the whole series until bespoke art lands (Modus's call).
+    sprite = GFX_icon_vu_crusader_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_crusader_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_crusader_state
+
+    # Triggers:
+    is_potential_overlord = {
+        OR = {
+            tag = PAP
+            tag = KOJ
+            has_reform = monastic_order_reform
+            has_reform = crusader_kingdom
+        }
+        religion = catholic
+        is_excommunicated = no
+        capital_scope = {
+            OR = {
+                continent = europe
+                province_id = 379
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+    can_send_missionary_to_subject = yes
+    extend_trading_range = yes
+    overlord_can_be_subject = yes
+
+    max_government_rank = 4
+    cities_required_for_bonuses = 0
+    trust_on_start = 50
+
+    base_liberty_desire = -20.0
+    liberty_desire_development_ratio = 0.3
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.5
+    forcelimit_to_overlord = 0.045
+    military_focus = 1.2
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_rival = {
+        other_overlord = all
+        independent_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_crusader_county_1
+    }
+    can_marry = {
+        same_overlord = vu_crusader_county_1
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    fortify_march = yes
+    takeondebt = yes
+    bestow_gifts = yes
+    send_additional_troops = yes
+    return_land = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = vu_crusadercounty_subject
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_papal_controller = yes
+            }
+        }
+        modifier = crusader_state_overlord_is_papal_controller_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_crusadercounty_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_crusader_state
+    subject_opinion_modifier = is_crusader_state
+}
+
+vu_crusader_county_2 = { #Rank 4 (the original Crusader County, renamed)
+    copy_from = march
+    count = march
+
+    # Graphics: shared across the whole series until bespoke art lands (Modus's call).
+    sprite = GFX_icon_vu_crusader_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_crusader_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_crusader_state
+
+    # Triggers:
+    is_potential_overlord = {
+        OR = {
+            tag = PAP
+            tag = KOJ
+            has_reform = monastic_order_reform
+            has_reform = crusader_kingdom
+        }
+        religion = catholic
+        is_excommunicated = no
+        capital_scope = {
+            OR = {
+                continent = europe
+                province_id = 379
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+    can_send_missionary_to_subject = yes
+    extend_trading_range = yes
+    overlord_can_be_subject = yes
+
+    max_government_rank = 4
+    cities_required_for_bonuses = 0
+    trust_on_start = 50
+
+    base_liberty_desire = -20.0
+    liberty_desire_development_ratio = 0.3
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.5
+    forcelimit_to_overlord = 0.045
+    military_focus = 1.2
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_rival = {
+        other_overlord = all
+        independent_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_crusader_county_2
+    }
+    can_marry = {
+        same_overlord = vu_crusader_county_2
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    fortify_march = yes
+    takeondebt = yes
+    bestow_gifts = yes
+    send_additional_troops = yes
+    return_land = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = vu_crusadercounty_subject
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_papal_controller = yes
+            }
+        }
+        modifier = crusader_state_overlord_is_papal_controller_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_crusadercounty_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_crusader_state
+    subject_opinion_modifier = is_crusader_state
+}
+
+#VU 2026-10-16: the secular rank-5 rung of the Crusader ladder (Modus). A crusader MARCH held a frontier pass or border
+# for its overlord - e.g. Bodonitsa, granted 1204 by Boniface of Montferrat to Guido Pallavicini to hold Thermopylae.
+# The Holy Order (vu_christian_holy_order) stays at rank 5 for the military orders only; rein-in never makes one.
+vu_crusader_march = { #Rank 5
+    copy_from = march
+    count = march
+
+    # Graphics: shared across the whole series until bespoke art lands (Modus's call).
+    sprite = GFX_icon_vu_crusader_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_crusader_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_crusader_state
+
+    # Triggers:
+    is_potential_overlord = {
+        OR = {
+            tag = PAP
+            tag = KOJ
+            has_reform = monastic_order_reform
+            has_reform = crusader_kingdom
+        }
+        religion = catholic
+        is_excommunicated = no
+        capital_scope = {
+            OR = {
+                continent = europe
+                province_id = 379
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+    can_send_missionary_to_subject = yes
+    extend_trading_range = yes
+    overlord_can_be_subject = yes
+
+    max_government_rank = 4
+    cities_required_for_bonuses = 0
+    trust_on_start = 50
+
+    base_liberty_desire = -20.0
+    liberty_desire_development_ratio = 0.3
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.5
+    forcelimit_to_overlord = 0.045
+    military_focus = 1.2
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_rival = {
+        other_overlord = all
+        independent_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_crusader_march
+    }
+    can_marry = {
+        same_overlord = vu_crusader_march
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    fortify_march = yes
+    takeondebt = yes
+    bestow_gifts = yes
+    send_additional_troops = yes
+    return_land = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = vu_crusadercounty_subject
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_papal_controller = yes
+            }
+        }
+        modifier = crusader_state_overlord_is_papal_controller_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_crusadercounty_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_crusader_state
+    subject_opinion_modifier = is_crusader_state
+}
+
+
+vu_christian_holy_order = {
+    copy_from = march
+    count = march
+
+    # Graphics: shared across the whole series until bespoke art lands (Modus's call).
+    sprite = GFX_icon_vu_crusader_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_crusader_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_crusader_state
+
+    # Triggers:
+    is_potential_overlord = {
+        OR = {
+            tag = PAP
+            tag = KOJ
+            has_reform = monastic_order_reform
+            has_reform = crusader_kingdom
+        }
+        religion = catholic
+        is_excommunicated = no
+        capital_scope = {
+            OR = {
+                continent = europe
+                province_id = 379
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+    can_send_missionary_to_subject = yes
+    extend_trading_range = yes
+    overlord_can_be_subject = yes
+    # --- Absorbed from vu_christian_brotherly_order (the Holy Order proper) ---
+    # A militarised religious frontier subject: the Teutonic Knights, the Templars, the
+    # Hospitallers. It answers the call to war without question, it may hold subjects of its
+    # own, and it will never fight for its independence - because it does not want any.
+    can_have_subjects_of_other_types = yes
+    joins_overlords_wars = no #VU 2026-12: was yes, now joins only when near an enemy (vu_subject_war_call_effects.txt)
+    can_fight_independence_war = no
+    can_use_claims = no
+
+    max_government_rank = 5
+    cities_required_for_bonuses = 0
+    trust_on_start = 50
+
+    base_liberty_desire = -35.0
+    liberty_desire_development_ratio = 0.4
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.1
+    military_focus = 1.75
+
+    relative_power_class = 2
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_rival = {
+        other_overlord = all
+        independent_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_christian_holy_order
+    }
+    can_marry = {
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    fortify_march = yes
+    takeondebt = yes
+    bestow_gifts = yes
+    send_additional_troops = yes
+    return_land = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = vu_christian_holyorder_subject
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_papal_controller = yes
+            }
+        }
+        modifier = crusader_state_overlord_is_papal_controller_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_christian_holyorder_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_crusader_state
+    subject_opinion_modifier = is_crusader_state
+}
+
+#VU 2026-10-16 split by rank (one subject type per rung): _1 = rank 6, _2 = rank 7 - identical otherwise
+vu_crusader_principality_1 = { #Rank 6
+    copy_from = march
+    count = march
+
+    # Graphics: shared across the whole series until bespoke art lands (Modus's call).
+    sprite = GFX_icon_vu_crusader_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_crusader_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_crusader_state
+
+    # Triggers:
+    is_potential_overlord = {
+        OR = {
+            tag = PAP
+            tag = KOJ
+            has_reform = monastic_order_reform
+            has_reform = crusader_kingdom
+        }
+        religion = catholic
+        is_excommunicated = no
+        capital_scope = {
+            OR = {
+                continent = europe
+                province_id = 379
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+    can_send_missionary_to_subject = yes
+    extend_trading_range = yes
+    overlord_can_be_subject = yes
+
+    max_government_rank = 7
+    cities_required_for_bonuses = 0
+    trust_on_start = 50
+
+    base_liberty_desire = -10.0
+    liberty_desire_development_ratio = 0.25
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.4
+    forcelimit_to_overlord = 0.0333
+    military_focus = 1.3
+
+    relative_power_class = 2
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_rival = {
+        other_overlord = all
+        independent_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_crusader_principality_1
+    }
+    can_marry = {
+        same_overlord = vu_crusader_principality_1
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    fortify_march = yes
+    takeondebt = yes
+    bestow_gifts = yes
+    send_additional_troops = yes
+    return_land = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = vu_crusaderprincipality_subject
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_papal_controller = yes
+            }
+        }
+        modifier = crusader_state_overlord_is_papal_controller_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_crusaderprincipality_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_crusader_state
+    subject_opinion_modifier = is_crusader_state
+}
+
+vu_crusader_principality_2 = { #Rank 7 (the original Crusader Principality, renamed)
+    copy_from = march
+    count = march
+
+    # Graphics: shared across the whole series until bespoke art lands (Modus's call).
+    sprite = GFX_icon_vu_crusader_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_crusader_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_crusader_state
+
+    # Triggers:
+    is_potential_overlord = {
+        OR = {
+            tag = PAP
+            tag = KOJ
+            has_reform = monastic_order_reform
+            has_reform = crusader_kingdom
+        }
+        religion = catholic
+        is_excommunicated = no
+        capital_scope = {
+            OR = {
+                continent = europe
+                province_id = 379
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+    can_send_missionary_to_subject = yes
+    extend_trading_range = yes
+    overlord_can_be_subject = yes
+
+    max_government_rank = 7
+    cities_required_for_bonuses = 0
+    trust_on_start = 50
+
+    base_liberty_desire = -10.0
+    liberty_desire_development_ratio = 0.25
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.4
+    forcelimit_to_overlord = 0.0333
+    military_focus = 1.3
+
+    relative_power_class = 2
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_rival = {
+        other_overlord = all
+        independent_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_crusader_principality_2
+    }
+    can_marry = {
+        same_overlord = vu_crusader_principality_2
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    fortify_march = yes
+    takeondebt = yes
+    bestow_gifts = yes
+    send_additional_troops = yes
+    return_land = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = vu_crusaderprincipality_subject
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_papal_controller = yes
+            }
+        }
+        modifier = crusader_state_overlord_is_papal_controller_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_crusaderprincipality_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_crusader_state
+    subject_opinion_modifier = is_crusader_state
+}
+
+vu_crusader_kingdom = {
+    copy_from = march
+    count = march
+
+    # Graphics: shared across the whole series until bespoke art lands (Modus's call).
+    sprite = GFX_icon_vu_crusader_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_crusader_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_crusader_state
+
+    # Triggers:
+    is_potential_overlord = {
+        OR = {
+            tag = PAP
+            tag = KOJ
+            has_reform = monastic_order_reform
+            has_reform = crusader_kingdom
+        }
+        religion = catholic
+        is_excommunicated = no
+        capital_scope = {
+            OR = {
+                continent = europe
+                province_id = 379
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = yes
+    can_send_missionary_to_subject = yes
+    extend_trading_range = yes
+    overlord_can_be_subject = yes
+
+    max_government_rank = 8
+    cities_required_for_bonuses = 0
+    trust_on_start = 50
+
+    base_liberty_desire = 0.0
+    liberty_desire_development_ratio = 0.2
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.025
+    military_focus = 1.4
+
+    relative_power_class = 3
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_rival = {
+        other_overlord = all
+        independent_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_crusader_kingdom
+    }
+    can_marry = {
+        same_overlord = vu_crusader_kingdom
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    fortify_march = yes
+    takeondebt = yes
+    bestow_gifts = yes
+    send_additional_troops = yes
+    return_land = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = vu_crusaderkingdom_subject
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_papal_controller = yes
+            }
+        }
+        modifier = crusader_state_overlord_is_papal_controller_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_crusaderkingdom_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_crusader_state
+    subject_opinion_modifier = is_crusader_state
+}

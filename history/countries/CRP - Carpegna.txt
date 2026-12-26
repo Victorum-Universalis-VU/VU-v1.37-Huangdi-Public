@@ -1,0 +1,85 @@
+#CRP - Carpegna
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = western
+primary_culture = romagnan
+religion = catholic
+capital = 7034
+
+#History by DM
+1215.1.1 = {
+    # Italian / Romagnan OPM Geopolitical Network
+    historical_rival = URB # Urbino / Immediate, aggressive neighboring regional rival
+    historical_rival = MTS # Rimini / Competitive Malatesta coastal powerhouse neighbor
+    historical_friend = PAP # Papal States / Core protective liege lord and sovereign anchor
+
+    monarch = {
+        name = "Ramberto"
+        monarch_name = "Ramberto I"
+        dynasty = "di Carpegna"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    heir = {
+        name = "Giovanni"
+        monarch_name = "Giovanni I"
+        dynasty = "di Carpegna"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 2
+        dip = 2
+        mil = 3
+    }
+    leader = {
+        name = "Ramberto di Carpegna"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+#History by DM
+1431.1.1 = {		#Exact date is unknown.
+    historical_rival = URB # Urbino / Continuous intense border and jurisdictional friction
+    historical_rival = MTS # Rimini / Persistent local marcher competition with the Malatesta line
+    historical_friend = PAP # Papal States / Essential sovereign shield maintaining feudal autonomy
+
+    monarch = {
+        name = "Ramberto"
+        dynasty = "di Carpegna"
+        birth_date = 1400.1.1
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+    queen = {
+        country_of_origin = CRP
+        name = "Caterina"
+        dynasty = "Saladini"
+        birth_date = 1410.1.1
+        death_date = 1485.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+    heir = {
+        name = "Giovanni"
+        monarch_name = "Giovanni II"
+        dynasty = "di Carpegna"
+        birth_date = 1431.1.1
+        death_date = 1528.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}

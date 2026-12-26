@@ -1,0 +1,8 @@
+spriteTypes = {
+	# Bektashi uses the Domination texture defined in holy_orders_view.gfx.
+	spriteType = {
+		name = "GFX_vu_byzantine_themes"
+		texturefile = "gfx/interface/holy_orders/vu_byzantine_themes.dds"
+		noOfFrames = 4
+	}
+}

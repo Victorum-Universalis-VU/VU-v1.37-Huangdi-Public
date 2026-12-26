@@ -1,0 +1,426 @@
+#VU - Parliament reforms by Darth Modus (2026-10-14)
+#
+# A PARLIAMENT IS AN INSTITUTION, NOT A FORM OF GOVERNMENT. England's crown in 1265 is the
+# same Plantagenet monarchy that sealed Magna Carta in 1215 - the Parliament was added on top
+# of it. So the Parliament is its own reform here (tier 2, hereditary_vs_nobility, like
+# parliament_of_sicily_reform), and english_monarchy no longer grants has_parliament itself.
+#
+# WHY NOT A CONDITIONAL ON THE GOVERNMENT TYPE: a reform's conditional = { allow = { } } sees
+# NO country - only has_dlc works there. Gating it on a country flag caused the huge
+# has_country_flag error flood (fixed 2026-10-13). potential/trigger DO see the country, so
+# the flag gate lives there instead.
+#
+# THE FLAG: vu_has_own_parliament - set by the DECISIONS (decisions/vu_parliament_decisions.txt:
+# "Issue the Writs of Summons" 1265-1340, "Summon the Knights of the Shires" 1297-1493), which also add
+# the reform, and by the 1444.11.11 history of ENG/ANI. Nobody holds a Parliament in 1215.
+# The advisory events (vu_english_parliament.1 / vu_irish_parliament.1) only unlock the decisions.
+#
+# ENGLAND (Modus 2026-10-31: ONE council at a time, all in tier 2 - see vu_english_council_reforms.txt):
+# King's Council (1215) -> Council of 15 (vu_eng_baronial_council_reform, 1258) -> Parliament (1265) ->
+# Privy Council -> Cabinet Council -> Cabinet. Each decision replaces the council before it.
+#
+# IRELAND BEFORE 1297: vu_irish_justiciars_council_reform (same tier 2) - the Justiciar's Council;
+# "Summon the Knights of the Shires" replaces it with the Parliament of Ireland in the same way.
+#
+# Registered in common/governments/00_governments.txt (monarchy, hereditary_vs_nobility).
+
+#Tier 2
+vu_eng_baronial_council_reform = {
+	#VU 2026-10-31 (Modus): RE-PURPOSED as the COUNCIL OF 15 (in game "Council of 15") - the barons' council
+	#of the Provisions of Oxford, June 1258 (Montfort, Gloucester, Norfolk, Hereford, the Bishop of Worcester...),
+	#which took over the King's Council and governed in Henry III's name until the Mise of Amiens (1264).
+	#Comes from the decision vu_english_form_council_of_15 (replaces the King's Council); replaced in turn
+	#by vu_eng_parliament_reform with "Issue the Writs of Summons" (1265-1340). Identifier kept (still a
+	#baronial council) so the mechanic, art and events need no rename. The 1215 Council of 25 is a modifier.
+	#Potential: only while it is the CURRENT stage (formed, no Parliament yet).
+	icon = vu_eng_baronial_council_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no #potential/trigger check flags - keep out of the (scope-less) nation designer
+	potential = {
+		OR = {
+			has_reform = vu_eng_baronial_council_reform
+			AND = {
+				OR = {
+					tag = ENG
+					was_tag = ENG
+				}
+				has_country_flag = vu_eng_council_of_15_formed
+				custom_trigger_tooltip = {
+					tooltip = vu_no_parliament_yet_tt
+					NOT = { has_country_flag = vu_has_own_parliament }
+				}
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_eng_baronial_council_reform
+			AND = {
+				OR = {
+					tag = ENG
+					was_tag = ENG
+				}
+				has_country_flag = vu_eng_council_of_15_formed
+				custom_trigger_tooltip = {
+					tooltip = vu_no_parliament_yet_tt
+					NOT = { has_country_flag = vu_has_own_parliament }
+				}
+			}
+		}
+	}
+	government_abilities = {
+		vu_baronial_council_mechanic #29_vu_baronial_council_mechanic.txt - Grant an Aid / Confirm the Charter / Summon the Feudal Host
+	}
+	modifiers = {
+		nobles_influence_modifier = 0.1
+		nobles_loyalty_modifier = 0.05
+		max_absolutism = -15
+	}
+	ai = {
+		factor = 1000
+	}
+}
+
+vu_eng_parliament_reform = {
+	#Simon de Montfort's Parliament (1265) - shires AND boroughs; Edward I's Model Parliament (1295)
+	icon = vu_eng_parliament_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no #potential/trigger check flags - keep out of the (scope-less) nation designer
+	potential = {
+		OR = {
+			has_reform = vu_eng_parliament_reform
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = vu_has_parliament_tt
+					has_country_flag = vu_has_own_parliament
+				}
+				OR = {
+					tag = ENG
+					was_tag = ENG
+				}
+				NOT = { has_country_flag = vu_eng_privy_council_sworn } #VU 2026-10-31: the Privy Council replaces it
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_eng_parliament_reform
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = vu_has_parliament_tt
+					has_country_flag = vu_has_own_parliament
+				}
+				OR = {
+					tag = ENG
+					was_tag = ENG
+				}
+				NOT = { has_country_flag = vu_eng_privy_council_sworn } #VU 2026-10-31: the Privy Council replaces it
+			}
+		}
+	}
+	government_abilities = {
+		vu_english_parliament_mechanic #31_vu_english_parliament_mechanic.txt - Ask for a Subsidy / Hear the Petitions / Supply for the War (VU 2026-10-28: the writs used to remove England's council mechanic)
+	}
+	modifiers = {
+		stability_cost_modifier = -0.1
+		burghers_loyalty_modifier = 0.05
+		max_absolutism = -10
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Common Sense"
+		}
+		has_parliament = yes
+	}
+	ai = {
+		factor = 1000
+	}
+}
+
+vu_irish_justiciars_council_reform = {
+	#The Justiciar's Council of the Lordship of Ireland: until Edward I the colony's assembly was a council
+	#of bishops, abbots and lay peers summoned by the Justiciar; tenants by knight service stood outside it
+	#as the Crown's feudal host. Replaced (same tier) by vu_irish_parliament_reform when the decision
+	#"Summon the Knights of the Shires" is taken (1297-1493) or by the 1444.11.11 history.
+	icon = vu_irish_justiciars_council_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no #potential/trigger check flags - keep out of the (scope-less) nation designer
+	potential = {
+		OR = {
+			has_reform = vu_irish_justiciars_council_reform
+			AND = {
+				OR = {
+					tag = ANI
+					was_tag = ANI
+				}
+				custom_trigger_tooltip = {
+					tooltip = vu_no_parliament_yet_tt
+					NOT = { has_country_flag = vu_has_own_parliament }
+				}
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_irish_justiciars_council_reform
+			AND = {
+				OR = {
+					tag = ANI
+					was_tag = ANI
+				}
+				custom_trigger_tooltip = {
+					tooltip = vu_no_parliament_yet_tt
+					NOT = { has_country_flag = vu_has_own_parliament }
+				}
+			}
+		}
+	}
+	government_abilities = {
+		vu_justiciars_council_mechanic #30_vu_justiciars_council_mechanic.txt - Exchequer / Irish Kings / Royal Service
+	}
+	modifiers = {
+		nobles_influence_modifier = 0.05
+		church_influence_modifier = 0.05
+		max_absolutism = -10
+	}
+	ai = {
+		factor = 1000
+	}
+}
+
+vu_irish_parliament_reform = {
+	#The Parliament of Ireland - its own institution, not a branch of Westminster; first representative parliament = Wogan's Parliament, Dublin 1297
+	icon = vu_irish_parliament_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no #potential/trigger check flags - keep out of the (scope-less) nation designer
+	potential = {
+		OR = {
+			has_reform = vu_irish_parliament_reform
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = vu_has_parliament_tt
+					has_country_flag = vu_has_own_parliament
+				}
+				OR = {
+					tag = ANI
+					was_tag = ANI
+				}
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_irish_parliament_reform
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = vu_has_parliament_tt
+					has_country_flag = vu_has_own_parliament
+				}
+				OR = {
+					tag = ANI
+					was_tag = ANI
+				}
+			}
+		}
+	}
+	government_abilities = {
+		vu_irish_parliament_mechanic #VU 2026-10-30: 35_vu_irish_parliament_mechanic.txt - Subsidy / Statutes / General Hosting (was: no buttons after the Justiciar's Council)
+	}
+	modifiers = {
+		stability_cost_modifier = -0.1
+		burghers_loyalty_modifier = 0.05
+		max_absolutism = -10
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Common Sense"
+		}
+		has_parliament = yes
+	}
+	ai = {
+		factor = 1000
+	}
+}
+
+vu_sco_kings_council_reform = {
+	#VU 2026-10-31 (Modus: one council at a time, as England): the King's Council of Scotland - the Justiciar,
+	#the Chancellor, the Chamberlain and the great lords about the king (in 1215 William Comyn, Justiciar of Scotia).
+	#Was the government_abilities of scottish_monarchy (tier 1), so its buttons never left and stacked with the
+	#Three Estates' from 1293 (six buttons). Now its own TIER-2 reform: 1215 SCO history; "Summon the Three Estates"
+	#(1293-1707) replaces it, like the later Scottish stages replace each other.
+	icon = vu_sco_kings_council_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no #potential/trigger check flags - keep out of the (scope-less) nation designer
+	potential = {
+		OR = {
+			has_reform = vu_sco_kings_council_reform
+			AND = {
+				has_reform = scottish_monarchy
+				NOT = { has_country_flag = vu_has_own_parliament }
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_sco_kings_council_reform
+			AND = {
+				has_reform = scottish_monarchy
+				NOT = { has_country_flag = vu_has_own_parliament }
+			}
+		}
+	}
+	government_abilities = {
+		vu_kings_council_sco_mechanic #37_vu_kings_council_sco_mechanic.txt - Justice Ayre / Settle the Border / Hold the West
+	}
+	modifiers = {
+		legitimacy = 0.5
+		state_maintenance_modifier = -0.05
+		max_absolutism = 5
+	}
+	ai = {
+		factor = 1000
+	}
+}
+
+vu_sco_three_estates_reform = {
+	#VU 2026-10-30: The Parliament of Scotland - the Three Estates (prelates, nobles, burgh commissioners) in ONE
+	#chamber; first on record 1293 (John Balliol), ended by the Union with England (1707). Simple version for now
+	#(Modus); the full Scottish council line (Lords of the Articles, Committee of Estates) is queued.
+	icon = vu_sco_three_estates_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no #potential/trigger check flags - keep out of the (scope-less) nation designer
+	potential = {
+		OR = {
+			has_reform = vu_sco_three_estates_reform
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = vu_has_parliament_tt
+					has_country_flag = vu_has_own_parliament
+				}
+				OR = {
+					tag = SCO
+					was_tag = SCO
+				}
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_sco_three_estates_reform
+			AND = {
+				custom_trigger_tooltip = {
+					tooltip = vu_has_parliament_tt
+					has_country_flag = vu_has_own_parliament
+				}
+				OR = {
+					tag = SCO
+					was_tag = SCO
+				}
+			}
+		}
+	}
+	government_abilities = {
+		vu_scottish_parliament_mechanic #36_vu_scottish_parliament_mechanic.txt - Contribution / Letter to the Pope / Common Army
+	}
+	modifiers = {
+		stability_cost_modifier = -0.1
+		nobles_loyalty_modifier = 0.05
+		max_absolutism = -10
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Common Sense"
+		}
+		has_parliament = yes
+	}
+	ai = {
+		factor = 1000
+	}
+}
+
+vu_sco_lords_of_the_articles_reform = {
+	#VU 2026-10-30: the Lords of the Articles - the committee of the Three Estates that drafted the acts; Crown-chosen
+	#from c.1612; abolished 1640 by the Covenanters, revived 1660, abolished for good on 8 May 1690. Decision only.
+	icon = vu_sco_lords_of_the_articles_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			has_reform = vu_sco_lords_of_the_articles_reform
+			AND = {
+				OR = { tag = SCO was_tag = SCO }
+				has_country_flag = vu_sco_lords_of_the_articles_appointed
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_sco_lords_of_the_articles_reform
+			AND = {
+				OR = { tag = SCO was_tag = SCO }
+				has_country_flag = vu_sco_lords_of_the_articles_appointed
+			}
+		}
+	}
+	government_abilities = {
+		vu_lords_of_the_articles_mechanic #38_vu_lords_of_the_articles_mechanic.txt - Draft the Acts / Ratify the Peace / Order the Wapinschaw
+	}
+	modifiers = {
+		max_absolutism = 10
+		legitimacy = 0.5
+		nobles_loyalty_modifier = -0.05
+		burghers_loyalty_modifier = -0.05
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Common Sense"
+		}
+		has_parliament = yes
+	}
+	ai = {
+		factor = 1000
+	}
+}
+
+vu_sco_committee_of_estates_reform = {
+	#VU 2026-10-30: the Committee of Estates - the Covenanters' government of Scotland (1640-1651), Argyll at its head;
+	#the Scots' republic option. Taken by decision; 'Restore the Three Estates' ends it.
+	icon = vu_sco_committee_of_estates_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			has_reform = vu_sco_committee_of_estates_reform
+			AND = {
+				OR = { tag = SCO was_tag = SCO }
+				has_country_flag = vu_sco_committee_of_estates_formed
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_sco_committee_of_estates_reform
+			AND = {
+				OR = { tag = SCO was_tag = SCO }
+				has_country_flag = vu_sco_committee_of_estates_formed
+			}
+		}
+	}
+	government_abilities = {
+		vu_committee_of_estates_mechanic #39_vu_committee_of_estates_mechanic.txt - Govern for the Covenant / Swear the League / Raise the Covenant Army
+	}
+	modifiers = {
+		max_absolutism = -20
+		church_influence_modifier = 0.10
+		legitimacy = -1
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Common Sense"
+		}
+		has_parliament = yes
+	}
+	ai = {
+		factor = 1000
+	}
+}

@@ -1,0 +1,398 @@
+#==========================================================
+# Victorum Universalis: The Twilight of New Rome - Byzantine Financial Aid Event Chain
+#==========================================================
+# Historical basis: before 1453 Byzantium repeatedly sought (and sometimes received) Western/Italian
+# financial and military aid - the Council of Florence union (1439), Italian galleys & mercenaries,
+# the Orhan pretender gambit, pawning relics, the Morea levies. This chain gives the BYZ player a
+# grounded survival route against the Ottoman pressure WITHOUT removing the historical tribute drain.
+#
+# INTEGRATION with the Ottoman Tribute mechanic (byz_tribute.* in vu_byz_ottoman_tribute.txt):
+#  - The yearly tribute (-75 ducats/yr via the_ottoman_tribute modifier) is the bankruptcy pressure.
+#  - These aid events provide the offsetting income so the player can actually afford to survive.
+#  - The Orhan Gamble (vu_byz_aid.3 option A) is the same historical moment as refusing the tribute:
+#    it ENDS the_ottoman_tribute and provokes the Sultan (routes into vu_byz_aid.4 for TUR), mirroring
+#    byz_tribute.2.b / byz_tribute.4 so the two systems can never both fire a war against BYZ at once.
+#
+# Syntax corrected from the original AI draft: add_opinion uses modifier= (not the CK3 value=),
+# add_casus_belli replaces the invalid add_cb province= form, and the invalid add_global_trade_power
+# effect was folded into the vu_italian_privateer_fleet modifier instead.
+
+namespace = vu_byz_aid
+
+#----------------------------------------------------------
+# Event 1: The Council of Florence (fires 1444-1449)
+#----------------------------------------------------------
+country_event = {
+	id = vu_byz_aid.1
+	title = "vu_byz_aid.1.t"
+	desc = "vu_byz_aid.1.desc"
+	picture = VU_BYZ_COUNCIL_OF_FLORENCE_eventPicture
+
+	trigger = {
+		tag = BYZ
+		is_year = 1444
+		NOT = { is_year = 1449 }
+		NOT = { has_country_flag = vu_byz_florence_decided }
+	}
+
+	mean_time_to_happen = { months = 24 }
+
+	immediate = {
+		set_country_flag = vu_byz_florence_decided
+	}
+
+	# Option A: Full submission to Rome
+	option = {
+		name = "vu_byz_aid.1.a"
+		add_treasury = 250
+		add_country_modifier = {
+			name = "vu_latin_union_concessions"
+			duration = 3650
+		}
+		set_country_flag = vu_byz_signed_full_union
+		PAP = { add_opinion = { who = BYZ modifier = vu_op_byz_submitted_to_rome } }
+		GEN = { add_opinion = { who = BYZ modifier = vu_op_byz_friendly_latin } }
+		VEN = { add_opinion = { who = BYZ modifier = vu_op_byz_friendly_latin } }
+	}
+
+	# Option B: Partial compromise / stall for time
+	option = {
+		name = "vu_byz_aid.1.b"
+		add_treasury = 100
+		add_country_modifier = {
+			name = "vu_mild_church_concessions"
+			duration = 3650
+		}
+		set_country_flag = vu_byz_signed_partial_union
+		PAP = { add_opinion = { who = BYZ modifier = vu_op_byz_partial_union } }
+	}
+
+	# Option C: Total refusal of Western demands
+	option = {
+		name = "vu_byz_aid.1.c"
+		add_stability = 1
+		add_prestige = 15
+		set_country_flag = vu_byz_rejected_the_pope
+		PAP = { add_opinion = { who = BYZ modifier = vu_op_byz_rejected_rome } }
+		add_country_modifier = {
+			name = "vu_uncompromised_orthodoxy"
+			duration = 5475
+		}
+	}
+}
+
+#----------------------------------------------------------
+# Event 2: The Turban and the Miter (internal backlash, ~1450)
+#----------------------------------------------------------
+country_event = {
+	id = vu_byz_aid.2
+	title = "vu_byz_aid.2.t"
+	desc = "vu_byz_aid.2.desc"
+	picture = VU_BYZ_ORTHODOX_BACKLASH_eventPicture
+
+	trigger = {
+		tag = BYZ
+		has_country_flag = vu_byz_signed_full_union
+		NOT = { has_country_flag = vu_byz_internal_backlash_fired }
+		is_year = 1450
+	}
+
+	mean_time_to_happen = { months = 8 }
+
+	immediate = {
+		set_country_flag = vu_byz_internal_backlash_fired
+	}
+
+	# Option A: Enforce the Catholic liturgy to keep the emergency Italian defence
+	option = {
+		name = "vu_byz_aid.2.a"
+		add_prestige = -20
+		add_stability = -1
+		151 = { # Constantinople (adjust if VU remaps the province ID)
+				spawn_rebels = {
+					type = orthodox_rebels
+					size = 2
+				}
+			}
+		add_country_modifier = {
+			name = "vu_italian_mercenary_garrison"
+			duration = 1825
+		}
+	}
+
+	# Option B: Back down to appease the Zealots, losing the Western coin
+	option = {
+		name = "vu_byz_aid.2.b"
+		remove_country_modifier = "vu_latin_union_concessions"
+		add_stability = 1
+		clr_country_flag = vu_byz_signed_full_union
+		set_country_flag = vu_byz_rejected_the_pope
+		PAP = { add_opinion = { who = BYZ modifier = vu_op_byz_betrayed_union } }
+	}
+}
+
+#----------------------------------------------------------
+# Event 3: The Orhan Extortion (the Ottoman gamble, ~1451)
+# INTEGRATION: option A ends the_ottoman_tribute and provokes the Sultan.
+#----------------------------------------------------------
+country_event = {
+	id = vu_byz_aid.3
+	title = "vu_byz_aid.3.t"
+	desc = "vu_byz_aid.3.desc"
+	picture = VU_BYZ_ORHAN_GAMBIT_eventPicture
+
+	trigger = {
+		tag = BYZ
+		NOT = { has_country_flag = vu_byz_orhan_gamble_decided }
+		is_year = 1451
+		exists = TUR
+	}
+
+	mean_time_to_happen = { months = 6 }
+
+	immediate = {
+		set_country_flag = vu_byz_orhan_gamble_decided
+	}
+
+	# Option A: Play hardball and demand double the stipend for the pretender Orhan
+	option = {
+		name = "vu_byz_aid.3.a"
+		ai_chance = { factor = 40 }
+		custom_tooltip = vu_orhan_bluff_tooltip
+		# The gamble shatters the fragile peace: it ends the tribute and brings the Sultan's wrath.
+		if = {
+			limit = { has_country_modifier = the_ottoman_tribute }
+			remove_country_modifier = the_ottoman_tribute
+		}
+		set_country_flag = vu_byz_ended_tribute
+		TUR = { country_event = { id = vu_byz_aid.4 } }
+	}
+
+	# Option B: Play it safe and maintain the status quo (keep paying the tribute)
+	option = {
+		name = "vu_byz_aid.3.b"
+		ai_chance = { factor = 60 }
+		add_treasury = 25
+	}
+}
+
+#----------------------------------------------------------
+# Event 4: The Sultan Strikes Back (fired for TUR by vu_byz_aid.3 option A)
+#----------------------------------------------------------
+country_event = {
+	id = vu_byz_aid.4
+	title = "vu_byz_aid.4.t"
+	desc = "vu_byz_aid.4.desc"
+	picture = VU_BYZ_SULTANS_WRATH_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = "vu_byz_aid.4.a"
+		add_casus_belli = {
+			type = cb_conquest
+			target = BYZ
+			months = 120
+		}
+		add_country_modifier = {
+			name = "vu_ottoman_siege_prep"
+			duration = 730
+		}
+	}
+}
+
+#----------------------------------------------------------
+# Event 5: The Despotic Fire Sale (triggers if broke at war; likelier if the Pope was rejected)
+#----------------------------------------------------------
+country_event = {
+	id = vu_byz_aid.5
+	title = "vu_byz_aid.5.t"
+	desc = "vu_byz_aid.5.desc"
+	picture = VU_BYZ_IMPERIAL_FIRE_SALE_eventPicture
+
+	trigger = {
+		tag = BYZ
+		NOT = { treasury = 50 }
+		is_at_war = yes
+		NOT = { has_country_flag = vu_byz_jewels_sold }
+	}
+
+	mean_time_to_happen = {
+		months = 6
+		modifier = {
+			factor = 0.5
+			has_country_flag = vu_byz_rejected_the_pope
+		}
+	}
+
+	immediate = {
+		set_country_flag = vu_byz_jewels_sold
+	}
+
+	# Option A: Pawn the holy relics and palace roofs to Italian merchants
+	option = {
+		name = "vu_byz_aid.5.a"
+		add_treasury = 150
+		add_prestige = -25
+		add_legitimacy = -15
+		add_country_modifier = {
+			name = "vu_stripped_prestige"
+			duration = 3650
+		}
+	}
+
+	# Option B: No, our sacred heritage is not for sale
+	option = {
+		name = "vu_byz_aid.5.b"
+		add_stability = -1
+		add_inflation = 5
+	}
+}
+
+#----------------------------------------------------------
+# Event 6: The Italian Privateer Contracts (rogue defence offer, 1448-1452)
+#----------------------------------------------------------
+country_event = {
+	id = vu_byz_aid.6
+	title = "vu_byz_aid.6.t"
+	desc = "vu_byz_aid.6.desc"
+	picture = VU_BYZ_ITALIAN_GALLEYS_eventPicture
+
+	trigger = {
+		tag = BYZ
+		is_year = 1448
+		NOT = { is_year = 1453 }
+		OR = {
+			exists = VEN
+			exists = GEN
+		}
+		NOT = { has_country_flag = vu_byz_privateer_contract_decided }
+	}
+
+	mean_time_to_happen = {
+		months = 24
+		modifier = {
+			factor = 0.75
+			has_country_flag = vu_byz_signed_full_union
+		}
+	}
+
+	immediate = {
+		set_country_flag = vu_byz_privateer_contract_decided
+	}
+
+	# Option A: Grant tax exemptions in exchange for free galleys
+	# (the trade-power cost lives in the vu_italian_privateer_fleet modifier)
+	option = {
+		name = "vu_byz_aid.6.a"
+		add_country_modifier = {
+			name = "vu_italian_privateer_fleet"
+			duration = 1825
+		}
+		VEN = { add_opinion = { who = BYZ modifier = vu_op_byz_trade_grant } }
+		GEN = { add_opinion = { who = BYZ modifier = vu_op_byz_trade_grant } }
+	}
+
+	# Option B: We will not compromise our imperial trade customs
+	option = {
+		name = "vu_byz_aid.6.b"
+		add_mil_power = 25
+	}
+}
+
+#----------------------------------------------------------
+# Event 7: Appeal to the Renaissance Humanists (the non-Papal intellectual path)
+#----------------------------------------------------------
+country_event = {
+	id = vu_byz_aid.7
+	title = "vu_byz_aid.7.t"
+	desc = "vu_byz_aid.7.desc"
+	picture = VU_BYZ_HUMANIST_EXODUS_eventPicture
+
+	trigger = {
+		tag = BYZ
+		has_country_flag = vu_byz_rejected_the_pope
+		NOT = { has_country_flag = vu_byz_humanist_appeal_fired }
+	}
+
+	mean_time_to_happen = { months = 36 }
+
+	immediate = {
+		set_country_flag = vu_byz_humanist_appeal_fired
+	}
+
+	# Option A: Send our scholars West with ancient manuscripts
+	option = {
+		name = "vu_byz_aid.7.a"
+		ai_chance = { factor = 70 }
+		add_dip_power = -50
+		random_list = {
+			60 = {
+				add_treasury = 80
+				add_adm_power = 50
+				add_country_modifier = {
+					name = "vu_renaissance_patronage"
+					duration = 1825
+				}
+			}
+			40 = {
+				add_prestige = 5
+				custom_tooltip = vu_humanist_failure_tooltip
+			}
+		}
+	}
+
+	# Option B: Keep our ancient knowledge within our borders
+	option = {
+		name = "vu_byz_aid.7.b"
+		ai_chance = { factor = 30 }
+		add_prestige = -5
+	}
+}
+
+#----------------------------------------------------------
+# Event 8: The Morea Emergency Tax (squeezing the southern provinces)
+#----------------------------------------------------------
+country_event = {
+	id = vu_byz_aid.8
+	title = "vu_byz_aid.8.t"
+	desc = "vu_byz_aid.8.desc"
+	picture = VU_BYZ_MOREA_LEVY_eventPicture
+
+	trigger = {
+		tag = BYZ
+		NOT = { treasury = 100 }
+		is_at_war = yes
+		owns = 145 # Morea (adjust if VU remaps the province ID)
+		NOT = { has_country_flag = vu_byz_morea_squeezed }
+	}
+
+	mean_time_to_happen = { months = 12 }
+
+	immediate = {
+		set_country_flag = vu_byz_morea_squeezed
+	}
+
+	# Option A: Extort the Peloponnese to save Constantinople
+	option = {
+		name = "vu_byz_aid.8.a"
+		add_treasury = 100
+		145 = {
+			add_local_autonomy = 20
+			add_province_modifier = {
+				name = "vu_brutal_taxation"
+				duration = 3650
+			}
+		}
+		add_stability = -1
+	}
+
+	# Option B: We must not alienate our last loyal subjects
+	option = {
+		name = "vu_byz_aid.8.b"
+		add_prestige = 10
+		145 = {
+			add_nationalism = -2
+		}
+	}
+}

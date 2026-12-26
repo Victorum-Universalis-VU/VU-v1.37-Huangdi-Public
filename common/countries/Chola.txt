@@ -1,0 +1,48 @@
+#CLD - Chola
+#VU 2026-10-28 - India 1215 tag.
+
+graphical_culture = indiangfx
+
+color = { 200 40 30 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	indian_footsoldier
+	indian_archers
+	indian_arquebusier
+	sikh_hit_and_run
+	indian_rifle
+	tipu_sultan_rocket
+}
+
+monarch_names = {
+	"Kulottunga #0" = 40
+	"Rajaraja #0" = 40
+	"Rajendra #0" = 40
+	"Vikrama #0" = 20
+	"Parantaka #0" = 20
+	"Aditya #0" = 20
+	"Sundara #0" = 20
+	"Gandaraditya #0" = 20
+	"Uttama #0" = 20
+	"Rajadhiraja #0" = 20
+}
+
+leader_names = {
+	Chola Kadava Kopperunjinga Sambuvaraya Malaiyaman Bana Kadamba Telugu Chodan Muvendavelan Pallavaraya Naralokavira Karunakara Tondaiman Vanakovaraya Kalingaraya Senapati Udaiyar Araiyan Nadalvan
+}
+
+ship_names = {
+	"Ganga" "Yamuna" "Narmada" "Godavari" "Krishna" "Kaveri" "Tapti" "Mahanadi" "Lakshmi" "Saraswati" "Durga" "Garuda" "Varuna" "Indra" "Surya" "Chandra" "Vishnu" "Shiva" "Kumari" "Nandi"
+}

@@ -1,0 +1,36 @@
+#7533 - Duisburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Duisburg"
+is_city = yes
+
+#Province Culture
+culture = hessian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOL 
+controller = KOL
+add_core = KOL
+
+#Claimants
+add_core = BRG
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 4 
+base_manpower = 2 

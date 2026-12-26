@@ -1,0 +1,89 @@
+#CM1 - Cameron
+government = monarchy
+add_government_reform = vu_highland_clan_reform
+government_rank = 1 # Clan Tier
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+add_accepted_culture = gallgaidheil
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+historical_rival = CBE
+historical_friend = MDD
+capital = 3449 #Achnacarry
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Clan Cameron early localized Lochaber community.
+    # Instantiating the subject clan format (Rank 1) as requested.
+    historical_rival = CBE # Earldom of Caithness / Encroaching northern territorial competitor
+    historical_rival = MCD # Clan Donald / Competitive western Lord of the Isles sphere of influence
+    historical_friend = MDD # Clan MacDowall / Strategic ancestral western alignment hook
+
+    monarch = {
+        name = "Angus"
+        monarch_name = "Angus I"
+        dynasty = "Cameron"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Gillespie"
+        monarch_name = "Gillespie I"
+        dynasty = "Cameron"
+        birth_date = 1205.1.1
+        death_date = 1266.4.12
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Lochaber Axe Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}
+
+1411.1.1 = {
+    # Injects the active designated heir leading up to the 1444 grand scenario threshold
+    heir = {
+        name = "Donald"
+        monarch_name = "Donald"
+        dynasty = "Cameron"
+        adm = 1
+        dip = 5
+        mil = 4
+        claim = 100
+        birth_date = 1411.1.1
+    }
+}
+
+1444.11.11 = {
+    # Re-tiering safety check to guarantee Rank 1 defaults carry over across chronological shifts
+    historical_rival = MCN # Clan Mackintosh / Bitter, bloody centuries-long feud over the lands of Lochaber
+    historical_friend = MDD # Clan MacDowall / Stable defensive family ancestral link preserved
+
+    monarch = {
+        name = "Allen"
+        dynasty = "Cameron"
+        adm = 2
+        dip = 4
+        mil = 5
+        birth_date = 1444.11.11
+    }
+    leader = {
+        name = "Allan Cameron"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 5 # Elite shock combat tracking the fearsome Lochaber charging arrays
+        siege = 2
+    }
+}

@@ -1,0 +1,232 @@
+#########################################################################################
+# VU PRE-1444 MISSIONS  (VU 2026-10-16, Modus)                                          #
+#                                                                                       #
+# Missions about events BEFORE 1444 are already done in a 1444 game. Called once per    #
+# country from on_startup (common/on_actions/00_on_actions.txt).                        #
+#                                                                                       #
+# How it works: at a 1444 start the country gets the flag                               #
+# vu_pre_1444_missions_completed and the missions are completed with complete_mission.  #
+# Each listed mission's own effect is wrapped in                                        #
+#     if = { limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } } }  #
+# so the 1215-era REWARD is not paid out again in 1444 (no fresh bonuses for a crusade  #
+# fought two centuries earlier). In a 1215 game nothing here fires.                     #
+#                                                                                       #
+# Adding another tree: add a limit block below AND wrap that mission's effect the same  #
+# way.                                                                                  #
+#########################################################################################
+
+vu_complete_pre_1444_missions = {
+	if = {
+		limit = { is_year = 1444 }
+
+		# Cyprus - the 1215 pair (missions/EMP_CrusaderMissions.txt, series vu_cyp_1215):
+		# Hugh I's ties to Jerusalem in the 1210s, and the Fifth Crusade of 1217-1221.
+		if = {
+			limit = { tag = CYP }
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_cyp_lifeline_of_outremer
+			complete_mission = vu_cyp_fifth_crusade
+		}
+
+		# Bohemia - Don's medieval rows (missions/WoC_Bohemian_Missions.txt, VU 2026-10-16): the Golden Bull of Sicily (1212),
+		# Ottokar II, the Hussite wagons/guns/Zizka (1420s), the 1356 Golden Bull, Charles IV, the Decree of Kutna Hora (1409),
+		# Kutna Hora silver (1300). The faith choice (A Religion for the People) stays OPEN - it is the 1444 player's to make.
+		if = {
+			limit = {
+				tag = BOH
+				has_dlc = "Winds of Change"
+			}
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_boh_golden_bull_of_sicily
+			complete_mission = vu_boh_of_iron_and_gold
+			complete_mission = vu_boh_battle_wagons
+			complete_mission = vu_boh_first_to_use_guns
+			complete_mission = boh_bozi_bojovnici
+			complete_mission = vu_boh_second_to_the_emperor
+			complete_mission = vu_boh_an_equal
+			complete_mission = boh_karels_claims
+			complete_mission = vu_boh_kingdom_of_the_czechs
+			complete_mission = vu_boh_only_czechs_in_prague
+			complete_mission = vu_boh_kutna_hora_silver
+		}
+
+		# England - the medieval rows 1215-1340/66 (missions/DOM_Britain_Missions.txt, vu_eng_medieval_1-5, VU 2026-10-23; moved there 2026-10-24).
+		# Their effects are wrapped in NOT has_country_flag = vu_pre_1444_missions_completed, so nothing is paid out again.
+		if = {
+			limit = {
+				OR = {
+					tag = ENG
+					tag = GBR
+				}
+				NOT = { has_country_flag = ENG_Angevin_Missions }
+			}
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_eng_med_hold_gascony
+			complete_mission = vu_eng_med_treaty_of_paris
+			complete_mission = vu_eng_med_defend_guyenne
+			complete_mission = vu_eng_med_claim_to_france
+			complete_mission = vu_eng_med_magna_carta
+			complete_mission = vu_eng_med_conquest_of_wales
+			complete_mission = vu_eng_med_prince_of_wales
+			complete_mission = vu_eng_med_victory_at_sluys
+			complete_mission = vu_eng_med_treaty_of_york
+			complete_mission = vu_eng_med_the_great_cause
+			complete_mission = vu_eng_med_hammer_of_the_scots
+			complete_mission = vu_eng_med_the_trouble_with_scotland
+			complete_mission = vu_eng_med_lordship_of_ireland
+			complete_mission = vu_eng_med_the_pale
+			complete_mission = vu_eng_med_bruce_repelled
+			complete_mission = vu_eng_med_statute_of_kilkenny
+			complete_mission = vu_eng_med_charter_of_the_forest
+			complete_mission = vu_eng_med_montforts_parliament
+			complete_mission = vu_eng_med_the_model_parliament
+			complete_mission = vu_eng_med_the_wool_staple
+		}
+
+
+		# Scotland - the medieval rows 1215-1424 (missions/RB_Scottish_Missions.txt, vu_sco_medieval_1-5, VU 2026-10-23).
+		if = {
+			limit = { tag = SCO }
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_sco_med_treaty_of_york
+			complete_mission = vu_sco_med_golden_age
+			complete_mission = vu_sco_med_declaration_of_arbroath
+			complete_mission = vu_sco_med_restore_royal_authority
+			complete_mission = vu_sco_med_the_battle_of_largs
+			complete_mission = vu_sco_med_the_treaty_of_perth
+			complete_mission = vu_sco_med_bruce_in_ireland
+			complete_mission = vu_sco_med_the_gaelic_bond
+			complete_mission = vu_sco_med_the_great_cause
+			complete_mission = vu_sco_med_william_wallace
+			complete_mission = vu_sco_med_robert_the_bruce
+			complete_mission = vu_sco_med_bannockburn
+			complete_mission = vu_sco_med_the_northern_earldoms
+			complete_mission = vu_sco_med_master_of_the_highlands
+			complete_mission = vu_sco_med_friendship_with_norway
+			complete_mission = vu_sco_med_the_herring
+			complete_mission = vu_sco_med_the_royal_burghs
+			complete_mission = vu_sco_med_wool_and_hides
+			complete_mission = vu_sco_med_treaty_with_france
+			complete_mission = vu_sco_med_the_flemish_staple
+		}
+
+		# France - the 1215-1444 rows (missions/DOM_French_Missions.txt, vu_fra_medieval_*, VU 2026-10-25). ADDED 2026-11-01:
+		# the generator wrote the list but it never reached this file. What-ifs (Capetians Endure, Flanders Annexed, Louis in Egypt) stay open.
+		if = {
+			limit = { tag = FRA }
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_fra_med_the_royal_domain
+			complete_mission = vu_fra_med_saint_louis_justice
+			complete_mission = vu_fra_med_philip_the_fair
+			complete_mission = vu_fra_med_the_royal_crusade
+			complete_mission = vu_fra_med_treaty_of_paris_1229
+			complete_mission = vu_fra_med_the_toulouse_inheritance
+			complete_mission = vu_fra_med_the_dauphine
+			complete_mission = vu_fra_med_after_bouvines
+			complete_mission = vu_fra_med_peace_of_paris_1259
+			complete_mission = vu_fra_med_du_guesclin
+			complete_mission = vu_fra_med_the_maid_of_orleans
+			complete_mission = vu_fra_med_flanders_bound
+			complete_mission = vu_fra_med_avenge_courtrai
+			complete_mission = vu_fra_med_the_burgundian_marriage
+			complete_mission = vu_fra_med_take_the_cross
+			complete_mission = vu_fra_med_the_avignon_papacy
+			complete_mission = vu_fra_med_the_pragmatic_sanction
+		}
+
+		# Burgundy - the Valois rows 1363-1444 (missions/EMP_Burgundian_Missions.txt, vu_bur_medieval_*, VU 2026-11-01; Emperor DLC tree).
+		# What-ifs (Montereau Foiled, Nicopolis Avenged) stay open.
+		if = {
+			limit = {
+				tag = BUR
+				has_dlc = "Emperor"
+				vu_shows_paradox_missions = yes
+			}
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_bur_med_margaret
+			complete_mission = vu_bur_med_flanders_1384
+			complete_mission = vu_bur_med_othee
+			complete_mission = vu_bur_med_delft_1428
+			complete_mission = vu_bur_med_first_peer
+			complete_mission = vu_bur_med_regent_of_france
+			complete_mission = vu_bur_med_troyes_1420
+			complete_mission = vu_bur_med_arras_1435
+			complete_mission = vu_bur_med_champmol
+			complete_mission = vu_bur_med_nicopolis
+			complete_mission = vu_bur_med_van_eyck
+			complete_mission = vu_bur_med_golden_fleece
+			complete_mission = vu_bur_med_roosebeke
+			complete_mission = vu_bur_med_ghent_submits
+			complete_mission = vu_bur_med_namur_1421
+			complete_mission = vu_bur_med_brabant_1430
+			complete_mission = vu_bur_med_luxembourg
+		}
+		# Castile - the 1215-1444 rows (missions/DOM_Spain_Missions.txt, vu_cas_medieval_*, VU 2026-11-04; Domination tree).
+		# What-ifs (Granada Falls, Emperor Alfonso, Aljubarrota Won) stay open.
+		if = {
+			limit = {
+				tag = CAS
+				has_dlc = "Domination"
+			}
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_cas_med_berenguela
+			complete_mission = vu_cas_med_two_crowns
+			complete_mission = vu_cas_med_montiel
+			complete_mission = vu_cas_med_the_constable
+			complete_mission = vu_cas_med_cordoba
+			complete_mission = vu_cas_med_seville
+			complete_mission = vu_cas_med_rio_salado
+			complete_mission = vu_cas_med_antequera
+			complete_mission = vu_cas_med_burgos_cathedral
+			complete_mission = vu_cas_med_toledo_school
+			complete_mission = vu_cas_med_siete_partidas
+			complete_mission = vu_cas_med_audiencia
+			complete_mission = vu_cas_med_military_orders
+			complete_mission = vu_cas_med_the_mesta
+			complete_mission = vu_cas_med_gibraltar
+			complete_mission = vu_cas_med_la_rochelle
+			complete_mission = vu_cas_med_murcia
+			complete_mission = vu_cas_med_mudejar_revolt
+			complete_mission = vu_cas_med_the_canaries
+		}
+
+		# Highland Scotland - the missions set before 1444; ones whose story runs past 1444 stay open (missions/vu_scottish_minor_missions.txt)
+		if = {
+			limit = { vu_uses_highland_scottish_tree = yes }
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_scm_cattle_and_clansmen
+			complete_mission = vu_scm_the_barony_court
+			complete_mission = vu_scm_the_common_army
+			complete_mission = vu_scm_the_schiltrom
+			complete_mission = vu_scm_endow_an_abbey
+			complete_mission = vu_scm_the_mormaers_right
+			complete_mission = vu_scm_the_rising_of_the_west
+			complete_mission = vu_scm_harlaw
+		}
+
+		# Central India - the 13th-century row (missions/vu_central_indian_minor_missions.txt)
+		if = {
+			limit = { vu_uses_central_indian_minor_tree = yes }
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_cim_wealth_of_the_forest
+			complete_mission = vu_cim_the_raj_gond_court
+			complete_mission = vu_cim_forest_warriors
+			complete_mission = vu_cim_the_sacred_groves
+			complete_mission = vu_cim_chiefs_of_the_hills
+		}
+
+		# Memmingen - the missions set before 1444; ones whose story runs past 1444 stay open (missions/vu_german_minor_missions.txt)
+		if = {
+			limit = { tag = MEM }
+			set_country_flag = vu_pre_1444_missions_completed
+			complete_mission = vu_swm_swabian_linen
+			complete_mission = vu_gmn_keep_the_landfrieden
+			complete_mission = vu_gmn_summon_the_landtag
+			complete_mission = vu_gmn_muster_the_vassals
+			complete_mission = vu_gmn_grant_town_rights
+			complete_mission = vu_swm_the_staufer_inheritance
+			complete_mission = vu_swm_city_against_prince
+			complete_mission = vu_swm_the_council_of_constance
+		}
+	}
+}

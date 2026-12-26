@@ -1,0 +1,37 @@
+#8490 - Oss
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oss"
+is_city = yes
+
+#Province Culture
+culture = ger_guelders
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRB
+controller = BRB
+add_core = BRB
+
+#Claimants
+add_core = BUR
+add_claim = HOL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

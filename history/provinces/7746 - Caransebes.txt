@@ -1,0 +1,37 @@
+#7746 - Caransebes
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Caransebes"
+is_city = yes
+
+#Province Culture
+culture = romanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wool			#somewhat rugged landscape and nothing specific of note found
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN
+add_core = HUN
+
+#Claimants
+add_core = TRA
+add_core = SEV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

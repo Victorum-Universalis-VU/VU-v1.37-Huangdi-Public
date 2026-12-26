@@ -1,0 +1,124 @@
+#STR - Mecklenburg_Stargard
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+primary_culture = pommeranian
+religion = catholic
+capital = 4749
+fixed_capital = 4749
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Territorial competition over eastern Pomeranian and Slavic border marches
+    historical_rival = STE #Stettin / Powerful encroaching southern Pomeranian ducal center
+    historical_rival = STD #Stralsund / Wealthy northern Hanseatic maritime competitor
+    historical_friend = RUG #Rugen / Strategic northern insular ally balancing larger regional powers
+
+    #Ruler: Borwin I (Heinrich Borwin I, Lord of Mecklenburg, pioneering eastward expansion)
+    monarch = {
+        name = "Heinrich Borwin"
+        monarch_name = "Heinrich Borwin I"
+        dynasty = "Mecklenburg"
+        birth_date = 1150.1.1
+        adm = 4 #Astute administrator who systematically settled and stabilized the Stargard lands
+        dip = 3 #Capable diplomat who successfully managed volatile Imperial and Danish relationships
+        mil = 4 #Hardened marcher commander veteran in frontier stockade and castle construction
+    }
+
+    #Queen Consort: Practical high-prestige lineage grounding relations
+    queen = {
+        country_of_origin = RUG
+        name = "Kristina"
+        dynasty = "Sverker"
+        birth_date = 1165.4.12
+        death_date = 1220.3.15
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Heinrich (Heinrich Borwin II, groomed successor managing the local internal domains)
+    heir = {
+        name = "Heinrich Borwin"
+        monarch_name = "Heinrich Borwin II"
+        dynasty = "Mecklenburg"
+        birth_date = 1179.8.20
+        death_date = 1226.6.5
+        claim = 100
+        adm = 3
+        dip = 4 #Shrewd negotiator who heavily expanded urban municipal trading permissions
+        mil = 4
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Heinrich Borwin I personally leading frontier forces to secure the eastern approaches
+    leader = {
+        name = "Heinrich Borwin"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by extensive Baltic march warfare
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the late-medieval fractional split of the Mecklenburg dynastic lines
+    historical_rival = STE #Stettin / Continuous high friction over territorial core boundaries
+    historical_friend = MKL #Mecklenburg / Core ancestral dynastic family branch link
+
+    #Ruler: Heinrich I (Heinrich "The Peaceable" of Mecklenburg-Stargard, stabilizing the line)
+    monarch = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "Mecklenburg"
+        birth_date = 1412.3.15
+        adm = 4 #Astute domestic manager who successfully repaired and consolidated war-torn lordships
+        dip = 4 #Shrewd court negotiator who maintained long-term peace treaties with his cousins
+        mil = 2 #Favored gold, architectural patronage, and defensive stability over the sword
+    }
+
+    #Queen Consort: Sophia of Pomerania (Strategic alliance with neighboring Pomeranian high noble lines)
+    queen = {
+        country_of_origin = POM
+        name = "Ingeborg"
+        dynasty = "Gryf"
+        birth_date = 1415.7.19
+        death_date = 1476.1.16
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Ulrich (The future Ulrich II, the last ruling Duke of the Mecklenburg-Stargard branch)
+    heir = {
+        name = "Ulrich"
+        monarch_name = "Ulrich I"
+        dynasty = "Mecklenburg"
+        birth_date = 1428.11.1
+        death_date = 1471.7.11
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in regional comtal jurisprudence
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced marcher captain commissioned to safeguard the critical Stargard border checkpoints
+    leader = {
+        name = "Stargard Border Warden"
+        type = general
+        manuever = 4 #Excellent operational navigation through local dense woodlands and lakes
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+

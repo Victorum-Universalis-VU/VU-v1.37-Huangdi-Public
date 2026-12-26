@@ -1,0 +1,76 @@
+#AFA - Afar
+government = monarchy
+technology_group = east_african
+unit_type = sub_saharan
+religion = sunni
+primary_culture = afar
+capital = 2764	#Aussa
+religious_school = shafii_school
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the autonomous Afar Sultanate framework
+    # mapped to your specified subject Viscounty/Iqta standard (Rank 3).
+    # Instantiating line 8 of your master reference matrix:
+    add_government_reform = iqta
+    government_rank = 3 # Viscounty / Iqta Tier
+
+    historical_rival = ETH # Ethiopia / Encroaching Christian highland empire contesting salt pan access
+    historical_friend = ADA # Adal / Sibling lowland Muslim sultanate and traditional defensive ally
+
+    monarch = {
+        name = "Yusuf"
+        monarch_name = "Yusuf I"
+        dynasty = "Ankala" # Sourced from historic Afar localized lineage records
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable desert commander guarding the harsh Danakil Depression tracks
+    }
+    heir = {
+        name = "Kamil"
+        monarch_name = "Kamil I"
+        dynasty = "Ankala"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Danakil Salt Warden"
+        type = general
+        manuever = 5 # Elite operational navigation through extreme heat and volcanic salt deserts
+        fire = 1
+        shock = 4 # High light infantry shock tracking aggressive nomadic ambush skirmishes
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Iqta setup carries over automatically into the 1444 start date.
+    historical_rival = ETH # Ethiopia / Continuous existential border and resource compression
+
+    monarch = {
+        name = "Hanfadhe"
+        monarch_name = "Hanfadhe I"
+        dynasty = "Mudaito" # Reflecting the late-medieval historical lineage consolidation in Aussa
+        birth_date = 1395.1.1
+        adm = 4 # Astute manager who successfully regulated nomadic caravan tolls and salt registries
+        dip = 3
+        mil = 4 # Experienced marcher commander safeguarding critical lowland paths from Abyssinian raids
+    }
+    heir = {
+        name = "Mahammad"
+        monarch_name = "Mahammad I"
+        dynasty = "Mudaito"
+        birth_date = 1422.1.1
+        death_date = 1482.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

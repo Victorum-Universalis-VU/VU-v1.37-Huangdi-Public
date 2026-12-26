@@ -1,0 +1,37 @@
+#7966 - Vermandois
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "St. Quentin"
+is_city = yes
+
+#Province Culture
+culture = picard_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = PIC
+add_core = VRD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 3

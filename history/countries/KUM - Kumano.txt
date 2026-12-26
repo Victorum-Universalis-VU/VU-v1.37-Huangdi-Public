@@ -1,0 +1,20 @@
+#KUM - Kumano
+#VU 2026-10-28: 1215 Japan tag (see vu_dev_notes / memory project_japan_1215)
+government = theocracy
+add_government_reform = leading_clergy_reform
+primary_culture = kinki
+religion = mahayana
+technology_group = japanese
+capital = 6434
+
+#Kumano betto Kaijitsu - fought for Go-Toba in the Jokyu War of 1221. Exact dates of his tenure: VERIFY.
+1210.1.1 = {
+	monarch = {
+		name = "Kaijitsu"
+		dynasty = "Kumano"
+		birth_date = 1170.1.1
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}

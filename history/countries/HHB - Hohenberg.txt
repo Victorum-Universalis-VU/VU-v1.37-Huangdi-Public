@@ -1,0 +1,76 @@
+#HHB - Hohenberg
+government = monarchy
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+primary_culture = swabian
+add_accepted_culture = franconian
+religion = catholic
+capital = 7567 #Hohenberg
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent County/Margraviate of Hohenberg.
+    # Level 5 matches your master blueprint standard for independent Marquisates/Margraviates.
+    add_government_reform = vu_eue_marquisate_reform
+    government_rank = 5 # Margraviate Tier
+
+    historical_rival = WUR # Württemberg / Expansionist Swabian secular powerhouse threat contesting borders
+    historical_rival = BAD # Baden / Competitive regional margraviate power block along the Black Forest
+    historical_friend = HLR # Holy Roman Empire / Core imperial legal anchor and protective sovereign shield
+
+    monarch = {
+        name = "Burkhard"
+        monarch_name = "Burkhard III" # Historically the prominent early 13th-century Count of Hohenberg
+        dynasty = "von Hohenberg" # Sourced from the Zollern-Hohenberg branch lineage
+        birth_date = 1175.1.1
+        adm = 4 # Capable administrator who managed extensive castle lands and expanded local registries
+        dip = 3
+        mil = 4 # Hardened marcher commander who heavily fortified the upper Neckar valley checkpoints
+    }
+
+    # Heir block left completely empty at the 1215 threshold to guarantee no future birth paradox.
+
+    leader = {
+        name = "Neckar Valley Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through rugged Swabian hill tracks and valley defiles
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+#1220.1.1 = {
+#    # TIMELINE SEPARATION PASS: Instantiating the birth of the legitimate male heir.
+#    # The engine seamlessly introduces him to the national ledger at his exact birth timestamp.
+#    heir = {
+#        name = "Burkhard"
+#        monarch_name = "Burkhard IV"
+#        dynasty = "von Hohenberg"
+#        birth_date = 1220.1.1
+#        death_date = 1275.1.1
+#        claim = 100
+#        adm = 3
+#        dip = 4
+#        mil = 3
+#    }
+#}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: As an active late-medieval regional power block.
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = WUR # Württemberg / Continuous intense border and trade custom toll disputes
+    historical_friend = HLR # Holy Roman Empire / Core imperial baseline alignment status preserved
+
+    # Active historical count of the lineage at the campaign start date:
+    monarch = {
+        name = "Rudolf"
+        monarch_name = "Rudolf VII"
+        dynasty = "von Hohenberg"
+        birth_date = 1402.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 3
+        dip = 4 # Shrewd high-stakes court negotiator deeply active within Westphalian and Swabian circles
+        mil = 3
+    }
+}

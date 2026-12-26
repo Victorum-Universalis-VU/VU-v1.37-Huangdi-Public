@@ -1,0 +1,40 @@
+#8468 - Fleckenstein
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Fleckenstein"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIC
+controller = LIC
+add_core = LIC 
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 2
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+#Documented 12th century AD

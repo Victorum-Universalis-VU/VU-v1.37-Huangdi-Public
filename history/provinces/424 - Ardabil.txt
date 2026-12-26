@@ -1,0 +1,38 @@
+#424 - Ardabil
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ardabil"
+is_city = yes
+
+#Province Culture
+culture = azerbaijani
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = dyes
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4 
+base_manpower = 4 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = ARL controller = ARL add_core = ARL }

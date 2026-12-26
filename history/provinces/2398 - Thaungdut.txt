@@ -1,0 +1,43 @@
+#2398 - Thaungdut
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hsawngsup"
+is_city = yes
+
+#Province Culture
+culture = chin
+
+#Province Religion
+religion = nat_kadaw
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MMA
+controller = MMA
+add_core = MMA
+
+#Claimants
+add_core = MYA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = HSP
+	controller = HSP
+	add_core = HSP
+	remove_core = MMA
+}

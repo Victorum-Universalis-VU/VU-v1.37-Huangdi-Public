@@ -1,0 +1,74 @@
+﻿l_english:
+ # VU 2026-10-15 - Balkan Slav Table-of-Ranks ladder. See the header of common/subject_types/vu_balkan_subjects.txt
+
+ # Rank 1 - Kenezate
+ vu_balkan_kenezate: "Kenezate"
+ vu_balkan_kenezate_title: "Kenezate"
+ vu_balkan_kenezate_title_plural: "Kenezates"
+ vu_balkan_kenezate_long_desc: "A Kenezate is a community of villages led by its knez, the oldest lordship of the Vlachs and South Slavs, already recorded in the Diploma of the Joannites of 1247. A Kenezate subject must follow their overlord to war, cannot make certain diplomatic actions and will pay a fraction of their income to their overlord. Kenezate subjects can also fight each other."
+ vu_balkan_kenezate_overlord: "Kenezate Overlord"
+ vu_balkan_kenezate_subject: "Kenezate Subject"
+ vu_balkan_kenezate_is_our: "§Y$NAME$§! is our Kenezate."
+
+ # Rank 2 - Zupa
+ vu_balkan_zupa: "Župa"
+ vu_balkan_zupa_title: "Župa"
+ vu_balkan_zupa_title_plural: "Župas"
+ vu_balkan_zupa_long_desc: "A Župa is a district of villages and their fort, governed in the ruler's name by a župan. A Župa subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Župa subjects can fight each other."
+ vu_balkan_zupa_overlord: "Župa Overlord"
+ vu_balkan_zupa_subject: "Župa Subject"
+ vu_balkan_zupa_is_our: "§Y$NAME$§! is our Župa."
+
+ # Rank 3 - Podbanate
+ vu_balkan_podbanate: "Podbanate"
+ vu_balkan_podbanate_title: "Podbanate"
+ vu_balkan_podbanate_title_plural: "Podbanates"
+ vu_balkan_podbanate_long_desc: "A Podbanate is held by a podban, the vicebanus or deputy of the ban, who governs and judges in the ban's name. A Podbanate subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Podbanate subjects can fight each other."
+ vu_balkan_podbanate_overlord: "Podbanate Overlord"
+ vu_balkan_podbanate_subject: "Podbanate Subject"
+ vu_balkan_podbanate_is_our: "§Y$NAME$§! is our Podbanate."
+
+ # Rank 4 - Banate
+ vu_balkan_banate: "Banate"
+ vu_balkan_banate_title: "Banate"
+ vu_balkan_banate_title_plural: "Banates"
+ vu_balkan_banate_long_desc: "A Banate is ruled by a ban, the great governor of a land, as in Bosnia, Croatia, Slavonia and Severin. A Banate subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Banate subjects can fight each other."
+ vu_balkan_banate_overlord: "Banate Overlord"
+ vu_balkan_banate_subject: "Banate Subject"
+ vu_balkan_banate_is_our: "§Y$NAME$§! is our Banate."
+
+ # Rank 5 - Krajina
+ vu_balkan_krajina: "Krajina"
+ vu_balkan_krajina_title: "Krajina"
+ vu_balkan_krajina_title_plural: "Krajinas"
+ vu_balkan_krajina_long_desc: "A Krajina is a march, a frontier land built around a great fortress and held against the realm's enemies by one of its most trusted lords. A Krajina subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Krajina subjects can no longer fight each other."
+ vu_balkan_krajina_overlord: "Krajina Overlord"
+ vu_balkan_krajina_subject: "Krajina Subject"
+ vu_balkan_krajina_is_our: "§Y$NAME$§! is our Krajina."
+
+ # Rank 6 - Voivodate
+ vu_balkan_voivodate: "Voivodate"
+ vu_balkan_voivodate_title: "Voivodate"
+ vu_balkan_voivodate_title_plural: "Voivodates"
+ vu_balkan_voivodate_long_desc: "A Voivodate gathers several kenezates under a voivode, the war-leader and lord of the land. A Voivodate subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Voivodate subjects can no longer fight each other."
+ vu_balkan_voivodate_overlord: "Voivodate Overlord"
+ vu_balkan_voivodate_subject: "Voivodate Subject"
+ vu_balkan_voivodate_is_our: "§Y$NAME$§! is our Voivodate."
+
+ # Rank 7 - Despotate
+ vu_balkan_despotate: "Despotate"
+ vu_balkan_despotate_title: "Despotate"
+ vu_balkan_despotate_title_plural: "Despotates"
+ vu_balkan_despotate_long_desc: "A Despotate is ruled by a despot, the highest dignity of the Byzantine court after the emperor himself, as in Epirus and later in Serbia. A Despotate subject must follow their overlord to war, cannot make certain diplomatic actions and will pay a fraction of their income to their overlord. Despotate subjects can also fight each other."
+ vu_balkan_despotate_overlord: "Despotate Overlord"
+ vu_balkan_despotate_subject: "Despotate Subject"
+ vu_balkan_despotate_is_our: "§Y$NAME$§! is our Despotate."
+
+ # Rank 8 - Kingdom
+ vu_balkan_kingdom: "Kingdom"
+ vu_balkan_kingdom_title: "Kingdom"
+ vu_balkan_kingdom_title_plural: "Kingdoms"
+ vu_balkan_kingdom_long_desc: "A crowned Balkan kingdom whose king nonetheless owes allegiance to a greater sovereign. A Kingdom subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Kingdom subjects can no longer fight each other."
+ vu_balkan_kingdom_overlord: "Kingdom Overlord"
+ vu_balkan_kingdom_subject: "Kingdom Subject"
+ vu_balkan_kingdom_is_our: "§Y$NAME$§! is our Kingdom."

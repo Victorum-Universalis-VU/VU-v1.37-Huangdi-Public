@@ -1,0 +1,245 @@
+#Victorum Universalis: The Foundation of the Order of Dobrzyn created by Darth Modus for VU v1.37.*
+namespace = vu_dobrzyn
+
+country_event = {
+    id = vu_dobrzyn.1
+    title = "vu_dobrzyn.1.t"
+    desc = "vu_dobrzyn.1.d"
+    picture = VU_ORDER_OF_DOBRZYN_eventPicture
+
+    trigger = {
+        is_year = 1225
+        NOT = { is_year = 1235 }
+        owns_or_vassal_of = 4524
+        NOT = { exists = DBZ }
+        religion = catholic
+        any_neighbor_country = {
+            religion = shamanism # REPLACE Shamanism: Use your mod's actual Baltic Pagan religion name if different
+        }
+    }
+
+    mean_time_to_happen = {
+        months = 24
+    }
+
+    #Option A: Found the Brothers of Dobrzy? (Historical)
+    #Option A: Found the Brothers of Dobrzy? (Historical)
+    option = {
+        name = "vu_dobrzyn.1.a"
+        ai_chance = { factor = 70 }
+
+        add_treasury = -50
+        add_prestige = 15
+        add_piety = 0.10
+
+        custom_tooltip = vu_dobrzyn_formation_vassal_tooltip
+
+        hidden_effect = {
+            #1. Update and cede the territory first
+            4524 = {
+                add_core = DBZ
+                change_province_name = "Castle Dobrzy?"
+                cede_province = DBZ
+            }
+
+            #2. Formally establishes them as a march of the creator nation
+            create_march = DBZ
+
+            #3. Configure country properties within its proper Country Scope
+            DBZ = {
+                change_government = theocracy
+                add_government_reform = monastic_order_reform
+                change_religion = catholic
+                change_primary_culture = ROOT
+
+                add_opinion = { modifier = historical_friend who = ROOT }
+                add_trust = { who = ROOT value = 30 }
+            }
+
+            #4. Spawning the regiments (Strict EU4 Province-Scoped Syntax)
+            4524 = {
+                infantry = DBZ
+                infantry = DBZ
+                infantry = DBZ
+            }
+        }
+    }
+
+
+    #Option B: Invite the Teutonic Knights early instead
+    option = {
+        name = "vu_dobrzyn.1.b"
+        ai_chance = {
+            factor = 30
+            modifier = {
+                factor = 2
+                NOT = { treasury = 10 }
+            }
+        }
+        add_prestige = 5
+        add_adm_power = 50
+
+        TEU = {
+            add_core = 4524
+
+            # FIXED: Uses historical_friend which is guaranteed to clear the CWTools validation check
+            add_opinion = { who = ROOT modifier = historical_friend }
+        }
+    }
+
+    #Option C: We will rely on our own soldiers
+    option = {
+        name = "vu_dobrzyn.1.c"
+        ai_chance = { factor = 10 }
+        add_manpower = 2
+        add_legitimacy = 10
+        4524 = {
+            add_province_modifier = {
+                name = "vu_local_border_militia"
+                duration = 3650
+            }
+        }
+    }
+}
+
+#Victorum Universalis: The Teutonic Absorption of Dobrzy?
+country_event = {
+    id = vu_dobrzyn.2
+    title = "vu_dobrzyn.2.t"
+    desc = "vu_dobrzyn.2.d"
+    picture = VU_TEUTONIC_ABSORPTION_OF_DOBRZYN_eventPicture
+
+    trigger = {
+        tag = DBZ
+        exists = DBZ
+        exists = TEU
+        is_year = 1234
+        NOT = { is_year = 1245 }
+        # Triggers faster if they are a subject, weak, or at peace
+        is_vassal = yes
+        NOT = { num_of_cities = 2 }
+    }
+
+    mean_time_to_happen = {
+        months = 12
+    }
+
+    #Option A: Submit to the Grand Master (Historical)
+    option = {
+        name = "vu_dobrzyn.2.a"
+        ai_chance = { factor = 95 }
+
+        #Notification block for the overlord without redundant custom tooltips
+        overlord = {
+            #Cleared: Let vanilla logs handle the text feedback automatically
+        }
+
+        #Transfer the home province to the Teutonic Order
+        4524 = {
+            change_province_name = "Dobrin"
+            add_core = TEU
+            cede_province = TEU
+        }
+
+        #Completely inherit the DBZ tag into the Teutonic Order
+        TEU = {
+            inherit = DBZ
+            add_trust = { who = ROOT value = -20 }
+        }
+    }
+
+
+    #Option B: Defy the merger and fight on alone!
+    option = {
+        name = "vu_dobrzyn.2.b"
+        ai_chance = { factor = 5 }
+        add_prestige = 20
+        add_stability = -1
+        add_manpower = 1
+
+        #FIXED: Safely signals defiance to the overlord by spiking liberty desire
+        add_liberty_desire = 50
+    }
+}
+
+#Victorum Universalis: The Resurgence of the Order of Dobrzy?
+country_event = {
+    id = vu_dobrzyn.3
+    title = "vu_dobrzyn.3.t"
+    desc = "vu_dobrzyn.3.d"
+    picture = VU_ORDER_OF_DOBRZYN_RESURGENCE_eventPicture
+
+    trigger = {
+        tag = POL
+        is_year = 1444
+        NOT = { is_year = 1460 }
+        owns_or_vassal_of = 4524
+        NOT = { exists = DBZ }
+    }
+
+    mean_time_to_happen = {
+        months = 36
+        modifier = {
+            factor = 0.8
+            #FIXED: Correct vanilla EU4 syntax to check if Teutonic stability is below 0 (negative)
+            TEU = { NOT = { stability = 0 } }
+        }
+    }
+
+    #Option A: Restore the Order as a Holy Buffer State
+    option = {
+        name = "vu_dobrzyn.3.a"
+        ai_chance = {
+            factor = 40
+            modifier = {
+                factor = 0
+                #FIXED: Correct vanilla EU4 syntax to check if TEU is a rival of the event country
+                is_rival = TEU
+            }
+        }
+
+        hidden_effect = {
+            4524 = {
+                add_core = DBZ
+                change_province_name = "Order of Dobrzy?"
+                cede_province = DBZ
+            }
+
+            create_march = DBZ
+
+            DBZ = {
+                change_government = theocracy
+                add_government_reform = monastic_order_reform
+                change_religion = catholic
+                change_primary_culture = ROOT
+
+                add_opinion = { modifier = historical_friend who = ROOT }
+                add_trust = { who = ROOT value = 30 }
+            }
+
+            4524 = {
+                infantry = DBZ
+                infantry = DBZ
+                infantry = DBZ
+            }
+        }
+    }
+
+    #Option B: Crush their ambitions and maintain central crown rule
+    option = {
+        name = "vu_dobrzyn.3.b"
+        ai_chance = { factor = 60 }
+        add_prestige = -5
+        add_legitimacy = 10
+        4524 = {
+            add_province_modifier = {
+                name = "vu_crushed_crusaders"
+                duration = 3650
+            }
+            spawn_rebels = {
+                type = religious_rebels
+                size = 1.5
+            }
+        }
+    }
+}

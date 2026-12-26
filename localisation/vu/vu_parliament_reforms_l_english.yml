@@ -1,0 +1,18 @@
+﻿l_english:
+ # VU Parliament reforms (common/government_reforms/vu_parliament_reforms.txt) - Darth Modus, 2026-10-14
+ vu_eng_baronial_council_reform: "Council of 15"
+ vu_eng_baronial_council_reform_desc: "By the Provisions of Oxford (1258) the king governs through a Council of Fifteen magnates chosen by the barons - Simon de Montfort, Richard de Clare, Roger Bigod, the Bishop of Worcester and their fellows. They name the justiciar, the chancellor and the treasurer, and parliament is to meet three times a year. The shires and the boroughs still have no voice; that will wait for Simon de Montfort's parliament of 1265."
+ vu_eng_parliament_reform: "Parliament of England"
+ vu_eng_parliament_reform_desc: "In 1265 Simon de Montfort summoned not only the great men of the realm but two knights from every shire and two burgesses from every borough. The king's council of barons had become a Parliament, and from Edward I's Model Parliament of 1295 the Crown would govern with it, raising its taxes through the consent of the realm."
+ vu_irish_parliament_reform: "Parliament of Ireland"
+ vu_irish_parliament_reform_desc: "The Lordship of Ireland was not governed from Westminster. From Wogan's Parliament at Dublin in 1297 - two elected knights from every shire and liberty - the Parliament of Ireland was an institution of its own, sitting at Dublin, Drogheda, Kilkenny and Trim and answering for the Lordship's own exchequer and laws."
+
+ # Decisions (decisions/vu_parliament_decisions.txt) - unlocked by the advisory events
+ vu_english_issue_writs_of_summons_title: "Issue the Writs of Summons"
+ vu_english_issue_writs_of_summons_desc: "As Simon de Montfort did in December 1264, send the writs of summons not only to the magnates and prelates but to every sheriff for two knights of the shire, and to the towns for two burgesses each. The Parliament of England will take the place of the Baronial Council."
+ vu_irish_summon_knights_of_the_shires_title: "Summon the Knights of the Shires"
+ vu_irish_summon_knights_of_the_shires_desc: "As the Justiciar Sir John Wogan did in 1297, summon to Dublin not only the great men of the Lordship but two knights elected from every shire and liberty, and give Ireland a Parliament of its own - one that answers for the Lordship's taxes and laws, and not to Westminster."
+
+ # Reform tooltips (custom_trigger_tooltip in vu_parliament_reforms.txt) - replace the raw flag name
+ vu_no_parliament_yet_tt: "Has not yet summoned a Parliament"
+ vu_has_parliament_tt: "Has summoned a Parliament of its own"

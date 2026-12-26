@@ -1,0 +1,36 @@
+#24 - Agder
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Stavanger"
+is_city = yes
+
+#Province Culture
+culture = norwegian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOR
+controller = NOR
+add_core = NOR
+
+#Claimants
+add_core = HOR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 1 

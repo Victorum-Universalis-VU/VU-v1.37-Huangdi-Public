@@ -1,0 +1,57 @@
+#1763 - Cottbus
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cottbus"
+is_city = yes
+
+#Province Culture
+culture = sorbian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool	#In the middle ages Cottbus was known for wool and the town's drapery was exported throughout Brandenburg.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SOR
+controller = SOR
+add_core = SOR
+
+#Claimants
+add_core = MEI #owned by Meissen until 1364
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+#Commerce
+center_of_trade = 1
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = MEI controller = MEI } # Lower Lusatia inherited by Dietrich of Meissen in 1210.
+1419.12.1 = { unrest = 5 } # Hussite Wars, Battle of Nekmir
+1436.7.5 = { unrest = 0 } # Peace is signed in Jihlava
+1444.11.11 = { owner = SOR controller = SOR } # Preserve the existing 1444 bookmark.

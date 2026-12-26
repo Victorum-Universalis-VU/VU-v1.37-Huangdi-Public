@@ -1,0 +1,81 @@
+# VU 2026-12: Korean estate, built out from Sphinxy's placeholder. Sources: vu_dev_notes/estates_sources.md
+estate_korea_jungin = {
+	icon = 3
+
+	trigger = {
+		vu_has_korean_estates = yes
+	}
+
+	# These scale with loyalty & power
+	country_modifier_happy = {
+		trade_efficiency = 0.1
+		technology_cost = -0.05
+		global_tax_modifier = 0.05
+	}
+	country_modifier_neutral = {
+		trade_efficiency = 0.05
+		technology_cost = -0.025
+	}
+	country_modifier_angry = {
+		trade_efficiency = -0.1
+		global_tax_modifier = -0.1
+		technology_cost = 0.05
+		global_unrest = 1
+	}
+
+	land_ownership_modifier = {
+	}
+
+	province_independence_weight = {
+		factor = 1
+	}
+
+	# Influence and loyalty
+	base_influence = 10
+	influence_modifier = {
+		desc = EST_VAL_OTHER_ESTATE_IN_POWER
+		trigger = {
+			OR = {
+				has_disaster = estate_nobility_disaster
+				has_disaster = estate_church_disaster
+				has_disaster = estate_burghers_disaster
+			}
+		}
+		influence = -40
+	}
+	influence_modifier = {
+		desc = EST_VAL_KOR_TRIBUTE_TRADE
+		trigger = {
+			is_subject = yes
+		}
+		influence = 5
+	}
+	loyalty_modifier = {
+		desc = EST_VAL_KOR_SEOEOL_LOY
+		trigger = {
+			has_estate_privilege = estate_korea_jungin_seoeol_rights
+		}
+		loyalty = 5
+	}
+
+	privileges = {
+		estate_korea_jungin_land_rights
+		estate_korea_jungin_japgwa
+		estate_korea_jungin_sayeogwon
+		estate_korea_jungin_tribute_trade
+		estate_korea_jungin_hyangni_taxes
+		estate_korea_jungin_hereditary_clerks
+		estate_korea_jungin_physicians
+		estate_korea_jungin_gwansanggam
+		estate_korea_jungin_dohwaseo
+		estate_korea_jungin_seoeol_rights
+		estate_korea_jungin_accountants
+		estate_korea_jungin_legal_clerks
+	}
+
+	agendas = {
+	}
+
+	color = { 60 140 110 }
+	influence_from_dev_modifier = 1.0
+}

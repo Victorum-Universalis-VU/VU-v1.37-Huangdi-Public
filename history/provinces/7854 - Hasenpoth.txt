@@ -1,0 +1,33 @@
+#7854 - Hasenpoth
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Aizpute"			#DE Hasenpoth
+is_city = yes
+
+#Province Culture
+culture = curonian #Was latvian but changed by San Felipe on advice of Morsmessor
+
+#Province Religion
+religion = baltic_pagan_reformed	# Semigalian tribes were still mostly pagan
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KUR
+controller = KUR
+add_core = KUR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

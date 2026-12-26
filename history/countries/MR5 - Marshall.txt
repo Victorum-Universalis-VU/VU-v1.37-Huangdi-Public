@@ -1,0 +1,60 @@
+#MR5 - Marshall
+government = monarchy
+technology_group = english_tech_group
+unit_type = western
+primary_culture = normand_UKS
+add_accepted_culture = english
+religion = catholic
+capital = 4369	#Pembroke
+
+#History by DM
+1199.5.27 = { #William Marshal claims Pembroke / Southern Welsh frontier conflict opens
+    add_government_reform = vu_eng_earldom_reform
+    government_rank = 4 #Earldom
+    historical_rival = DEH #Deheubarth
+}
+1204.6.1 = { #Collapse of Normandy / Confiscation of ancestral lands by the French Crown
+    historical_rival = FRA #Kingdom of France
+}
+1211.1.1 = { #Llywelyn unifies Wales / Existential threat to the southern March
+    historical_rival = GND #Gwynedd
+}
+1214.10.1 = { #Post-Bouvines baronial conspiracies / Rejection of rebel treason
+    historical_rival = EKT #Earldom of Kent / Rebel Barons
+}
+1215.5.3 = {
+    #William Marshal, 1st Earl of Pembroke (The Greatest Knight / Regent of England)
+    monarch = {
+        name = "William I"
+        dynasty = "Marshal"
+        birth_date = 1146.1.1
+        adm = 5
+        dip = 5
+        mil = 6 #Legendary military powerhouse and supreme chivalric field commander
+    }
+    #Isabel de Clare, 4th Countess of Pembroke (Heiress of Pembroke and Leinster)
+    queen = {
+        country_of_origin = CL4 #---INTEGRATED MECHANICAL ORIGIN TOKEN (House of Clare)---
+        name = "Isabel"
+        dynasty = "de Clare" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1172.1.1
+        death_date = 1220.3.11
+        female = yes
+        adm = 4 #Highly capable dynastic administrator of the massive Irish and Welsh estates
+        dip = 4
+        mil = 2
+    }
+    #William Marshal, 2nd Earl of Pembroke (William's eldest son)
+    heir = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "Marshal" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1198.1.1 #We have burger all - Prussia
+        death_date = 1231.4.6
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 5 #Fierce military commander who later fought Llywelyn the Great
+    }
+}
+#Extinction of the Marshall line in 1245

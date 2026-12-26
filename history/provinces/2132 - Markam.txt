@@ -1,0 +1,33 @@
+#2132 - Markam
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Markam"
+is_city = yes
+
+#Province Culture
+culture = khams
+
+#Province Religion
+religion = tantra
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAM
+controller = KAM
+add_core = KAM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

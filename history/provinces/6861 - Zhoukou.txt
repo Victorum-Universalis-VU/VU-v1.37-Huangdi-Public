@@ -1,0 +1,48 @@
+#6861 - Zhoukou
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zhoukou"
+is_city = yes
+
+#Province Culture
+culture = zheng_kai
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = opium
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JIN
+controller = JIN
+add_core = JIN
+
+#Claimants
+add_core = LNG
+add_core = TNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 7
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = JIN
+	remove_core = TNG
+} # VU revert to 1444 - DM

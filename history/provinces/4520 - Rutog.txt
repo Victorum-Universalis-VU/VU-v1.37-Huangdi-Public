@@ -1,0 +1,33 @@
+#4520 - Rutog
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rutog"
+is_city = yes
+
+#Province Culture
+culture = ladakhi
+
+#Province Religion
+religion = bon
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GUG
+controller = GUG
+add_core = GUG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2 

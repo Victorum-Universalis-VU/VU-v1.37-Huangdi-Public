@@ -1,0 +1,42 @@
+#7561 - Balingen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Balingen"
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HHB
+controller = HHB
+add_core = HHB
+
+#Claimants
+add_core = HOH
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+#Documented 863 AD
+1444.11.11 = { owner = URA controller = URA add_core = URA }

@@ -1,0 +1,33 @@
+#4493 - Sirmur
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Malaun"
+is_city = yes
+
+#Province Culture
+culture = kyonthli
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SRM
+controller = SRM 
+add_core = SRM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

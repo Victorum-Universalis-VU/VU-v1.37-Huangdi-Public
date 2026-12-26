@@ -1,0 +1,38 @@
+#10414 - Mong Long (split from 8553, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Long"
+is_city = yes
+
+#Province Culture
+culture = shan
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = fruit
+
+#Default
+owner = HSE
+controller = HSE
+add_core = HSE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+1444.11.11 = {
+	owner = MGO
+	controller = MGO
+	add_core = MGO
+	remove_core = HSE
+} # Sphinxy's VU China Alpha

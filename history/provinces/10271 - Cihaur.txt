@@ -1,0 +1,31 @@
+#10271 - Cihaur (split from 4790, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cihaur"
+is_city = yes
+
+#Province Culture
+culture = sundanese
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = SUN
+controller = SUN
+add_core = SUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

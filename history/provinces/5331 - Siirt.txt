@@ -1,0 +1,42 @@
+#5331 - Siirt
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Siirt"			#Syriac version is Si'reth
+is_city = yes
+
+#Province Culture
+culture = assyrian		#last remaining areas where Eastern Aramaic communities were still strong and plantiful
+
+#Province Religion
+religion = nestorian
+
+#Province Trade Goods
+trade_goods = cheese
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = A2Q
+controller = A2Q
+add_core = A2Q
+
+#Claimants
+add_core = ASR
+add_core = ASY 
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = QAR controller = QAR add_core = QAR }

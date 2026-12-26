@@ -1,0 +1,46 @@
+#7858 - Glubokoye
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Glubokoye"
+is_city = yes
+
+#Province Culture
+culture = byelorussian
+
+#Province Religion
+religion = slavic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = vodka	#was grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIR
+controller = KIR
+add_core = KIR 
+
+#Claimants
+add_core = PLT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.1.11 = {
+	owner = LIT
+	controller = LIT
+	add_core = LIT
+	remove_core = KIR
+}

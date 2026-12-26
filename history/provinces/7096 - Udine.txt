@@ -1,0 +1,46 @@
+#7096 - Udine
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Udine"
+is_city = yes
+
+#Province Culture
+culture = friulian_culture	#Appears borderline, but I think this is probably accurate enough
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine # Friuli wine region
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AQU
+controller = AQU
+add_core = AQU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 5
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

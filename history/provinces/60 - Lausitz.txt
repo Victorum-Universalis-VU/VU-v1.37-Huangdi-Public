@@ -1,0 +1,48 @@
+#60 - Bautzen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bautzen"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables #Was glass
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOH
+controller = BOH
+add_core = BOH
+
+#Claimants
+add_core = MEI
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = SAX
+	controller = SAX
+	add_core = SAX
+	#Claimants
+	remove_core = MEI
+	remove_core = BOH
+}

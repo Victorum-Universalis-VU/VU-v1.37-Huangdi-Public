@@ -1,0 +1,72 @@
+#AFG - Afghanistan
+government = monarchy
+technology_group = persian_tech_group
+unit_type = muslim
+religion = sunni
+primary_culture = afghani
+capital = 451	# Kabul
+religious_school = hanafi_school
+
+#Global Diplomatic Defaults
+historical_rival = TRS
+historical_rival = KHO
+historical_rival = SIS
+historical_rival = FRS
+historical_friend = QAR
+historical_friend = AKK
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Operating under the sovereign regional Ghurid-fringe
+    # and early Khalji tribal networks. Instantiating your standard independent Emirate tier:
+    add_government_reform = islamic_emirate_reform
+    government_rank = 5 # Emirate Tier
+
+    historical_rival = K4W # Khwarazm / Aggressive northern Persianate superpower block encroaching on Kabul
+    historical_friend = DLH # Delhi Sultanate / Strategic eastern Sunni core anchor and migration pathway
+
+    monarch = {
+        name = "Muhammad"
+        monarch_name = "Muhammad I"
+        dynasty = "Khalji" # Reflecting the prominent active regional mountain tribal lineages
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Hardened mountain captain securing the critical Khyber and Gomal pass corridors
+    }
+    heir = {
+        name = "Bakhtiyar"
+        monarch_name = "Bakhtiyar I"
+        dynasty = "Khalji"
+        birth_date = 1200.1.1
+        death_date = 1260.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Hindu Kush Warden"
+        type = general
+        manuever = 5 # Elite operational movement through steep highland defiles and rocky mountain tracks
+        fire = 1
+        shock = 4 # High shock vanguard combat tracking fierce Afghan tribal assault arrays
+        siege = 1
+    }
+}
+
+1443.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Emirate configuration carries over automatically to this milestone.
+
+    # Splicing your exact historical ruler shift parameter:
+    monarch = {
+        name = "Karatshar bin Soyurghatmish"
+        culture = uzbehk
+        dynasty = "Timurid"
+        birth_date = 1410.1.1
+        adm = 2
+        dip = 4
+        mil = 2
+    }
+}

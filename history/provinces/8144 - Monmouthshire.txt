@@ -1,0 +1,66 @@
+#8144 - Monmouth
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Monmouth"
+is_city = yes
+
+#Province Culture
+culture = english #VU 2026-10-29: was west_country - accents are province modifiers now
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = M0T
+controller = M0T
+add_core = M0T
+
+#Claimants
+add_core = GWN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = usk_estuary_modifier
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 75
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+    owner = ENG
+    controller = ENG
+    add_core = ENG
+    add_core = WLS
+    remove_core = M0T
+}
+
+#VU 2026-10-29: accent (West Country)
+add_permanent_province_modifier = {
+	name = vu_accent_west_country
+	duration = -1
+}

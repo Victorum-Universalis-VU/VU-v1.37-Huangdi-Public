@@ -1,0 +1,39 @@
+#5656 - Khotsin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Khotshin"
+is_city = yes
+
+#Province Culture
+culture = novgorodian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GLC
+controller = GLC
+add_core = GLC
+
+#Claimants
+#True, contested, but I'm not sure this is the best way to represent it. Tver and Moscovy didn't get along so badly, and Novgorod had other priorities.
+#add_core = TVE			#Region bitterly contested between all the local powers
+#add_core = NOV			#Region bitterly contested between all the local powers
+#add_core = LIT			#Region bitterly contested between all the local powers
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 

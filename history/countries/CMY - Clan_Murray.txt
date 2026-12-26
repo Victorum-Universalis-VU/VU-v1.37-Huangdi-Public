@@ -1,0 +1,121 @@
+#CMY - Clan Murray
+government = monarchy
+add_government_reform = vu_highland_clan_reform
+government_rank = 1 #Clan
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = celtic_highland_scottish_culture
+capital = 250 #Perthshire
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Friction over territorial boundaries and Highland mountain passes in northern Scotland
+    historical_rival = CGR #Clan Graham / Competitive neighboring southern march rival
+    historical_rival = BRC #Clan Bruce / Lowland powerhouse factional competitor
+    historical_friend = SCO #Kingdom of Scotland / Traditional royal dynastic line protector
+
+    #Ruler: William I (Sir William de Moravia, Lord of Bothwell, establishing early clan dominance)
+    monarch = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "de Moravia"
+        birth_date = 1175.1.1
+        adm = 4 #Shrewd estate planner who secured immense land charters across the northern shires
+        dip = 3 #Maintained close legalistic compliance with the Crown to guarantee property rights
+        mil = 3 #Capable northern guardian focused on defending mountain bottleneck approaches
+    }
+
+    #Queen Consort: Doña Agnes (Ties to foundational local regional land-owning noble lines)
+    queen = {
+        country_of_origin = SCO
+        name = "Agnes"
+        dynasty = "de Moravia"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Walter (The future Sir Walter de Moravia, a highly capable rising noble)
+    heir = {
+        name = "Walter"
+        monarch_name = "Walter I"
+        dynasty = "de Moravia"
+        birth_date = 1202.1.1
+        death_date = 1263.8.14
+        claim = 100
+        adm = 3
+        dip = 4 #Shrewd court player who heavily expanded the family's diplomatic connections
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #William de Moravia personally commanding the strategic Perthshire gateway forces
+    leader = {
+        name = "William de Moravia"
+        type = general
+        manuever = 4 #Superb tactical navigation through rugged northern passes, glens, and mosses
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned to target regional threats during the fierce mid-medieval Scottish noble feuds
+    historical_rival = ENG #Kingdom of England / Hardline focus to block northern English advances
+    historical_friend = SCO #Kingdom of Scotland
+
+    #Ruler: David I (Sir David Murray of Tullibardine, anchoring the powerhouse central lineage)
+    monarch = {
+        name = "David"
+        monarch_name = "David I"
+        dynasty = "Murray"
+        birth_date = 1400.3.12
+        adm = 4 #Astute financial planner who masterfully repaired and consolidated his comtal estates
+        dip = 4 #Shrewd court negotiator who maintained long-term stability with the crown council
+        mil = 3 #Experienced soldier who heavily fortified the clan's core stone keeps and towers
+    }
+
+    #Queen Consort: Isabel Stewart (Bringing vital royal backing and high prestige from the House of Stewart)
+    queen = {
+        country_of_origin = SCO
+        name = "Isabel"
+        dynasty = "Stewart"
+        birth_date = 1410.7.19
+        death_date = 1468.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: William (The future Sir William Murray of Tullibardine, ensuring stable continuity)
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "Murray"
+        birth_date = 1428.11.1
+        death_date = 1525.4.18
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in kingdom comtal jurisprudence
+        dip = 3
+        mil = 4 #Capable young military commander veteran in leading elite frontier troops
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced Clan Marshal commissioned to safeguard the critical Perthshire corridors
+    leader = {
+        name = "Perthshire Clan Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by intense border and glen warfare
+        siege = 2
+    }
+}

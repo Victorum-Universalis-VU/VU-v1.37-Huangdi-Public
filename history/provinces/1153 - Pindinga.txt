@@ -1,0 +1,41 @@
+#1153 - Pindinga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Lafia"
+
+#Province Culture
+culture = nupe  
+
+#Province Religion
+religion = isese #Fetishism
+
+#Province Trade Goods
+trade_goods = zinc		#Lead and zinc deposits, lead in province nearby, here zinc
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NUP
+controller = NUP
+add_core = NUP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 2  
+base_production = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 40

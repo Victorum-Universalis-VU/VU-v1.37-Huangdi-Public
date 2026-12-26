@@ -1,0 +1,37 @@
+#AZC - Azcapotzalco
+government = monarchy
+add_government_reform = autocracy_reform
+primary_culture = aztek
+religion = nahuatl
+technology_group = mesoamerican
+capital = 4571
+
+1215.1.1 = {
+	monarch = {
+		name = "Acolnahuacatl"
+		dynasty = "Tepanec"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1371.1.1 = {
+	monarch = {
+		name = "Tezozomoc"
+		dynasty = "Tepanec"
+		adm = 5
+		dip = 5
+		mil = 4
+	}
+}
+
+1427.1.1 = {
+	monarch = {
+		name = "Maxtla"
+		dynasty = "Tepanec"
+		adm = 2
+		dip = 1
+		mil = 3
+	}
+}

@@ -1,0 +1,88 @@
+#CTG - Castiglione
+government = monarchy
+technology_group = italian_tech_group
+unit_type = western
+primary_culture = tuscan
+religion = catholic
+capital = 7043
+
+#History by DM
+1215.1.1 = {
+    # 1215 Correction Pass: Castiglione della Pescaia/Garfagnana was NOT a unified, sovereign Rank 6 Duchy in 1215.
+    # Re-tiering to line 2 of your master reference sheet (Independent Lordship)
+    add_government_reform = vu_unlocked_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = PIO # Piombino / Synced to your active database tag
+    historical_rival = SIE # Siena / Encroaching Tuscan banking powerhouse threat
+    historical_friend = PAP # Papal States / Core protective liege lord and strategic anchor
+
+    monarch = {
+        name = "Albertino"
+        monarch_name = "Albertino I"
+        dynasty = "da Castiglione"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    heir = {
+        name = "Gherardo"
+        monarch_name = "Gherardo I"
+        dynasty = "da Castiglione"
+        birth_date = 1202.1.1
+        death_date = 1264.4.18
+        claim = 100
+        adm = 2
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Maremma Coast Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 Recovery Pass: Since the defaults were scrubbed from the top, we instantiate
+    # the premium independent Duchy (Rank 6) tier rules right inside this start bookmark block.
+    add_government_reform = vu_unlocked_eue_duchy_reform
+    set_government_rank = 6 # Duchy Tier
+
+    historical_rival = PIO # Piombino / Synced to your active database tag
+    historical_rival = MOD # Modena / Competitive northern political power bloc
+    historical_friend = MLO # Milan / Essential Lombard military shield and major trading ally
+
+    monarch = {
+        name = "Aloisio"
+        monarch_name = "Aloisio I"
+        dynasty = "Gonzaga"
+        birth_date = 1395.3.12
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Alfonso"
+        monarch_name = "Alfonso I"
+        dynasty = "Gonzaga"
+        birth_date = 1425.1.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    leader = {
+        name = "Castiglione Fortress Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

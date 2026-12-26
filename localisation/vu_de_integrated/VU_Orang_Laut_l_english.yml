@@ -1,0 +1,30 @@
+﻿l_english:
+ Orang_Laut_paid: "Paid off the Orang Laut"
+ desc_Orang_Laut_paid: "We have struck a deal with the Orang Laut sea peoples, securing their goodwill through payment and opening our ports to the trade they once disrupted."
+ Orang_Laut_competition: "Orang Laut Competition"
+ desc_Orang_Laut_competition: "With multiple powers competing for the favour of the Orang Laut, the sea nomads are playing rivals against each other, creating an unstable maritime environment."
+ Orang_Laut_penalties: "Orang Laut Paid off by a Foreign Power"
+ desc_Orang_Laut_penalties: "A foreign power has bought the loyalty of the Orang Laut, routing their trading contacts away from our ports and reducing our share of the local sea trade."
+ 
+ Orang_Laut_tooltip: "§Y[This.GetName]§! may prevent this modifier by paying them off as well."
+ 
+ vu_Orang_Laut_Events.2.t: "Alliances with Natives Bring Benefits"
+ vu_Orang_Laut_Events.2.d: "Our alignment with the native sea nomads in the area is turning out to be quite beneficial. Foreign trade ships are being routed to our ports en masse."
+ vu_Orang_Laut_Events.2.a: "Great!"
+ 
+ vu_Orang_Laut_Events.3.t: "Orang Laut in the [Root.GovernmentName]"
+ vu_Orang_Laut_Events.3.d: "The highly skilled native sea peoples in the vicinity of our borders are joining our maritime forces. With their help we shall bring order to the serene seas."
+ vu_Orang_Laut_Events.3.a: "Simply Brilliant!"
+ 
+ vu_Orang_Laut_Events.4.t: "Many States, Many Alliances"
+ vu_Orang_Laut_Events.4.d: "With the many states in the area, it is no surprise that more than one has decided to align themselves with the natives. This environment breeds competition and indecisiveness, which does not benefit our trade in the long term."
+ vu_Orang_Laut_Events.4.a: "Pay them to abandon their alliances!"
+ vu_Orang_Laut_Events.4.b: "We cannot afford to meddle in this."
+ 
+ vu_Orang_Laut_Events.5.t: "[From.GetName] Paid the Natives!"
+ vu_Orang_Laut_Events.5.d: "The vile [From.GetAdjective] are paying off our allied Native Sea Nomads in order to route the ships to their ports, not ours!"
+ vu_Orang_Laut_Events.5.a: "Bribery must be met with bribery!"
+ vu_Orang_Laut_Events.5.b: "We will make them pay...!"
+ vu_Orang_Laut_Events.5.c: "I'm sure there is a way out..."
+ 
+ Orang_Laut_events: "Extra §YEvents§! will begin to fire regarding Orang Laut."

@@ -1,0 +1,72 @@
+namespace = vu_norway
+
+########################################################################################
+# THE END OF THE CIVIL WAR ERA (1217)
+#
+# At the 1215 bookmark Norway is split. Inge II Bardsson is king of the Birkebeiner in the
+# west and north; Filippus Simonsson holds the eastern third for the Bagler. They are not
+# at war -- at the settlement of KVITSOY (autumn 1208) the bishops brokered a peace in
+# which Filippus GAVE UP THE TITLE OF KING and acknowledged Inge as his overlord, keeping
+# the east and marrying King Sverre's daughter Kristin to seal it. Hence NOR -> BGR
+# (vu_norwegian_jarldom) in Scandinavian_alliances.txt.
+#
+# It holds until 1217, when BOTH men die -- Inge on 23 April, Filippus later the same year.
+#
+# And then something remarkable happens: nobody fights. Bagler and Birkebeiner alike accept
+# HAAKON HAAKONSSON, the posthumous son of Haakon III, who had been carried through the
+# mountains as an infant by Birkebeiner skiers to keep him alive. He is thirteen. He will
+# reign for forty-six years, and the civil war era -- eighty-seven years of it -- simply
+# ends.
+########################################################################################
+
+country_event = {
+	id = vu_norway.1
+	title = "vu_norway.1.t"
+	desc = "vu_norway.1.d"
+	picture = "vu_norway_end_of_civil_war_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		tag = NOR
+		is_year = 1217
+		NOT = { is_year = 1220 }
+		exists = BGR
+		BGR = { is_subject_of = NOR }
+	}
+
+	option = {
+		# Both kings are dead. Take the boy, and let it be finished.
+		name = "vu_norway.1.a"
+		add_prestige = 25
+		add_legitimacy = 20
+		add_stability = 2
+		add_country_modifier = {
+			name = vu_end_of_the_civil_war_era
+			duration = -1
+		}
+		# The Bagler party does not fight on. It simply stops existing.
+		inherit = BGR
+		hidden_effect = {
+			set_global_flag = vu_norwegian_civil_war_ended
+		}
+		ai_chance = { factor = 10 }
+	}
+	option = {
+		# The east has had its own king for thirteen years. Let it keep one.
+		name = "vu_norway.1.b"
+		add_prestige = -10
+		add_legitimacy = -10
+		add_stability = -1
+		BGR = {
+			add_liberty_desire = 50
+			add_prestige = 10
+		}
+		hidden_effect = {
+			set_global_flag = vu_norwegian_civil_war_ended
+			set_country_flag = vu_norway_still_divided
+		}
+		ai_chance = { factor = 0 }
+	}
+}

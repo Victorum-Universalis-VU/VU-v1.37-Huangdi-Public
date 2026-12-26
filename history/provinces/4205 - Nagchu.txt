@@ -1,0 +1,41 @@
+#4205 - Nagchu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nagchu"
+is_city = yes
+
+#Province Culture
+culture = tibetan
+
+#Province Religion
+religion = bon
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Drikung Thil monastery (Drikung Kagyu) - VU 2026-10-28)
+owner = DRK
+controller = DRK
+add_core = DRK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of Tibet in 1215 (era of fragmentation)) =====
+1444.11.11 = {
+	owner = UTS
+	controller = UTS
+	add_core = UTS
+	remove_core = DRK
+}

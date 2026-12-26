@@ -1,0 +1,44 @@
+#7027 - Fabriano
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Fabriano"
+is_city = yes
+
+#Province Culture
+culture = umbrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = paper # famous paper mills
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FAB
+controller = FAB
+add_core = FAB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe
+1444.11.11 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe

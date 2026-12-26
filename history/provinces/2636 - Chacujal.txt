@@ -1,0 +1,45 @@
+#2636 - Chacujal
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Chacujal"
+
+#Province Culture
+culture = highland_mayan
+
+#Province Religion
+religion = mesoamerican_religion
+
+#Province Trade Goods
+trade_goods = gems
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAQ
+controller = KAQ
+add_core = KAQ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50

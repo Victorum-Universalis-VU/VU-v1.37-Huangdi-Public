@@ -1,0 +1,41 @@
+#7857 - Hapsal
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Haapsalu"			#DE Hapsal
+is_city = yes
+
+#Province Culture
+culture = estonian
+
+#Province Religion
+religion = baltic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OSL
+controller = OSL
+add_core = OSL
+
+#Claimants
+add_core = EST
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { religion = catholic } # Christianised by the Northern Crusades

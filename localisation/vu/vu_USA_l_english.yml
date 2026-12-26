@@ -1,0 +1,29 @@
+﻿l_english:
+ #USA - United States of America
+ #All USA-related localisation: ideas, modifiers, events
+
+ #Ideas
+ vu_murica_ideas: "American Ideas"
+ vu_murica_ideas_start: "American Traditions"
+ vu_murica_ideas_bonus: "American Ambition"
+ nation_of_militias: "The Militia Act"
+ nation_of_militias_desc: "A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear arms, shall not be infringed"
+ vu_murica_civil_war: "American Civil War"
+ vu_murica_civil_war_desc: "...and that the union now subsisting between us and other States, under the name of 'The United States of America,' is hereby dissolved."
+ state_rights: "States' Rights"
+ state_rights_desc: "The powers not delegated to the United States by the Constitution, nor prohibited by it to the states, are reserved to the states respectively, or to the people."
+ rugged_individualism: "Rugged Individualism"
+ rugged_individualism_desc: "Success and circumstance is most often dictated by the actions of the individual. The American Dream to grow and prosper under the freedom awarded to us by our constituion has no limits."
+
+ #Modifiers
+ british_interference: "British interference"
+ desc_british_interference: "British agents have meddled in our affairs, introducing foreign complications into our domestic politics."
+ navigation_acts_1: "Navigation Acts"
+ desc_navigation_acts_1: "New navigation laws channel colonial trade exclusively through our home ports, securing greater revenues."
+ navigation_acts_2: "Unruly Colonies"
+ desc_navigation_acts_2: "Expanded navigation acts have tightened our grip on colonial commerce, directing wealth back to the mother country."
+ vu_murica_events.6_modifier: "Prepare for War"
+ desc_vu_murica_events.6_modifier: "Recent developments in the Americas continue to affect conditions in our vu_murica_events.7_modifier: "It's Time for War!"colonial territories."
+ vu_murica_events.7_modifier: "Continental Upheaval"
+ desc_vu_murica_events.7_modifier: "A pivotal event has reshaped conditions across the American continent."
+

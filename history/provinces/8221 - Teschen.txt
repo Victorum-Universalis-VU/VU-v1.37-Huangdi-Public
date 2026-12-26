@@ -1,0 +1,52 @@
+#8221 - Teschen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cieszyn"
+is_city = yes
+
+#Province Culture
+culture = schlesian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = glass
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OPL
+controller = OPL
+add_core = OPL
+
+#Claimants
+add_core = POL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Resources
+latent_trade_goods = {
+    coal
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = TES
+	controller = TES
+	remove_core = OPL
+	remove_core = POL
+	add_core = TES
+}

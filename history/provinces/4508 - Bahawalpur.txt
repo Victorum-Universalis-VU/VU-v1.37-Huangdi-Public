@@ -1,0 +1,49 @@
+#4508 - Bahawalpur
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bahawalpur"
+is_city = yes
+
+#Province Culture
+culture = panjabi
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = carpet		#was saffron, can be re-added once more provinces are here, then move carpets somewhere nearby
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Nasir ad-Din Qabacha of Multan and Uch, holding Lahore and upper Sindh - VU 2026-10-28)
+owner = MUL
+controller = MUL
+add_core = MUL
+
+#Claimants
+add_core = PUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+add_permanent_province_modifier = {
+	name = gangetic_plains_modifier
+	duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	add_core = DLH
+}

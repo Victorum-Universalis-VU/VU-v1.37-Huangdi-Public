@@ -1,0 +1,19 @@
+##########################################################################################
+# VU 2026-10-28 - SULAWESI SCHEDULER. Called once from on_startup. Only a game that starts in 1215 schedules
+# anything (days counted from 1215.5.3); every later start already has these polities from history.
+##########################################################################################
+vu_schedule_sulawesi_polities = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = vu_schedule_sulawesi_polities_scheduled }
+			NOT = { is_year = 1216 }
+		}
+		set_global_flag = vu_schedule_sulawesi_polities_scheduled
+		641 = { province_event = { id = vu_cel_spawn.10 days = 30903 } } #MKS, 1300.1.1
+		2715 = { province_event = { id = vu_cel_spawn.11 days = 30903 } } #LUW, 1300.1.1
+		4795 = { province_event = { id = vu_cel_spawn.12 days = 41853 } } #BNE, 1330.1.1
+		2716 = { province_event = { id = vu_cel_spawn.13 days = 42583 } } #BTN, 1332.1.1
+		8613 = { province_event = { id = vu_cel_spawn.14 days = 49153 } } #SPP, 1350.1.1
+		8612 = { province_event = { id = vu_cel_spawn.15 days = 67403 } } #WJO, 1400.1.1
+	}
+}

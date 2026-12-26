@@ -1,0 +1,52 @@
+#680 - Chongqing
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chongqing"
+is_city = yes
+
+#Province Culture
+culture = sichuanese
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Claimants
+add_core = CXI
+add_core = SHU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 20
+base_production = 20
+base_manpower = 15
+
+#Commerce
+center_of_trade = 4
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = CXI
+	remove_core = SNG
+} # VU revert to 1444 - DM

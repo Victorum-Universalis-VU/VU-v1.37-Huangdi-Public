@@ -1,0 +1,44 @@
+#143 - Albania
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Berat"
+is_city = yes
+
+#Province Culture
+culture = albanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = naval_supplies			#by the 17th century and became a major craft center specializing in wood carving.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALB
+controller = ALB
+add_core = ALB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 #2
+base_production = 3
+base_manpower = 4 #2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = EPI controller = EPI add_core = EPI } # Epirus territorial lands - By San Felipe
+1444.11.11 = { owner = ALB controller = ALB add_core = ALB add_claim = TUR } # Albanian territorial lands - By Quonton

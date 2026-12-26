@@ -1,0 +1,37 @@
+#3737 - Nochiya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Semdinli"
+is_city = yes
+
+#Province Culture
+culture = assyrian
+
+#Province Religion
+religion = nestorian
+
+#Province Trade Goods
+trade_goods = livestock	#Tribal lands of christian farmers who owned cattle
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SRN				#Part of Soran for now but should rather be its own christian tribe
+controller = SRN
+add_core = SRN
+
+#Claimants
+add_core = ASR
+add_core = ASY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

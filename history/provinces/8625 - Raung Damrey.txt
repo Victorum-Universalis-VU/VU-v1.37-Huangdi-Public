@@ -1,0 +1,36 @@
+#8625 - Raung Damrey
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Raung Damrey"
+is_city = yes
+
+#Province Culture
+culture = khmer
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Claimants
+add_core = CCC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

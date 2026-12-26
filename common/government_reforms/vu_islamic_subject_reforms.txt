@@ -1,0 +1,268 @@
+# Islamic Subject System Tier 1 Government Reforms - Panthera
+# Option A: Institutional Tier 1 reforms; Cultural Clusters (1-156) & Focuses (10) run via event_modifiers - Panthera
+
+# A1 Wilayah - Economy Focus (Top-down imperial administration) - Panthera
+islamic_wilayah_economy_reform = {
+	icon = "islamic_governate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		vu_is_islamic_a1_subject = yes
+	}
+	modifiers = {
+		global_tax_modifier = 0.10
+		production_efficiency = 0.10
+		development_cost = -0.05
+	}
+	custom_attributes = {
+		enables_aristocratic_idea_group = no
+	}
+}
+
+# A1 Wilayah - Military Focus (Top-down imperial administration) - Panthera
+islamic_wilayah_manpower_reform = {
+	icon = "islamic_emirate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		vu_is_islamic_a1_subject = yes
+	}
+	modifiers = {
+		global_manpower_modifier = 0.15
+		land_forcelimit_modifier = 0.10
+		land_maintenance_modifier = -0.05
+	}
+	custom_attributes = {
+		enables_aristocratic_idea_group = no
+	}
+}
+
+# A1 Wilayah - Scholarship Focus (Top-down imperial administration) - Panthera
+islamic_wilayah_scholarship_reform = {
+	icon = "islamic_grand_muftate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		vu_is_islamic_a1_subject = yes
+	}
+	modifiers = {
+		technology_cost = -0.05
+		idea_cost = -0.05
+		advisor_cost = -0.10
+	}
+	custom_attributes = {
+		enables_aristocratic_idea_group = no
+	}
+}
+
+# A2 / A3 / Frontier March - Localized Institutional Nizam R1-R8 (activates Cultural Cluster 1-156) - Panthera
+islamic_regional_nizam_r1_reform = {
+	icon = "islamic_imamate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	fixed_rank = 1
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = { vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+	}
+	modifiers = {
+		global_autonomy = -0.02
+		governing_capacity_modifier = 0.05
+	}
+}
+
+islamic_regional_nizam_r2_reform = {
+	icon = "islamic_grand_muftate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	fixed_rank = 2
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = { vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+	}
+	modifiers = {
+		global_autonomy = -0.025
+		governing_capacity_modifier = 0.075
+	}
+}
+
+islamic_regional_nizam_r3_reform = {
+	icon = "islamic_sheikdom_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	fixed_rank = 3
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = { vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+	}
+	modifiers = {
+		global_autonomy = -0.03
+		governing_capacity_modifier = 0.10
+	}
+}
+
+islamic_regional_nizam_r4_reform = {
+	icon = "islamic_sharifate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	fixed_rank = 4
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = { vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+	}
+	modifiers = {
+		global_autonomy = -0.035
+		governing_capacity_modifier = 0.125
+	}
+}
+
+islamic_regional_nizam_r5_reform = {
+	icon = "islamic_emirate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	fixed_rank = 5
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = { vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+	}
+	modifiers = {
+		global_autonomy = -0.04
+		governing_capacity_modifier = 0.15
+		prestige = 0.25
+	}
+}
+
+islamic_regional_nizam_r6_reform = {
+	icon = "islamic_sultanate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	fixed_rank = 6
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = { vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+	}
+	modifiers = {
+		global_autonomy = -0.045
+		governing_capacity_modifier = 0.175
+		prestige = 0.50
+	}
+}
+
+islamic_regional_nizam_r7_reform = {
+	icon = "islamic_taifa_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	fixed_rank = 7
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = { vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+	}
+	modifiers = {
+		global_autonomy = -0.05
+		governing_capacity_modifier = 0.20
+		prestige = 0.75
+	}
+}
+
+islamic_regional_nizam_r8_reform = {
+	icon = "islamic_malikate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	fixed_rank = 8
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = { vu_is_islamic_a2_subject = yes vu_is_islamic_a3_subject = yes is_subject_of_type = islamic_march }
+	}
+	modifiers = {
+		global_autonomy = -0.055
+		governing_capacity_modifier = 0.25
+		prestige = 1.00
+	}
+}
+
+# Dhimmi Enclave Reform (Kharajiyya, Ahl al-Dhimma, Dar al-Sulh, Dar al-Ahd) - Panthera
+islamic_dhimmi_enclave_reform = {
+	icon = "islamic_taifa_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		vu_is_islamic_dhimmi_or_sulh_subject = yes
+	}
+	modifiers = {
+		global_tax_modifier = 0.10
+		tolerance_heathen = 2
+		land_forcelimit_modifier = -0.25
+		global_missionary_strength = -1.00
+	}
+}
+
+# Special: Protected Caliphate (Khilafa Mahmiyya) - Panthera
+islamic_protected_caliphate_reform = {
+	icon = "islamic_imamate_reform" # Placeholder icon - replace later - Panthera
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		is_subject_of_type = islamic_protected_caliphate
+	}
+	modifiers = {
+		prestige = 1.0
+		tolerance_own = 2
+		global_missionary_strength = 0.02
+		land_forcelimit_modifier = -0.25
+		diplomatic_reputation = 1
+	}
+}
+
+# Special: Papal Dhimmi (Patrimonium Dhimma) - Panthera
+islamic_dhimmi_papacy_reform = {
+	icon = "papacy"
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		is_subject_of_type = islamic_dhimmi_papacy
+	}
+	modifiers = {
+		global_tax_modifier = 0.25
+		land_forcelimit_modifier = -0.50
+		diplomatic_reputation = -2
+	}
+}
+
+# Special: Islamic Tribal Confederacy - Panthera
+islamic_tribal_confederacy_reform = {
+	icon = "persianate"
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		is_subject_of_type = islamic_tribal_confederacy
+	}
+	modifiers = {
+		cavalry_power = 0.15
+		cavalry_cost = -0.15
+		loot_amount = 0.15
+	}
+}
+
+# Special: Islamic Maritime Corsair Regency - Panthera
+islamic_corsair_regency_reform = {
+	icon = "pirate_republic"
+	allow_normal_conversion = no
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		is_subject_of_type = islamic_corsair_regency
+	}
+	modifiers = {
+		privateer_efficiency = 0.25
+		global_sailors_modifier = 0.20
+		galley_power = 0.10
+		may_perform_slave_raid = yes
+	}
+}

@@ -1,0 +1,274 @@
+# General Subject Policy Scripted Effects - Panthera
+
+# Computes dynamic purchase price on THIS (province) using development, base building costs, capital status, and 3-yr repeat window - Panthera
+vu_calc_subject_province_price = {
+	export_to_variable = {
+		which = vu_prov_price
+		value = development
+	}
+	multiply_variable = {
+		which = vu_prov_price
+		value = 15
+	}
+	# Minimum base price of 1000 ducats - Panthera
+	change_variable = {
+		which = vu_prov_price
+		value = 1000
+	}
+	# Add exact base price of each building in the province - Panthera
+	if = { limit = { has_building = road_system } change_variable = { which = vu_prov_price value = 50 } }
+	if = { limit = { has_building = canal_system } change_variable = { which = vu_prov_price value = 75 } }
+	if = { limit = { has_building = workshop } change_variable = { which = vu_prov_price value = 100 } }
+	if = { limit = { has_building = marketplace } change_variable = { which = vu_prov_price value = 100 } }
+	if = { limit = { has_building = library } change_variable = { which = vu_prov_price value = 100 } }
+	if = { limit = { has_building = naval_base } change_variable = { which = vu_prov_price value = 100 } }
+	if = { limit = { has_building = barracks } change_variable = { which = vu_prov_price value = 125 } }
+	if = { limit = { has_building = regimental_camp } change_variable = { which = vu_prov_price value = 125 } }
+	if = { limit = { has_building = shipyard } change_variable = { which = vu_prov_price value = 125 } }
+	if = { limit = { has_building = dock } change_variable = { which = vu_prov_price value = 125 } }
+	if = { limit = { has_building = hall } change_variable = { which = vu_prov_price value = 125 } }
+	if = { limit = { has_building = temple } change_variable = { which = vu_prov_price value = 125 } }
+	if = { limit = { has_building = railway_system } change_variable = { which = vu_prov_price value = 150 } }
+	if = { limit = { has_building = counting_house } change_variable = { which = vu_prov_price value = 200 } }
+	if = { limit = { has_building = trade_depot } change_variable = { which = vu_prov_price value = 200 } }
+	if = { limit = { has_building = school } change_variable = { which = vu_prov_price value = 200 } }
+	if = { limit = { has_building = naval_arsenal } change_variable = { which = vu_prov_price value = 200 } }
+	if = { limit = { has_building = training_fields } change_variable = { which = vu_prov_price value = 250 } }
+	if = { limit = { has_building = conscription_center } change_variable = { which = vu_prov_price value = 250 } }
+	if = { limit = { has_building = grand_shipyard } change_variable = { which = vu_prov_price value = 250 } }
+	if = { limit = { has_building = drydock } change_variable = { which = vu_prov_price value = 250 } }
+	if = { limit = { has_building = courthouse } change_variable = { which = vu_prov_price value = 250 } }
+	if = { limit = { has_building = town_hall } change_variable = { which = vu_prov_price value = 250 } }
+	if = { limit = { has_building = cathedral } change_variable = { which = vu_prov_price value = 250 } }
+	if = { limit = { has_building = fort_15th } change_variable = { which = vu_prov_price value = 250 } }
+	if = { limit = { has_building = factory } change_variable = { which = vu_prov_price value = 300 } }
+	if = { limit = { has_building = corporative_headquarters } change_variable = { which = vu_prov_price value = 300 } }
+	if = { limit = { has_building = coastal_artillery } change_variable = { which = vu_prov_price value = 300 } }
+	if = { limit = { has_building = grand_cathedral } change_variable = { which = vu_prov_price value = 325 } }
+	if = { limit = { has_building = city_hall } change_variable = { which = vu_prov_price value = 500 } }
+	if = { limit = { has_building = university } change_variable = { which = vu_prov_price value = 500 } }
+	if = { limit = { has_building = fort_16th } change_variable = { which = vu_prov_price value = 500 } }
+	if = { limit = { has_building = fort_17th } change_variable = { which = vu_prov_price value = 750 } }
+	if = { limit = { has_building = fort_18th } change_variable = { which = vu_prov_price value = 1000 } }
+	if = {
+		limit = {
+			OR = {
+				has_building = wharf
+				has_building = weapons
+				has_building = textile
+				has_building = plantations
+				has_building = tradecompany
+				has_building = farm_estate
+				has_building = mills
+				has_building = furnace
+				has_building = soldier_households
+				has_building = ramparts
+				has_building = impressment_offices
+				has_building = state_house
+				has_building = oil_well
+			}
+		}
+		change_variable = { which = vu_prov_price value = 500 }
+	}
+	# Capital relocation premium (2x) - Panthera
+	if = {
+		limit = { is_capital = yes }
+		multiply_variable = { which = vu_prov_price value = 2 }
+	}
+	# 3-year repeated purchase surcharge (2x) - Panthera
+	if = {
+		limit = { owner = { has_country_modifier = vu_friction_buy_land_3yr } }
+		multiply_variable = { which = vu_prov_price value = 2 }
+	}
+	ROOT = {
+		set_variable = { which = vu_prov_price which = PREV }
+		set_variable = { which = $price_var$ which = vu_prov_price }
+	}
+}
+
+# Executes purchase of event_target:$prov$ for ROOT using $price_var$ on ROOT - Panthera
+vu_execute_buy_subject_province = {
+	set_variable = { which = vu_temp_cost which = $price_var$ }
+	while = {
+		limit = { check_variable = { which = vu_temp_cost value = 100 } }
+		add_treasury = -100
+		event_target:vu_buy_land_subject = { add_treasury = 100 }
+		change_variable = { which = vu_temp_cost value = -100 }
+	}
+	while = {
+		limit = { check_variable = { which = vu_temp_cost value = 10 } }
+		add_treasury = -10
+		event_target:vu_buy_land_subject = { add_treasury = 10 }
+		change_variable = { which = vu_temp_cost value = -10 }
+	}
+	while = {
+		limit = { check_variable = { which = vu_temp_cost value = 1 } }
+		add_treasury = -1
+		event_target:vu_buy_land_subject = { add_treasury = 1 }
+		change_variable = { which = vu_temp_cost value = -1 }
+	}
+	if = {
+		limit = { event_target:vu_buy_land_subject = { has_country_modifier = vu_friction_buy_land_3yr } }
+		add_dip_power = -50
+	}
+	else = {
+		add_dip_power = -25
+	}
+	event_target:$prov$ = {
+		if = {
+			limit = { is_capital = yes }
+			event_target:vu_buy_land_subject = {
+				add_liberty_desire = 20
+				add_opinion = { who = ROOT modifier = vu_op_buy_subject_capital }
+			}
+		}
+		else = {
+			event_target:vu_buy_land_subject = {
+				add_liberty_desire = 10
+				add_opinion = { who = ROOT modifier = vu_op_buy_subject_land }
+			}
+		}
+		if = { limit = { is_core = event_target:vu_buy_land_subject } remove_core = event_target:vu_buy_land_subject }
+		add_core = ROOT
+		cede_province = ROOT
+	}
+	event_target:vu_buy_land_subject = {
+		if = {
+			limit = { has_country_modifier = vu_friction_buy_land_3yr }
+			add_country_modifier = { name = vu_policy_extra_ld_10 duration = 1095 }
+		}
+		add_country_modifier = { name = vu_friction_buy_land_3yr duration = 1095 }
+		hidden_effect = { every_owned_province = { clr_province_flag = vu_buy_land_prov_picked } }
+	}
+}
+
+# Picks up to 5 unpicked provinces from event_target:vu_buy_land_subject for ROOT - Panthera
+vu_pick_subject_buy_provinces = {
+	set_variable = { which = vu_buy_land_has_1 value = 0 }
+	set_variable = { which = vu_buy_land_has_2 value = 0 }
+	set_variable = { which = vu_buy_land_has_3 value = 0 }
+	set_variable = { which = vu_buy_land_has_4 value = 0 }
+	set_variable = { which = vu_buy_land_has_5 value = 0 }
+	event_target:vu_buy_land_subject = {
+		if = {
+			limit = { NOT = { any_owned_province = { NOT = { has_province_flag = vu_buy_land_prov_picked } } } }
+			every_owned_province = { clr_province_flag = vu_buy_land_prov_picked }
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = vu_buy_land_prov_picked } }
+			set_province_flag = vu_buy_land_prov_picked
+			save_event_target_as = vu_buy_land_prov_1
+			vu_calc_subject_province_price = { price_var = vu_buy_land_price_1 }
+			ROOT = { set_variable = { which = vu_buy_land_has_1 value = 1 } }
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = vu_buy_land_prov_picked } }
+			set_province_flag = vu_buy_land_prov_picked
+			save_event_target_as = vu_buy_land_prov_2
+			vu_calc_subject_province_price = { price_var = vu_buy_land_price_2 }
+			ROOT = { set_variable = { which = vu_buy_land_has_2 value = 1 } }
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = vu_buy_land_prov_picked } }
+			set_province_flag = vu_buy_land_prov_picked
+			save_event_target_as = vu_buy_land_prov_3
+			vu_calc_subject_province_price = { price_var = vu_buy_land_price_3 }
+			ROOT = { set_variable = { which = vu_buy_land_has_3 value = 1 } }
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = vu_buy_land_prov_picked } }
+			set_province_flag = vu_buy_land_prov_picked
+			save_event_target_as = vu_buy_land_prov_4
+			vu_calc_subject_province_price = { price_var = vu_buy_land_price_4 }
+			ROOT = { set_variable = { which = vu_buy_land_has_4 value = 1 } }
+		}
+		random_owned_province = {
+			limit = { NOT = { has_province_flag = vu_buy_land_prov_picked } }
+			set_province_flag = vu_buy_land_prov_picked
+			save_event_target_as = vu_buy_land_prov_5
+			vu_calc_subject_province_price = { price_var = vu_buy_land_price_5 }
+			ROOT = { set_variable = { which = vu_buy_land_has_5 value = 1 } }
+		}
+	}
+}
+
+# What each subject policy does. Shared by the single-subject actions (vu_panthera_subject_policies.txt) and the
+# Policies button (vu_subject_buttons_effects.txt). Scope: the subject. ROOT: the overlord.
+vu_policy_forbid_culture = {
+	set_country_flag = subject_disallowed_to_convert_culture
+	add_country_modifier = { name = disallowed_to_convert_culture duration = -1 }
+	add_opinion = { who = ROOT modifier = vu_op_policy_restricted }
+	every_owned_province = {
+		limit = { has_construction = culture }
+		cancel_construction = yes
+	}
+}
+
+vu_policy_allow_culture = {
+	clr_country_flag = subject_disallowed_to_convert_culture
+	remove_country_modifier = disallowed_to_convert_culture
+	remove_opinion = { who = ROOT modifier = vu_op_policy_restricted }
+}
+
+vu_policy_forbid_colonies = {
+	set_country_flag = subject_disallowed_to_colonize
+	add_country_modifier = { name = disallowed_to_colonize duration = -1 }
+	add_opinion = { who = ROOT modifier = vu_op_policy_restricted }
+	# Abandon all in-progress colonies anywhere and recall colonists - Panthera
+	every_owned_province = {
+		limit = { is_colony = yes }
+		add_colonysize = -1000
+	}
+	# Seize finished cities inside colonial regions to Overlord (or Overlord's CN) - Panthera
+	if = {
+		limit = {
+			any_owned_province = {
+				is_city = yes
+				vu_province_in_colonial_region = yes
+			}
+		}
+		add_opinion = { who = ROOT modifier = vu_op_seized_subject_colonies }
+		every_owned_province = {
+			limit = {
+				is_city = yes
+				vu_province_in_colonial_region = yes
+			}
+			PREV = { add_liberty_desire = 3 }
+			if = {
+				limit = { is_core = PREV }
+				remove_core = PREV
+				add_core = ROOT
+			}
+			cede_province = ROOT
+		}
+	}
+}
+
+vu_policy_allow_colonies = {
+	clr_country_flag = subject_disallowed_to_colonize
+	remove_country_modifier = disallowed_to_colonize
+	remove_opinion = { who = ROOT modifier = vu_op_policy_restricted }
+}
+
+vu_policy_forbid_wars = {
+	set_country_flag = subject_disallowed_to_declare_war
+	add_country_modifier = { name = disallowed_to_declaring_war duration = -1 }
+	add_opinion = { who = ROOT modifier = vu_op_policy_restricted }
+}
+
+vu_policy_allow_wars = {
+	clr_country_flag = subject_disallowed_to_declare_war
+	remove_country_modifier = disallowed_to_declaring_war
+	remove_opinion = { who = ROOT modifier = vu_op_policy_restricted }
+}
+
+vu_policy_allow_forming = {
+	set_country_flag = subject_allowed_to_form_nation
+	add_opinion = { who = ROOT modifier = vu_op_policy_granted }
+}
+
+vu_policy_forbid_forming = {
+	clr_country_flag = subject_allowed_to_form_nation
+	remove_opinion = { who = ROOT modifier = vu_op_policy_granted }
+	add_opinion = { who = ROOT modifier = vu_op_policy_restricted }
+}

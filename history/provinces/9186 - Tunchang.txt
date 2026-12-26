@@ -1,0 +1,27 @@
+# 9186 - Tunchang
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 666; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+culture = chimin
+religion = taoism
+capital = "Tunchang"
+trade_goods = tea
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = indian
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = SNG
+	culture = qiong_lei
+} # VU revert to 1444 (Sphinxy China)

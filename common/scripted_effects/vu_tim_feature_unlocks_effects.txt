@@ -1,0 +1,26 @@
+# Timurid feature-unlock ignition - VU / Darth Modus
+# Activates built-but-unreachable Timurid content by setting the enable flags its estate privileges
+# and mercenary companies gate on (all confirmed POSITIVE gates). Set once per country
+# (sentinel-guarded). Called from on_startup + on_new_monarch for Timurid-identity tags
+# (TIM / MUG / Timurid dynasty). See vu_tim_feature_unlocks_on_actions.txt.
+#
+# Sets: vu_tim_extra_tribes_privileges (3 estate privileges, is_valid gate),
+#       vu_tim_kazakh_company          (the vu_tim_supported_nomads mercenary company),
+#       vu_tim_unlocked_war_elephants  (the vu_tim_war_elephants mercenary company).
+#
+# NOT here (handled elsewhere / design calls):
+#   vu_tim_flight_to_india_check             - GLOBAL state flag, set on Mughal formation
+#   vu_tim_modified_war_elephants            - set by the mil-tech-18 upgrade in the on_actions file
+#                                              (clr unlocked + set modified => the upgraded merc)
+#   vu_tim_deny_developing_arabian_provinces - CUT: the dead Arabia dev-block was removed from
+#                                              00_scripted_functions.txt (nothing ever set it)
+
+vu_tim_grant_feature_unlocks = {
+	if = {
+		limit = { NOT = { has_country_flag = vu_tim_feature_unlocks_granted } }
+		set_country_flag = vu_tim_feature_unlocks_granted
+		set_country_flag = vu_tim_extra_tribes_privileges
+		set_country_flag = vu_tim_kazakh_company
+		set_country_flag = vu_tim_unlocked_war_elephants
+	}
+}

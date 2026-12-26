@@ -1,0 +1,299 @@
+#####################################################################################################
+# THE REVOLUTION OF 1848 IN THE HABSBURG LANDS - VU content (Darth Modus / VU, 2026-10-15)
+# Rewritten from the de-integrated Missions Expanded "Hungarian Revolution" chain, which had blank
+# texts, a backwards Croatia event and two mid-revolt "Austria-Hungary" events. Now follows 1848-49:
+#   .1 Springtime of the Nations (Pest, 15 March 1848)      .6 The Vienna October Rising
+#   .2 The revolution crushed (Vilagos, 13 August 1849)     .7 Unrest in Galicia
+#   .3 The Prague Pentecostal Storm (June 1848)             .8 Revolution in Lombardy-Venetia
+#   .4 The April Laws                                       .9 Jelacic marches on Pest (Croatia LOYAL)
+#   .5 The Tsar's offer (Russian intervention, 1849)
+# Driven by the disaster vu_revolution_of_1848. The Compromise of 1867 is the decision
+# vu_hab_compromise_of_1867 (decisions/vu_austro_hungarian_compromise.txt), unlocked by .2.
+# No vu_use_custom_missions gate (Modus: VU content always applies).
+#####################################################################################################
+namespace = vu_hungary_1848
+
+# .1 Springtime of the Nations - disaster on_start
+country_event = {
+	id = vu_hungary_1848.1
+	title = vu_hungary_1848.1.t
+	desc = vu_hungary_1848.1.d
+	picture = REVOLUTION_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			add_stability = -3
+			random_owned_province = {
+				limit = { has_owner_culture = no }
+				spawn_rebels = { type = nationalist_rebels size = 3 }
+			}
+			random_owned_province = {
+				limit = { has_owner_culture = no }
+				spawn_rebels = { type = nationalist_rebels size = 3 }
+			}
+			random_owned_province = {
+				limit = { has_owner_culture = no }
+				spawn_rebels = { type = nationalist_rebels size = 3 }
+			}
+			random_owned_province = {
+				limit = { OR = { culture = hungarian culture = slovak culture = transylvanian } }
+				spawn_rebels = { type = nationalist_rebels size = 3 }
+			}
+			set_country_flag = vu_cannot_increase_stability
+		}
+	}
+	option = {
+		name = vu_hungary_1848.1.a
+		tooltip = {
+			add_stability = -3
+			random_owned_province = {
+				limit = { OR = { culture = hungarian culture = slovak culture = transylvanian } }
+				spawn_rebels = { type = nationalist_rebels size = 3 }
+			}
+		}
+		custom_tooltip = vu_hungary_1848_stability_locked_tt
+	}
+}
+
+# .2 The revolution crushed - disaster on_end
+country_event = {
+	id = vu_hungary_1848.2
+	title = vu_hungary_1848.2.t
+	desc = vu_hungary_1848.2.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_country_flag = vu_cannot_increase_stability
+			set_country_flag = vu_hab_1848_crushed
+		}
+	}
+	option = {
+		name = vu_hungary_1848.2.a
+		add_stability = 1
+		custom_tooltip = vu_hungary_1848_stability_unlocked_tt
+		custom_tooltip = vu_hungary_1848_compromise_unlocked_tt
+	}
+}
+
+# .3 The Prague Pentecostal Storm (12-17 June 1848)
+country_event = {
+	id = vu_hungary_1848.3
+	title = vu_hungary_1848.3.t
+	desc = vu_hungary_1848.3.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+	trigger = {
+		OR = {
+			bohemia_area = { owned_by = ROOT }
+			moravia_area = { owned_by = ROOT }
+		}
+		NOT = { has_country_flag = vu_hab_bohemia_appeased }
+	}
+	option = { # send in Windischgratz
+		name = vu_hungary_1848.3.a
+		if = {
+			limit = { bohemia_area = { owned_by = ROOT } }
+			random_owned_province = {
+				limit = { area = bohemia_area }
+				spawn_rebels = { type = nationalist_rebels size = 3 }
+			}
+		}
+		if = {
+			limit = { moravia_area = { owned_by = ROOT } }
+			random_owned_province = {
+				limit = { area = moravia_area }
+				spawn_rebels = { type = nationalist_rebels size = 3 }
+			}
+		}
+	}
+	option = { # concede to the Czech liberals
+		name = vu_hungary_1848.3.b
+		every_owned_province = {
+			limit = { OR = { area = bohemia_area area = moravia_area } }
+			add_local_autonomy = 100
+		}
+		set_country_flag = vu_hab_bohemia_appeased
+		add_stability = 1
+	}
+}
+
+# .4 The April Laws
+country_event = {
+	id = vu_hungary_1848.4
+	title = vu_hungary_1848.4.t
+	desc = vu_hungary_1848.4.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	trigger = {
+		NOT = { has_country_flag = vu_hab_1848_april_laws }
+	}
+	option = { # sanction the April Laws
+		name = vu_hungary_1848.4.a
+		set_country_flag = vu_hab_1848_april_laws
+		every_owned_province = {
+			limit = { OR = { culture = hungarian culture = slovak culture = transylvanian } }
+			add_local_autonomy = 25
+		}
+		add_stability = 1
+	}
+	option = { # refuse them
+		name = vu_hungary_1848.4.b
+		set_country_flag = vu_hab_1848_april_laws
+		every_owned_province = {
+			limit = { OR = { culture = hungarian culture = slovak culture = transylvanian } }
+			spawn_rebels = { type = nationalist_rebels size = 3 }
+		}
+	}
+}
+
+# .5 The Tsar's offer - Russian intervention (1849)
+country_event = {
+	id = vu_hungary_1848.5
+	title = vu_hungary_1848.5.t
+	desc = vu_hungary_1848.5.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	trigger = {
+		NOT = { has_country_flag = vu_hab_1848_tsar_answered }
+	}
+	option = { # accept the Tsar's army
+		name = vu_hungary_1848.5.a
+		set_country_flag = vu_hab_1848_tsar_answered
+		add_prestige = -15
+		add_country_modifier = { name = vu_1848_russian_intervention duration = 1825 }
+	}
+	option = { # fight alone
+		name = vu_hungary_1848.5.b
+		set_country_flag = vu_hab_1848_tsar_answered
+		random_owned_province = {
+			limit = { has_owner_culture = no }
+			spawn_rebels = { type = nationalist_rebels size = 3 }
+		}
+		random_owned_province = {
+			limit = { has_owner_culture = no }
+			spawn_rebels = { type = nationalist_rebels size = 3 }
+		}
+		add_army_tradition = 5
+	}
+}
+
+# .6 The Vienna October Rising
+country_event = {
+	id = vu_hungary_1848.6
+	title = vu_hungary_1848.6.t
+	desc = vu_hungary_1848.6.d
+	picture = STREET_SPEECH_eventPicture
+	is_triggered_only = yes
+	option = { # yield to the crowds
+		name = vu_hungary_1848.6.a
+		add_stability = 1
+		add_legitimacy_equivalent = { amount = -40 republican_tradition = -10 }
+		add_prestige = -30
+	}
+	option = { # storm the city
+		name = vu_hungary_1848.6.b
+		random_owned_province = {
+			limit = { has_owner_culture = no }
+			spawn_rebels = { type = nationalist_rebels size = 3 }
+		}
+		random_owned_province = {
+			limit = { has_owner_culture = no }
+			spawn_rebels = { type = nationalist_rebels size = 3 }
+		}
+		random_owned_province = {
+			limit = { has_owner_culture = no }
+			spawn_rebels = { type = nationalist_rebels size = 3 }
+		}
+	}
+}
+
+# .7 Unrest in Galicia
+country_event = {
+	id = vu_hungary_1848.7
+	title = vu_hungary_1848.7.t
+	desc = vu_hungary_1848.7.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+	trigger = {
+		red_ruthenia_area = { owned_by = ROOT }
+		NOT = { has_country_flag = vu_hab_red_ruthenia_appeased }
+	}
+	option = {
+		name = vu_hungary_1848.7.a
+		random_owned_province = {
+			limit = { area = red_ruthenia_area }
+			spawn_rebels = { type = nationalist_rebels size = 4 }
+		}
+	}
+	option = {
+		name = vu_hungary_1848.7.b
+		every_owned_province = {
+			limit = { area = red_ruthenia_area }
+			add_local_autonomy = 100
+		}
+		set_country_flag = vu_hab_red_ruthenia_appeased
+		add_stability = 1
+	}
+}
+
+# .8 Revolution in Lombardy-Venetia
+country_event = {
+	id = vu_hungary_1848.8
+	title = vu_hungary_1848.8.t
+	desc = vu_hungary_1848.8.d
+	picture = REVOLUTION_eventPicture
+	is_triggered_only = yes
+	trigger = {
+		num_of_owned_provinces_with = {
+			region = italy_region
+			value = 10
+		}
+		NOT = { has_country_flag = vu_hab_italy_appeased }
+	}
+	option = { # send Radetzky
+		name = vu_hungary_1848.8.a
+		random_owned_province = {
+			limit = { region = italy_region }
+			spawn_rebels = { type = nationalist_rebels size = 4 }
+		}
+	}
+	option = {
+		name = vu_hungary_1848.8.b
+		every_owned_province = {
+			limit = { region = italy_region }
+			add_local_autonomy = 100
+		}
+		set_country_flag = vu_hab_italy_appeased
+		add_stability = 1
+	}
+}
+
+# .9 Jelacic marches on Pest - Croatia stands by the dynasty
+country_event = {
+	id = vu_hungary_1848.9
+	title = vu_hungary_1848.9.t
+	desc = vu_hungary_1848.9.d
+	picture = BATTLE_eventPicture
+	is_triggered_only = yes
+	trigger = {
+		OR = {
+			croatia_area = { owned_by = ROOT }
+			slavonia_area = { owned_by = ROOT }
+		}
+		NOT = { has_country_flag = vu_hab_1848_jelacic }
+	}
+	option = { # let the Ban march
+		name = vu_hungary_1848.9.a
+		set_country_flag = vu_hab_1848_jelacic
+		add_army_tradition = 10
+		add_mil_power = 50
+	}
+	option = { # keep him in Zagreb
+		name = vu_hungary_1848.9.b
+		set_country_flag = vu_hab_1848_jelacic
+		add_stability = 1
+	}
+}

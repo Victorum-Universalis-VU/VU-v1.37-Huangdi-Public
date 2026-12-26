@@ -1,0 +1,36 @@
+#8446 - Huningue
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Huningue"
+is_city = yes
+
+#Province Culture
+culture = alsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TIR
+controller = TIR
+add_core = TIR
+
+#Claimants
+add_core = STY
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

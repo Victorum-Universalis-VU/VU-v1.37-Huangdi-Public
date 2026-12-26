@@ -1,0 +1,36 @@
+#321 - Cyprus
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Limassol"
+is_city = yes
+
+#Province Culture
+culture = cypriot
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = copper   #The word Cypres comes from Cuprum meaning copper, hence it's name as one of the biggest mining areas since antiquity
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CYP
+controller = CYP
+add_core = CYP
+
+#Claimants
+add_core = ROC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2 

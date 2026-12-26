@@ -1,0 +1,41 @@
+#4262 - Totma
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Totma"
+is_city = yes
+
+#Province Culture
+culture = muscovite 
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOS
+controller = MOS
+add_core = MOS
+
+#Claimants
+add_core = NOV # Novgorodian claims
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 3
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

@@ -1,0 +1,40 @@
+#560 - Palamau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Palamau"
+is_city = yes
+
+#Province Culture
+culture = mundari
+
+#Province Religion
+religion = sarnaism
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NGP
+controller = NGP
+add_core = NGP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+1444.11.11 = {
+	owner = GPR
+	controller = GPR
+	add_core = GPR
+	remove_core = NGP
+} # VU revert to 1444 (Sphinxy China)

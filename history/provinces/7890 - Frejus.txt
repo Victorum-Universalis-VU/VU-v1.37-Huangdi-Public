@@ -1,0 +1,33 @@
+#7890 - Fréjus
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Fréjus"
+is_city = yes
+
+#Province Culture
+culture = aquitaine
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = incense			#Main good here should probably be parfumerie, or perhaps fragrant flowers... 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRO
+controller = PRO
+add_core = PRO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

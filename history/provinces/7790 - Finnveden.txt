@@ -1,0 +1,50 @@
+#7790 - Finnveden
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ljungby"
+is_city = yes
+
+#Province Culture
+culture = swedish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SWE
+controller = SWE
+add_core = SWE
+
+#Claimants
+add_core = OTG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1291.5.21 = { #VictorumUniversalis batch edit shortcut the first shattering begins
+	owner = OTG
+	controller = OTG
+	remove_core = SWE
+} #Fantasy/alt-history tags for gameplay & multiplayer balance in SE. Please also remember to cut any cores from original larger tags then readd below.
+1291.5.23 = { #VictorumUniversalis batch edit shortcut the first shattering ends
+	owner = SWE
+	controller = SWE
+	add_core = SWE
+} #End of shattered history. Please revert owner to historical and cut any fantasy cores. Also don't forget to readd any cut historical cores

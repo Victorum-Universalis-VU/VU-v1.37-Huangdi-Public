@@ -1,0 +1,33 @@
+#2255 - Gyaaman
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Amanvi"
+
+#Province Culture
+culture = aka 
+
+#Province Religion
+religion = akom #Fetishism
+
+#Province Trade Goods
+trade_goods = gold #Akan gold field -Don
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BON
+controller = BON
+add_core = BON
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 2 

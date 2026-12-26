@@ -1,0 +1,57 @@
+############################################
+# VICTORUM UNIVERSALIS — CELTIC NATIONAL IDEAS
+# Created by Darth Modus for VU v1.37.*
+############################################
+
+VU_CEL_ideas = {
+
+    start = {
+        land_morale = 0.15
+        galley_power = 0.10
+    }
+
+    bonus = {
+        infantry_power = 0.10
+    }
+
+    trigger = { tag = CEL }
+    free = yes
+
+    # 1 — The High King’s Mandate
+    VU_CEL_high_kingship = {
+        legitimacy = 1
+        diplomatic_reputation = 1
+    }
+
+    # 2 — Clan Muster System
+    VU_CEL_clan_muster = {
+        manpower_recovery_speed = 0.20
+    }
+
+    # 3 — Bardic Colleges Restored
+    VU_CEL_bardic_colleges = {
+        prestige = 1
+        advisor_cost = -0.10
+    }
+
+    # 4 — Warriors of the Isles
+    VU_CEL_warriors_of_the_isles = {
+        discipline = 0.05
+    }
+
+    # 5 — Celtic Maritime Dominion
+    VU_CEL_maritime_dominion = {
+        naval_morale = 0.20
+    }
+
+    # 6 — The Six Nations United
+    VU_CEL_six_nations_united = {
+        core_creation = -0.15
+    }
+
+    # 7 — The Green Atlantic Empire
+    VU_CEL_green_atlantic_empire = {
+        trade_efficiency = 0.10
+        global_colonial_growth = 10
+    }
+}

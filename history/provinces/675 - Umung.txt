@@ -1,0 +1,46 @@
+#675 - Umung
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Umung"
+is_city = yes
+
+#Province Culture
+culture = yi
+
+#Province Religion
+religion = bimoism
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WMG
+controller = WMG
+add_core = WMG # VU 2026-12: WMG holds it in 1215
+
+#Claimants
+add_core = CYI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 6
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = WMG
+	controller = WMG
+	add_core = WMG
+	remove_core = SNG
+} # VU revert to 1444 - DM

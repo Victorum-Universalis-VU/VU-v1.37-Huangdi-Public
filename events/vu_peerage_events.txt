@@ -1,0 +1,22 @@
+#####################################################################
+# VU peerage flavour events. Original Victorum Universalis content (Darth Modus).
+# Fired (PLAYER ONLY) by vu_notify_peerage_elevation when an overlord raises a vanilla EU4 subject
+# into a VU Table-of-Ranks peerage (any vu_eue_ subject tier - NOT the independent vu_unlocked_ ones).
+#####################################################################
+
+namespace = vu_peerage
+
+# A vanilla subject has just been received into the player's peerage.
+# event_target:vu_new_peer = the newly-elevated subject.
+country_event = {
+	id = vu_peerage.1
+	title = vu_peerage.1.t
+	desc = vu_peerage.1.d
+	picture = VU_ANY_GENTLEMAN_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_peerage.1.a
+	}
+}

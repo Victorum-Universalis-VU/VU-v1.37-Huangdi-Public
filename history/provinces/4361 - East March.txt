@@ -1,0 +1,38 @@
+#4361 - East March
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Roxburgh" #Barely still around, soon to switch to Jedburgh
+is_city = yes
+
+#Province Culture
+culture = lowland_scottish #Was scottish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SCO
+controller = SCO
+add_core = SCO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

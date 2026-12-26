@@ -1,0 +1,62 @@
+#1855 - Sidon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Akka"
+is_city = yes
+
+#Province Culture
+culture = al_suryah_arabic			#In 1553-54, the population consisted of 1,121 Muslim households, 222 Muslim bachelors, 54 Muslim religious leaders, 716 Jewish households, 56 Jewish bachelors. After the expulsion of all the Jews from Spain in 1492, many prominent rabbis found their way to Safed
+
+#Province Religion
+religion = shiite				#During the early Ottoman period from 1525 to 1526, the population of Safed consisted of 633 Muslim families, 40 Muslim bachelors, 26 Muslim religious persons, nine Muslim disabled, 232 Jewish families, and 60 military families. In 1584, there were 32 synagogues registered in the town.
+
+#Province Trade Goods
+trade_goods = tin   #Major tin mine since antiquity
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOJ
+controller = KOJ
+add_core = KOJ
+
+#Claimants
+add_core = AC3 # Acre - the Kingdom's capital in 1215, not a separate state; a claim only
+add_core = ISR
+add_core = PLE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Minority Groups
+add_permanent_province_modifier = {
+    name = jewish_population
+    duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MAM controller = MAM add_core = MAM }

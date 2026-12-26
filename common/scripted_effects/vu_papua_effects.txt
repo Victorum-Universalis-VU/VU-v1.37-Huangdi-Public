@@ -1,0 +1,22 @@
+#VU 2026-10-29 - Papua New Guinea scheduler: called once from on_startup; works from either bookmark.
+vu_schedule_papua_events = {
+	if = { #1215 bookmark
+		limit = {
+			NOT = { has_global_flag = vu_papua_events_scheduled }
+			NOT = { is_year = 1216 }
+		}
+		set_global_flag = vu_papua_events_scheduled
+		3765 = { province_event = { id = vu_papua.3 days = 158653 } } #sweet potato, 1650.1.1
+		5133 = { province_event = { id = vu_papua.1 days = 164128 } } #Long Island erupts, 1665.1.1
+	}
+	if = { #1444 bookmark
+		limit = {
+			NOT = { has_global_flag = vu_papua_events_scheduled }
+			is_year = 1444
+			NOT = { is_year = 1445 }
+		}
+		set_global_flag = vu_papua_events_scheduled
+		3765 = { province_event = { id = vu_papua.3 days = 74876 } } #sweet potato, 1650.1.1
+		5133 = { province_event = { id = vu_papua.1 days = 80351 } } #Long Island erupts, 1665.1.1
+	}
+}

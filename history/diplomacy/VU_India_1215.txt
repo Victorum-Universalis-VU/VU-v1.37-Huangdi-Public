@@ -1,0 +1,8 @@
+#VU 2026-10-28 - India in 1215. Every tag here owns provinces in 1215 (phantom-tag CTD rule).
+
+vassal = { #Balhana of Ranthambore, vassal of Iltutmish in 1215; Iltutmish took the fort in 1226
+	first = DLH
+	second = RTB
+	start_date = 1215.1.1
+	end_date = 1226.1.1
+}

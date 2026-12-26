@@ -1,0 +1,70 @@
+#####################################################################
+# VU Justiciar's Council meeting events - LORDSHIP OF IRELAND, 1215-1297 (Darth Modus, 2026-10-14).
+# Fired by the vu_justiciars_council_mechanic council buttons. Player-only flavour (the mechanic
+# buttons are ai_chance factor 0). Each gives a small extra choice on top of the 10-year council
+# session modifier already added by the interaction.
+#####################################################################
+
+namespace = vu_justiciars_council
+
+# Account at the Dublin Exchequer.
+country_event = {
+	id = vu_justiciars_council.1
+	title = vu_justiciars_council.1.t
+	desc = vu_justiciars_council.1.d
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_justiciars_council.1.a		# remit the surplus to the King
+		add_prestige = 10
+		add_legitimacy = 5
+	}
+	option = {
+		name = vu_justiciars_council.1.b		# keep it in Ireland for the royal castles
+		add_treasury = 50
+	}
+}
+
+# Treat with the Irish Kings.
+country_event = {
+	id = vu_justiciars_council.2
+	title = vu_justiciars_council.2.t
+	desc = vu_justiciars_council.2.d
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_justiciars_council.2.a		# confirm their lands for a rent
+		add_dip_power = 25
+		add_treasury = 25
+	}
+	option = {
+		name = vu_justiciars_council.2.b		# demand hostages for their good faith
+		add_mil_power = 25
+		add_prestige = 5
+	}
+}
+
+# Proclaim the Royal Service.
+country_event = {
+	id = vu_justiciars_council.3
+	title = vu_justiciars_council.3.t
+	desc = vu_justiciars_council.3.d
+	picture = LAND_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_justiciars_council.3.a		# every tenant serves in person
+		add_manpower = 1
+		add_army_tradition = 5
+	}
+	option = {
+		name = vu_justiciars_council.3.b		# take scutage and hire soldiers
+		add_treasury = 30
+		add_mil_power = 15
+	}
+}

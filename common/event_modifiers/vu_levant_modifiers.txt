@@ -1,0 +1,14 @@
+# VU - Levant and dhimmi province modifiers (Darth Modus, 2026-10-30).
+# Both are granted by the Dhimmi privilege vu_estate_dhimmi_dhimmi_quarters (VU_privileges.txt) and removed with it.
+
+# Harat al-Abeed, Gaza City (5180) - the quarter of Gaza's Afro-Palestinians (Al Jalla'a district).
+# Flavour only, like the accent modifiers. Icon: Modus art (Modifier Icons/al_abeed.png), 2026-10-31.
+vu_al_abeed = {
+	picture = "vu_al_abeed"
+}
+
+# Dhimmi Quarter - the Christian and Jewish quarters of the Muslim cities, paying the jizya.
+vu_dhimmi_quarter = {
+	local_tax_modifier = 0.10
+	local_production_efficiency = 0.025
+}

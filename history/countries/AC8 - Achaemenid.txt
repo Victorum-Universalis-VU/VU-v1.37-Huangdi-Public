@@ -1,0 +1,50 @@
+#AC8 - Achaemenid
+government = monarchy
+primary_culture = persian
+religion = zoroastrian
+technology_group = persian_tech_group
+unit_type = muslim
+capital = 2219 # Bandar Langeh
+add_army_professionalism = 0.05
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initialising a high-prestige Restoration timeline
+    # for the ancient Zoroastrian Empire. Deploying your premium Rank 9 Shahanshahdom matrix asset.
+    # Instantiating line 29 of your master reference matrix:
+    add_government_reform = vu_persian_shahenshahdom_reform
+    government_rank = 9 # Empire / Shahanshahdom Tier
+
+    historical_rival = K4W # Khwarazm / Aggressive eastern Persianate competitive superpower block contesting the plateau
+    historical_rival = RUM # Sultanate of Rum / Anatolian rival competing for Middle Eastern dominance
+    historical_friend = SAS # Sasanian / Sibling Zoroastrian restoration network and strategic ancestral ally
+
+    monarch = {
+        name = "Cyrus"
+        monarch_name = "Cyrus III"
+        dynasty = "Achaemenid" # Revived classical imperial royal house
+        birth_date = 1170.1.1
+        adm = 5 # Legendary administrative organizer who masterfully restores the imperial satrapy codes
+        dip = 4 # Masterful diplomat who successfully balanced regional silk road trading interests
+        mil = 5 # Elite military reformer who heavily modernized the heavy Persian vanguard regiments
+    }
+    heir = {
+        name = "Darius"
+        monarch_name = "Darius IV"
+        dynasty = "Achaemenid"
+        birth_date = 1198.1.1
+        death_date = 1260.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Cyrus Achaemenid"
+        type = general
+        manuever = 4 # Superb operational movement through local Iranian plateaus, mountain tracks, and dry dales
+        fire = 1
+        shock = 5 # Elite shock tactical commander specialized in devastating heavy heavy cavalry vanguard charges
+        siege = 3
+    }
+}

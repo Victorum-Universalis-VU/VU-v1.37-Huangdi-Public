@@ -1,0 +1,38 @@
+#ERF - Erfurt
+government = theocracy
+add_government_reform = church_of_germany_bishopric_reform
+government_rank = 3 #Bishopric
+primary_culture = saxon
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 63 #Erfurt
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR ERF
+#==========================================================
+
+1215.5.3 = {
+    #Ruler: the provost administering Erfurt's ecclesiastical estates under the see of Mainz
+    monarch = {
+        name = "Konrad"
+        dynasty = "von Gleichen"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+}
+
+1444.1.1 = {
+    #Ruler: the provost of Erfurt steering the city's autonomy between Mainz and Saxony
+    monarch = {
+        name = "Heinrich"
+        dynasty = "von Henneberg"
+        birth_date = 1400.1.1
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+}

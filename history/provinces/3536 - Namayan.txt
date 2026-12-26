@@ -1,0 +1,33 @@
+#3536 - Namayan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Namayan"
+is_city = yes
+
+#Province Culture
+culture = filipino
+
+#Province Religion
+religion = arao
+
+#Province Trade Goods
+trade_goods = chinaware
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = N4M
+owner = N4M
+controller = N4M
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 5
+base_manpower = 4

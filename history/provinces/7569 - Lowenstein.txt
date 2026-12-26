@@ -1,0 +1,33 @@
+#7569 - Waiblingen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lowenstein"
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LWN
+controller = LWN
+add_core = LWN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

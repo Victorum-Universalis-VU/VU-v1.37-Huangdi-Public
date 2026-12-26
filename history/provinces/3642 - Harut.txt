@@ -1,0 +1,43 @@
+#3642 - Harut
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Anar Dara"
+is_city = yes
+
+#Province Culture
+culture = khorasani
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = camel
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = KHO
+add_core = SIS
+add_core = AFG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

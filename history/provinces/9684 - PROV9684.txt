@@ -1,0 +1,26 @@
+# 9684 - PROV9684
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 506; reverts to Sphinxy's 1444 data below.
+
+owner = MUL
+controller = MUL
+add_core = MUL
+add_core = DLH
+culture = panjabi
+religion = sunni
+capital = ""
+trade_goods = cotton
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 4
+is_city = yes
+
+add_permanent_province_modifier = {
+	name = gangetic_plains_modifier
+	duration = -1
+}
+
+1444.11.11 = {
+	remove_core = DLH
+	culture = saraiki
+} # VU revert to 1444 (Sphinxy China)

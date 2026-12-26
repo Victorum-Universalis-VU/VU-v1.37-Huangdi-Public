@@ -1,0 +1,43 @@
+#4266 - Izhkar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Izhkar"
+is_city = yes
+
+#Province Culture
+culture = vu_udmurt
+
+#Province Religion
+religion = siberian #Sami Shamanism
+
+#Province Trade Goods
+trade_goods = vodka	#was iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = UDM
+controller = UDM
+add_core = UDM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = KAZ
+	controller = KAZ
+	add_core = KAZ
+	remove_core = UDM
+} # VU revert to 1444 - DM

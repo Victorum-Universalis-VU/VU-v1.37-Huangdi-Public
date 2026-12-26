@@ -1,0 +1,43 @@
+#531 - North Kanara
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bhatkal"
+is_city = yes
+
+#Province Culture
+culture = tulu
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = cinnamon
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Hoysalas (Veera Ballala II) - VU 2026-10-28)
+owner = HYS
+controller = HYS
+add_core = HYS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = VIJ
+	controller = VIJ
+	add_core = VIJ
+	remove_core = HYS	#VU 2026-10-28: 1215 revert
+	add_core = BAH }

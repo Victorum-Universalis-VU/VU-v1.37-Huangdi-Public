@@ -1,0 +1,33 @@
+#1154 - Zazzau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Turunku"
+
+#Province Culture
+culture = hausa
+
+#Province Religion
+religion = maguzanci #Fetishism
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZZZ
+controller = ZZZ
+add_core = ZZZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 6
+base_tax = 6 
+base_production = 6

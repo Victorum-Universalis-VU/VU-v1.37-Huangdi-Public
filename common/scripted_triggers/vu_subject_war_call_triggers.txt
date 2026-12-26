@@ -1,0 +1,189 @@
+#VU 2026-12: Subjects near the war join it, distant ones stay out. Works with vu_subject_war_call_effects.txt.
+#The subject types that used to join every war of their overlord. They now have joins_overlords_wars = no in
+#common/subject_types. A new subject type that should follow the same rule must be added to this list. It also needs
+#must_accept_cta_from_overlord = no, or AI overlords will call it from any distance.
+#Not listed on purpose: tributaries and the ToR types that already waited for a call (unchanged), and
+#vu_baronial_coalition_member (the Barons' War coalition still always joins).
+#Scope: the subject.
+vu_subject_joins_war_when_near = {
+	OR = {
+		is_subject_of_type = vassal
+		is_subject_of_type = march
+		is_subject_of_type = daimyo_vassal
+		is_subject_of_type = personal_union
+		is_subject_of_type = client_vassal
+		is_subject_of_type = client_march
+		is_subject_of_type = colony
+		is_subject_of_type = crown_colony
+		is_subject_of_type = private_enterprise
+		is_subject_of_type = self_governing_colony
+		is_subject_of_type = commercial_enterprise
+		is_subject_of_type = hereditary_pronoia_subject_type
+		is_subject_of_type = pronoia_subject_type
+		is_subject_of_type = theodoro_personal_union
+		is_subject_of_type = incorporated_vassal
+		is_subject_of_type = european_colony
+		is_subject_of_type = mongol_brother_realm
+		is_subject_of_type = integrated_personal_union
+		is_subject_of_type = soyurghal_subject_type
+		is_subject_of_type = appanage
+		is_subject_of_type = vu_english_sheriffdom
+		is_subject_of_type = vu_kipchak_confederation_member
+		is_subject_of_type = vu_satellite_state
+		is_subject_of_type = vu_county_palatinate
+		is_subject_of_type = vu_HRE_palatinate_vassal
+		is_subject_of_type = vu_pagan_chiefdom
+		is_subject_of_type = vu_african_soba
+		is_subject_of_type = tusi_chiefdom
+		is_subject_of_type = vu_daimyo_barony_vassal
+		is_subject_of_type = vu_daimyo_viscounty_vassal
+		is_subject_of_type = vu_daimyo_county_vassal
+		is_subject_of_type = vu_daimyo_marquisate_vassal
+		is_subject_of_type = vu_daimyo_duchy_vassal
+		is_subject_of_type = vu_daimyo_principality_vassal
+		is_subject_of_type = steppe_tribe
+		is_subject_of_type = vu_turkish_tributary_beylik_vassal
+		is_subject_of_type = vu_islamic_tributary_vassal
+		is_subject_of_type = vu_viceroyalty
+		is_subject_of_type = vu_rep_parish_subject
+		is_subject_of_type = vu_rep_territory_subject
+		is_subject_of_type = vu_rep_province_subject
+		is_subject_of_type = vu_rep_state_subject
+		is_subject_of_type = vu_rep_commonwealth_subject
+		is_subject_of_type = vu_hanseatic_league_member
+		is_subject_of_type = vu_selucid_satrapy
+		is_subject_of_type = vu_cossack_subject
+		is_subject_of_type = vu_aztec_lordship_subject
+		is_subject_of_type = vu_mayan_lordship_subject
+		is_subject_of_type = vu_inca_lordship_subject
+		is_subject_of_type = vu_iroquois_confederacy_member
+		is_subject_of_type = vu_aztec_alliance_partner
+		is_subject_of_type = vu_aztec_strategic_province
+		is_subject_of_type = vu_aztec_calpixqui_province
+		is_subject_of_type = vu_inca_allied_kuraka
+		is_subject_of_type = vu_inca_wamani
+		is_subject_of_type = vu_inca_suyu
+		is_subject_of_type = vu_merchantlist_republic
+		is_subject_of_type = vu_venetian_republic
+		is_subject_of_type = vu_genoese_commercial_republic
+		is_subject_of_type = vu_commercial_outpost_subject
+		is_subject_of_type = vu_commercial_borough_subject
+		is_subject_of_type = vu_self_governing_city_subject
+		is_subject_of_type = vu_commercial_settlement_subject
+		is_subject_of_type = vu_commercial_village_subject
+		is_subject_of_type = vu_commercial_town_subject
+		is_subject_of_type = vu_commercial_city_state_subject
+		is_subject_of_type = vu_commercial_metropolitan_subject
+		is_subject_of_type = vu_commercial_capital_territory_subject
+		is_subject_of_type = vu_rep_canton_subject
+		is_subject_of_type = vu_rep_swiss_great_canton_subject
+		is_subject_of_type = vu_crusader_lordship
+		is_subject_of_type = vu_crusader_barony
+		is_subject_of_type = vu_crusader_county_1
+		is_subject_of_type = vu_crusader_county_2
+		is_subject_of_type = vu_crusader_march
+		is_subject_of_type = vu_christian_holy_order
+		is_subject_of_type = vu_crusader_principality_1
+		is_subject_of_type = vu_crusader_principality_2
+		is_subject_of_type = vu_crusader_kingdom
+		is_subject_of_type = vu_breton_seigneurie
+		is_subject_of_type = vu_breton_baroniezh
+		is_subject_of_type = vu_breton_vicompte
+		is_subject_of_type = vu_breton_comptes
+		is_subject_of_type = vu_breton_estates
+		is_subject_of_type = vu_breton_dugelezh_1
+		is_subject_of_type = vu_breton_dugelezh_2
+		is_subject_of_type = vu_breton_dugelezh_3
+		is_subject_of_type = vu_cornish_cenedl_1
+		is_subject_of_type = vu_cornish_cenedl_2
+		is_subject_of_type = vu_cornish_plw
+		is_subject_of_type = vu_cornish_plou
+		is_subject_of_type = vu_cornish_mach
+		is_subject_of_type = vu_cornish_kernow
+		is_subject_of_type = vu_cornish_pow
+		is_subject_of_type = vu_galician_solar
+		is_subject_of_type = vu_galician_pazo
+		is_subject_of_type = vu_galician_alfoces
+		is_subject_of_type = vu_galician_comes
+		is_subject_of_type = vu_galician_concejos
+		is_subject_of_type = vu_galician_honorias
+		is_subject_of_type = vu_galician_reyno_1
+		is_subject_of_type = vu_galician_reyno_2
+		is_subject_of_type = vu_highland_clann
+		is_subject_of_type = vu_highland_toiseachd
+		is_subject_of_type = vu_highland_mormaerachd_1
+		is_subject_of_type = vu_highland_mormaerachd_2
+		is_subject_of_type = vu_highland_mor_mormaerachd
+		is_subject_of_type = vu_highland_rioghachd_bhig
+		is_subject_of_type = vu_highland_ard_rioghachd
+		is_subject_of_type = vu_highland_rioghachd
+		is_subject_of_type = vu_lowland_lairdship
+		is_subject_of_type = vu_lowland_barony
+		is_subject_of_type = vu_lowland_sheriffdom
+		is_subject_of_type = vu_lowland_earldom
+		is_subject_of_type = vu_lowland_marcher_lordship
+		is_subject_of_type = vu_lowland_mormaerdom
+		is_subject_of_type = vu_lowland_high_mormaerdom
+		is_subject_of_type = vu_lowland_kingdom
+		is_subject_of_type = vu_irish_tuath
+		is_subject_of_type = vu_irish_mor_tuath
+		is_subject_of_type = vu_irish_tricha_cet
+		is_subject_of_type = vu_irish_cuige
+		is_subject_of_type = vu_irish_forbhais
+		is_subject_of_type = vu_irish_ri_tuaithe
+		is_subject_of_type = vu_irish_ri_ruirech
+		is_subject_of_type = vu_irish_ard_ri
+		is_subject_of_type = vu_welsh_clan
+		is_subject_of_type = vu_welsh_high_clan_1
+		is_subject_of_type = vu_welsh_high_clan_2
+		is_subject_of_type = vu_welsh_arglwyddiaeth
+		is_subject_of_type = vu_welsh_marcher_lordship
+		is_subject_of_type = vu_welsh_petty_kingdom
+		is_subject_of_type = vu_welsh_principality
+		is_subject_of_type = vu_welsh_kingdom
+		is_subject_of_type = vu_roman_client_kingdom
+		is_subject_of_type = vu_pirate_brotherhood_vassal
+		is_subject_of_type = vu_imperial_tributary_state
+		is_subject_of_type = vu_sister_republic
+		is_subject_of_type = vu_mandala_trade_vassal
+		is_subject_of_type = vu_caucasian_mountain_tribe
+		is_subject_of_type = vu_dutch_province_subject
+		is_subject_of_type = vu_revolution_subject
+		is_subject_of_type = vu_persian_satrapy
+		is_subject_of_type = vu_cadet_branch
+		is_subject_of_type = vu_viking_settlement
+		is_subject_of_type = vu_defensive_march
+		is_subject_of_type = islamic_wilayah_r1
+		is_subject_of_type = islamic_wilayah_r2
+		is_subject_of_type = islamic_wilayah_r3
+		is_subject_of_type = islamic_wilayah_r4
+		is_subject_of_type = islamic_wilayah_r5
+		is_subject_of_type = islamic_wilayah_r6
+		is_subject_of_type = islamic_fief_r1
+		is_subject_of_type = islamic_fief_r2
+		is_subject_of_type = islamic_fief_r3
+		is_subject_of_type = islamic_fief_r4
+		is_subject_of_type = islamic_fief_r5
+		is_subject_of_type = islamic_fief_r6
+		is_subject_of_type = islamic_fief_r7
+		is_subject_of_type = islamic_march
+		is_subject_of_type = islamic_protected_caliphate
+		is_subject_of_type = islamic_tribal_confederacy
+		is_subject_of_type = islamic_corsair_regency
+	}
+}
+
+#Is the overlord fighting a country that is near this subject, that the subject is not fighting and has no truce with?
+#ROOT = the subject. Only for vu_subject_join_near_war.
+#
+#DISTANCE: "near" is a border-to-border distance under 75. border_distance is true at X or more, hence the NOT. Raise 75 to
+#bring in more subjects, lower it to bring in fewer. vu_sb_mark_near_war (subject buttons) uses the same number.
+vu_subject_near_unfought_enemy = {
+	overlord = {
+		any_war_enemy_country = {
+			NOT = { war_with = ROOT }
+			NOT = { truce_with = ROOT }
+			NOT = { border_distance = { who = ROOT distance = 75 } }
+		}
+	}
+}

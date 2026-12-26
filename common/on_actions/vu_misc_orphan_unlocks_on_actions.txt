@@ -1,0 +1,23 @@
+# Misc orphan-flag enable-gate grants - VU / Darth Modus
+# Grants per-nation "enable" flags that gate otherwise-unreachable content. Each flag is its own
+# guard (set_country_flag is idempotent), so no sentinel is needed.
+# ROOT = country
+#
+#   VU_restore_the_themes        -> Byzantium / Greek: unlocks the estate_nobles_anatolian_theme privilege
+#   vu_ruch_egzekucyjny_magnates -> Poland / Commonwealth: unlocks estate_magnates_supremacy_over_szlachta
+#   vu_allow_grenzens            -> Croatia / Austria: unlocks estate_nobles_recruit_grenzens (Grenzer)
+#   vu_piety_events_double       -> the Caliph: doubles piety gained from Muslim events (vu_add_piety)
+
+on_startup = {
+	if = { limit = { OR = { tag = BYZ  primary_culture = greek } } set_country_flag = VU_restore_the_themes }
+	if = { limit = { OR = { tag = POL  tag = PLC } } set_country_flag = vu_ruch_egzekucyjny_magnates }
+	if = { limit = { OR = { tag = CRO  tag = HAB  tag = AUT } } set_country_flag = vu_allow_grenzens }
+	if = { limit = { vu_caliphate_has_any_reform = yes } set_country_flag = vu_piety_events_double }
+}
+
+on_new_monarch = {
+	if = { limit = { OR = { tag = BYZ  primary_culture = greek } } set_country_flag = VU_restore_the_themes }
+	if = { limit = { OR = { tag = POL  tag = PLC } } set_country_flag = vu_ruch_egzekucyjny_magnates }
+	if = { limit = { OR = { tag = CRO  tag = HAB  tag = AUT } } set_country_flag = vu_allow_grenzens }
+	if = { limit = { vu_caliphate_has_any_reform = yes } set_country_flag = vu_piety_events_double }
+}

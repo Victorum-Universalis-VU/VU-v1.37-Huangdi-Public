@@ -1,0 +1,27 @@
+# 9098 - Yangquan
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2177; reverts to Sphinxy's 1444 data below.
+
+owner = KHA
+controller = KHA
+add_core = KHA
+add_core = JIN
+culture = jin
+religion = confucianism
+capital = "Jinzhong"
+trade_goods = tin
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = KHA
+	religion = monijiao
+} # VU revert to 1444 (Sphinxy China)

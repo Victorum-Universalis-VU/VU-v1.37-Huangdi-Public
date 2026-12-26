@@ -1,0 +1,79 @@
+#ABQ - Albuquerque
+government = monarchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = castillian
+capital = 8061 #Albuquerque
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Alburquerque operated as a heavily fortified frontier
+    # seigneurial estate on the Portuguese march, matching your Lordship standard.
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = BDH # Badajoz / Synced to your active database tag
+    historical_rival = POR # Portugal / Persistent western threat attempting to push border strongholds
+    historical_friend = CAS # Castile / Core protective crown anchor and sovereign dynastic ally
+
+    monarch = {
+        name = "Alfonso"
+        monarch_name = "Alfonso I"
+        dynasty = "Téllez de Meneses"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Tello"
+        monarch_name = "Tello I"
+        dynasty = "Téllez de Meneses"
+        birth_date = 1200.1.1
+        death_date = 1250.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Extremadura Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Upgrading to a Subject County tier matching your master sheet standard:
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County / Earldom Tier
+
+    historical_rival = BDH # Badajoz / Synced to your active database tag
+    historical_friend = CAS # Castile / High-tier crown favorite and royal councillor alignment status preserved
+
+    monarch = {
+        name = "Enrique"
+        monarch_name = "Enrique I"
+        dynasty = "Trastámara"
+        birth_date = 1400.1.1
+        adm = 4
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Alonso"
+        monarch_name = "Alonso I"
+        dynasty = "de Luna"
+        birth_date = 1428.1.1
+        death_date = 1480.1.1
+        claim = 90
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

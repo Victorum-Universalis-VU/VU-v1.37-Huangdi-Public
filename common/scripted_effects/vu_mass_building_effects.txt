@@ -1,0 +1,1271 @@
+# Mass State Building Scripted Effects - Panthera
+
+# Take the summed-up cost of a subject build (vu_mb_to_pay) from ROOT in one go
+vu_mb_pay_total = {
+	while = {
+		limit = { check_variable = { which = vu_mb_to_pay value = 1000 } }
+		add_treasury = -1000
+		subtract_variable = { which = vu_mb_to_pay value = 1000 }
+	}
+	while = {
+		limit = { check_variable = { which = vu_mb_to_pay value = 100 } }
+		add_treasury = -100
+		subtract_variable = { which = vu_mb_to_pay value = 100 }
+	}
+	while = {
+		limit = { check_variable = { which = vu_mb_to_pay value = 10 } }
+		add_treasury = -10
+		subtract_variable = { which = vu_mb_to_pay value = 10 }
+	}
+	while = {
+		limit = { check_variable = { which = vu_mb_to_pay value = 1 } }
+		add_treasury = -1
+		subtract_variable = { which = vu_mb_to_pay value = 1 }
+	}
+}
+
+# Store the subject's construction cost modifier on ROOT (THIS = subject), once per subject
+vu_mb_load_subject_cost = {
+	export_to_variable = {
+		which = vu_mb_owner_mod
+		value = modifier:build_cost
+	}
+	ROOT = {
+		set_variable = { which = vu_mb_owner_mod value = 0 }
+		change_variable = { which = vu_mb_owner_mod which = PREV }
+	}
+}
+
+# Store ROOT's own construction cost modifier (THIS = ROOT)
+vu_mb_load_own_cost = {
+	export_to_variable = {
+		which = vu_mb_owner_mod
+		value = modifier:build_cost
+	}
+}
+
+# Compute vu_mb_prov_cost on ROOT for the current province scope (owner's build_cost + local_build_cost)
+# Needs vu_mb_load_subject_cost or vu_mb_load_own_cost first
+vu_mb_compute_prov_cost = {
+	export_to_variable = {
+		which = vu_mb_local_mod
+		value = modifier:local_build_cost
+	}
+	ROOT = {
+		set_variable = { which = vu_mb_local_mod value = 0 }
+		change_variable = { which = vu_mb_local_mod which = PREV }
+		set_variable = { which = vu_mb_prov_cost value = 1 }
+		change_variable = { which = vu_mb_prov_cost which = vu_mb_owner_mod }
+		change_variable = { which = vu_mb_prov_cost which = vu_mb_local_mod }
+		if = {
+			limit = {
+				NOT = { check_variable = { which = vu_mb_prov_cost value = 0.1 } }
+			}
+			set_variable = { which = vu_mb_prov_cost value = 0.1 }
+		}
+		multiply_variable = { which = vu_mb_prov_cost which = vu_mb_base_cost }
+	}
+}
+
+# Preview accumulator for a single eligible province
+vu_mb_preview_province_step = {
+	vu_mb_compute_prov_cost = yes
+	ROOT = {
+		change_variable = { which = vu_mb_eligible_count value = 1 }
+		change_variable = { which = vu_mb_total_cost which = vu_mb_prov_cost }
+		if = {
+			limit = {
+				check_variable = { which = vu_mb_remaining_budget which = vu_mb_prov_cost }
+			}
+			subtract_variable = { which = vu_mb_remaining_budget which = vu_mb_prov_cost }
+			change_variable = { which = vu_mb_affordable_count value = 1 }
+			change_variable = { which = vu_mb_affordable_cost which = vu_mb_prov_cost }
+		}
+	}
+}
+
+# Subject province: build if the money left covers it, and add the cost to the bill ROOT pays at the end
+vu_mb_build_subject_province_step = {
+	vu_mb_compute_prov_cost = yes
+	ROOT = {
+		if = {
+			limit = { check_variable = { which = vu_mb_remaining_budget which = vu_mb_prov_cost } }
+			subtract_variable = { which = vu_mb_remaining_budget which = vu_mb_prov_cost }
+			change_variable = { which = vu_mb_to_pay which = vu_mb_prov_cost }
+			PREV = { add_building_construction = { building = $building$ speed = 1 cost = 0 } }
+		}
+	}
+}
+
+# Queue construction of $building$ in eligible stated core provinces, only while ROOT's treasury covers the cost (never causes debt)
+vu_mass_build_in_states_budget = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_base_cost value = $base_cost$ }
+		set_variable = { which = vu_mb_to_pay value = 0 }
+		export_to_variable = { which = vu_mb_remaining_budget value = treasury }
+		if = {
+			limit = { has_country_flag = vu_mb_mode_single_subject }
+			event_target:vu_mb_target_subject = {
+				vu_mb_load_subject_cost = yes
+				every_owned_province = {
+					limit = { vu_mb_is_eligible_province = { building = $building$ } }
+					vu_mb_build_subject_province_step = { building = $building$ }
+				}
+			}
+		}
+		else_if = {
+			limit = { has_country_flag = vu_mb_mode_all_subjects }
+			every_subject_country = {
+				limit = { NOT = { vu_mb_is_tributary_subject = yes } }
+				vu_mb_load_subject_cost = yes
+				every_owned_province = {
+					limit = { vu_mb_is_eligible_province = { building = $building$ } }
+					vu_mb_build_subject_province_step = { building = $building$ }
+				}
+			}
+		}
+		else = {
+			# Own provinces: the game charges the exact cost itself, so check the real treasury each time
+			vu_mb_load_own_cost = yes
+			every_owned_province = {
+				limit = { vu_mb_is_eligible_province = { building = $building$ } }
+				vu_mb_compute_prov_cost = yes
+				ROOT = {
+					export_to_variable = { which = vu_mb_cur_treasury value = treasury }
+					if = {
+						limit = { check_variable = { which = vu_mb_cur_treasury which = vu_mb_prov_cost } }
+						PREV = { add_building_construction = { building = $building$ speed = 1 cost = 1 } }
+					}
+				}
+			}
+		}
+		vu_mb_pay_total = yes
+	}
+}
+
+# Preview eligible province count, estimated total cost, and affordable count before confirming
+vu_mass_build_preview = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		set_variable = { which = vu_mb_total_cost value = 0 }
+		set_variable = { which = vu_mb_affordable_count value = 0 }
+		set_variable = { which = vu_mb_affordable_cost value = 0 }
+		set_variable = { which = vu_mb_base_cost value = $base_cost$ }
+		export_to_variable = { which = vu_mb_treasury value = treasury }
+		set_variable = { which = vu_mb_remaining_budget value = 0 }
+		change_variable = { which = vu_mb_remaining_budget which = vu_mb_treasury }
+		if = {
+			limit = { has_country_flag = vu_mb_mode_single_subject }
+			event_target:vu_mb_target_subject = {
+				vu_mb_load_subject_cost = yes
+				every_owned_province = {
+					limit = { vu_mb_is_eligible_province = { building = $building$ } }
+					vu_mb_preview_province_step = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { has_country_flag = vu_mb_mode_all_subjects }
+			every_subject_country = {
+				limit = { NOT = { vu_mb_is_tributary_subject = yes } }
+				vu_mb_load_subject_cost = yes
+				every_owned_province = {
+					limit = { vu_mb_is_eligible_province = { building = $building$ } }
+					vu_mb_preview_province_step = yes
+				}
+			}
+		}
+		else = {
+			vu_mb_load_own_cost = yes
+			every_owned_province = {
+				limit = { vu_mb_is_eligible_province = { building = $building$ } }
+				vu_mb_preview_province_step = yes
+			}
+		}
+		set_variable = { which = vu_mb_remaining_after_all value = 0 }
+		change_variable = { which = vu_mb_remaining_after_all which = vu_mb_treasury }
+		subtract_variable = { which = vu_mb_remaining_after_all which = vu_mb_total_cost }
+	}
+}
+
+# Populate up to 8 subject slots for the current page (vu_mb_subj_page_start = 0, 8, 16, ...)
+vu_mass_build_populate_subject_page = {
+	hidden_effect = {
+		clr_country_flag = vu_mb_has_subj_1
+		clr_country_flag = vu_mb_has_subj_2
+		clr_country_flag = vu_mb_has_subj_3
+		clr_country_flag = vu_mb_has_subj_4
+		clr_country_flag = vu_mb_has_subj_5
+		clr_country_flag = vu_mb_has_subj_6
+		clr_country_flag = vu_mb_has_subj_7
+		clr_country_flag = vu_mb_has_subj_8
+		clr_country_flag = vu_mb_subj_has_next
+		set_variable = { which = vu_mb_subj_iter value = 0 }
+		every_subject_country = {
+			ROOT = {
+				change_variable = { which = vu_mb_subj_iter value = 1 }
+				set_variable = { which = vu_mb_subj_slot value = 0 }
+				change_variable = { which = vu_mb_subj_slot which = vu_mb_subj_iter }
+				subtract_variable = { which = vu_mb_subj_slot which = vu_mb_subj_page_start }
+			}
+			if = { limit = { ROOT = { check_variable = { which = vu_mb_subj_slot value = 1 } NOT = { check_variable = { which = vu_mb_subj_slot value = 2 } } } } save_event_target_as = vu_mb_subj_1 ROOT = { set_country_flag = vu_mb_has_subj_1 } }
+			else_if = { limit = { ROOT = { check_variable = { which = vu_mb_subj_slot value = 2 } NOT = { check_variable = { which = vu_mb_subj_slot value = 3 } } } } save_event_target_as = vu_mb_subj_2 ROOT = { set_country_flag = vu_mb_has_subj_2 } }
+			else_if = { limit = { ROOT = { check_variable = { which = vu_mb_subj_slot value = 3 } NOT = { check_variable = { which = vu_mb_subj_slot value = 4 } } } } save_event_target_as = vu_mb_subj_3 ROOT = { set_country_flag = vu_mb_has_subj_3 } }
+			else_if = { limit = { ROOT = { check_variable = { which = vu_mb_subj_slot value = 4 } NOT = { check_variable = { which = vu_mb_subj_slot value = 5 } } } } save_event_target_as = vu_mb_subj_4 ROOT = { set_country_flag = vu_mb_has_subj_4 } }
+			else_if = { limit = { ROOT = { check_variable = { which = vu_mb_subj_slot value = 5 } NOT = { check_variable = { which = vu_mb_subj_slot value = 6 } } } } save_event_target_as = vu_mb_subj_5 ROOT = { set_country_flag = vu_mb_has_subj_5 } }
+			else_if = { limit = { ROOT = { check_variable = { which = vu_mb_subj_slot value = 6 } NOT = { check_variable = { which = vu_mb_subj_slot value = 7 } } } } save_event_target_as = vu_mb_subj_6 ROOT = { set_country_flag = vu_mb_has_subj_6 } }
+			else_if = { limit = { ROOT = { check_variable = { which = vu_mb_subj_slot value = 7 } NOT = { check_variable = { which = vu_mb_subj_slot value = 8 } } } } save_event_target_as = vu_mb_subj_7 ROOT = { set_country_flag = vu_mb_has_subj_7 } }
+			else_if = { limit = { ROOT = { check_variable = { which = vu_mb_subj_slot value = 8 } NOT = { check_variable = { which = vu_mb_subj_slot value = 9 } } } } save_event_target_as = vu_mb_subj_8 ROOT = { set_country_flag = vu_mb_has_subj_8 } }
+			else_if = { limit = { ROOT = { check_variable = { which = vu_mb_subj_slot value = 9 } } } ROOT = { set_country_flag = vu_mb_subj_has_next } }
+		}
+		set_variable = { which = vu_mb_subj_total value = 0 }
+		change_variable = { which = vu_mb_subj_total which = vu_mb_subj_iter }
+		set_variable = { which = vu_mb_subj_page_num value = 0 }
+		change_variable = { which = vu_mb_subj_page_num which = vu_mb_subj_page_start }
+		divide_variable = { which = vu_mb_subj_page_num value = 8 }
+		change_variable = { which = vu_mb_subj_page_num value = 1 }
+	}
+}
+
+# Remove all standard/VU buildings from the current province scope
+vu_remove_all_buildings_effect = {
+	remove_building = apothecary
+	remove_building = barber
+	remove_building = cesspit
+	remove_building = bath_house
+	remove_building = sewer_system
+	remove_building = latrines
+	remove_building = wrestling
+	remove_building = theatrics
+	remove_building = operatics
+	remove_building = cinema
+	remove_building = custom_house
+	remove_building = stamp_office
+	remove_building = naval_base
+	remove_building = naval_arsenal
+	remove_building = coastal_artillery
+	remove_building = wharf
+	remove_building = weapons
+	remove_building = textile
+	remove_building = plantations
+	remove_building = tradecompany
+	remove_building = farm_estate
+	remove_building = mills
+	remove_building = furnace
+	remove_building = soldier_households
+	remove_building = ramparts
+	remove_building = impressment_offices
+	remove_building = state_house
+	remove_building = barracks
+	remove_building = training_fields
+	remove_building = regimental_camp
+	remove_building = conscription_center
+	remove_building = shipyard
+	remove_building = grand_shipyard
+	remove_building = dock
+	remove_building = drydock
+	remove_building = temple
+	remove_building = cathedral
+	remove_building = grand_cathedral
+	remove_building = workshop
+	remove_building = counting_house
+	remove_building = factory
+	remove_building = marketplace
+	remove_building = trade_depot
+	remove_building = corporative_headquarters
+	remove_building = park
+	remove_building = road_system
+	remove_building = canal_system
+	remove_building = railway_system
+	remove_building = well
+	remove_building = aqueduct
+	remove_building = distillery
+	remove_building = pump_house
+	remove_building = hall
+	remove_building = town_hall
+	remove_building = city_hall
+	remove_building = courthouse
+	remove_building = pigeon_shed
+	remove_building = relay_stations
+	remove_building = telephone_exchange
+	remove_building = fire_office
+	remove_building = guard_house
+	remove_building = library
+	remove_building = school
+	remove_building = university
+}
+
+# Clear selected building/demolition flags
+vu_mass_build_clear_selection = {
+	hidden_effect = {
+		clr_country_flag = vu_mb_sel_park
+		clr_country_flag = vu_mb_sel_road_system
+		clr_country_flag = vu_mb_sel_canal_system
+		clr_country_flag = vu_mb_sel_railway_system
+		clr_country_flag = vu_mb_sel_well
+		clr_country_flag = vu_mb_sel_aqueduct
+		clr_country_flag = vu_mb_sel_distillery
+		clr_country_flag = vu_mb_sel_pump_house
+		clr_country_flag = vu_mb_sel_hall
+		clr_country_flag = vu_mb_sel_town_hall
+		clr_country_flag = vu_mb_sel_city_hall
+		clr_country_flag = vu_mb_sel_courthouse
+		clr_country_flag = vu_mb_sel_pigeon_shed
+		clr_country_flag = vu_mb_sel_relay_stations
+		clr_country_flag = vu_mb_sel_telephone_exchange
+		clr_country_flag = vu_mb_sel_fire_office
+		clr_country_flag = vu_mb_sel_guard_house
+		clr_country_flag = vu_mb_sel_custom_house
+		clr_country_flag = vu_mb_sel_stamp_office
+		clr_country_flag = vu_mb_sel_workshop
+		clr_country_flag = vu_mb_sel_counting_house
+		clr_country_flag = vu_mb_sel_factory
+		clr_country_flag = vu_mb_sel_marketplace
+		clr_country_flag = vu_mb_sel_trade_depot
+		clr_country_flag = vu_mb_sel_corporative_headquarters
+		clr_country_flag = vu_mb_sel_temple
+		clr_country_flag = vu_mb_sel_cathedral
+		clr_country_flag = vu_mb_sel_grand_cathedral
+		clr_country_flag = vu_mb_sel_library
+		clr_country_flag = vu_mb_sel_school
+		clr_country_flag = vu_mb_sel_university
+		clr_country_flag = vu_mb_sel_barracks
+		clr_country_flag = vu_mb_sel_training_fields
+		clr_country_flag = vu_mb_sel_regimental_camp
+		clr_country_flag = vu_mb_sel_conscription_center
+		clr_country_flag = vu_mb_sel_dock
+		clr_country_flag = vu_mb_sel_drydock
+		clr_country_flag = vu_mb_sel_shipyard
+		clr_country_flag = vu_mb_sel_grand_shipyard
+		clr_country_flag = vu_mb_sel_naval_base
+		clr_country_flag = vu_mb_sel_naval_arsenal
+		clr_country_flag = vu_mb_sel_coastal_artillery
+		clr_country_flag = vu_mb_sel_apothecary
+		clr_country_flag = vu_mb_sel_barber
+		clr_country_flag = vu_mb_sel_cesspit
+		clr_country_flag = vu_mb_sel_bath_house
+		clr_country_flag = vu_mb_sel_sewer_system
+		clr_country_flag = vu_mb_sel_latrines
+		clr_country_flag = vu_mb_sel_wrestling
+		clr_country_flag = vu_mb_sel_theatrics
+		clr_country_flag = vu_mb_sel_operatics
+		clr_country_flag = vu_mb_sel_cinema
+		clr_country_flag = vu_mb_sel_wharf
+		clr_country_flag = vu_mb_sel_weapons
+		clr_country_flag = vu_mb_sel_textile
+		clr_country_flag = vu_mb_sel_plantations
+		clr_country_flag = vu_mb_sel_tradecompany
+		clr_country_flag = vu_mb_sel_farm_estate
+		clr_country_flag = vu_mb_sel_mills
+		clr_country_flag = vu_mb_sel_furnace
+		clr_country_flag = vu_mb_sel_soldier_households
+		clr_country_flag = vu_mb_sel_ramparts
+		clr_country_flag = vu_mb_sel_impressment_offices
+		clr_country_flag = vu_mb_sel_state_house
+		clr_country_flag = vu_mb_demolish_all
+		clr_country_flag = vu_mb_demolish_cat_infra
+		clr_country_flag = vu_mb_demolish_cat_gov
+		clr_country_flag = vu_mb_demolish_cat_econ
+		clr_country_flag = vu_mb_demolish_cat_relig
+		clr_country_flag = vu_mb_demolish_cat_health
+		clr_country_flag = vu_mb_demolish_cat_mil
+		clr_country_flag = vu_mb_demolish_cat_nav
+		clr_country_flag = vu_mb_demolish_cat_manu
+	}
+}
+
+# Clear all mass-building menu state
+vu_mass_build_clear_all = {
+	hidden_effect = {
+		vu_mass_build_clear_selection = yes
+		clr_country_flag = vu_mb_demolish_frontier
+		clr_country_flag = vu_mb_demolish_conquered
+		clr_country_flag = vu_mb_demolish_stated
+		clr_country_flag = vu_mb_cat_infra
+		clr_country_flag = vu_mb_cat_gov
+		clr_country_flag = vu_mb_cat_econ
+		clr_country_flag = vu_mb_cat_relig
+		clr_country_flag = vu_mb_cat_health
+		clr_country_flag = vu_mb_cat_mil
+		clr_country_flag = vu_mb_cat_nav
+		clr_country_flag = vu_mb_cat_manu
+		clr_country_flag = vu_mb_mode_single_subject
+		clr_country_flag = vu_mb_mode_all_subjects
+		clr_country_flag = vu_mb_has_subj_1
+		clr_country_flag = vu_mb_has_subj_2
+		clr_country_flag = vu_mb_has_subj_3
+		clr_country_flag = vu_mb_has_subj_4
+		clr_country_flag = vu_mb_has_subj_5
+		clr_country_flag = vu_mb_has_subj_6
+		clr_country_flag = vu_mb_has_subj_7
+		clr_country_flag = vu_mb_has_subj_8
+		clr_country_flag = vu_mb_subj_has_next
+		clr_country_flag = vu_mb_open_infra
+		clr_country_flag = vu_mb_open_gov
+		clr_country_flag = vu_mb_open_econ
+		clr_country_flag = vu_mb_open_relig
+		clr_country_flag = vu_mb_open_health
+		clr_country_flag = vu_mb_open_mil
+		clr_country_flag = vu_mb_open_nav
+		clr_country_flag = vu_mb_open_manu
+		clr_country_flag = vu_mb_can_park
+		clr_country_flag = vu_mb_can_road_system
+		clr_country_flag = vu_mb_can_canal_system
+		clr_country_flag = vu_mb_can_railway_system
+		clr_country_flag = vu_mb_can_well
+		clr_country_flag = vu_mb_can_aqueduct
+		clr_country_flag = vu_mb_can_distillery
+		clr_country_flag = vu_mb_can_pump_house
+		clr_country_flag = vu_mb_can_hall
+		clr_country_flag = vu_mb_can_town_hall
+		clr_country_flag = vu_mb_can_city_hall
+		clr_country_flag = vu_mb_can_courthouse
+		clr_country_flag = vu_mb_can_pigeon_shed
+		clr_country_flag = vu_mb_can_relay_stations
+		clr_country_flag = vu_mb_can_telephone_exchange
+		clr_country_flag = vu_mb_can_fire_office
+		clr_country_flag = vu_mb_can_guard_house
+		clr_country_flag = vu_mb_can_custom_house
+		clr_country_flag = vu_mb_can_stamp_office
+		clr_country_flag = vu_mb_can_workshop
+		clr_country_flag = vu_mb_can_counting_house
+		clr_country_flag = vu_mb_can_factory
+		clr_country_flag = vu_mb_can_marketplace
+		clr_country_flag = vu_mb_can_trade_depot
+		clr_country_flag = vu_mb_can_corporative_headquarters
+		clr_country_flag = vu_mb_can_temple
+		clr_country_flag = vu_mb_can_cathedral
+		clr_country_flag = vu_mb_can_grand_cathedral
+		clr_country_flag = vu_mb_can_library
+		clr_country_flag = vu_mb_can_school
+		clr_country_flag = vu_mb_can_university
+		clr_country_flag = vu_mb_can_barracks
+		clr_country_flag = vu_mb_can_training_fields
+		clr_country_flag = vu_mb_can_regimental_camp
+		clr_country_flag = vu_mb_can_conscription_center
+		clr_country_flag = vu_mb_can_dock
+		clr_country_flag = vu_mb_can_drydock
+		clr_country_flag = vu_mb_can_shipyard
+		clr_country_flag = vu_mb_can_grand_shipyard
+		clr_country_flag = vu_mb_can_naval_base
+		clr_country_flag = vu_mb_can_naval_arsenal
+		clr_country_flag = vu_mb_can_coastal_artillery
+		clr_country_flag = vu_mb_can_apothecary
+		clr_country_flag = vu_mb_can_barber
+		clr_country_flag = vu_mb_can_cesspit
+		clr_country_flag = vu_mb_can_bath_house
+		clr_country_flag = vu_mb_can_sewer_system
+		clr_country_flag = vu_mb_can_latrines
+		clr_country_flag = vu_mb_can_wrestling
+		clr_country_flag = vu_mb_can_theatrics
+		clr_country_flag = vu_mb_can_operatics
+		clr_country_flag = vu_mb_can_cinema
+		clr_country_flag = vu_mb_can_wharf
+		clr_country_flag = vu_mb_can_weapons
+		clr_country_flag = vu_mb_can_textile
+		clr_country_flag = vu_mb_can_plantations
+		clr_country_flag = vu_mb_can_tradecompany
+		clr_country_flag = vu_mb_can_farm_estate
+		clr_country_flag = vu_mb_can_mills
+		clr_country_flag = vu_mb_can_furnace
+		clr_country_flag = vu_mb_can_soldier_households
+		clr_country_flag = vu_mb_can_ramparts
+		clr_country_flag = vu_mb_can_impressment_offices
+		clr_country_flag = vu_mb_can_state_house
+	}
+}
+
+# Dispatch preview based on selected building flag
+vu_mass_build_preview_selected = {
+	if = { limit = { has_country_flag = vu_mb_sel_park } vu_mass_build_preview = { building = park base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_road_system } vu_mass_build_preview = { building = road_system base_cost = 50 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_canal_system } vu_mass_build_preview = { building = canal_system base_cost = 75 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_railway_system } vu_mass_build_preview = { building = railway_system base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_well } vu_mass_build_preview = { building = well base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_aqueduct } vu_mass_build_preview = { building = aqueduct base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_distillery } vu_mass_build_preview = { building = distillery base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_pump_house } vu_mass_build_preview = { building = pump_house base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_hall } vu_mass_build_preview = { building = hall base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_town_hall } vu_mass_build_preview = { building = town_hall base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_city_hall } vu_mass_build_preview = { building = city_hall base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_courthouse } vu_mass_build_preview = { building = courthouse base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_pigeon_shed } vu_mass_build_preview = { building = pigeon_shed base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_relay_stations } vu_mass_build_preview = { building = relay_stations base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_telephone_exchange } vu_mass_build_preview = { building = telephone_exchange base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_fire_office } vu_mass_build_preview = { building = fire_office base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_guard_house } vu_mass_build_preview = { building = guard_house base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_custom_house } vu_mass_build_preview = { building = custom_house base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_stamp_office } vu_mass_build_preview = { building = stamp_office base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_workshop } vu_mass_build_preview = { building = workshop base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_counting_house } vu_mass_build_preview = { building = counting_house base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_factory } vu_mass_build_preview = { building = factory base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_marketplace } vu_mass_build_preview = { building = marketplace base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_trade_depot } vu_mass_build_preview = { building = trade_depot base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_corporative_headquarters } vu_mass_build_preview = { building = corporative_headquarters base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_temple } vu_mass_build_preview = { building = temple base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cathedral } vu_mass_build_preview = { building = cathedral base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_grand_cathedral } vu_mass_build_preview = { building = grand_cathedral base_cost = 325 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_library } vu_mass_build_preview = { building = library base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_school } vu_mass_build_preview = { building = school base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_university } vu_mass_build_preview = { building = university base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_barracks } vu_mass_build_preview = { building = barracks base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_training_fields } vu_mass_build_preview = { building = training_fields base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_regimental_camp } vu_mass_build_preview = { building = regimental_camp base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_conscription_center } vu_mass_build_preview = { building = conscription_center base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_dock } vu_mass_build_preview = { building = dock base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_drydock } vu_mass_build_preview = { building = drydock base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_shipyard } vu_mass_build_preview = { building = shipyard base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_grand_shipyard } vu_mass_build_preview = { building = grand_shipyard base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_naval_base } vu_mass_build_preview = { building = naval_base base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_naval_arsenal } vu_mass_build_preview = { building = naval_arsenal base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_coastal_artillery } vu_mass_build_preview = { building = coastal_artillery base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_apothecary } vu_mass_build_preview = { building = apothecary base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_barber } vu_mass_build_preview = { building = barber base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cesspit } vu_mass_build_preview = { building = cesspit base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_bath_house } vu_mass_build_preview = { building = bath_house base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_sewer_system } vu_mass_build_preview = { building = sewer_system base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_latrines } vu_mass_build_preview = { building = latrines base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_wrestling } vu_mass_build_preview = { building = wrestling base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_theatrics } vu_mass_build_preview = { building = theatrics base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_operatics } vu_mass_build_preview = { building = operatics base_cost = 450 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cinema } vu_mass_build_preview = { building = cinema base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_wharf } vu_mass_build_preview = { building = wharf base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_weapons } vu_mass_build_preview = { building = weapons base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_textile } vu_mass_build_preview = { building = textile base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_plantations } vu_mass_build_preview = { building = plantations base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_tradecompany } vu_mass_build_preview = { building = tradecompany base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_farm_estate } vu_mass_build_preview = { building = farm_estate base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_mills } vu_mass_build_preview = { building = mills base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_furnace } vu_mass_build_preview = { building = furnace base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_soldier_households } vu_mass_build_preview = { building = soldier_households base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_ramparts } vu_mass_build_preview = { building = ramparts base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_impressment_offices } vu_mass_build_preview = { building = impressment_offices base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_state_house } vu_mass_build_preview = { building = state_house base_cost = 500 } }
+}
+
+# Dispatch construction (never causes debt) based on selected building flag
+vu_mass_build_execute_budget_selected = {
+	if = { limit = { has_country_flag = vu_mb_sel_park } vu_mass_build_in_states_budget = { building = park base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_road_system } vu_mass_build_in_states_budget = { building = road_system base_cost = 50 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_canal_system } vu_mass_build_in_states_budget = { building = canal_system base_cost = 75 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_railway_system } vu_mass_build_in_states_budget = { building = railway_system base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_well } vu_mass_build_in_states_budget = { building = well base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_aqueduct } vu_mass_build_in_states_budget = { building = aqueduct base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_distillery } vu_mass_build_in_states_budget = { building = distillery base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_pump_house } vu_mass_build_in_states_budget = { building = pump_house base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_hall } vu_mass_build_in_states_budget = { building = hall base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_town_hall } vu_mass_build_in_states_budget = { building = town_hall base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_city_hall } vu_mass_build_in_states_budget = { building = city_hall base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_courthouse } vu_mass_build_in_states_budget = { building = courthouse base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_pigeon_shed } vu_mass_build_in_states_budget = { building = pigeon_shed base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_relay_stations } vu_mass_build_in_states_budget = { building = relay_stations base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_telephone_exchange } vu_mass_build_in_states_budget = { building = telephone_exchange base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_fire_office } vu_mass_build_in_states_budget = { building = fire_office base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_guard_house } vu_mass_build_in_states_budget = { building = guard_house base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_custom_house } vu_mass_build_in_states_budget = { building = custom_house base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_stamp_office } vu_mass_build_in_states_budget = { building = stamp_office base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_workshop } vu_mass_build_in_states_budget = { building = workshop base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_counting_house } vu_mass_build_in_states_budget = { building = counting_house base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_factory } vu_mass_build_in_states_budget = { building = factory base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_marketplace } vu_mass_build_in_states_budget = { building = marketplace base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_trade_depot } vu_mass_build_in_states_budget = { building = trade_depot base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_corporative_headquarters } vu_mass_build_in_states_budget = { building = corporative_headquarters base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_temple } vu_mass_build_in_states_budget = { building = temple base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cathedral } vu_mass_build_in_states_budget = { building = cathedral base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_grand_cathedral } vu_mass_build_in_states_budget = { building = grand_cathedral base_cost = 325 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_library } vu_mass_build_in_states_budget = { building = library base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_school } vu_mass_build_in_states_budget = { building = school base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_university } vu_mass_build_in_states_budget = { building = university base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_barracks } vu_mass_build_in_states_budget = { building = barracks base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_training_fields } vu_mass_build_in_states_budget = { building = training_fields base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_regimental_camp } vu_mass_build_in_states_budget = { building = regimental_camp base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_conscription_center } vu_mass_build_in_states_budget = { building = conscription_center base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_dock } vu_mass_build_in_states_budget = { building = dock base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_drydock } vu_mass_build_in_states_budget = { building = drydock base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_shipyard } vu_mass_build_in_states_budget = { building = shipyard base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_grand_shipyard } vu_mass_build_in_states_budget = { building = grand_shipyard base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_naval_base } vu_mass_build_in_states_budget = { building = naval_base base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_naval_arsenal } vu_mass_build_in_states_budget = { building = naval_arsenal base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_coastal_artillery } vu_mass_build_in_states_budget = { building = coastal_artillery base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_apothecary } vu_mass_build_in_states_budget = { building = apothecary base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_barber } vu_mass_build_in_states_budget = { building = barber base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cesspit } vu_mass_build_in_states_budget = { building = cesspit base_cost = 100 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_bath_house } vu_mass_build_in_states_budget = { building = bath_house base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_sewer_system } vu_mass_build_in_states_budget = { building = sewer_system base_cost = 250 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_latrines } vu_mass_build_in_states_budget = { building = latrines base_cost = 300 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_wrestling } vu_mass_build_in_states_budget = { building = wrestling base_cost = 125 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_theatrics } vu_mass_build_in_states_budget = { building = theatrics base_cost = 150 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_operatics } vu_mass_build_in_states_budget = { building = operatics base_cost = 450 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cinema } vu_mass_build_in_states_budget = { building = cinema base_cost = 200 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_wharf } vu_mass_build_in_states_budget = { building = wharf base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_weapons } vu_mass_build_in_states_budget = { building = weapons base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_textile } vu_mass_build_in_states_budget = { building = textile base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_plantations } vu_mass_build_in_states_budget = { building = plantations base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_tradecompany } vu_mass_build_in_states_budget = { building = tradecompany base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_farm_estate } vu_mass_build_in_states_budget = { building = farm_estate base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_mills } vu_mass_build_in_states_budget = { building = mills base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_furnace } vu_mass_build_in_states_budget = { building = furnace base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_soldier_households } vu_mass_build_in_states_budget = { building = soldier_households base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_ramparts } vu_mass_build_in_states_budget = { building = ramparts base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_impressment_offices } vu_mass_build_in_states_budget = { building = impressment_offices base_cost = 500 } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_state_house } vu_mass_build_in_states_budget = { building = state_house base_cost = 500 } }
+}
+
+# Preview count of provinces in the selected demolition scope with $building$
+vu_mass_demolish_preview_building = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				has_building = $building$
+			}
+			ROOT = {
+				change_variable = { which = vu_mb_eligible_count value = 1 }
+			}
+		}
+	}
+}
+
+# Remove $building$ from provinces in the selected demolition scope
+vu_mass_demolish_execute_building = {
+	every_owned_province = {
+		limit = {
+			vu_is_demolish_scope = yes
+			has_building = $building$
+		}
+		remove_building = $building$
+	}
+}
+
+# Preview count of provinces in the selected demolition scope with any removable building
+vu_mass_demolish_preview_all = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				vu_has_any_removable_building = yes
+			}
+			ROOT = {
+				change_variable = { which = vu_mb_eligible_count value = 1 }
+			}
+		}
+	}
+}
+
+# Remove all removable buildings from provinces in the selected demolition scope
+vu_mass_demolish_execute_all = {
+	every_owned_province = {
+		limit = {
+			vu_is_demolish_scope = yes
+			vu_has_any_removable_building = yes
+		}
+		vu_remove_all_buildings_effect = yes
+	}
+}
+
+# Preview count for category-wide demolition
+vu_mass_demolish_preview_cat_infra = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				OR = { has_building = park has_building = road_system has_building = canal_system has_building = railway_system has_building = well has_building = aqueduct has_building = distillery has_building = pump_house }
+			}
+			ROOT = { change_variable = { which = vu_mb_eligible_count value = 1 } }
+		}
+	}
+}
+
+vu_mass_demolish_execute_cat_infra = {
+	every_owned_province = {
+		limit = { vu_is_demolish_scope = yes }
+		remove_building = park
+		remove_building = road_system
+		remove_building = canal_system
+		remove_building = railway_system
+		remove_building = well
+		remove_building = aqueduct
+		remove_building = distillery
+		remove_building = pump_house
+	}
+}
+
+vu_mass_demolish_preview_cat_gov = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				OR = { has_building = hall has_building = town_hall has_building = city_hall has_building = courthouse has_building = pigeon_shed has_building = relay_stations has_building = telephone_exchange has_building = fire_office has_building = guard_house has_building = custom_house has_building = stamp_office }
+			}
+			ROOT = { change_variable = { which = vu_mb_eligible_count value = 1 } }
+		}
+	}
+}
+
+vu_mass_demolish_execute_cat_gov = {
+	every_owned_province = {
+		limit = { vu_is_demolish_scope = yes }
+		remove_building = hall
+		remove_building = town_hall
+		remove_building = city_hall
+		remove_building = courthouse
+		remove_building = pigeon_shed
+		remove_building = relay_stations
+		remove_building = telephone_exchange
+		remove_building = fire_office
+		remove_building = guard_house
+		remove_building = custom_house
+		remove_building = stamp_office
+	}
+}
+
+vu_mass_demolish_preview_cat_econ = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				OR = { has_building = workshop has_building = counting_house has_building = factory has_building = marketplace has_building = trade_depot has_building = corporative_headquarters has_building = library has_building = school has_building = university }
+			}
+			ROOT = { change_variable = { which = vu_mb_eligible_count value = 1 } }
+		}
+	}
+}
+
+vu_mass_demolish_execute_cat_econ = {
+	every_owned_province = {
+		limit = { vu_is_demolish_scope = yes }
+		remove_building = workshop
+		remove_building = counting_house
+		remove_building = factory
+		remove_building = marketplace
+		remove_building = trade_depot
+		remove_building = corporative_headquarters
+		remove_building = library
+		remove_building = school
+		remove_building = university
+	}
+}
+
+vu_mass_demolish_preview_cat_relig = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				OR = { has_building = temple has_building = cathedral has_building = grand_cathedral has_building = wrestling has_building = theatrics has_building = operatics has_building = cinema }
+			}
+			ROOT = { change_variable = { which = vu_mb_eligible_count value = 1 } }
+		}
+	}
+}
+
+vu_mass_demolish_execute_cat_relig = {
+	every_owned_province = {
+		limit = { vu_is_demolish_scope = yes }
+		remove_building = temple
+		remove_building = cathedral
+		remove_building = grand_cathedral
+		remove_building = wrestling
+		remove_building = theatrics
+		remove_building = operatics
+		remove_building = cinema
+	}
+}
+
+vu_mass_demolish_preview_cat_health = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				OR = { has_building = apothecary has_building = barber has_building = cesspit has_building = bath_house has_building = sewer_system has_building = latrines }
+			}
+			ROOT = { change_variable = { which = vu_mb_eligible_count value = 1 } }
+		}
+	}
+}
+
+vu_mass_demolish_execute_cat_health = {
+	every_owned_province = {
+		limit = { vu_is_demolish_scope = yes }
+		remove_building = apothecary
+		remove_building = barber
+		remove_building = cesspit
+		remove_building = bath_house
+		remove_building = sewer_system
+		remove_building = latrines
+	}
+}
+
+vu_mass_demolish_preview_cat_mil = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				OR = { has_building = barracks has_building = training_fields has_building = regimental_camp has_building = conscription_center }
+			}
+			ROOT = { change_variable = { which = vu_mb_eligible_count value = 1 } }
+		}
+	}
+}
+
+vu_mass_demolish_execute_cat_mil = {
+	every_owned_province = {
+		limit = { vu_is_demolish_scope = yes }
+		remove_building = barracks
+		remove_building = training_fields
+		remove_building = regimental_camp
+		remove_building = conscription_center
+	}
+}
+
+vu_mass_demolish_preview_cat_nav = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				OR = { has_building = dock has_building = drydock has_building = shipyard has_building = grand_shipyard has_building = naval_base has_building = naval_arsenal has_building = coastal_artillery }
+			}
+			ROOT = { change_variable = { which = vu_mb_eligible_count value = 1 } }
+		}
+	}
+}
+
+vu_mass_demolish_execute_cat_nav = {
+	every_owned_province = {
+		limit = { vu_is_demolish_scope = yes }
+		remove_building = dock
+		remove_building = drydock
+		remove_building = shipyard
+		remove_building = grand_shipyard
+		remove_building = naval_base
+		remove_building = naval_arsenal
+		remove_building = coastal_artillery
+	}
+}
+
+vu_mass_demolish_preview_cat_manu = {
+	hidden_effect = {
+		set_variable = { which = vu_mb_eligible_count value = 0 }
+		every_owned_province = {
+			limit = {
+				vu_is_demolish_scope = yes
+				OR = {
+					has_building = wharf has_building = weapons has_building = textile has_building = plantations
+					has_building = tradecompany has_building = farm_estate has_building = mills has_building = furnace
+					has_building = soldier_households has_building = ramparts has_building = impressment_offices has_building = state_house
+				}
+			}
+			ROOT = { change_variable = { which = vu_mb_eligible_count value = 1 } }
+		}
+	}
+}
+
+vu_mass_demolish_execute_cat_manu = {
+	every_owned_province = {
+		limit = { vu_is_demolish_scope = yes }
+		remove_building = wharf
+		remove_building = weapons
+		remove_building = textile
+		remove_building = plantations
+		remove_building = tradecompany
+		remove_building = farm_estate
+		remove_building = mills
+		remove_building = furnace
+		remove_building = soldier_households
+		remove_building = ramparts
+		remove_building = impressment_offices
+		remove_building = state_house
+	}
+}
+
+# Dispatch demolition preview based on selected target
+vu_mass_demolish_preview_selected = {
+	if = { limit = { has_country_flag = vu_mb_demolish_all } vu_mass_demolish_preview_all = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_infra } vu_mass_demolish_preview_cat_infra = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_gov } vu_mass_demolish_preview_cat_gov = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_econ } vu_mass_demolish_preview_cat_econ = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_relig } vu_mass_demolish_preview_cat_relig = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_health } vu_mass_demolish_preview_cat_health = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_mil } vu_mass_demolish_preview_cat_mil = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_nav } vu_mass_demolish_preview_cat_nav = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_manu } vu_mass_demolish_preview_cat_manu = yes }
+	else_if = { limit = { has_country_flag = vu_mb_sel_park } vu_mass_demolish_preview_building = { building = park } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_road_system } vu_mass_demolish_preview_building = { building = road_system } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_canal_system } vu_mass_demolish_preview_building = { building = canal_system } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_railway_system } vu_mass_demolish_preview_building = { building = railway_system } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_well } vu_mass_demolish_preview_building = { building = well } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_aqueduct } vu_mass_demolish_preview_building = { building = aqueduct } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_distillery } vu_mass_demolish_preview_building = { building = distillery } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_pump_house } vu_mass_demolish_preview_building = { building = pump_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_hall } vu_mass_demolish_preview_building = { building = hall } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_town_hall } vu_mass_demolish_preview_building = { building = town_hall } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_city_hall } vu_mass_demolish_preview_building = { building = city_hall } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_courthouse } vu_mass_demolish_preview_building = { building = courthouse } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_pigeon_shed } vu_mass_demolish_preview_building = { building = pigeon_shed } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_relay_stations } vu_mass_demolish_preview_building = { building = relay_stations } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_telephone_exchange } vu_mass_demolish_preview_building = { building = telephone_exchange } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_fire_office } vu_mass_demolish_preview_building = { building = fire_office } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_guard_house } vu_mass_demolish_preview_building = { building = guard_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_custom_house } vu_mass_demolish_preview_building = { building = custom_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_stamp_office } vu_mass_demolish_preview_building = { building = stamp_office } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_workshop } vu_mass_demolish_preview_building = { building = workshop } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_counting_house } vu_mass_demolish_preview_building = { building = counting_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_factory } vu_mass_demolish_preview_building = { building = factory } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_marketplace } vu_mass_demolish_preview_building = { building = marketplace } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_trade_depot } vu_mass_demolish_preview_building = { building = trade_depot } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_corporative_headquarters } vu_mass_demolish_preview_building = { building = corporative_headquarters } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_temple } vu_mass_demolish_preview_building = { building = temple } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cathedral } vu_mass_demolish_preview_building = { building = cathedral } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_grand_cathedral } vu_mass_demolish_preview_building = { building = grand_cathedral } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_library } vu_mass_demolish_preview_building = { building = library } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_school } vu_mass_demolish_preview_building = { building = school } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_university } vu_mass_demolish_preview_building = { building = university } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_barracks } vu_mass_demolish_preview_building = { building = barracks } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_training_fields } vu_mass_demolish_preview_building = { building = training_fields } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_regimental_camp } vu_mass_demolish_preview_building = { building = regimental_camp } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_conscription_center } vu_mass_demolish_preview_building = { building = conscription_center } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_dock } vu_mass_demolish_preview_building = { building = dock } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_drydock } vu_mass_demolish_preview_building = { building = drydock } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_shipyard } vu_mass_demolish_preview_building = { building = shipyard } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_grand_shipyard } vu_mass_demolish_preview_building = { building = grand_shipyard } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_naval_base } vu_mass_demolish_preview_building = { building = naval_base } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_naval_arsenal } vu_mass_demolish_preview_building = { building = naval_arsenal } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_coastal_artillery } vu_mass_demolish_preview_building = { building = coastal_artillery } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_apothecary } vu_mass_demolish_preview_building = { building = apothecary } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_barber } vu_mass_demolish_preview_building = { building = barber } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cesspit } vu_mass_demolish_preview_building = { building = cesspit } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_bath_house } vu_mass_demolish_preview_building = { building = bath_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_sewer_system } vu_mass_demolish_preview_building = { building = sewer_system } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_latrines } vu_mass_demolish_preview_building = { building = latrines } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_wrestling } vu_mass_demolish_preview_building = { building = wrestling } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_theatrics } vu_mass_demolish_preview_building = { building = theatrics } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_operatics } vu_mass_demolish_preview_building = { building = operatics } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cinema } vu_mass_demolish_preview_building = { building = cinema } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_wharf } vu_mass_demolish_preview_building = { building = wharf } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_weapons } vu_mass_demolish_preview_building = { building = weapons } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_textile } vu_mass_demolish_preview_building = { building = textile } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_plantations } vu_mass_demolish_preview_building = { building = plantations } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_tradecompany } vu_mass_demolish_preview_building = { building = tradecompany } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_farm_estate } vu_mass_demolish_preview_building = { building = farm_estate } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_mills } vu_mass_demolish_preview_building = { building = mills } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_furnace } vu_mass_demolish_preview_building = { building = furnace } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_soldier_households } vu_mass_demolish_preview_building = { building = soldier_households } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_ramparts } vu_mass_demolish_preview_building = { building = ramparts } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_impressment_offices } vu_mass_demolish_preview_building = { building = impressment_offices } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_state_house } vu_mass_demolish_preview_building = { building = state_house } }
+}
+
+# Dispatch demolition execution based on selected target
+vu_mass_demolish_execute_selected = {
+	if = { limit = { has_country_flag = vu_mb_demolish_all } vu_mass_demolish_execute_all = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_infra } vu_mass_demolish_execute_cat_infra = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_gov } vu_mass_demolish_execute_cat_gov = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_econ } vu_mass_demolish_execute_cat_econ = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_relig } vu_mass_demolish_execute_cat_relig = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_health } vu_mass_demolish_execute_cat_health = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_mil } vu_mass_demolish_execute_cat_mil = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_nav } vu_mass_demolish_execute_cat_nav = yes }
+	else_if = { limit = { has_country_flag = vu_mb_demolish_cat_manu } vu_mass_demolish_execute_cat_manu = yes }
+	else_if = { limit = { has_country_flag = vu_mb_sel_park } vu_mass_demolish_execute_building = { building = park } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_road_system } vu_mass_demolish_execute_building = { building = road_system } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_canal_system } vu_mass_demolish_execute_building = { building = canal_system } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_railway_system } vu_mass_demolish_execute_building = { building = railway_system } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_well } vu_mass_demolish_execute_building = { building = well } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_aqueduct } vu_mass_demolish_execute_building = { building = aqueduct } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_distillery } vu_mass_demolish_execute_building = { building = distillery } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_pump_house } vu_mass_demolish_execute_building = { building = pump_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_hall } vu_mass_demolish_execute_building = { building = hall } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_town_hall } vu_mass_demolish_execute_building = { building = town_hall } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_city_hall } vu_mass_demolish_execute_building = { building = city_hall } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_courthouse } vu_mass_demolish_execute_building = { building = courthouse } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_pigeon_shed } vu_mass_demolish_execute_building = { building = pigeon_shed } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_relay_stations } vu_mass_demolish_execute_building = { building = relay_stations } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_telephone_exchange } vu_mass_demolish_execute_building = { building = telephone_exchange } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_fire_office } vu_mass_demolish_execute_building = { building = fire_office } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_guard_house } vu_mass_demolish_execute_building = { building = guard_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_custom_house } vu_mass_demolish_execute_building = { building = custom_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_stamp_office } vu_mass_demolish_execute_building = { building = stamp_office } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_workshop } vu_mass_demolish_execute_building = { building = workshop } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_counting_house } vu_mass_demolish_execute_building = { building = counting_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_factory } vu_mass_demolish_execute_building = { building = factory } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_marketplace } vu_mass_demolish_execute_building = { building = marketplace } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_trade_depot } vu_mass_demolish_execute_building = { building = trade_depot } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_corporative_headquarters } vu_mass_demolish_execute_building = { building = corporative_headquarters } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_temple } vu_mass_demolish_execute_building = { building = temple } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cathedral } vu_mass_demolish_execute_building = { building = cathedral } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_grand_cathedral } vu_mass_demolish_execute_building = { building = grand_cathedral } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_library } vu_mass_demolish_execute_building = { building = library } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_school } vu_mass_demolish_execute_building = { building = school } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_university } vu_mass_demolish_execute_building = { building = university } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_barracks } vu_mass_demolish_execute_building = { building = barracks } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_training_fields } vu_mass_demolish_execute_building = { building = training_fields } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_regimental_camp } vu_mass_demolish_execute_building = { building = regimental_camp } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_conscription_center } vu_mass_demolish_execute_building = { building = conscription_center } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_dock } vu_mass_demolish_execute_building = { building = dock } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_drydock } vu_mass_demolish_execute_building = { building = drydock } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_shipyard } vu_mass_demolish_execute_building = { building = shipyard } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_grand_shipyard } vu_mass_demolish_execute_building = { building = grand_shipyard } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_naval_base } vu_mass_demolish_execute_building = { building = naval_base } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_naval_arsenal } vu_mass_demolish_execute_building = { building = naval_arsenal } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_coastal_artillery } vu_mass_demolish_execute_building = { building = coastal_artillery } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_apothecary } vu_mass_demolish_execute_building = { building = apothecary } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_barber } vu_mass_demolish_execute_building = { building = barber } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cesspit } vu_mass_demolish_execute_building = { building = cesspit } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_bath_house } vu_mass_demolish_execute_building = { building = bath_house } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_sewer_system } vu_mass_demolish_execute_building = { building = sewer_system } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_latrines } vu_mass_demolish_execute_building = { building = latrines } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_wrestling } vu_mass_demolish_execute_building = { building = wrestling } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_theatrics } vu_mass_demolish_execute_building = { building = theatrics } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_operatics } vu_mass_demolish_execute_building = { building = operatics } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_cinema } vu_mass_demolish_execute_building = { building = cinema } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_wharf } vu_mass_demolish_execute_building = { building = wharf } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_weapons } vu_mass_demolish_execute_building = { building = weapons } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_textile } vu_mass_demolish_execute_building = { building = textile } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_plantations } vu_mass_demolish_execute_building = { building = plantations } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_tradecompany } vu_mass_demolish_execute_building = { building = tradecompany } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_farm_estate } vu_mass_demolish_execute_building = { building = farm_estate } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_mills } vu_mass_demolish_execute_building = { building = mills } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_furnace } vu_mass_demolish_execute_building = { building = furnace } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_soldier_households } vu_mass_demolish_execute_building = { building = soldier_households } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_ramparts } vu_mass_demolish_execute_building = { building = ramparts } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_impressment_offices } vu_mass_demolish_execute_building = { building = impressment_offices } }
+	else_if = { limit = { has_country_flag = vu_mb_sel_state_house } vu_mass_demolish_execute_building = { building = state_house } }
+}
+
+# Remember which menu entries are available, so the menu checks every province once and not on each redraw
+vu_mb_scan_one = {
+	if = {
+		limit = { vu_can_mass_build_allow_active = { building = $building$ } }
+		set_country_flag = vu_mb_can_$building$
+	}
+	else = { clr_country_flag = vu_mb_can_$building$ }
+}
+
+vu_mb_scan_infra = {
+	vu_mb_scan_one = { building = park }
+	vu_mb_scan_one = { building = road_system }
+	vu_mb_scan_one = { building = canal_system }
+	vu_mb_scan_one = { building = railway_system }
+	vu_mb_scan_one = { building = well }
+	vu_mb_scan_one = { building = aqueduct }
+	vu_mb_scan_one = { building = distillery }
+	vu_mb_scan_one = { building = pump_house }
+}
+
+vu_mb_scan_gov = {
+	vu_mb_scan_one = { building = hall }
+	vu_mb_scan_one = { building = town_hall }
+	vu_mb_scan_one = { building = city_hall }
+	vu_mb_scan_one = { building = courthouse }
+	vu_mb_scan_one = { building = pigeon_shed }
+	vu_mb_scan_one = { building = relay_stations }
+	vu_mb_scan_one = { building = telephone_exchange }
+	vu_mb_scan_one = { building = fire_office }
+	vu_mb_scan_one = { building = guard_house }
+	vu_mb_scan_one = { building = custom_house }
+	vu_mb_scan_one = { building = stamp_office }
+}
+
+vu_mb_scan_econ = {
+	vu_mb_scan_one = { building = workshop }
+	vu_mb_scan_one = { building = counting_house }
+	vu_mb_scan_one = { building = factory }
+	vu_mb_scan_one = { building = marketplace }
+	vu_mb_scan_one = { building = trade_depot }
+	vu_mb_scan_one = { building = corporative_headquarters }
+	vu_mb_scan_one = { building = library }
+	vu_mb_scan_one = { building = school }
+	vu_mb_scan_one = { building = university }
+}
+
+vu_mb_scan_relig = {
+	vu_mb_scan_one = { building = temple }
+	vu_mb_scan_one = { building = cathedral }
+	vu_mb_scan_one = { building = grand_cathedral }
+	vu_mb_scan_one = { building = wrestling }
+	vu_mb_scan_one = { building = theatrics }
+	vu_mb_scan_one = { building = operatics }
+	vu_mb_scan_one = { building = cinema }
+}
+
+vu_mb_scan_health = {
+	vu_mb_scan_one = { building = apothecary }
+	vu_mb_scan_one = { building = barber }
+	vu_mb_scan_one = { building = cesspit }
+	vu_mb_scan_one = { building = bath_house }
+	vu_mb_scan_one = { building = sewer_system }
+	vu_mb_scan_one = { building = latrines }
+}
+
+vu_mb_scan_mil = {
+	vu_mb_scan_one = { building = barracks }
+	vu_mb_scan_one = { building = training_fields }
+	vu_mb_scan_one = { building = regimental_camp }
+	vu_mb_scan_one = { building = conscription_center }
+}
+
+vu_mb_scan_nav = {
+	vu_mb_scan_one = { building = dock }
+	vu_mb_scan_one = { building = drydock }
+	vu_mb_scan_one = { building = shipyard }
+	vu_mb_scan_one = { building = grand_shipyard }
+	vu_mb_scan_one = { building = naval_base }
+	vu_mb_scan_one = { building = naval_arsenal }
+	vu_mb_scan_one = { building = coastal_artillery }
+}
+
+vu_mb_scan_manu = {
+	vu_mb_scan_one = { building = wharf }
+	vu_mb_scan_one = { building = weapons }
+	vu_mb_scan_one = { building = textile }
+	vu_mb_scan_one = { building = plantations }
+	vu_mb_scan_one = { building = tradecompany }
+	vu_mb_scan_one = { building = farm_estate }
+	vu_mb_scan_one = { building = mills }
+	vu_mb_scan_one = { building = furnace }
+	vu_mb_scan_one = { building = soldier_households }
+	vu_mb_scan_one = { building = ramparts }
+	vu_mb_scan_one = { building = impressment_offices }
+	vu_mb_scan_one = { building = state_house }
+}
+
+vu_mb_scan_categories = {
+	hidden_effect = {
+		if = {
+			limit = {
+				OR = {
+					vu_can_mass_build_allow_active = { building = park }
+					vu_can_mass_build_allow_active = { building = road_system }
+					vu_can_mass_build_allow_active = { building = canal_system }
+					vu_can_mass_build_allow_active = { building = railway_system }
+					vu_can_mass_build_allow_active = { building = well }
+					vu_can_mass_build_allow_active = { building = aqueduct }
+					vu_can_mass_build_allow_active = { building = distillery }
+					vu_can_mass_build_allow_active = { building = pump_house }
+				}
+			}
+			set_country_flag = vu_mb_open_infra
+		}
+		else = { clr_country_flag = vu_mb_open_infra }
+		if = {
+			limit = {
+				OR = {
+					vu_can_mass_build_allow_active = { building = hall }
+					vu_can_mass_build_allow_active = { building = town_hall }
+					vu_can_mass_build_allow_active = { building = city_hall }
+					vu_can_mass_build_allow_active = { building = courthouse }
+					vu_can_mass_build_allow_active = { building = pigeon_shed }
+					vu_can_mass_build_allow_active = { building = relay_stations }
+					vu_can_mass_build_allow_active = { building = telephone_exchange }
+					vu_can_mass_build_allow_active = { building = fire_office }
+					vu_can_mass_build_allow_active = { building = guard_house }
+					vu_can_mass_build_allow_active = { building = custom_house }
+					vu_can_mass_build_allow_active = { building = stamp_office }
+				}
+			}
+			set_country_flag = vu_mb_open_gov
+		}
+		else = { clr_country_flag = vu_mb_open_gov }
+		if = {
+			limit = {
+				OR = {
+					vu_can_mass_build_allow_active = { building = workshop }
+					vu_can_mass_build_allow_active = { building = counting_house }
+					vu_can_mass_build_allow_active = { building = factory }
+					vu_can_mass_build_allow_active = { building = marketplace }
+					vu_can_mass_build_allow_active = { building = trade_depot }
+					vu_can_mass_build_allow_active = { building = corporative_headquarters }
+					vu_can_mass_build_allow_active = { building = library }
+					vu_can_mass_build_allow_active = { building = school }
+					vu_can_mass_build_allow_active = { building = university }
+				}
+			}
+			set_country_flag = vu_mb_open_econ
+		}
+		else = { clr_country_flag = vu_mb_open_econ }
+		if = {
+			limit = {
+				OR = {
+					vu_can_mass_build_allow_active = { building = temple }
+					vu_can_mass_build_allow_active = { building = cathedral }
+					vu_can_mass_build_allow_active = { building = grand_cathedral }
+					vu_can_mass_build_allow_active = { building = wrestling }
+					vu_can_mass_build_allow_active = { building = theatrics }
+					vu_can_mass_build_allow_active = { building = operatics }
+					vu_can_mass_build_allow_active = { building = cinema }
+				}
+			}
+			set_country_flag = vu_mb_open_relig
+		}
+		else = { clr_country_flag = vu_mb_open_relig }
+		if = {
+			limit = {
+				OR = {
+					vu_can_mass_build_allow_active = { building = apothecary }
+					vu_can_mass_build_allow_active = { building = barber }
+					vu_can_mass_build_allow_active = { building = cesspit }
+					vu_can_mass_build_allow_active = { building = bath_house }
+					vu_can_mass_build_allow_active = { building = sewer_system }
+					vu_can_mass_build_allow_active = { building = latrines }
+				}
+			}
+			set_country_flag = vu_mb_open_health
+		}
+		else = { clr_country_flag = vu_mb_open_health }
+		if = {
+			limit = {
+				OR = {
+					vu_can_mass_build_allow_active = { building = barracks }
+					vu_can_mass_build_allow_active = { building = training_fields }
+					vu_can_mass_build_allow_active = { building = regimental_camp }
+					vu_can_mass_build_allow_active = { building = conscription_center }
+				}
+			}
+			set_country_flag = vu_mb_open_mil
+		}
+		else = { clr_country_flag = vu_mb_open_mil }
+		if = {
+			limit = {
+				OR = {
+					vu_can_mass_build_allow_active = { building = dock }
+					vu_can_mass_build_allow_active = { building = drydock }
+					vu_can_mass_build_allow_active = { building = shipyard }
+					vu_can_mass_build_allow_active = { building = grand_shipyard }
+					vu_can_mass_build_allow_active = { building = naval_base }
+					vu_can_mass_build_allow_active = { building = naval_arsenal }
+					vu_can_mass_build_allow_active = { building = coastal_artillery }
+				}
+			}
+			set_country_flag = vu_mb_open_nav
+		}
+		else = { clr_country_flag = vu_mb_open_nav }
+		if = {
+			limit = {
+				OR = {
+					vu_can_mass_build_allow_active = { building = wharf }
+					vu_can_mass_build_allow_active = { building = weapons }
+					vu_can_mass_build_allow_active = { building = textile }
+					vu_can_mass_build_allow_active = { building = plantations }
+					vu_can_mass_build_allow_active = { building = tradecompany }
+					vu_can_mass_build_allow_active = { building = farm_estate }
+					vu_can_mass_build_allow_active = { building = mills }
+					vu_can_mass_build_allow_active = { building = furnace }
+					vu_can_mass_build_allow_active = { building = soldier_households }
+					vu_can_mass_build_allow_active = { building = ramparts }
+					vu_can_mass_build_allow_active = { building = impressment_offices }
+					vu_can_mass_build_allow_active = { building = state_house }
+				}
+			}
+			set_country_flag = vu_mb_open_manu
+		}
+		else = { clr_country_flag = vu_mb_open_manu }
+	}
+}

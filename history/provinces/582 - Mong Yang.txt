@@ -1,0 +1,41 @@
+#582 - Mong Yang
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Yang"
+is_city = yes
+
+#Province Culture
+culture = kachin
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = tin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MMA
+controller = MMA
+add_core = MMA
+
+#Claimants
+add_core = MYA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

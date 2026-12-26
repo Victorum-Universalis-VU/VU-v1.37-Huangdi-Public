@@ -1,0 +1,49 @@
+#8048 - Miranda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Miranda de Ebro"
+is_city = yes
+
+#Province Culture
+culture = castillian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAS
+controller = CAS
+add_core = CAS
+
+#Claimants
+add_core = BGS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+road_system = yes
+temple = yes
+hall = yes
+workshop = yes
+marketplace = yes
+sculpture_workshop = yes #Known for its artists - SF

@@ -1,0 +1,25 @@
+#AYY - Ayyubids
+government = monarchy
+add_government_reform = caliphate_reform
+government_rank = 9 #Empire
+technology_group = muslim
+religion = sunni
+primary_culture = al_misr_arabic
+add_accepted_culture = kurdish
+capital = 382 #Damascus
+religious_school = shafii_school
+
+#History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Al-Adil Sayf ad-Din"
+		dynasty = "Ayyub"
+		birth_date = 1145.1.1
+		death_date = 1218.8.31
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+	# Al-Adil Sayf ad-Din (Saphadin), Ayyubid Sultan 1200-1218
+	# Brother of Saladin; united most Ayyubid domains after years of dynastic struggle
+}

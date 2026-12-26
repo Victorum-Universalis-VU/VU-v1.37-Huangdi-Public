@@ -1,0 +1,42 @@
+#3758 - Sidon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sidon"
+is_city = yes
+
+#Province Culture
+culture = druze_culture
+
+#Province Religion
+religion = druze_new	#City itself was monothelite (Maronite) but province covers almost only Druze land
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = T3P                 #County of Tripoli (Bohemund IV); coastal Trablos was Crusader-controlled
+controller = T3P
+add_core = T3P
+
+#Claimants
+add_core = LEB
+add_core = SYR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MAM controller = MAM add_core = MAM }

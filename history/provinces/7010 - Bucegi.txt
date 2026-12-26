@@ -1,0 +1,33 @@
+#7010 - Bucegi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sinaia"
+is_city = yes
+
+#Province Culture
+culture = romanian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vodka
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WAL
+controller = WAL 
+add_core = WAL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1

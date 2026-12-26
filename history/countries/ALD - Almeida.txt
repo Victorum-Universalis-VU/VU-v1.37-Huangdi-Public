@@ -1,0 +1,124 @@
+#ALD - Almeida
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = portugese
+capital = 8099 #Almeida / Beira Interior Frontier Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR ALD
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Border garrison friction with neighboring Leonese/Castilian frontier marches
+    historical_rival = BDH #Badajoz frontier remnants across the central sierras
+    historical_rival = CRG #Ciudad Rodrigo / Neighboring Leonese frontier tag friction
+    historical_friend = POR #Kingdom of Portugal / The dominant regional protector and liege
+
+    #Ruler: Martim I (Frontier alcaide tasked with fortifying the Riba-Coa lines)
+    monarch = {
+        name = "Martim"
+        monarch_name = "Martim I"
+        dynasty = "de Almeida"
+        birth_date = 1175.3.12
+        adm = 3 #Focused heavily on regional repopulation and military settlement charters
+        dip = 2 #Relied on direct crown treaties to secure vulnerable border rights
+        mil = 4 #Aggressive march commander veteran in defensive fortress engineering
+    }
+
+    #Queen Consort: Doña Maria (Allied to regional northern Portuguese military lines)
+    queen = {
+        country_of_origin = ALD
+        name = "Maria"
+        dynasty = "de Almeida"
+        birth_date = 1182.7.20
+        death_date = 1241.11.4
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+
+    #Heir: João (Groomed successor trained specifically in garrison logistics)
+    heir = {
+        name = "João"
+        monarch_name = "João I"
+        dynasty = "de Almeida"
+        birth_date = 1201.1.1
+        death_date = 1255.4.18
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Capable soldier dedicated to preserving the strategic Coa river lines
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Martim de Almeida commanding the frontier defense works against early border raids
+    leader = {
+        name = "Martim de Almeida"
+        type = general
+        manuever = 4 #Master of rapid response movement along rough mountain passes
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Adjusted to mirror the classic late-medieval western Iberian dynamic
+    historical_rival = GRA #Emirate of Granada / Direct southern Crusade target
+    historical_friend = POR #Kingdom of Portugal
+
+    #Ruler: Lopo I (1st Lord of Almeida, a highly influential judicial and military court noble)
+    monarch = {
+        name = "Lopo"
+        monarch_name = "Lopo I"
+        dynasty = "de Almeida"
+        birth_date = 1412.8.22
+        adm = 4 #Excellent economic manager who expanded his house's fiscal authority
+        dip = 4 #Shrewd court player who became the close advisor and treasurer to the King
+        mil = 3 #Focused resources on the heavily modernizing castle curtain walls
+    }
+
+    #Queen Consort: Brites da Silva (Powerful political alliance tied to high court lineages)
+    queen = {
+        country_of_origin = ALD
+        name = "Brites"
+        dynasty = "da Silva"
+        birth_date = 1418.1.5
+        death_date = 1475.6.30
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Francisco (The future legendary 1st Viceroy of Portuguese India, brilliant youth)
+    heir = {
+        name = "Francisco"
+        monarch_name = "Francisco I"
+        dynasty = "de Almeida"
+        birth_date = 1436.3.15
+        death_date = 1510.3.1
+        claim = 95
+        adm = 4 #Sharp strategic administrator of maritime trade routes and coastal ports
+        dip = 4 #Capable of handling high-stakes negotiations with rival merchant networks
+        mil = 5 #Elite naval and land tactical genius who completely crushed enemy fleets
+    }
+
+    #Leader Array: Elite Frontline Command
+    #The young Francisco de Almeida commissioned early to lead specialized frontline contingents
+    leader = {
+        name = "Francisco de Almeida"
+        type = general
+        manuever = 3
+        fire = 2
+        shock = 4 #Brilliant vanguard shock tactics officer who broke key fortress positions
+        siege = 2
+    }
+}

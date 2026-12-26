@@ -1,0 +1,60 @@
+#4748 - Brandenburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Brandenburg an der Havel"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = woodworking
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SOR
+controller = SOR
+add_core = SOR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 7
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+city_hall = yes
+marketplace = yes
+cathedral = yes
+wood_workshop = yes
+road_system = yes
+cesspit = yes
+barracks = yes
+well = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = BRA controller = BRA add_core = BRA } # Brandenburg an der Havel in the Ascanian march.
+1444.11.11 = {
+    owner = BRA
+	controller = BRA
+	add_core = BRA
+	remove_core = SOR
+}

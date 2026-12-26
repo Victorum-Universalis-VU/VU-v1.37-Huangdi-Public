@@ -1,0 +1,39 @@
+#791 - Catamarca
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Diaguita"
+
+#Province Culture
+culture = diaguita
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DIA
+controller = DIA
+add_core = DIA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 30
+native_ferocity = 1
+native_hostileness = 7	

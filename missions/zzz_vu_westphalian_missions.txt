@@ -1,0 +1,625 @@
+# VU 2026-10-28: moved to rows 21-25 (was 6-10) and renamed zzz_ so it loads after the RESTORED ME Westphalia trees
+# (zz_me_VU_000_Westphalia rows 6-10, zz_me_VU_zzz_Westphalia rows 11-20) - the modern chapters close the tree.
+#########################################################################################
+# VU WESTPHALIAN MISSIONS  (VU 2026-10-23, Darth Modus)                                 #
+#                                                                                       #
+# Westphalia (WES), formed from Munster and Osnabruck. VU-original: replaces the old    #
+# Missions Expanded Westphalia trees. Westphalia keeps the Westphalian rows of the      #
+# German Minor tree (rows 1-5, in vu_german_minor_missions.txt -                        #
+# vu_uses_westphalian_minor_tree includes WES), so a Westphalian state that forms it    #
+# keeps what it has done. These are rows 6-10: 6 after 1648, 7 the Baroque prince-      #
+# bishops, 8 the 18th century, 9 the Kingdom of Westphalia (1807-1813), 10 the          #
+# industrial age. Columns as in the German Minor tree. Row 10 of column 5 is a          #
+# 'what if'.                                                                            #
+# This file must load AFTER vu_german_minor_missions.txt (file order = stacking order). #
+# Modifiers: common/event_modifiers/vu_westphalian_mission_modifiers.txt                #
+# Text: localisation/vu/vu_westphalian_missions_l_english.yml                           #
+#########################################################################################
+
+##### 1 - TOWNS & TRADE #####
+vu_westphalian_series_1 = {
+
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = WES }
+	vu_wes_the_hellweg = {
+		icon = sources_of_trade
+		required_missions = { }
+		position = 21
+		trigger = {
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 15
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_hellweg
+				duration = 7300
+			}
+		}
+	}
+
+	vu_wes_the_max_clemens_canal = {
+		icon = levee_the_arno
+		required_missions = { vu_wes_the_hellweg }
+		position = 22
+		provinces_to_highlight = { province_id = 86 }
+		trigger = {
+			owns = 86
+			86 = { development = 20 }
+			years_of_income = 1
+		}
+		effect = {
+			86 = {
+				add_province_modifier = {
+					name = vu_wes_max_clemens_canal
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_wes_the_linen_halls = {
+		icon = saxon_manufacturing
+		required_missions = { vu_wes_the_max_clemens_canal }
+		position = 23
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 3
+				OR = {
+					trade_goods = cloth
+					trade_goods = wool
+					has_production_building_trigger = yes
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_linen_halls
+				duration = -1
+			}
+		}
+	}
+}
+
+##### 2 - GOVERNMENT #####
+vu_westphalian_series_2 = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = WES }
+	vu_wes_one_land_many_estates = {
+		icon = appease_the_estates
+		required_missions = { }
+		position = 21
+		trigger = {
+			stability = 1
+			NOT = { average_unrest = 1 }
+		}
+		effect = {
+			add_stability_or_adm_power = yes
+			add_country_modifier = {
+				name = vu_wes_one_land
+				duration = 7300
+			}
+		}
+	}
+
+	vu_wes_the_westphalian_landtag = {
+		icon = mission_noble_council
+		required_missions = { vu_wes_one_land_many_estates }
+		position = 22
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_wes_the_westphalian_landtag_tt
+				OR = {
+					estate_loyalty = {
+						estate = estate_nobles
+						loyalty = 60
+					}
+					estate_loyalty = {
+						estate = estate_church
+						loyalty = 60
+					}
+					estate_loyalty = {
+						estate = estate_burghers
+						loyalty = 60
+					}
+				}
+			}
+			adm_tech = 16
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_landtag
+				duration = 9125
+			}
+		}
+	}
+}
+
+##### 3 - MILITARY #####
+vu_westphalian_series_3 = {
+
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = WES }
+	vu_wes_bomben_bernd = {
+		icon = mission_cannons_firing
+		required_missions = { }
+		position = 21
+		trigger = {
+			artillery_fraction = 0.15
+			army_size_percentage = 0.9
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_bomben_bernd
+				duration = 9125
+			}
+		}
+	}
+
+	vu_wes_the_munster_citadel = {
+		icon = defend_the_city
+		required_missions = { vu_wes_bomben_bernd }
+		position = 22
+		provinces_to_highlight = { province_id = 86 }
+		trigger = {
+			owns = 86
+			86 = { fort_level = 2 }
+		}
+		effect = {
+			86 = {
+				add_province_modifier = {
+					name = vu_wes_munster_citadel
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_wes_the_circle_army = {
+		icon = mission_alliances
+		required_missions = { vu_wes_the_munster_citadel }
+		position = 23
+		trigger = {
+			OR = {
+				num_of_allies = 2
+				army_size_percentage = 1
+			}
+			army_tradition = 30
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_circle_army
+				duration = 9125
+			}
+		}
+	}
+}
+
+##### 4 - WEALTH & FAITH #####
+vu_westphalian_series_4 = {
+
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = WES }
+	vu_wes_baroque_munster = {
+		icon = versailles_palace
+		required_missions = { }
+		position = 21
+		provinces_to_highlight = { province_id = 86 }
+		trigger = {
+			owns = 86
+			86 = { development = 20 }
+			years_of_income = 0.5
+		}
+		effect = {
+			add_prestige = 10
+			86 = {
+				add_province_modifier = {
+					name = vu_wes_baroque_munster
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_wes_the_school_reform = {
+		icon = mission_early_modern_university
+		required_missions = { vu_wes_baroque_munster }
+		position = 22
+		trigger = {
+			adm_tech = 20
+			OR = {
+				has_adm_advisor_2 = yes
+				has_dip_advisor_2 = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_school_reform
+				duration = -1
+			}
+		}
+	}
+
+	vu_wes_the_university_of_munster = {
+		icon = leiden_university
+		required_missions = { vu_wes_the_school_reform }
+		position = 23
+		provinces_to_highlight = { province_id = 86 }
+		trigger = {
+			owns = 86
+			86 = { development = 25 }
+			has_institution = enlightenment
+		}
+		effect = {
+			86 = {
+				add_province_modifier = {
+					name = vu_wes_university_of_munster
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_wes_emancipation = {
+		icon = mission_hands_praying
+		required_missions = { vu_wes_the_university_of_munster }
+		position = 24
+		trigger = {
+			stability = 2
+			NOT = { average_unrest = 0 }
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_emancipation
+				duration = -1
+			}
+		}
+	}
+
+	vu_wes_industrial_westphalia = {
+		icon = mission_state_manufactories
+		required_missions = { vu_wes_emancipation }
+		position = 25
+		trigger = {
+			has_institution = industrialization
+			num_of_owned_provinces_with = {
+				value = 4
+				has_production_building_trigger = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_industrial_westphalia
+				duration = -1
+			}
+		}
+	}
+}
+##### 5 - POLITICS #####
+
+##### 5 - POLITICS #####
+vu_westphalian_series_5 = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = WES }
+	vu_wes_the_duchy_of_westphalia = {
+		icon = westphalian_conquest
+		required_missions = { }
+		position = 21
+		provinces_to_highlight = {
+			OR = {
+				area = westphalia_area
+				area = north_westphalia_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			westphalia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			north_westphalia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_duchy_of_westphalia
+				duration = 9125
+			}
+			weser_area = {
+				limit = {
+					NOT = { owned_by = ROOT }
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+
+	vu_wes_engern_and_eastphalia = {
+		icon = conquer_lower_saxony
+		required_missions = { vu_wes_the_duchy_of_westphalia }
+		position = 22
+		provinces_to_highlight = {
+			area = weser_area
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			weser_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_prestige = 15
+			braunschweig_area = {
+				limit = {
+					NOT = { owned_by = ROOT }
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			lower_saxony_area = {
+				limit = {
+					NOT = { owned_by = ROOT }
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+}
+
+vu_westphalian_series_2_b = {
+
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = WES }
+	vu_wes_the_end_of_serfdom = {
+		icon = vu_peasant_leader
+		required_missions = { vu_wes_the_westphalian_landtag }
+		position = 23
+		trigger = {
+			adm_tech = 22
+			NOT = { average_unrest = 1 }
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_end_of_serfdom
+				duration = -1
+			}
+		}
+	}
+
+	vu_wes_the_first_constitution = {
+		icon = reform_the_state
+		required_missions = { vu_wes_the_end_of_serfdom }
+		position = 24
+		trigger = {
+			has_institution = enlightenment
+			stability = 2
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_first_constitution
+				duration = -1
+			}
+		}
+	}
+
+	vu_wes_equal_before_the_law = {
+		icon = hand-picked_bureaucrats
+		required_missions = { vu_wes_the_first_constitution }
+		position = 25
+		trigger = {
+			adm_tech = 26
+			NOT = { corruption = 1 }
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_equal_before_the_law
+				duration = -1
+			}
+		}
+	}
+}
+##### 3 - MILITARY #####
+
+vu_westphalian_series_5_b = {
+
+	slot = 7
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = WES }
+	vu_wes_director_of_the_circle = {
+		icon = imperial_capitals
+		required_missions = { vu_wes_engern_and_eastphalia }
+		position = 23
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_wes_director_of_the_circle_tt
+				OR = {
+					is_part_of_hre = no
+					is_emperor = yes
+					emperor = {
+						has_opinion = {
+							who = ROOT
+							value = 100
+						}
+					}
+				}
+			}
+			diplomatic_reputation = 2
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_director_of_the_circle
+				duration = 9125
+			}
+		}
+	}
+
+	vu_wes_the_kingdom_of_westphalia = {
+		icon = regal_splendour
+		required_missions = { vu_wes_director_of_the_circle }
+		position = 24
+		trigger = {
+			total_development = 250
+			prestige = 40
+		}
+		effect = {
+			add_prestige = 25
+			add_country_modifier = {
+				name = vu_wes_kingdom_of_westphalia
+				duration = -1
+			}
+		}
+	}
+
+	vu_wes_westphalia_endures = { # what if
+		icon = all_bases_covered
+		required_missions = { vu_wes_the_kingdom_of_westphalia }
+		position = 25
+		trigger = {
+			is_year = 1815
+			is_subject = no
+			total_development = 300
+			army_size_percentage = 1
+		}
+		effect = {
+			add_prestige = 50
+			add_country_modifier = {
+				name = vu_wes_westphalia_endures
+				duration = -1
+			}
+		}
+	}
+}
+
+vu_westphalian_series_1_b = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = WES }
+	vu_wes_coal_of_the_ruhr = {
+		icon = mission_state_manufactories
+		required_missions = { vu_wes_the_linen_halls }
+		position = 24
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 2
+				OR = {
+					trade_goods = coal
+					trade_goods = iron
+				}
+			}
+		}
+		effect = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						trade_goods = coal
+						trade_goods = iron
+					}
+				}
+				add_province_modifier = {
+					name = vu_wes_ruhr_mines
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_wes_the_cologne_minden_railway = {
+		icon = mission_high_income
+		required_missions = { vu_wes_coal_of_the_ruhr }
+		position = 25
+		trigger = {
+			has_institution = industrialization
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 30
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_railway
+				duration = -1
+			}
+		}
+	}
+}
+##### 2 - GOVERNMENT #####
+
+vu_westphalian_series_3_b = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = WES }
+	vu_wes_the_westphalian_army = {
+		icon = professional_army
+		required_missions = { vu_wes_the_circle_army }
+		position = 24
+		trigger = {
+			army_size_percentage = 1
+			mil_tech = 24
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_westphalian_army
+				duration = -1
+			}
+		}
+	}
+
+	vu_wes_hold_the_rhine_and_the_weser = {
+		icon = protect_against_austria
+		required_missions = { vu_wes_the_westphalian_army }
+		position = 25
+		trigger = {
+			is_subject = no
+			army_tradition = 50
+			num_of_owned_provinces_with = {
+				value = 3
+				fort_level = 2
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_wes_hold_the_rivers
+				duration = -1
+			}
+		}
+	}
+}
+##### 4 - WEALTH & FAITH #####

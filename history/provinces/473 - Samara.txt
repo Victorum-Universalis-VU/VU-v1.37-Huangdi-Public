@@ -1,0 +1,54 @@
+#473 - Samara
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Samarkha"
+is_city = yes
+
+#Province Culture
+culture = kazani
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOG
+controller = BOG
+add_core = BOG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 2
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = KAZ
+	controller = KAZ
+	add_core = KAZ
+	remove_core = BOG
+} # VU revert to 1444 - DM

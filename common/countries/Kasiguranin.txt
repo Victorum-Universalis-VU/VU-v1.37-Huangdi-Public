@@ -1,0 +1,62 @@
+#KSG - Kasiguranin
+
+graphical_culture = polynesiangfx #asiangfx
+
+color = { 193  182  155 }
+
+historical_idea_groups = {
+	religious_ideas
+ 	agricultural_ideas
+ 	trade_ideas
+ 	fishing_ideas
+ 	court_ideas
+	humanist_ideas
+	indigenous_ideas
+	maritime_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = { #VU 2026-10-29: BORROWED - no Kasiguranin/Agta names are recorded; Tagalog datu names (nearest recorded neighbours) (replaces a copied Panay/Madja-as list)
+	"Lakandula #0" = 30
+	"Salalila #0" = 30
+	"Ache #0" = 30
+	"Sulayman #0" = 30
+	"Kalangitan #0" = -1
+}
+
+leader_names = {
+	Agung
+	Batara
+	Bima
+	Elok
+	Karna
+	Rimba
+	Saleh
+	Satria
+	Sentosa
+	Yuda
+}
+
+ship_names = {
+	Kulassein Pangutaran Panducan Marunggas Cap
+	Laparan Dammail Lapac Siasi Lungus Tapul 
+	Cabingaan Julu Pata Kalingalan Capual Bangalao
+	Simsa Balanguingle Bucutua Suluan
+}
+
+army_names = {
+	"Hukbo ng $PROVINCE$"
+}
+fleet_names = {
+	"Hukbong Dagat ng $PROVINCE$"
+}

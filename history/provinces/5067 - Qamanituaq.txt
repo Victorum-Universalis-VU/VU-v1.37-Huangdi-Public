@@ -1,0 +1,40 @@
+#5067 - Qamanituaq
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Qamani'tuaq"			#Only inland Inuit settlement surviving into modern times
+
+#Province Culture
+culture = inuit
+
+#Province Religion
+religion = totemism 
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 			#This was probably one of the if not the most populous Inuit groups, but still barely a 1/1/1 in dev terms
+base_production = 1 
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Natural Wonders
+add_permanent_province_modifier = {
+    name = aurora_borealis
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 1 
+native_ferocity = 1 
+native_hostileness = 3 

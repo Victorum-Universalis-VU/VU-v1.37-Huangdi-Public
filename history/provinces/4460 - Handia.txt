@@ -1,0 +1,39 @@
+#4460 - Handia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Handia"
+is_city = yes
+
+#Province Culture
+culture = korku
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = tea
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MLW
+controller = MLW
+add_core = MLW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+1444.11.11 = {
+	owner = HND
+	controller = HND
+	add_core = HND
+} # VU revert to 1444 (Sphinxy China)

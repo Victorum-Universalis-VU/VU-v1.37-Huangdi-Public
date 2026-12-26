@@ -1,0 +1,27 @@
+# 9031 - Dayangshuzhen
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4218; reverts to Sphinxy's 1444 data below.
+
+owner = KHA
+controller = KHA
+add_core = KHA
+add_core = KRC
+culture = chahar
+religion = tengri_pagan_reformed
+capital = "Dayangshuzhen"
+trade_goods = livestock
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = DGU
+	controller = DGU
+	add_core = DGU
+	remove_core = KHA
+	remove_core = KRC
+	culture = dagur
+} # VU revert to 1444 (Sphinxy China)

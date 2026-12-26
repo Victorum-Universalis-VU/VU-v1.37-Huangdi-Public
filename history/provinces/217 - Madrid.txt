@@ -1,0 +1,52 @@
+#217 - Madrid
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Madrid" 
+is_city = yes # Includes the population of Alcalá de Henares and Guadalajara, that at times were bigger than Madrid itself 
+
+#Province Culture
+culture = castillian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAS		#Juan II of Castile
+controller = CAS
+add_core = CAS
+
+#Claimants
+add_core = CIU
+add_core = TLD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4			#In 1444, Madrid was a minor power, with an estimated urban population of less than 3,000. Giving more dev later. Also changed vanilla event to give a dev boost
+base_production = 4
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+town_hall = yes
+marketplace = yes
+custom_house = yes
+cathedral = yes
+workshop = yes
+road_system = yes
+training_fields = yes
+barracks = yes

@@ -1,0 +1,74 @@
+#VU 2026-12: "Call to War" for players only. For the vanilla subject types (vassals, marches, colonies and so on) in
+#vu_subject_joins_war_when_near, which have no "Call the Banners" of their own. They have must_accept_cta_from_overlord = no,
+#because the AI would otherwise call its distant subjects too. AI overlords rely on vu_subject_join_near_war instead.
+#ROOT = the overlord, FROM = the subject.
+vu_call_subject_to_war = {
+	category = alliance
+	require_acceptance = no
+	is_visible = {
+		ai = no
+		FROM = {
+			is_subject_of = ROOT
+			is_vu_ToR_subject_type = no
+			vu_subject_joins_war_when_near = yes
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = {
+				FROM = {
+					liberty_desire = 50
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = {
+					NOT = { liberty_desire = 50 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_at_war = no
+			}
+			custom_trigger_tooltip = {
+				tooltip = ROOT_IS_NOT_AT_WAR_TT
+				is_at_war = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
+					is_at_war = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_AT_WAR_TT
+				FROM = {
+					is_at_war = no
+				}
+			}
+		}
+	}
+	on_accept = {
+		FROM = {
+			join_all_defensive_wars_of = ROOT
+		}
+		if = {
+			limit = {
+				is_in_war = {
+					attackers = ROOT
+				}
+			}
+			FROM = {
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+	}
+	on_decline = {
+	}
+	ai_will_do = {
+		# this is a trigger
+		always = no
+	}
+}

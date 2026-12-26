@@ -1,0 +1,39 @@
+#10333 - Sapi (split from 8630, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sapi"
+is_city = yes
+
+#Province Culture
+culture = bimanese
+
+#Province Religion
+religion = marapu
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = BMA
+controller = BMA
+add_core = BMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Natural Wonders
+
+1444.11.11 = {
+	religion = marapu
+} # Sphinxy's VU China Alpha

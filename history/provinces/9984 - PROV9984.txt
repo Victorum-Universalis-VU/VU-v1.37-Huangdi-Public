@@ -1,0 +1,23 @@
+# 9984 - PROV9984
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 534; reverts to Sphinxy's 1444 data below.
+
+owner = MAB
+controller = MAB
+add_core = MAB
+culture = malayalam
+religion = sunni
+capital = ""
+trade_goods = spices
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 4
+is_city = yes
+
+1444.11.11 = {
+	owner = KOC
+	controller = KOC
+	add_core = KOC
+	remove_core = MAB
+	religion = hinduism
+} # VU revert to 1444 (Sphinxy China)

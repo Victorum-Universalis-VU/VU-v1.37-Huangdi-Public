@@ -1,0 +1,29 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CALIPHAL CLAIMANT TRIGGERS
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+# Defines the set of powers that claimed or contested supreme
+# (caliphal) authority over the Ummah in their era. Used to wire
+# the internal rivalry between simultaneous claimants.
+#==========================================================
+
+vu_is_caliphal_claimant = {
+	OR = {
+		# Whoever actually holds a caliphate government reform
+		vu_is_ToR_caliphate = yes
+		# Historical claimant / contender dynasties & powers
+		tag = ABA  # Abbasids
+		tag = AMD  # Almohads
+		tag = AYY  # Ayyubids
+		tag = F4T  # Fatimids
+		tag = UMY  # Umayyad Caliphate (Córdoba)
+		tag = K4W  # Khwarazmia
+		tag = S3L  # Seljuks
+		tag = TIM  # Timurids
+		tag = ILK  # Ilkhanate
+		tag = MAM  # Mamluks
+		tag = TUR  # Ottomans
+		tag = MOR  # Morocco
+		tag = GRA  # Granada
+	}
+}

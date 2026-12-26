@@ -1,0 +1,40 @@
+#LDS - Leeds
+graphical_culture = westerngfx
+
+color = { 60  60  60 }
+
+historical_idea_groups = {
+	administrative_ideas
+	defensive_ideas
+	trade_ideas
+	economic_ideas
+	offensive_ideas
+	quality_ideas
+	expansion_ideas
+	influence_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Placeholder #0" = 100
+}
+
+leader_names = {
+	Albemarle Amherst Anson Buckingham Byron Beresford Benbow Blake Bedford Boscawen Cromwell Cornwallis Clive Cavendish Drake Essex Fairfax Frobisher Howard Hawke Hood Hastings Leicester Marlborough Northumberland Rodney Salisbury Somerset Suffolk Talbot Warwick Wolfe York
+}
+
+ship_names = {
+	"Royal Sovereign" Victory Britannia "Ark Royal" "Golden Hind" "Sovereign of the Seas" "Mary Rose" Triumph Defiance Revenge Vanguard Dreadnought Bellerophon Agamemnon Temeraire Warspite Centurion Resolution
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

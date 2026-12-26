@@ -1,0 +1,33 @@
+#3047 - St_Louis
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Ndar"
+
+#Province Culture
+culture = fulani
+
+#Province Religion
+religion = doondari #Fetishism
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JOL
+controller = JOL
+add_core = JOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 6 
+base_production = 6

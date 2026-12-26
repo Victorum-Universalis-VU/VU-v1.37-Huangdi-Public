@@ -1,0 +1,47 @@
+#3530 - Grossenhain
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Groﬂenhain"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MEI
+controller = MEI
+add_core = MEI
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = SAX
+	controller = SAX
+	add_core = SAX
+}

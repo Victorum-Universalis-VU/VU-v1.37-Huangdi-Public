@@ -1,0 +1,33 @@
+#7358 - Thies
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Thiès"
+
+#Province Culture
+culture = wolof
+
+#Province Religion
+religion = doondari #Fetishism
+
+#Province Trade Goods
+trade_goods = cloth		#gobelin weaving and animal trading
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JOL
+controller = JOL
+add_core = JOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2
+base_tax = 6 
+base_production = 6

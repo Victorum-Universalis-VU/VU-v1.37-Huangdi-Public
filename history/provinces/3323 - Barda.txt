@@ -1,0 +1,41 @@
+#3323 - Barda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Yevlax"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = azerbaijani
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = SRV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = QAR controller = QAR add_core = QAR add_local_autonomy = 60 }

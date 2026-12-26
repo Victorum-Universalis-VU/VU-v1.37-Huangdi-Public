@@ -1,0 +1,37 @@
+#8433 - Île de Ré
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Saint-Martin-de-Ré"
+is_city = yes
+
+#Province Culture
+culture = poitevin_culture
+
+#Province Religion
+religion = catholic 
+
+#Province Trade Goods
+trade_goods = seafood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = POI
+add_core = GUY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

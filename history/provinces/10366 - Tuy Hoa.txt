@@ -1,0 +1,45 @@
+#10366 - Tuy Hoa (split from 607, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tuy Hoa"
+is_city = yes
+
+#Province Culture
+culture = cham
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = CHA
+controller = CHA
+add_core = CHA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+
+1444.11.11 = {
+	religion = hinduism
+} # Sphinxy's VU China Alpha

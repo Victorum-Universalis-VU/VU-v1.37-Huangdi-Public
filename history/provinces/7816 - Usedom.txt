@@ -1,0 +1,46 @@
+#7816 - Usedom
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Usedom"
+is_city = yes
+
+#Province Culture
+culture = polabian_culture	#last remnants of slavic culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POM
+controller = POM
+add_core = POM
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1295.1.1 = {
+	owner = WOL
+	controller = WOL
+	add_core = WOL
+	remove_core = POM
+}	#Barnim II of Pomerania dies, killed by the husband of a woman he seduced. Pomerania fractures.
+1300.1.1 = {
+	culture = pommeranian #Added by SF in VU v1.37 Polabian Slavs had already been fully assimilated by the Germans.
+}

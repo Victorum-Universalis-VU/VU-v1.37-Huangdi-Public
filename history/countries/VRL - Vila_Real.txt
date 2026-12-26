@@ -1,0 +1,50 @@
+#VRL - Vila_Real
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+primary_culture = portugese
+religion = catholic
+#technology_group = western
+technology_group = portuguese_tech_group
+unit_type = western
+historical_friend = CAS
+#historical_friend = VRL #Note to self, declare no CB on day one!
+capital = 8094 #Vila Real
+national_focus = MIL
+
+#Estates
+change_estate_land_share = {
+    estate = estate_nobles
+    share = 20
+}
+change_estate_land_share = {
+    estate = estate_church
+    share = -10
+}
+
+#History by DM
+1437.1.1 = {
+    monarch = {
+        name = "Brites"
+        dynasty = "de Menezes"
+		birth_date = 1400.1.1
+        adm = 1
+        dip = 1
+        mil = 2
+        female = yes
+    }
+    heir = {
+        name = "Pedro"
+        monarch_name = "Pedro II"
+        dynasty = "de Menezes"
+        birth_date = 1425.1.1
+        death_date = 1499.1.1
+        claim = 75
+        adm = 4
+        dip = 3
+        mil = 5
+    }
+}
+
+#1422.1.1 = { leader = {	name = "Álvaro de Luna"	type = general	fire = 2	shock = 2	manuever = 3	siege = 0	death_date = 1453.6.2 } }
+

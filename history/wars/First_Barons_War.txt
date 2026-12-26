@@ -1,0 +1,137 @@
+#Victorum Universalis: First Barons War created by Darth Modus for VU v1.37.*
+name = "First Barons' War"
+war_goal = {
+    type = take_capital_barons_war
+    casus_belli = cb_first_barons_war
+    tag = ENG #VU: name the target - a take_capital war goal without a tag looks up a null capital (the 15 Scope.GetProvince errors)
+}
+
+#1215.5.3: War Begins. Uniquely targeted alliance activates alongside Welsh and Scottish co-belligerents.
+1215.5.3 = {
+    #Attackers: Rebel Earldoms, Rebel Marchers & Welsh Coalition
+    add_attacker = ENL #Earldom of Norfolk (War Leader - Kent/EKT & Gloucester/GLR are cores-only, not alive in 1215)
+    add_attacker = WNR #Earldom of Winchester
+    add_attacker = CL4 #House of Clare (Marcher Rebel)
+    add_attacker = BR0 #House of Braose (Marcher Rebel)
+    add_attacker = HFD #Earldom of Hereford (Henry de Bohun, Magna Carta surety / rebel)
+    add_attacker = MTF #Montfort (Simon de Montfort, rebel Earl of Leicester)
+    add_attacker = LDN #City of London (opened its gates and its money to the rebels, May 1215)
+    add_attacker = GND #Principality of Gwynedd
+    add_attacker = DEH #Principality of Deheubarth
+    add_attacker = PWF #Powys Fadog
+    add_attacker = PWY #Powys Wenwynwyn - Llywelyn's ally 1212 to winter 1215-16 (VU 2026-10-15: was a defender)
+    add_attacker = SCO #Kingdom of Scotland
+
+    #Defenders: Royalist Coalition, Marcher Loyalists & Crown Bishoprics
+    add_defender = ENG #Kingdom of England (War Leader)
+    add_defender = CST #Chester
+    add_defender = PEM #Pembroke (William Marshal, Earl of Pembroke / royalist regent)
+    add_defender = NTG #Nottingham - Sheriff Philip Marc held Nottingham Castle for King John
+    add_defender = DR8 #Derby - William de Ferrers, 4th Earl, royalist (warden of the Peak 1216, fought for the Crown at Lincoln 1217)
+    add_defender = M0R #Mortimer Lordship
+    add_defender = M0T #Monmouth Lordship
+    #add_defender = WMC #Lands they owned in 1215.5.3 are now under English rule.
+    add_defender = B0L #Abbey of St Albans (royal protection)
+    add_defender = B0W #Bishopric of Worcester
+    add_defender = SRY #Earldom of Surrey (Crown loyalist)
+    add_defender = ADL #Earldom of Arundel (Crown loyalist)
+}
+
+#NOTE: France does NOT join this war. Philip II Augustus never declared war on England - he
+#let his son and heir Prince Louis sail on the barons' invitation with a private host. The
+#French intervention is modelled instead as a 20,000-strong expeditionary army that lands on
+#the Isle of Thanet on 21 May 1216 and fights under the rebel banner - see the events
+#vu_barons_war_intro.2 / .3. The battles below therefore record the French host as Norfolk's.
+
+#1215.11.30: Siege of Rochester Castle concludes.
+1215.11.30 = {
+    battle = {
+        name = "Siege of Rochester"
+        location = 7440 #Kent / Rochester
+        attacker = {
+            commander = "John Plantagenet"
+            infantry = 8
+            losses = 10
+            country = ENG
+        }
+        defender = {
+            commander = "William d'Aubigny"
+            infantry = 1
+            losses = 95
+            country = ENL
+        }
+        result = yes
+    }
+}
+
+#1217.5.20: The Battle of Lincoln. Royalists route the French and Rebel Barons.
+1217.5.20 = {
+    battle = {
+        name = "Battle of Lincoln"
+        location = 243 #Lincolnshire
+        attacker = {
+            commander = "Thomas du Perche"
+            infantry = 6
+            losses = 40
+            country = ENL #Prince Louis' French expeditionary host, fighting under the baronial banner
+        }
+        defender = {
+            commander = "William Marshal"
+            infantry = 4
+            losses = 5
+            country = ENG
+        }
+        result = no
+    }
+}
+
+#1217.8.24: Battle of Sandwich. Hubert de Burgh destroys French reinforcements.
+1217.8.24 = {
+    battle = {
+        name = "Battle of Sandwich"
+        location = 2144 #Coast of Kent
+        attacker = {
+            commander = "Eustace the Monk"
+            infantry = 0
+            heavy_ship = 10
+            losses = 70
+            country = ENL #The French relief convoy, sailing for the barons
+        }
+        defender = {
+            commander = "Hubert de Burgh"
+            infantry = 0
+            heavy_ship = 4
+            losses = 10
+            country = ENG
+        }
+        result = no
+    }
+}
+
+#1217.9.11: Treaty of Lambeth / Treaty of Kingston. War ends cleanly.
+1217.9.11 = {
+    rem_attacker = ENL
+    rem_attacker = WNR
+    rem_attacker = CL4
+    rem_attacker = BR0
+    rem_attacker = HFD
+    rem_attacker = MTF
+    rem_attacker = LDN
+    rem_attacker = GND
+    rem_attacker = DEH
+    rem_attacker = PWF
+    rem_attacker = PWY
+    rem_attacker = SCO
+    rem_defender = ENG
+    rem_defender = CST
+    rem_defender = PEM
+    rem_defender = NTG
+    rem_defender = DR8
+    rem_defender = M0R
+    rem_defender = M0T
+    #rem_defender = WMC #Lands they owned in 1215.5.3 are now under English rule.
+    rem_defender = B0L
+    rem_defender = B0W
+    rem_defender = SRY
+    rem_defender = ADL
+}

@@ -1,0 +1,38 @@
+#3596 - Khorog
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Khorog"
+is_city = yes
+
+#Province Culture
+culture = pamiri
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = pottery		#poor region. Could be livestock or wool too
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = BDK controller = BDK add_core = BDK }

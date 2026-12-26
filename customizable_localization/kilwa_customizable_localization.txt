@@ -1,0 +1,135 @@
+defined_text = {
+	name = GetKilwaPossibleTradeAllyName1
+	random = no
+
+	text = {
+		localisation_key = POR
+		trigger = {
+			OR = {
+				exists = POR
+				if = { limit = { has_saved_global_event_target = kilwa_trade_ally } event_target:kilwa_trade_ally = {
+					tag = POR
+				} } else = { always = no }
+			}
+		}
+	}
+	text = {
+		localisation_key = FRA
+		trigger = {
+			always = yes
+		}
+	}
+}
+
+defined_text = {
+	name = GetKilwaPossibleTradeAllyAdj1
+	random = no
+
+	text = {
+		localisation_key = POR_ADJ
+		trigger = {
+			OR = {
+				exists = POR
+				if = { limit = { has_saved_global_event_target = kilwa_trade_ally } event_target:kilwa_trade_ally = {
+					tag = POR
+				} } else = { always = no }
+			}
+		}
+	}
+	text = {
+		localisation_key = FRA_ADJ
+		trigger = {
+			always = yes
+		}
+	}
+}
+
+defined_text = {
+	name = GetKilwaPossibleTradeAllyName2
+	random = no
+
+	text = {
+		localisation_key = SPA
+		trigger = {
+			OR = {
+				exists = SPA
+				if = { limit = { has_saved_global_event_target = kilwa_trade_ally } event_target:kilwa_trade_ally = {
+					tag = SPA
+				} } else = { always = no }
+			}
+		}
+	}
+	text = {
+		localisation_key = CAS
+		trigger = {
+			OR = {
+				exists = CAS
+				if = { limit = { has_saved_global_event_target = kilwa_trade_ally } event_target:kilwa_trade_ally = {
+					tag = CAS
+				} } else = { always = no }
+			}
+		}
+	}
+	text = {
+		localisation_key = GBR
+		trigger = {
+			OR = {
+				exists = GBR
+				if = { limit = { has_saved_global_event_target = kilwa_trade_ally } event_target:kilwa_trade_ally = {
+					tag = GBR
+				} } else = { always = no }
+			}
+		}
+	}
+	text = {
+		localisation_key = ENG
+		trigger = {
+			always = yes
+		}
+	}
+}
+
+defined_text = {
+	name = GetKilwaPossibleTradeAllyAdj2
+	random = no
+
+	text = {
+		localisation_key = SPA_ADJ
+		trigger = {
+			OR = {
+				exists = SPA
+				if = { limit = { has_saved_global_event_target = kilwa_trade_ally } event_target:kilwa_trade_ally = {
+					tag = SPA
+				} } else = { always = no }
+			}
+		}
+	}
+	text = {
+		localisation_key = CAS_ADJ
+		trigger = {
+			OR = {
+				exists = CAS
+				if = { limit = { has_saved_global_event_target = kilwa_trade_ally } event_target:kilwa_trade_ally = {
+					tag = CAS
+				} } else = { always = no }
+			}
+		}
+	}
+	text = {
+		localisation_key = GBR_ADJ
+		trigger = {
+			OR = {
+				exists = GBR
+				if = { limit = { has_saved_global_event_target = kilwa_trade_ally } event_target:kilwa_trade_ally = {
+					tag = GBR
+				} } else = { always = no }
+			}
+		}
+	}
+	text = {
+		localisation_key = ENG_ADJ
+		trigger = {
+			always = yes
+		}
+	}
+}

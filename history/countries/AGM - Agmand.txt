@@ -1,0 +1,79 @@
+#AGM - Agmand
+government = monarchy
+primary_culture = slovak
+add_accepted_culture = hungarian
+religion = catholic
+#technology_group = eastern
+technology_group = hungarian_tech_group
+unit_type = eastern
+capital = 7682 # Kralovsky Chlmec
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent seigneurial barony
+    # of Agmand (Krá?ovský Chlmec / Bodrog region) under your Barony standard (Rank 2).
+    # Instantiating line 4 of your master reference matrix:
+    add_government_reform = vu_eue_barony_reform
+    government_rank = 2 # Barony Tier
+
+    historical_rival = ADS # Andrassy / Immediate regional competitor contesting Upper Hungarian estates
+    historical_rival = UNG # Ung / Neighboring Slovak-Rus marcher lordship competing for trade routes
+    historical_friend = HUN # Hungary / Core protective crown anchor and sovereign dynastic ally
+
+    monarch = {
+        name = "Peter"
+        monarch_name = "Peter I"
+        dynasty = "Agmánd" # Ancient historical kindred (genus Agmánd) active in Upper Hungary
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 4 # Shrewd negotiator maintaining vital salt trade links across the Bodrog lowlands
+        mil = 3
+    }
+    heir = {
+        name = "Miklós"
+        monarch_name = "Miklós I"
+        dynasty = "Agmánd"
+        birth_date = 1202.1.1
+        death_date = 1262.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Bodrog Marsh Captain"
+        type = general
+        manuever = 4 # Exceptional operational navigation through tricky river wetlands and swamp passes
+        fire = 1
+        shock = 4 # Capable shock vanguard commander seasoned by local border actions
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Barony configuration carries over automatically to the 1444 start date.
+    historical_rival = BOH # Bohemia / Strategic focus to shield the region from Hussite raiding companies
+    historical_friend = HUN # Hungary / Core royal dynastic alignment with the Hungarian crown preserved
+
+    monarch = {
+        name = "László"
+        monarch_name = "László I"
+        dynasty = "Agmánd"
+        birth_date = 1395.1.1
+        adm = 4 # Astute domestic manager who expanded estate registries and fortified town defenses
+        dip = 3
+        mil = 4 # Experienced marcher commander veteran safeguarding critical lowland river crossings
+    }
+    heir = {
+        name = "György"
+        monarch_name = "György I"
+        dynasty = "Agmánd"
+        birth_date = 1422.1.1
+        death_date = 1481.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

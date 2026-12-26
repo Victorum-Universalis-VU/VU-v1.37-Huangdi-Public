@@ -1,0 +1,90 @@
+#CUM - Cumania
+government = monarchy
+technology_group = hungarian_tech_group
+unit_type = eastern
+primary_culture = cuman
+religion = catholic
+capital = 4126 #Kiksunsag
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Cumania at this date exists as a powerful independent
+    # nomadic confederation of clans, rather than a sedentary western-style Duchy.
+    # Utilizing line 1 of your master sheet (Independent Clan / Lordship Tier):
+    add_government_reform = vu_eue_marquisate_reform
+    government_rank = 5 # Marquisate Tier (Hungarian marquisate subject)
+
+    historical_rival = RUS # Rus Principalities / Fragmented eastern competitive target and border rival
+    historical_rival = BUL # Tsardom of Bulgaria / Southern Balkan competitor pressing the Danube
+    historical_friend = HUN # Kingdom of Hungary / Strategic western asylum anchor and diplomatic partner
+
+    monarch = {
+        name = "Kotyan"
+        monarch_name = "Kotyan I"
+        dynasty = "Sutoyevich"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Two-Geron"
+        monarch_name = "Two-Geron I"
+        dynasty = "Sutoyevich"
+        birth_date = 1205.1.1
+        death_date = 1262.1.1
+        claim = 100
+        adm = 2
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Kotyan Khan"
+        type = general
+        manuever = 5 # Elite operational mobility across open steppe corridors and river wetlands
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CORRECTION: By 1444, Cumania no longer exists as a sovereign state or independent Duchy.
+    # Following the Mongol invasions, the Cumans fled into Hungary, settling in autonomous, non-feudal regions
+    # (Kunság / Kiskunság) where they served as specialized crown soldiers. To accurately represent this highly
+    # dependent, integrated crown autonomy under Hungary within your master sheet, it uses the subject format:
+    add_government_reform = vu_eue_lordship_reform
+    set_government_rank = 1 # Subject Autonomy / Captaincy-General Tier
+
+    historical_rival = TUR # Ottoman Empire / Active defensive frontier focus to repel Islamic expansion
+    historical_friend = HUN # Kingdom of Hungary / The historical sovereign overlord holding the crown rights
+
+    monarch = {
+        name = "Mihaly"
+        monarch_name = "Mihaly I"
+        dynasty = "Olahi"
+        birth_date = 1405.3.12
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Janos"
+        monarch_name = "Janos I"
+        dynasty = "Olahi"
+        birth_date = 1430.1.1
+        death_date = 1493.5.12
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Kunsag Horse Captain"
+        type = general
+        manuever = 5 # Preserving exceptional light cavalry operational reconnaissance movement
+        fire = 2
+        shock = 4
+        siege = 1
+    }
+}

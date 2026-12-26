@@ -1,0 +1,121 @@
+#MDC - Miranda del Castanar
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = castillian
+capital = 3431 #Miranda del Castanar
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce local border disputes over the Sierra de Francia logging and grazing rights
+    historical_rival = CRG #Ciudad Rodrigo / Competitive western Leonese frontier outpost
+    historical_rival = BNV #Benavente / Neighboring northern comtal rival
+    historical_friend = LON #Kingdom of León / Sovereign liege lord and primary protector
+
+    #Ruler: Gomez I (Gómez Flores, foundational Alcaide anchoring early fortress lines)
+    monarch = {
+        name = "Gomez"
+        monarch_name = "Gomez I"
+        dynasty = "Flores"
+        birth_date = 1176.4.15
+        adm = 3 #Focused on repopulating the mountain valleys and setting early municipal codes
+        dip = 3 #Adept at securing royal administrative backing against neighboring garrisons
+        mil = 4 #Capable marcher lord veteran in building fortified stone tower keeps and ramparts
+    }
+
+    #Queen Consort: Doña Mayor (Ties to prominent local regional Leonese land-owning lines)
+    queen = {
+        country_of_origin = MDC
+        name = "Mayor"
+        dynasty = "Flores"
+        birth_date = 1184.9.12
+        death_date = 1243.11.20
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Fortun (Groomed successor trained extensively in mountain pass garrison logistics)
+    heir = {
+        name = "Fortun"
+        monarch_name = "Fortun I"
+        dynasty = "Flores"
+        birth_date = 1202.1.1
+        death_date = 1258.5.14
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding early village settlement boundaries
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Gómez Flores personally leading localized sierra vanguard defense forces
+    leader = {
+        name = "Gomez Flores"
+        type = general
+        manuever = 4 #Superb operational movement through rugged mountain passes and rocky cliffs
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the volatile high-stakes noble struggles for Castilian court dominance
+    historical_rival = ABL #House of Alba / Direct competitive neighbor and court-faction rival
+    historical_friend = CAS #Kingdom of Castile / Major ancestral protector and sovereign anchor
+
+    #Ruler: Pedro I (Pedro de Zúñiga, legendary 1st Count of Miranda del Castañar)
+    monarch = {
+        name = "Pedro"
+        monarch_name = "Pedro I"
+        dynasty = "de Zuniga"
+        birth_date = 1384.1.1
+        adm = 4 #Astute financial lord who built extensive estate registries and enhanced local walls
+        dip = 4 #Shrewd court player who successfully elevated the manor into a grand comtal seat
+        mil = 4 #Experienced military commander veteran in leading elite frontline troops
+    }
+
+    #Queen Consort: Juana de Leiva (Bringing vital political weight and high-tier noble backing)
+    queen = {
+        country_of_origin = CAS
+        name = "Juana"
+        dynasty = "de Leiva"
+        birth_date = 1400.5.10
+        death_date = 1456.11.2
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Álvaro (The future Álvaro de Zúñiga, 2nd Count, ensuring stable lineage continuity)
+    heir = {
+        name = "Alvaro"
+        monarch_name = "Alvaro I"
+        dynasty = "de Zuñiga"
+        birth_date = 1415.3.12
+        death_date = 1488.4.19
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier royal council jurisprudence
+        mil = 4 #Trained extensively in operational frontier warfare and fortress logistics
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Pedro de Zúñiga active in the field to protect the house's critical mountain pass corridors
+    leader = {
+        name = "Pedro de Zuniga"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander specialized in narrow bottleneck pass defenses
+        siege = 2
+    }
+}

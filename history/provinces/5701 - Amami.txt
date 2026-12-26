@@ -1,0 +1,33 @@
+#5701 - Amami
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Amami"
+is_city = yes
+
+#Province Culture
+culture = vu_ryukyuan
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = silk #Known for producing traditional mud-dyed silk textile on Amami shima dating back over 1,300 years and is considered one of the finest textiles in the world. - SF
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RYU
+controller = RYU
+add_core = RYU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

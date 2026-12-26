@@ -1,0 +1,202 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - FIRST BARONS' WAR OUTCOME EVENTS
+#==========================================================
+# Fired via on_war_won / on_war_lost when ENG fights EKT
+# England wins -> barons return to English fold + Magna Carta fires
+# England loses -> barons gain independence with unlocked reforms
+namespace = vu_barons_war_outcome
+
+#------------------------------------------------------------
+# EVENT 1: ENGLAND WINS - The Crown Triumphs
+# ROOT = ENG, fires after winning war against EKT's coalition
+#------------------------------------------------------------
+country_event = {
+    id = vu_barons_war_outcome.1
+    title = vu_barons_war_outcome.1.t
+    desc = vu_barons_war_outcome.1.d
+    picture = VU_MAGNA_CARTA_SIGNING_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = ENG
+        has_country_flag = vu_barons_war_active
+    }
+
+    option = {
+        name = vu_barons_war_outcome.1.a
+        ai_chance = { factor = 100 }
+
+        add_prestige = 20
+        add_legitimacy = 15
+        clr_country_flag = vu_barons_war_active
+
+        # INSERT YOUR REVAL LINE HERE:
+        # Instantly shatters the 5k force limit ceiling when this victory event fires
+        remove_country_modifier = vu_barons_war_military_collapse
+
+        # Re-subjugate the defeated rebels as English feudal subjects matching their government rank.
+        # The rebel earldoms, the Gloucester lordship and the Marcher houses return to the English fold;
+        # the Welsh principalities return as Anglo-Welsh Principalities. Loyalist defenders are untouched.
+        vu_barons_resubjugate = { who = ENL } # Earldom of Norfolk
+        vu_barons_resubjugate = { who = BR0 } # House of Braose (Marcher rebel)
+        vu_barons_resubjugate = { who = CL4 } # House of Clare (Marcher rebel)
+        vu_barons_resubjugate = { who = DEH } # Principality of Deheubarth (Welsh)
+        vu_barons_resubjugate = { who = GLR } # Gloucester Lordship
+        vu_barons_resubjugate = { who = GND } # Principality of Gwynedd (Welsh)
+        vu_barons_resubjugate = { who = PWF } # Powys Fadog (Welsh)
+        vu_barons_resubjugate = { who = WNR } # Earldom of Winchester
+
+        # Simon de Montfort is defeated and pardoned: his rebel county of Montfort is reconstituted
+        # as the Earldom of Leicester and returned to the English fold (same man, MTF -> LCT).
+        if = {
+            limit = { 
+                exists = MTF  
+                NOT = { 
+                    exists = LCT 
+                } 
+            }
+            MTF = { 
+                change_tag = LCT 
+            }
+            vu_barons_resubjugate = { 
+                who = LCT 
+            }
+        }
+
+        # Fire the Magna Carta signing event
+        country_event = {
+            id = vu_magna_carta.1
+            days = 30
+        }
+    }
+}
+
+#------------------------------------------------------------
+# EVENT 2: ENGLAND LOSES - The Barons Are Victorious
+# ROOT = ENG, fires after losing war to EKT's coalition
+#------------------------------------------------------------
+country_event = {
+    id = vu_barons_war_outcome.2
+    title = vu_barons_war_outcome.2.t
+    desc = vu_barons_war_outcome.2.d
+    picture = VU_BARONS_WAR_INTRO_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = ENG
+        has_country_flag = vu_barons_war_active
+    }
+
+    option = {
+        name = vu_barons_war_outcome.2.a
+        ai_chance = { factor = 100 }
+
+        add_prestige = -30
+        add_legitimacy = -30
+        add_stability = -2
+        clr_country_flag = vu_barons_war_active
+        set_country_flag = vu_england_lost_barons_war
+
+        # Earldom rebels become fully independent with unlocked tier reform
+        if = {
+            limit = { exists = EKT }
+            EKT = {
+                grant_independence = yes
+                add_government_reform = vu_unlocked_eue_county_reform
+                add_prestige = 25
+            }
+        }
+        if = {
+            limit = { exists = ENL }
+            ENL = {
+                grant_independence = yes
+                add_government_reform = vu_unlocked_eue_county_reform
+                add_prestige = 15
+            }
+        }
+        if = {
+            limit = { exists = WNR }
+            WNR = {
+                grant_independence = yes
+                add_government_reform = vu_unlocked_eue_county_reform
+                add_prestige = 15
+            }
+        }
+        if = {
+            limit = { exists = GLR }
+            GLR = {
+                grant_independence = yes
+                add_government_reform = vu_unlocked_eue_county_reform
+                add_prestige = 15
+            }
+        }
+        # Lordship rebels gain independence with lordship-tier reform
+        if = {
+            limit = { exists = CL4 is_subject = yes }
+            CL4 = {
+                grant_independence = yes
+                add_government_reform = vu_unlocked_eue_county_reform
+            }
+        }
+        if = {
+            limit = { exists = BR0 is_subject = yes }
+            BR0 = {
+                grant_independence = yes
+                add_government_reform = vu_unlocked_eue_lordship_reform
+            }
+        }
+        if = {
+            limit = { exists = HFD is_subject = yes }
+            HFD = {
+                grant_independence = yes
+                add_government_reform = vu_unlocked_eue_lordship_reform
+            }
+        }
+        # Welsh allies of the winning barons' side gain full independence
+        if = {
+            limit = { exists = DEH is_subject = yes }
+            DEH = {
+                grant_independence = yes
+                add_prestige = 15
+            }
+        }
+        if = {
+            limit = { exists = PWF is_subject = yes }
+            PWF = {
+                grant_independence = yes
+                add_prestige = 10
+            }
+        }
+
+        # Gwynedd and Montfort fought in the coalition and walk away free men too.
+        if = {
+            limit = { exists = GND is_subject = yes }
+            GND = {
+                grant_independence = yes
+                add_prestige = 20
+            }
+        }
+        if = {
+            limit = { exists = MTF is_subject = yes }
+            MTF = {
+                grant_independence = yes
+                add_government_reform = vu_unlocked_eue_county_reform
+                add_prestige = 15
+            }
+        }
+
+        # England suffers further isolation - papal interdict triggers
+        add_country_modifier = {
+            name = vu_tyrannical_royal_isolation
+            duration = 1825
+        }
+        country_event = {
+            id = vu_papal_interdict.1
+            days = 90
+        }
+    }
+}

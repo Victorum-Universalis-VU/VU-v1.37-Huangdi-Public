@@ -1,0 +1,38 @@
+#7500 - Winschoten
+
+#Winschoten
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Winschoten"
+is_city = yes
+
+#Province Culture
+culture = ger_east_frisian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = EFR
+controller = EFR
+add_core = EFR
+
+#Claimants
+add_claim = GRN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

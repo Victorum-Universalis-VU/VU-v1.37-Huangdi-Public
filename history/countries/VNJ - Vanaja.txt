@@ -1,0 +1,30 @@
+#VNJ - Vanaja
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = scandinavian_tech_group
+unit_type = western
+religion = catholic
+primary_culture = finnish
+add_accepted_culture = swedish
+capital = 7805	# Vanaja
+
+#History by DM
+
+#History by DM
+1215.5.3 = {
+	# Finnish and pagan in 1215; Christianised by the Swedish crusades.
+	# The undated block above is the 1444 truth and is restored below.
+	government = monarchy
+	add_government_reform = vu_unlocked_baltic_pagan_chiefdom_reform
+	government_rank = 1 #Lordship - a pagan tribal chiefdom
+	religion = finnish_pagan_reformed
+}
+
+1444.11.11 = {
+	# Restore the 1444 truth.
+	government = monarchy
+	set_government_rank = 6
+	religion = catholic
+}

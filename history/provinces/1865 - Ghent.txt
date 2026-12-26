@@ -1,0 +1,44 @@
+#1865 - Ghent
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Ghent"
+
+#Province Culture
+culture = ger_flemish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth			#Major cloth center. synonymous with cloth production. Possible province modifier
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FLA
+controller = FLA
+add_core = FLA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 15			#Called the 2nd largest city outside Italy (after Paris) in 1200, with around 65,000 inhabitants. Despite being overtaken by neighbouring Bruges for most of the 13th through 15th centuries, it remained one of the 20 largest cities in Europe for most of the period, and economically, it was even richer than its population suggests.
+base_production = 15
+base_manpower = 7
+
+#Commerce
+center_of_trade = 4
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_4
+    duration = -1
+}

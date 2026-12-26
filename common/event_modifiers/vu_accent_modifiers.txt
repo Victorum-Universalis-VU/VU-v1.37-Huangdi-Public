@@ -1,0 +1,122 @@
+#VU 2026-10-29 - English accents as province modifiers (Modus: accents are modifiers, not cultures). Icons: gfx/interface/ideas_EU4/vu_accent_<x>.dds
+
+vu_accent_cockney = {
+	picture = "vu_accent_cockney"
+}
+
+vu_accent_brummie = {
+	picture = "vu_accent_brummie"
+}
+
+vu_accent_mancunian = {
+	local_unrest = 1 #the North was never easy for southern lords (VU design)
+	picture = "vu_accent_mancunian"
+}
+
+vu_accent_liverpudlian = {
+	local_unrest = 1 #the North was never easy for southern lords (VU design)
+	picture = "vu_accent_liverpudlian"
+}
+
+vu_accent_geordie = {
+	local_unrest = 1 #the North was never easy for southern lords (VU design)
+	picture = "vu_accent_geordie"
+}
+
+vu_accent_west_country = {
+	picture = "vu_accent_west_country"
+}
+
+vu_accent_yorkshire = {
+	picture = "vu_accent_yorkshire"
+}
+
+vu_accent_estuary_english = {
+	picture = "vu_accent_estuary_english"
+}
+
+vu_accent_wessexian = {
+	picture = "vu_accent_wessexian"
+}
+
+vu_accent_east_anglian = {
+	picture = "vu_accent_east_anglian"
+}
+
+vu_accent_midlander = {
+	picture = "vu_accent_midlander"
+}
+
+vu_accent_chestarian = {
+	picture = "vu_accent_chestarian"
+}
+
+vu_accent_lancastrian = {
+	picture = "vu_accent_lancastrian"
+}
+
+vu_accent_oxonian = {
+	picture = "vu_accent_oxonian"
+}
+
+vu_accent_berkshirite = {
+	picture = "vu_accent_berkshirite"
+}
+
+vu_accent_lincolnite = {
+	picture = "vu_accent_lincolnite"
+}
+
+vu_accent_lutonian = {
+	picture = "vu_accent_lutonian"
+}
+
+vu_accent_buckinghamite = {
+	picture = "vu_accent_buckinghamite"
+}
+
+vu_accent_bedfordian = {
+	picture = "vu_accent_bedfordian"
+}
+
+vu_accent_cotswoldian = {
+	picture = "vu_accent_cotswoldian"
+}
+
+vu_accent_gloucesterians = {
+	picture = "vu_accent_gloucesterians"
+}
+
+vu_accent_northumbrian = { #the old Northumbrian speech of the North-East
+	local_unrest = 1 #the North was never easy for southern lords (VU design)
+	picture = "vu_accent_northumbrian"
+}
+
+vu_accent_cumbrian = { #the speech of the Cumbrian fells
+	local_unrest = 1 #the North was never easy for southern lords (VU design)
+	picture = "vu_accent_cumbrian"
+}
+
+vu_accent_dixie = { #Southern American English - set by the colonial divergence events (VU_COL_Events.03)
+	picture = "vu_accent_dixie"
+}
+
+vu_accent_pembrokeshire = { #Little England beyond Wales (south Pembrokeshire)
+	picture = "vu_accent_pembrokeshire"
+}
+
+vu_accent_andalucian = { #Andalusian Spanish - Castilian of the 13th-century repopulation of Andalusia
+	picture = "vu_accent_andalucian"
+}
+
+vu_accent_murcian = { #Murcian Spanish - the speech of the old Kingdom of Murcia
+	picture = "vu_accent_murcian"
+}
+
+vu_accent_ilonggo = { #Ilonggo Hiligaynon - the speech of Iloilo, Panay and Guimaras
+	picture = "vu_accent_ilonggo"
+}
+
+vu_accent_negrense = { #Negrense Hiligaynon - the speech of Negros Occidental
+	picture = "vu_accent_negrense"
+}

@@ -1,0 +1,23 @@
+#SUL - Sulu
+government = monarchy
+add_government_reform = unlocked_islamic_sultanate_reform
+government_rank = 6 #Sultanate
+technology_group = chinese
+religion = sunni
+primary_culture = tausug
+capital = 651	# Jolo
+religious_school = shafii_school
+
+#History by DM
+1405.1.1 = {
+	monarch = {
+		name = "Sharif ul Hashim"
+		dynasty = "Adinda"
+		culture = malayan
+		religion = sunni
+		dip = 3
+		adm = 3
+		mil = 1
+	}
+	add_piety = -0.15
+}

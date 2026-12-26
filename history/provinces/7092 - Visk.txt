@@ -1,0 +1,37 @@
+#7092 - Visk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Visk"
+is_city = yes
+
+#Province Culture
+culture = rusyn
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN
+add_core = HUN
+
+#Claimants
+add_core = UHU
+add_core = BCZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

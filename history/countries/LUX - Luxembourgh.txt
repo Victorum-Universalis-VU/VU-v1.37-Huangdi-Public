@@ -1,0 +1,65 @@
+#LUX - Luxembourg
+government = monarchy
+add_government_reform = vu_unlocked_eue_principality_reform #Was feudalism_reform
+government_rank = 7 #Duchy
+primary_culture = luxembourgish
+add_accepted_culture = wallonian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 94	# Luxembourg
+
+#History by DM
+#History by DM
+1215.5.3 = {
+	# ERMESINDE II, COUNTESS OF LUXEMBOURG 1197-1247 -- fifty years of it. She married
+	# Waleran of Limburg in 1214, the year before this bookmark.
+	monarch = {
+		name = "Ermesinde"
+		monarch_name = "Ermesinde II"
+		dynasty = "van Namen"
+		birth_date = 1186.1.1
+		death_date = 1247.1.1
+		female = yes
+		adm = 5
+		dip = 4
+		mil = 2
+	}
+}
+
+1388.1.1 = {
+	monarch = {
+		name = "Jobst I"
+		dynasty = "von Luxemburg"
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}
+
+1390.11.1 = {
+	heir = {
+		name = "Elisabeth"
+		monarch_name = "Elisabeth"
+		dynasty = "von Luxemburg"
+		birth_date = 1390.11.1
+		death_date = 1451.8.3
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 1
+		female = yes
+	}
+}
+
+1415.1.1 = {
+	monarch = {
+		name = "Elisabeth I"
+		dynasty = "von Luxemburg"
+		adm = 2
+		dip = 2
+		mil = 1
+		female = yes
+	}
+}

@@ -1,0 +1,40 @@
+#AML - Amalfi
+graphical_culture = westerngfx
+
+color = { 0  120  180 }
+
+historical_idea_groups = {
+	administrative_ideas
+	defensive_ideas
+	trade_ideas
+	economic_ideas
+	offensive_ideas
+	quality_ideas
+	expansion_ideas
+	influence_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Placeholder #0" = 100
+}
+
+leader_names = {
+	Visconti Sforza Gonzaga Malatesta "della Scala" Orsini Colonna Doria Farnese "d'Este" "de' Medici" Borgia Carafa Pico
+}
+
+ship_names = {
+	"San Marco" "La Serenissima" "Il Leone" "Santa Lucia" "San Giorgio" "La Fortuna" "Il Trionfo" "Santa Caterina" "La Gloria" "San Teodoro" "L'Aquila" "La Vittoria" "Il Galeone" "Santa Maria"
+}
+
+army_names = {
+	"Armata di $PROVINCE$"
+}
+fleet_names = {
+	"Flotta di $PROVINCE$"
+}

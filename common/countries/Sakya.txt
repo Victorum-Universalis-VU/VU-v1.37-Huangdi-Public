@@ -1,0 +1,50 @@
+#SKY - Sakya
+#VU 2026-10-28 - Tibet 1215 tag.
+
+graphical_culture = asiangfx
+
+color = { 170 60 60 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = {
+	"Drakpa Gyaltsen #0" = 40
+	"Kunga Gyaltsen #0" = 40
+	"Sonam Tsemo #0" = 40
+	"Kunga Nyingpo #0" = 20
+	"Drogon Chogyal Phagpa #0" = 20
+	"Dharmapala #0" = 20
+	"Sangpopal #0" = 20
+	"Danyi Chenpo #0" = 20
+	"Lodro Gyaltsen #0" = 20
+	"Kunga Lodro #0" = 20
+}
+
+leader_names = {
+	Khon Sakya Shakya Sangpo Ponchen Kunga Zangpo Shang Tsun Ga Anglen Wangtson Changchub Rinchen Drakpa Sonam Lodro Gyaltsen Namkha Tenpa Choje
+}
+
+ship_names = {
+	"Lhasa" "Sakya" "Drikung" "Tsang" "Yarlung" "Kailash" "Manasarovar" "Tsangpo" "Namtso" "Yamdrok" "Chomolungma" "Garuda" "Snow Lion" "Dorje" "Padma" "Tara" "Manjushri" "Avalokita" "Vajrapani" "Ratna"
+}

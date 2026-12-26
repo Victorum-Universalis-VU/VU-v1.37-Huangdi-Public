@@ -1,0 +1,47 @@
+#325 - Kastamonu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kastamonu"
+is_city = yes
+
+#Province Culture
+culture = turkish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = lumber #Black Sea region is a forest area PREVIOUS VERSION wine No particular reason, though there are many trees and orchards around here
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CND
+controller = CND
+add_core = CND
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { 
+	owner = CHB 
+	controller = CHB 
+	add_core = CHB 
+} # Chobanid territorial lands - By San Felipe
+1444.11.11 = { 
+	owner = CND 
+	controller = CND 
+	add_core = CND 
+} # Candar territorial lands - By San Felipe

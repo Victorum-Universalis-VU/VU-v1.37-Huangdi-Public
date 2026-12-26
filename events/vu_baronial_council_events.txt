@@ -1,0 +1,71 @@
+#####################################################################
+# VU Baronial Council meeting events - ENGLAND, 1215-1265 (Darth Modus, 2026-10-14).
+# Fired by the vu_baronial_council_mechanic council buttons. Player-only flavour (the mechanic
+# buttons are ai_chance factor 0). Each gives a small extra choice on top of the 10-year council
+# session modifier already added by the interaction. Era: Magna Carta to Montfort's Parliament.
+#####################################################################
+
+namespace = vu_baronial_council
+
+# Grant an Aid - the king asks the Great Council for money.
+country_event = {
+	id = vu_baronial_council.1
+	title = vu_baronial_council.1.t
+	desc = vu_baronial_council.1.d
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_baronial_council.1.a		# a scutage on the knights' fees
+		add_treasury = 50
+		add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+	}
+	option = {
+		name = vu_baronial_council.1.b		# a tallage on the royal demesne and the towns
+		add_treasury = 40
+		add_estate_loyalty = { estate = estate_burghers loyalty = -5 }
+	}
+}
+
+# Confirm the Charter - the barons demand the Charter be confirmed under the king's seal.
+country_event = {
+	id = vu_baronial_council.2
+	title = vu_baronial_council.2.t
+	desc = vu_baronial_council.2.d
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_baronial_council.2.a		# reissue the Great Charter
+		add_stability = 1
+	}
+	option = {
+		name = vu_baronial_council.2.b		# and grant the Charter of the Forest with it (1217)
+		add_legitimacy = 5
+		add_prestige = 5
+		add_estate_loyalty = { estate = estate_nobles loyalty = 5 }
+	}
+}
+
+# Summon the Feudal Host - the king calls out his tenants-in-chief.
+country_event = {
+	id = vu_baronial_council.3
+	title = vu_baronial_council.3.t
+	desc = vu_baronial_council.3.d
+	picture = LAND_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_baronial_council.3.a		# forty days' service from every knight
+		add_manpower = 1
+		add_army_tradition = 5
+	}
+	option = {
+		name = vu_baronial_council.3.b		# take scutage instead, and hire soldiers
+		add_treasury = 30
+		add_mil_power = 15
+	}
+}

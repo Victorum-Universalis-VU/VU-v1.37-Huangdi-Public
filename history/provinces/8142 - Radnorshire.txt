@@ -1,0 +1,49 @@
+#8142 - Radnor
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Radnor"
+is_city = yes
+
+#Province Culture
+culture = celtic_welsh_culture #Was welsh
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock #lots of quarries as well so that could work
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PWY
+controller = PWY
+add_core = PWY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = WMC 
+	controller = WMC 
+	add_core = WMC 
+	add_core = ENG
+	add_core = WLS 
+} # Welsh Marches territory - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ENG
+}

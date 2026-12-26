@@ -1,0 +1,41 @@
+#3262 - Karachay
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Karachai"
+is_city = yes
+
+#Province Culture
+culture = karachay
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = CIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = QRC controller = QRC add_core = QRC add_local_autonomy = 60 }

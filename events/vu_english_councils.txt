@@ -1,0 +1,121 @@
+namespace = vu_english_councils
+
+########################################################################################
+# ENGLAND'S COUNCILS - advisory events (Darth Modus, 2026-10-30; ONE CHAIN since 2026-10-31:
+# King's Council -> Council of 15 -> Parliament -> Privy Council -> Cabinet Council -> Cabinet)
+#
+# DON'T RAILROAD (Modus, 2026-10-14): these events only ADVISE. Each tells the player that a new
+# council can now be formed and why, and unlocks its DECISION (decisions/vu_english_council_decisions.txt),
+# which is open only inside its historical window. The player may never take it; the AI takes it.
+#
+#  .4 1258  The Provisions of Oxford           -> "Accept the Council of Fifteen" (1258-1340)
+#  .1 1406  The Commons name the King's Council -> "Swear the Privy Council"      (1406-1540)
+#  .2 1688  Great Britain: the Cabinet Council  -> "Form the Cabinet Council"     (1688-1800)
+#  .3 1721  United Kingdom: Walpole's Cabinet   -> "Form the Cabinet"             (1721-1900)
+########################################################################################
+
+country_event = {
+	id = vu_english_councils.1
+	title = "vu_english_councils.1.t"
+	desc = "vu_english_councils.1.d"
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		has_reform = vu_eng_parliament_reform #VU 2026-10-31: the Privy Council follows the Parliament stage
+		is_year = 1406
+		NOT = { has_country_flag = vu_eng_privy_council_advised }
+	}
+
+	option = {
+		name = "vu_english_councils.1.a"
+		hidden_effect = { set_country_flag = vu_eng_privy_council_advised }
+	}
+}
+
+country_event = {
+	id = vu_english_councils.2
+	title = "vu_english_councils.2.t"
+	desc = "vu_english_councils.2.d"
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		OR = { tag = GBR tag = UNK has_country_flag = formed_great_britain_flag }
+		is_year = 1688
+		NOT = { is_year = 1801 }
+		OR = {
+			has_reform = vu_eng_parliament_reform
+			has_reform = vu_privy_council_england_reform
+		}
+		NOT = { has_country_flag = vu_gbr_cabinet_council_advised }
+	}
+
+	option = {
+		name = "vu_english_councils.2.a"
+		hidden_effect = { set_country_flag = vu_gbr_cabinet_council_advised }
+	}
+}
+
+country_event = {
+	id = vu_english_councils.3
+	title = "vu_english_councils.3.t"
+	desc = "vu_english_councils.3.d"
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		OR = { tag = UNK has_country_flag = formed_united_kingdom_flag }
+		is_year = 1721
+		NOT = { is_year = 1901 }
+		OR = {
+			has_reform = vu_eng_parliament_reform
+			has_reform = vu_privy_council_england_reform
+			has_reform = vu_gbr_cabinet_council_reform
+		}
+		NOT = { has_country_flag = vu_unk_cabinet_advised }
+	}
+
+	option = {
+		name = "vu_english_councils.3.a"
+		hidden_effect = { set_country_flag = vu_unk_cabinet_advised }
+	}
+}
+
+#The Provisions of Oxford, June 1258. Henry III, bankrupt by the Sicilian business, faced his barons in arms at
+#Oxford (the "Mad Parliament"). The Provisions put government in the hands of a COUNCIL OF FIFTEEN - Simon de
+#Montfort, Richard de Clare, Roger Bigod, Humphrey de Bohun, Walter de Cantilupe and others - who named the
+#justiciar (Hugh Bigod), the chancellor and the treasurer. The Pope absolved Henry in 1261-62; Louis IX quashed the
+#Provisions at Amiens (23 January 1264). Acknowledging also ends what is left of Magna Carta's Council of 25.
+country_event = {
+	id = vu_english_councils.4
+	title = "vu_english_councils.4.t"
+	desc = "vu_english_councils.4.d"
+	picture = vu_england_provisions_of_oxford_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		OR = { tag = ENG was_tag = ENG }
+		has_reform = vu_eng_kings_council_reform
+		is_year = 1258
+		NOT = { is_year = 1341 }
+		NOT = { has_country_flag = vu_eng_council_of_15_advised }
+	}
+
+	option = {
+		name = "vu_english_councils.4.a"
+		if = {
+			limit = { has_country_modifier = vu_council_of_25 }
+			remove_country_modifier = vu_council_of_25
+		}
+		hidden_effect = { set_country_flag = vu_eng_council_of_15_advised }
+	}
+}

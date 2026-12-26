@@ -1,0 +1,41 @@
+#VU 2026-12: Subject Levies. Called monthly from on_monthly_pulse. While the overlord is at war, subjects that are not
+#in the war give one modifier, picked by how many there are. Edit the tiers (5 / 15 / 30 / 50 subjects) here,
+#and the values in common/event_modifiers/VU_Subject_Levies_Modifiers.txt.
+vu_subject_levies_refresh = {
+	if = {
+		limit = {
+			OR = {
+				has_country_modifier = vu_subject_levies_1
+				has_country_modifier = vu_subject_levies_2
+				has_country_modifier = vu_subject_levies_3
+				has_country_modifier = vu_subject_levies_4
+			}
+		}
+		remove_country_modifier = vu_subject_levies_1
+		remove_country_modifier = vu_subject_levies_2
+		remove_country_modifier = vu_subject_levies_3
+		remove_country_modifier = vu_subject_levies_4
+	}
+	if = {
+		limit = {
+			is_at_war = yes
+			num_of_subjects = 5
+		}
+		if = {
+			limit = { calc_true_if = { all_subject_country = { vu_subject_levy_eligible = yes } amount = 50 } }
+			add_country_modifier = { name = vu_subject_levies_4 duration = -1 }
+		}
+		else_if = {
+			limit = { calc_true_if = { all_subject_country = { vu_subject_levy_eligible = yes } amount = 30 } }
+			add_country_modifier = { name = vu_subject_levies_3 duration = -1 }
+		}
+		else_if = {
+			limit = { calc_true_if = { all_subject_country = { vu_subject_levy_eligible = yes } amount = 15 } }
+			add_country_modifier = { name = vu_subject_levies_2 duration = -1 }
+		}
+		else_if = {
+			limit = { calc_true_if = { all_subject_country = { vu_subject_levy_eligible = yes } amount = 5 } }
+			add_country_modifier = { name = vu_subject_levies_1 duration = -1 }
+		}
+	}
+}

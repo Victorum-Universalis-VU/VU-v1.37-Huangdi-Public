@@ -1,0 +1,110 @@
+#B0S - Salisbury
+government = theocracy
+add_government_reform = church_of_england_bishopric_reform
+government_rank = 3 #Bishopric
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was wessexian (accents are province modifiers now)
+capital = 7420 #Salisbury
+historical_rival = YRK
+historical_friend = LCA
+
+#History by DM
+1201.1.1 = { #Outbreak of local marcher tensions / Perpetual rivalry over the Wessex borders
+    historical_rival = WNR #Kingdom/Bishopric of Winchester
+}
+
+1212.5.15 = { #Friction with South Wales marchers / Defensive garrison deployments against Welsh raids
+    historical_rival = GND #Principality of Gwynedd
+}
+
+1215.5.3 = {
+    #---NOTE: FEUDAL ELECTIVE IS CONFIGURED AS THE BASE REFORM AT THE TOP OF THE FILE---
+    government_rank = 7 #Principality / Earldom
+
+    #Ruler: William Longespée, 3rd Earl of Salisbury (William Longsword)
+    monarch = {
+        name = "William I"
+        dynasty = "Longespée"
+        birth_date = 1176.1.1
+        adm = 3 #Capable commander who oversaw the construction of Salisbury Cathedral
+        dip = 4 #Royal diplomat and loyal counselor to King John
+        mil = 4 #Veteran naval commander who destroyed the French fleet at Damme
+    }
+
+    #Queen Consort: Ela of Salisbury, 3rd Countess of Salisbury
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (England/Wessex Area)---
+        name = "Ela"
+        dynasty = "Salisbury" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1187.1.1
+        death_date = 1261.1.1
+        female = yes
+        adm = 4 #High Sheriff of Wiltshire who effectively ruled the region after William's death
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: William II Longespée (Eldest son and famed Crusader knight)
+    heir = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "Longespée" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1209.1.1 #We have burger all - Prussia
+        death_date = 1250.2.8
+        claim = 100
+        adm = 2
+        dip = 3
+        mil = 5 #Fierce crusader who died leading the vanguard at Mansurah
+    }
+}
+
+1380.1.1 = { #William de Montagu expands local reach / Pivot focus toward the Hundred Years' War threats
+    remove_historical_rival = GND
+    historical_rival = FRA #Kingdom of France
+}
+
+1392.1.1 = { #Title integrated tightly into the royal administrative sphere
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 6 #Duchy / County March
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    #Ruler: Richard Neville, 5th Earl of Salisbury (Key Wars of the Roses protagonist)
+    monarch = {
+        name = "Richard I"
+        dynasty = "Neville"
+        birth_date = 1400.1.1
+        adm = 4 #Astute magnate who consolidated vast northern and southern estates
+        dip = 3
+        mil = 4 #Ruthless Yorkist military commander during the early dynastic civil wars
+    }
+
+    #Queen Consort: Alice Montagu, 5th Countess of Salisbury
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (England)---
+        name = "Alice"
+        dynasty = "Montagu" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1407.1.1
+        death_date = 1462.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2 #Wealthy heiress whose strategic marriages bolstered Yorkist supremacy
+    }
+
+    #Heir: Richard Neville (The "Kingmaker" / 16th Earl of Warwick and 6th Earl of Salisbury)
+    heir = {
+        name = "Richard"
+        monarch_name = "Richard II"
+        dynasty = "Neville" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1428.11.22
+        death_date = 1471.4.14
+        claim = 95
+        adm = 4
+        dip = 5 #The ultimate political puppet-master of 15th-century England
+        mil = 4 #Highly capable field commander, though ultimately bested at Barnet
+    }
+}

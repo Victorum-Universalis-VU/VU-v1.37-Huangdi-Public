@@ -1,0 +1,116 @@
+#CR1 - Carinthia
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+primary_culture = austrian
+add_accepted_culture = slovene
+religion = catholic
+technology_group = german_tech_group
+capital = 7673 #Sankt Veit
+
+#Bavarian Tags
+historical_rival = BAV
+historical_rival = BET
+historical_rival = EGR
+historical_rival = FRG
+historical_rival = HLF
+historical_rival = ING
+historical_rival = KMP
+historical_rival = KRH
+historical_rival = LBV
+historical_rival = LMP
+historical_rival = OET
+historical_rival = PSS
+historical_rival = REG
+historical_rival = TRU
+historical_rival = UBV
+historical_rival = WLB
+
+#Czech tags
+historical_rival = BOH
+
+#Austrian tags
+historical_friend = AUE
+historical_friend = AUH
+historical_friend = AUT
+historical_friend = BRX
+historical_friend = BSN
+historical_friend = GRZ
+historical_friend = HAB
+historical_friend = HLR
+historical_friend = SH1
+historical_rival = SLZ
+historical_friend = STY
+historical_friend = TIR
+historical_friend = TNT
+historical_friend = VOR
+
+#History by DM
+1215.1.1 = {
+    #Local Alpine Friction Additions
+    historical_rival = CIL # County of Cilli
+    historical_rival = VEN # Republic of Venice
+
+    monarch = {
+        name = "Bernhard"
+        monarch_name = "Bernhard I"
+        dynasty = "von Sponheim"
+        birth_date = 1181.1.1
+        adm = 4
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Ulrich"
+        monarch_name = "Ulrich III"
+        dynasty = "von Sponheim"
+        birth_date = 1215.1.1
+        death_date = 1269.10.27
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Bernhard von Sponheim"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Local Alpine Friction Additions
+    historical_rival = CIL # County of Cilli
+
+    monarch = {
+        name = "Friedrich"
+        monarch_name = "Friedrich V"
+        dynasty = "von Habsburg"
+        birth_date = 1415.9.21
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Maximilian"
+        monarch_name = "Maximilian I"
+        dynasty = "von Habsburg"
+        birth_date = 1444.1.1
+        death_date = 1519.1.12
+        claim = 95
+        adm = 5
+        dip = 5
+        mil = 5
+    }
+    leader = {
+        name = "Sankt Veit Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

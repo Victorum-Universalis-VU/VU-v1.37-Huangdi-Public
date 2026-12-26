@@ -1,0 +1,124 @@
+#BNV - Benavente
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = castillian
+capital = 4553 #Benavente
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR BNV
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Friction following the Treaty of Benavente and local Leonese-Castilian border adjustments
+    historical_rival = TLD #Toledo / Competitive central marcher rival over royal grants
+    historical_rival = CRG #Ciudad Rodrigo / Leonese border garrison friction
+    historical_friend = CAS #Kingdom of Castile / Major regional protector and sovereign anchor
+
+    #Ruler: Rodrigo I (Foundational Lord of Benavente, anchoring early fortress and market codes)
+    monarch = {
+        name = "Rodrigo"
+        monarch_name = "Rodrigo I"
+        dynasty = "Pimentel"
+        birth_date = 1170.1.1
+        adm = 4 #Shrewd regional administrator who successfully modernised early municipal laws
+        dip = 3 #Adept at navigating the dangerous crosswinds of Leonese and Castilian diplomacy
+        mil = 4 #Hardened frontier march commander who heavily fortified the local fortress line
+    }
+
+    #Queen Consort: Doña Mayor (Ties to the foundational land-owning Castilian military orders)
+    queen = {
+        country_of_origin = BNV
+        name = "Mayor"
+        dynasty = "Pimentel"
+        birth_date = 1178.5.10
+        death_date = 1238.11.24
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+
+    #Heir: Juan (Groomed successor trained extensively in frontier garrison logistics)
+    heir = {
+        name = "Juan"
+        monarch_name = "Juan I"
+        dynasty = "Pimentel"
+        birth_date = 1196.3.15
+        death_date = 1249.9.2
+        claim = 100
+        adm = 3
+        dip = 4 #Capable negotiator who successfully expanded regional comtal boundaries
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Rodrigo Pimentel personally leading local fortress defensive contingents
+    leader = {
+        name = "Rodrigo Pimentel"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by intense, localized border skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Adjusted to mirror the high-stakes aristocratic power plays of mid-medieval Castile
+    historical_rival = ABL #House of Alba / Direct competitive rivalry over central royal court dominance
+    historical_friend = CAS #Kingdom of Castile
+
+    #Ruler: Alonso I (Alonso Pimentel, 3rd Count of Benavente, highly influential powerhouse noble)
+    monarch = {
+        name = "Alonso"
+        monarch_name = "Alonso I"
+        dynasty = "Pimentel"
+        birth_date = 1402.10.15
+        adm = 4 #Astute financial lord who built massive estate registries and enhanced local castles
+        dip = 4 #Skilled court player who bound his house securely to core royal council branches
+        mil = 3 #Focused resources heavily on outer curtain walls and professional retinues
+    }
+
+    #Queen Consort: María de Quiñones (Bringing vital political weight from high-tier Leonese noble lines)
+    queen = {
+        country_of_origin = CAS
+        name = "Maria"
+        dynasty = "de Quinones"
+        birth_date = 1410.2.14
+        death_date = 1465.8.19
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Rodrigo (The future Rodrigo Alonso Pimentel, 4th Count and 1st Duke of Benavente, a rising star)
+    heir = {
+        name = "Rodrigo"
+        monarch_name = "Rodrigo II"
+        dynasty = "Pimentel"
+        birth_date = 1431.1.1
+        death_date = 1499.9.4
+        claim = 95
+        adm = 4 #Highly disciplined administrator who later consolidated vast ducal properties
+        dip = 3
+        mil = 4 #Trained extensively in operational frontier warfare and fortress logistics
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Alonso Pimentel active in the field to protect the house's expanding central path corridors
+    leader = {
+        name = "Alonso Pimentel"
+        type = general
+        manuever = 4 #Excellent operational maneuver capability across the rolling Castilian plains
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

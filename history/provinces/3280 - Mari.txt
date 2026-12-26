@@ -1,0 +1,33 @@
+#3280 - Mari
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Yoshkar-Ola"
+is_city = yes
+
+#Province Culture
+culture = vu_mari
+
+#Province Religion
+religion = siberian
+
+#Province Trade Goods
+trade_goods = herbs
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = UMA
+controller = UMA
+add_core = UMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 3 

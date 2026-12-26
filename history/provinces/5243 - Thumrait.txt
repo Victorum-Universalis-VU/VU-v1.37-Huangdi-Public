@@ -1,0 +1,50 @@
+#5243 - Thumrait
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Thumrait"
+is_city = yes
+
+#Province Culture
+culture = mahri_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = incense
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HDR
+controller = HDR
+add_core = HDR
+
+#Claimants
+add_core = R4S
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { 
+	owner = MHR 
+	controller = MHR 
+	add_core = MHR 
+} # Mahra territorial lands - By San Felipe
+1444.11.11 = { 
+	owner = HDR 
+	controller = HDR 
+	add_core = HDR 
+} # Hadramut territorial lands - By San Felipe

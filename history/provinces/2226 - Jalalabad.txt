@@ -1,0 +1,45 @@
+#2226 - Jalalabad
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jalalabad"
+is_city = yes
+
+#Province Culture
+culture = pashtun
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = camel
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = TIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8 
+base_production = 8
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1414.1.1 = { owner = DLH controller = DLH add_core = DLH }
+1437.1.1 = { owner = AFG controller = AFG add_core = AFG } # Captured by Langas and separated from Sultanate

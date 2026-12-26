@@ -1,0 +1,47 @@
+#6751 - Fuxin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Fuxin"
+is_city = yes
+
+#Province Culture
+culture = manchu
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = jade #Youyan Jade
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = JIN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = KHA
+	remove_core = JIN
+} # VU revert to 1444 - DM

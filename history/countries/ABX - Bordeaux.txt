@@ -1,0 +1,29 @@
+#ABX - Bordeaux
+government = theocracy
+primary_culture = gascon
+religion = catholic
+technology_group = english_tech_group
+unit_type = western
+capital = 174 # Bordeaux
+
+#History by DM
+1207.1.1 = {
+    # 1207 Threshold Alignment: Instantiating your high ecclesiastical prince-archbishopric standard.
+    # Level 5 matches your Marquisate/March level system standard for high ecclesiastical principalities.
+    add_government_reform = church_of_england_archbishopric_reform
+    government_rank = 5 # Prince-Archbishopric Tier
+
+    historical_rival = TOU # County of Toulouse / Neighboring French powerhouse contesting regional border estates
+    historical_rival = C0A # County of Armagnac / Competitive Gascon neighbor
+    historical_friend = ENG # Kingdom of England / Direct sovereign crown anchor protecting Anglo-Gascon liberties
+
+    monarch = {
+        name = "Guillaume II Amanieu"
+        dynasty = "de Genève"
+        birth_date = 1185.1.1
+        adm = 1
+        dip = 2
+        mil = 2
+    }
+}
+

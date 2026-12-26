@@ -1,0 +1,40 @@
+#4047 - Nsenga
+
+#Nsenga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nsenga"
+is_city = yes
+
+#Province Culture
+culture = nyasa
+
+#Province Religion
+religion = chiuta #Fetishism
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LDU
+controller = LDU
+add_core = LDU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 2 
+base_production = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 40

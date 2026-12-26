@@ -1,0 +1,33 @@
+#1169 - Anziku
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Anziku"
+is_city = yes
+
+#Province Culture
+culture = kongolese
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TYO
+controller = TYO
+add_core = TYO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 4

@@ -1,0 +1,38 @@
+#7074 - Gerede
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gerede"
+is_city = yes
+
+#Province Culture
+culture = turkish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock # PREVIOUS VERSION books Produces leather and olive... so that's that. Could be livestock, leather or olive_oil too. Books work nice as combination of leather and woodworking.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RUM
+controller = RUM
+add_core = RUM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = CND controller = CND add_core = CND } # Candar territorial lands - By San Felipe

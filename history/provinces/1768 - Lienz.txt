@@ -1,0 +1,33 @@
+#1768 - Lienz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lienz" 
+is_city = yes	
+
+#Province Culture
+culture = austrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GRZ
+controller = GRZ
+add_core = GRZ
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8 
+base_production = 8
+base_manpower = 4 

@@ -1,0 +1,33 @@
+#5317 - Tabarka
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tabarka"
+is_city = yes
+
+#Province Culture
+culture = tunisian
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = elephants		# Carthage has access to elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUN
+controller = TUN
+add_core = TUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3 
+base_manpower = 2 

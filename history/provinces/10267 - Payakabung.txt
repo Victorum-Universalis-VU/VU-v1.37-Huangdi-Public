@@ -1,0 +1,45 @@
+#10267 - Payakabung (split from 622, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Payakabung"
+is_city = yes
+
+#Province Culture
+culture = musi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = rice
+
+#Default (1215.5.3: Srivijaya (Malayu-Jambi and Dharmasraya), lord of the Strait of Malacca - VU 2026-10-28)
+owner = SVJ
+controller = SVJ
+add_core = SVJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of maritime South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = PLB
+	controller = PLB
+	add_core = PLB
+	remove_core = SVJ
+}

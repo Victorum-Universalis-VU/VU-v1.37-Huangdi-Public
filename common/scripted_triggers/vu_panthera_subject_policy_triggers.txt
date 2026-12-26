@@ -1,0 +1,75 @@
+# Subject Policy Helper Triggers - Panthera
+
+# True if province is inside any active vanilla or VU colonial region - Panthera
+vu_province_in_colonial_region = {
+	OR = {
+		colonial_region = colonial_alaska
+		colonial_region = colonial_canada
+		colonial_region = colonial_eastern_america
+		colonial_region = colonial_louisiana
+		colonial_region = colonial_california
+		colonial_region = colonial_mexico
+		colonial_region = colonial_the_carribean
+		colonial_region = colonial_colombia
+		colonial_region = colonial_peru
+		colonial_region = colonial_la_plata
+		colonial_region = colonial_brazil
+		colonial_region = colonial_australia
+		colonial_region = colonial_cascadia
+		colonial_region = colonial_northwest_territories
+		colonial_region = colonial_hudson_bay
+		colonial_region = colonial_newfoundland
+		colonial_region = colonial_acadia
+		colonial_region = colonial_cuba
+		colonial_region = colonial_hispaniola
+		colonial_region = colonial_polynesia
+		colonial_region = colonial_cape
+		colonial_region = colonial_greenland
+		colonial_region = colonial_great_lakes
+		colonial_region = colonial_florida
+		colonial_region = colonial_mississippi
+		colonial_region = colonial_papua
+		colonial_region = colonial_solomons
+		colonial_region = colonial_vanuatu
+		colonial_region = colonial_new_caledonia
+		colonial_region = colonial_fiji
+		colonial_region = colonial_guyana
+		colonial_region = colonial_ecuador
+		colonial_region = colonial_venezuela
+		colonial_region = colonial_bolivia
+		colonial_region = colonial_chile
+		colonial_region = colonial_texas
+		colonial_region = colonial_central_america
+	}
+}
+
+# True if subject is a voluntary tributary state (excluded from internal governance policies, but eligible for Forbid Independent Wars) - Panthera
+vu_is_voluntary_tributary_subject = {
+	OR = {
+		is_subject_of_type = tributary_state
+		is_subject_of_type = vu_asian_tributary_state
+		is_subject_of_type = vu_imperial_tributary_state
+		vu_is_islamic_a4_subject = yes
+		is_subject_of_type = islamic_sulh_tributary
+		is_subject_of_type = islamic_ahd_tributary
+	}
+}
+
+# True if subject type already cannot declare independent wars at all - Panthera
+vu_is_war_locked_subject = {
+	OR = {
+		is_subject_of_type = vassal
+		is_subject_of_type = march
+		is_subject_of_type = personal_union
+		is_subject_of_type = client_vassal
+		is_subject_of_type = client_march
+		vu_is_islamic_a1_subject = yes
+		vu_is_islamic_a2_subject = yes
+		vu_is_islamic_a3_subject = yes
+		is_subject_of_type = islamic_march
+		vu_is_islamic_kharajiyya_subject = yes
+		is_subject_of_type = islamic_dhimmi_vassal
+		is_subject_of_type = islamic_protected_caliphate
+		is_subject_of_type = islamic_dhimmi_papacy
+	}
+}

@@ -1,0 +1,33 @@
+#8784 - Waldsassen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital	= "Waldsassen" 
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WDS
+controller = WDS
+add_core = WDS
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 6
+base_manpower = 3 

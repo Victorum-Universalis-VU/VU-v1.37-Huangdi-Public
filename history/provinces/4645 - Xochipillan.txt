@@ -1,0 +1,40 @@
+#4645 - Xochipillan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Xochipillan"
+
+#Province Culture
+culture = guamares
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GAM
+controller = GAM
+add_core = GAM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2

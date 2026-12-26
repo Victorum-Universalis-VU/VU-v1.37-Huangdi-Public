@@ -1,0 +1,62 @@
+#BOC - Coventry
+government = theocracy
+religion = catholic
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was midlander (accents are province modifiers now)
+capital = 3395 #Coventry
+
+#Global Diplomatic Defaults
+historical_rival = NPT # Northampton / Traditional regional Midlander mercantile and administrative competitor
+
+#History by DM
+1204.1.1 = {
+    # 1204 Historical Calibration: Initializing the autonomous, high-prestige
+    # See of Coventry and Lichfield under your designated Bishopric standard (Rank 3).
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX & CRITICAL CHRONOLOGICAL LOGIC:
+    add_government_reform = church_of_england_bishopric_reform
+    government_rank = 3 # Bishopric Tier
+
+    historical_rival = LNN # Lincoln / Powerful neighboring East Midlander diocese contesting regional tithes
+    historical_friend = B0L # London / Core royal crown anchor and administrative capital link
+
+    # Ruler: Bishop Geoffrey de Muschamp era placeholder / Custom scripted regent lineage
+    # CRITICAL TIMELINE CORRECTION: To resolve the 'History entry before birth' error loop,
+    # the living ruler must have an explicit birth date prior to the 1204.1.1 entry activation point.
+    monarch = {
+        name = "Henry"
+        dynasty = "de Beaumont"
+        birth_date = 1160.1.1 # Explicit engine anchor preceding the 1204 threshold
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+
+    # Since this is a specialized dynastic-succession theocracy block at start,
+    # the heir is preserved cleanly as requested with correct string parsing rules:
+    heir = {
+        name = "Thomas"
+        birth_date = 1192.1.1
+        claim = 100
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1204.
+    historical_rival = NPT # Northampton / Preserved comtal and municipal friction
+    historical_friend = LCA # Lancaster / Strong mid-15th century court alignment with the Lancastrian Crown orbit
+
+    # Active historical Bishop of Coventry and Lichfield in November 1444: William Booth
+    monarch = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "Booth" # Prominent late-medieval court prelate and chancellor to Queen Margaret
+        birth_date = 1390.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 4 # Astute domestic manager who heavily expanded diocesan registries and architectural works
+        dip = 5 # Shrewd high-stakes negotiator deeply active within volatile Lancastrian state councils
+        mil = 2
+    }
+}

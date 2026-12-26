@@ -1,0 +1,33 @@
+#2793 - Hargeisa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hargeisa"
+is_city = yes
+
+#Province Culture
+culture = somali
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ADA
+controller = ADA
+add_core = ADA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 4  
+base_production = 4

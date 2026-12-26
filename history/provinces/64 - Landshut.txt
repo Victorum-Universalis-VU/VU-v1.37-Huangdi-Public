@@ -1,0 +1,46 @@
+#64 - Landshut
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital	= "Landshut" 
+is_city = yes
+
+#Province Culture
+culture = bavarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BAV
+controller = BAV
+add_core = BAV
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5		#Not nearly so rich at this period. Total BAV dev lowered from 58 to 39, which is already much to high. Most of the extremely high population densities and wealth which were in the region were not under Bavaria, like Regensburg and Nuremberg
+base_manpower = 3
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Trausnitz Castle
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = LBV controller = LBV add_core = LBV } # the Wittelsbach partition of 1392 -- Bavaria was ONE duchy in 1215

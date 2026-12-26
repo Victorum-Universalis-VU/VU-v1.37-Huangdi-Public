@@ -1,0 +1,44 @@
+namespace = vu_monuments_hre
+
+country_event = {
+	id = vu_monuments_hre.1
+	title = vu_monuments_hre.1.t
+	desc = vu_monuments_hre.1.t
+	picture = HRE_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		add_ruler_personality = righteous_personality
+	}
+	
+	option = {
+		name = vu_monuments_hre.1.a
+		
+	}
+}
+
+province_event = {
+	id = vu_monuments_hre.2
+	title = vu_monuments_hre.1.t
+	desc = vu_monuments_hre.1.t
+	picture = HRE_eventPicture
+	
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			owner = {
+				add_ruler_personality = righteous_personality
+			}
+		}
+	}
+	
+	option = {
+		name = vu_monuments_hre.2.a
+		
+		add_province_triggered_modifier = vu_habsburg_splendor_gain
+	}
+}

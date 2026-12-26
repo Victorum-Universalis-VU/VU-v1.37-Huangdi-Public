@@ -1,0 +1,38 @@
+#8154 - Lorne
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oban"
+is_city = yes
+
+#Province Culture
+culture = celtic_highland_scottish_culture #Was celtic_highland_scottish_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SCO
+controller = SCO
+add_core = SCO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

@@ -1,0 +1,43 @@
+#8504 - Die
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Die"
+is_city = yes
+
+#Province Culture
+culture = aquitaine
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit			#Famous for nougat since the 14th century.... thanks Niki.... but wth do I do with nougat =p
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TOU
+controller = TOU
+add_core = TOU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 35			#Added to represent relative autonomy until 1457
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = FRA controller = FRA add_core = FRA } # Part of the Royal French Domain - By San Felipe

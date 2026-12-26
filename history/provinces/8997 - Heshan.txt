@@ -1,0 +1,29 @@
+# 8997 - Heshan
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2163; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+culture = zhuang
+religion = taoism
+capital = "Heshan"
+trade_goods = lumber
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = indian
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = DDS
+	controller = DDS
+	add_core = DDS
+	add_core = CDL
+	remove_core = SNG
+	culture = bouyei
+	religion = shigongism
+} # VU revert to 1444 (Sphinxy China)

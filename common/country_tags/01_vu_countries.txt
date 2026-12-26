@@ -1,0 +1,2815 @@
+#Contributors 
+#San Felipe
+#Altan
+#Robert.K
+#Quonton
+#Letole
+#Oblivier
+#Mellstrom
+#Actually Prussia
+#Sphinx
+
+#VU 1.35 - Bugged Tags in the previous version of EUIV. However, I might have to check this and confirm that it is still a bug for 1.36.2.*. By SF 
+#CAT
+#RUM
+
+##########
+# Europe #
+##########
+
+#=================================================
+# VICTORUM UNIVERSALIS - ALBANIAN TAG DEFINITIONS
+#=================================================
+
+#VU - Albania
+ABN = "countries/Arbanon.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - AUSTRIAN TAG DEFINITIONS
+#=================================================
+
+#VU - Austria
+A2Q = "countries/Artuqid.txt"           
+AUT = "countries/Proto_Austria.txt"
+BSN = "countries/St_Polten.txt"         #St.Polten
+CR1 = "countries/Carinthia.txt"  #Under PU with Styria
+SH1 = "countries/Schaunberg.txt"
+
+#==================================================
+# VICTORUM UNIVERSALIS - BULGARIAN TAG DEFINITIONS
+#==================================================
+
+#VU - Bulgaria
+BDN = "countries/Vidin.txt"
+DRJ = "countries/Dobruja.txt"
+#KPS = "countries/Kopsis.txt"
+VBZ = "countries/Velbazhd.txt"
+
+#=================================================
+#--- VU NEW CZECH TAGS ---
+KZU = "countries/Katzau.txt"
+GLZ = "countries/Glatz.txt"
+
+# VICTORUM UNIVERSALIS - BOHEMIAN TAG DEFINITIONS
+#=================================================
+
+#VU - Bohemia
+B05 = "countries/Boskovicove.txt" #Boskovicov�
+EGR = "countries/Eger.txt"
+L4N = "countries/Landstein.txt"
+L1C = "countries/Lichtenburka.txt"
+L08 = "countries/Lobkowicz.txt"
+P3R = "countries/Pernstein.txt"
+PR3 = "countries/Premyslids.txt"
+R3U = "countries/Reuss.txt"
+R05 = "countries/Rosenberg.txt"
+ST3 = "countries/Sternberg.txt"
+SV4 = "countries/Svamberka.txt" #Švamberka
+V4L = "countries/Valdstejnove.txt" #Valdštejnové
+Z3R = "countries/Zerotinove.txt" #Žerotínové
+
+#==================================================
+# VICTORUM UNIVERSALIS - CAUCASIAN TAG DEFINITIONS
+#==================================================
+
+#VU - Caucasus
+ABZ = "countries/Abazinia.txt"
+AKN = "countries/Akhtyn.txt"
+AKZ = "countries/Abkhazia.txt"
+ALN = "countries/Alania.txt"
+ASY = "countries/Assyria.txt"
+BKS = "countries/Balkars.txt"
+DER = "countries/Derbent.txt"
+DID = "countries/Didoya.txt"
+DRZ = "countries/Durdzuketia.txt"
+IGS = "countries/Ingushetia.txt"
+KBD = "countries/Kabardia.txt"
+KTG = "countries/Kaitag.txt"
+LAZ = "countries/Lazistan.txt"
+LEK = "countries/Lekia.txt"
+MGL = "countries/Mingrelia.txt"
+QRC = "countries/Qaracay.txt"
+RUT = "countries/Rutul.txt"
+SVT = "countries/Svaneti.txt"
+TAT = "countries/Tati.txt"
+TLY = "countries/Talysh.txt"
+TRR = "countries/Tarki.txt"
+TSK = "countries/Tsuketi.txt"
+UBY = "countries/Ubykh.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - CROATIAN TAG DEFINITIONS
+#=================================================
+
+#VU - Croatia
+ILY = "countries/Illyria.txt"
+RIJ = "countries/Rijeka.txt"
+
+#================================================
+# VICTORUM UNIVERSALIS - ENGLISH TAG DEFINITIONS
+#================================================
+
+#VU - England
+ARC	= "countries/Canterbury.txt"
+BCK = "countries/Buckingham.txt"
+BED = "countries/Bedford.txt"
+CST = "countries/Chester.txt"
+DUR = "countries/Durham.txt"
+EXE = "countries/Exeter.txt"
+GLR = "countries/Gloucester.txt"
+JER = "countries/JerseyandGuernsey.txt"
+LCA = "countries/Lancaster.txt"
+LNN = "countries/Lincoln.txt"
+NFL = "countries/Norfolk.txt"
+OXF = "countries/Oxford.txt"
+PEM	= "countries/Pembroke.txt"
+RT1 = "countries/Rutland.txt"
+RCH = "countries/Richmond.txt"
+SM1 = "countries/Somerset.txt"
+UNK = "countries/UnitedKingdomVU.txt"
+WMC = "countries/WelshMarches.txt"
+WRK	= "countries/Warwick.txt"
+YRK = "countries/York.txt"
+
+#============================================================
+#--- VU NEW ENGLISH TAGS ---
+BCC = "countries/Bristol.txt"
+LDN = "countries/CityOfLondon.txt" #City of London - VU 2026-10-14 (Darth Modus)
+NTG = "countries/Nottingham.txt" #Nottingham - the King's sheriffdom, VU 2026-10-15 (Darth Modus)
+NPT = "countries/Northampton.txt"
+IPS = "countries/Ipswich.txt"
+SCC = "countries/Sancerre.txt"
+AXR = "countries/Auxerre.txt"
+SSX = "countries/Sussex.txt"
+ADL = "countries/Arundel.txt"
+CLC = "countries/Clarence.txt"
+CBD = "countries/Cumberland.txt"
+CLV = "countries/Clive.txt"
+CRL = "countries/Carlisle.txt"
+DRS = "countries/Dorset.txt"
+HFD = "countries/Hereford.txt"
+KEN = "countries/Kent.txt"
+LCT = "countries/Leicester.txt"
+LDS = "countries/Leeds.txt"
+LLG = "countries/Linlithgow.txt"
+MRL = "countries/Marlborough.txt"
+MTF = "countries/Montfort.txt"
+SUF = "countries/Suffolk.txt"
+SRY = "countries/Surrey.txt"
+SWC = "countries/Sandwich.txt"
+WLN = "countries/Wellington.txt"
+
+# VICTORUM UNIVERSALIS - MAGNA CARTA ENGLISH TAG DEFINITIONS
+#============================================================
+
+#--- SECULAR EARLDOMS & COUNTIES (ENGLAND & FRANCE) ---
+A5T = "countries/Astarac.txt"
+CO4 = "countries/Aumale.txt"
+C0A = "countries/Compte_dArmagnac.txt"    #VU version of Armagnac used for 1215
+C0B = "countries/Bigore.txt"
+C0C = "countries/Compte_dComminges.txt"
+DR8 = "countries/Derby.txt"
+EDV = "countries/Devon.txt"
+ENL = "countries/Earldom_of_Norfolk.txt"
+EWK = "countries/Earldom_of_Warwick.txt"
+WNR = "countries/Winchester.txt"
+EKT = "countries/Kent.txt"
+
+#--- BISHOPRICS (THEOCRACIES) ---
+B0B = "countries/Bath.txt"
+B03 = "countries/Chichester.txt"
+BOC = "countries/Coventry.txt"
+B0E = "countries/Ely.txt"
+BOE = "countries/Bishopric_of_Exeter.txt"
+B0L = "countries/StAlbans.txt" #Abbey of St Albans (was Bishopric of London; renamed 2026-10-14)
+B0N = "countries/Norwich.txt"
+B0R = "countries/Rochester.txt"
+B0S = "countries/Salisbury.txt"
+B0W = "countries/Worcester.txt"
+
+#--- ARCHBISHOPRICS & GRAND DUCHIES ---
+ABX = "countries/Bordeaux.txt"
+A8D = "countries/Dublin.txt"
+A8Y = "countries/Archbishopric_of_York.txt"
+FDB = "countries/French_Duchy_of_Burgundy.txt"
+
+
+#==========================================================
+# VICTORUM UNIVERSALIS - FRENCH TAG DEFINITIONS
+#==========================================================
+
+ABT = "countries/Albret.txt"
+ALL = "countries/Albi.txt"
+ANJ = "countries/AnjouVU.txt"
+ATS = "countries/Artois.txt"
+BFR = "countries/Bourbonic_France.txt"
+BLS = "countries/Blois.txt"
+BSA = "countries/Besancon.txt"
+CMB = "countries/Cambrai.txt"
+CMG = "countries/Comminges.txt"
+CN9 = "countries/Condom.txt"
+CRC = "countries/Carcassonne.txt"
+DRE = "countries/Dreux.txt"
+ELB = "countries/Elba.txt"
+FCM = "countries/FrancheComte.txt"
+FOR = "countries/Forez.txt"
+FSE = "countries/French_Second_Empire.txt"
+FSR = "countries/French_Second_Republic.txt"
+LAO = "countries/Laon.txt"
+LGR = "countries/Langres.txt"
+LMG = "countries/Limoges.txt"
+LXL = "countries/Luxeuil.txt"
+MNE = "countries/Maine.txt"
+MTZ = "countries/Metz.txt"
+N4R = "countries/Narbonne.txt"
+NEM = "countries/Nemours.txt"
+NMR = "countries/Namur.txt"
+NPF = "countries/Napoleonic_France.txt"
+OFR = "countries/Orleanist_France.txt"
+ONG = "countries/Orange.txt"
+POI = "countries/Poitou.txt"
+PRI = "countries/Paris.txt"             #I hate waves - DM
+PTH = "countries/Ponthieu.txt"
+RET = "countries/Rethel.txt"
+RHM = "countries/Reims.txt"
+ROU = "countries/Rouen.txt"
+RVF = "countries/Rev_France.txt"
+SPO = "countries/Saint Pol.txt"
+STV = "countries/Stavelot.txt"
+TFR = "countries/French_Third_Republic.txt"
+TOA = "countries/Tournai.txt"
+TOL = "countries/Toul.txt"
+VDM = "countries/Vaudemont.txt"
+VDN = "countries/Verdun.txt"
+VGY = "countries/Vergy.txt"
+VLS = "countries/Valois.txt"
+VLY = "countries/Velay.txt"
+VNE = "countries/Vienne.txt"
+VRD = "countries/Vermandois.txt"
+
+
+#==========================================================
+ 
+#--- VU NEW FRENCH TAGS ---
+AMI = "countries/Amiens.txt"
+ANG = "countries/Angouleme.txt"
+BR6 = "countries/Bergerac.txt"
+BEV = "countries/Beauvais.txt"
+CHN = "countries/Chalons.txt"
+CDE = "countries/Conde.txt"
+COU = "countries/Coucy.txt"
+EVX = "countries/Evreux.txt"
+LMR = "countries/La_Marche.txt"
+LYO = "countries/Lyon.txt"
+MCT = "countries/Mortain.txt"
+MTM = "countries/Montmorency.txt"
+NOY = "countries/Noyon.txt"
+PRE = "countries/Perigord.txt"
+REZ = "countries/Retz.txt"
+RGE = "countries/Rouergue.txt"
+VNO = "countries/Vendome.txt"
+VIV = "countries/Viviers.txt"
+
+# VICTORUM UNIVERSALIS - GERMAN TAG DEFINITIONS
+#==========================================================
+
+A8B = "countries/Archbishopric_of_Bremen.txt"
+ABG = "countries/Arenberg.txt"
+AHS = "countries/Ahaus.txt"
+AUE = "countries/Austrian_Empire.txt"
+ABU = "countries/Buchau.txt"
+BBH = "countries/Bentheim.txt"
+BCH = "countries/Bruchhausen.txt"
+BHS = "countries/Halberstadt.txt"
+BLK = "countries/Lubeck.txt"
+BMN = "countries/Blamont.txt"
+BSB = "countries/Meresburg.txt"
+BSW = "countries/Schwerin.txt"
+COP = "countries/Coppenbrugge.txt"
+CTL = "countries/Castell.txt"
+DOH = "countries/Dohna.txt"
+DPZ = "countries/Diepholz.txt"
+DRM = "countries/Darmstadt.txt"
+DRT = "countries/Dortmund.txt"
+EGH = "countries/Enghien.txt"
+ELW = "countries/Ellwangen.txt"
+ERB = "countries/Erbach.txt"
+ESN = "countries/Essen.txt"
+EVS = "countries/Eberstein.txt"
+FBB = "countries/Freyberg.txt"
+FC5 = "countries/Schomberg.txt"
+FCB = "countries/Biberach.txt"
+FEN = "countries/Fenestrange.txt"
+FFR = "countries/Freiburg.txt"
+FKS = "countries/Falkenstein.txt"
+FLD = "countries/Fulda.txt"
+FR1 = "countries/Fridingen.txt"
+FRG = "countries/Freising.txt"
+FUR = "countries/Furstenberg.txt"
+GBC = "countries/Gengenbach.txt"
+GBL = "countries/SchwarzesMeerDeutche.txt"
+GCR = "countries/Krimdeutche.txt"
+GCU = "countries/Kaukasusdeutche.txt"
+GEM = "countries/German_Empire.txt"
+GMK = "countries/Moskauerdeutche.txt"
+HAG = "countries/Haguenau.txt"
+HEL = "countries/Heilbronn.txt"
+HEN = "countries/Henneberg.txt"
+HHB = "countries/Hohenberg.txt"
+HLF = "countries/Helfenstein.txt"
+HOH = "countries/Hohenzollern.txt"
+HOM = "countries/Homburg.txt"
+HOS = "countries/Hohnstein.txt"
+HOY = "countries/Hoya.txt"
+HRF = "countries/Hersfeld.txt"
+HSH = "countries/Hildesheim.txt"
+HVL = "countries/Havelsburg.txt"
+JUL = "countries/Julich.txt"
+K0A = "countries/Konigsegg_Rothenfels.txt"
+KMB = "countries/Kulmbach.txt"
+KMP = "countries/Kempten.txt"
+KRH = "countries/Kirchberg.txt"
+KTZ = "countries/Katz.txt"
+KUZ = "countries/Kreuzburg.txt"
+LEU = "countries/Leuchtenberg.txt"
+LIC = "countries/Lichtenberg.txt"
+LIN = "countries/Leiningen.txt"
+LMP = "countries/Limpurg.txt"
+LPF = "countries/Lupfen.txt"
+LTS = "countries/Liechtenstein.txt"
+LWN = "countries/Lowenstein.txt"
+M5H = "countries/Mecklenburg_Schwerin.txt"
+MGB = "countries/Burgau.txt"
+MKK = "countries/Mark.txt"
+MND = "countries/Minden.txt"
+MNF = "countries/Mansfeld.txt"
+NEL = "countries/Nellenburg.txt"
+NEU = "countries/Neuenburg.txt"
+NGC = "countries/North_German_Confederation.txt"
+SGC = "countries/SouthGermanConfederation.txt"		#VU - South German Confederation formable
+OET = "countries/Oettingen.txt"
+OLE = "countries/Oels.txt"
+PBR = "countries/Regensberg.txt"
+PFU = "countries/Pfullendorf.txt"
+PR5 = "countries/Prusija.txt"
+PRR = "countries/Prum.txt"
+RAT = "countries/Ratzeburg.txt"
+RAU = "countries/Raugraviate.txt"
+REU = "countries/Reutlingen.txt"
+RHE = "countries/Rheingau.txt"
+RPL = "countries/Rappoltstein.txt"
+SAA = "countries/Saarbrucken.txt"
+SAY = "countries/Sayn.txt"
+SBR = "countries/Sibirischdeutche.txt"
+SCF = "countries/Schaffhausen.txt"
+SCH = "countries/Steinfurt.txt"
+SCI = "countries/Steinau.txt"
+SCW = "countries/Schwalenberg.txt"
+SHF = "countries/Schaumburg.txt"
+SPN = "countries/Sponheim.txt"
+SPY = "countries/Speyer.txt"
+SSN = "countries/Sausenburg.txt"
+STO = "countries/Stolberg.txt"
+STR = "countries/Stargard.txt"
+STD	= "countries/Stralsund.txt"
+STU = "countries/Stuttgart.txt"
+SWZ = "countries/Schwarzburg Kafernburg.txt"
+TCK = "countries/Tecklenburg.txt"
+TDT = "countries/Todtnau.txt"
+TRU = "countries/Truhendingen.txt"
+TUT = "countries/Tuttlingen.txt"
+UBD = "countries/Deutschbalten.txt"
+URA = "countries/Urach.txt"
+URG = "countries/Uralischdeutche.txt"
+VEL = "countries/Veldenz.txt"
+VGT = "countries/Vogtland.txt"
+VLH = "countries/Wolhyniandeutche.txt"
+VOG = "countries/Wolgadeutche.txt"
+WDS = "countries/Waldsassen.txt"
+WER = "countries/Werdenberg.txt"
+WIE = "countries/Wied.txt"
+WIN = "countries/Windsheim.txt"
+WLB = "countries/Waldburg.txt"
+WLD = "countries/Waldeck.txt"
+WRT = "countries/Wertheim.txt"
+ZGM = "countries/Ziegenhain.txt"
+ZWE = "countries/Zweibrucken.txt"
+
+#==========================================================
+# VICTORUM UNIVERSALIS - GREEK TAG DEFINITIONS
+#==========================================================
+
+#--- GREECE & AEGEAN ISLANDS ---
+AAT = "countries/Ancient_Athens.txt"
+BNA = "countries/Bodonitsa.txt"
+CCN = "countries/Cephalonia.txt"
+CTH = "countries/Corinth.txt"
+LES = "countries/Lesbos.txt"
+MAC = "countries/Macedonia.txt"
+MOT = "countries/Maniotes.txt"
+NRP = "countries/Triarchy_of_Negroponte.txt"
+PLS = "countries/Philippopolis.txt"
+RHO = "countries/Rhodes.txt"
+SPT = "countries/Sparta.txt"
+THB = "countries/Thebes.txt"
+THE = "countries/Thessalonica.txt"
+TSP = "countries/Tsepina.txt"
+TSS = "countries/Tsakones.txt"
+
+#====================================================
+# VICTORUM UNIVERSALIS - HOLY ORDERS TAG DEFINITIONS
+#====================================================
+
+#--- HOLY ORDERS ---
+KNT = "countries/KnightsTemplar.txt"
+
+#==================================================
+# VICTORUM UNIVERSALIS - HUNGARIAN TAG DEFINITIONS
+#==================================================
+
+#--- HUNGARY ---
+CUM = "countries/Cumania.txt"
+LHU = "countries/LowerHungary.txt"
+UHU = "countries/UpperHungary.txt"
+UNG = "countries/Ung.txt"
+
+#================================================
+#--- VU NEW IBERIAN TAGS ---
+ABL = "countries/Alba.txt"
+ABQ = "countries/Albuquerque.txt"
+BNV = "countries/Benavente.txt"
+BJS = "countries/Borja.txt"
+CNY = "countries/CanaryIslands.txt"
+CRG = "countries/Ciudad_Rodrigo.txt"
+MEL = "countries/Melilla.txt"
+MDC = "countries/Miranda_Castanar.txt"
+MDS = "countries/Medina_Sidonia.txt"
+MDZ = "countries/Mendoza.txt"
+PLZ = "countries/Plasencia.txt"
+RSS = "countries/Roussillon.txt"
+S4L = "countries/Salamanca.txt"
+
+#--- VU NEW PORTUGUESE TAGS ---
+ALD = "countries/Almeida.txt"
+CEU = "countries/Ceuta.txt"
+CRV = "countries/Cerva.txt"
+GOA = "countries/Goa.txt"
+MDO = "countries/Miranda_do_Corvo.txt"
+VRL = "countries/Vila_Real.txt"
+
+# VICTORUM UNIVERSALIS - IBERIAN TAG DEFINITIONS
+#================================================
+
+#--- IBERIA ---
+AB0 = "countries/Oviedo.txt"
+AB3 = "countries/Archbishopric_of_Evora.txt"
+AB8 = "countries/Barcelona.txt"
+AGV = "countries/Algarve.txt"
+ALV = "countries/Alava.txt"
+AOR = "countries/Andorra.txt"
+BDH = "countries/Badajoz.txt"
+BBS = "countries/Bourbon_Spain.txt"
+BJA = "countries/Portuguese_Beja.txt"
+BSP = "countries/Burgundian_Spain.txt"
+BZA = "countries/Braganza.txt"
+CDB = "countries/Cordoba.txt"
+CIM = "countries/Coimbra.txt"
+CIU = "countries/Ciudad_Real.txt"
+CSP = "countries/Carlist_Spain.txt"
+EVR = "countries/Evora.txt"
+GUP = "countries/Guizpucoa.txt"
+IBE = "countries/Iberia.txt"
+JAE = "countries/Jaen.txt"
+KGD = "countries/Kingdom_of_Granada.txt"
+LBC = "countries/Biscay.txt"   #VU Addition by Prussia & integrated by SF
+MLN = "countries/Molina.txt"
+MUR = "countries/Murcia.txt"
+SPB = "countries/Bourbon_Spain_SPB.txt"
+SVL = "countries/Seville.txt"
+TLD = "countries/Toledo.txt"
+UGL = "countries/Urgell.txt"
+
+#==============================================
+# VICTORUM UNIVERSALIS - IRISH TAG DEFINITIONS
+#==============================================
+
+#--- IRELAND ---
+ACM = "countries/An_Calbhach_Mor.txt"
+ANI = "countries/AngloIreland.txt"
+ANR = "countries/Antrim.txt"
+BIF = "countries/Breifne.txt"
+CEL = "countries/TirNaCeltigh.txt"
+CLN = "countries/Clandeboye.txt"
+CLR = "countries/Clanricarde.txt"
+ECO = "countries/EastConnacht.txt"
+FGH = "countries/Fermanagh.txt"
+GLW = "countries/Galway.txt"
+IVE = "countries/Iveagh.txt"
+LGN = "countries/Laigin.txt"
+MGH = "countries/Monaghan.txt"
+MYO = "countries/Mayo.txt"
+O5S = "countries/Ossory.txt"
+THO = "countries/Thomond.txt"
+TNA = "countries/TirnanGael.txt"
+UIB = "countries/Ui_Briain.txt"
+WCO = "countries/WestConnacht.txt"
+WEX = "countries/Wexford.txt"
+WTF = "countries/Waterford.txt"
+YYK = "countries/YnystKedyrn.txt"
+
+#================================================
+
+#--- VU NEW BALTIC TAGS ---
+RGA = "countries/Bishopric_of_Riga.txt"
+
+#--- VU NEW GERMAN TAGS ---
+AUF = "countries/Auffenstein.txt"
+BZN = "countries/Bilzingsleben.txt"
+BBL = "countries/Boblingen.txt"
+BLD = "countries/Boldevitz.txt"
+CNS = "countries/Canstein.txt"
+DSB = "countries/Dagsburg.txt"
+DAS = "countries/Dassel.txt"
+EPS = "countries/Eppstein.txt"
+EBD = "countries/Erbersdorf.txt"
+ERF = "countries/Erfurt.txt"
+GDH = "countries/Gandersheim.txt"
+HLZ = "countries/Holzhausen.txt"
+MUH = "countries/Mullenheim.txt"
+ODN = "countries/Odenheim.txt"
+PBV = "countries/Vienna.txt"
+PWR = "countries/Worms.txt"
+SWM = "countries/Saxe_Weimar.txt"
+SAW = "countries/Saxe_Wittenberg.txt"
+TBN = "countries/Tubingen.txt"
+WGN = "countries/Weingarten.txt"
+WSB = "countries/Wissembourg.txt"
+WTG = "countries/Wittgenstein.txt"
+
+# VICTORUM UNIVERSALIS - ITALIAN TAG DEFINITIONS
+#================================================
+
+ABR = "countries/Abruzzo.txt"
+ADR = "countries/Andria.txt"
+ALR = "countries/Alatri.txt"
+ALP = "countries/AlbaPiedmont.txt"
+ANC = "countries/Ancona.txt"
+APU = "countries/Apulia.txt"
+ARE = "countries/Arezzo.txt"
+ARR = "countries/Arborea.txt"
+ASD = "countries/Alessandria.txt"
+ATI = "countries/Asti.txt"
+ATR = "countries/Atri.txt"
+BAI = "countries/Bari.txt"
+BGM = "countries/Bergamo.txt"
+BLL = "countries/Belluno.txt"
+BOB = "countries/Bobbio.txt"
+BRD = "countries/Bardi.txt"
+BRX = "countries/Brixen.txt"
+BSC = "countries/Brescia.txt"
+CAG = "countries/Cagliari.txt"
+CBR = "countries/Calabria.txt"
+CDA = "countries/Candia.txt"
+CDC = "countries/CittadiCastello.txt"
+CEN = "countries/Ceneda.txt"
+CEV = "countries/Ceva.txt"
+CIE = "countries/Chieri.txt"
+CMN = "countries/Cremona.txt"
+CMO = "countries/Como.txt"
+CMR = "countries/Camerino.txt"
+CNL = "countries/Carniola.txt"
+CRP = "countries/Carpegna.txt"
+CRR = "countries/Correggio.txt"
+CTG = "countries/Castiglione.txt"
+CTN = "countries/Cortona.txt"
+CUI = "countries/Chiusi.txt"
+DOV = "countries/Dovadola.txt"
+EMR = "countries/EmiliaRomagna.txt"
+FAB = "countries/Fabriano.txt"
+FLG = "countries/Foligno.txt"
+FMO = "countries/Fermo.txt"
+FNL = "countries/FinaledelCarretto.txt"
+FNZ = "countries/Faenza.txt"
+FRL = "countries/Forli.txt"
+FTR = "countries/Feltre.txt"
+GLL = "countries/Gallura.txt"
+GRO = "countries/Grosetto.txt"
+GRZ = "countries/Gorizia.txt"
+GUB = "countries/Gubbio.txt"
+GZR = "countries/Gazaria.txt"
+ITL = "countries/Italia.txt"
+IVR = "countries/Ivrea.txt"
+LCN = "countries/Lucania.txt"
+LEC = "countries/Lecce.txt"
+LGD = "countries/Logudoro.txt"
+LOD = "countries/Lodi.txt"
+LOM = "countries/Lombardy.txt"
+LVN = "countries/Lombardy-Venetia.txt"
+MNC = "countries/Monaco.txt"
+MNO = "countries/Masserano.txt"
+MRC = "countries/MarcheofAncona.txt"
+MRT = "countries/Macerata.txt"
+MSM = "countries/MassaMarittima.txt"
+MSS = "countries/Massa.txt"
+MTA = "countries/Matera.txt"
+MTS = "countries/Malatesta.txt"
+MVI = "countries/Mondovi.txt"
+NRC = "countries/Norcia.txt"
+NVA = "countries/Novara.txt"
+NZZ = "countries/Nizza.txt"
+ORV = "countries/Orvieto.txt"
+PAV = "countries/Pavia.txt"
+PCZ = "countries/Piacenza.txt"
+PIE = "countries/Piedmont.txt"
+PIO = "countries/Piombino.txt"
+PRA = "countries/Prato.txt"
+PSR = "countries/Pesaro.txt"
+PST = "countries/Pistoia.txt"
+RAV = "countries/Ravenna.txt"
+RGO = "countries/Reggio.txt"
+RMG = "countries/Romagna.txt"
+ROR = "countries/Roman_Republic.txt"
+SGM = "countries/San_Gimignano.txt"
+SNM = "countries/San_Marino.txt"
+SRA = "countries/Sora.txt"
+SSV = "countries/SanSevero.txt"
+SVN = "countries/Sovana.txt"
+TIV = "countries/Tivoli.txt"
+TND = "countries/Tenda.txt"
+TNI = "countries/Terni.txt"
+TRV = "countries/Treviso.txt"
+TST = "countries/Trieste.txt"
+TTO = "countries/Taranto.txt"
+TTN = "countries/Tortona.txt"
+UMB = "countries/Umbria.txt"
+VCL = "countries/Vercelli.txt"
+VCZ = "countries/Vicenza.txt"
+VLR = "countries/Volterra.txt"
+VLT = "countries/Velletri.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - LIVONIAN TAG DEFINITIONS
+#=================================================
+
+#--- LIVONIA ---
+FCR = "countries/Free_City_of_Riga.txt"
+OSL = "countries/OselWiek.txt"
+
+#==============================================
+# VICTORUM UNIVERSALIS - DUTCH TAG DEFINITIONS
+#==============================================
+
+#--- LOW COUNTRIES ---
+BEL = "countries/Belgium.txt"
+GRN = "countries/Groningen.txt"
+LBG = "countries/Limburg.txt"
+ZEE = "countries/Zeeland.txt"
+ZPN = "countries/Zutphen.txt"
+
+#======================================================
+# VICTORUM UNIVERSALIS - MEDITERRANEAN TAG DEFINITIONS
+#======================================================
+
+#--- MEDITERRANEAN ---
+BAT = "countries/Berut.txt"
+PHO = "countries/Phoenecia.txt"
+QTH = "countries/Carthage.txt"
+ROC = "countries/RepublicofCyprus.txt"
+SEL = "countries/Selucids.txt"
+SYD = "countries/Sydon.txt"
+TYE = "countries/Tyre.txt"
+
+#================================================
+# VICTORUM UNIVERSALIS - PIRATES TAG DEFINITIONS
+#================================================
+
+#--- PIRATES ---
+RED = "countries/SussyPirates.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - SILESIAN TAG DEFINITIONS
+#=================================================
+
+#--- SILESIA ---
+ASC = "countries/Auschwitz.txt"
+BAU = "countries/Breslau.txt"
+BEG = "countries/Brieg.txt"
+BET = "countries/Beuthen.txt"
+DWA = "countries/Warsaw.txt"
+DYM = "countries/Dymin.txt"
+JAW = "countries/Jawor.txt"
+KMI = "countries/Kammin.txt"
+KRO = "countries/Crossen.txt"
+LEG = "countries/Legnica.txt"
+MST = "countries/Munsterberg.txt"
+NAM = "countries/Namslau.txt"
+NIE = "countries/Niesse.txt"
+RAC = "countries/Ratibor.txt"
+SAG = "countries/Sagan.txt"
+SLP = "countries/Slawno.txt"
+SWD = "countries/Swidnica.txt"
+TES = "countries/Teschen.txt"
+TRO = "countries/Troppau.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - ROMANIAN TAG DEFINITIONS
+#=================================================
+
+#--- ROMANIA ---
+SEV = "countries/Severin.txt"
+SZE = "countries/Szeklerland.txt"
+
+#================================================
+# VICTORUM UNIVERSALIS - RUSSIAN TAG DEFINITIONS
+#================================================
+
+#--- RUSSIA & SIBERIA ---
+BLV = "countries/Belyov.txt"
+BSV = "countries/Bratslav.txt"
+CUV = "countries/Chuvash.txt"
+DRP = "countries/Dorpat.txt"
+ERZ = "countries/Erzya.txt"
+GLC = "countries/RussianGalich.txt"
+KIR = "countries/Kievan RUS.txt"
+MLL = "countries/Mologa.txt"
+MOZ = "countries/Mozhaysk.txt"
+MSL = "countries/Mosalsk.txt"
+NRU = "countries/NovgorodRus.txt"
+PRS = "countries/Pronsk.txt"
+SPK = "countries/Serpukhov.txt"
+TZR = "countries/Imperial_Russia.txt"
+UGR = "countries/Ugria.txt"
+VLG = "countries/Vologda.txt"
+VOR = "countries/FurtherAustria.txt"
+VTN = "countries/Vorotynsk.txt"
+VYA = "countries/Vyatka.txt"
+WRH = "countries/WhiteRuthenia.txt"
+YLT = "countries/Yelets.txt"
+ZBT = "countries/Zubtsov.txt"
+
+#=====================================================
+# VICTORUM UNIVERSALIS - SCANDINAVIAN TAG DEFINITIONS
+#=====================================================
+
+#--- SCANDINAVIA & BALTICS ---
+AGD = "countries/Agder.txt"
+AKE = "countries/Akershus.txt"
+AN6 = "countries/Angermanland.txt"
+BGR = "countries/Bagler.txt"
+BO3 = "countries/Bornholm.txt"
+BRK = "countries/Birkaland.txt"
+C0P = "countries/Copenhagen.txt"
+D4L = "countries/Dalsland.txt"
+DLA = "countries/Dalarna.txt"
+DNR = "countries/DenmarkNorway.txt"
+FAR = "countries/FaroeIslands.txt"
+G0T = "countries/SwedishGotland.txt"
+G4S = "countries/Gastrikland.txt"
+GHL = "countries/G_Helsingia.txt"
+HAL = "countries/Halsingland.txt"
+H4R = "countries/Harjedalen.txt"
+HLL = "countries/Halland.txt"
+HOR = "countries/Hordaland.txt"
+IGR = "countries/Ingria.txt"
+JEM = "countries/Jemtia.txt"
+JMT = "countries/Jamtland.txt"
+JUT = "countries/Jutland.txt"
+K3X = "countries/Kexholm.txt"
+KLL = "countries/Kulm.txt"
+KLR = "countries/Kalmar.txt"
+KOM = "countries/Komi.txt"
+L0L = "countries/Lolland.txt"
+LAT = "countries/Latvia.txt"
+LUD = "countries/Ludica.txt"
+LVV = "countries/Lyydi.txt"
+MD3 = "countries/Medelpad.txt"
+MOK = "countries/Moksha.txt"
+N4K = "countries/Narke.txt"
+NEN = "countries/Nenets.txt"
+NRB = "countries/Norrbotten.txt"
+NRE = "countries/NorthSeaEmpire.txt"
+NRR = "countries/Nordland.txt"
+NY9 = "countries/Nyland.txt"
+O1A = "countries/Oland.txt"
+O5T = "countries/Osterbotten.txt"
+OTG = "countries/Ostergotland.txt"
+PMS = "countries/Pomesania.txt"
+PNN = "countries/Pinneberg.txt"
+R0S = "countries/Roskilde.txt"
+ROS = "countries/Rostock.txt"
+S4V = "countries/Savolax.txt"
+SD3 = "countries/Sodermanland.txt"
+SGA = "countries/Sambia.txt"
+SKN = "countries/Skane.txt"
+SLW = "countries/Schleswig.txt"
+SM4 = "countries/Smaland.txt"
+SMG = "countries/Samogitia.txt"
+ST4 = "countries/Satakunda.txt"
+STH = "countries/Stockholm.txt"
+STP = "countries/Stolp.txt"
+SVD = "countries/Svealand.txt"
+TRD = "countries/Trondelag.txt"
+TVA = "countries/Tavastia.txt"
+UDM = "countries/Udmurtia.txt"
+U5D = "countries/Upper_Finland.txt"
+UMA = "countries/Mari.txt"
+UPP = "countries/Uppland.txt"
+VA5 = "countries/Vastmanland.txt"
+VEP = "countries/Veps.txt"
+VNJ = "countries/Vanaja.txt"
+V4R = "countries/Varmland.txt"
+VIS = "countries/Visby.txt"
+VTG = "countries/Vastergotland.txt"
+WRD = "countries/Wermlandia.txt"
+WRM = "countries/Warmia.txt"
+
+#==================================================
+
+#--- VU NEW ITALIAN TAGS ---
+AML = "countries/Amalfi.txt"
+RMR = "countries/Repubblica_Romana.txt"   #The Roman Republic of 1798 - a French sister republic
+IST = "countries/Istria.txt"
+SLR = "countries/Salerno.txt"
+
+# VICTORUM UNIVERSALIS - SCOTTISH TAG DEFINITIONS
+#==================================================
+
+#--- SCOTLAND ---
+CBE = "countries/Campbell.txt"
+CM1 = "countries/Cameron.txt"
+CT5 = "countries/Caithness.txt"
+DBT = "countries/Debatable_Lands.txt"
+DLT = "countries/Dal_Riata.txt"
+DUG = "countries/Douglas.txt"
+GOR = "countries/Gordon.txt"
+GWY = "countries/Galloway.txt"
+MCD = "countries/MacLeod.txt"
+MDD = "countries/MacDonald.txt"
+MCN = "countries/MacNeil.txt"
+ORK = "countries/Orkney.txt"
+RLL = "countries/Russell.txt"
+RS5 = "countries/Ross.txt"
+SNC = "countries/Sinclair.txt"
+STC = "countries/Strathclyde.txt"
+SUT = "countries/Sutherland.txt"
+
+#==================================================
+
+#--- VU NEW SCOTTISH CLAN TAGS ---
+ATL = "countries/Atholl.txt"
+MCW = "countries/Clan_MacWilliam.txt"
+MHT = "countries/Clan_MacHeth.txt"
+BRC = "countries/Clan_Bruce.txt"
+CBL = "countries/Clan_Balliol.txt"
+CGR = "countries/Clan_Graham.txt"
+CLT = "countries/Clan_Stuart.txt"
+CMY = "countries/Clan_Murray.txt"
+CMW = "countries/Clan_Comyn.txt"
+DK5 = "countries/Dunkeld.txt"
+EDI = "countries/Edinburgh.txt"
+FIF = "countries/Clan_MacDuff.txt"
+GLB = "countries/Clan_Gilbert.txt"
+KKN = "countries/Kirkconnel.txt"
+MR1 = "countries/Mar.txt"
+OGV = "countries/Clan_Ogilvy.txt"
+P3T = "countries/Perth.txt"
+STI = "countries/Stirling.txt"
+
+# VICTORUM UNIVERSALIS - SLOVENIAN TAG DEFINITIONS
+#==================================================
+
+#--- SLOVENIA ---
+SLA = "countries/Slavonia.txt"
+
+#==============================================
+# VICTORUM UNIVERSALIS - SWISS TAG DEFINITIONS
+#==============================================
+
+#--- SWITZERLAND ---
+AP3 = "countries/Appenzell.txt"
+ARU = "countries/Aargau.txt"
+B1E = "countries/Biel.txt"
+BD9 = "countries/Baden_bei_Zurich.txt"
+BFB = "countries/Fribourg.txt"
+BRN = "countries/Berne.txt"
+BSL = "countries/Basel.txt"
+FRB = "countries/Friburg.txt"
+FRU = "countries/Freie_Amter.txt"
+GL4 = "countries/Glarus.txt"
+LKU = "countries/Klettau.txt"
+LU3 = "countries/Lucerne.txt"
+N1D = "countries/Nidwalden.txt"
+OB9 = "countries/Obwalden.txt"
+RW7 = "countries/Reichsstadt_Wangen.txt"
+S0L = "countries/Solothurn.txt"
+S4R = "countries/Sargans_Werdenberg.txt"
+ST6 = "countries/St_Gallen.txt"
+SW1 = "countries/Schwyz.txt"
+TCN = "countries/Ticino.txt"
+TGA = "countries/Thurgau.txt"
+TU6 = "countries/Toggenburg.txt"
+UR1 = "countries/Uri.txt"
+VUD = "countries/Vaud.txt"
+ZDN = "countries/Zenden.txt"
+ZU6 = "countries/Zug.txt"
+ZUR = "countries/Zurich.txt"
+
+#==============================================
+# VICTORUM UNIVERSALIS - WELSH TAG DEFINITIONS
+#==============================================
+
+#--- WALES ---
+BR0 = "countries/Braose.txt"
+BRY = "countries/Brycheiniog.txt"
+CL4 = "countries/Clare.txt"
+DEH = "countries/Deheubarth.txt"
+GND = "countries/Gwynedd.txt"
+GWN = "countries/Gwent.txt"
+M0R = "countries/Mortimer.txt"
+M0T = "countries/Monmouth.txt"
+MR5 = "countries/Marshall.txt"
+MRG = "countries/Morgannwg.txt"
+PWF = "countries/Powys_Fadog.txt"
+PWY = "countries/Powys_Wenwynwyn.txt"
+
+#================================================
+# VICTORUM UNIVERSALIS - AFRICAN TAG DEFINITIONS
+#================================================
+
+#=================================================
+# VICTORUM UNIVERSALIS - ALGERIAN TAG DEFINITIONS
+#=================================================
+
+#--- ALGERIA ---
+AAB = "countries/AitAbbas.txt"
+AUR = "countries/Aures.txt"
+LGH = "countries/Laghouat.txt"
+OGL = "countries/Ouargla.txt"
+WNS = "countries/Ouarsenis.txt"
+ZAB = "countries/Zab.txt"
+
+#================================================
+# VICTORUM UNIVERSALIS - ANGOLAN TAG DEFINITIONS
+#================================================
+
+#--- ANGOLA ---
+KSM = "countries/Kisama.txt"
+KWA = "countries/Kwanyama.txt"
+MBB = "countries/Mbalundu.txt"
+MBE = "countries/Mbegela.txt"
+MBU = "countries/Mbunda.txt"
+MBW = "countries/Mbwila.txt"
+MTB = "countries/Matamba.txt"
+MUC = "countries/Mucubal.txt"
+MWI = "countries/Mwila.txt"
+VYE = "countries/Vye.txt"
+WMB = "countries/Wambu.txt"
+
+#====================================================
+# VICTORUM UNIVERSALIS - CAMEROONIAN TAG DEFINITIONS
+#====================================================
+
+#--- CAMEROON & CHAD ---
+SAO = "countries/Sao.txt"
+TUG = "countries/Tungur.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - EGYPTIAN TAG DEFINITIONS
+#=================================================
+
+#--- EGYPT ---
+ABD = "countries/Abdallab.txt"
+DKK = "countries/Dahlak_Kebir.txt"
+HWW = "countries/Hawwara.txt"
+KNM = "countries/Kunama.txt"
+KUU = "countries/Kunuz.txt"
+MKR = "countries/VUmakuria.txt"
+SLK = "countries/Shilluk.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - LIBERIAN TAG DEFINITIONS
+#=================================================
+
+#--- LIBERIA ---
+LBA = "countries/Liberia.txt"
+
+#===============================================
+# VICTORUM UNIVERSALIS - LIBYAN TAG DEFINITIONS
+#===============================================
+
+#--- LIBYA ---
+GDM = "countries/Nafusi.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - NAMIBIAN TAG DEFINITIONS
+#=================================================
+
+#--- NAMIBIA ---
+AMK = "countries/Amkoe.txt"
+GAN = "countries/Gana.txt"
+GUI = "countries/Gui.txt"
+HOA = "countries/Hoansi.txt"
+ILN = "countries/Ilani.txt"
+KHE = "countries/Khoekhoe.txt"
+KHN = "countries/Khomani.txt"
+KUN = "countries/!Kung.txt"
+KWE = "countries/Khwe.txt"
+NHO = "countries/Nharo.txt"
+SAN = "countries/San.txt"
+TSA = "countries/Tsua.txt"
+XOO = "countries/!Xoo.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - NIGERIAN TAG DEFINITIONS
+#=================================================
+
+#--- NIGER ---
+TEG = "countries/Tegali.txt"
+
+#===============================================
+# VICTORUM UNIVERSALIS - NUBIAN TAG DEFINITIONS
+#===============================================
+
+#--- NUBIA ---
+FNJ = "countries/VUfunj.txt"
+KUK = "countries/Kuku.txt"
+NBA = "countries/Nubia.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - MOROCCAN TAG DEFINITIONS
+#=================================================
+
+#--- MOROCCO ---
+AMD = "countries/Almohads.txt"
+ANF = "countries/Anfa.txt"
+DBD = "countries/Debdou.txt"
+RGR = "countries/Regraga.txt"
+RIF = "countries/Riffans.txt"
+
+#======================================================
+# VICTORUM UNIVERSALIS - SOUTH AFRICAN TAG DEFINITIONS
+#======================================================
+
+#--- SOUTH AFRICA ---
+KH1 = "countries/Khami.txt"
+SLD = "countries/Stelland.txt"
+T5W = "countries/Tswana.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - TUNISIAN TAG DEFINITIONS
+#=================================================
+
+#--- TUNISIA ---
+OTN = "countries/OttomanTunisia.txt"
+
+#==============================================
+# VICTORUM UNIVERSALIS - ASIAN TAG DEFINITIONS
+#==============================================
+
+#===========================
+# ANATOLIAN TAG DEFINITIONS
+#===========================
+
+#--- ANATOLIA ---
+CHB = "countries/Chobanids.txt"
+KEM = "countries/Keme.txt"
+NIC = "countries/Nicea.txt"
+RML = "countries/Rumelia.txt"
+
+#==========================
+# ARMENIAN TAG DEFINITIONS
+#==========================
+
+#--- ARMENIA ---
+KCN = "countries/Khachen.txt"
+
+#=============================
+# AZERBAIJANI TAG DEFINITIONS
+#=============================
+
+#--- AZERBAIJAN ---
+SHE = "countries/Sheki.txt"
+
+#========================
+# BURMAN TAG DEFINITIONS
+#========================
+
+#--- BURMA ---
+BRM = "countries/Burma.txt"
+MMT = "countries/MongMit.txt"
+MNN = "countries/Mnong.txt"
+
+#===========================
+# CAMBODIAN TAG DEFINITIONS
+#===========================
+
+#--- CAMBODIA ---
+KME = "countries/KhmerEmpire.txt"
+
+#=========================
+# CHINESE TAG DEFINITIONS
+#=========================
+
+#--- CHINA ---
+SNG = "countries/Song.txt"
+
+#============================
+# INDONESIAN TAG DEFINITIONS
+#============================
+
+#--- INDONESIA ---
+JAV = "countries/java-sunda.txt"
+JYK = "countries/Jayakarta.txt"
+RIA = "countries/Riau.txt"
+SBW = "countries/Sumbawa.txt"
+SWK = "countries/Sarawak.txt"
+
+#==========================
+# JAPANESE TAG DEFINITIONS
+#==========================
+
+#--- JAPAN ---
+#AK3 = "countries/Akechi.txt"
+ASN = "countries/Ashina.txt"
+ASO = "countries/Aso.txt"
+#AZ1 = "countries/Azai.txt"
+#FJI = "countries/Fujiwara.txt"
+HNM = "countries/Honma.txt"
+#K4G = "countries/Kagawa.txt"
+KHR = "countries/Kitahara.txt"
+KSA = "countries/Kasai.txt"
+KTK = "countries/Kimotsukishi.txt"
+#KU0 = "countries/Kuroda.txt"
+KYO = "countries/Kyogoku.txt"
+#M4T = "countries/Matsuda.txt"
+#MN4 = "countries/Minamoto.txt"
+MOG = "countries/Mogami.txt"
+#MK4 = "countries/Murakami.txt"
+MYI = "countries/Miyoshi.txt"
+OMR = "countries/Omura.txt"
+OSK = "countries/Osaki.txt"
+OTI = "countries/Ochi.txt"
+OUE = "countries/Ogigayatsu-Uesugi.txt"
+#OW4 = "countries/Owari.txt"
+#R0K = "countries/Rokkaku.txt"
+#RJZ = "countries/Ryuzoji.txt"
+#S0M = "countries/Soma.txt"
+#S4I = "countries/Saito.txt"
+#S4K = "countries/Saika.txt"
+#S4N = "countries/Sanada.txt"
+SGR = "countries/Sagara.txt"
+STM = "countries/Satomi.txt"
+#T4M = "countries/Tamura.txt"
+#TA1 = "countries/Taira.txt"
+#TAC = "countries/Tachibana.txt"
+TGS = "countries/Togashi.txt"
+TN1	= "countries/Tanegashima.txt"
+#T0Y	= "countries/Toyotomi.txt"
+TSU = "countries/Tsuchimochi.txt"
+#UK1 = "countries/Ukita.txt"
+YSM = "countries/Yoshimi.txt"
+
+#========================
+# KOREAN TAG DEFINITIONS
+#========================
+
+#--- KOREA ---
+BKJ = "countries/Baekje.txt"
+GAY = "countries/Gaya.txt"
+GOG = "countries/Goguryeo.txt"
+KRE = "countries/Korea2.txt"
+SLL = "countries/Silla.txt"
+TAM = "countries/Tamna.txt"
+
+#=========================
+# MALAYAN TAG DEFINITIONS
+#=========================
+
+#--- MALAYA ---
+SGP = "countries/Singapore.txt"
+XSN = "countries/Singora.txt"
+
+#============================
+# PHILIPPINE TAG DEFINITIONS
+#============================
+
+#--- PHILIPPINES ---
+AET = "countries/Aeta.txt"
+CAI = "countries/Cainta.txt"
+DPT = "countries/Dapitan.txt"
+ESK = "countries/Eskaya.txt"
+IBL = "countries/Ibalon.txt"
+IFG = "countries/Ifugao.txt"
+ILO = "countries/Iloko.txt"
+IVT = "countries/Ivata.txt"
+KSG = "countries/Kasiguranin.txt"
+LAW = "countries/Lawan.txt"
+MA1 = "countries/Ma_i.txt"
+MR3 = "countries/Mairete.txt"
+N4M = "countries/Namayan.txt"
+P4R = "countries/Paranan.txt"
+PHI = "countries/Philippines.txt"
+PRH = "countries/Porohanon.txt"
+PUL = "countries/Pulilu.txt"
+RMB = "countries/Romblon.txt"
+SAB = "countries/Subanen.txt"
+SUR = "countries/Surigaonon.txt"
+TAY = "countries/Taytay.txt"
+
+#=======================
+# ASIAN TAG DEFINITIONS
+#=======================
+
+#--- REST OF ASIA ---
+BDK = "countries/Badakhshan.txt"
+BMA = "countries/Bima.txt"
+DMA = "countries/Ma.txt"
+FMA = "countries/Ma-i.txt"
+FNG = "countries/Fang.txt"
+GLU = "countries/Galuh.txt"
+IDG = "countries/Indragiri.txt"
+JEP = "countries/Jepara.txt"
+KET = "countries/Kengtung.txt"
+KGC = "countries/Kengcheng.txt"
+LDA = "countries/Landak.txt"
+MGK = "countries/Mangkunegaran.txt"
+PEK = "countries/Pekalongan.txt"
+PGH = "countries/Priangan.txt"
+PHM = "countries/Phimai.txt"
+PNT = "countries/Pontianak.txt"
+ROH = "countries/Rohan.txt"
+SGG = "countries/Sanggau.txt"
+SKD = "countries/Sukadana.txt"
+SPP = "countries/Soppeng.txt"
+SPR = "countries/Selaparang.txt"
+SRB = "countries/Surabaya.txt"
+SRK = "countries/Surakarta.txt"
+SSC = "countries/Sipsongchautai.txt"
+SSP = "countries/Sipsongpanna.txt"
+STG = "countries/Sintang.txt"
+SVJ = "countries/Srivijaya.txt"
+TGL = "countries/Tegal.txt"
+VLV = "countries/Villarvattom.txt"
+VNI = "countries/Vanni.txt"
+WJO = "countries/Wajo.txt"
+WTL = "countries/Wethali.txt"
+YGK = "countries/Yogyakarta.txt"
+YGW = "countries/Yawnghwe.txt"
+
+#============================
+# VIETNAMESE TAG DEFINITIONS
+#============================
+
+#--- VIETNAM ---
+CCC = "countries/Cochinchina.txt"
+VIN = "countries/Vietnam.txt"
+
+#=======================================================
+# VICTORUM UNIVERSALIS - MIDDLE EASTERN TAG DEFINITIONS
+#=======================================================
+
+#--- MIDDLE EAST ---
+ALI = "countries/Alaiye.txt"
+ART = "countries/Artaz.txt"
+ASR = "countries/Assur.txt"
+AZD = "countries/Azd.txt"
+BAB = "countries/Babylonia.txt"
+BAK = "countries/Baktria.txt"
+BDP = "countries/Rustamdar.txt"
+BSM = "countries/BanuSulaym.txt"
+CAA = "countries/Cappadocia.txt"
+CIK = "countries/Canik.txt"
+CIL = "countries/Cilicia.txt"
+EGI = "countries/Egil.txt"
+FDI = "countries/Fadhli.txt"
+HAH = "countries/The_Hashshashin.txt"
+HAK = "countries/Hakkari.txt"
+HMM = "countries/Hamamshen.txt"
+LHJ = "countries/Lahej.txt"
+MRU = "countries/Mrudah.txt"
+MUK = "countries/Mukriyan.txt"
+MUS = "countries/Muscat.txt"
+PLE = "countries/Palestine.txt"
+SIN = "countries/Sinjar.txt"
+SRN = "countries/Soran.txt"
+SUQ = "countries/Socotra.txt"
+TKK = "countries/Tekke.txt"
+UNZ = "countries/Unaizah.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - AMERICAS TAG DEFINITIONS
+#=================================================
+#================================
+# NORTH AMERICAN TAG DEFINITIONS
+#================================
+#--- NORTH AMERICA ---
+BTK = "countries/Beothuk.txt"
+BVR = "countries/Beaver.txt"
+CHS = "countries/Chumash.txt"
+CPY = "countries/Chipewyan.txt"
+CSA = "countries/Confederates.txt"
+DNE = "countries/Dene.txt"
+EYK = "countries/Eyak.txt"
+HDS = "countries/Hidatsa.txt"
+HOP = "countries/Hopi.txt"
+INK = "countries/Inuktitut.txt"
+KLY = "countries/Kalapuya.txt"
+KTX = "countries/Kootenay.txt"
+MKG = "countries/Muskegon.txt"
+MOJ = "countries/Mojave.txt"
+MSE = "countries/Moosonee.txt"
+MWK = "countries/Miwok.txt"
+NHA = "countries/Nahani.txt"
+NTK = "countries/Nootka.txt"
+NVT = "countries/Nunavimmiut.txt"
+NZP = "countries/NezPerce.txt"
+PMO = "countries/Pomo.txt"
+QQF = "countries/Chiracahua.txt"
+QQH = "countries/Jicarilla.txt"
+QQM = "countries/Kainai.txt"
+QQN = "countries/Piikani.txt"
+SLV = "countries/Slavey.txt"
+STL	= "countries/Stolo.txt"
+TGI	= "countries/Tlingit.txt"
+TLL = "countries/Tillamook.txt"
+TSM = "countries/Tsimshian.txt"
+UTE = "countries/Ute.txt"
+WAS = "countries/Washoe.txt"
+WWI = "countries/Mayoo.txt"
+WWJ = "countries/Opata.txt"
+YPK = "countries/Yupik.txt"
+YYA = "countries/Denaina.txt"
+YYB = "countries/Aleut.txt"
+YYC = "countries/Tanana.txt"
+YYD = "countries/Gwichin.txt"
+YYE = "countries/Koyukon.txt"
+YYF = "countries/Inyupik.txt"
+YYG = "countries/Nuxalk.txt"
+YYH = "countries/Chimakum.txt"
+YYI = "countries/InlandSalish.txt"
+YYJ = "countries/Carrier.txt"
+YYL = "countries/Yakama.txt"
+YYM = "countries/Umpqua.txt"
+YYN = "countries/Paiute.txt"
+YYO = "countries/Tongva.txt"
+YYP = "countries/Wiyot.txt"
+YYQ = "countries/Hupa.txt"
+YYR = "countries/Shastan.txt"
+YYS = "countries/Salinan.txt"
+YYT = "countries/Maidu.txt"
+YYU = "countries/Cocopah.txt"
+YYV = "countries/Seri.txt"
+YYW = "countries/Waikuri.txt"
+YYX = "countries/PlainsCree.txt"
+YYY = "countries/WoodsCree.txt"
+YYZ = "countries/OjiCree.txt"
+YZA = "countries/Tutchone.txt"
+YZC = "countries/Salteaux.txt"
+YZE = "countries/Tuniit.txt"
+YZG = "countries/Laurentian.txt"
+YZH = "countries/Missisauga.txt"
+YZI = "countries/NeutralConfederacy.txt"
+ZIA = "countries/Zia.txt"
+
+#=======================================================
+# VICTORUM UNIVERSALIS - SOUTH AMERICAN TAG DEFINITIONS
+#=======================================================
+
+#--- SOUTH AMERICA ---
+#BOL = "countries/Bolivia.txt"
+DIA = "countries/Diaguita.txt"
+#ECU = "countries/Ecuador.txt"
+HUP = "countries/Huarpe.txt"
+QUL = "countries/Qulla.txt"
+RNQ = "countries/Ranquel.txt"
+SGS = "countries/Sugamuxi.txt"
+TDM = "countries/Tundama.txt"
+TOB = "countries/Toba.txt"
+WCH = "countries/Wichi.txt"
+YAG = "countries/Yahgan.txt"
+ZAQ = "countries/Zaque.txt"
+ZPA = "countries/Zipa.txt"
+
+#==================================================
+# VICTORUM UNIVERSALIS - CARIBBEAN TAG DEFINITIONS
+#==================================================
+
+#--- BAHAMAS ---
+KLO = "countries/Kalinago.txt"
+
+#--- CUBA ---
+CIB = "countries/Ciboney.txt"
+GNU = "countries/Guanahatabeyes.txt"
+
+#--- FLORIDA ---
+AIS = "countries/Ais.txt"
+TMC = "countries/Timuca.txt"
+
+#--- HAITI ---
+HGY = "countries/Higuey.txt"
+JRA = "countries/Jaragua.txt"
+MGA = "countries/Maguana.txt"
+MGU = "countries/Magua.txt"
+MRN = "countries/Marien.txt"
+
+#--- WEST INDIES ---
+IRI = "countries/Ineri.txt"
+KRN = "countries/Karina.txt"
+LCC = "countries/Lenca.txt"
+PPL = "countries/Pipil.txt"
+SHB = "countries/Carib.txt"
+
+#=================================================
+# VICTORUM UNIVERSALIS - OCEANIAN TAG DEFINITIONS
+#=================================================
+#============================
+# AUSTRALIAN TAG DEFINITIONS
+#============================
+
+#--- AUSTRALIA ---
+ADN = "countries/Adnyamathanha.txt"
+ARO = "countries/Arrente.txt"
+DIU = "countries/Diyari.txt"
+GUN = "countries/Gunai.txt"
+INI = "countries/Iningai.txt"
+LRJ = "countries/Luritja.txt"
+MDT = "countries/Martu.txt"
+NGR = "countries/Ngarrindjeri.txt"
+PTJ = "countries/Pitjantjatjara.txt"
+SPX = "countries/Spinifex.txt"
+TSI = "countries/Torres_Straits_Islanders.txt"
+WIR = "countries/Wiradjuri.txt"
+WJA = "countries/Wajarre.txt"
+WLP = "countries/Warlpiri.txt"
+
+#========================
+# PAPUAN TAG DEFINITIONS
+#========================
+
+#--- PAPUA NEW GUINEA ---
+BNI = "countries/Baining.txt"
+CMU = "countries/Chimbu.txt"
+HLO = "countries/Holosa.txt"
+HUL = "countries/Huli.txt"
+ORR = "countries/Oro.txt"
+SPE = "countries/Sepik.txt"
+
+#=========================
+# PACIFIC TAG DEFINITIONS
+#=========================
+
+AMS = "countries/Amis.txt"
+BUN = "countries/Bunun.txt"
+KTM = "countries/Kati Mamoe.txt"
+MK2 = "countries/Molokai.txt"
+MRR = "countries/Moriori.txt"
+PAI = "countries/Paiwan.txt"
+RAP = "countries/Rapanui.txt"
+TAO = "countries/Tao.txt"
+THT = "countries/Tahiti.txt"
+TYL = "countries/Tayal.txt"
+YZZ = "countries/Kalaallisut.txt"
+
+#======================================================================
+# VICTORUM UNIVERSALIS - MASTER REGIONAL & HISTORICAL TAG REGISTRY
+#======================================================================
+
+#--- CLASSICAL CALIPHATES & MEDIEVAL ISLAMIC DYNASTIES ---
+ABA = "countries/Abbasids.txt"
+AYY = "countries/Ayyubids.txt"
+BUY = "countries/Buyids.txt"
+F4T = "countries/Fatimids.txt"                  #Caliphate
+GHZ = "countries/Ghaznavids.txt"
+JAL = "countries/Jalayirids.txt"
+R4S = "countries/Rashidun.txt"                  #Caliphate
+RSL = "countries/Rasulids.txt"
+RST = "countries/Rustamids.txt"
+SFF = "countries/Saffarids.txt"
+UMY = "countries/Umayyads.txt"         #Caliphate
+
+#--- THE LEVANT, TURCO-PERSIAN & CAUCASUS SECTOR ---
+AZE = "countries/Azerbaijan.txt"
+BAG = "countries/Baghdad.txt"
+CAU = "countries/Caucasia.txt"
+DAG = "countries/Dagestan.txt"
+HER = "countries/Herat.txt"
+IRN = "countries/Iran.txt"
+KH4 = "countries/Kalat.txt"
+KRD = "countries/Kurdistan.txt"
+MCC = "countries/Mecca.txt"
+QIZ = "countries/Qizil_Qoyunlu.txt"
+TRK = "countries/Qir_Qoyunlu.txt"
+TRN = "countries/Tatarstan.txt"
+
+#--- CRUSADER STATES ---
+A5C = "countries/Ascalon.txt"                   #Lordship
+A9T = "countries/Antioch.txt"                   #Principality
+AC3 = "countries/Acre.txt"                      #Principality
+EDS = "countries/Edessa.txt"                    #Countship
+EBL = "countries/Ibelin.txt"                    #Barony
+K3R = "countries/Kerak.txt"                     #Lordship
+T3P = "countries/CrusaderTripoli.txt"           #Countship
+
+#--- EUROPEAN SECTOR & FREE CITIES ---
+BKT = "countries/Bektashi.txt"
+FRX = "countries/Francia.txt"
+HNS = "countries/UnitedHansa.txt"
+RHN = "countries/Rhineland.txt"
+SOE = "countries/Soest.txt"
+UKS = "countries/UnitedKingdoms.txt"
+ZCV = "countries/Zapadoslavia.txt"
+
+#--- EAST ASIA ---
+JOS = "countries/Joseon.txt"
+
+#--- IMPERIAL ALTERNATE HISTORIES & COLONIALS ---
+BRL = "countries/Braelyc.txt"
+GRC = "countries/GranColombia.txt"
+HBC = "countries/HudsonsBayCompany.txt"
+REA = "countries/RomanAmerica.txt"
+REI = "countries/RomanIndia.txt"
+
+#======================================================================
+# PRUSSIA'S LARP TAGS - HISTORICAL OVERLAYS
+#======================================================================
+
+#--- ANTIQUITY & ANCIENT EMPIRES ---
+AC8 = "countries/Achaemenid.txt"                #Empire
+AKD = "countries/Akkad.txt"                     #Empire
+M3D = "countries/Media.txt"                     #Shadom
+NAB = "countries/Nabatea.txt"                   #Petty_Kingdom
+PRT = "countries/Parthia.txt"                   #Empire
+PT0 = "countries/Ptolemaic_Egypt.txt"           #Empire
+SAS = "countries/Sasanian.txt"                  #Empire
+SCY = "countries/Scythia.txt"                   #Khanate
+
+#--- CLASSICAL REGIONAL EMIRATES ---
+A1P = "countries/Aleppo.txt"                    #Emirate
+ALM = "countries/Almoravids.txt"                #Emirate
+D4M = "countries/Damascus.txt"                  #Emirate
+
+#--- POST-MONGOL SULTANATES & MALIKATES ---
+GHU = "countries/Ghurid.txt"                    #Malikate
+K4W = "countries/Khwarazmia.txt"
+S3L = "countries/Seljuks.txt"                   #Sultanate
+Z3N = "countries/Zengids.txt"                   #Sultanate
+
+#--- PERSIANATE & AFGHAN EMPIRES ---
+AFS = "countries/Afsharids.txt"
+DRR = "countries/Durrani.txt"
+
+#--- MODERN PENINSULAR STATES & EMIRATES ---
+B4N = "countries/Bahrain.txt"                   #Emirate
+J0R = "countries/Jordan.txt"                    #Malikate
+KUW = "countries/Kuwait.txt"                    #Emirate
+Q4T = "countries/Qatar.txt"                     #Emirate
+U4E = "countries/United_Arab_Emirates.txt"      #Emirate
+
+#--- MODERN ASIAN STATES & METROPOLITAN HUBS ---
+BG5 = "countries/Bangladesh.txt"
+H4N = "countries/Hanoi.txt"
+PY0 = "countries/Pyongyang.txt"
+SA1 = "countries/Saigon.txt"
+S3O = "countries/Seoul.txt"
+T4I = "countries/Taiwan.txt"                    #Republic
+
+
+#======================================================================
+# VICTORUM UNIVERSALIS - REPUBLICS, COLONIALS & REGIONAL MANIFEST
+#======================================================================
+
+#--- US REPUBLIC STATES ---
+A1B = "countries/Alabama.txt"
+AR1 = "countries/Arizona.txt"
+AR5 = "countries/Arkansas.txt"
+C0L = "countries/Colorado.txt"
+C0N = "countries/Connecticut.txt"
+D0C = "countries/District_of_Columbia.txt"
+D3L = "countries/Delaware.txt"
+G30 = "countries/GeorgiaUS.txt"
+I0W = "countries/Iowa.txt"
+ID4 = "countries/Idaho.txt"
+IL1 = "countries/Illinois.txt"
+IN9 = "countries/Indiana.txt"
+K3N = "countries/Kentucky.txt"
+K4N = "countries/Kansas.txt"
+M0N = "countries/Montana.txt"
+M1C = "countries/Michigan.txt"
+M1N = "countries/Minnesota.txt"
+M15 = "countries/Mississippi.txt"
+M1S = "countries/Missouri.txt"
+M41 = "countries/Maine.txt"
+M42 = "countries/Massachusetts.txt"
+M4R = "countries/Maryland.txt"
+N0C = "countries/North_Carolina.txt"
+N0D = "countries/North_Dakota.txt"
+N3B = "countries/Nebraska.txt"
+N3H = "countries/New_Hampshire.txt"
+N3J = "countries/New_Jersey.txt"
+N3M = "countries/New_Mexico.txt"
+N3V = "countries/Nevada.txt"
+N3Y = "countries/New_York.txt"
+OH1 = "countries/Ohio.txt"
+OK4 = "countries/Oklahoma.txt"
+OR3 = "countries/Oregon.txt"
+P3N = "countries/Pennsylvania.txt"
+PU3 = "countries/Puerto_Rico.txt"
+R01 = "countries/Rhode_Island.txt"
+S0C = "countries/South_Carolina.txt"
+S0D = "countries/South_Dakota.txt"
+T3N = "countries/Tennessee.txt"
+U74 = "countries/Utah.txt"
+V1R = "countries/Virginia.txt"
+W15 = "countries/Wisconsin.txt"
+W4S = "countries/Washington.txt"
+WV1 = "countries/West_Virginia.txt"
+WY0 = "countries/Wyoming.txt"
+
+#--- GLOBAL REPUBLICS (LATIN AMERICA & ASIA) ---
+M4C = "countries/Macau.txt"
+Q1N = "countries/Tsingtao.txt"
+YW4 = "countries/Y_Wladfa.txt"
+
+#======================================================================
+# BRITISH EMPIRE & IMPERIAL COLONIAL TAGS
+#======================================================================
+
+#--- BRITISH AFRICAN COLONIES & REPUBLICS ---
+B3G = "countries/British_Egypt.txt"
+B5I = "countries/British_Sierra_Leone.txt"
+B5M = "countries/British_Somaliland.txt"
+BB1 = "countries/British_Niger_Coast.txt"
+BK4 = "countries/British_Kenya.txt"
+BM4 = "countries/British_Mauritius.txt"
+BN1 = "countries/British_Nigeria.txt"
+BS3 = "countries/British_Senegal.txt"
+BT0 = "countries/British_Togoland.txt"
+BT4 = "countries/British_Tanganyika.txt"
+BU4 = "countries/British_Uganda.txt"
+BZ4 = "countries/British_Zanzibar.txt"
+BC4 = "countries/British_Central_Africa.txt"
+C4P = "countries/Cape_Colony.txt"
+G1B = "countries/Anglo_Gibraltar.txt"
+BG1 = "countries/British_Guinea.txt"
+N4T = "countries/Natal.txt"
+NR5 = "countries/British_North_Rhodesia.txt"
+OR6 = "countries/Orange_Free_State.txt"
+R0D = "countries/Rhodesia.txt"
+SD4 = "countries/British_Sudan.txt"
+TG4 = "countries/The_Gambia.txt"
+TR4 = "countries/Transvaal.txt"
+
+#--- BRITISH CROWN COLONIES & DOMINIONS (ASIA & PACIFIC) ---
+B4D = "countries/British_Aden.txt"
+B4U = "countries/British_Australia.txt"
+B8H = "countries/British_Bhutan.txt"
+BB0 = "countries/British_Borneo.txt"
+BM1 = "countries/British_Malaya.txt"
+BN3 = "countries/British_Nepal.txt"
+BP4 = "countries/British_Palestine.txt"
+BQ3 = "countries/British_Queensland.txt"
+BR4 = "countries/British_Burma.txt"
+BS4 = "countries/British_South_Australia.txt"
+BT5 = "countries/British_Tasmania.txt"
+BW3 = "countries/British_Weihaiwei.txt"
+BW4 = "countries/British_Western_Australia.txt"
+F1J = "countries/British_Fiji.txt"
+HK6 = "countries/Hong_Kong.txt"
+N3Z = "countries/British_New_Zealand.txt"
+N5W = "countries/British_New_South_Wales.txt"
+NH3 = "countries/British_New_Hebrides.txt"
+P4P = "countries/British_Papua.txt"
+R4J = "countries/British_Raj.txt"
+S1N = "countries/Singapore_PRU.txt"
+S47 = "countries/British_Sri_Lanka.txt"
+TV1 = "countries/British_Tuvalu.txt"
+BV1 = "countries/British_Victoria.txt"
+
+#--- BRITISH AMERICAN & CANADIAN DOMINIONS ---
+BC0 = "countries/British_Columbia.txt"
+BG4 = "countries/British_Guyana.txt"
+BH4 = "countries/British_Hawaii.txt"
+C4N = "countries/British_Canada.txt"
+LC4 = "countries/British_Lower_Canada.txt"
+N3R = "countries/British_New_Brunswick.txt"
+N3W = "countries/British_Newfoundland.txt"
+NV5 = "countries/British_Nova_Scotia.txt"
+NW3 = "countries/British_Northwest_Territories.txt"
+P3I = "countries/British_Prince_Edward_Island.txt"
+QU3 = "countries/British_Quebec.txt"
+RL4 = "countries/British_Ruperts_Land.txt"
+UC4 = "countries/British_Upper_Canada.txt"
+
+#--- STRATEGIC ATLANTIC & INDIAN OCEAN OUTPOSTS ---
+B1T = "countries/Diego_Garcia.txt"
+F4L = "countries/Falkland_Islands.txt"
+H3L = "countries/Heligoland.txt"
+S4T = "countries/Saint_Helena.txt"
+
+#--- STRATEGIC MEDITERRANEAN STATIONS ---
+C0R = "countries/Anglo_Corsica.txt"
+C5U = "countries/Anglo_Corfu.txt"
+C7P = "countries/Anglo_Cyprus.txt"
+M3N = "countries/Anglo_Menorca.txt"
+M4L = "countries/Anglo_Malta.txt"
+
+#--- WEST INDIES COLONIAL DOMINIONS ---
+B4H = "countries/Bahamas.txt"
+B3R = "countries/Bermuda.txt"
+J4M = "countries/Jamaica.txt"
+L3W = "countries/Leward_Island.txt"
+W1N = "countries/Windward_Island.txt"
+
+#======================================================================
+
+#--- VU NEW BALKAN TAGS ---
+LZR = "countries/Lazarevic.txt"
+
+# REGIONAL LEAGUES & BALKAN/EUROPEAN TAGS
+#======================================================================
+
+#--- LEAGUE OF LEZH� (ALBANIAN BALKANS) ---
+ARI = "countries/Arianiti.txt"
+BLC = "countries/Balsic.txt"
+DKJ = "countries/Dukagjini.txt"
+DSH = "countries/Dushmani.txt"
+MZK = "countries/Muzaka.txt"
+SP1 = "countries/Spani.txt"
+THP = "countries/Thopia.txt"
+ZHR = "countries/Zaharia.txt"
+
+#--- NORDIC FRONTIERS ---
+GLD = "countries/Greenland.txt"
+JTL = "countries/Jemtland.txt"
+LPL = "countries/Lappland.txt"
+
+#--- IBERIAN HEIRLOOMS & FORESTS ---
+BGS = "countries/Burgos.txt"
+LRA = "countries/Lara.txt"
+SGV = "countries/Segovia.txt"
+
+#======================================================================
+# VICTORUM UNIVERSALIS - EASTERN EUROPE VOIVODESHIPS & PRINCIPALITIES
+#======================================================================
+
+#--- POLISH VOIVODESHIPS & ECCLESIASTICAL SEES ---
+BLZ = "countries/Belz.txt"
+BRJ = "countries/Kujawski.txt"
+CLO = "countries/Chelmno.txt"
+DBZ = "countries/Dobrzyn.txt"
+GNE = "countries/Gniezno.txt"
+GNZ = "countries/Archbishopric_of_Gniezno.txt"
+INW = "countries/Inowroclaw.txt"
+KKW = "countries/KrakowVoivode.txt"
+KPL = "countries/Kalisz.txt"
+KUY = "countries/Kuyavia.txt"
+LBL = "countries/Lublin.txt"
+LCZ = "countries/Leczyca.txt"
+LRP = "countries/LesserPoland.txt"
+MBK = "countries/Malbork.txt"
+PLK = "countries/Plock.txt"
+PML = "countries/Pomeralia.txt"
+POK = "countries/Podlaskie.txt"
+PZN = "countries/Poznan.txt"
+RAW = "countries/Rawa.txt"
+SDZ = "countries/Sandomierz.txt"
+SRZ = "countries/Sieradz.txt"
+SWR = "countries/Siewerz.txt"
+VVW = "countries/Voivodeship_of_Warsaw.txt"
+
+#--- LITHUANIAN VOIVODESHIPS & ECCLESIASTICAL SEES ---
+BVI = "countries/Bishopric_of_Vilnius.txt"
+BZL = "countries/BrestLitovsk.txt"
+MNK = "countries/Minsk.txt"
+NOW = "countries/Nowogrodek.txt"
+PCK = "countries/Polock.txt"
+RSE = "countries/Raseiniai.txt"
+TKA = "countries/Trakai.txt"
+VNS = "countries/Vilnius.txt"
+VTB = "countries/Vitebsk.txt"
+
+#--- RUTHENIAN VOIVODESHIPS & REGIONS ---
+BCL = "countries/Braclaw.txt"
+BDJ = "countries/Budjak.txt"
+CZE = "countries/Czernihow.txt"
+HLY = "countries/Halych.txt"
+KJW = "countries/Kijow.txt"
+LVL = "countries/LithuanianVolyn.txt"
+LWW = "countries/Lwow.txt"
+MTV = "countries/Mstislav.txt"
+PDL = "countries/Podole.txt"
+SVK = "countries/Seversk.txt"
+VYN = "countries/EastVolyn.txt"
+YDS = "countries/Yedisan.txt"
+
+#--- RUSSIAN PRINCIPALITIES ---
+BLT = "countries/Belostock.txt"
+BOG = "countries/Bolghar.txt"
+C5S = "countries/Cossacks_H.txt"
+DTK = "countries/Drutsk.txt"
+MRM = "countries/Murom.txt"
+PMY = "countries/Peremyshl.txt"
+PNK = "countries/Pinsk.txt"
+RZH = "countries/Rzhev.txt"
+SLT = "countries/Slutsk.txt"
+TBT = "countries/Trubetsk.txt"
+TMT = "countries/Tmutarakan.txt"
+TOV = "countries/Turov.txt"
+VLD = "countries/Vladimir.txt"
+
+
+#--- ROMANIAN PRINCIPALITIES, DYNASTIES & CITIES ---
+B5R = "countries/Basarab.txt"
+BRV = "countries/Brancoveanu.txt"
+BSS = "countries/Bessarabia.txt"
+CCZ = "countries/Cantacuzino.txt"
+IAI = "countries/Iasi.txt"
+MVL = "countries/Movila.txt"
+RTZ = "countries/Racovitza.txt"
+SCV = "countries/Suceava.txt"
+YPS = "countries/Ypsilanti.txt"
+
+#--- HUNGARIAN NOBLE HOUSES ---
+ADS = "countries/Andrassy.txt"
+SPS = "countries/Spis.txt"
+TNC = "countries/Trencin.txt"
+AGM = "countries/Agmand.txt"
+BAS = "countries/Balassa.txt"
+BBR = "countries/Bobor.txt"
+BCZ = "countries/Barkoczy.txt"
+BKV = "countries/Brankovic.txt"
+BNS = "countries/Bonis.txt"
+BTH = "countries/Bathory.txt"
+CSN = "countries/Csanad.txt"
+CVS = "countries/Corvinus.txt"
+ESH = "countries/Esterhazy.txt"
+HNY = "countries/Hunyadi.txt"
+KHY = "countries/Kohary.txt"
+ORS = "countries/Orsur.txt"
+SZC = "countries/Szechy.txt"
+ZCY = "countries/Zichy.txt"
+ZPL = "countries/Zaploya.txt"
+
+#--- BOHEMIAN BISHOPRICS ---
+PGE = "countries/Prague.txt"
+
+#======================================================================
+# VICTORUM UNIVERSALIS - AUTONOMOUS DOMINIONS & GLOBAL LARP TAGS
+#======================================================================
+
+#--- AUTONOMOUS DOMINIONS & COLONIAL MANDATES ---
+DA1 = "countries/DominionOfCentralAfrica.txt"
+DC1 = "countries/DominionOfIndonesia.txt"
+DI1 = "countries/DominionOfIndia.txt"
+DW1 = "countries/DominionOfWestAfrica.txt"
+
+#--- MODERN REPUBLICS & COALITIONS (ACTIVE & LARP) ---
+#C4B = "countries/Cambodia.txt"
+IDA = "countries/India.txt"
+IDN = "countries/Indonesia.txt"
+#K4C = "countries/Karachay.txt"
+#KZK  = "countries/Kazakhstan.txt"
+#LA0 = "countries/Laos.txt"
+#P4K = "countries/Pakistan.txt"
+RSA = "countries/SouthAfrica.txt"
+#S4A = "countries/Sahka.txt"
+THL = "countries/Thailand.txt"
+#TJS = "countries/Tajikistan.txt"
+#TK3 = "countries/Turkmenistan.txt"
+#UZB = "countries/Uzbekistan.txt"
+#YKU = "countries/Yakuts.txt"
+ZIB = "countries/Zimbabwe.txt"
+
+#--- SIBERIAN & CENTRAL ASIAN TRIBAL TAGS ---
+#AGN = "countries/Arghun.txt"
+#AL4 = "countries/Altai.txt"
+#B4B = "countries/Baraba.txt"
+#C4T = "countries/Chat.txt"
+#CH0 = "countries/Chobanid.txt"
+#CH1 = "countries/Chulym.txt"
+#D0L = "countries/Dolgan.txt"
+#EU5 = "countries/Eushta.txt"
+#G0K = "countries/Gokturk.txt"
+#IN1 = "countries/Injuid.txt"
+#K1P = "countries/Kipchak.txt"
+#K4K = "countries/Khaka.txt"
+#K4L = "countries/Kalmak.txt"
+#KM5 = "countries/Kamasin.txt"
+#K4R = "countries/Kangar.txt"
+#KO1 = "countries/Koibal.txt"
+#KU4 = "countries/KurdagSargat.txt"
+#M3V = "countries/Merv.txt"
+#MT0 = "countries/Mator.txt"
+#NG4 = "countries/Nganasan.txt"
+#S3K = "countries/Selkup.txt"
+#SH0 = "countries/Shor.txt"
+#TJK = "countries/Tajik.txt"
+#TM3 = "countries/TyumenTura.txt"
+#YK4 = "countries/Yukhagir.txt"
+#Z4B = "countries/Zabolotnie.txt"
+
+#======================================================================
+# SPHINX CHINA OVERHAUL - INNER ASIA FRONTIERS
+#======================================================================
+
+#--- MONGOLIA, DEEP STEPPE & ALTAI REGIONS ---
+#AIM = "countries/Aimag.txt"
+#AXA = "countries/Alxa.txt"
+#CCK = "countries/Choros.txt"
+#DGU = "countries/Daur.txt"
+#DRB = "countries/Dorbet.txt"
+#EJI = "countries/Ejin.txt"
+#GLS = "countries/Gorlos.txt"
+#JLD = "countries/Jalaid.txt"
+#KHK = "countries/Kharchin.txt"
+#KHO = "countries/Khoshut.txt"
+#KRR = "countries/Khoid.txt"
+KYG = "countries/Kyrgyz.txt"
+#NAI = "countries/Naiman.txt"
+#OGG = "countries/Ongniud.txt"
+#OLO = "countries/Olot.txt"
+#RIN = "countries/Baarin.txt"
+#SNU = "countries/Sunud.txt"
+#TGG = "countries/Torghut.txt"
+#TMD = "countries/Tumed.txt"
+#TTM = "countries/Tumen.txt"
+TUV = "countries/Tuva.txt"
+#URI = "countries/Uriankhai.txt"
+
+#--- MANCHURIA & AMUR RIVER SECTORS ---
+#ALC = "countries/Alchuka.txt"
+#BAA = "countries/Bala.txt"
+#BLN = "countries/Bolon.txt"
+#DZH = "countries/Dzhuen.txt"
+#GKI = "countries/Gankui.txt"
+#KII = "countries/Kili.txt"
+#KMH = "countries/Kumarchen.txt"
+#KYA = "countries/Kyakala.txt"
+#NAY = "countries/Naykhin.txt"
+#NEG = "countries/Negidal.txt"
+#OCH = "countries/Oroch.txt"
+#ORO = "countries/Oroqen.txt"
+#SGN = "countries/Sungari.txt"
+#SSE = "countries/Selpechen.txt"
+#UDE = "countries/Udege.txt"
+#UIL = "countries/Uilta.txt"
+#ULC = "countries/Ulch.txt"
+#USU = "countries/Ussuri.txt"
+
+#--- TIBET, KHAM & SINO-TIBETAN MARCHES ---
+#AMO = "countries/Amdo.txt"
+#BTG = "countries/Bathang.txt"
+#CUL = "countries/Chakla.txt"
+#DSM = "countries/Dasima.txt"
+#GAR = "countries/Garze.txt"
+#GLK = "countries/Golok.txt"
+#GYE = "countries/Gyalrong.txt"
+#HRK = "countries/Horkhok.txt"
+#JAY = "countries/Jayde.txt"
+#KOB = "countries/Kongbo.txt"
+#LTI = "countries/Lithang.txt"
+#LZE = "countries/Lhunze.txt"
+#MUI = "countries/Muli.txt"
+#NGI = "countries/Ngawa.txt"
+#NGL = "countries/Ninglang.txt"
+#OMO = "countries/Dromo.txt"
+#PWO = "countries/Powo.txt"
+#RWO = "countries/Rongwo.txt"
+#SGY = "countries/Sa'gya.txt"
+#SHI = "countries/Chuosi.txt"
+#SOU = "countries/Suomo.txt"
+#TSH = "countries/Tashilhunpo.txt"
+#TSL = "countries/Tsanlha.txt"
+#YUG = "countries/Yugur.txt"
+#ZHN = "countries/Zhouni.txt"
+
+#--- XINJIANG & CENTRAL ASIAN HOLDINGS ---
+#MHS = "countries/Moghulistan.txt"
+
+#======================================================================
+# SPHINX CHINA OVERHAUL - MIDDLE KINGDOM PRINCES & REVOLTERS
+#======================================================================
+
+#--- DYNASTIC CLAIMANTS & ANCIENT STATES ---
+#CHN = "countries/Chen.txt"
+#HNA = "countries/Han.txt"
+#HUI = "countries/Hui.txt"
+#LIA = "countries/Liao.txt"
+#LII = "countries/Li.txt"
+#QIA = "countries/Qiang.txt"
+#SHG = "countries/Shang.txt"
+#WEI = "countries/Wei.txt"
+XIA = "countries/Xia.txt"
+QKH = "countries/QaraKhitai.txt"
+#ZHA = "countries/Zhao.txt"
+
+#======================================================================
+# SPHINX CHINA OVERHAUL - INDIGENOUS TUSI CHIEFDOMS
+#======================================================================
+
+#--- GUIZHOU REGIONAL TUSI ---
+#BJG = "countries/Baojing.txt"
+#BOZ = "countries/Bozhou.txt"
+#DWG = "countries/Dawang.txt"
+#DXW = "countries/Dongxiangwulu.txt"
+#JND = "countries/Jindong.txt"
+#LNT = "countries/Longtan.txt"
+#NMA = "countries/Sanmao.txt"
+#OLU = "countries/Gaoluo.txt"
+#RGM = "countries/Rongmei.txt"
+#SAH = "countries/Shinan.txt"
+#SHD = "countries/Shuidong.txt"
+#SHX = "countries/Shuixi.txt"
+#SZI = "countries/Sizhou.txt"
+#ZHD = "countries/Zhongdong.txt"
+#ZHG = "countries/Zhonglu.txt"
+#ZHJ = "countries/Zhongjian.txt"
+#ZHX = "countries/Zhongxiao.txt"
+
+#--- HUNAN REGIONAL TUSI ---
+#CBU = "countries/Chengbu.txt"
+#YGS = "countries/Yongshun.txt"
+#YOU = "countries/Youyang.txt"
+
+#--- SICHUAN REGIONAL TUSI ---
+#BJE = "countries/Bijiewei.txt"
+#DGC = "countries/Dongchuan.txt"
+#HYU = "countries/Hanyuan.txt"
+#WMG = "countries/Wumeng.txt"
+#ZHT = "countries/Zhaotong.txt"
+#ZNX = "countries/Zhenxiong.txt"
+#ZHY = "countries/Zhanyi.txt"
+
+#--- GUANGXI REGIONAL TUSI ---
+#ANP = "countries/Anping.txt"
+#CGD = "countries/Chungdo.txt"
+#DDS = "countries/Dandoshu.txt"
+#GIS = "countries/Guishun.txt"
+#GUH = "countries/Guohua.txt"
+#LGY = "countries/Longying.txt"
+#SIC = "countries/Sicheng.txt"
+#SIG = "countries/Siming.txt"
+#TIZ = "countries/Tianzhou.txt"
+#TZH = "countries/Tuzhou.txt"
+#XNC = "countries/Xincheng.txt"
+#WCG = "countries/Wancheng.txt"
+#ZGA = "countries/Zheng'An.txt"
+#ZIY = "countries/Ziyun.txt"
+
+#--- YUNNAN REGIONAL TUSI & UNIFIED SINO-BORDER BLOCS ---
+#AGI = "countries/Anning.txt"
+#AM1 = "countries/Ami.txt"
+#AOA = "countries/Yaoan.txt"
+#ESG = "countries/Beisheng.txt"
+#DCH = "countries/Dengchuan.txt"
+#DQG = "countries/Diqing.txt"
+#FUG = "countries/Fugong.txt"
+#FUU = "countries/Fu.txt"
+#GYA = "countries/Ganya.txt"
+#GYI = "countries/Guangyi.txt"
+#HYN = "countries/Zhenyuan.txt"
+#JDG = "countries/Jingdong.txt"
+#LCH = "countries/Longchuan.txt"
+#LJI = "countries/Lujiang.txt"
+#LYU = "countries/Changzhou.txt"
+#MHU = "countries/Menghua.txt"
+#MIY = "countries/Yuanyang.txt"
+#MMO = "countries/Manmo.txt"
+#NGD = "countries/Mengding.txt"
+#NGY = "countries/Ningyuan.txt"
+#NIY = "countries/NingYunnan.txt"
+#NND = "countries/Nandian.txt"
+#NUJ = "countries/Nujiang.txt"
+#OGN = "countries/Yongning.txt"
+#TNY = "countries/KengtungYunnan.txt"
+#WDI = "countries/Wadian.txt"
+#WDN = "countries/Wandian.txt"
+#YGG = "countries/Yungengma.txt"
+#YUN = "countries/Yun.txt"
+#YNN = "countries/Yunnan.txt"
+#ZKA = "countries/Zhenkang.txt"
+#ZYU = "countries/ZhanyiYunnan.txt"
+
+#======================================================================
+# VICTORUM UNIVERSALIS - SPHINX INDIA OVERHAUL MASTER MANIFEST
+#======================================================================
+
+#--- EASTERN INDIA ---
+#ADI = "countries/Adi.txt" #Tibetan State
+#BOO = "countries/Boro.txt"
+#DIM = "countries/Dimasa.txt"
+#IIK = "countries/Mikir.txt"
+#JNA = "countries/Jaintia.txt"
+#KHS = "countries/Khyrim.txt"
+#KTI = "countries/Khamti.txt" #Burman State
+#LHO = "countries/Lhobhas.txt" #Tibetan State
+#MIZ = "countries/Mizoram.txt"
+#MMS = "countries/Mishmi.txt" #Tibetan State
+#MYL = "countries/Mylliem.txt"
+#MYU = "countries/Monyul.txt" #Tibetan State
+#RGP = "countries/Rangpur.txt"
+
+#--- BHUTAN ---
+#APR = "countries/Paro.txt"
+#BUM = "countries/Bumthang.txt"
+#NGS = "countries/Trongsa.txt"
+#TLS = "countries/Tsangla.txt"
+
+#--- NEPAL ---
+#ARG = "countries/Argha.txt"
+#BAJ = "countries/Bajhang.txt"
+#BHK = "countries/Bhirkot.txt"
+#BTW = "countries/Butwal.txt"
+#CDD = "countries/Chaudandi.txt"
+#GKT = "countries/Galkot.txt"
+#IKK = "countries/Kaski.txt"
+#LJG = "countries/Lamjung.txt"
+#LSI = "countries/Tulsipur.txt"
+#MGG = "countries/Morang.txt"
+#MKT = "countries/Musikot.txt"
+#PBT = "countries/Parbat.txt"
+#PLP = "countries/Palpa.txt"
+#PYU = "countries/Pyuthan.txt"
+#SLY = "countries/Salyan.txt"
+#STN = "countries/Satahun.txt"
+#VJP = "countries/Vijayapur.txt"
+
+#--- NORTHERN INDIA ---
+#BGI = "countries/Bangani.txt"
+#BWH = "countries/Bhadarwahi.txt"
+#BYA = "countries/Byangsi.txt"
+#CPW = "countries/Champawat.txt"
+#CRL = "countries/Chitral.txt"
+#DIR = "countries/Dir.txt"
+#GKH = "countries/Gakhar.txt"
+#HBA = "countries/Chamba.txt"
+#HKS = "countries/Kohistan.txt"
+#HZA = "countries/Hunza.txt"
+#HZZ = "countries/Hazara.txt"
+#KYB = "countries/Khyber.txt"
+#MMU = "countries/Jammu.txt"
+#NAR = "countries/Nagar.txt"
+#PGW = "countries/Pangwali.txt"
+#PHG = "countries/Pithoragarh.txt"
+#POO = "countries/Poonch.txt"
+#RJU = "countries/Rajauri.txt"
+#RKD = "countries/Rampur.txt"
+#RUR = "countries/Sangrur.txt"
+#SDU = "countries/Skardu.txt"
+#SII = "countries/Shina.txt"
+#SKE = "countries/Suket.txt"
+#SWT = "countries/Swat.txt"
+#TIA = "countries/Malidi.txt"
+#TRW = "countries/Torwali.txt"
+
+#--- WESTERN INDIA ---
+#AKA = "countries/Makran.txt"
+#AME = "countries/Amreli.txt"
+#BVN = "countries/Bhavnagar.txt"
+#CBY = "countries/Daman.txt"
+#DHR = "countries/Dhrafa.txt"
+#DKA = "countries/Dwarka.txt"
+#DRL = "countries/Dhrol.txt"
+#JGH = "countries/Junagadh.txt"
+#JUR = "countries/Jetpur.txt"
+#MOV = "countries/Morvi.txt"
+#PAU = "countries/Palanpur.txt"
+#RKT = "countries/Amarkot.txt"
+#SOI = "countries/Sirohi.txt"
+#WDH = "countries/Wadhwan.txt"
+#WTS = "countries/Wanetsi.txt"
+#WWW = "countries/Wankanker.txt"
+
+#--- CENTRAL INDIA ---
+#ARH = "countries/Bargarh.txt"
+#BMR = "countries/Bamra.txt"
+#BOI = "countries/Bonai.txt"
+#CKH = "countries/Chhuikhadan.txt"
+#DNK = "countries/Dhenkanal.txt"
+#DSP = "countries/Daspalla.txt"
+#GDY = "countries/Gondiya.txt"
+#GGG = "countries/Gorum.txt"
+#GPR = "countries/Gangpur.txt"
+#HDL = "countries/Hindol.txt"
+#JHP = "countries/Jashpur.txt"
+#JRY = "countries/Juray.txt"
+#KPT = "countries/Karlapat.txt"
+#KRG = "countries/Khairagarh.txt"
+#KRI = "countries/Kharia.txt"
+#KWD = "countries/Kawardha.txt"
+#LLI = "countries/Athmallik.txt"
+#MMM = "countries/Manda.txt"
+#MYB = "countries/Mayurbhanj.txt"
+#NGO = "countries/Nandgaon.txt"
+#NRI = "countries/Nilgiri.txt"
+#NYH = "countries/Nayagarh.txt"
+#ONP = "countries/Sonpur.txt"
+#PRJ = "countries/Parji.txt"
+#RGH = "countries/Raigarh.txt"
+#RKL = "countries/Rairakhol.txt"
+#RNP = "countries/Ranpur.txt"
+#SGH = "countries/Sarangarh.txt"
+#SKR = "countries/Saraikrla.txt"
+#SUU = "countries/Surguja.txt"
+#TLH = "countries/Talcher.txt"
+#TOI = "countries/Turi.txt"
+#UDH = "countries/Baudh.txt"
+
+#--- EXTRA REGIONAL & ADJACENT TRIBAL HOLDINGS ---
+#BHR = "countries/Birhor.txt"
+#BRH = "countries/Brahui.txt"
+#CBH = "countries/Changbhakar.txt"
+#KOA = "countries/Koriya.txt"
+#KKK = "countries/Kanker.txt"
+#RAI = "countries/Raipur.txt"
+#USI = "countries/Asuri.txt"
+
+#--- WEST-CENTRAL INDIA ---
+#BUD = "countries/Bundi.txt"
+#DLO = "countries/Dholpur.txt"
+#DGP = "countries/Dungarpur.txt"
+#HND = "countries/Handia.txt"
+#JWH = "countries/Jawhar.txt"
+#KAI = "countries/Karauli.txt"
+#LUV = "countries/Lunavada.txt"
+#MKI = "countries/Makrai.txt"
+#MNL = "countries/Mandla.txt"
+#RJI = "countries/Rajpipla.txt"
+#SNT = "countries/Sant.txt"
+#SPU = "countries/Satpura.txt"
+
+#--- SOUTH-CENTRAL INDIA ---
+#MDL = "countries/Mudhol.txt"
+#PHL = "countries/Phaltan.txt"
+#WRG = "countries/Warangal.txt"
+
+#--- SOUTHERN INDIA ---
+#ATG = "countries/Attingal.txt"
+#EDP = "countries/Edappalli.txt"
+#HYB = "countries/Haryab.txt"
+#KLA = "countries/Kollam.txt"
+#KMA = "countries/Kotamangalam.txt"
+#KTY = "countries/Kottayam.txt"
+#KVE = "countries/Kondaveedu.txt"
+#NDG = "countries/Nedunganad.txt"
+#PDY = "countries/Pandya.txt"
+#PLG = "countries/Palghat.txt"
+#RCR = "countries/Recherla.txt"
+#TKU = "countries/Thekkumkur.txt"
+#TUH = "countries/Tiruchi.txt"
+#VKK = "countries/Vadakkumkur.txt"
+#VLU = "countries/Valluvanad.txt"
+
+#--- ADDITIONAL REGIONAL ENTRIES ---
+GAG = "countries/Gargonia.txt"
+
+#======================================================================
+# INDIAN PRINCELY STATES BY PRUSSIA
+#======================================================================
+
+BHP = "countries/Bhopal.txt"
+BTP = "countries/Bharatpur.txt"
+HDB = "countries/Hyderabad.txt"
+INR = "countries/Indore.txt"
+KHP = "countries/Kolhapur.txt"
+KTH = "countries/Kotah.txt"
+PDK = "countries/Pudukkottai.txt"
+REW = "countries/Rewa.txt"
+THV = "countries/Thiruvithamkoor.txt"
+T0K = "countries/Tonk.txt"
+
+###################
+# Recyclable Tags #
+###################
+#LTE = "countries/LatinEmpire.txt"
+
+###################
+# VU Merged Notes #
+###################
+#San_Felipe replaced KSI with KSA
+#San_Felipe replaced SAG with SGR
+#San_Felipe replaced TSC with TSU
+#San_Felipe removed ARU because 1.31.2 added DLI
+#San_Felipe removed IDP because 1.31.2 added IND
+#San_Felipe changed ALT to ALR fix for 1.31.2 conflict
+#San_Felipe changed ARN to ART fix for 1.31.2 conflict
+#San_Felipe changed HAW to HWW fix for 1.31.2 conflict
+#San_Felipe changed KUL to KLL fix for 1.31.2 conflict
+#San_Felipe changed LAI to LAG fix for 1.31.2 conflict
+#San_Felipe changed MLG to MLL fix for 1.31.2 conflict
+#San_Felipe changed NOO to NTK fix for 1.31.2 conflict
+#San_Felipe changed SMB to SGA fix for 1.31.2 conflict
+#San_Felipe changed TAN to TTO fix for 1.31.2 conflict
+#Dub removed PGI added in vanilla 1.30 as PGA
+#Dub removed MNT added in vanilla 1.30 as MBZ
+#Dub removed BLG added in vanilla 1.30 same tag
+#Dub removed SZO added in vanilla 1.30 same tag
+#Dub removed TRN added in vanilla 1.30 as TNT
+#Dub removed LUS added in vanilla 1.30 as SOR
+#San_Felipe removed DIT added in vanilla 1.19 as DTT
+#Dub removed RPN added in vanilla 1.30 as RUP
+#Dub removed KNS added in vanilla 1.30 as KNZ
+#Dub removed RGN added in vanilla 1.30 as REG
+#Dub removed BMB added in vanilla 1.30 as BAM
+#Dub removed BYR added in vanilla 1.30 as BYT
+#Dub removed LTH added in vanilla 1.30 as LOT
+#Dub removed FNC added in vanilla 1.30 as FKN
+#Dub removed SWB added in vanilla 1.30 as SWA
+#Dub removed OSN added in vanilla 1.30 same tag
+#Dub removed PDB added in vanilla 1.30 as PAD
+#Dub removed GRL added in vanilla 1.30 as TTL
+#Dub removed SPO added in vanilla 1.30 as SPL
+#Dub removed PAD added in vanilla 1.30 as PDV
+#Dub removed VRN added in vanilla 1.30 same tag
+#Dub removed DSS added in vanilla 1.30 as HRZ
+#Dub removed STT added in vanilla 1.30 as STE
+#Dub removed WLG added in vanilla 1.30 as WOL
+#Dub removed RUG added in vanilla 1.30 same tag
+#Note Haida remains from vanilla - tag HDA
+#Note Salish remains from vanilla - tag SAL
+#Note Chinook remains from vanilla - tag CNK
+#SQU (Squamish) tag not used from Neprut's SE. No need to have two coast Salish tags next to each other and Duwamish/Suquamish alliance has more human interest
+
+#Corner of torture!
+
+
+#VU - Kipchak Confederation clans (1215 steppe overlay) - DM
+TRB = "countries/Terteroba.txt"
+OLB = "countries/Olberi.txt"
+KGL = "countries/Kangly.txt"
+KNL = "countries/Karluk.txt"
+KMK = "countries/Kimek.txt"
+BR1 = "countries/Burchevichi.txt"
+ULA = "countries/Ulashovychi.txt"
+SKV = "countries/Skalvia.txt"          #Pagan Prussian tribe, 1215 overlay (-> TEU 1444)
+NDR = "countries/Nadruvia.txt"         #Pagan Prussian tribe, 1215 overlay (-> TEU 1444)
+BTA = "countries/Bartia.txt"           #Pagan Prussian tribe, 1215 overlay (-> TEU 1444)
+GLN = "countries/Galindia.txt"         #Pagan Prussian tribe, 1215 overlay (-> TEU 1444)
+ZAH = "countries/Zahringen.txt"          #Duchy of Zahringen -- dies with Berthold V, 1218
+TXC = "countries/Texcoco.txt"            #Texcoco - Acolhua altepetl, Triple Alliance partner of the Mexica (VU 2026-10-23)
+AZC = "countries/Azcapotzalco.txt"       #Azcapotzalco - Tepanec capital, overthrown in the Tepanec War 1428 (VU 2026-10-23)
+TLP = "countries/Tlacopan.txt"           #Tlacopan - Tepanec altepetl, Triple Alliance partner of the Mexica (VU 2026-10-23)
+CLH = "countries/Culhuacan.txt"          #Culhuacan - Toltec-descended altepetl, may become the Mexica (VU 2026-10-23)
+CKA = "countries/Chanka.txt"             #Chanka - Andean confederation, rivals of Cusco (VU 2026-10-23)
+CNR = "countries/Canari.txt"             #Canari - Andean people of southern Ecuador (VU 2026-10-23)
+HCV = "countries/Huancavilca.txt"        #Huancavilca - coastal Ecuadorian people (VU 2026-10-23)
+KMA = "countries/Kamakura.txt"              #Kamakura - 1215 Japan (VU 2026-10-28)
+IMC = "countries/Imperial_Court.txt"        #Imperial Court - 1215 Japan (VU 2026-10-28)
+KFJ = "countries/Kofukuji.txt"              #Kofuku-ji - 1215 Japan (VU 2026-10-28)
+ERJ = "countries/Enryakuji.txt"             #Enryaku-ji - 1215 Japan (VU 2026-10-28)
+KUM = "countries/Kumano.txt"                #Kumano - 1215 Japan (VU 2026-10-28)
+SSK = "countries/Sasaki.txt"                #Sasaki - 1215 Japan (VU 2026-10-28)
+HRG = "countries/Hiraga.txt"                #Hiraga - 1215 Japan (VU 2026-10-28)
+NTA = "countries/Nitta.txt"                 #Nitta - 1215 Japan (VU 2026-10-28)
+HTA = "countries/Hatta.txt"                 #Hatta - 1215 Japan (VU 2026-10-28)
+YDV = "countries/Yadava.txt"                #Yadava - India 1215 (VU 2026-10-28)
+HYS = "countries/Hoysala.txt"               #Hoysala - India 1215 (VU 2026-10-28)
+CLD = "countries/Chola.txt"                 #Chola - India 1215 (VU 2026-10-28)
+PND = "countries/Pandya.txt"                #Pandya - India 1215 (VU 2026-10-28)
+SNE = "countries/Sena.txt"                  #Sena - India 1215 (VU 2026-10-28)
+KMR = "countries/Kamarupa.txt"              #Kamarupa - India 1215 (VU 2026-10-28)
+RTB = "countries/Ranthambore.txt"           #Ranthambore - India 1215 (VU 2026-10-28)
+JLR = "countries/Jalor.txt"                 #Jalor - India 1215 (VU 2026-10-28)
+PLN = "countries/Polonnaruwa.txt"           #Polonnaruwa - India 1215 (VU 2026-10-28)
+PGN = "countries/Pagan.txt"                 #Pagan - Indochina 1215 (VU 2026-10-28)
+HPC = "countries/Haripunchai.txt"           #Haripunchai - Indochina 1215 (VU 2026-10-28)
+NGY = "countries/Ngoenyang.txt"             #Ngoenyang - Indochina 1215 (VU 2026-10-28)
+MSU = "countries/Muang_Sua.txt"             #Muang Sua - Indochina 1215 (VU 2026-10-28)
+KDR = "countries/Kediri.txt"                #Kediri - Maritime SE Asia 1215 (VU 2026-10-28)
+LMU = "countries/Lamuri.txt"                #Lamuri - Maritime SE Asia 1215 (VU 2026-10-28)
+SKY = "countries/Sakya.txt"                 #Sakya - Tibet 1215 (VU 2026-10-28)
+DRK = "countries/Drikung.txt"               #Drikung - Tibet 1215 (VU 2026-10-28)
+TSL = "countries/Tsalpa.txt"                #Tsalpa - Tibet 1215 (VU 2026-10-28)
+SXU = "countries/Sandao.txt"                #Sandao - Philippines 1215 (VU 2026-10-28)
+OGE = "countries/OgedeidKhanate.txt"        #Ogedeid Khanate - Kaidu, 1268-1306 (VU 2026-11-01)
+
+#Sphinxy China/India/Tibet/Mongolia tags (merged 2026-12)
+AIM = "countries/Aimag.txt"
+TMD = "countries/Tumed.txt"
+SNU = "countries/Sunud.txt"
+OGG = "countries/Ongniud.txt"
+DRB = "countries/Dorbet.txt"
+KOO = "countries/Khoshut.txt"
+TGG = "countries/Torghut.txt"
+CCK = "countries/Choros.txt"
+KRR = "countries/Khoid.txt"
+AXA = "countries/Alxa.txt"
+EJI = "countries/Ejin.txt"
+OLO = "countries/Olot.txt"
+NAI = "countries/Naiman.txt"
+JLD = "countries/Jalaid.txt"
+DGU = "countries/Daur.txt"
+TTM = "countries/Tumen.txt"
+RIN = "countries/Baarin.txt"
+GLS = "countries/Gorlos.txt"
+KHK = "countries/Kharchin.txt"
+URI = "countries/Uriankhai.txt"
+ORO = "countries/Oroqen.txt"
+BAA = "countries/Bala.txt"
+NEG = "countries/Negidal.txt"
+UDE = "countries/Udege.txt"
+ALC = "countries/Alchuka.txt"
+OCH = "countries/Oroch.txt"
+KII = "countries/Kili.txt"
+KYA = "countries/Kyakala.txt"
+BLN = "countries/Bolon.txt"
+SGN = "countries/Sungari.txt"
+USU = "countries/Ussuri.txt"
+DZH = "countries/Dzhuen.txt"
+NAY = "countries/Naykhin.txt"
+GKI = "countries/Gankui.txt"
+SSE = "countries/Selpechen.txt"
+UIL = "countries/Uilta.txt"
+ULC = "countries/Ulch.txt"
+KMH = "countries/Kumarchen.txt"
+HRK = "countries/Horkhok.txt"
+NGI = "countries/Ngawa.txt"
+PWO = "countries/Powo.txt"
+AMO = "countries/Amdo.txt"
+GAR = "countries/Garze.txt"
+YUG = "countries/Yugur.txt"
+GYE = "countries/Gyalrong.txt"
+GLK = "countries/Golok.txt"
+DSM = "countries/Dasima.txt"
+RWO = "countries/Rongwo.txt"
+TSN = "countries/Tsanlha.txt"
+CUL = "countries/Chakla.txt"
+ZHN = "countries/Zhouni.txt"
+JAY = "countries/Jayde.txt"
+SHI = "countries/Chuosi.txt"
+BTG = "countries/Bathang.txt"
+SOU = "countries/Suomo.txt"
+KOB = "countries/Kongbo.txt"
+SGY = "countries/Sa'gya.txt"
+TSH = "countries/Tashilhunpo.txt"
+LTI = "countries/Lithang.txt"
+MUI = "countries/Muli.txt"
+NGL = "countries/Ninglang.txt"
+OMO = "countries/Dromo.txt"
+LZE = "countries/Lhunze.txt"
+#MHS = "countries/Moghulistan.txt"	#VU merge: duplicate of vanilla CHG Moghulistan, merged into CHG
+HNA = "countries/Han.txt"
+WEI = "countries/Wei.txt"
+SHG = "countries/Shang.txt"
+CHQ = "countries/Chen.txt"
+ZHA = "countries/Zhao.txt"
+HUI = "countries/Hui.txt"
+LIA = "countries/Liao.txt"
+QIA = "countries/Qiang.txt"
+LII = "countries/Li.txt"
+BOZ = "countries/Bozhou.txt"
+SHD = "countries/Shuidong.txt"
+SHX = "countries/Shuixi.txt"
+SZI = "countries/Sizhou.txt"
+RGM = "countries/Rongmei.txt"
+ZHG = "countries/Zhonglu.txt"
+ZHX = "countries/Zhongxiao.txt"
+JND = "countries/Jindong.txt"
+LNT = "countries/Longtan.txt"
+SAH = "countries/Shinan.txt"
+DXW = "countries/Dongxiangwulu.txt"
+OLU = "countries/Gaoluo.txt"
+ZHD = "countries/Zhongdong.txt"
+ZHJ = "countries/Zhongjian.txt"
+NMA = "countries/Sanmao.txt"
+DWG = "countries/Dawang.txt"
+BJG = "countries/Baojing.txt"
+YGS = "countries/Yongshun.txt"
+YOU = "countries/Youyang.txt"
+CBU = "countries/Chengbu.txt"
+HYU = "countries/Hanyuan.txt"
+ZNX = "countries/Zhenxiong.txt"
+BJE = "countries/Bijiewei.txt"
+WMG = "countries/Wumeng.txt"
+ZHY = "countries/Zhanyi.txt"
+DGC = "countries/Dongchuan.txt"
+ZHT = "countries/Zhaotong.txt"
+SIH = "countries/Sicheng.txt"
+ANP = "countries/Anping.txt" #Anlong
+XNC = "countries/Xincheng.txt"
+WCG = "countries/Wancheng.txt"
+TIZ = "countries/Tianzhou.txt"
+GIS = "countries/Guishun.txt"
+SIG = "countries/Siming.txt"
+LGY = "countries/Longying.txt"
+GUH = "countries/Guohua.txt"
+ZGA = "countries/Zheng'An.txt"
+CGD = "countries/Chungdo.txt"
+TZH = "countries/Tuzhou.txt"
+ZIY = "countries/Ziyun.txt"
+DDS = "countries/Dandoshu.txt"
+ZYU = "countries/ZhanyiYunnan.txt"
+AGI = "countries/Anning.txt"
+NIY = "countries/NingYunnan.txt"
+FUU = "countries/Fu.txt"
+OGN = "countries/Yongning.txt"
+ESG = "countries/Beisheng.txt"
+DCH = "countries/Dengchuan.txt"
+NIN = "countries/Ningyuan.txt"
+TNY = "countries/KengtungYunnan.txt"
+HYN = "countries/Zhenyuan.txt"
+JDG = "countries/Jingdong.txt"
+YUN = "countries/Yun.txt"
+YGG = "countries/Yungengma.txt"
+NGD = "countries/Mengding.txt"
+ZKA = "countries/Zhenkang.txt"
+WDN = "countries/Wandian.txt"
+GYI = "countries/Guangyi.txt"
+MHU = "countries/Menghua.txt"
+WDI = "countries/Wadian.txt"
+LJI = "countries/Lujiang.txt"
+NND = "countries/Nandian.txt"
+GYA = "countries/Ganya.txt"
+MMO = "countries/Manmo.txt"
+LCH = "countries/Longchuan.txt"
+DQG = "countries/Diqing.txt"
+FUG = "countries/Fugong.txt"
+AOA = "countries/Yaoan.txt" #Yao'an
+LYU = "countries/Changzhou.txt"
+MIY = "countries/Yuanyang.txt"
+AMZ = "countries/Ami.txt"
+YNN = "countries/Yunnan.txt"
+NUJ = "countries/Nujiang.txt"
+KHS = "countries/Khyrim.txt"
+MYL = "countries/Mylliem.txt"
+DIM = "countries/Dimasa.txt"
+JNA = "countries/Jaintia.txt"
+MYU = "countries/Monyul.txt" #Tibetan State
+MIZ = "countries/Mizoram.txt"
+ADI = "countries/Adi.txt" #Tibetan State
+KTI = "countries/Khamti.txt" #Burman State
+IIK = "countries/Mikir.txt"
+MMS = "countries/Mishmi.txt" #Tibetan State
+LHO = "countries/Lhobhas.txt" #Tibetan State
+BOO = "countries/Boro.txt"
+RGP = "countries/Rangpur.txt"
+BUM = "countries/Bumthang.txt"
+APR = "countries/Paro.txt"
+TLS = "countries/Tsangla.txt"
+NGS = "countries/Trongsa.txt"
+SLY = "countries/Salyan.txt"
+MGG = "countries/Morang.txt"
+LSI = "countries/Tulsipur.txt"
+PLP = "countries/Palpa.txt"
+BTW = "countries/Butwal.txt"
+IKK = "countries/Kaski.txt"
+VJP = "countries/Vijayapur.txt"
+MKT = "countries/Musikot.txt"
+STN = "countries/Satahun.txt"
+BHK = "countries/Bhirkot.txt"
+CDD = "countries/Chaudandi.txt"
+GKT = "countries/Galkot.txt"
+PBT = "countries/Parbat.txt"
+LJG = "countries/Lamjung.txt"
+ARG = "countries/Argha.txt"
+PYU = "countries/Pyuthan.txt"
+BAJ = "countries/Bajhang.txt"
+RKD = "countries/Rampur.txt"
+MMU = "countries/Jammu.txt"
+POO = "countries/Poonch.txt"
+RJU = "countries/Rajauri.txt"
+BYA = "countries/Byangsi.txt"
+BGI = "countries/Bangani.txt"
+CPW = "countries/Champawat.txt"
+PHG = "countries/Pithoragarh.txt"
+RUR = "countries/Sangrur.txt"
+TIA = "countries/Malidi.txt"
+SKE = "countries/Suket.txt"
+HBA = "countries/Chamba.txt"
+BWH = "countries/Bhadarwahi.txt"
+PGW = "countries/Pangwali.txt"
+SWT = "countries/Swat.txt"
+HZZ = "countries/Hazara.txt"
+DIR = "countries/Dir.txt"
+CTR = "countries/Chitral.txt"
+HKS = "countries/Kohistan.txt"
+TRW = "countries/Torwali.txt"
+HZA = "countries/Hunza.txt"
+SDU = "countries/Skardu.txt"
+NAR = "countries/Nagar.txt"
+SII = "countries/Shina.txt"
+KYB = "countries/Khyber.txt"
+GKH = "countries/Gakhar.txt"
+AKA = "countries/Makran.txt"
+RKT = "countries/Amarkot.txt"
+BRH = "countries/Brahui.txt"
+WTS = "countries/Wanetsi.txt"
+DKA = "countries/Dwarka.txt"
+BVN = "countries/Bhavnagar.txt"
+JUR = "countries/Jetpur.txt"
+#JGH = "countries/Junagadh.txt"	#VU merge: duplicate of vanilla JGD Junagarh (Chudasamas), merged into JGD
+AME = "countries/Amreli.txt"
+MOV = "countries/Morvi.txt"
+CBY = "countries/Daman.txt"
+DHR = "countries/Dhrafa.txt"
+DRL = "countries/Dhrol.txt"
+WDH = "countries/Wadhwan.txt"
+WWW = "countries/Wankanker.txt"
+SOI = "countries/Sirohi.txt"
+PAU = "countries/Palanpur.txt"
+KKK = "countries/Kanker.txt"
+NGO = "countries/Nandgaon.txt"
+KRG = "countries/Khairagarh.txt"
+CKH = "countries/Chhuikhadan.txt"
+KWD = "countries/Kawardha.txt"
+PRJ = "countries/Parji.txt"
+GDY = "countries/Gondiya.txt"
+ONP = "countries/Sonpur.txt"
+GGG = "countries/Gorum.txt"
+MMM = "countries/Manda.txt"
+KRI = "countries/Kharia.txt"
+TOI = "countries/Turi.txt"
+UDH = "countries/Baudh.txt"
+DSP = "countries/Daspalla.txt"
+KPT = "countries/Karlapat.txt"
+JRY = "countries/Juray.txt"
+BLR = "countries/Balangir.txt"
+ARH = "countries/Bargarh.txt"
+NYH = "countries/Nayagarh.txt"
+LLI = "countries/Athmallik.txt"
+RKL = "countries/Rairakhol.txt"
+BMR = "countries/Bamra.txt"
+BOI = "countries/Bonai.txt"
+SGH = "countries/Sarangarh.txt"
+#SUU = "countries/Surguja.txt"	#VU merge: duplicate of vanilla SRG Surguja, merged into SRG
+MYB = "countries/Mayurbhanj.txt"
+NRI = "countries/Nilgiri.txt"
+SKR = "countries/Saraikrla.txt"
+KOA = "countries/Koriya.txt"
+JHP = "countries/Jashpur.txt"
+GPR = "countries/Gangpur.txt"
+BHR = "countries/Birhor.txt"
+USI = "countries/Asuri.txt"
+RGH = "countries/Raigarh.txt"
+CBH = "countries/Changbhakar.txt"
+RAI = "countries/Raipur.txt"
+TLH = "countries/Talcher.txt"
+DNK = "countries/Dhenkanal.txt"
+HDL = "countries/Hindol.txt"
+RNP = "countries/Ranpur.txt"
+JWH = "countries/Jawhar.txt"
+DGP = "countries/Dungarpur.txt"
+KAI = "countries/Karauli.txt"
+LUV = "countries/Lunavada.txt"
+RJI = "countries/Rajpipla.txt"
+SNT = "countries/Sant.txt"
+DLO = "countries/Dholpur.txt"
+MNL = "countries/Mandla.txt"
+HND = "countries/Handia.txt"
+MKI = "countries/Makrai.txt"
+SPU = "countries/Satpura.txt"
+MDL = "countries/Mudhol.txt"
+PHL = "countries/Phaltan.txt"
+WRG = "countries/Warangal.txt"
+KLA = "countries/Kollam.txt"
+VKK = "countries/Vadakkumkur.txt"
+TKU = "countries/Thekkumkur.txt"
+POJ = "countries/Poonjar.txt"
+ATG = "countries/Attingal.txt"
+KTY = "countries/Kottayam.txt"
+VLU = "countries/Valluvanad.txt"
+NDG = "countries/Nedunganad.txt"
+PLG = "countries/Palghat.txt"
+EDP = "countries/Edappalli.txt"
+HYB = "countries/Haryab.txt"
+KOT = "countries/Kotamangalam.txt"
+TUH = "countries/Tiruchi.txt"
+RCR = "countries/Recherla.txt"
+KVE = "countries/Kondaveedu.txt"
+
+#Sphinxy VU China Alpha tags (merged 2026-12-17)
+ABM = "countries/Ambon.txt"
+AKI = "countries/Aki.txt"
+AKY = "countries/Akiyama.txt"
+BAE = "countries/Bantaeng.txt" #his ANG (clashed with ours)
+ANK = "countries/Anekoji.txt"
+ANM = "countries/Anan.txt"
+ASE = "countries/Paser.txt"
+ATK = "countries/Katu.txt"
+ATU = "countries/Atsui.txt"
+AUU = "countries/Aru_Indo.txt"
+AYA = "countries/Kaya.txt"
+BGG = "countries/Banggai.txt"
+BHN = "countries/Bahnar.txt"
+BKU = "countries/Bungku.txt"
+BNN = "countries/Banawa.txt"
+BTE = "countries/Banten_Indo.txt"
+BTO = "countries/Bocco_Tallu.txt"
+BUA = "countries/Sumba.txt"
+BWT = "countries/Bowontehu.txt"
+CNA = "countries/Cina.txt"
+DHM = "countries/Dharmasraya.txt"
+DIH = "countries/Daihoji.txt"
+DPU = "countries/Dompu.txt"
+DYA = "countries/Daya.txt"
+EDA = "countries/Eda.txt"
+KES = "countries/Keshi.txt" #his ESH (clashed with ours)
+FLR = "countries/Flores.txt"
+GGN = "countries/Terengganu.txt"
+GGU = "countries/Selimbau.txt"
+GST = "countries/Gowa_Seletan.txt"
+GTL = "countries/Gorontalo.txt"
+HNJ = "countries/Honjo.txt"
+HRI = "countries/Haroi.txt"
+HRS = "countries/Hatorusan.txt"
+HSP = "countries/Hsawnghsup.txt"
+HAA = "countries/Hata.txt" #his HTA (clashed with ours)
+HWE = "countries/Shwesettaw.txt"
+IAN = "countries/Siang.txt"
+IIL = "countries/Ii.txt"
+IJI = "countries/Ichijo.txt"
+IKI = "countries/Iwaki.txt"
+ISO = "countries/Kiso.txt"
+JAM = "countries/Jailolo.txt"
+JNB = "countries/Jinbo.txt"
+KBT = "countries/Kinabatangan.txt"
+KDL = "countries/Kadali.txt"
+KDU = "countries/Sekadau.txt"
+KKS = "countries/Kakisaki.txt"
+KMM = "countries/Kamachi.txt"
+KNW = "countries/Konawe.txt"
+KPY = "countries/Koshanpye.txt"
+KRT = "countries/Keritang.txt"
+KTP = "countries/Ketapang.txt"
+KWG = "countries/Kagawa.txt"
+LAH = "countries/Lahu.txt"
+LKH = "countries/Laikha.txt"
+LOO = "countries/Loilong.txt"
+LRL = "countries/Alor.txt"
+LTT = "countries/Dalat.txt"
+LUG = "countries/Bulung.txt"
+MCG = "countries/Mong_Kung.txt"
+MOO = "countries/Mongondow.txt" #his MDO (clashed with ours)
+MGC = "countries/Mong_Kang.txt"
+MGI = "countries/Mingin.txt"
+MGM = "countries/Mong_Mai.txt"
+MGN = "countries/Mnong_Indo.txt"
+MGO = "countries/Mong_Long.txt"
+MGP = "countries/Mong_Pan.txt"
+MGT = "countries/Mong_Tan.txt"
+MGW = "countries/Mong_Nawn.txt"
+MGY = "countries/Mong_Gyi.txt"
+MKO = "countries/Mekongga.txt"
+MNR = "countries/Moronene.txt"
+MNU = "countries/Muna.txt"
+MPN = "countries/Mong_Ping.txt"
+MTD = "countries/Matsuda.txt" #his MSU (clashed with ours)
+MTU = "countries/Murut.txt"
+MTY = "countries/Motoyama.txt"
+MUA = "countries/Masuda.txt"
+MUM = "countries/Mong_Mau.txt"
+MUU = "countries/Matsuura.txt"
+NGN = "countries/Nagano.txt"
+NMK = "countries/Namioka.txt"
+NNM = "countries/Naganuma.txt"
+NSU = "countries/Nasu.txt"
+OAS = "countries/Orang Asli.txt"
+OND = "countries/Onodera.txt"
+OYM = "countries/Oyamada.txt"
+PMN = "countries/Pariaman.txt"
+PNI = "countries/Pannai.txt"
+PUH = "countries/Phuong.txt"
+PWG = "countries/Mong_Pawng.txt"
+RKK = "countries/Rokkaku.txt"
+RNG = "countries/Rengao.txt"
+RSU = "countries/Rusu.txt"
+SBI = "countries/Shibata.txt"
+SDG = "countries/Sedang.txt"
+SDR = "countries/Sidenreng.txt"
+SGI = "countries/Sigi.txt"
+SGU = "countries/Shingu.txt"
+SIT = "countries/Mong_Sit.txt"
+SJI = "countries/Saionji.txt"
+SMM = "countries/Soma.txt"
+SMU = "countries/Simeulue.txt"
+SNO = "countries/Sano.txt"
+SRT = "countries/Siantar.txt"
+SUH = "countries/Asonuma.txt"
+SUW = "countries/Suwa.txt"
+SYL = "countries/Selayar.txt"
+TBL = "countries/Tabulahan.txt"
+TDN = "countries/Tendo.txt"
+TDU = "countries/Tidung.txt"
+TKM = "countries/Tboung_Khmum.txt"
+TKN = "countries/Takanashi.txt"
+TMI = "countries/Tomini.txt"
+TMR = "countries/Tamura.txt"
+TNH = "countries/Tano_Niha.txt"
+TRG = "countries/Pangtara.txt"
+TRJ = "countries/Toraja.txt"
+TYA = "countries/Toyama.txt"
+TZA = "countries/Tozawa.txt"
+UKU = "countries/Uku.txt"
+UKY = "countries/Kuy.txt"
+URW = "countries/Bru.txt"
+UTG = "countries/Hsatung.txt"
+UWB = "countries/Sikka.txt"
+WAA = "countries/Wa_States.txt"
+WHI = "countries/Wehali.txt"
+YKI = "countries/Yuki.txt"
+YNG = "countries/Kayong.txt"
+IFR = "countries/IndeFrancaise.txt" #VU 2026-12: French India (Crown viceroyalty)
+BGX = "countries/Bage_Bresse.txt" # Lordship of Bage in Bresse
+LQO = "countries/County_of_Loon.txt"
+MQL = "countries/Lordship_of_Mechelen.txt"
+AZG = "countries/Azagra_Albarracin.txt"

@@ -1,0 +1,29 @@
+#EWK - Earldom_of_Warwick
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was midlander (accents are province modifiers now)
+capital = 8128 #Warwick
+historical_rival = NOL
+
+#History by DM
+1204.1.1 = {
+    monarch = {
+        name = "Henry"
+        dynasty = "de Beaumont"
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    heir = {
+        name = Thomas
+        birth_date = 1192.1.1
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+}

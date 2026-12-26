@@ -1,0 +1,41 @@
+#8219 - Vaslui
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vaslui"
+is_city = yes
+
+#Province Culture
+culture = romanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOL
+controller = MOL
+add_core = MOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}

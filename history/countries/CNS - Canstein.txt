@@ -1,0 +1,124 @@
+#CNS - Canstein
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = westphalian
+capital = 2972 #Canstein
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR CNS
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce local border disputes over Westphalian rights and regional castle advocacy boundaries
+    historical_rival = WLD #Principality of Waldeck / Aggressive neighboring secular marcher rival
+    historical_rival = PAD #Bishopric of Paderborn / Encroaching northern ecclesiastical powerhouse
+    historical_friend = KOL #Electorate of Cologne / The primary regional sovereign protector and liege
+
+    #Ruler: Raban I (Rabanus de Canstein, foundational ministerial lord anchoring early castle codes)
+    monarch = {
+        name = "Raban"
+        monarch_name = "Raban I"
+        dynasty = "von Canstein"
+        birth_date = 1175.1.1
+        adm = 3 #Capable manager focused on clearing local forest tracks and establishing early customs
+        dip = 3 #Maintained close compliance pathways with the Cologne archiepiscopal court
+        mil = 4 #Hardened marcher commander veteran in building fortified stone keeps and stockades
+    }
+
+    #Queen Consort: Doña Sophia (Ties to prominent local regional Westphalian land-owning gentry lines)
+    queen = {
+        country_of_origin = CNS
+        name = "Sophia"
+        dynasty = "von Canstein"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Volrad (Groomed successor trained extensively in valley pass and garrison logistics)
+    heir = {
+        name = "Volrad"
+        monarch_name = "Volrad I"
+        dynasty = "von Canstein"
+        birth_date = 1202.1.1
+        death_date = 1258.8.14
+        claim = 100
+        adm = 4 #Strong legalistic mind expanding early manor house property definitions
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Raban von Canstein personally leading local valley forces to guard the castle approaches
+    leader = {
+        name = "Raban von Canstein"
+        type = general
+        manuever = 4 #Superb tactical navigation through narrow Westphalian forest tracks and valleys
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the volatile late-medieval landscape to resist localized annexation attempts
+    historical_rival = WLD #Principality of Waldeck / Continuous high territorial border friction
+    historical_friend = KOL #Electorate of Cologne
+
+    #Ruler: Jasmin I (Jasmin von Canstein, defending the remnants of family autonomy)
+    monarch = {
+        name = "Jasmin"
+        monarch_name = "Jasmin I"
+        dynasty = "von Canstein"
+        birth_date = 1404.3.12
+        adm = 4 #Astute administrator who expanded the grand manor estate borders and farming yields
+        dip = 3 #Resilient negotiator who successfully protected his autonomy from encroaching counts
+        mil = 4 #Experienced frontier marshal who heavily modernized the local castle defences
+    }
+
+    #Queen Consort: Anna von Spiegel (Strategic dynastic link to powerful Westphalian noble lines)
+    queen = {
+        country_of_origin = CNS
+        name = "Anna"
+        dynasty = "von Spiegel"
+        birth_date = 1412.7.19
+        death_date = 1471.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Raban (The rising young lineage successor, future castle marshal)
+    heir = {
+        name = "Raban"
+        monarch_name = "Raban II"
+        dynasty = "von Canstein"
+        birth_date = 1432.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in regional comtal jurisprudence
+        mil = 4 #Capable young tactician trained extensively in central heavy warfare
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Jasmin von Canstein leading specialized garrison defensive forces
+    leader = {
+        name = "Jasmin von Canstein"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander specialized in narrow valley and forest pass skirmishes
+        siege = 2
+    }
+}

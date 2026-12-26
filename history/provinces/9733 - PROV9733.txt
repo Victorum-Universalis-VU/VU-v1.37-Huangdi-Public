@@ -1,0 +1,23 @@
+# 9733 - PROV9733
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2097; reverts to Sphinxy's 1444 data below.
+
+owner = BND
+controller = BND
+add_core = BND
+culture = vindhyan
+religion = hinduism
+capital = ""
+trade_goods = rice
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 6
+is_city = yes
+
+1444.11.11 = {
+	owner = BGL
+	controller = BGL
+	add_core = BGL
+	remove_core = BND
+	culture = bagheli
+} # VU revert to 1444 (Sphinxy China)

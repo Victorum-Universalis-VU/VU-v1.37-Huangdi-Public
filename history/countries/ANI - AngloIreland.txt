@@ -1,0 +1,82 @@
+#ANI - AngloIreland
+government = monarchy
+add_government_reform = vu_anglo_irish_principality_reform #VU 2026-10-17 (Modus): Ireland under England holds the ANGLO-IRISH Principality, not the generic Subject Principality
+add_government_reform = vu_irish_justiciars_council_reform #1215: the Justiciar's Council; the Parliament of Ireland replaces it (decision 'Summon the Knights of the Shires' 1297 / 1444.11.11)
+government_rank = 7 #Lordship in all but name
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_irish_culture
+add_accepted_culture = anglo_irish
+religion = catholic
+capital = 373	# Dublin
+national_focus = MIL
+
+#History by DM
+1177.2.1 = { # John de Courcy's invasion of Ulster / Total war with the Gaelic Irish
+    historical_rival = TYR # Kingdom of Tyrone
+}
+1202.1.1 = { # Outbreak of Anglo-French wars / Crown extraction of Irish logistical grain
+    historical_rival = FRA # Kingdom of France
+}
+1215.5.3 = {
+    #Archbishop Henri de Londres (Justiciar of Ireland & Archbishop of Dublin)
+    monarch = {
+        name = "Henri"
+        dynasty = "de Londres"
+        birth_date = 1170.1.1
+        adm = 4 # Capable administrator, lawyer, and builder of Dublin Castle
+        dip = 4
+        mil = 3
+    }
+    #Canonical Feudal Office Successor Pointer
+    heir = {
+        name = "Geoffrey"
+        monarch_name = "Geoffrey I"
+        dynasty = "de Marisco" # "Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1180.1.1 # We have burger all - Prussia
+        death_date = 1245.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 # Veteran commander of the Munster frontiers
+    }
+}
+1315.5.26 = { historical_rival = SCO } # Edward Bruce lands in Larne / Vicious Scottish devastation front opens & Edward Bruce Scottish Invasion
+1420.1.1 = { #Rise of the Geraldine League / Autonomous Marcher decay
+	historical_rival = KID #Earls of Kildare (Replace with your exact tag, e.g., KIL or DES)
+	remove_historical_rival = FRA
+} # Outbreak of the Geraldine-Butler Feud
+1444.1.1 = {
+    remove_historical_rival = TYR # Defensive retreat behind the fortified borders of the Pale
+    #James Butler, 4th Earl of Ormond (The 'White Earl' / Lord Lieutenant of Ireland)
+    monarch = {
+        name = "James IV"
+        dynasty = "Butler"
+        birth_date = 1392.5.23
+        adm = 4
+        dip = 4 # Master of court diplomacy and builder of the Butler legal codes
+        mil = 3
+    }
+    #James Butler, 5th Earl of Ormond (Future Lancastrian Loyalist)
+    heir = {
+        name = "James"
+        monarch_name = "James V"
+        dynasty = "Butler" # "Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1420.11.24
+        death_date = 1461.5.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}
+
+1444.11.11 = {
+	# The Parliament of Ireland. Castledermot 1264 was the Justiciar's council; the first
+	# representative parliament was Wogan's Parliament (Dublin, 1297), so it does NOT exist at the
+	# 1215 bookmark -- in a Magna Carta campaign the decision unlocked by vu_irish_parliament.1 (1297) grants it. By 1444 it is long established, and
+	# sat at Dublin, Drogheda, Kilkenny and Trim until Poynings' Law subordinated it in 1494.
+	set_country_flag = vu_has_own_parliament
+	add_government_reform = vu_irish_parliament_reform #the Parliament itself (vu_parliament_reforms.txt)
+}

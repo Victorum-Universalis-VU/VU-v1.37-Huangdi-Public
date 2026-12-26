@@ -1,0 +1,23 @@
+﻿l_english:
+
+ #################################################################
+ # THE PARLIAMENT OF IRELAND - VU original
+ #################################################################
+
+ vu_irish_parliament.1.t: "The Parliament of Ireland"
+ vu_irish_parliament.1.d: "§YHistorical note:§! On 18 June 1264 the Justiciar Richard de la Rochelle met the bishops, abbots and lords of the Lordship at Castledermot. It is the first assembly of the Lordship on record, though it was really the Justiciar's council. The Parliament of Ireland proper began in 1297, when the Justiciar Sir John Wogan summoned to Dublin the great men and two knights elected from every shire and liberty of the colony, with power to bind their communities to what was granted. The towns followed in 1299 and 1300.\n\nIreland was not a shire of England. It was a lordship with its own Justiciar, exchequer and courts, and its King was far away. Someone had to be able to say yes to a tax and no to a bad idea, and be listened to. The Parliament sat at Dublin, Drogheda, Kilkenny and Trim until Poynings' Law tied it to the English council in 1494. It was not Westminster and never tried to be.\n\nWith the decision §YSummon the Knights of the Shires§! the Lordship can summon a Parliament of its own, or leave the Justiciar and his council to rule alone. The decision can only be taken until §Y1493§!, because after Poynings' Law no Irish Parliament could be founded on its own terms."
+ vu_irish_parliament.1.a: "Noted."
+
+ vu_parliament_of_ireland_summoned: "The Parliament of Ireland"
+ desc_vu_parliament_of_ireland_summoned: "A parliament of the Lordship's own - the great men, and from 1297 two elected knights from every shire and liberty, then the towns. What it grants, Ireland pays. What it refuses, Ireland does not."
+
+ #################################################################
+ # Government name - the Lordship of Ireland
+ # Male-only by design: the office of Lord Lieutenant was never held by a woman,
+ # so no ruler_female is defined and EU4 falls back to the default for one.
+ #################################################################
+
+ # VU 2026-10-15: was Lordship of $COUNTRY$ - rank names cannot use $COUNTRY$ (government panel showed Lordship of)
+ VU_LORDSHIP_OF_IRELAND: "Lordship"
+ VU_LORD_LIEUTENANT_OF_IRELAND: "Lord Lieutenant"
+ VU_LORD_LIEUTENANT_OF_IRELAND_CONSORT_fem: "Lady of the Lord Lieutenant"

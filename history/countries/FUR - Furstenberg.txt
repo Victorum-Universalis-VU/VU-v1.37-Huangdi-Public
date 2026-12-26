@@ -1,0 +1,98 @@
+#FUR - Furstenberg
+government = monarchy
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+primary_culture = eastphalian
+religion = catholic
+capital = 7690 # Furstenberg
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the sovereign independent county of Fürstenberg
+    # under the Urach/Fürstenberg line. Operating at your premium Principality standard (Rank 7).
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = vu_unlocked_eue_principality_reform
+    government_rank = 7 # Principality Tier
+
+    historical_rival = WUR # Württemberg / Expansionist Swabian secular powerhouse threat contesting borders
+    historical_rival = BAD # Baden / Competitive neighboring regional Swabian power block
+    historical_friend = HLR # Holy Roman Empire / Core imperial legal anchor and protective sovereign shield
+
+    monarch = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I" # Historically the prominent founding Count of Fürstenberg
+        dynasty = "von Fürstenberg"
+        birth_date = 1175.1.1
+        adm = 4 # Capable administrator who built up the early Black Forest estate registers
+        dip = 3
+        mil = 4 # Hardened marcher commander fortifying the critical Swabian hill strongholds
+    }
+
+    # Heir slot left blank for the 1215 bookmark to prevent future birth date crash loops.
+
+    leader = {
+        name = "Black Forest Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through rugged Swabian hill tracks and dense woods
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+#1222.1.1 = {
+#    # TIMELINE SEPARATION PASS: Instantiating the birth of the legitimate male heir.
+#    # The engine seamlessly introduces him to the national ledger at his exact birth timestamp.
+#    heir = {
+#        name = "Conrad"
+#        monarch_name = "Conrad I"
+#        dynasty = "von Fürstenberg"
+#        birth_date = 1222.1.1
+#        death_date = 1284.1.1
+#        claim = 100
+#        adm = 3
+#        dip = 4
+#        mil = 3
+#    }
+#}
+
+#1379.1.1 = {
+#    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+#
+#    # Splicing your exact historical ruler parameters for the 14th-century milestone date:
+#    monarch = {
+#        name = "Willem"
+#        dynasty= "van Jülich-Hengebach"
+#        birth_date = 1364.3.5
+#        adm = 4
+#        dip = 2
+#        mil = 2
+#    }
+#}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Continuing as an active Swabian imperial principality power block.
+    historical_rival = WUR # Württemberg / Continuous intense border and trade custom toll disputes
+    historical_friend = HLR # Holy Roman Empire / Core imperial baseline alignment status preserved
+
+    monarch = {
+        name = "Conrad"
+        monarch_name = "Conrad V" # Historically active count of the lineage at the campaign start date
+        dynasty = "von Fürstenberg"
+        birth_date = 1410.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 3
+        dip = 4 # Shrewd negotiator active within the Swabian Circle and imperial politics
+        mil = 3
+    }
+    heir = {
+        name = "Heinrich"
+        monarch_name = "Heinrich VI"
+        dynasty = "von Fürstenberg"
+        birth_date = 1435.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

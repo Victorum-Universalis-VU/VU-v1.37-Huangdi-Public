@@ -1,0 +1,41 @@
+#3588 - Rameshk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rameshk"
+is_city = yes
+
+#Province Culture
+culture = baluchi
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = BAL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

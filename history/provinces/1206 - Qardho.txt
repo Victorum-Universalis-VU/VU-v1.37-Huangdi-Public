@@ -1,0 +1,36 @@
+#1206 - Qardho
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Qardho"
+is_city = yes
+
+#Province Culture
+culture = somali
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = incense
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MRE
+controller = MRE
+add_core = MRE
+
+#Claimants
+add_core = MJE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 

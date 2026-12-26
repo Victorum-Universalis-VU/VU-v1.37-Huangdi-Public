@@ -1,0 +1,81 @@
+#ABZ - Abazinia
+government = tribal
+primary_culture = abaza
+religion = orthodox
+technology_group = eastern
+capital = 5559
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this date, the Abaza clans exist as an independent,
+    # highly decentralized collection of North Caucasian mountain communities.
+    # Instantiating a baseline independent Clan Tier mapping to Rank 1:
+    add_government_reform = tribal_federation
+    government_rank = 1 # Clan Tier
+
+    historical_rival = GEO # Georgia / Powerhouse southern Christian kingdom encroaching on Caucasian ports
+    historical_rival = CUM # Cumania / Dominant northern steppe nomadic clan confederacy threat
+    historical_friend = CIR # Circassia / Sibling northwest Caucasian tribal alliance and cultural anchor
+
+    monarch = {
+        name = "Kvaudz"
+        monarch_name = "Kvaudz I"
+        dynasty = "Loo" # Traditional high-noble princely clan of the Abaza people
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Hardened mountain captain securing the rugged high passes
+    }
+    heir = {
+        name = "Inal"
+        monarch_name = "Inal I"
+        dynasty = "Loo"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Caucasus Pass Warden"
+        type = general
+        manuever = 5 # Elite operational navigation through steep mountain defiles and rocky tracks
+        fire = 1
+        shock = 4 # High shock vanguard combat tracking fierce highland ambush arrays
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Upgrading to your requested independent Petty Kingdom standard
+    # as the consolidated clans formalize their decentralized principalities in the mountains.
+    # Instantiating line 20 from your master reference matrix:
+    add_government_reform = tribal_kingdom
+    set_government_rank = 6 # Petty Kingdom Tier
+
+    historical_rival = GEN # Genoa / Aggressive maritime commercial rival seizing Black Sea trading posts
+    historical_friend = CIR # Circassia / Stable defensive regional family ancestral link preserved
+
+    monarch = {
+        name = "Aydar"
+        monarch_name = "Aydar I"
+        dynasty = "Loo"
+        birth_date = 1395.1.1
+        adm = 4 # Shrewd administrative chieftain who managed regional timber and mountain trade registries
+        dip = 3
+        mil = 4 # Experienced marcher commander safeguarding the critical mountain approaches
+    }
+    heir = {
+        name = "Murzakan"
+        monarch_name = "Murzakan I"
+        dynasty = "Loo"
+        birth_date = 1422.1.1
+        death_date = 1482.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}
+

@@ -1,0 +1,44 @@
+#155 - Békés
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gyula"
+is_city = yes
+
+#Province Culture
+culture = hungarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN
+add_core = HUN
+
+#Claimants
+add_core = KHY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}

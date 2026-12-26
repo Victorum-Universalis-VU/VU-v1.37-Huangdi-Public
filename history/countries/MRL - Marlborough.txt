@@ -1,0 +1,122 @@
+#MRL - Marlborough
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 3442 #Marlborough
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Authentic historical friction surrounding the signing of Magna Carta and control of the Kennet valley
+    historical_rival = SUF #Duchy of Suffolk / Competitive southern comtal rival faction
+    historical_rival = LCT #Earldom of Leicester / Ambitious Midland neighbor contesting regional influence
+    historical_friend = ENG #Kingdom of England / Core royal bastion; frequent residence of King John
+
+    #Ruler: John I (King John Plantagenet, ruling Marlborough directly as a premier Royal Castle manor)
+    monarch = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "Plantagenet"
+        birth_date = 1166.12.24
+        adm = 3 #Focused on extraction of forest laws, regional coin mints, and massive crown tax tallages
+        dip = 2 #Volatile political operator whose heavy-handed diplomacy triggered the First Barons' War
+        mil = 4 #Capable tactical engineer focused on heavily fortifying royal castles and keeping mercenaries
+    }
+
+    #Queen Consort: Isabella of Angoulême (Bringing massive strategic cross-channel claims to the line)
+    queen = {
+        country_of_origin = ENG
+        name = "Isabella"
+        dynasty = "Taillefer"
+        birth_date = 1188.1.1
+        death_date = 1246.6.4
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Henry (The future King Henry III, who later passed the historic Statute of Marlborough)
+    heir = {
+        name = "Henry"
+        monarch_name = "Henry III"
+        dynasty = "Plantagenet"
+        birth_date = 1207.10.1
+        death_date = 1272.11.16
+        claim = 100
+        adm = 4 #Astute domestic manager destined to codify English land law inside Marlborough Castle
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Royal Alcaide commissioned to command the formidable Marlborough Castle garrison forces
+    leader = {
+        name = "Marlborough Constable"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander trained to secure tight castle baileys and forest passes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned closer to the high-stakes southern aristocratic feuds leading into the pre-Roses era
+    historical_rival = WRK #Earldom of Warwick / Bitter regional territorial rivals for West Country dominance
+    historical_rival = B0L #The Liberty of London / Competitive friction over Thames valley supply pipelines
+    historical_friend = ENG #Kingdom of England / High-tier crown favorite alignment status
+
+    #Ruler: John II (John Seymour ancestral line, managing the expanding Savernake Forest core)
+    monarch = {
+        name = "John"
+        monarch_name = "John II"
+        dynasty = "Seymour"
+        birth_date = 1402.3.12
+        adm = 4 #Astute domestic manager who consolidated vast Wiltshire agricultural and timber registries
+        dip = 3 #Capable court negotiator who successfully navigated complex royal council factions
+        mil = 3 #Relied on traditional town militia rings and heavily fortified manor houses
+    }
+
+    #Queen Consort: Isabel William (Bringing vital regional land-owning family alliances to the see)
+    queen = {
+        country_of_origin = ENG
+        name = "Isabel"
+        dynasty = "William"
+        birth_date = 1412.7.19
+        death_date = 1469.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: John (The rising young lineage successor, future Wiltshire captain)
+    heir = {
+        name = "John"
+        monarch_name = "John III"
+        dynasty = "Seymour"
+        birth_date = 1432.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in southwestern comtal jurisprudence
+        dip = 3
+        mil = 4 #Trained extensively in leading elite frontline troops and local clan bonds
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced Wiltshire march captain commissioned to safeguard the critical Kennet valley trade corridors
+    leader = {
+        name = "Savernake Forest Captain"
+        type = general
+        manuever = 4 #Excellent operational navigation through local dense woodlands, downs, and river valleys
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

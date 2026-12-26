@@ -1,0 +1,17 @@
+# VU 2026-12: who uses Sphinxy's Chinese and Korean estates instead of the clergy, nobility and burghers.
+vu_has_korean_estates = {
+	OR = {
+		culture_group = korean_g
+		primary_culture = korean_new
+	}
+}
+vu_has_chinese_estates = {
+	culture_group = east_asian
+	NOT = { primary_culture = korean_new }
+}
+vu_has_east_asian_estates = {
+	OR = {
+		vu_has_chinese_estates = yes
+		vu_has_korean_estates = yes
+	}
+}

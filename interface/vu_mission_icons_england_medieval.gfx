@@ -1,0 +1,84 @@
+#VU 2026-11-02 (Modus: every mission we add gets its own icon) - own icons of the England 1215-1366 medieval missions (missions/DOM_Britain_Missions.txt).
+#PLACEHOLDERS: copies of the old icons - overwrite each file with Modus art (GFX to-do).
+spriteTypes = {
+	spriteType = {
+		name = "vu_mission_eng_med_hold_gascony"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_hold_gascony.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_treaty_of_paris"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_treaty_of_paris.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_magna_carta"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_magna_carta.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_conquest_of_wales"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_conquest_of_wales.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_defend_guyenne"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_defend_guyenne.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_claim_to_france"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_claim_to_france.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_prince_of_wales"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_prince_of_wales.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_victory_at_sluys"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_victory_at_sluys.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_treaty_of_york"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_treaty_of_york.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_the_great_cause"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_the_great_cause.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_hammer_of_the_scots"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_hammer_of_the_scots.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_the_trouble_with_scotland"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_the_trouble_with_scotland.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_lordship_of_ireland"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_lordship_of_ireland.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_the_pale"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_the_pale.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_charter_of_the_forest"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_charter_of_the_forest.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_montforts_parliament"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_montforts_parliament.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_bruce_repelled"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_bruce_repelled.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_statute_of_kilkenny"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_statute_of_kilkenny.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_the_model_parliament"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_the_model_parliament.dds"
+	}
+	spriteType = {
+		name = "vu_mission_eng_med_the_wool_staple"
+		texturefile = "gfx/interface/missions/vu_missions/england_medieval/vu_mission_eng_med_the_wool_staple.dds"
+	}
+}

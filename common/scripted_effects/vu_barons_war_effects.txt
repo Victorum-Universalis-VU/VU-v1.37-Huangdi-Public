@@ -1,0 +1,104 @@
+# Victorum Universalis - First Barons' War effects
+# Re-subjugation of defeated rebels when England WINS (used by vu_barons_war_outcome.1).
+
+# vu_barons_resubjugate: called in the OVERLORD (England) scope. $who$ = the defeated rebel tag.
+# The rebel returns to the English fold as the feudal subject type matching its CURRENT government rank
+# (lordship..kingdom) AND is switched from its independent "unlocked_eue_<tier>_reform" back to the
+# subjugated "eue_<tier>_reform" of the same rank. Welsh-culture rebels instead return as an
+# vu_anglo_welsh_principality subject (their subjugated state).
+# Acts on rebels that are either independent (the war leader) or sworn into the baronial
+# coalition under Norfolk (vu_baronial_coalition_member). Loyalists and tags already
+# vassalised to some third party are left alone.
+# A coalition member is freed from Norfolk FIRST, otherwise create_subject would be trying to
+# re-home a tag that still has an overlord and England would not become its direct lord.
+# NOTE: government_rank = N is a ">= N" check, so the tiers are tested highest-first to land on the exact rank.
+vu_barons_resubjugate = {
+    if = {
+        limit = {
+            exists = $who$
+            OR = {
+                $who$ = { is_subject = no }
+                $who$ = { is_subject_of = ENL }
+                # The peace deal (po_subjugate_vassal) already made them a PLAIN
+                # vanilla vassal of England -- re-type them to the proper VU rank.
+                $who$ = { is_subject_of = ROOT }
+            }
+        }
+        # Dissolve the Army of God: the coalition bond to Norfolk is broken before the Crown
+        # takes each rebel back into the English fold as its own subject.
+        if = {
+            limit = { $who$ = { is_subject_of = ENL } }
+            $who$ = { grant_independence = yes }
+        }
+        if = {
+            limit = { $who$ = { primary_culture = celtic_welsh_culture } }
+            create_subject = { subject_type = vu_anglo_welsh_principality subject = $who$ keep_liberty_desire = yes }
+            # England (British culture group) subjugating a Welsh tag -> the anglo_welsh English-feudal-tier reform of its rank.
+            $who$ = {
+                if = { limit = { government_rank = 9 } add_government_reform = vu_anglo_welsh_empire_reform }
+                else_if = { limit = { government_rank = 8 } add_government_reform = vu_anglo_welsh_kingdom_reform }
+                else_if = { limit = { government_rank = 7 } add_government_reform = vu_anglo_welsh_principality_reform }
+                else_if = { limit = { government_rank = 6 } add_government_reform = vu_anglo_welsh_duchy_reform }
+                else_if = { limit = { government_rank = 5 } add_government_reform = vu_anglo_welsh_marquessate_reform }
+                else_if = { limit = { government_rank = 4 } add_government_reform = vu_anglo_welsh_earldom_reform }
+                else_if = { limit = { government_rank = 3 } add_government_reform = vu_anglo_welsh_viscounty_reform }
+                else_if = { limit = { government_rank = 2 } add_government_reform = vu_anglo_welsh_barony_reform }
+                else = { add_government_reform = vu_anglo_welsh_lordship_reform }
+            }
+        }
+        else_if = {
+            limit = { $who$ = { government_rank = 8 } }
+            create_subject = { subject_type = vu_english_kingdom subject = $who$ keep_liberty_desire = yes }
+            $who$ = { add_government_reform = vu_eue_kingdom_reform }
+        }
+        else_if = {
+            limit = { $who$ = { government_rank = 7 } }
+            create_subject = { subject_type = vu_english_principality subject = $who$ keep_liberty_desire = yes }
+            $who$ = { add_government_reform = vu_eue_principality_reform }
+        }
+        else_if = {
+            limit = { $who$ = { government_rank = 6 } }
+            create_subject = { subject_type = vu_english_duchy subject = $who$ keep_liberty_desire = yes }
+            $who$ = { add_government_reform = vu_eue_duchy_reform }
+        }
+        else_if = {
+            limit = { $who$ = { government_rank = 5 } }
+            create_subject = { subject_type = vu_english_marquisate subject = $who$ keep_liberty_desire = yes }
+            $who$ = { add_government_reform = vu_eue_marquisate_reform }
+        }
+        else_if = {
+            limit = { $who$ = { government_rank = 5 } }
+            create_subject = { subject_type = vu_county_palatinate subject = $who$ keep_liberty_desire = yes }
+            $who$ = { add_government_reform = vu_eue_county_palatinate_reform }
+        }
+        else_if = {
+            limit = { 
+                $who$ = { 
+                    government_rank = 4 
+                } 
+            }
+            create_subject = { 
+                subject_type = vu_english_earldom 
+                subject = $who$ 
+                keep_liberty_desire = yes 
+            }
+            $who$ = { 
+                add_government_reform = vu_eng_earldom_reform 
+            }
+        }
+        else_if = {
+            limit = { $who$ = { government_rank = 3 } }
+            create_subject = { subject_type = vu_english_viscounty subject = $who$ keep_liberty_desire = yes }
+            $who$ = { add_government_reform = vu_eue_viscounty_reform }
+        }
+        else_if = {
+            limit = { $who$ = { government_rank = 2 } }
+            create_subject = { subject_type = vu_english_barony subject = $who$ keep_liberty_desire = yes }
+            $who$ = { add_government_reform = vu_eue_barony_reform }
+        }
+        else = {
+            create_subject = { subject_type = vu_english_lordship subject = $who$ keep_liberty_desire = yes }
+            $who$ = { add_government_reform = vu_eue_lordship_reform }
+        }
+    }
+}

@@ -1,0 +1,33 @@
+#4096 - Kalundwe
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kalundwe"
+is_city = yes
+
+#Province Culture
+culture = luba
+
+#Province Religion
+religion = kabezya_mpungu #Fetishism
+
+#Province Trade Goods
+trade_goods = elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KLD
+controller = KLD
+add_core = KLD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 4

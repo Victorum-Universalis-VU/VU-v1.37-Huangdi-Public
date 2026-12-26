@@ -1,0 +1,123 @@
+# Customizable localization for VU Mass Building Manager
+
+defined_text = {
+	name = GetVuMassBuildName
+	random = no
+
+	text = { localisation_key = building_park trigger = { has_country_flag = vu_mb_sel_park } }
+	text = { localisation_key = building_road_system trigger = { has_country_flag = vu_mb_sel_road_system } }
+	text = { localisation_key = building_canal_system trigger = { has_country_flag = vu_mb_sel_canal_system } }
+	text = { localisation_key = building_railway_system trigger = { has_country_flag = vu_mb_sel_railway_system } }
+	text = { localisation_key = building_well trigger = { has_country_flag = vu_mb_sel_well } }
+	text = { localisation_key = building_aqueduct trigger = { has_country_flag = vu_mb_sel_aqueduct } }
+	text = { localisation_key = building_distillery trigger = { has_country_flag = vu_mb_sel_distillery } }
+	text = { localisation_key = building_pump_house trigger = { has_country_flag = vu_mb_sel_pump_house } }
+	text = { localisation_key = building_hall trigger = { has_country_flag = vu_mb_sel_hall } }
+	text = { localisation_key = building_town_hall trigger = { has_country_flag = vu_mb_sel_town_hall } }
+	text = { localisation_key = building_city_hall trigger = { has_country_flag = vu_mb_sel_city_hall } }
+	text = { localisation_key = building_courthouse trigger = { has_country_flag = vu_mb_sel_courthouse } }
+	text = { localisation_key = building_pigeon_shed trigger = { has_country_flag = vu_mb_sel_pigeon_shed } }
+	text = { localisation_key = building_relay_stations trigger = { has_country_flag = vu_mb_sel_relay_stations } }
+	text = { localisation_key = building_telephone_exchange trigger = { has_country_flag = vu_mb_sel_telephone_exchange } }
+	text = { localisation_key = building_fire_office trigger = { has_country_flag = vu_mb_sel_fire_office } }
+	text = { localisation_key = building_guard_house trigger = { has_country_flag = vu_mb_sel_guard_house } }
+	text = { localisation_key = building_custom_house trigger = { has_country_flag = vu_mb_sel_custom_house } }
+	text = { localisation_key = building_stamp_office trigger = { has_country_flag = vu_mb_sel_stamp_office } }
+	text = { localisation_key = building_workshop trigger = { has_country_flag = vu_mb_sel_workshop } }
+	text = { localisation_key = building_counting_house trigger = { has_country_flag = vu_mb_sel_counting_house } }
+	text = { localisation_key = building_factory trigger = { has_country_flag = vu_mb_sel_factory } }
+	text = { localisation_key = building_marketplace trigger = { has_country_flag = vu_mb_sel_marketplace } }
+	text = { localisation_key = building_trade_depot trigger = { has_country_flag = vu_mb_sel_trade_depot } }
+	text = { localisation_key = building_corporative_headquarters trigger = { has_country_flag = vu_mb_sel_corporative_headquarters } }
+	text = { localisation_key = building_temple trigger = { has_country_flag = vu_mb_sel_temple } }
+	text = { localisation_key = building_cathedral trigger = { has_country_flag = vu_mb_sel_cathedral } }
+	text = { localisation_key = building_grand_cathedral trigger = { has_country_flag = vu_mb_sel_grand_cathedral } }
+	text = { localisation_key = building_library trigger = { has_country_flag = vu_mb_sel_library } }
+	text = { localisation_key = building_school trigger = { has_country_flag = vu_mb_sel_school } }
+	text = { localisation_key = building_university trigger = { has_country_flag = vu_mb_sel_university } }
+	text = { localisation_key = building_barracks trigger = { has_country_flag = vu_mb_sel_barracks } }
+	text = { localisation_key = building_training_fields trigger = { has_country_flag = vu_mb_sel_training_fields } }
+	text = { localisation_key = building_regimental_camp trigger = { has_country_flag = vu_mb_sel_regimental_camp } }
+	text = { localisation_key = building_conscription_center trigger = { has_country_flag = vu_mb_sel_conscription_center } }
+	text = { localisation_key = building_dock trigger = { has_country_flag = vu_mb_sel_dock } }
+	text = { localisation_key = building_drydock trigger = { has_country_flag = vu_mb_sel_drydock } }
+	text = { localisation_key = building_shipyard trigger = { has_country_flag = vu_mb_sel_shipyard } }
+	text = { localisation_key = building_grand_shipyard trigger = { has_country_flag = vu_mb_sel_grand_shipyard } }
+	text = { localisation_key = building_naval_base trigger = { has_country_flag = vu_mb_sel_naval_base } }
+	text = { localisation_key = building_naval_arsenal trigger = { has_country_flag = vu_mb_sel_naval_arsenal } }
+	text = { localisation_key = building_coastal_artillery trigger = { has_country_flag = vu_mb_sel_coastal_artillery } }
+	text = { localisation_key = building_apothecary trigger = { has_country_flag = vu_mb_sel_apothecary } }
+	text = { localisation_key = building_barber trigger = { has_country_flag = vu_mb_sel_barber } }
+	text = { localisation_key = building_cesspit trigger = { has_country_flag = vu_mb_sel_cesspit } }
+	text = { localisation_key = building_bath_house trigger = { has_country_flag = vu_mb_sel_bath_house } }
+	text = { localisation_key = building_sewer_system trigger = { has_country_flag = vu_mb_sel_sewer_system } }
+	text = { localisation_key = building_latrines trigger = { has_country_flag = vu_mb_sel_latrines } }
+	text = { localisation_key = building_wrestling trigger = { has_country_flag = vu_mb_sel_wrestling } }
+	text = { localisation_key = building_theatrics trigger = { has_country_flag = vu_mb_sel_theatrics } }
+	text = { localisation_key = building_operatics trigger = { has_country_flag = vu_mb_sel_operatics } }
+	text = { localisation_key = building_cinema trigger = { has_country_flag = vu_mb_sel_cinema } }
+	text = { localisation_key = building_wharf trigger = { has_country_flag = vu_mb_sel_wharf } }
+	text = { localisation_key = building_weapons trigger = { has_country_flag = vu_mb_sel_weapons } }
+	text = { localisation_key = building_textile trigger = { has_country_flag = vu_mb_sel_textile } }
+	text = { localisation_key = building_plantations trigger = { has_country_flag = vu_mb_sel_plantations } }
+	text = { localisation_key = building_tradecompany trigger = { has_country_flag = vu_mb_sel_tradecompany } }
+	text = { localisation_key = building_farm_estate trigger = { has_country_flag = vu_mb_sel_farm_estate } }
+	text = { localisation_key = building_mills trigger = { has_country_flag = vu_mb_sel_mills } }
+	text = { localisation_key = building_furnace trigger = { has_country_flag = vu_mb_sel_furnace } }
+	text = { localisation_key = building_soldier_households trigger = { has_country_flag = vu_mb_sel_soldier_households } }
+	text = { localisation_key = building_ramparts trigger = { has_country_flag = vu_mb_sel_ramparts } }
+	text = { localisation_key = building_impressment_offices trigger = { has_country_flag = vu_mb_sel_impressment_offices } }
+	text = { localisation_key = building_state_house trigger = { has_country_flag = vu_mb_sel_state_house } }
+}
+
+defined_text = {
+	name = GetVuMassBuildBudgetStatus
+	random = no
+
+	text = {
+		localisation_key = vu_mb_budget_ok
+		trigger = {
+			check_variable = { which = vu_mb_treasury which = vu_mb_total_cost }
+		}
+	}
+	text = {
+		localisation_key = vu_mb_budget_short
+		trigger = {
+			NOT = { check_variable = { which = vu_mb_treasury which = vu_mb_total_cost } }
+		}
+	}
+}
+
+defined_text = {
+	name = GetVuMassDemolishScope
+	random = no
+
+	text = { localisation_key = vu_mb_scope_frontier trigger = { has_country_flag = vu_mb_demolish_frontier } }
+	text = { localisation_key = vu_mb_scope_conquered trigger = { has_country_flag = vu_mb_demolish_conquered } }
+	text = { localisation_key = vu_mb_scope_stated trigger = { has_country_flag = vu_mb_demolish_stated } }
+}
+
+defined_text = {
+	name = GetVuMassDemolishTarget
+	random = no
+
+	text = { localisation_key = vu_mb_target_all trigger = { has_country_flag = vu_mb_demolish_all } }
+	text = { localisation_key = vu_mass_building.1.opt_infra trigger = { has_country_flag = vu_mb_demolish_cat_infra } }
+	text = { localisation_key = vu_mass_building.1.opt_gov trigger = { has_country_flag = vu_mb_demolish_cat_gov } }
+	text = { localisation_key = vu_mass_building.1.opt_econ trigger = { has_country_flag = vu_mb_demolish_cat_econ } }
+	text = { localisation_key = vu_mass_building.1.opt_relig trigger = { has_country_flag = vu_mb_demolish_cat_relig } }
+	text = { localisation_key = vu_mass_building.1.opt_health trigger = { has_country_flag = vu_mb_demolish_cat_health } }
+	text = { localisation_key = vu_mass_building.1.opt_mil trigger = { has_country_flag = vu_mb_demolish_cat_mil } }
+	text = { localisation_key = vu_mass_building.1.opt_nav trigger = { has_country_flag = vu_mb_demolish_cat_nav } }
+	text = { localisation_key = vu_mb_target_cat_manu trigger = { has_country_flag = vu_mb_demolish_cat_manu } }
+	text = { localisation_key = vu_mb_target_specific trigger = { always = yes } }
+}
+
+defined_text = {
+	name = GetVuMassBuildTargetOwner
+	random = no
+
+	text = { localisation_key = vu_mb_owner_single_subject trigger = { has_country_flag = vu_mb_mode_single_subject } }
+	text = { localisation_key = vu_mb_owner_all_subjects trigger = { has_country_flag = vu_mb_mode_all_subjects } }
+	text = { localisation_key = vu_mb_owner_self trigger = { always = yes } }
+}

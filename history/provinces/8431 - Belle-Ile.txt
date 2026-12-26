@@ -1,0 +1,35 @@
+#8431 - Belle Île
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Le Palais"
+is_city = yes
+
+#Province Culture
+culture = celtic_breton_culture #Was breton
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = glass
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRI
+controller = BRI
+add_core = BRI
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2
+
+#Resources
+latent_trade_goods = {
+	coal
+}

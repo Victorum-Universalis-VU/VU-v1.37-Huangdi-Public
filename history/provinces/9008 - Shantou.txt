@@ -1,0 +1,30 @@
+# 9008 - Shantou
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 6900; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+add_core = MIN
+culture = chimin
+religion = taoism
+capital = "Shantou"
+trade_goods = whaling
+hre = no
+base_tax = 8
+base_production = 8
+base_manpower = 8
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	add_core = HUA
+	remove_core = MIN
+	remove_core = SNG
+	culture = cantonese
+	religion = mahayana
+} # VU revert to 1444 (Sphinxy China)

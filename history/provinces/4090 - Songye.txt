@@ -1,0 +1,33 @@
+#4090 - Songye
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Songye"
+is_city = yes
+
+#Province Culture
+culture = luba
+
+#Province Religion
+religion = kabezya_mpungu #Fetishism
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KLD
+controller = KLD
+add_core = KLD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 

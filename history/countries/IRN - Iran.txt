@@ -1,0 +1,29 @@
+#IRN - Iran
+government = monarchy
+primary_culture = persian
+religion = shiite
+technology_group = muslim
+capital = 431 #Mogostan
+add_army_professionalism = 0.05
+religious_school = jafari_school
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this date, the unified Crown of Iran is not active on the map,
+    # operating strictly as an incredibly high-prestige endgame formable tag for the Persianate world.
+    # Instantiating line 29 of your master reference matrix:
+    add_government_reform = vu_persian_shahenshahdom_reform
+    government_rank = 9 # Shahanshahdom Tier
+
+    historical_rival = TUR # Ottomans / Ultimate western Anatolian geopolitical threat contesting Iraq
+    historical_rival = MNG # Mongols / Existential nomadic steppe threat pressing the eastern plateau
+    historical_friend = SAS # Sasanian / Deep ancestral cultural and imperial anchor link
+
+    monarch = {
+        name = "Shahenshahdom"
+        adm = 2
+        dip = 2
+        mil = 2
+        regent = yes
+    }
+}

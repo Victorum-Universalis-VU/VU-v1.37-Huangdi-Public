@@ -1,0 +1,79 @@
+#AGV - Algarve
+government = monarchy
+primary_culture = portugese
+religion = catholic
+technology_group = portuguese_tech_group
+unit_type = western
+capital = 3568 #Silves
+national_focus = DIP
+
+#Global Diplomatic Defaults
+historical_friend = POR # Portugal / Core protective crown anchor and sibling dynastic partner
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Independent, highly prestigious Muslim Taifa state.
+    # Level 8 matches your master sheet standard for sovereign high kingdom tiers.
+    add_government_reform = vu_eue_kingdom_reform
+    government_rank = 8 # Kingdom / Sovereign Taifa Tier
+
+    historical_rival = BDH # Badajoz / Synced to your active database tag
+    historical_rival = CAS # Castile / Aggressive eastern Christian crown pressing south-Iberian borders
+    historical_friend = MOR # Morocco / Crucial southern Islamic dynastic ally and protective naval shield
+
+    monarch = {
+        name = "Ibn"
+        monarch_name = "Ibn Mahfuz"
+        dynasty = "al-Abasi"
+        birth_date = 1185.1.1
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Ahmad"
+        monarch_name = "Ahmad I"
+        dynasty = "al-Abasi"
+        birth_date = 1210.1.1
+        death_date = 1260.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Silves Fleet Warden"
+        type = admiral
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Fully integrated into the Portuguese Crown network.
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = MRK # Marrakesh / Synced to your active database tag
+
+    monarch = {
+        name = "Afonso"
+        monarch_name = "Afonso V"
+        dynasty = "de Avis"
+        birth_date = 1432.1.15
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Fernando"
+        monarch_name = "Fernando I"
+        dynasty = "de Avis"
+        birth_date = 1433.3.17
+        death_date = 1470.9.18
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

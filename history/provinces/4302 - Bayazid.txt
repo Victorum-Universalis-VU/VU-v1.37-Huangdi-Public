@@ -1,0 +1,41 @@
+#4302 - Bayazid
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alashkert"
+is_city = yes
+
+#Province Culture
+culture = armenian
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = ARM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = QAR controller = QAR add_core = QAR } # Aq Qoyunlu territorial lands - By San Felipe

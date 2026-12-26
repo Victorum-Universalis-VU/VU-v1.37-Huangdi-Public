@@ -1,0 +1,33 @@
+#2254 - Bonoman
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Bono Manso"
+
+#Province Culture
+culture = aka 
+
+#Province Religion
+religion = akom #Fetishism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BON
+controller = BON
+add_core = BON
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 6
+base_manpower = 2 

@@ -1,0 +1,33 @@
+#5062 - Tiel
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tiel"
+is_city = yes
+
+#Province Culture
+culture = ger_guelders
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEL
+controller = GEL
+add_core = GEL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1 
+base_manpower = 1

@@ -1,0 +1,41 @@
+#57 - Brunswick
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Braunschweig"
+is_city = yes
+
+#Province Culture
+culture = eastphalian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRU
+controller = BRU
+add_core = BRU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 4 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Strong City Fortifications

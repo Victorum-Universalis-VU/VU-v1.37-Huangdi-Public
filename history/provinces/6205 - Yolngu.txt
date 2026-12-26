@@ -1,0 +1,33 @@
+#6205 - Yolngu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Yolngu"
+is_city = yes
+
+#Province Culture
+culture = gunwinyguan
+
+#Province Religion
+religion = dreamtime
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = YOL
+owner = YOL
+controller = YOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

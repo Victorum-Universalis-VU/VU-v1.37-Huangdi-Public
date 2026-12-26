@@ -1,0 +1,40 @@
+#4450 - Mayurbhanj
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mayurbhanj"
+is_city = yes
+
+#Province Culture
+culture = bhumij
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KJH
+controller = KJH
+add_core = KJH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 4
+
+1444.11.11 = {
+	owner = MYB
+	controller = MYB
+	add_core = MYB
+	remove_core = KJH
+} # VU revert to 1444 (Sphinxy China)

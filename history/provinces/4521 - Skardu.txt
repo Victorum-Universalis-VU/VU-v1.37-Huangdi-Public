@@ -1,0 +1,33 @@
+#4521 - Skardu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Skardu"
+is_city = yes
+
+#Province Culture
+culture = kashmiri
+
+#Province Religion
+religion = vajrayana
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LDK
+controller = LDK
+add_core = LDK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

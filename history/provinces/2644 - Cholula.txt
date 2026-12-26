@@ -1,0 +1,54 @@
+#2644 - Cholula
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Cholula"
+
+#Province Culture
+culture = aztek
+
+#Province Religion
+religion = nahuatl
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TLX
+controller = TLX
+add_core = TLX
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8 
+base_production = 8
+base_manpower = 2
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Monuments
+add_permanent_province_modifier = {
+	name = cholula_temples
+	duration = -1
+}
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Triggered Modifiers
+add_province_triggered_modifier = nahuatl_cholula

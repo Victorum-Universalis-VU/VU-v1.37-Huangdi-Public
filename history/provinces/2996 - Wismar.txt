@@ -1,0 +1,38 @@
+#2996 - Wismar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wismar"
+is_city = yes
+
+#Province Culture
+culture = pommeranian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MKL
+controller = MKL
+add_core = MKL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5			#During the 13th and 14th centuries it was a flourishing Hanseatic town, with important woollen factories. Population seems to be around 5,000, comperable to Copenhagen, Flensburg, or Schleswig
+base_manpower = 3 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = M5H controller = M5H add_core = M5H remove_core = MKL}

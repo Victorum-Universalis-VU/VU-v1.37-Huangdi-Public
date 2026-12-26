@@ -1,0 +1,124 @@
+#CEU - Ceuta
+government = monarchy
+add_government_reform = vu_rep_city_state_reform
+government_rank = 6 #Duchy Level
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = portugese
+capital = 1751 #Ceuta
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR CEU
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Intense maritime friction over Gibraltar strait shipping lanes and trade blockades
+    historical_rival = MOR #Sultanate of Morocco / Immediate aggressive mainland Moorish threat
+    historical_rival = GRA #Emirate of Granada / Competitive regional Muslim naval power
+    historical_friend = POR #Kingdom of Portugal / Crucial western maritime sovereign ally
+
+    #Ruler: Afonso I (Frontier military governor anchoring early fortifications)
+    monarch = {
+        name = "Afonso"
+        monarch_name = "Afonso I"
+        dynasty = "de Meneses"
+        birth_date = 1172.4.15
+        adm = 3 #Focused on managing strategic fortress supply lines and naval tolls
+        dip = 3 #Maintained strict compliance with Portuguese crown naval treaties
+        mil = 4 #Capable march commander veteran in heavy coastal stone keep defense
+    }
+
+    #Queen Consort: Doña Maria (Allied to regional northern Portuguese military lines)
+    queen = {
+        country_of_origin = CEU
+        name = "Maria"
+        dynasty = "de Meneses"
+        birth_date = 1180.9.12
+        death_date = 1240.11.20
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Pedro (Groomed successor trained extensively in maritime garrison logistics)
+    heir = {
+        name = "Pedro"
+        monarch_name = "Pedro I"
+        dynasty = "de Meneses"
+        birth_date = 1198.1.1
+        death_date = 1254.5.14
+        claim = 100
+        adm = 4 #Strong legalistic mind expanding early harbor custom parameters
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Afonso de Meneses personally commanding the fortress frontline garrison shield
+    leader = {
+        name = "Afonso de Meneses"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by intense, localized coastal skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #The premium frontline bastion of European expansion into North Africa
+    historical_rival = MOR #Sultanate of Morocco / Continuous high friction over continental beachheads
+    historical_friend = POR #Kingdom of Portugal / Ancestral sovereign anchor and main trade lifespan
+
+    #Ruler: Pedro II (Pedro de Meneses, legendary 1st Count of Vila Real and Governor of Ceuta)
+    monarch = {
+        name = "Pedro"
+        monarch_name = "Pedro II"
+        dynasty = "de Meneses"
+        birth_date = 1370.1.1
+        adm = 4 #Astute administrator who successfully held the isolated outpost against major sieges
+        dip = 4 #Shrewd court player who bound the outpost securely to the Portuguese royal grid
+        mil = 5 #Legendary operational field marshal who famously defended the city with his staff (Aleo)
+    }
+
+    #Queen Consort: Beatriz de Portugal (Bringing vital high-tier royal lineage and backing)
+    queen = {
+        country_of_origin = POR
+        name = "Beatriz"
+        dynasty = "Aviz"
+        birth_date = 1386.5.10
+        death_date = 1447.10.25
+        female = yes
+        adm = 3
+        dip = 4 #Shrewd political operator maintaining critical crown connection lines
+        mil = 1
+    }
+
+    #Heir: Duarte (Duarte de Meneses, the future heroic Count of Viana and premier frontier captain)
+    heir = {
+        name = "Duarte"
+        monarch_name = "Duarte I"
+        dynasty = "de Meneses"
+        birth_date = 1414.1.1
+        death_date = 1464.1.27
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 5 #Brilliant and unrelenting tactical commander veteran of the African frontier wars
+    }
+
+    #Leader Array: Elite Frontline Command
+    #The legendary Pedro de Meneses active in the field as one of the premier generals of the era
+    leader = {
+        name = "Pedro de Meneses"
+        type = general
+        manuever = 4 #Superb operational movement through coastal terrain and complex beachheads
+        fire = 2
+        shock = 5 #Fearsome shock leader who completely shattered massed assault lines in close quarters
+        siege = 3
+    }
+}

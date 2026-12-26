@@ -1,0 +1,33 @@
+#7878 - Ostashkov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ostashkov"
+is_city = yes
+
+#Province Culture
+culture = novgorodian	#Approximate, there's no clear boundry between Novgorodian and Russian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = vodka
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GLC
+controller = GLC
+add_core = GLC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

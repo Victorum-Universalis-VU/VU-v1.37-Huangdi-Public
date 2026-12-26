@@ -1,0 +1,19 @@
+#SGG - Sanggau
+government = monarchy
+add_government_reform = vu_matriarchal_leadership_reform
+government_rank = 4 #Great Raja
+primary_culture = ibanic
+religion = kaharingan
+technology_group = chinese
+capital = 8546 #Sanggau
+
+#History by DM
+1440.1.1 = {
+	monarch = {
+		name = "Aria Likar"
+		dynasty = "Sanggau"
+		adm = 2
+		dip = 2
+		mil = 1
+	}
+}

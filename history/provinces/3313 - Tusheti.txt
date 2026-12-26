@@ -1,0 +1,36 @@
+#3313 - Tusheti
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Qvareli"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = georgian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = SHE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 3 

@@ -1,0 +1,53 @@
+#7046 - Cortona
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cortona"
+is_city = yes
+
+#Province Culture
+culture = tuscan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine #famous for its wines.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CTN
+controller = CTN
+add_core = CTN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1409.1.1 = {
+	owner = NAP
+	controller = NAP
+	add_core = NAP
+} # taken by Ladislaus
+1411.1.1 = {
+  owner = CTN
+  controller = CTN
+  add_core = CTN
+  remove_core= NAP
+} # sold to the Medici

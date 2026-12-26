@@ -1,0 +1,24 @@
+#SAA - Saarbrucken
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+primary_culture = franconian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 3198
+fixed_capital = 3198
+
+#History by DM
+1429.1.1 = {
+	monarch = {
+		name = "Johann II"
+		dynasty = "von Nassau-Saarbrucken"
+		birth_date = 1423.4.4
+		death_date = 1472.7.25
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+}

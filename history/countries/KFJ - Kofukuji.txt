@@ -1,0 +1,20 @@
+#KFJ - Kofuku-ji
+#VU 2026-10-28: 1215 Japan tag (see vu_dev_notes / memory project_japan_1215)
+government = theocracy
+add_government_reform = leading_clergy_reform
+primary_culture = kinki
+religion = mahayana
+technology_group = japanese
+capital = 1832
+
+#Kofuku-ji, temple of the Fujiwara: it was governor of Yamato in all but name (Yamato had no shugo). Betto in 1215: Gaen is the likeliest holder - VERIFY against the Kofuku-ji betto shidai.
+1210.1.1 = {
+	monarch = {
+		name = "Gaen"
+		dynasty = "Fujiwara"
+		birth_date = 1138.1.1
+		adm = 3
+		dip = 3
+		mil = 1
+	}
+}

@@ -1,0 +1,54 @@
+#7671 - Mikulov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mikulov"
+is_city = yes
+
+#Province Culture
+culture = moravian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MVA
+controller = MVA
+add_core = MVA
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { #Moravia was integrated into the Crown of Bohemia in 1431
+	owner = BOH
+	add_core = BOH
+}

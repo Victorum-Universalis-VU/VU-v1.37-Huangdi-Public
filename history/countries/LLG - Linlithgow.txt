@@ -1,0 +1,27 @@
+#LLG - Linlithgow
+government = republic
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = lowland_scottish
+capital = 3441 #Linlithgow
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Linlithgow functions as a highly privileged Royal Burgh
+    # directly under the Scottish Crown. Instantiating your standard Borough setup (Rank 4).
+    add_government_reform = vu_rep_borough_reform
+    government_rank = 4 # Borough Tier
+
+    #historical_rival = EDI # Edinburgh / Powerful neighboring economic giant contesting Lothian trade
+    #historical_rival = STH # Stirling / Major strategic fortress burgh competing for royal favor
+    historical_friend = SCO # Kingdom of Scotland / Core crown protector and ancestral sovereign anchor
+
+    monarch = {
+        name = "Burgh Council"
+        adm = 3
+        dip = 3
+        mil = 2
+        regent = yes
+    }
+}

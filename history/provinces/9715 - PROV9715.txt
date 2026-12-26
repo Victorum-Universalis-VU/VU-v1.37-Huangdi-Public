@@ -1,0 +1,23 @@
+# 9715 - PROV9715
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2062; reverts to Sphinxy's 1444 data below.
+
+owner = DLH
+controller = DLH
+add_core = DLH
+add_core = DLH
+add_core = SRH
+add_core = HIN
+culture = kanauji
+religion = hinduism
+capital = ""
+trade_goods = cloth 
+hre = no
+base_tax = 14
+base_production = 12
+base_manpower = 12
+is_city = yes
+
+1444.11.11 = {
+	remove_core = HIN
+	remove_core = SRH
+} # VU revert to 1444 (Sphinxy China)

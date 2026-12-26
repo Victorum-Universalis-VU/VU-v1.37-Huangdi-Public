@@ -1,0 +1,55 @@
+#10243 - Berendam (split from 596, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Berendam"
+is_city = yes
+
+#Province Culture
+culture = malayan
+
+#Province Religion
+religion = mahayana #VU 2026-10-28: 1215 religion (1444: sunni)
+
+#Province Trade Goods
+trade_goods = opium
+
+#Default (1215.5.3: Srivijaya (Malayu-Jambi and Dharmasraya), lord of the Strait of Malacca - VU 2026-10-28)
+owner = SVJ
+controller = SVJ
+add_core = SVJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of maritime South-East Asia in 1215) =====
+1444.11.11 = {
+	culture = tamil
+	religion = hinduism
+	religion = sunni #VU 2026-10-28: 1215 revert
+	
+	owner = MLC
+	controller = MLC
+	add_core = MLC
+	remove_core = SVJ
+}

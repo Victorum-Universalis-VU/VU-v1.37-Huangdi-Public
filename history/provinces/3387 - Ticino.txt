@@ -1,0 +1,33 @@
+#3387 - Ticino
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ticino"
+is_city = yes
+
+#Province Culture
+culture = lombard
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine #Famous for stepping on grapes. - SF
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MLO
+controller = MLO
+add_core = MLO
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 3
+base_manpower = 2

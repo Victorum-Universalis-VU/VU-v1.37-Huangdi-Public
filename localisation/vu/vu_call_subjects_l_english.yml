@@ -1,0 +1,16 @@
+﻿l_english:
+ vu_call_relevant_subjects_title: "Call Relevant Subjects"
+ vu_call_relevant_subjects_desc: "Call up to ten loyal non-tributary subjects, starting with those closest to the borders of our current enemies. You may call another wave after 180 days. Further waves are never automatic."
+ vu_call_relevant_subjects_none_tt: "At least one loyal non-tributary subject is not already fighting with or against us."
+ vu_call_relevant_subjects_effect_tt: "Call up to ten eligible subjects, nearest the enemy borders first. The next wave must be called manually after 180 days."
+ vu_call_subjects_cooldown_tt: "At least 180 days have passed since the last call, or no wave has been called yet."
+ vu_call_subjects.1.t: "Subjects Called"
+ vu_call_subjects.1.d: "Our subjects are joining the war."
+ vu_call_subjects.1.a: "Good."
+ #VU 2026-12: players-only call for vassals, marches, colonies and other vanilla subject types
+ vu_call_subject_to_war: "Call to War"
+ vu_call_subject_to_war_title: "Call to War"
+ vu_call_subject_to_war_desc: "Call §Y[From.GetName]§! into ALL of §Y[Root.GetAdjective]§! wars. Subjects near our enemies join by themselves within a few months, so this is for those further away."
+ vu_call_subject_to_war_tooltip: "Call this subject into all of our current wars."
+ vu_call_subject_to_war_alert_tooltip: "Our overlord is calling us to war!"
+ vu_call_subject_to_war_dialog: "Our overlord calls us to war. We shall answer."

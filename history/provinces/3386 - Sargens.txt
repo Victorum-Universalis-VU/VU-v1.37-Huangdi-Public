@@ -1,0 +1,36 @@
+#3386 - Sargens
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sargens"
+is_city = yes
+
+#Province Culture
+culture = swiss
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = S4R
+controller = S4R
+add_core = S4R
+
+#Claimants
+add_core = TU6
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 2

@@ -1,0 +1,33 @@
+#8017 - Cuijk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cuijk"
+is_city = yes
+
+#Province Culture
+culture = ger_limburgish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture			#Beer or apiculture. Known for beer, candlesticks, instruments, and leather tanning
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KLE
+controller = KLE
+add_core = KLE
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

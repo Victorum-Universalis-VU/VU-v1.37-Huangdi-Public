@@ -1,0 +1,347 @@
+# Islamic Subject & Vassalage System - Subject Crisis & Pulse Events - Panthera
+namespace = vu_islamic_subj
+
+# Bay'ah Renewal Shock (on_new_monarch) - Panthera
+country_event = {
+	id = vu_islamic_subj.1
+	title = vu_islamic_subj.1.t
+	desc = vu_islamic_subj.1.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		religion_group = muslim
+		event_target:vu_bayah_subject = {
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = islamic_wilayah_r5
+				is_subject_of_type = islamic_wilayah_r6
+				is_subject_of_type = islamic_fief_r5
+				is_subject_of_type = islamic_fief_r6
+				is_subject_of_type = islamic_fief_r7
+			}
+			liberty_desire = 40
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_saved_event_target = vu_bayah_subject } }
+				random_subject_country = {
+					limit = {
+						OR = {
+							is_subject_of_type = islamic_wilayah_r5
+							is_subject_of_type = islamic_wilayah_r6
+							is_subject_of_type = islamic_fief_r5
+							is_subject_of_type = islamic_fief_r6
+							is_subject_of_type = islamic_fief_r7
+						}
+						liberty_desire = 40
+					}
+					save_event_target_as = vu_bayah_subject
+				}
+			}
+		}
+	}
+
+	# Bestow accession gifts to secure Bay'ah - Panthera
+	option = {
+		name = vu_islamic_subj.1.a
+		add_years_of_income = -0.25
+		add_prestige = -5
+		event_target:vu_bayah_subject = {
+			add_opinion = { who = ROOT modifier = vu_islamic_op_khilat }
+		}
+	}
+
+	# Demand unconditional Bay'ah - Panthera
+	option = {
+		name = vu_islamic_subj.1.b
+		event_target:vu_bayah_subject = {
+			add_country_modifier = { name = vu_islamic_dyn_bayah_shock duration = 1825 }
+		}
+	}
+}
+
+# Governor Coup Crisis (A1 R5 / A2 R5-R7) - Panthera
+country_event = {
+	id = vu_islamic_subj.2
+	title = vu_islamic_subj.2.t
+	desc = vu_islamic_subj.2.d
+	picture = BAD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		religion_group = muslim
+		OR = { NOT = { legitimacy_equivalent = 50 } is_bankrupt = yes }
+		event_target:vu_coup_subject = {
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = islamic_wilayah_r5
+				is_subject_of_type = islamic_fief_r5
+				is_subject_of_type = islamic_fief_r6
+				is_subject_of_type = islamic_fief_r7
+			}
+			liberty_desire = 50
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_saved_event_target = vu_coup_subject } }
+				random_subject_country = {
+					limit = {
+						OR = {
+							is_subject_of_type = islamic_wilayah_r5
+							is_subject_of_type = islamic_fief_r5
+							is_subject_of_type = islamic_fief_r6
+							is_subject_of_type = islamic_fief_r7
+						}
+						liberty_desire = 50
+					}
+					save_event_target_as = vu_coup_subject
+				}
+			}
+		}
+	}
+
+	# Grant Decentralization concessions - Panthera
+	option = {
+		name = vu_islamic_subj.2.a
+		add_prestige = -15
+		event_target:vu_coup_subject = {
+			add_liberty_desire = -20
+			vu_decentralize_islamic_subject = yes
+		}
+	}
+
+	# Crush the rogue governor (spawns Pretender rebels) - Panthera
+	option = {
+		name = vu_islamic_subj.2.b
+		event_target:vu_coup_subject = {
+			add_liberty_desire = 15
+			capital_scope = { spawn_rebels = { type = pretender_rebels size = 2 } }
+		}
+	}
+}
+
+# Mistreated Frontier Ghazi Revolt (islamic_march) - Panthera
+country_event = {
+	id = vu_islamic_subj.3
+	title = vu_islamic_subj.3.t
+	desc = vu_islamic_subj.3.d
+	picture = HORDE_ON_HORSEBACK_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		religion_group = muslim
+		event_target:vu_ghazi_subject = {
+			is_subject_of = ROOT
+			is_subject_of_type = islamic_march
+			OR = { NOT = { has_opinion = { who = ROOT value = 0 } } liberty_desire = 50 }
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_saved_event_target = vu_ghazi_subject } }
+				random_subject_country = {
+					limit = {
+						is_subject_of_type = islamic_march
+						OR = { NOT = { has_opinion = { who = ROOT value = 0 } } liberty_desire = 50 }
+					}
+					save_event_target_as = vu_ghazi_subject
+				}
+			}
+		}
+	}
+
+	# Pay frontier subsidies - Panthera
+	option = {
+		name = vu_islamic_subj.3.a
+		add_years_of_income = -0.35
+		event_target:vu_ghazi_subject = {
+			add_liberty_desire = -15
+			add_opinion = { who = ROOT modifier = vu_islamic_op_ghazi_sponsor }
+		}
+	}
+
+	# Refuse Ghazi demands (spawns Ghazi rebels) - Panthera
+	option = {
+		name = vu_islamic_subj.3.b
+		event_target:vu_ghazi_subject = {
+			add_liberty_desire = 20
+			capital_scope = { spawn_rebels = { type = noble_rebels size = 2 } }
+		}
+	}
+}
+
+# Governor Muhasaba Audit Pulse (A1 under low ADM overlord) - Panthera
+country_event = {
+	id = vu_islamic_subj.4
+	title = vu_islamic_subj.4.t
+	desc = vu_islamic_subj.4.d
+	picture = ECONOMY_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		religion_group = muslim
+		NOT = { adm = 3 }
+		event_target:vu_audit_subject = {
+			is_subject_of = ROOT
+			vu_is_islamic_a1_subject = yes
+			OR = { is_subject_of_type = islamic_wilayah_r6 has_reform = islamic_wilayah_economy_reform }
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_saved_event_target = vu_audit_subject } }
+				random_subject_country = {
+					limit = {
+						vu_is_islamic_a1_subject = yes
+						OR = { is_subject_of_type = islamic_wilayah_r6 has_reform = islamic_wilayah_economy_reform }
+					}
+					save_event_target_as = vu_audit_subject
+				}
+			}
+		}
+	}
+
+	# Audit the Diwan - Panthera
+	option = {
+		name = vu_islamic_subj.4.a
+		add_years_of_income = 0.25
+		event_target:vu_audit_subject = {
+			add_liberty_desire = 15
+			add_opinion = { who = ROOT modifier = vu_islamic_op_muhasaba }
+		}
+	}
+
+	# Overlook discrepancies - Panthera
+	option = {
+		name = vu_islamic_subj.4.b
+		event_target:vu_audit_subject = {
+			add_liberty_desire = -5
+			add_country_modifier = { name = vu_islamic_al_thiqah_charter duration = 3650 }
+		}
+	}
+}
+
+# Imperial Devastation Relief (Imdad) - Panthera
+country_event = {
+	id = vu_islamic_subj.5
+	title = vu_islamic_subj.5.t
+	desc = vu_islamic_subj.5.d
+	picture = FAMINE_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		religion_group = muslim
+		event_target:vu_imdad_subject = {
+			is_subject_of = ROOT
+			vu_is_any_islamic_subject = yes
+			any_owned_province = { devastation = 25 }
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_saved_event_target = vu_imdad_subject } }
+				random_subject_country = {
+					limit = {
+						vu_is_any_islamic_subject = yes
+						any_owned_province = { devastation = 25 }
+					}
+					save_event_target_as = vu_imdad_subject
+				}
+			}
+		}
+	}
+
+	# Send Imdad relief funds - Panthera
+	option = {
+		name = vu_islamic_subj.5.a
+		add_years_of_income = -0.30
+		event_target:vu_imdad_subject = {
+			add_liberty_desire = -15
+			add_opinion = { who = ROOT modifier = vu_islamic_op_imdad_relief }
+			every_owned_province = {
+				limit = { devastation = 10 }
+				add_devastation = -25
+			}
+		}
+	}
+
+	# Withhold relief - Panthera
+	option = {
+		name = vu_islamic_subj.5.b
+		event_target:vu_imdad_subject = {
+			add_liberty_desire = 15
+			add_opinion = { who = ROOT modifier = vu_islamic_op_imdad_withhold }
+		}
+	}
+}
+
+# Royal Kinship Paradox - Royal Pretender Crisis - Panthera
+country_event = {
+	id = vu_islamic_subj.6
+	title = vu_islamic_subj.6.t
+	desc = vu_islamic_subj.6.d
+	picture = CIVIL_WAR_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		religion_group = muslim
+		NOT = { legitimacy_equivalent = 50 }
+		event_target:vu_pretender_subject = {
+			is_subject_of = ROOT
+			OR = { vu_is_islamic_a1_subject = yes vu_is_islamic_a2_subject = yes }
+			dynasty = ROOT
+			liberty_desire = 50
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_saved_event_target = vu_pretender_subject } }
+				random_subject_country = {
+					limit = {
+						OR = { vu_is_islamic_a1_subject = yes vu_is_islamic_a2_subject = yes }
+						dynasty = ROOT
+						liberty_desire = 50
+					}
+					save_event_target_as = vu_pretender_subject
+				}
+			}
+		}
+	}
+
+	# Buy off royal kinsman with decentralization & autonomy - Panthera
+	option = {
+		name = vu_islamic_subj.6.a
+		if = { limit = { government = monarchy } add_legitimacy = -10 }
+		else_if = { limit = { government = republic } add_republican_tradition = -5 }
+		else_if = { limit = { government = theocracy } add_devotion = -10 }
+		else = { add_horde_unity = -10 }
+		event_target:vu_pretender_subject = {
+			add_liberty_desire = -20
+			vu_decentralize_islamic_subject = yes
+		}
+	}
+
+	# Defy the claimant (spawns Pretender rebels in capital) - Panthera
+	option = {
+		name = vu_islamic_subj.6.b
+		event_target:vu_pretender_subject = {
+			add_liberty_desire = 20
+			capital_scope = { spawn_rebels = { type = pretender_rebels size = 2 } }
+		}
+	}
+}

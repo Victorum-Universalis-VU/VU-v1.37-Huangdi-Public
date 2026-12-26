@@ -1,0 +1,374 @@
+# Flavorful Colonization - Cultural & Religious Menace Effects - Panthera
+
+# Saves original native culture and religion before EU4 engine auto-flips at 1000 pop - Panthera
+vu_save_colony_origin_effect = {
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { has_province_flag = vu_orig_culture_saved }
+				NOT = { culture = noculture }
+			}
+			set_province_flag = vu_orig_culture_saved
+			export_to_variable = {
+				variable_name = vu_orig_culture
+				value = culture
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_province_flag = vu_orig_religion_saved }
+				NOT = { religion = noreligion }
+			}
+			set_province_flag = vu_orig_religion_saved
+			export_to_variable = {
+				variable_name = vu_orig_religion
+				value = religion
+			}
+		}
+	}
+}
+
+# Restores original native culture and original_culture if not already native - Panthera
+vu_restore_colony_culture_effect = {
+	if = {
+		limit = { has_province_flag = vu_orig_culture_saved }
+		if = {
+			limit = { has_owner_culture = yes }
+			change_culture = variable:vu_orig_culture
+		}
+		change_original_culture = variable:vu_orig_culture
+	}
+}
+
+# Restores original native religion - Panthera
+vu_restore_colony_religion_effect = {
+	if = {
+		limit = { has_province_flag = vu_orig_religion_saved }
+		change_religion = variable:vu_orig_religion
+	}
+}
+
+# Samples the colonizer's active native policy and idea groups into menace variables - Panthera
+vu_sample_colony_menace_effect = {
+	hidden_effect = {
+		change_variable = {
+			which = vu_col_samples
+			value = 1
+		}
+		owner = {
+			if = {
+				limit = { native_policy = native_policy_coexist }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = -4 }
+					change_variable = { which = vu_religion_menace value = -3 }
+				}
+			}
+			else_if = {
+				limit = { native_policy = native_policy_trade }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = -1 }
+				}
+			}
+			else_if = {
+				limit = { native_policy = native_policy_hostile }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = 3 }
+					change_variable = { which = vu_religion_menace value = 2 }
+				}
+			}
+
+			if = {
+				limit = { has_idea_group = humanist_ideas }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = -2 }
+					change_variable = { which = vu_religion_menace value = -2 }
+				}
+			}
+			if = {
+				limit = { has_idea_group = indigenous_ideas }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = -2 }
+					change_variable = { which = vu_religion_menace value = -2 }
+				}
+			}
+			if = {
+				limit = { has_idea_group = society_ideas }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = -2 }
+				}
+			}
+			if = {
+				limit = { has_idea_group = diplomatic_ideas }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = -1 }
+				}
+			}
+			if = {
+				limit = { has_idea_group = trade_ideas }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = -1 }
+				}
+			}
+
+			if = {
+				limit = { has_idea_group = nationalism_ideas }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = 3 }
+					change_variable = { which = vu_religion_menace value = 1 }
+				}
+			}
+			if = {
+				limit = { has_idea_group = imperial_ideas }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = 1 }
+				}
+			}
+			if = {
+				limit = { has_idea_group = propaganda_ideas }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = 1 }
+				}
+			}
+			if = {
+				limit = { has_idea_group = centralisation_ideas }
+				ROOT = {
+					change_variable = { which = vu_culture_menace value = 1 }
+				}
+			}
+
+			if = {
+				limit = { has_idea_group = religious_ideas }
+				ROOT = {
+					change_variable = { which = vu_religion_menace value = 3 }
+				}
+			}
+			if = {
+				limit = { has_idea_group = theocracy_gov_ideas }
+				ROOT = {
+					change_variable = { which = vu_religion_menace value = 2 }
+				}
+			}
+		}
+	}
+}
+
+# Samples menace at colonysize 250, 500, and 750 milestones (O(1) per colony) - Panthera
+vu_colony_milestone_sample_effect = {
+	hidden_effect = {
+		vu_save_colony_origin_effect = yes
+		if = {
+			limit = {
+				NOT = { has_province_flag = vu_col_m1 }
+				colonysize = 250
+			}
+			set_province_flag = vu_col_m1
+			vu_sample_colony_menace_effect = yes
+		}
+		if = {
+			limit = {
+				NOT = { has_province_flag = vu_col_m2 }
+				colonysize = 500
+			}
+			set_province_flag = vu_col_m2
+			vu_sample_colony_menace_effect = yes
+		}
+		if = {
+			limit = {
+				NOT = { has_province_flag = vu_col_m3 }
+				colonysize = 750
+			}
+			set_province_flag = vu_col_m3
+			vu_sample_colony_menace_effect = yes
+		}
+	}
+}
+
+# Applies native_size brackets to culture and religion menace scores - Panthera
+vu_apply_colony_native_size_menace_effect = {
+	hidden_effect = {
+		if = {
+			limit = {
+				native_size = 1
+				NOT = { native_size = 4 }
+			}
+			change_variable = { which = vu_culture_menace value = 2 }
+			change_variable = { which = vu_religion_menace value = 1 }
+		}
+		else_if = {
+			limit = {
+				native_size = 11
+				NOT = { native_size = 26 }
+			}
+			change_variable = { which = vu_culture_menace value = -2 }
+			change_variable = { which = vu_religion_menace value = -1 }
+		}
+		else_if = {
+			limit = {
+				native_size = 26
+			}
+			change_variable = { which = vu_culture_menace value = -4 }
+			change_variable = { which = vu_religion_menace value = -2 }
+		}
+	}
+}
+
+# Averages milestone samples, applies native_size, and resolves culture/original_culture/religion - Panthera
+vu_resolve_colony_menace_effect = {
+	hidden_effect = {
+		vu_sample_colony_menace_effect = yes
+
+		if = {
+			limit = {
+				check_variable = { which = vu_col_samples value = 1 }
+			}
+			divide_variable = { which = vu_culture_menace which = vu_col_samples }
+			divide_variable = { which = vu_religion_menace which = vu_col_samples }
+		}
+
+		vu_apply_colony_native_size_menace_effect = yes
+
+		if = {
+			limit = {
+				NOT = {
+					owner = {
+						OR = {
+							tag = RUS
+							tag = TZR
+						}
+					}
+					OR = {
+						superregion = tartary_superregion
+						region = russia_region
+						region = ural_region
+					}
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						religion = noreligion
+						NOT = { native_size = 1 }
+						check_variable = { which = vu_religion_menace value = 7 }
+					}
+				}
+				change_religion = owner
+			}
+			else_if = {
+				limit = {
+					check_variable = { which = vu_religion_menace value = 5 }
+				}
+				random_list = {
+					75 = { change_religion = owner }
+					25 = { vu_restore_colony_religion_effect = yes }
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = { which = vu_religion_menace value = 3 }
+				}
+				random_list = {
+					50 = { change_religion = owner }
+					50 = { vu_restore_colony_religion_effect = yes }
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = { which = vu_religion_menace value = 1 }
+				}
+				random_list = {
+					25 = { change_religion = owner }
+					75 = { vu_restore_colony_religion_effect = yes }
+				}
+			}
+			else = {
+				vu_restore_colony_religion_effect = yes
+			}
+
+			if = {
+				limit = {
+					OR = {
+						culture = noculture
+						NOT = { native_size = 1 }
+						check_variable = { which = vu_culture_menace value = 7 }
+					}
+				}
+				if = {
+					limit = {
+						OR = {
+							culture = noculture
+							NOT = { native_size = 1 }
+						}
+					}
+					change_culture = owner
+					change_original_culture = owner
+				}
+				else = {
+					if = {
+						limit = { has_owner_culture = no }
+						change_culture = owner
+					}
+					change_original_culture = ROOT
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = { which = vu_culture_menace value = 5 }
+				}
+				random_list = {
+					75 = {
+						change_culture = owner
+						if = {
+							limit = { has_province_flag = vu_orig_culture_saved }
+							change_original_culture = variable:vu_orig_culture
+						}
+					}
+					25 = { vu_restore_colony_culture_effect = yes }
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = { which = vu_culture_menace value = 3 }
+				}
+				random_list = {
+					50 = {
+						change_culture = owner
+						if = {
+							limit = { has_province_flag = vu_orig_culture_saved }
+							change_original_culture = variable:vu_orig_culture
+						}
+					}
+					50 = { vu_restore_colony_culture_effect = yes }
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = { which = vu_culture_menace value = 1 }
+				}
+				random_list = {
+					25 = {
+						change_culture = owner
+						if = {
+							limit = { has_province_flag = vu_orig_culture_saved }
+							change_original_culture = variable:vu_orig_culture
+						}
+					}
+					75 = { vu_restore_colony_culture_effect = yes }
+				}
+			}
+			else = {
+				vu_restore_colony_culture_effect = yes
+			}
+		}
+
+		set_variable = { which = vu_culture_menace value = 0 }
+		set_variable = { which = vu_religion_menace value = 0 }
+		set_variable = { which = vu_col_samples value = 0 }
+		set_variable = { which = vu_orig_culture value = 0 }
+		set_variable = { which = vu_orig_religion value = 0 }
+		clr_province_flag = vu_col_m1
+		clr_province_flag = vu_col_m2
+		clr_province_flag = vu_col_m3
+		clr_province_flag = vu_orig_culture_saved
+		clr_province_flag = vu_orig_religion_saved
+	}
+}

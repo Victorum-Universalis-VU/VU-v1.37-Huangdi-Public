@@ -1,0 +1,40 @@
+#7513 - Steinfurt
+
+#Steinfurt
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Steinfurt"
+is_city = yes
+
+#Province Culture
+culture = hannoverian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SCH
+controller = SCH
+add_core = SCH
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes # Marienberg Fortress

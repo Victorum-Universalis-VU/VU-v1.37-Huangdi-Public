@@ -1,0 +1,66 @@
+#ADE - Aden
+government = monarchy
+primary_culture = yemeni_culture
+religion = sunni
+technology_group = muslim
+capital = 388	# Aden
+religious_school = shafii_school
+
+#Global Diplomatic Defaults
+historical_rival = RAS # Rassids / Intense rival Zaidi Imamate power block in the northern highlands
+historical_rival = RSL # Rasulids / Traditional Sunni Yemeni competitor contesting southern littoral networks
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Operating under the sovereign, highly autonomous
+    # Ayyubid-Yemeni branch prior to Rasulid succession.
+    # Instantiating line 13 from your master sheet (Independent Emirate Tier at Rank 5):
+    add_government_reform = unlocked_islamic_emirate_reform
+    government_rank = 5 # Emirate Tier
+
+    historical_rival = OMA # Oman / Maritime trade competitor contesting Gulf of Aden custom tolls
+    historical_friend = AYY # Ayyubids / Direct ancestral sovereign dynastic connection and protective anchor
+
+    monarch = {
+        name = "al-Mas'ud"
+        monarch_name = "al-Mas'ud Yusuf"
+        dynasty = "Ayyubid" # Historically active Ayyubid ruler of Yemen in 1215
+        birth_date = 1199.1.1
+        adm = 4 # Shrewd commercial administrator who heavily regulated Indian Ocean spice trade ports
+        dip = 3
+        mil = 4 # Fortified the massive stone volcanic crater defenses protecting the harbor of Aden
+    }
+    heir = {
+        name = "Salah ad-Din"
+        monarch_name = "Salah ad-Din I"
+        dynasty = "Ayyubid"
+        birth_date = 1215.1.1 # Newborn baseline placeholder
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Crater Garrison Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 # High shock garrison combat trained to defend narrow volcanic chokepoints
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Emirate setup carries over automatically into the 1444 start date.
+
+    # Splicing your exact historical ruler parameters for the Tahirid rise to power:
+    monarch = {
+        name = "Salâh ad-Din 'Amir I"
+        dynasty = "Tahirid"
+        birth_date = 1400.1.1
+        adm = 4 # Capable manager who stabilized southern coastal registries and trading tolls
+        dip = 4 # Shrewd high-stakes negotiator deeply involved in tribal and maritime alliances
+        mil = 4 # Experienced marcher commander veteran who expanded control over the Tihama
+    }
+}

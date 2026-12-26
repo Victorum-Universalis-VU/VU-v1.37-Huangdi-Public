@@ -1,0 +1,43 @@
+#1151 - Bonny
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bonny"
+
+#Province Culture
+culture = sawabantu
+
+#Province Religion
+religion = isese #Fetishism
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 50
+native_ferocity = 4
+native_hostileness = 9 

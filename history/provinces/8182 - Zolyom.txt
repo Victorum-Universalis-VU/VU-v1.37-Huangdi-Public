@@ -1,0 +1,37 @@
+#8182 - Zólyom
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Besztercebányán"
+is_city = yes
+
+#Province Culture
+culture = slovak
+
+#Province Religion
+religion = hussite
+
+#Province Trade Goods
+trade_goods = rakija
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN
+add_core = HUN
+
+#Claimants
+add_core = LHU
+add_core = SLO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

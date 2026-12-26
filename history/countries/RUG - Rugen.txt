@@ -1,0 +1,121 @@
+#RUG - Rugen
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+primary_culture = pommeranian
+religion = catholic
+capital = 4745	# Rügen
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Struggles over Baltic hegemony, Danish overlordship, and continental expansion
+    historical_rival = STE #Stettin / Aggressive southern Pomeranian ducal powerhouse
+    historical_friend = BLD #Lordship of Boldevitz / Trusted insular vassal stronghold
+
+    #Ruler: Wizlaw I (Historically dynamic prince who expanded Rügen's mainland holdings)
+    monarch = {
+        name = "Wizlaw"
+        monarch_name = "Wizlaw I"
+        dynasty = "von Rugen"
+        birth_date = 1180.1.1
+        adm = 4 #Shrewd ruler who consolidated insular domains and fostered early Christian foundations
+        dip = 4 #Adept at navigating the dangerous regional crosswinds of Danish and Imperial diplomacy
+        mil = 3 #Focused on securing vital coastal landing points and fleet coordination
+    }
+
+    #Queen Consort: Margarete von Sverdslo (Dynastic tie anchoring relations across the sea)
+    queen = {
+        country_of_origin = RUG
+        name = "Margarete"
+        dynasty = "von Rugen"
+        birth_date = 1188.4.12
+        death_date = 1244.9.18
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Jaromar (Jaromar II, the future brilliant military commander and terror of the Danes)
+    heir = {
+        name = "Jaromar"
+        monarch_name = "Jaromar II"
+        dynasty = "von Rugen"
+        birth_date = 1210.11.1
+        death_date = 1260.8.20
+        claim = 100
+        adm = 2
+        dip = 3
+        mil = 5 #Fierce and relentless tactical warrior destined to lead famous campaigns into Zealand
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Wizlaw I personally commanding the principal insular shield forces
+    leader = {
+        name = "Wizlaw von Rugen"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Capable vanguard heavy cavalry commander well-versed in amphibious landings
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the late-medieval consolidation under the wider Pomeranian dynastic branches
+    historical_rival = STD #Stralsund / Intense commercial and toll-collection friction with the Hanseatic core
+    historical_friend = POM #Pomerania / Direct familial and defensive alliance link
+
+    #Ruler: Wartislaw I (Wartislaw IX of Pomerania-Wolgast, ruling prince over the Rügen lands)
+    monarch = {
+        name = "Wartislaw"
+        monarch_name = "Wartislaw I"
+        dynasty = "Gryf"
+        birth_date = 1400.1.1
+        adm = 4 #Competent state organizer who heavily expanded local administrative law charters
+        dip = 4 #Shrewd dynastic player who maintained stability across the fractured comtal branches
+        mil = 3 #Relied on traditional fortress networks to shield the island approaches
+    }
+
+    #Queen Consort: Sophia of Saxe-Lauenburg (Bringing vital high-tier northern imperial noble ties)
+    queen = {
+        country_of_origin = POM
+        name = "Sophia"
+        dynasty = "Askanier"
+        birth_date = 1410.5.15
+        death_date = 1462.12.21
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Eric (The future Eric II, securing direct structural continuity for the wider domain)
+    heir = {
+        name = "Eric"
+        monarch_name = "Eric I"
+        dynasty = "Gryf"
+        birth_date = 1425.2.10
+        death_date = 1474.7.5
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4 #Trained heavily to manage regional frontline troops against encroaching rivals
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced knightly field marshal commissioned to protect the strategic Baltic sound lines
+    leader = {
+        name = "Rugen Sound Marshal"
+        type = general
+        manuever = 4 #Excellent operational navigation through treacherous coastal straits and islands
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

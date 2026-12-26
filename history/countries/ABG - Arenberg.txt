@@ -1,0 +1,82 @@
+#ABG - Arenberg
+government = monarchy
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+primary_culture = hessian
+religion = catholic
+capital = 8498 #Arenberg
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent comtal marcher tier
+    # of the Eifel region, matching your unlocked County standard (Rank 4).
+    # Instantiating line 15 of your master reference matrix:
+    add_government_reform = vu_unlocked_eue_county_reform
+    government_rank = 4 # County Tier
+
+    historical_rival = KOL # Cologne / Encroaching Rhenish ecclesiastical powerhouse competitor
+    historical_rival = JUL # Jülich / Aggressive neighboring secular territorial competitor
+    historical_friend = HLR # Holy Roman Empire / Core imperial legal anchor and protective shield
+
+    monarch = {
+        name = "Gerhard"
+        monarch_name = "Gerhard I"
+        dynasty = "von Arenberg" # Historically active Lord/Count of Arenberg in the early 13th century
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable commander securing the strategic fortified family castle in the Eifel hills
+    }
+    heir = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Arenberg"
+        birth_date = 1205.1.1
+        death_date = 1264.4.19
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Ahr Valley Warden"
+        type = general
+        manuever = 4 # Superb operational movement through the rugged Eifel mountain tracks and valleys
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Arenberg has passed via female succession into the
+    # House of Mark-Arenberg. It operates as a distinct, highly resilient imperial subject county.
+    # Instantiating line 12 from your master reference matrix:
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County Tier
+
+    historical_rival = KOL # Cologne / Continuous Rhenish border and trade custom toll disputes
+    historical_friend = HLR # Holy Roman Empire / Core imperial baseline alignment status preserved
+
+    monarch = {
+        name = "Robert"
+        monarch_name = "Robert I"
+        dynasty = "von der Marck" # Sourced from the historical Mark-Arenberg line holding the seat
+        birth_date = 1395.1.1
+        adm = 4 # Astute domestic manager who expanded estate registries and localized court books
+        dip = 4 # Shrewd court politician deeply integrated with the surrounding Westphalian circles
+        mil = 4 # Experienced marcher commander veteran who heavily modernized the castle curtain walls
+    }
+    heir = {
+        name = "Robert"
+        monarch_name = "Robert II"
+        dynasty = "von der Marck"
+        birth_date = 1424.1.1
+        death_date = 1489.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

@@ -1,0 +1,131 @@
+namespace = vu_norse
+
+# Norse Iceland & Greenland (1215 starts). The Old Covenant (Gamli sattmali, 1262-64) and the slow end of Norse Greenland.
+
+# The Old Covenant - Iceland and Greenland submit to the King of Norway
+country_event = {
+	id = vu_norse.1
+	title = vu_norse.1.t
+	desc = vu_norse.1.d
+	picture = DIPLOMACY_eventPicture
+
+	trigger = {
+		OR = { tag = ICE tag = GLD }
+		is_year = 1262
+		is_subject = no
+		exists = NOR
+		NOR = { religion_group = christian }
+		NOT = { has_country_flag = vu_old_covenant_refused }
+	}
+
+	mean_time_to_happen = { months = 12 }
+
+	option = {	# Swear the covenant
+		name = vu_norse.1.a
+		ai_chance = { factor = 95 }
+		NOR = {
+			create_subject = {
+				subject_type = vu_norwegian_duchy
+				subject = ROOT
+			}
+		}
+	}
+	option = {	# Keep our freedom
+		name = vu_norse.1.b
+		ai_chance = { factor = 5 }
+		set_country_flag = vu_old_covenant_refused
+		add_prestige = 10
+		capital_scope = { add_claim = NOR }
+	}
+}
+
+# The Western Settlement (Vestbygden) is abandoned - the Thule Inuit move in
+country_event = {
+	id = vu_norse.2
+	title = vu_norse.2.t
+	desc = vu_norse.2.d
+	picture = COLONIZATION_eventPicture
+
+	trigger = {
+		tag = GLD
+		is_year = 1340
+		owns = 1105
+		num_of_cities = 2
+		OR = {
+			NOT = { has_country_flag = vu_greenland_supplied }
+			had_country_flag = { flag = vu_greenland_supplied days = 9125 }
+		}
+	}
+
+	mean_time_to_happen = { months = 120 }
+
+	option = {	# We cannot hold it
+		name = vu_norse.2.a
+		ai_chance = { factor = 100 }
+		1105 = {
+			remove_core = GLD
+			add_core = YZZ
+			change_culture = kalaallisut
+			change_religion = totemism
+		}
+		release = YZZ
+	}
+	option = {	# Beg for the supply ship
+		name = vu_norse.2.b
+		trigger = {
+			OR = {
+				ai = no
+				overlord = { ai = no }
+			}
+		}
+		ai_chance = { factor = 0 }
+		add_years_of_income = -0.5
+		clr_country_flag = vu_greenland_supplied
+		set_country_flag = vu_greenland_supplied
+	}
+}
+
+# The Eastern Settlement falls silent - the end of Norse Greenland
+country_event = {
+	id = vu_norse.3
+	title = vu_norse.3.t
+	desc = vu_norse.3.d
+	picture = COLONIZATION_eventPicture
+
+	trigger = {
+		tag = GLD
+		is_year = 1400
+		exists = YZZ
+		OR = {
+			NOT = { has_country_flag = vu_greenland_supplied }
+			had_country_flag = { flag = vu_greenland_supplied days = 9125 }
+		}
+	}
+
+	mean_time_to_happen = { months = 240 }
+
+	option = {	# The ships no longer come
+		name = vu_norse.3.a
+		ai_chance = { factor = 100 }
+		every_owned_province = {
+			remove_core = GLD
+			add_core = YZZ
+			change_culture = kalaallisut
+			change_religion = totemism
+			cede_province = YZZ
+		}
+	}
+	option = {	# Keep the settlement alive
+		name = vu_norse.3.b
+		trigger = {
+			OR = {
+				ai = no
+				overlord = { ai = no }
+			}
+		}
+		ai_chance = { factor = 0 }
+		add_years_of_income = -0.5
+		clr_country_flag = vu_greenland_supplied
+		set_country_flag = vu_greenland_supplied
+	}
+}

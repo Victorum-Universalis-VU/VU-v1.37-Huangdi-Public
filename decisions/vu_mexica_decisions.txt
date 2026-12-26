@@ -1,0 +1,67 @@
+country_decisions = {
+
+	# A Nahua state that holds the heart of the Valley of Mexico can found the Triple Alliance itself
+	vu_form_triple_alliance = {
+		major = yes
+		potential = {
+			normal_or_historical_nations = yes
+			is_colonial_nation = no
+			NOT = { tag = AZT }
+			NOT = { has_global_flag = vu_triple_alliance }
+			primary_culture = aztek
+			religion_group = pagan
+			OR = {
+				ai = no
+				AND = {
+					NOT = { exists = AZT }
+					has_global_flag = vu_mexica_kingdom	#the AI lets the Mexica rise first
+				}
+			}
+			capital_scope = { region = mexico_region }
+		}
+		provinces_to_highlight = {
+			OR = {
+				province_id = 852
+				province_id = 4570
+				province_id = 4571
+			}
+			NOT = { owned_by = ROOT }
+			NOT = { owner = { is_subject_of = ROOT } }
+		}
+		allow = {
+			NOT = { exists = AZT }
+			is_at_war = no
+			is_free_or_tributary_trigger = yes
+			owns_core_province = 852			#Tenochtitlan
+			4570 = {
+				OR = {
+					owned_by = ROOT
+					owner = { is_subject_of = ROOT }
+				}
+			}
+			4571 = {
+				OR = {
+					owned_by = ROOT
+					owner = { is_subject_of = ROOT }
+				}
+			}
+		}
+		effect = {
+			change_tag = AZT
+			swap_non_generic_missions = yes
+			set_capital = 852
+			set_global_flag = vu_tenochtitlan_founded
+			set_global_flag = vu_mexica_kingdom
+			set_global_flag = vu_triple_alliance
+			add_prestige = 25
+			if = {
+				limit = { NOT = { government_rank = 6 } }
+				set_government_rank = 6
+			}
+			vu_mexica_make_partners = yes
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

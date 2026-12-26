@@ -1,0 +1,124 @@
+#BLD - Boldevitz
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = pommeranian 
+capital = 3434 #Boldevitz / Rügen Island Frontier Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR BLD
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce insular and coastal friction within the Baltic Slavic-Pomeranian borderlands
+    historical_rival = STD #Stralsund / Competing mercantile and coastal mainland gateway rival
+    historical_rival = STE #Stettin / Encroaching southern regional Pomeranian powerhouse
+    historical_friend = RUG #Principality of Rügen / The primary insular overlord and liege protector
+
+    #Ruler: Gristow I (Foundational Slavic-Pomeranian local lord anchoring the early family estate)
+    monarch = {
+        name = "Gristow"
+        monarch_name = "Gristow I"
+        dynasty = "von Rotermund"
+        birth_date = 1176.4.15
+        adm = 3 #Focused on establishing early village settlements and clearing insular forestry lands
+        dip = 3 #Maintained close administrative compliance pathways with the Rügen princely court
+        mil = 4 #Capable island marcher commander expert in wood-stockade and stone keep architecture
+    }
+
+    #Queen Consort: Doña Margarete (Ties to prominent local island-owning gentry lineages)
+    queen = {
+        country_of_origin = BLD
+        name = "Margarete"
+        dynasty = "von Rotermund"
+        birth_date = 1184.9.12
+        death_date = 1243.11.20
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Claus (Groomed successor handling local agrarian rents and fishing custom guilds)
+    heir = {
+        name = "Claus"
+        monarch_name = "Claus I"
+        dynasty = "von Rotermund"
+        birth_date = 1200.1.1
+        death_date = 1256.5.14
+        claim = 100
+        adm = 4 #Strong legalistic mind expanding early manor house property definitions
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Gristow von Rotermund commanding local defensive forces along the island causeways
+    leader = {
+        name = "Gristow von Rotermund"
+        type = general
+        manuever = 4 #Excellent movement through thick Baltic coastal marshlands and forests
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Adjusted to mirror the highly dangerous, consolidative late-medieval Baltic landscape
+    historical_rival = STD #Stralsund / Continuous high friction over Baltic maritime toll collection
+    historical_friend = POM #Pomerania / Crucial regional sovereign anchor against foreign threats
+
+    #Ruler: Claus II (Claus von Rotermund auf Boldevitz, stabilizing the hereditary estate lines)
+    monarch = {
+        name = "Claus"
+        monarch_name = "Claus II"
+        dynasty = "von Rotermund"
+        birth_date = 1404.3.12
+        adm = 4 #Astute administrator who expanded the grand manor estate borders and farming yields
+        dip = 3 #Resilient negotiator who successfully protected his autonomy from continental Hansa cities
+        mil = 4 #Experienced Baltic frontier marshal who heavily modernized the manor fortifications
+    }
+
+    #Queen Consort: Anna von der Osten (Strategic dynastic link to powerful Pomeranian high noble lines)
+    queen = {
+        country_of_origin = POM
+        name = "Anna"
+        dynasty = "von der Osten"
+        birth_date = 1412.7.19
+        death_date = 1471.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Baltzer (The future celebrated military commander and lineage successor)
+    heir = {
+        name = "Baltzer"
+        monarch_name = "Baltzer I"
+        dynasty = "von Rotermund"
+        birth_date = 1432.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 5 #Fierce and capable young tactician trained extensively in northern heavy warfare
+    }
+
+    #Leader Array: Elite Frontline Command
+    #The elite Baltzer von Rotermund commissioned early to command the frontline vanguard troops
+    leader = {
+        name = "Baltzer von Rotermund"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by intense border skirmishes
+        siege = 2
+    }
+}

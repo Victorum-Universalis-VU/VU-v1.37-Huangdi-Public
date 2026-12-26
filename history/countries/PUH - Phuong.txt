@@ -1,0 +1,19 @@
+#PUH - Phuong
+# From Sphinxy's VU China Alpha.
+government = tribal
+add_government_reform = tribal_federation
+government_rank = 4
+primary_culture = degar
+religion = khmer_loeu
+technology_group = chinese
+capital = 10377	# Mnong
+
+1291.1.1 = {
+	monarch = {
+		name = "Degar Council"
+		adm = 2
+		dip = 2
+		mil = 2
+		regent = yes
+	}
+}

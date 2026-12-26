@@ -1,0 +1,78 @@
+#VU 2026-10-16 (Modus/Don): Bohemia's one-time faith choice, fired by the mission 'A Religion for the People' (boh_hussite_regency,
+#missions/WoC_Bohemian_Missions.txt). Replaces Paradox's 'your religion picks the branch'. Each option sets the flag that shows ONE faith
+#column (4 Hussite / 5 Catholic / 6 Eastern) and reloads the tree with swap_non_generic_missions (series potentials are only re-checked
+#on a swap or tag change - engine test T69). The Old Faith option is the secret one: it only appears for a strong, stable crown
+#(unlock condition is a draft - Don to confirm).
+namespace = vu_boh_faith
+
+country_event = {
+	id = vu_boh_faith.1
+	title = vu_boh_faith.1.t
+	desc = vu_boh_faith.1.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+
+	option = { # Follow Jan Hus
+		name = vu_boh_faith.1.a
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				religion = catholic
+			}
+		}
+		clr_country_flag = boh_catholic_missions
+		clr_country_flag = vu_boh_old_faith_missions
+		set_country_flag = boh_hussite_missions
+		add_country_modifier = {
+			name = "hussite_conversions"
+			duration = 7300
+		}
+		swap_non_generic_missions = yes
+		select_current_missions = {
+			key = BOH_RELIGION
+		}
+	}
+	option = { # Stay with Rome
+		name = vu_boh_faith.1.b
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				NOT = { religion = catholic }
+			}
+		}
+		clr_country_flag = boh_hussite_missions
+		clr_country_flag = vu_boh_old_faith_missions
+		set_country_flag = boh_catholic_missions
+		add_country_modifier = {
+			name = "boh_purge_hussites"
+			duration = 7300
+		}
+		swap_non_generic_missions = yes
+		select_current_missions = {
+			key = BOH_RELIGION
+		}
+	}
+	option = { # The religion of old (secret)
+		name = vu_boh_faith.1.c
+		trigger = {
+			stability = 2
+			prestige = 50
+		}
+		ai_chance = {
+			factor = 5
+			modifier = {
+				factor = 20
+				religion = orthodox
+			}
+		}
+		clr_country_flag = boh_hussite_missions
+		clr_country_flag = boh_catholic_missions
+		set_country_flag = vu_boh_old_faith_missions
+		swap_non_generic_missions = yes
+		select_current_missions = {
+			key = BOH_RELIGION
+		}
+	}
+}

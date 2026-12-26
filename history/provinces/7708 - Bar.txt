@@ -1,0 +1,41 @@
+#7708 - Bar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bar"
+is_city = yes
+
+#Province Culture
+culture = serbian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VEN
+controller = VEN
+
+#Claimants
+add_core = MON
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = SER controller = SER add_core = SER } # Serbian territorial lands - By San Felipe
+1444.11.11 = { owner = VEN controller = VEN add_core = VEN } # Venetian territorial lands - By San Felipe

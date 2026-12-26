@@ -1,0 +1,95 @@
+#CMB - Cambrai
+government = theocracy
+technology_group = french_tech_group
+unit_type = western
+religion = catholic
+primary_culture = picard_culture
+capital = 1743	# Cambrai
+fixed_capital = 1743 # Cannot move capital away from this province & no power cost to move to it
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    historical_rival = FLA #County of Flanders / Aggressive northern secular expansionist threat
+    historical_rival = BEV #Bishopric of Beauvais / Competitive regional French church peerage
+    historical_friend = FRA #Kingdom of France / Strategic protector and sovereign ally balancing imperial pressure
+	add_government_reform = church_of_france_bishopric_reform
+	government_rank = 4 #Prince-Bishopric
+    #Ruler: Prince-Bishop Jean de Béthune
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "de Bethune"
+        birth_date = 1165.1.1
+        adm = 4
+        dip = 5
+        mil = 3
+    }
+
+    #Designated Successor: Godefroy de Condé (Coadjutor Bishop chosen by the Cathedral Chapter)
+    heir = {
+        name = "Godefroy"
+        monarch_name = "Godefroy I"
+        dynasty = "Cathedral Chapter election" # Prevents a generic royal family line from forming
+        birth_date = 1195.3.12
+        death_date = 1237.11.20
+        claim = 100
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    leader = {
+        name = "Cambrai City Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    historical_rival = BUR #Duchy of Burgundy / Aggressive encroaching superpower seeking complete annexation
+    historical_friend = FRA #Kingdom of France / Essential crown shield maintaining the see's autonomy
+    #Ruler: Prince-Bishop Jean de Bourgogne
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean II"
+        dynasty = "de Bourgogne"
+        birth_date = 1404.1.1
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+
+    #Designated Successor: Godefroy de Borsele (Elected successor tracking the next historical episcopate)
+    heir = {
+        name = "Godefroy"
+        monarch_name = "Godefroy II"
+        dynasty = "Cathedral Chapter election"
+        birth_date = 1422.11.1
+        death_date = 1478.4.3
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Elite Frontline Command
+    leader = {
+        name = "Scheldt Pass Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1559.1.1 = {
+	add_government_reform = church_of_france_archbishopric_reform
+	government_rank = 5 #Archbishopric
+}

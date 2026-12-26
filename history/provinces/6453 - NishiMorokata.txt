@@ -1,0 +1,44 @@
+#6453 - Nishi Morokara
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Iino"
+is_city = yes
+
+#Province Culture
+culture = kyushuan
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = books #Known for a famous Japanese poet Kazan'in Morokata from the 12th century
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = KHR
+owner = KMA
+controller = KMA
+add_core = KMA
+
+#Claimants
+add_core = EGY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = KHR
+	controller = KHR
+	remove_core = KMA
+}

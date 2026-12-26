@@ -1,0 +1,47 @@
+#5296 - Nusaybin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nusaybin"
+is_city = yes
+
+#Province Culture
+culture = aramaic		#last lands of strong aramaic culture
+
+#Province Religion
+religion = nestorian
+
+#Province Trade Goods
+trade_goods = gunpowder			#Turks brought gunpowder and cannons
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = Z3N
+controller = Z3N
+add_core = Z3N
+add_core = Z3N
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1405.1.1 = { owner = QAR controller = QAR add_core = QAR } # The Qara Koyunlu
+1440.1.1 = {
+    revolt = {
+        type = noble_rebels
+        size = 0.25
+    }
+    unrest = 5
+    controller = REB
+}

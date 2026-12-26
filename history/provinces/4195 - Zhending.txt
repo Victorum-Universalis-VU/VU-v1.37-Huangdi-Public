@@ -1,0 +1,48 @@
+#4195 - Zhending
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zhending"
+is_city = yes
+
+#Province Culture
+culture = chihan
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = chinaware #Historically known as the 'Porcelain Capital' under the Song and Yuan dynasties - Prussia
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = JIN
+add_core = YAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 7
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = KHA
+	remove_core = JIN
+} # VU revert to 1444 - DM

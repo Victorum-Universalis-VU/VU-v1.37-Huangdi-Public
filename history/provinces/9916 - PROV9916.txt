@@ -1,0 +1,31 @@
+# 9916 - PROV9916
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 560; reverts to Sphinxy's 1444 data below.
+
+owner = NGP
+controller = NGP
+add_core = NGP
+culture = jharkhandi
+religion = hinduism
+capital = ""
+trade_goods = copper
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+
+add_permanent_province_modifier = {
+	name = gondwana_highlands_modifier
+	duration = -1
+}
+
+1444.11.11 = {
+	add_core = TLH
+	remove_core = NGP
+	culture = ho
+	religion = sarnaism
+	owner = KJH
+	controller = KJH
+	add_core = KJH
+	remove_core = TLH	# VU 2026-12: 1444 owner fix (later princely state)
+} # VU revert to 1444 (Sphinxy China)

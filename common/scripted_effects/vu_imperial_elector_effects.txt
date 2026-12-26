@@ -1,0 +1,23 @@
+# Imperial Elector mechanism helpers - VU / Darth Modus
+# vu_set_imperial_elector: gives a secular (monarchy) HRE elector the Electoral Palatinate
+#   government. The reform has no fixed_rank, so the elector keeps its own rank. Also clears the
+#   "former elector" flag in case the HRE was restored and this tag is an elector again.
+#   Only ever called for monarchies (see vu_imperial_elector_on_actions.txt), so no type check.
+# vu_revert_imperial_elector: a former elector drops back to a normal, rank-appropriate sovereign
+#   government. If the seat ended because the HRE itself was DISMANTLED (hre_size = 0), the tag is
+#   flagged vu_former_imperial_elector so it keeps the German "Kurfurst" title with no real power
+#   (e.g. Hesse-Kassel / Kurhessen) - see vu_former_imperial_elector_names in 00_government_names.txt.
+#   (If the tag merely lost its individual seat while the HRE lives on, no title is kept.)
+
+vu_set_imperial_elector = {
+	add_government_reform = vu_eue_electoral_palatinate_reform
+	clr_country_flag = vu_former_imperial_elector
+}
+
+vu_revert_imperial_elector = {
+	vu_ToR_removed_EUE_gov_reform = yes
+	if = {
+		limit = { NOT = { hre_size = 1 } }
+		set_country_flag = vu_former_imperial_elector
+	}
+}

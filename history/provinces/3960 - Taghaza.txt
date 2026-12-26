@@ -1,0 +1,38 @@
+#3960 - Taghaza
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Taghaza"
+
+#Province Culture
+culture = tuareg
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = salt	#Prominent salt mines, nothing else
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TMB
+controller = TMB
+add_core = TMB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 3
+base_manpower = 1
+
+# 1215 local representation, not a claim of fixed historical borders.
+1215.5.3 = { owner = X7X controller = X7X add_core = X7X remove_core = TMB }
+
+1444.11.11 = { owner = TMB controller = TMB remove_core = X7X add_core = TMB } # Restore the existing 1444 setup.

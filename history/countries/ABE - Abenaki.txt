@@ -1,0 +1,33 @@
+#ABE - Abenaki
+government = native
+primary_culture = abenaki
+religion = totemism
+technology_group = north_american
+capital = 2564	# 2564
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent native clan council
+    # structure mapped to your specified Rank 2 tier standard.
+    # Instantiating line 4 of your master reference matrix:
+    add_government_reform = native_clan_council_reform
+    government_rank = 2 # Barony / Clan Council Tier
+
+    historical_rival = IRO # Iroquois / Traditional competitive native confederacy block to the west
+    historical_rival = M1K # Micmac / Immediate northeastern maritime territory competitor
+    historical_friend = MAH # Mahican / Strategic southwestern defensive neighbor alliance block
+
+    monarch = {
+        name = "Native Council"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}
+
+1444.11.11 = {
+    # Streamlined: The redundant rank, reform, and monarch strings are entirely omitted.
+    # Since nothing overrides them chronologically, the 1215 council regent configuration
+    # flows forward cleanly and effortlessly into your 1444 start date campaign matrix.
+}

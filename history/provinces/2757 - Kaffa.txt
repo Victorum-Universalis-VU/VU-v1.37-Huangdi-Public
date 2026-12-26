@@ -1,0 +1,36 @@
+#2757 - Kaffa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Anderaccha"
+is_city = yes
+
+#Province Culture
+culture = sidamo 
+
+#Province Religion
+religion = coptic
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAF
+controller = KAF
+add_core = KAF
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 8
+base_tax = 8
+base_production = 6 
+
+#Commerce
+center_of_trade = 2

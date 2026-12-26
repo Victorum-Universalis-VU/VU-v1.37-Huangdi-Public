@@ -1,0 +1,38 @@
+#2303 - Malatya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Malatya"
+is_city = yes
+
+#Province Culture
+culture = aramaic	#Armenians still in the majority in most of the region, and would continue to be until circa 1915, but populations moved around so much and records are so bad (and political) that who was where seems impossible to answer. Syriac looks good, border wise, going with that.
+
+#Province Religion
+religion = nestorian	#Various aramaic and armenian churches mixed
+
+#Province Trade Goods
+trade_goods = citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY
+controller = AYY
+add_core = AYY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = DUL controller = DUL add_core = DUL }

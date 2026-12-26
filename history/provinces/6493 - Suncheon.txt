@@ -1,0 +1,36 @@
+#6493 - Suncheon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Suncheon"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = BKJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6

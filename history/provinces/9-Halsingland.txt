@@ -1,0 +1,37 @@
+#9 - Hälsingland
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gävle"
+is_city = yes
+
+#Province Culture
+culture = swedish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = SWE
+owner = SWE
+controller = SWE
+
+#Claimants
+add_core = SVD
+add_core = G4S
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 2 
+base_manpower = 1 

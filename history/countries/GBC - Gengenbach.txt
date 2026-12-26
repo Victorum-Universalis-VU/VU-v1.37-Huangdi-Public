@@ -1,0 +1,134 @@
+#GBC - Gengenbach
+government = theocracy
+add_government_reform = church_of_germany_abbacy_reform
+government_rank = 1 #Abbacy
+primary_culture = swabian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 8538 #Gengenbach
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR GBC
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Persistent imperial status defense and local advocate friction over Black Forest properties
+    historical_rival = ALS #Strasbourg / Encroaching regional bishopric claiming local rights
+    historical_rival = BAD #Baden / Aggressive neighboring secular margraviate expansionist
+    historical_friend = HAB #House of Habsburg / Austria / Strategic protector balancing regional lords
+
+    #Ruler: Lambrecht I (Foundational monastic lineage anchor)
+    monarch = {
+        name = "Lambrecht"
+        monarch_name = "Lambrecht I"
+        dynasty = "von Gengenbach"
+        birth_date = 1170.1.1
+        adm = 4 #Astute management of Benedictine valley properties and Black Forest tithes
+        dip = 3 #Maintained close compliance pathways with the High Staufen imperial court
+        mil = 2 #Relied entirely on the natural valley bottlenecks and defensive stone monastic rings
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE REICHSKLOSTER MONASTERY]
+    queen = {
+        country_of_origin = GBC
+        name = "Maria"
+        dynasty = "Monastic Guild"
+        birth_date = 1180.1.1
+        death_date = 1240.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Gottfried (Groomed scholastic successor from local Swabian noble lines)
+    heir = {
+        name = "Gottfried"
+        monarch_name = "Gottfried I"
+        dynasty = "von Gengenbach"
+        birth_date = 1195.1.1
+        death_date = 1245.1.1
+        claim = 100
+        adm = 4 #Highly capable canonist administrator consolidating abbey estates
+        dip = 3
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Abbey marshal contracted to manage local defensive abbey walls
+    leader = {
+        name = "Abbey Kastvogt"
+        type = general
+        manuever = 4 #Superb mobility through tricky Black Forest valley terrain
+        fire = 1
+        shock = 2
+        siege = 1
+    }
+}
+
+1407.1.1 = {
+    #Active 1407 Intermediary Regency Initialization Script
+    #Injects the requested custom collective administrative regency block
+    monarch = {
+        name = "Reichskloster"
+        adm = 1
+        dip = 1
+        mil = 1
+        regent = yes
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the volatile late-medieval landscape to resist secularization attempts
+    historical_rival = BAD #Margraviate of Baden / Persistent encroaching secular threat
+    historical_friend = HAB #House of Habsburg / Austria / Traditional high imperial protector
+
+    #Ruler: Imperial Council (Transitioning out of regency back to organized baseline stats)
+    monarch = {
+        name = "Reichskloster"
+        adm = 3 #Standardised management of the imperial abbey's central registries
+        dip = 3 #Focused heavily on legalistic defenses within the Swabian circle courts
+        mil = 1 #Relied almost entirely on local town militia walls and mercenary pikes
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE REICHSKLOSTER MONASTERY]
+    queen = {
+        country_of_origin = GBC
+        name = "Maria"
+        dynasty = "Monastic Guild"
+        birth_date = 1410.1.1
+        death_date = 1470.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Council (Groomed successor pool drawn from elite Swabian ecclesiastical lines)
+    heir = {
+        name = "Council"
+        monarch_name = "Reichskloster"
+        dynasty = "Guild"
+        birth_date = 1420.1.1
+        death_date = 1480.1.1
+        claim = 95
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Elite Frontline Command
+    #State-appointed bailiff contracted to safeguard the critical Black Forest approaches
+    leader = {
+        name = "Gengenbach City Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3 #Capable of holding narrow valley checkpoints against regional incursions
+        siege = 2
+    }
+}

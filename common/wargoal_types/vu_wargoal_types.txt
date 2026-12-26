@@ -1,0 +1,337 @@
+manifest_destiny_war_goal = {
+	type = superiority
+	attacker = {
+	    badboy_factor = 0.5
+	    prestige_factor = 1
+	    peace_cost_factor = 0.5	
+	
+	    allowed_provinces = {
+		    owner = {
+			    capital_scope = {
+				    continent = north_america
+			    }
+		    }
+	    }
+	
+	    peace_options = {
+		    po_demand_provinces
+	    }
+	    country_desc = ALL_COUNTRIES
+    }
+
+    defender = {
+		badboy_factor = 0.50
+		prestige_factor = 1.5
+		peace_cost_factor = 0.50	
+		
+		allowed_provinces = {
+			always = yes
+		}
+		
+		peace_options = {
+			po_demand_provinces
+		}		
+		country_desc = ALL_COUNTRIES
+		prov_desc = ALL_PROVS
+	}	
+	
+	war_name = MANIFEST_DESTINY_WAR
+}
+
+civil_war_wargoal = {
+	type = take_capital	
+	attacker = {
+		badboy_factor = 0.50
+		prestige_factor = 1.5
+		peace_cost_factor = 1				
+		peace_options = {
+			vu_civilwar_full_annex
+		}		
+	}
+	defender = {
+		badboy_factor = 0.50
+		prestige_factor = 1.5
+		peace_cost_factor = 1	
+		allowed_provinces = {
+			always = no		
+		}
+		allowed_provinces_are_eligible = yes
+		peace_options = {
+			vu_civilwar_full_annex
+		}		
+	}	
+	
+	war_name = CIVIL_WAR_WAR
+}
+
+#Additions by San Felipe
+unify_germany_war_goal = {
+	type = superiority
+	
+	attacker = {
+		badboy_factor = 0.25
+		prestige_factor = 1.5
+		peace_cost_factor = 0.5
+		
+		allowed_provinces = {
+			superregion = europe_superregion
+		}
+		
+		peace_options = {
+			po_demand_provinces
+		}
+		
+		country_desc = ALL_CGROUP_COUNTRIES
+		prov_desc = ALL_GERMAN_PROVS
+	}
+	
+	defender = {
+		badboy_factor = 0.25
+		prestige_factor = 1.5
+		peace_cost_factor = 0.5
+		
+		allowed_provinces = {
+			OR = {
+				region = north_german_region
+				region = south_german_region
+				area = alsace_area
+				culture_group = FROM
+			}
+		}
+		
+		peace_options = {
+			po_demand_provinces
+		}
+		
+		country_desc = ALL_CGROUP_COUNTRIES
+		prov_desc = ALL_GERMAN_PROVS
+	}
+	
+	war_name = GERMAN_UNIFICATION_WAR_NAME	
+}
+
+take_capital_cottbus_succession_war_goal = {
+    type = take_capital
+
+    attacker = 	{ #Attacker would be Bohemia
+        badboy_factor = 1
+        prestige_factor = 1
+        peace_cost_factor = 1
+
+        peace_options = {
+			po_become_vassal
+        }
+    }
+
+    defender = 	{ #Defender would be Brandenburg
+        badboy_factor = 0.25
+        prestige_factor = 1
+        peace_cost_factor = 0.75
+
+        allowed_provinces = {
+            area = lusatia_area
+        }
+
+        peace_options = {
+            po_demand_provinces
+        }
+
+        prov_desc = ALL_BRA_PROVS #Was ALL_CORES
+    }
+
+    war_name = COTTBUS_SUCCESSION_WAR_NAME #Was HUNDRED_YEARS_WAR_NAME
+}
+
+#Victorum Universalis: created by Darth Modus for VU v1.37.*
+#First Barons' War war goal 
+#England (DEFENDER) wins = re-subjugate barons for free, zero AE, zero diplo cost
+#Rebel barons (ATTACKER) win = demand provinces, small prestige hit to England
+take_capital_barons_war = {
+    type = take_capital
+
+    attacker = { #Rebel barons' side
+        badboy_factor = 0.5
+        prestige_factor = 1
+        peace_cost_factor = 1
+
+        peace_options = {
+            po_demand_provinces
+            po_humiliate
+        }
+    }
+
+    defender = { #England's side - free re-subjugation, no AE
+        badboy_factor = 0
+        prestige_factor = 2
+        peace_cost_factor = 0
+
+        peace_options = {
+            po_subjugate_vassal  #Re-subjugate rebels as vassals for free
+            po_become_vassal     #Force rebel to become vassal for free
+            po_demand_provinces  #Recover occupied provinces
+            po_humiliate
+        }
+    }
+
+    war_name = FIRST_BARONS_WAR_NAME
+}
+
+#Victorum Universalis: The Northern Rebellion, 1215
+#The MacWilliam claimants must take the Scottish crown's seat to make good their claim;
+#Alexander II must break them utterly, which is what he actually did - the rebel leaders
+#were beheaded and their heads carried south to the young king.
+take_capital_vu_northern_rebellion = {
+    type = take_capital
+
+    attacker = { #The Meic Uilleim and their Gaelic host
+        badboy_factor = 0.5
+        prestige_factor = 1
+        peace_cost_factor = 1
+
+        peace_options = {
+            po_demand_provinces
+            po_humiliate
+            po_gold
+        }
+    }
+
+    defender = { #Alexander II and the loyal clans - crushing a pretender costs no AE
+        badboy_factor = 0
+        prestige_factor = 2
+        peace_cost_factor = 0
+
+        peace_options = {
+            po_subjugate_vassal
+            po_become_vassal
+            po_demand_provinces
+            po_humiliate
+        }
+    }
+
+    war_name = VU_NORTHERN_REBELLION_NAME
+}
+
+#VU 2026-10-31 (Modus): the Mongol conquests (vu_cb_mongol_conquest) - modelled on vanilla superiority_horde
+vu_wg_mongol_conquest = {
+	type = superiority
+
+	attacker = {
+		badboy_factor = 0.5
+		prestige_factor = 1.5
+		peace_cost_factor = 0.75
+
+		allowed_provinces = {
+			always = yes
+		}
+
+		peace_options = {
+			po_demand_provinces
+			po_become_vassal
+			po_become_tributary_state
+			po_gold
+		}
+
+		prov_desc = ALL_PROVS
+	}
+
+	defender = {
+		badboy_factor = 0.75
+		prestige_factor = 1
+		peace_cost_factor = 1
+
+		allowed_provinces = {
+			always = yes
+		}
+
+		peace_options = {
+			po_demand_provinces
+			po_gold
+		}
+
+		prov_desc = ALL_PROVS
+	}
+
+	war_name = VU_MONGOL_CONQUEST_WAR_NAME
+}
+
+#VU 2026-10-31 (Modus): the Song recovery of the north, 1233-34 (vu_cb_song_northern_recovery)
+vu_wg_song_northern_recovery = {
+	type = superiority
+
+	attacker = {
+		badboy_factor = 0.75
+		prestige_factor = 1
+		peace_cost_factor = 1
+
+		allowed_provinces = {
+			always = yes
+		}
+
+		peace_options = {
+			po_demand_provinces
+			po_gold
+		}
+
+		prov_desc = ALL_PROVS
+	}
+
+	defender = {
+		badboy_factor = 0.75
+		prestige_factor = 1
+		peace_cost_factor = 1
+
+		allowed_provinces = {
+			always = yes
+		}
+
+		peace_options = {
+			po_demand_provinces
+			po_gold
+		}
+
+		prov_desc = ALL_PROVS
+	}
+
+	war_name = VU_SONG_NORTHERN_RECOVERY_WAR_NAME
+}
+
+#VU 2026-11-01 (Modus): the Ming northern expedition, 1368 (vu_mongol_successors.33).
+vu_wg_ming_northern_expedition = {
+	type = superiority
+
+	attacker = {
+		badboy_factor = 0.5
+		prestige_factor = 1
+		peace_cost_factor = 0.75
+
+		allowed_provinces = {
+			always = yes
+		}
+
+		peace_options = {
+			po_demand_provinces
+			po_gold
+		}
+
+		prov_desc = ALL_PROVS
+	}
+
+	defender = {
+		badboy_factor = 0.75
+		prestige_factor = 1
+		peace_cost_factor = 1
+
+		allowed_provinces = {
+			always = yes
+		}
+
+		peace_options = {
+			po_demand_provinces
+			po_gold
+		}
+
+		prov_desc = ALL_PROVS
+	}
+
+	war_name = VU_MING_NORTHERN_EXPEDITION_WAR_NAME
+}

@@ -1,0 +1,33 @@
+#7700 - Prizren
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Prizren"
+is_city = yes
+
+#Province Culture
+culture = albanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SER
+controller = SER
+add_core = SER
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 

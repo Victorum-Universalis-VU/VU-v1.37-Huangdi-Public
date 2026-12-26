@@ -1,0 +1,48 @@
+#3240 - Lannraig
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lannraig"
+is_city = yes
+
+#Province Culture
+culture = lowland_scottish #Was scottish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SCO
+controller = SCO
+add_core = SCO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+#Resources
+latent_trade_goods = {
+	coal 
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = DUG controller = DUG add_core = DUG } # Douglas alive in 1215 as a Scottish clan subject (minor lord of Douglasdale)
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = SCO
+}

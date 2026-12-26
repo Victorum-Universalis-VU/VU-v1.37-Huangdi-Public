@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "LINCOLN_eventPicture"
+        texturefile = "gfx/event_pictures/vu_lincoln_onna_events/LINCOLN_eventPicture.dds"
+    }
+    spriteType = {
+        name = "wihgfx_FEMALE_SIEGE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_lincoln_onna_events/wihgfx_FEMALE_SIEGE_eventPicture.dds"
+    }
+}

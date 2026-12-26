@@ -1,0 +1,30 @@
+#FC5 - Schomberg
+government = republic
+mercantilism = 25
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+primary_culture = swabian
+religion = catholic
+capital = 3359 #Schömberg
+fixed_capital = 3359
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Schömberg operates as an autonomous, independent
+    # Imperial Free City-State enclave embedded within the Swabian network [A5T].
+    add_government_reform = free_city
+    government_rank = 3 # Free City-State Tier
+
+    historical_rival = WUR # Württemberg / Expansionist Swabian secular powerhouse threat contesting borders
+    historical_rival = HHB # Hohenberg / Neighboring competitive regional Swabian marcher county
+    historical_friend = HLR # Holy Roman Empire / Core protective imperial legal shield and sovereign liege anchor
+
+    monarch = {
+        name = "Gemeinde Schömberg"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}

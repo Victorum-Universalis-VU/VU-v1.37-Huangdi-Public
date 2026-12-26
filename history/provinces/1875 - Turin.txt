@@ -1,0 +1,48 @@
+#1875 - Cuneo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cuneo"
+is_city = yes
+
+#Province Culture
+culture = piedmontese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth			#generic rich city good. This was at various times a floruishing market city, a fortified stronghold, and 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SZO
+controller = SZO
+add_core = SZO
+
+#Claimants
+add_core = PRO
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1440.1.1 = {
+    base_tax = 4
+    base_production = 4
+	base_manpower = 5
+} # Savoy gradually transforms the city from a rich open market town into one of the most closed and fortified locations in Europe, resisting a huge number of sieges. The city's size is actually reduced however, as the town turns to an almost exclusively military focus.

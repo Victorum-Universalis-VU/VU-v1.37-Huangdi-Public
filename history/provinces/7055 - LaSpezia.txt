@@ -1,0 +1,33 @@
+#7055 - LaSpezia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "La Spezia"
+is_city = yes
+
+#Province Culture
+culture = ligurian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEN
+controller = GEN
+add_core = GEN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 3

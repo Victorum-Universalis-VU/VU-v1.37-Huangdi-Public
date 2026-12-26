@@ -1,0 +1,36 @@
+#7531 - Warberg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Warberg"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VGT
+controller = VGT
+add_core = VGT
+
+#Claimants
+add_core = BRU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

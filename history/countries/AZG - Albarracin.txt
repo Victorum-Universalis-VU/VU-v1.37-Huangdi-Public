@@ -1,0 +1,11 @@
+government = monarchy
+add_government_reform = vu_unlocked_eue_lordship_reform
+government_rank = 1
+primary_culture = aragonese
+religion = catholic
+technology_group = western
+unit_type = western
+capital = 8117
+fixed_capital = 8117
+
+1215.5.3 = { monarch = { name = "Pedro Fernandez" dynasty = "de Azagra" adm = 3 dip = 3 mil = 3 } }

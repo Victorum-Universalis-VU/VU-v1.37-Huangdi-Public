@@ -1,0 +1,124 @@
+#CHN - Chalons
+government = theocracy
+add_government_reform = church_of_france_bishopric_reform
+government_rank = 3 #Bishopric
+primary_culture = cosmopolitan_french
+religion = catholic
+technology_group = french_tech_group
+unit_type = western
+capital = 7938 #Chalon
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR CHN
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Ecclesiastical border friction over Champagne Custom channels and Marne valley boundaries
+    historical_rival = CDE #Principality of Condé / Immediate aggressive western secular neighbor
+    historical_rival = COU #County of Coucy / Encroaching northwestern baron rival
+    historical_friend = FRA #Kingdom of France / Strong Capetian sovereign anchor and ally
+
+    #Ruler: Guillaume I (Guillaume de Perche, Count-Bishop of Châlons and future Count of Perche)
+    monarch = {
+        name = "Guillaume"
+        monarch_name = "Guillaume I"
+        dynasty = "de Perche"
+        birth_date = 1165.1.1
+        adm = 4 #Astute administrator holding combined secular and major ecclesiastical properties
+        dip = 4 #Shrewd high-stakes negotiator who secured royal recognition of comtal-episcopal rights
+        mil = 2 #Relied on traditional town wall rings and defensive river crossings
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR CELEBATE PALATINE SEE]
+    queen = {
+        country_of_origin = CHN
+        name = "Aelis"
+        dynasty = "Monastic Guild"
+        birth_date = 1175.1.1
+        death_date = 1235.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Pierre (Pierre de Colmieu, groomed successor, canon, and future high church administrator)
+    heir = {
+        name = "Pierre"
+        monarch_name = "Pierre I"
+        dynasty = "de Colmieu"
+        birth_date = 1190.5.10
+        death_date = 1248.5.25
+        claim = 100
+        adm = 5 #Brilliant institutional canonical clerk who heavily expanded regional estate registries
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #The Episcopal Bailiff commissioned to handle municipal security across the Marne approaches
+    leader = {
+        name = "Chalons City Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3 #Reliable defensive commander trained to secure narrow river causeways
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the final phases of the Hundred Years' War to secure domain borders
+    historical_rival = ENG #Kingdom of England / Direct combat focus to expel Anglo-Burgundian forces
+    historical_friend = FRA #Kingdom of France / Deep strategic alignment with the Valois crown
+
+    #Ruler: Guillaume II (Guillaume le Tur, Bishop of Châlons, navigating complex regional crises)
+    monarch = {
+        name = "Guillaume"
+        monarch_name = "Guillaume II"
+        dynasty = "le Tur"
+        birth_date = 1395.3.15
+        adm = 4 #Astute financial manager who consolidated war-torn comtal-episcopal revenues
+        dip = 3 #Capable court player who successfully defended the see's palatine privileges
+        mil = 2 #Relied on heavily fortified defensive checkpoints and tactical urban militias
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR THEOCRATIC BLOCK]
+    queen = {
+        country_of_origin = CHN
+        name = "Jeanne"
+        dynasty = "Monastic Guild"
+        birth_date = 1405.1.1
+        death_date = 1465.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Geoffroy (Geoffroy de Saint-Gilles, rising ecclesiastical clerk and structural successor)
+    heir = {
+        name = "Geoffroy"
+        monarch_name = "Geoffroy I"
+        dynasty = "de Saint-Gilles"
+        birth_date = 1415.7.20
+        death_date = 1475.4.3
+        claim = 95
+        adm = 4 #Highly disciplined legal manager trained in high-nobility arbitration courts
+        dip = 3
+        mil = 2
+    }
+
+    #Leader Array: Elite Frontline Command
+    #State-appointed field captain contracted to safeguard the critical Champagne valley corridors
+    leader = {
+        name = "Marne Frontier Captain"
+        type = general
+        manuever = 4 #Excellent operational navigation through local river wetlands and bottlenecks
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

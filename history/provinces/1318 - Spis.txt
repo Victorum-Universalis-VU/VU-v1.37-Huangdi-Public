@@ -1,0 +1,46 @@
+#1318 - Spiz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Spiz"
+is_city = yes
+
+#Province Culture
+culture = transylvanian_saxons
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = gold #Schemnitz / Banská Štiavnica
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN
+add_core = HUN
+
+#Claimants
+add_core = UHU
+add_core = SLO
+add_core = SPS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1432.1.1 = { unrest = 10 } # The city is attacked by Hussites
+1434.1.1 = { unrest = 0 }
+1440.1.1 = { unrest = 10 } # Struggles between the supporters of Ladislaus and Elisabeth of Hungary
+1443.1.1 = { unrest = 0 }

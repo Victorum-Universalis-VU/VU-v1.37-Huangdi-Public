@@ -1,0 +1,33 @@
+#7861 - Ukmerge
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ukmerge"
+is_city = yes
+
+#Province Culture
+culture = lithuanian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = pottery
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIT
+controller = LIT
+add_core = LIT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

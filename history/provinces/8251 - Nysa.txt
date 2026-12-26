@@ -1,0 +1,48 @@
+#8251 - Nysa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nysa"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SIL
+controller = SIL
+add_core = SIL
+
+#Claimants
+add_core = POL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	culture = silesian_german
+	owner = NIE
+	controller = NIE
+	remove_core = SIL
+	remove_core = POL
+	add_core = NIE
+}

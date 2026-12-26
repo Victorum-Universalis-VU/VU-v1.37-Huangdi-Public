@@ -1,0 +1,121 @@
+#ODN - Odenheim
+government = monarchy
+add_government_reform = church_of_germany_abbacy_reform
+government_rank = 1 #Abbacy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = swabian
+capital = 3446 #Odenheim
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Persistent defense of Imperial Immediacy and advocacy rights within the Kraichgau region
+    historical_rival = PWR #Prince-Bishopric of Worms / Encroaching regional ecclesiastical power
+    historical_rival = PAL #Electorate of the Palatinate / Aggressive neighboring secular expansionist
+    historical_friend = HAB #House of Habsburg / Austria / Strategic high imperial protector and anchor
+
+    #Ruler: Heinrich I (Heinrich von Odenheim, Prince-Abbot steering the imperial monastery)
+    monarch = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Odenheim"
+        birth_date = 1172.1.1
+        adm = 4 #Astute management of Benedictine valley properties and wine-growing tithes
+        dip = 3 #Maintained close compliance pathways with the High Staufen imperial court
+        mil = 2 #Relied entirely on the natural valley bottlenecks and defensive stone monastic walls
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE REICHSKLOSTER MONASTERY]
+    queen = {
+        country_of_origin = ODN
+        name = "Maria"
+        dynasty = "Monastic Guild"
+        birth_date = 1180.1.1
+        death_date = 1240.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Gottfried (Groomed scholastic successor from local Swabian noble lines)
+    heir = {
+        name = "Gottfried"
+        monarch_name = "Gottfried I"
+        dynasty = "von Odenheim"
+        birth_date = 1195.1.1
+        death_date = 1245.1.1
+        claim = 100
+        adm = 4 #Highly capable canonist administrator consolidating the abbey's central revenue records
+        dip = 3
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Abbey Vogt commissioned to command the localized monastic estate guard
+    leader = {
+        name = "Odenheim Vogt"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3 #Trained to defend narrow valley causeways and abbey gate barricades
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the late-medieval landscape to resist aggressive regional counts
+    historical_rival = PAL #Electorate of the Palatinate / Continuous existential friction over secularization attempts
+    historical_friend = WUR #Wurttemberg / Crucial defensive partner balancing the Rhenish powers
+
+    #Ruler: Eberhard I (Eberhard von Venningen, Prince-Abbot of Odenheim, navigating local disputes)
+    monarch = {
+        name = "Eberhard"
+        monarch_name = "Eberhard I"
+        dynasty = "von Venningen"
+        birth_date = 1402.3.12
+        adm = 4 #Astute domestic manager who successfully stabilized the see's internal treasury system
+        dip = 4 #Shrewd negotiator who successfully defended the abbey's ancient imperial immediacy
+        mil = 1 #Relied entirely on heavily fortified curtain walls and professional town militias
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE REICHSKLOSTER MONASTERY]
+    queen = {
+        country_of_origin = ODN
+        name = "Elisabeth"
+        dynasty = "Monastic Guild"
+        birth_date = 1410.1.1
+        death_date = 1470.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Johann (The future celebrated Prince-Abbot Johann von Venningen)
+    heir = {
+        name = "Johann"
+        monarch_name = "Johann I"
+        dynasty = "von Venningen"
+        birth_date = 1420.8.12
+        death_date = 1478.11.3
+        claim = 95
+        adm = 5 #Brilliant Renaissance administrator who heavily modernized the abbey's libraries
+        dip = 3
+        mil = 2
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Secular bailiff contracted to safeguard the critical Kraichgau approach corridors
+    leader = {
+        name = "Abbey Kastvogt"
+        type = general
+        manuever = 4 #Excellent operational movement through local rolling hills and rugged terrain
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

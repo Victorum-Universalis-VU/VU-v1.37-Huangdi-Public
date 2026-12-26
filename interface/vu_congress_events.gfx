@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "CONGRESS_eventPicture"
+        texturefile = "gfx/event_pictures/vu_congress_events/CONGRESS_eventPicture.dds"
+    }
+    spriteType = {
+        name = "CONSTITUTION_eventPicture"
+        texturefile = "gfx/event_pictures/vu_congress_events/CONSTITUTION_eventPicture.dds"
+    }
+}

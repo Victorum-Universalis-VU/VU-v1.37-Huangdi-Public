@@ -1,0 +1,47 @@
+#####################################################################################################
+# THE COMPROMISE OF 1867 (Ausgleich) - VU content (Darth Modus / VU, 2026-10-15)
+# Historically agreed in 1867, after the 1848-49 revolution was crushed and Austria lost the 1859 war
+# with France and Sardinia. Unlocked when the Revolution of 1848 ends (flag vu_hab_1848_crushed, set by
+# vu_hungary_1848.2); open from 1867 with no end date (a later Compromise is the player's choice).
+# Grants austria_hungary_reform (its potential checks vu_hab_austria_hungary).
+#####################################################################################################
+country_decisions = {
+	vu_hab_compromise_of_1867 = {
+		major = yes
+		potential = {
+			OR = {
+				tag = HAB
+				tag = AUT
+			}
+			has_country_flag = vu_hab_1848_crushed
+			NOT = { has_country_flag = vu_hab_austria_hungary }
+		}
+		allow = {
+			is_year = 1867
+			is_at_war = no
+			stability = 1
+			num_of_owned_provinces_with = {
+				value = 10
+				OR = {
+					culture = hungarian
+					culture = slovak
+					culture = transylvanian
+				}
+			}
+		}
+		effect = {
+			set_country_flag = vu_hab_austria_hungary
+			override_country_name = VU_AUSTRIA_HUNGARY
+			change_government = monarchy
+			add_government_reform = austria_hungary_reform
+			every_owned_province = {
+				limit = { OR = { culture = hungarian culture = slovak culture = transylvanian } }
+				add_local_autonomy = 25
+			}
+			add_stability = 1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

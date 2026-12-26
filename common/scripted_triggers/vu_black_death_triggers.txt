@@ -1,0 +1,97 @@
+# VU Black Death (the Great Mortality) - see events/vu_black_death.txt
+
+# Province: lands the plague can reach (Europe, Near East, Persia, steppe, North Africa)
+vu_bd_plague_lands = {
+	OR = {
+		superregion = europe_superregion
+		superregion = eastern_europe_superregion
+		superregion = near_east_superregion
+		superregion = persia_superregion
+		region = central_asia_region
+		region = egypt_region
+		region = libya_region
+		region = maghreb_region
+	}
+}
+
+# Province: plague is here now (any era)
+vu_bd_is_infected = {
+	OR = {
+		has_province_modifier = vu_black_death_province
+		has_province_modifier = vu_plague_severe
+		has_province_modifier = vu_plague_outbreak
+		has_province_modifier = vu_plague_minor
+	}
+}
+
+# Province: sanitation - a bath house makes the plague less likely to take hold
+vu_bd_has_sanitation = {
+	has_building = bath_house
+}
+
+# Province: care for the sick - apothecary, hospital or medical facility
+vu_bd_has_care = {
+	OR = {
+		has_building = apothecary
+		has_building = hospital
+		has_building = medical_facility
+	}
+}
+
+# Province: medicinal supply - herbs or medicaments grown here or anywhere in the owner's realm
+vu_bd_has_supply = {
+	OR = {
+		trade_goods = herbs
+		trade_goods = medicaments
+		owner = {
+			OR = {
+				herbs = 1
+				medicaments = 1
+			}
+		}
+	}
+}
+
+# Province: can be infected now
+vu_bd_can_catch = {
+	is_city = yes
+	vu_bd_plague_lands = yes
+	NOT = { vu_bd_is_infected = yes }
+	OR = { NOT = { has_province_flag = vu_bd_survived } had_province_flag = { flag = vu_bd_survived days = 3650 } }
+}
+
+# After the Black Death (1346-1353) the plague keeps returning until the Age of Revolutions, then fades out
+vu_bd_plague_era = {
+	NOT = { current_age = age_of_revolutions }
+	NOT = { current_age = age_of_change }
+}
+
+# Country: may start a new outbreak this year (the gap between outbreaks grows with each prevention milestone)
+vu_bd_recurrence_can_start = {
+	has_global_flag = vu_bd_began
+	NOT = { has_global_flag = vu_bd_great_mortality }
+	vu_bd_plague_era = yes
+	OR = {
+		AND = {
+			NOT = { has_global_flag = vu_bd_resist_2 }
+			had_global_flag = { flag = vu_bd_last_outbreak days = 3650 }
+		}
+		AND = {
+			has_global_flag = vu_bd_resist_2
+			NOT = { has_global_flag = vu_bd_resist_4 }
+			had_global_flag = { flag = vu_bd_last_outbreak days = 5475 }
+		}
+		AND = {
+			has_global_flag = vu_bd_resist_4
+			NOT = { has_global_flag = vu_bd_resist_5 }
+			had_global_flag = { flag = vu_bd_last_outbreak days = 7300 }
+		}
+		AND = {
+			has_global_flag = vu_bd_resist_5
+			had_global_flag = { flag = vu_bd_last_outbreak days = 9125 }
+		}
+	}
+	#NOT = { has_institution = enlightenment } - VU 2026-10-23: moved into vu_black_death.8's trigger (failed trigger validation here at load)
+	capital_scope = { vu_bd_plague_lands = yes }
+	NOT = { any_province = { vu_bd_is_infected = yes } }
+}

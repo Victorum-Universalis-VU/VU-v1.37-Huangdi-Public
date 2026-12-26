@@ -1,0 +1,33 @@
+#UKU - Uku
+# From Sphinxy's VU China Alpha.
+government = monarchy
+add_government_reform = daimyo
+government_rank = 1 #Daimyo_Lordship
+primary_culture = satsugu
+religion = shinto
+technology_group = japanese
+capital = 10152
+
+1441.1.1 = {
+	monarch = {
+		name = "Takazumi" 
+		dynasty = "Uku"
+		adm = 2
+		dip = 2
+		mil = 1
+		}
+}
+
+1450.1.1 = {
+	heir = {
+		name = "Masasuke"
+		monarch_name = "Masasuke"
+		dynasty = "Uku"
+		birth_date = 1450.1.1
+		death_date = 1497.1.1
+		claim = 90
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}

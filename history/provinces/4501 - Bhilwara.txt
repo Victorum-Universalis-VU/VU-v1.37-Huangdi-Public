@@ -1,0 +1,38 @@
+#4501 - Bhilwara
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bhilwara"
+is_city = yes
+
+#Province Culture
+culture = mewari
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MER
+controller = MER
+add_core = MER
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes

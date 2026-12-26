@@ -1,0 +1,59 @@
+#330 - Trebizond
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Trapezous"
+is_city = yes
+
+#Province Culture
+culture = pontic_greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = naval_supplies # PREVIOUS VERSION Changed this to cheese since I'm moving the leather to Munster and cheese can be a byproduct of livestock.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRE
+controller = TRE
+add_core = TRE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 5
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+add_permanent_province_modifier = {
+	name = vu_potential_archaeological_dig
+	duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Minority Groups
+add_permanent_province_modifier = {
+    name = jewish_population 
+    duration = -1
+}
+
+#Buildings
+fort_15th = yes #Trebizond Castle

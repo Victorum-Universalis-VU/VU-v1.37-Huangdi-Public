@@ -1,0 +1,33 @@
+#3290 - Mozhaisk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Volokalamsk"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOS
+controller = MOS   
+add_core = MOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 2 

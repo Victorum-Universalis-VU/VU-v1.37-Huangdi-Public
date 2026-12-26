@@ -1,0 +1,43 @@
+#3014 - Mayo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cill Mheáin" #Removing Castlebar for now.
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MYO
+controller = MYO
+add_core = MYO
+
+#Claimants
+add_core = ANI
+add_core = ENG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = ECO controller = ECO add_core = ECO } # Connacht territory - By San Felipe
+1444.11.11 = { owner = MYO controller = MYO add_core = MYO } # Mayo clan territory - By San Felipe

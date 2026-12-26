@@ -1,0 +1,33 @@
+#2798 - Soba
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Soba"
+is_city = yes
+
+#Province Culture
+culture = berta_culture
+
+#Province Religion
+religion = coptic
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALO
+controller = ALO
+add_core = ALO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 3 
+base_production = 3 

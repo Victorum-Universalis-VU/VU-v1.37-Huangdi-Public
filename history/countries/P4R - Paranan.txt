@@ -1,0 +1,18 @@
+#P4R - Paranan
+government = monarchy
+add_government_reform = plutocratic_reform
+government_rank = 4 #Great Raja
+technology_group = chinese
+primary_culture = cebuano
+capital = 3549 #Paranan (VU 2026-10-28: was 8296 in Leyte, which Paranan never held)
+religion = anito
+
+1444.1.1 = {
+	monarch = {
+		name = "Council of Elders"
+		adm = 2
+		dip = 2
+		mil = 2
+		regent = yes
+	}
+}

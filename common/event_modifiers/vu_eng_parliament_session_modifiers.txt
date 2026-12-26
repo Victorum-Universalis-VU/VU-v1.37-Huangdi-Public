@@ -1,0 +1,24 @@
+# VU - Parliament of England session modifiers (Darth Modus, 2026-10-28). Added for 10 years (3650 days)
+# when Parliament is called (31_vu_english_parliament_mechanic.txt); they also keep the button from being
+# re-used until they lapse.
+
+# Ask for a Subsidy - the tenth and fifteenth, granted only by common assent (1297; quotas fixed 1334).
+vu_eng_parliament_subsidy_session = {
+	global_tax_modifier = 0.10
+	production_efficiency = 0.05
+	burghers_influence_modifier = 0.05
+}
+
+# Hear the Petitions - common petitions answered by the king become statutes.
+vu_eng_parliament_petitions_session = {
+	stability_cost_modifier = -0.10
+	burghers_loyalty_modifier = 0.10
+	global_unrest = -1
+}
+
+# Supply for the War - Parliament votes the money for the king's war.
+vu_eng_parliament_war_session = {
+	land_forcelimit_modifier = 0.10
+	land_maintenance_modifier = -0.10
+	war_exhaustion = -0.02
+}

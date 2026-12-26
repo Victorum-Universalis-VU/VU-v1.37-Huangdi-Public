@@ -1,0 +1,46 @@
+#1945 - Severia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Novgorod-Seversky"
+is_city = yes
+
+#Province Culture
+culture = ruthenian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = iron 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIR
+controller = KIR
+add_core = KIR
+
+#Claimants
+add_core = SVK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.1.11 = {
+    owner = CHR
+    controller = CHR
+    add_core = CHR
+	remove_core = KIR
+}

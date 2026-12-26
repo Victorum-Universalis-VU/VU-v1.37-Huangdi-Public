@@ -1,0 +1,31 @@
+#ST6 - St_Gallen
+government = theocracy
+primary_culture = bavarian
+add_accepted_culture = saxon
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 1870 #Saint Gallen
+fixed_capital = 1870
+
+#History by DM
+1206.1.1 = {
+    # 1206 Historical Calibration: St. Gallen stands as a fully sovereign Prince-Abbacy.
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX FOR ELECTORAL LOCALIZATION SYSTEM:
+    add_government_reform = church_of_germany_abbacy_reform
+    government_rank = 2 # Prince-Abbacy Tier / Tier 2 Electorate standard
+
+    historical_rival = KNZ # Konstanz / Competitive neighboring prince-bishopric contesting Swabian tolls
+    historical_rival = ZUR # Zürich / Aggressive imperial city merchant competitor pressing regional markets
+    historical_friend = HLR # Holy Roman Empire / Core imperial legal shield and protective sovereign liege anchor
+
+    # Instantiating your requested abstract corporate ruling regent matrix string:
+    monarch = {
+        name = "Abte von St. Gallen"
+        adm = 1
+        dip = 1
+        mil = 1
+        regent = yes
+    }
+}

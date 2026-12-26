@@ -1,0 +1,56 @@
+﻿l_english:
+ # VU 2026-10-15 - Ordensstaat Table-of-Ranks ladder (Teutonic and Livonian Orders). See the header of common/subject_types/vu_teutonic_subjects.txt
+
+ # Rank 1 - Lehngut
+ vu_teutonic_lehngut: "Lehngut"
+ vu_teutonic_lehngut_title: "Lehngut"
+ vu_teutonic_lehngut_title_plural: "Lehngüter"
+ vu_teutonic_lehngut_long_desc: "A Lehngut is land granted by the Order to a settler knight or a Prussian freeman, held under Kulm law as set down in the Kulmer Handfeste of 1233, in return for service in arms. A Lehngut subject must follow their overlord to war, cannot make certain diplomatic actions and will pay a fraction of their income to their overlord. Lehngut subjects can also fight each other."
+ vu_teutonic_lehngut_overlord: "Lehngut Overlord"
+ vu_teutonic_lehngut_subject: "Lehngut Subject"
+ vu_teutonic_lehngut_is_our: "§Y$NAME$§! is our Lehngut."
+
+ # Rank 2 - Pflegeamt
+ vu_teutonic_pflegeamt: "Pflegeamt"
+ vu_teutonic_pflegeamt_title: "Pflegeamt"
+ vu_teutonic_pflegeamt_title_plural: "Pflegeämter"
+ vu_teutonic_pflegeamt_long_desc: "A Pflegeamt is the smallest district of the Order's state, kept by a Pfleger, a steward appointed from among the brethren to gather its dues and keep its peace. A Pflegeamt subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Pflegeamt subjects can fight each other."
+ vu_teutonic_pflegeamt_overlord: "Pflegeamt Overlord"
+ vu_teutonic_pflegeamt_subject: "Pflegeamt Subject"
+ vu_teutonic_pflegeamt_is_our: "§Y$NAME$§! is our Pflegeamt."
+
+ # Rank 3 - Vogtei
+ vu_teutonic_vogtei: "Vogtei"
+ vu_teutonic_vogtei_title: "Vogtei"
+ vu_teutonic_vogtei_title_plural: "Vogteien"
+ vu_teutonic_vogtei_long_desc: "A Vogtei is a district under a Vogt, the Order's advocate, who judges the secular affairs of its people and musters its levies. A Vogtei subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Vogtei subjects can fight each other."
+ vu_teutonic_vogtei_overlord: "Vogtei Overlord"
+ vu_teutonic_vogtei_subject: "Vogtei Subject"
+ vu_teutonic_vogtei_is_our: "§Y$NAME$§! is our Vogtei."
+
+ # Rank 4 - Komturei
+ vu_teutonic_komturei: "Komturei"
+ vu_teutonic_komturei_title: "Komturei"
+ vu_teutonic_komturei_title_plural: "Komtureien"
+ vu_teutonic_komturei_long_desc: "A Komturei is a commandery: an Order house of at least twelve brothers and the district it rules, governed by its Komtur as a near self-sufficient domain. A Komturei subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Komturei subjects can fight each other."
+ vu_teutonic_komturei_overlord: "Komturei Overlord"
+ vu_teutonic_komturei_subject: "Komturei Subject"
+ vu_teutonic_komturei_is_our: "§Y$NAME$§! is our Komturei."
+
+ # Rank 5 - Ballei
+ vu_teutonic_ballei: "Ballei"
+ vu_teutonic_ballei_title: "Ballei"
+ vu_teutonic_ballei_title_plural: "Balleien"
+ vu_teutonic_ballei_long_desc: "A Ballei is a bailiwick that binds several commanderies of one land together under a Landkomtur, as the Order's Balleien of Thuringia, Hesse and Lorraine. A Ballei subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Ballei subjects can no longer fight each other."
+ vu_teutonic_ballei_overlord: "Ballei Overlord"
+ vu_teutonic_ballei_subject: "Ballei Subject"
+ vu_teutonic_ballei_is_our: "§Y$NAME$§! is our Ballei."
+
+ # Rank 6 - Landmeistertum
+ vu_teutonic_landmeistertum: "Landmeistertum"
+ vu_teutonic_landmeistertum_title: "Landmeistertum"
+ vu_teutonic_landmeistertum_title_plural: "Landmeistertümer"
+ vu_teutonic_landmeistertum_long_desc: "A Landmeistertum is a whole province of the Order under its own Landmeister, who - like the Landmeister of Livonia - may act almost as a sovereign while still owing obedience to the Grand Master. A Landmeistertum subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Landmeistertum subjects can no longer fight each other."
+ vu_teutonic_landmeistertum_overlord: "Landmeistertum Overlord"
+ vu_teutonic_landmeistertum_subject: "Landmeistertum Subject"
+ vu_teutonic_landmeistertum_is_our: "§Y$NAME$§! is our Landmeistertum."

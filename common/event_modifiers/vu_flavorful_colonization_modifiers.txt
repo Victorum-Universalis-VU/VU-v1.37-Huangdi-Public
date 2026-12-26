@@ -1,0 +1,29 @@
+# Flavorful Colonization - Event Modifiers - Panthera
+
+# Tier 1 Colonial Trauma (5 years) - Panthera
+vu_colonial_trauma_1 = {
+	global_colonial_growth = -75
+	range = -0.25
+	colony_cost_modifier = 0.50
+}
+
+# Tier 2 Colonial Trauma (10 years) - Panthera
+vu_colonial_trauma_2 = {
+	global_colonial_growth = -150
+	range = -0.50
+	colonist_placement_chance = -0.25
+	colony_cost_modifier = 1.00
+}
+
+# Tier 3 Colonial Trauma (15 years) - Panthera
+vu_colonial_trauma_3 = {
+	colonists = -1
+	global_colonial_growth = -300
+	range = -0.75
+	native_uprising_chance = 0.50
+	colony_cost_modifier = 1.50
+}
+
+# Cooldown preventing back-to-back covert colonial raids on the same target - Panthera
+vu_colonial_raid_cooldown = {
+}

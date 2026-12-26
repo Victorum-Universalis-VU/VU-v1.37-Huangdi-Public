@@ -1,0 +1,33 @@
+#6567 - Wambu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wambu"
+is_city = yes
+
+#Province Culture
+culture = ovimbundu
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WMB
+controller = WMB
+add_core = WMB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

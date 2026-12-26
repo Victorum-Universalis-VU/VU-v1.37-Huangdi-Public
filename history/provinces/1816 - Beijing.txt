@@ -1,0 +1,69 @@
+#1816 - Beijing
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Beijing"
+is_city = yes
+
+#Province Culture
+culture = chihan
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = books
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = JIN
+add_core = YAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 30
+base_production = 30
+base_manpower = 20
+
+#Commerce
+center_of_trade = 5
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+
+
+#Monuments
+
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+extra_cost = 16 #the Nine Garrisons
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+# Zhongdu was still under Jin siege defence on 3 May 1215.
+1215.5.3 = { owner = JIN controller = JIN add_core = JIN remove_core = KHA }
+1215.6.1 = { owner = KHA controller = KHA add_core = KHA } # Fall of Zhongdu, late May / early June 1215
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = JIN
+	remove_core = KHA
+} # VU revert to 1444 - DM

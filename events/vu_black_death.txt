@@ -1,0 +1,532 @@
+namespace = vu_black_death
+# VU Black Death (the Great Mortality) by VU
+# The Black Death starts at Caffa (285) in the later 1340s while the Age of Death runs, spreads by land and by galley
+# and kills about a third of every province it reaches; when it has burned out everywhere it ends (about 1353).
+# The plague then returns in ever weaker outbreaks (1360s onwards) and fades out when the Age of Revolutions begins.
+# Scripted parts: common/scripted_effects + common/scripted_triggers vu_black_death_*.txt, on_yearly_pulse_5.
+
+# The siege of Caffa
+country_event = {
+	id = vu_black_death.1
+	title = vu_black_death.1.t
+	desc = vu_black_death.1.d
+	picture = VU_BD_SIEGE_OF_CAFFA_eventPicture
+	fire_only_once = yes
+
+	trigger = {
+		owns = 285
+		current_age = age_of_death
+		is_year = 1345
+		NOT = { has_global_flag = vu_bd_began }
+	}
+
+	mean_time_to_happen = {
+		months = 12
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = vu_bd_began
+			set_global_flag = vu_bd_great_mortality
+			clr_global_flag = vu_bd_last_outbreak
+			set_global_flag = vu_bd_last_outbreak
+			285 = { vu_bd_infect = yes }
+		}
+	}
+
+	option = {
+		name = vu_black_death.1.a
+	}
+}
+
+# Spread tick (province, every 30 days while infected)
+province_event = {
+	id = vu_black_death.2
+	title = vu_black_death.2.t
+	desc = vu_black_death.2.d
+	picture = VU_BD_PLAGUE_SPREADS_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { vu_bd_is_infected = yes }
+			save_event_target_as = vu_bd_source #this province - the sea jumps below stay within 300 of it
+			if = {
+				limit = { has_global_flag = vu_bd_great_mortality }
+				random = {
+					chance = 30
+					random_neighbor_province = {
+						limit = { vu_bd_can_catch = yes }
+						vu_bd_catch = yes
+					}
+				}
+				if = {
+					limit = { has_siege = yes }
+					random = {
+						chance = 30
+						random_neighbor_province = {
+							limit = { vu_bd_can_catch = yes }
+							vu_bd_catch = yes
+						}
+					}
+				}
+				if = {
+					limit = { has_port = yes }
+					random = {
+						chance = 15
+						random_province = {
+							limit = {
+								has_port = yes
+								vu_bd_can_catch = yes
+								province_distance = { who = event_target:vu_bd_source distance = 300 } #VU 2026-10-23: was who = ROOT - ignored, ships jumped to any port (Caffa -> Torquay); vanilla saves the province as a target first
+							}
+							vu_bd_catch = yes
+						}
+					}
+				}
+			}
+			else = {
+				# later outbreaks stay local: each province passes it on less than once on average
+				random = {
+					chance = 5
+					random_neighbor_province = {
+						limit = { vu_bd_can_catch = yes }
+						vu_bd_catch = yes
+					}
+				}
+				if = {
+					limit = { has_port = yes }
+					random = {
+						chance = 2
+						random_province = {
+							limit = {
+								has_port = yes
+								vu_bd_can_catch = yes
+								province_distance = { who = event_target:vu_bd_source distance = 300 } #VU 2026-10-23: was who = ROOT - ignored, ships jumped to any port (Caffa -> Torquay); vanilla saves the province as a target first
+							}
+							vu_bd_catch = yes
+						}
+					}
+				}
+			}
+			province_event = { id = vu_black_death.2 days = 30 }
+		}
+		else = {
+			vu_bd_aftermath = yes
+		}
+	}
+
+	option = {
+		name = vu_black_death.2.a
+	}
+}
+
+# The pestilence reaches us
+country_event = {
+	id = vu_black_death.3
+	title = vu_black_death.3.t
+	desc = vu_black_death.3.d
+	picture = VU_BD_GREAT_MORTALITY_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_country_modifier = vu_great_mortality }
+	}
+
+	immediate = {
+		hidden_effect = {
+			add_country_modifier = { name = vu_great_mortality duration = -1 }
+			if = {
+				limit = {
+					has_global_flag = vu_bd_great_mortality
+					NOT = { has_country_flag = vu_bd_struck_great_mortality }
+				}
+				set_country_flag = vu_bd_struck_great_mortality
+				if = {
+					limit = {
+						OR = {
+							religion_group = christian
+							religion_group = muslim
+						}
+					}
+					add_country_modifier = { name = vu_bd_shaken_faith duration = 7300 }
+				}
+				if = {
+					limit = { religion = catholic }
+					country_event = { id = vu_black_death.5 days = 90 random = 90 }
+				}
+				if = {
+					limit = {
+						religion_group = christian
+						any_owned_province = { has_province_modifier = jewish_population }
+					}
+					country_event = { id = vu_black_death.6 days = 120 random = 120 }
+				}
+			}
+		}
+	}
+
+	option = {
+		name = vu_black_death.3.a
+		custom_tooltip = vu_black_death.3.a.tt
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = vu_black_death.3.b
+		add_country_modifier = { name = vu_bd_sealed_gates duration = 1825 }
+		ai_chance = { factor = 40 }
+	}
+}
+
+# The pestilence passes
+country_event = {
+	id = vu_black_death.4
+	title = vu_black_death.4.t
+	desc = vu_black_death.4.d
+	picture = VU_BD_PESTILENCE_PASSES_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_modifier = vu_great_mortality
+		NOT = { any_owned_province = { vu_bd_is_infected = yes } }
+	}
+
+	immediate = {
+		hidden_effect = {
+			remove_country_modifier = vu_great_mortality
+		}
+	}
+
+	option = {
+		name = vu_black_death.4.a
+		if = {
+			limit = {
+				has_country_flag = vu_bd_struck_great_mortality
+				NOT = { has_country_flag = vu_bd_labour_shortage_done }
+			}
+			set_country_flag = vu_bd_labour_shortage_done
+			add_country_modifier = { name = vu_bd_labour_shortage duration = 10950 }
+			if = {
+				limit = { has_estate = estate_nobles }
+				add_estate_influence_modifier = { estate = estate_nobles desc = vu_bd_labour_shortage_estate influence = -10 duration = 10950 }
+			}
+			if = {
+				limit = { has_estate = estate_burghers }
+				add_estate_influence_modifier = { estate = estate_burghers desc = vu_bd_labour_shortage_estate influence = 5 duration = 10950 }
+			}
+			if = {
+				limit = { has_estate = estate_peasants }
+				add_estate_influence_modifier = { estate = estate_peasants desc = vu_bd_labour_shortage_estate influence = 10 duration = 10950 }
+			}
+		}
+	}
+}
+
+# The flagellants
+country_event = {
+	id = vu_black_death.5
+	title = vu_black_death.5.t
+	desc = vu_black_death.5.d
+	picture = VU_BD_FLAGELLANTS_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		religion = catholic
+	}
+
+	option = {
+		name = vu_black_death.5.a
+		add_papal_influence = 10
+		if = {
+			limit = { has_estate = estate_church }
+			add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		}
+		add_stability = -1
+		ai_chance = { factor = 50 }
+	}
+	option = {
+		name = vu_black_death.5.b
+		add_country_modifier = { name = vu_bd_flagellants duration = 3650 }
+		ai_chance = { factor = 50 }
+	}
+}
+
+# The persecution of the Jews
+country_event = {
+	id = vu_black_death.6
+	title = vu_black_death.6.t
+	desc = vu_black_death.6.d
+	picture = VU_BD_ACCUSATIONS_AGAINST_THE_JEWS_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		religion_group = christian
+		any_owned_province = { has_province_modifier = jewish_population }
+	}
+
+	option = {
+		name = vu_black_death.6.a
+		add_country_modifier = { name = vu_bd_royal_protection duration = 1825 }
+		if = {
+			limit = { has_estate = estate_jews }
+			add_estate_loyalty = { estate = estate_jews loyalty = 20 }
+		}
+		if = {
+			limit = { has_estate = estate_church }
+			add_estate_loyalty = { estate = estate_church loyalty = -10 }
+		}
+		capital_scope = {
+			if = {
+				limit = { NOT = { has_province_modifier = jewish_population } }
+				add_permanent_province_modifier = { name = jewish_population duration = -1 }
+			}
+		}
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 2
+				OR = {
+					tag = POL
+					tag = LIT
+				}
+			}
+		}
+	}
+	option = {
+		name = vu_black_death.6.b
+		every_owned_province = {
+			limit = { has_province_modifier = jewish_population }
+			remove_province_modifier = jewish_population
+		}
+		if = {
+			limit = { has_estate = estate_jews }
+			add_estate_loyalty = { estate = estate_jews loyalty = -30 }
+		}
+		add_prestige = -10
+		add_country_modifier = { name = vu_bd_lost_communities duration = 7300 }
+		ai_chance = { factor = 50 }
+	}
+}
+
+# The commons rise (Jacquerie, Ciompi, Peasants' Revolt)
+country_event = {
+	id = vu_black_death.7
+	title = vu_black_death.7.t
+	desc = vu_black_death.7.d
+	picture = VU_BD_COMMONS_RISE_eventPicture
+
+	trigger = {
+		has_country_modifier = vu_bd_labour_shortage
+		NOT = { has_country_flag = vu_bd_commons_rose }
+		num_of_cities = 3
+	}
+
+	mean_time_to_happen = {
+		months = 180
+		modifier = {
+			factor = 0.75
+			is_at_war = yes
+		}
+		modifier = {
+			factor = 0.75
+			NOT = { stability = 1 }
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = vu_bd_commons_rose
+		}
+	}
+
+	option = {
+		name = vu_black_death.7.a
+		set_country_flag = vu_bd_commons_crushed
+		random_owned_province = {
+			limit = { is_capital = no }
+			spawn_rebels = { type = anti_tax_rebels size = 2 }
+		}
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = { estate = estate_nobles loyalty = 10 }
+		}
+		ai_chance = { factor = 50 }
+	}
+	option = {
+		name = vu_black_death.7.b
+		add_country_modifier = { name = vu_bd_commons_concessions duration = 7300 }
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = { estate = estate_nobles loyalty = -10 }
+		}
+		if = {
+			limit = { has_estate = estate_burghers }
+			add_estate_loyalty = { estate = estate_burghers loyalty = 10 }
+		}
+		if = {
+			limit = { has_estate = estate_peasants }
+			add_estate_loyalty = { estate = estate_peasants loyalty = 15 }
+		}
+		ai_chance = { factor = 50 }
+	}
+}
+
+# A new outbreak (hidden; picks where it begins, ports first)
+country_event = {
+	id = vu_black_death.8
+	title = vu_black_death.8.t
+	desc = vu_black_death.8.d
+	picture = VU_BD_NEW_OUTBREAK_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_institution = enlightenment } #VU 2026-10-23: moved here from the scripted trigger vu_bd_recurrence_can_start - has_institution inside a scripted trigger failed validation at load
+	}
+
+	immediate = {
+		if = {
+			limit = { any_owned_province = { has_port = yes vu_bd_can_catch = yes } }
+			clr_global_flag = vu_bd_last_outbreak
+			set_global_flag = vu_bd_last_outbreak
+			random_owned_province = {
+				limit = { has_port = yes vu_bd_can_catch = yes }
+				vu_bd_infect = yes
+			}
+		}
+		else_if = {
+			limit = { any_owned_province = { vu_bd_can_catch = yes } }
+			clr_global_flag = vu_bd_last_outbreak
+			set_global_flag = vu_bd_last_outbreak
+			random_owned_province = {
+				limit = { vu_bd_can_catch = yes }
+				vu_bd_infect = yes
+			}
+		}
+	}
+
+	option = {
+		name = vu_black_death.8.a
+	}
+}
+
+# The end of the Black Death (the first wave is over everywhere)
+country_event = {
+	id = vu_black_death.9
+	title = vu_black_death.9.t
+	desc = vu_black_death.9.d
+	picture = VU_BD_END_OF_THE_BLACK_DEATH_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_black_death.9.a
+		custom_tooltip = vu_black_death.9.a.tt
+		hidden_effect = {
+			remove_country_modifier = vu_great_mortality
+			remove_country_modifier = vu_bd_shaken_faith
+			remove_country_modifier = vu_bd_flagellants
+			remove_country_modifier = vu_bd_royal_protection
+			remove_country_modifier = vu_bd_sealed_gates
+		}
+	}
+}
+
+# The plague returns (later outbreaks before 1600; after 1600 they pass without notice)
+country_event = {
+	id = vu_black_death.10
+	title = vu_black_death.10.t
+	desc = vu_black_death.10.d
+	picture = VU_BD_PLAGUE_RETURNS_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_country_modifier = vu_plague_returns }
+	}
+
+	immediate = {
+		hidden_effect = {
+			add_country_modifier = { name = vu_plague_returns duration = -1 }
+			set_country_flag = vu_bd_ever_struck
+		}
+	}
+
+	option = {
+		name = vu_black_death.10.a
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = vu_black_death.10.b
+		add_country_modifier = { name = vu_bd_sealed_gates duration = 1825 }
+		ai_chance = { factor = 40 }
+	}
+}
+# Prevention milestone 1
+country_event = {
+	id = vu_black_death.11
+	title = vu_black_death.11.t
+	desc = vu_black_death.11.d
+	picture = VU_BD_QUARANTINE_AT_RAGUSA_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_black_death.11.a
+		custom_tooltip = vu_black_death.11.a.tt
+	}
+}
+
+# Prevention milestone 2
+country_event = {
+	id = vu_black_death.12
+	title = vu_black_death.12.t
+	desc = vu_black_death.12.d
+	picture = VU_BD_FIRST_LAZARETTO_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_black_death.12.a
+		custom_tooltip = vu_black_death.12.a.tt
+	}
+}
+
+# Prevention milestone 3
+country_event = {
+	id = vu_black_death.13
+	title = vu_black_death.13.t
+	desc = vu_black_death.13.d
+	picture = VU_BD_BOARDS_OF_HEALTH_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_black_death.13.a
+		custom_tooltip = vu_black_death.13.a.tt
+	}
+}
+
+# Prevention milestone 4
+country_event = {
+	id = vu_black_death.14
+	title = vu_black_death.14.t
+	desc = vu_black_death.14.d
+	picture = VU_BD_ON_CONTAGION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_black_death.14.a
+		custom_tooltip = vu_black_death.14.a.tt
+	}
+}
+
+# Prevention milestone 5
+country_event = {
+	id = vu_black_death.15
+	title = vu_black_death.15.t
+	desc = vu_black_death.15.d
+	picture = VU_BD_CORDON_SANITAIRE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_black_death.15.a
+		custom_tooltip = vu_black_death.15.a.tt
+	}
+}

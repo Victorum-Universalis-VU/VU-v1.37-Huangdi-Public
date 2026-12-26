@@ -1,0 +1,42 @@
+#4310 - Harput
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kharput"
+is_city = yes
+
+#Province Culture
+culture = armenian
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = silk			#generic non-rich pasture trade good
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = A2Q
+controller = A2Q
+add_core = A2Q
+
+#Claimants
+add_core = ERE
+add_core = QAR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 			#Dev so low because of matching dev with vanilla levels, might have to revisit in the future because Armenian territory seems to really get nothing in base game.
+base_production = 4 
+base_manpower = 3 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = EGI controller = EGI add_core = EGI }

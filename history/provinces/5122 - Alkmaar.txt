@@ -1,0 +1,33 @@
+#5122 - Alkmaar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alkmaar"
+is_city = yes
+
+#Province Culture
+culture = ger_frisian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HOL
+controller = HOL
+add_core = HOL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

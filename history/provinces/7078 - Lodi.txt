@@ -1,0 +1,38 @@
+#7078 - Lodi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lodi"
+is_city = yes
+
+#Province Culture
+culture = lombard
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LOD
+controller = LOD
+add_core = LOD
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1315.1.1 = { controller = MLO owner = MLO add_core = MLO } # Massimiliano Sforza restored by the Swiss

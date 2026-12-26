@@ -1,0 +1,36 @@
+#7733 - Knin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Knin"
+is_city = yes
+
+#Province Culture
+culture = croatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CRO
+controller = CRO
+add_core = CRO
+
+#Claimants
+add_core = DAL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

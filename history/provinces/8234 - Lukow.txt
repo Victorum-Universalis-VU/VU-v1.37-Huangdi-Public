@@ -1,0 +1,33 @@
+#8234 - Lukow
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lukow"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POL
+controller = POL
+add_core = POL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

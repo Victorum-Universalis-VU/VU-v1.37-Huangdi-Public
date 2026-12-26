@@ -1,0 +1,29 @@
+# 9657 - PROV9657
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 508; reverts to Sphinxy's 1444 data below.
+
+owner = KSH
+controller = KSH
+add_core = KSH
+culture = kashmiri
+religion = hinduism
+capital = ""
+trade_goods = opium
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+
+#1444.1.1 = { discovered_by = indian }
+#discovered_by = indian_tech_group
+
+#1444.1.1 = { discovered_by = muslim }
+#discovered_by = muslim_tech_group
+
+#1444.1.1 = { discovered_by = ottoman }
+#discovered_by = ottoman_tech_group
+
+#1444.1.1 = { discovered_by = chinese }
+#discovered_by = chinese_tech_group
+
+1410.1.1 = { religion = shiite } #Converted to islam in early 15th century

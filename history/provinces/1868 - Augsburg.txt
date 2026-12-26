@@ -1,0 +1,39 @@
+#1868 - Augsburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Augsburg"
+is_city = yes
+
+#Province Culture
+culture = bavarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth	#fustians -Augsburg produced large quantities of woven goods, cloth and textiles.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AUG			#once again, major problems caused by (Paradox's?) confusion between Bishophrics and the Imperial Free Cities, need to fix this later
+controller = AUG
+add_core = AUG
+
+#Claimants
+add_core = AUF
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 13			#With a strategic location as intersection of trade routes to Italy, the Free Imperial City became a major trading center. 
+base_production = 12			#One of the 5 largest cities in the HRE in the late 15th century, and the 3rd largest by the late 17th century. Also one of the richest, as the headquaters of the preeminent banking families for all of Europe 
+base_manpower = 5
+
+#Commerce
+center_of_trade = 5

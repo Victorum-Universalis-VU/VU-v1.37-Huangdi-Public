@@ -1,0 +1,42 @@
+#2684 - Nias
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nias"
+
+#Province Culture
+culture = nias
+
+#Province Religion
+religion = hinduism #VU 2026-10-28: 1215 religion (1444: sunni)
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 2
+native_hostileness = 2
+
+# ===== 1444 START (VU 2026-10-28: religions of maritime South-East Asia in 1215 - Islam arrives later) =====
+1444.11.11 = {
+	religion = ugamo_malim
+	owner = TNH
+	controller = TNH
+	add_core = TNH
+}

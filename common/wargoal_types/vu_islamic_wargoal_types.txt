@@ -1,0 +1,57 @@
+# Islamic Subject & Vassalage System - Wargoal Types - Panthera
+
+vu_superiority_dawah_jihad = {
+	type = superiority
+	attacker = {
+		badboy_factor = 0.75
+		prestige_factor = 1.25
+		peace_cost_factor = 0.75
+		allowed_provinces = {
+			always = yes
+		}
+		peace_options = {
+			po_demand_provinces
+			po_change_religion
+			po_become_vassal
+			po_gold
+		}
+	}
+	defender = {
+		badboy_factor = 1.0
+		prestige_factor = 1.0
+		peace_cost_factor = 1.0
+		allowed_provinces = {
+			always = yes
+		}
+		peace_options = {
+			po_demand_provinces
+			po_release_vassals
+			po_gold
+		}
+	}
+	war_name = VU_ISLAMIC_DAWAH_JIHAD_WAR_NAME
+}
+
+# Wargoal for persistent close-range Force Islamic Tributary CB - Panthera
+vu_take_capital_force_islamic_tributary = {
+	type = take_capital
+	attacker = {
+		badboy_factor = 0.5
+		prestige_factor = 1.5
+		peace_cost_factor = 0.75
+		peace_options = {
+			po_gold
+			po_concede_defeat
+		}
+	}
+	defender = {
+		badboy_factor = 1.0
+		prestige_factor = 1.0
+		peace_cost_factor = 1.0
+		peace_options = {
+			po_demand_provinces
+			po_gold
+		}
+	}
+	war_name = TRIBUTARY_MISSION_WAR_NAME
+}

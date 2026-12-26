@@ -1,0 +1,36 @@
+#2396 - Mong Kawng
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Kawng"
+is_city = yes
+
+#Province Culture
+culture = kachin
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = jade
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MKA
+controller = MKA
+add_core = MKA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+#Commerce
+center_of_trade = 2

@@ -1,0 +1,33 @@
+#7211 - Wizajny
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wizajny"
+is_city = yes
+
+#Province Culture
+culture = yotvingian_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIT
+controller = LIT
+add_core = LIT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

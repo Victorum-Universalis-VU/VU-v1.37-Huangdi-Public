@@ -1,0 +1,59 @@
+#212 - Girona
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Girona"
+is_city = yes		# census of 1462, also includes the town of Figueres
+
+#Province Culture
+culture = catalan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine 			#also corks
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAT
+controller = CAT
+add_core = CAT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 3 
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Ciutadella de Roses
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+#History bu SF
+1413.1.1 = { 
+	revolt = { 
+		type = pretender_rebels 
+		size = 1 
+		leader = "Jaume d'Urgell" 
+	} 
+	controller = REB 
+}
+1444.11.11 = {
+    add_core = ARA
+}
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ARA
+}

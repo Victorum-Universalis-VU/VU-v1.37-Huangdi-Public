@@ -1,0 +1,8 @@
+#VU merge: Sphinxy's file was a copy of Jumla's (its capital and rulers).
+#Culture, religion and capital now follow its own 1444 capital province; the copied Jumla rulers are removed.
+government = monarchy
+add_government_reform = feudalism_reform
+technology_group = indian
+primary_culture = khas
+religion = hinduism
+capital = 9749

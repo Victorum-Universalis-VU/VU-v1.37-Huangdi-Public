@@ -1,0 +1,36 @@
+#8289 - Marinduque
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Boac"
+
+#Province Culture
+culture = filipino #VU 2026-10-29: was bicolano (duplicate of bikolano) - Marinduque speaks Tagalog
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 40
+native_ferocity = 2
+native_hostileness = 9
+
+ # Ferdinand Magellan

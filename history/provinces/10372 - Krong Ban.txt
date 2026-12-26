@@ -1,0 +1,46 @@
+#10372 - Krong Ban (split from 1823, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Krong Ban"
+is_city = yes
+
+#Province Culture
+culture = khmer
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = livestock
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+1444.11.11 = {
+	owner = YNG
+	controller = YNG
+	add_core = YNG
+	remove_core = KHM
+	culture = north_bahnaric
+	religion = khmer_loeu
+} # Sphinxy's VU China Alpha

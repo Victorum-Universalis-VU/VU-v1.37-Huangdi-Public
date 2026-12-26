@@ -1,0 +1,84 @@
+#VU 2026-11-02 (Modus: every mission we add gets its own icon) - own icons of the Scotland 1215-1424 medieval missions (missions/RB_Scottish_Missions.txt).
+#PLACEHOLDERS: copies of the old icons - overwrite each file with Modus art (GFX to-do).
+spriteTypes = {
+	spriteType = {
+		name = "vu_mission_sco_med_treaty_of_york"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_treaty_of_york.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_golden_age"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_golden_age.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_declaration_of_arbroath"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_declaration_of_arbroath.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_restore_royal_authority"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_restore_royal_authority.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_the_battle_of_largs"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_the_battle_of_largs.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_the_treaty_of_perth"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_the_treaty_of_perth.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_bruce_in_ireland"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_bruce_in_ireland.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_the_gaelic_bond"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_the_gaelic_bond.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_the_great_cause"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_the_great_cause.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_william_wallace"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_william_wallace.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_robert_the_bruce"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_robert_the_bruce.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_bannockburn"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_bannockburn.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_the_northern_earldoms"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_the_northern_earldoms.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_master_of_the_highlands"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_master_of_the_highlands.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_friendship_with_norway"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_friendship_with_norway.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_the_herring"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_the_herring.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_the_royal_burghs"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_the_royal_burghs.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_wool_and_hides"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_wool_and_hides.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_treaty_with_france"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_treaty_with_france.dds"
+	}
+	spriteType = {
+		name = "vu_mission_sco_med_the_flemish_staple"
+		texturefile = "gfx/interface/missions/vu_missions/scotland_medieval/vu_mission_sco_med_the_flemish_staple.dds"
+	}
+}

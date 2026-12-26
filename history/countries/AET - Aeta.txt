@@ -1,0 +1,27 @@
+#AET - Aeta
+government = republic
+technology_group = chinese
+primary_culture = ibanag
+capital = 3551 #Itawat
+religion = animism
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the collective oligarchic elder council
+    # system mapped to your City-State/Oligarchy standard (Rank 3).
+    # Instantiating line 4 of your master reference matrix:
+    add_government_reform = oligarchy_reform
+    government_rank = 3 # City_State / Oligarchy Tier
+
+    historical_rival = PGS # Pangasinan / Aggressive neighboring Luzon trade principality
+    historical_rival = TDO # Tondo / Competitive maritime commercial hub contesting littoral waters
+    historical_friend = BEI # Brunei / Distant traditional Islamic maritime trading anchor block
+
+    monarch = {
+        name = "Council of Elders"
+        adm = 2
+        dip = 2
+        mil = 2
+        regent = yes
+    }
+}

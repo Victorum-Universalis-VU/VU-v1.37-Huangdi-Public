@@ -1,0 +1,47 @@
+#2978 - Arezzo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Arezzo" 
+is_city = yes # Estimated 
+
+#Province Culture
+culture = tuscan 
+
+#Province Religion
+religion = catholic 
+
+#Province Trade Goods
+trade_goods = livestock #chianina cattle, could also be glass for Pottery
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ARE
+controller = ARE
+add_core = ARE
+
+#Imperial Status
+hre = yes 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 5
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1384.1.1 = {
+	controller = ARE
+	owner = ARE
+	add_core = ARE
+}

@@ -1,0 +1,40 @@
+#4823 - Jarai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kon Tum"
+is_city = yes
+
+#Province Culture
+culture = north_bahnaric
+
+#Province Religion
+religion = khmer_loeu
+
+#Province Trade Goods
+trade_goods = tea
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JAR
+controller = JAR
+add_core = JAR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+1444.11.11 = {
+	owner = HRI
+	controller = HRI
+	add_core = HRI
+	remove_core = JAR
+}

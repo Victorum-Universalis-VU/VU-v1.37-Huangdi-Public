@@ -1,0 +1,50 @@
+#SAS - Sasanian
+government = monarchy
+primary_culture = persian
+religion = zoroastrian
+technology_group = persian_tech_group
+unit_type = muslim
+capital = 6628 #Gharbi
+add_army_professionalism = 0.05
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initialising a highly prestigious Restoration timeline
+    # for the Zoroastrian Empire. Deploying your premium Rank 9 Shahanshahdom matrix asset.
+    # Instantiating line 29 of your master reference matrix:
+    add_government_reform = vu_persian_shahenshahdom_reform
+    government_rank = 9 # Empire / Shahanshahdom Tier
+
+    historical_rival = K4W # Khwarazm / Aggressive eastern Persianate competitive superpower block
+    historical_rival = RUM # Sultanate of Rum / Anatolian rival competing for Middle Eastern dominance
+    historical_friend = ABA # Abbasids / Tense but stabilized dynastic border truce balance
+
+    monarch = {
+        name = "Yazdegerd"
+        monarch_name = "Yazdegerd IV"
+        dynasty = "Sasanian"
+        birth_date = 1170.1.1
+        adm = 5 # Masterful state restorer who heavily rebuilt ancient fire temples and administrative registries
+        dip = 4 # Shrewd high-stakes diplomat balancing relationships with silk road merchant leagues
+        mil = 5 # Legendary frontline military commander who heavily modernized the heavy cataphract vanguard
+    }
+    heir = {
+        name = "Khosrow"
+        monarch_name = "Khosrow VI"
+        dynasty = "Sasanian"
+        birth_date = 1198.1.1
+        death_date = 1260.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    leader = {
+        name = "Yazdegerd Sasanian"
+        type = general
+        manuever = 4 # Superb operational navigation through local Iranian plateaus, mountain tracks, and dry dales
+        fire = 1
+        shock = 5 # Elite shock tactical commander specialized in devastating heavy heavy cavalry vanguard charges
+        siege = 3
+    }
+}

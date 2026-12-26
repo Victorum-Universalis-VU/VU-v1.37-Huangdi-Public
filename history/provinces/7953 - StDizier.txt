@@ -1,0 +1,42 @@
+#7953 - StDizier
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "St. Dizier"			#Also Brienne
+is_city = yes
+
+#Province Culture
+culture = lorraine_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = CHP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = CHP controller = CHP add_core = CHP } # Countship of Champagne - By San Felipe
+1444.11.11 = { owner = FRA controller = FRA add_core = FRA } # Part of the Royal French Domain - By San Felipe

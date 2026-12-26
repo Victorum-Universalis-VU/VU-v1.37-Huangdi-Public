@@ -1,0 +1,42 @@
+#139 - Hum
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mostar"	# Unofficial capital of Herzegovina
+is_city = yes
+
+#Province Culture
+culture = serbian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HRZ
+controller = HRZ
+add_core = HRZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 2 
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = SER controller = SER add_core = SER } # Serbian territorial lands - By San Felipe
+1444.11.11 = { owner = HRZ controller = HRZ add_core = HRZ } # Herzegovina territorial lands - By San Felipe

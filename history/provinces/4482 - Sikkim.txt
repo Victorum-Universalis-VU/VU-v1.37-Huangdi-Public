@@ -1,0 +1,43 @@
+#4482 - Sikkim
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Yuksom"
+is_city = yes
+
+#Province Culture
+culture = dzongkha
+
+#Province Religion
+religion = kirat_mundhum
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LWA
+controller = LWA
+add_core = LWA
+
+#Claimants
+add_core = SKK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+#1789 #Gorkha
+
+1444.11.11 = {
+	owner = SKK
+	controller = SKK
+} # VU revert to 1444 (Sphinxy China)

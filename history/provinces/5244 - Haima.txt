@@ -1,0 +1,41 @@
+#5244 - Haima
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hayma"			
+is_city = yes
+
+#Province Culture
+culture = omani_culture
+
+#Province Religion
+religion = ibadi
+
+#Province Trade Goods
+trade_goods = horses			
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OMA
+controller = OMA
+add_core = OMA
+
+#Claimants
+add_core = R4S
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

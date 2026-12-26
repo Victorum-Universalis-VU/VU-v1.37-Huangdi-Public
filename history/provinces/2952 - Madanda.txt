@@ -1,0 +1,33 @@
+#2952 - Madanda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Madanda"
+is_city = yes
+
+#Province Culture
+culture = shona
+
+#Province Religion
+religion = mhondoro
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZIM
+controller = ZIM
+add_core = ZIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 2  
+base_production = 2

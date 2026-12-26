@@ -1,0 +1,43 @@
+#SGA - Sambia
+government = theocracy
+add_government_reform = church_of_baltics_bishopric_reform
+government_rank = 3 #Bishopric
+primary_culture = prussian
+add_accepted_culture = latvian
+religion = catholic
+#technology_group = western
+technology_group = scandinavian_tech_group
+unit_type = western
+historical_friend = TEU
+capital = 7833
+
+1442.1.1 = {		#Exact date is unknown.
+	monarch = {
+		name = "Nikolaus"
+		dynasty = "Schlotterkopf"
+		birth_date = 1400.1.1	#Absolutely no info on when he's born, I put this date because it makes more or less sense.
+		adm = 2			#No info.		
+		dip = 2			#No info.
+		mil = 2			#No info.
+	}
+}
+
+#History by DM
+1215.5.3 = {
+	# The Bishopric of Sambia was founded in 1243 by William of Modena, AFTER the Teutonic
+	# conquest. In 1215 this is pagan tribal land -- the Prussian Crusade does not begin
+	# until 1230. The undated block above is the 1444 truth and is restored below.
+	government = monarchy
+	add_government_reform = vu_unlocked_baltic_pagan_chiefdom_reform
+	government_rank = 1 #Lordship - a pagan tribal chiefdom
+	religion = baltic_pagan_reformed
+}
+
+1444.11.11 = {
+	# Restore the 1444 truth: a Catholic see under the Teutonic Order (TEU -> SGA runs
+	# from 1444.1.1 in Baltic_alliances.txt).
+	government = theocracy
+	add_government_reform = church_of_baltics_bishopric_reform
+	set_government_rank = 3
+	religion = catholic
+}

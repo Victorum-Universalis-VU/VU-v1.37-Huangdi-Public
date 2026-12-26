@@ -1,0 +1,9 @@
+#VU merge: Sphinxy's file was a copy of Derge's (its capital and rulers).
+#Culture, religion and capital now follow its own 1444 capital province; the copied Derge rulers are removed.
+government = tribal
+add_government_reform = life_on_the_plateau_reform
+primary_culture = dzongkha
+religion = bon
+technology_group = chinese
+capital = 9890
+government_rank = 1

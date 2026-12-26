@@ -1,0 +1,16 @@
+name = "The Mongol Conquest of the Jin"
+war_goal = {
+	type = annex_country
+	casus_belli = cb_annex
+	tag = JIN
+}
+
+1211.1.1 = {
+	add_attacker = KHA
+	add_defender = JIN
+}
+1234.2.9 = {
+	# Fall of the Jin - Mongols destroy the dynasty (Caizhou 1234)
+	rem_attacker = KHA
+	rem_defender = JIN
+}

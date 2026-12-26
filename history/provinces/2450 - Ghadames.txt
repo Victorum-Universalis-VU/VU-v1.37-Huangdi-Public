@@ -1,0 +1,33 @@
+#2450 - Ghadames
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Remada"			#Not actually formed until the French colonial period, but what can one do? This is the only real settlement I can find even in modern times within the borders of this province, now a national park for the most part.
+is_city = yes
+
+#Province Culture
+culture = libyan_berber_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GHD
+controller = GHD
+add_core = GHD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1  
+base_production = 1 
+base_manpower = 1 

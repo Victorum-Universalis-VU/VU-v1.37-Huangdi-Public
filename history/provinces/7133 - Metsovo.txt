@@ -1,0 +1,43 @@
+#7133 - Metsovo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Metsovo"
+is_city = yes
+
+#Province Culture
+culture = aromanian_culture			#Major Aromanian center
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wool			#very rough terrain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = EPI
+controller = EPI
+add_core = EPI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR add_core = BYZ } # Turkish territorial lands - By San Felipe

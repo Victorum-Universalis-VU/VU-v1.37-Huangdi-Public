@@ -1,0 +1,454 @@
+# VU 2026-10-23: removed 47 statements + 2 event hooks (610, japan.1) + an emptied on_abandon_colony that were exact copies of ones in 00_on_actions.txt (they ran twice on every owner/trade-good change). Backup: scratchpad vu_trade_on_actions.before_dedupe.txt
+#When adding effects directly in on_actions always consider if it would be best to do so through a scripted effect. on_actions with a lot of script in them are harder to get an overview of.
+
+# ROOT = province, FROM = country
+on_diplomatic_annex = {
+	FROM = {
+		update_goods_subjects_province = { GOODS = copper }
+		update_goods_subjects_province = { GOODS = tin }
+		update_goods_subjects_province = { GOODS = iron }
+		update_goods_subjects_province = { GOODS = zinc }
+		update_goods_subjects_province = { GOODS = lead }
+		update_goods_subjects_province = { GOODS = glass }
+		update_goods_subjects_province = { GOODS = tobacco }
+		update_goods_subjects_province = { GOODS = cocoa }
+	}
+}
+
+on_trade_good_changed = {
+	
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = wine_bonus_prod
+				has_province_modifier = grain_bonus_prod
+				has_province_modifier = beer_modifier_bonus
+				has_province_modifier = cider_modifier_bonus
+				has_province_modifier = honey_modifier_bonus
+			}
+			FROM = { has_reform = monastic_breweries_reform }
+			NOT = { owner = { has_reform = monastic_breweries_reform } }
+		}
+		remove_province_modifier = wine_bonus_prod
+		remove_province_modifier = grain_bonus_prod
+		remove_province_modifier = beer_modifier_bonus
+		remove_province_modifier = cider_modifier_bonus
+		remove_province_modifier = honey_modifier_bonus
+	}
+	
+	if = {
+		limit = {
+			trade_goods = wine
+			OR = {
+				has_province_modifier = grain_bonus_prod
+				has_province_modifier = beer_modifier_bonus
+				has_province_modifier = cider_modifier_bonus
+				has_province_modifier = honey_modifier_bonus
+			}
+		}
+		remove_province_modifier = grain_bonus_prod
+		remove_province_modifier = beer_modifier_bonus
+		remove_province_modifier = cider_modifier_bonus
+		remove_province_modifier = honey_modifier_bonus
+		
+		add_province_modifier = { 
+			name = wine_bonus_prod
+			duration = -1
+			hidden = yes
+		}
+	}
+	
+	if = {
+		limit = {
+			trade_goods = grain
+			OR = {
+				has_province_modifier = wine_bonus_prod
+				has_province_modifier = beer_modifier_bonus
+				has_province_modifier = cider_modifier_bonus
+				has_province_modifier = honey_modifier_bonus
+			}
+		}
+		remove_province_modifier = wine_bonus_prod
+		remove_province_modifier = beer_modifier_bonus
+		remove_province_modifier = cider_modifier_bonus
+		remove_province_modifier = honey_modifier_bonus
+		
+		add_province_modifier = { 
+			name = grain_bonus_prod
+			duration = -1
+			hidden = yes
+		}
+	}
+
+	if = {
+		limit = {
+			trade_goods = cider
+			OR = {
+				has_province_modifier = wine_bonus_prod
+				has_province_modifier = honey_modifier_bonus
+				has_province_modifier = grain_bonus_prod
+			}
+		}
+		remove_province_modifier = wine_bonus_prod
+		remove_province_modifier = grain_bonus_prod
+		remove_province_modifier = honey_modifier_bonus
+		
+		add_province_modifier = { 
+			name = cider_modifier_bonus
+			duration = -1
+			hidden = yes
+		}
+	}
+
+	if = {
+		limit = {
+			ROOT = {
+				has_province_flag = has_copper_mine
+				NOT = { trade_goods = copper }
+			}
+		}
+		ROOT = { change_trade_goods = copper }
+	}
+	if = {
+		limit = {
+			ROOT = {
+				has_province_flag = has_tin_mine
+				NOT = { trade_goods = tin }
+			}
+		}
+		ROOT = { change_trade_goods = tin }
+	}
+	if = {
+		limit = {
+			ROOT = {
+				has_province_flag = has_zinc_mine
+				NOT = { trade_goods = zinc }
+			}
+		}
+		ROOT = { change_trade_goods = zinc }
+	}
+	if = {
+		limit = {
+			ROOT = {
+				has_province_flag = has_iron_mine
+				NOT = { trade_goods = iron }
+			}
+		}
+		ROOT = { change_trade_goods = iron }
+	}
+	if = {
+		limit = {
+			ROOT = {
+				has_province_flag = has_lead_mine
+				NOT = { trade_goods = lead }
+			}
+		}
+		ROOT = { change_trade_goods = lead }
+	}
+
+}
+
+on_province_owner_change = {
+
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = wine_bonus_prod
+				has_province_modifier = grain_bonus_prod
+				has_province_modifier = beer_modifier_bonus
+				has_province_modifier = cider_modifier_bonus
+				has_province_modifier = honey_modifier_bonus
+			}
+			FROM = { has_reform = monastic_breweries_reform }
+			NOT = { owner = { has_reform = monastic_breweries_reform } }
+		}
+		remove_province_modifier = wine_bonus_prod
+		remove_province_modifier = grain_bonus_prod
+		remove_province_modifier = beer_modifier_bonus
+		remove_province_modifier = cider_modifier_bonus
+		remove_province_modifier = honey_modifier_bonus
+	}
+	
+	if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_province_modifier = wine_bonus_prod
+					has_province_modifier = grain_bonus_prod
+					has_province_modifier = beer_modifier_bonus
+					has_province_modifier = cider_modifier_bonus
+					has_province_modifier = honey_modifier_bonus
+				}
+			}
+			owner = { has_reform = monastic_breweries_reform }
+			NOT = { FROM = { has_reform = monastic_breweries_reform } }
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					trade_goods = wine
+				}
+				add_province_modifier = { 
+					name = wine_bonus_prod
+					duration = -1
+					hidden = yes
+				}
+			}
+			if = {
+				limit = {
+					trade_goods = grain
+				}
+				add_province_modifier = { 
+					name = grain_bonus_prod
+					duration = -1
+					hidden = yes
+				}
+			}
+			if = {
+				limit = {
+					trade_goods = beer
+				}
+				add_province_modifier = { 
+					name = beer_modifier_bonus
+					duration = -1
+					hidden = yes
+				}
+			}
+			if = {
+				limit = {
+					trade_goods = cider
+				}
+				add_province_modifier = { 
+					name = cider_modifier_bonus
+					duration = -1
+					hidden = yes
+				}
+			}
+			if = {
+				limit = {
+					trade_goods = apiculture
+				}
+				add_province_modifier = { 
+					name = honey_modifier_bonus
+					duration = -1
+					hidden = yes
+				}
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			owner = {
+				NOT = { culture_group = root }
+				has_estate_privilege = estate_church_one_faith_one_culture
+			}
+			has_owner_accepted_culture = no
+			NOT = { has_province_modifier = estate_church_false_culture }
+		}
+		add_province_modifier = {
+			name = estate_church_false_culture
+			duration = -1
+		}
+	}
+
+	###cannon_foundry
+
+	###metalworking_workshop
+	
+	###munition_factory
+	
+	###spectacle_factory
+
+	###cigars_factory
+
+	###chocolate_factory
+
+	###steam_engine_manu
+
+}
+
+on_dip_development = {
+	
+	if = {
+		limit = {
+			OR = {
+				trade_goods = copper
+				trade_goods = tin
+				trade_goods = iron
+				trade_goods = zinc
+				trade_goods = lead
+				trade_goods = glass
+				trade_goods = cocoa
+				trade_goods = tobacco
+			}
+		}
+		if = {
+			limit = { 
+				NOT = { has_province_modifier = import_from_subjects_modifier } 
+			}
+			owner = {
+				country_event = { 
+					id = New_TradeGood_Events.2
+					days = 1
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_province_modifier = import_from_subjects_modifier
+			}
+			owner = {
+				country_event = { 
+					id = New_TradeGood_Events.2
+					days = 4
+				}
+				overlord = { 
+					country_event = { 
+						id = New_TradeGood_Events.2
+						days = 4
+					}
+				}
+			}
+			if = {
+				limit = { trade_goods = copper  }
+				update_goods_subjects = { GOODS = copper }
+			}
+			else_if = {
+				limit = { trade_goods = tin  }
+				update_goods_subjects = { GOODS = tin }
+			}
+			else_if = {
+				limit = { trade_goods = iron  }
+				update_goods_subjects = { GOODS = iron }
+			}
+			else_if = {
+				limit = { trade_goods = lead }
+				update_goods_subjects = { GOODS = lead }
+			}
+			else_if = {
+				limit = { trade_goods = zinc  }
+				update_goods_subjects = { GOODS = zinc }
+			}
+			else_if = {
+				limit = { trade_goods = glass  }
+				update_goods_subjects = { GOODS = glass }
+			}
+			else_if = {
+				limit = { trade_goods = cocoa  }
+				update_goods_subjects = { GOODS = cocoa }
+			}
+			else_if = {
+				limit = { trade_goods = tobacco  }
+				update_goods_subjects = { GOODS = tobacco }
+			}
+		}
+	}
+}
+
+
+on_colonist_boosting_colony = {
+    # Commented out to avoid clash with Colonization Menace System (vu_colonization_menace_effects.txt) - Panthera
+    #hidden_effect = {
+    #    if = {
+    #        limit = {
+    #            # Shifting scope to country to handle tag exclusions
+    #            owner = {
+    #                NOT = {
+    #                    tag = RUS
+    #                    tag = TZR
+    #                }
+    #            }
+    #            NOT = {
+    #                OR = {
+    #                    superregion = tartary_superregion
+    #                    region = russia_region
+    #                    region = ural_region
+    #                }
+    #            }
+    #            OR = {
+    #                religion = noreligion
+    #                #test if colonists outnumber natives
+    #                variable_arithmetic_trigger = {
+    #                    custom_tooltip = colonysize_is_larger_than_nativesize_tt
+    #                    export_to_variable = {
+    #                        which = vab_colonysize
+    #                        value = trigger_value:colonysize
+    #                    }
+    #                    export_to_variable = {
+    #                        which = vab_nativesize
+    #                        value = trigger_value:native_size
+    #                    }
+    #                    check_variable = {
+    #                        which = vab_colonysize
+    #                        which = vab_nativesize
+    #                    }
+    #                }
+    #                is_in_capital_area = yes
+    #                OR = {
+    #                    continent = north_america
+    #                    continent = south_america
+    #                    continent = new_world
+    #                }
+    #                NOT = {
+    #                    has_dlc = "Dharma"
+    #                    has_dlc = "Wealth of Nations"
+    #                }
+    #            }
+    #        }
+    #        # explicit owner scope ensures 'FROM' country religion maps properly
+    #        change_religion = owner
+    #    }
+    #    if = {
+    #        limit = {
+    #            # Shifting scope to country to handle tag exclusions
+    #            owner = {
+    #                NOT = {
+    #                    tag = RUS
+    #                    tag = TZR
+    #                }
+    #            }
+    #            NOT = {
+    #                OR = {
+    #                    superregion = tartary_superregion
+    #                    region = russia_region
+    #                    region = ural_region
+    #                }
+    #            }
+    #            OR = {
+    #                culture = noculture
+    #                #test if colonists outnumber natives
+    #                variable_arithmetic_trigger = {
+    #                    custom_tooltip = colonysize_is_larger_than_nativesize_tt
+    #                    export_to_variable = {
+    #                        which = vab_colonysize
+    #                        value = trigger_value:colonysize
+    #                    }
+    #                    export_to_variable = {
+    #                        which = vab_nativesize
+    #                        value = trigger_value:native_size
+    #                    }
+    #                    check_variable = {
+    #                        which = vab_colonysize
+    #                        which = vab_nativesize
+    #                    }
+    #                }
+    #                is_in_capital_area = yes
+    #                OR = {
+    #                    continent = north_america
+    #                    continent = south_america
+    #                    continent = new_world
+    #                }
+    #                NOT = {
+    #                    has_dlc = "Dharma"
+    #                    has_dlc = "Wealth of Nations"
+    #                }
+    #            }
+    #        }
+    #        # explicit owner scope ensures 'FROM' country culture maps properly
+    #        change_culture = owner
+    #        change_original_culture = owner
+    #    }
+    #}
+    
+}

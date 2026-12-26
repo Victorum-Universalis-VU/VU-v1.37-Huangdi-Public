@@ -1,0 +1,44 @@
+#1979 - Faroes
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Torshavn"
+is_city = yes
+
+#Province Culture
+culture = faroese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = whaling	# Strong whaling culture controversial up to this day
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOR
+controller = NOR
+add_core = NOR 
+
+#Claimants
+add_core = FAR 
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}

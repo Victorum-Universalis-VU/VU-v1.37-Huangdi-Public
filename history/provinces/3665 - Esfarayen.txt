@@ -1,0 +1,41 @@
+#3665 - Esfarayen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Esfarayen"
+is_city = yes
+
+#Province Culture
+culture = horasanli
+
+#Province Religion
+religion = shiite		#khorasani turks followed shia
+
+#Province Trade Goods
+trade_goods = saffron	#3rd trade good important in the area besides carpet and wine which is nearby
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = TIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = KHO controller = KHO add_core = KHO }

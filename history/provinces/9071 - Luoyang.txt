@@ -1,0 +1,28 @@
+# 9071 - Luoyang
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 669; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+add_core = MIN
+culture = chimin
+religion = taoism
+capital = "Luoyang"
+trade_goods = fish
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 6
+is_city = yes
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = MIN
+	remove_core = SNG
+	culture = mindong
+	religion = mahayana
+} # VU revert to 1444 (Sphinxy China)

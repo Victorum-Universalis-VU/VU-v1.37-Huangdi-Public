@@ -1,0 +1,38 @@
+#4707 - Rosenheim
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wasserburg"
+is_city = yes
+
+#Province Culture
+culture = bavarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = salt #Bad Reichenhall
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BAV
+controller = BAV
+add_core = BAV
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = ING controller = ING add_core = ING } # the Wittelsbach partition of 1392 -- Bavaria was ONE duchy in 1215

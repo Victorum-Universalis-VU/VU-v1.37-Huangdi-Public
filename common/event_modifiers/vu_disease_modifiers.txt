@@ -1,0 +1,26 @@
+# VU diseases - Influenza (random_event.23/.24), Smallpox (5026), Sweating Sickness (877) in events/RandomEvents.txt
+
+vu_influenza = {
+	local_tax_modifier = -0.25
+	local_manpower_modifier = -0.25
+	local_production_efficiency = -0.10
+}
+vu_influenza_quarantine = {
+	province_trade_power_modifier = -0.25
+	local_tax_modifier = -0.10
+}
+vu_smallpox = {
+	local_manpower_modifier = -0.25
+	local_tax_modifier = -0.10
+}
+vu_smallpox_isolated = {
+	local_manpower_modifier = -0.10
+}
+vu_variolation = {
+	local_manpower_modifier = 0.05
+}
+vu_sweating_sickness = {
+	local_tax_modifier = -0.20
+	local_manpower_modifier = -0.20
+	local_unrest = 2
+}

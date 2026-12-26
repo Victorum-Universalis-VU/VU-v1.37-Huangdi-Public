@@ -1,0 +1,38 @@
+#3679 - Khodabandeh
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Qeydar"
+is_city = yes
+
+#Province Culture
+culture = azerbaijani
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = lead 		#notable Lead and zinc deposits, going for lead since zinc is in province nearby
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1442.1.1 = { owner = QOM controller = QOM add_core = QOM } #Death of Yusuf Khwaja, governor of Rayy. Appointment of Sultan Muhammad b. Baysunghur as governor of northern Iran.

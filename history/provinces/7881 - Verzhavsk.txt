@@ -1,0 +1,33 @@
+#7881 - Verzhavsk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Verzhavsk"
+is_city = yes
+
+#Province Culture
+culture = byelorussian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SMO
+controller = SMO
+add_core = SMO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 1

@@ -1,0 +1,503 @@
+﻿l_english:
+ #Quonton
+ hoy: "Hoy"
+ hoyDESCR: "A hoy is a small sloop-rigged coasting ship or a heavy barge used for freight, usually with a burthen of about 60 tons."
+ #
+ hulk: "Hulk"
+ hulkDESCR: "A hulk or 'holk' is a type of ship used mostly for transports, primarily as a river or canal boat, with limited potential for coastal cruising."
+ #
+ knarr: "Knarr"
+ knarrDESCR: "A Knarr is a type of Norse merchant ship used by the Scandinavians for long sea voyages. It is also a wide-hulled cargo ship operating with small crews and used primarily for trading whilst being shorter in legnth overall to a longship."
+ #
+ #Units missing loc
+ chinese_archer: "East Asian Archer"
+ armored_horse: "Armored Horse"
+ western_hussar: "Western Hussar"
+ western_hussarDESCR: "A more modern version of the Hussar class of light cavalry, originating in Central Europe during the 15th and 16th centuries."
+ #
+ western_line_infantry: "Western Line Infantry"
+ western_line_infantryDESCR: "Maurice of Nassau & Gustavus Adolphus are generally credited as the pioneers of the Western Line Infantryman, while Turenne and Montecuccoli are closely associated with post-1648 development of Linear Infantry Tactics. For both battle and parade drill, Western Line Infantry formations consist of two to four ranks of foot soldiers drawn up side by side in rigid alignment, thereby maximizing the formations effectiveness and firepower."
+ #
+ western_square: "Western Square"
+ western_squareDESCR: "The Western Square, also known as a hollow square, is a combat formation in which infantry units are formed in close order, usually when threatened with cavalry attacks. Traditionally, infantry units would form standard lines in order to advance on the battlefield, with the aim of unleashing a powerful volley towards the enemy at the end. Although effective in the latter, this form of maneuver made infantry lines vulnerable to more nimble cavalry, which could sweep around the flanks of the formation and attack from the undefended rear or burst through the line, with much the same effect. By arranging the unit so that there was no undefended rear, a commander could organise an effective defense against a cavalry attack at any given location on the battlefield, thus driving them back or detering any cavalry attacks to begin with."
+ #
+ #Japanese infantry units missing locs
+ japanese_spearmen: "Yari Ashigaru"
+ japanese_spearmenDESCR: "These infantry units carry the traditionally-made Yari spear, a Japanese blade in the form of a spear or more specifically a straight-headed spear blade derived from a design of Chinese origin."
+ #
+ japanese_longspear: "Naginata Ashigaru"
+ japanese_longspearDESCR: "These infantry units carry a metal and wooden polearm pointed with a traditionally-made Japanese curved blade known as a Naginata. A preferred choice of weapon by warrior monks and peasant levies a like."
+ #
+ japanese_foot_samurai: "Katana Ashigaru"
+ japanese_foot_samuraiDESCR: "Consisting of either landed and peasant levies, these infantry men usually yielded a Katana or Samurai sword, a swift and silent smooth blade deadly during close combat, especially in the hands of fearless disciplined and well-trained individuals."
+ #
+ japanese_arquebusier: "Tanegashima Arquebus Infantry"
+ japanese_arquebusierDESCR: "Armed with the Japanese Tangashima rifle, a variant design of the Portuguese and Dutch Arquebus, these units were often employed in Japanese feudal armies during the 15th and towards the end of the 16th centuries during the Sengoku Jidai or 'Warring States' period."
+ #
+ japanese_banner: "Tanegashima Matchlock Infantry"
+ japanese_bannerDESCR: "Armed with Matchlock rifles, a modern variant of the Tanegashima Arquebus, these infantry men became a more common sight during the mid 16th centuryn as artisinal gun manufactury started to really kick off in Japan."
+ #
+ japanese_mass_infantry: "Tanegashima Musket Infantry"
+ japanese_mass_infantryDESCR: "Forming the later backbone of Samurai armies, these infantry men were armed with Muskets, a slightly moder variant of previous Tanegashima Matchlock rifles."
+ #
+ japanese_musketeer: "Tanegashima Flintlock Infantry"
+ japanese_musketeerDESCR: "The Rangaku process took western made guns, examined them and then manufactured Japanese variants leading to the development and creation of Tanegashima Flintlock rifles."
+ #
+ reformed_japanese_musketeer: "Tanegashima Breechloader Infantry"
+ reformed_japanese_musketeerDESCR: "These Line Infantry men arrived in battle carrying with them 'Geweer'-style smoothbore rifles, which (although rather ancient in design) had an effective killing range of about 50 metres and a firing rate of two rounds per minute. A rather laclustre design in comparison to Western variants but still an improvement to previous rifle designs."
+ #
+ emperors_guard: "Tanegashima Bolt-Action Infantry"
+ emperors_guardDESCR: "These Infantry men arrived on the battlefield carrying with them upgraded variants of the 'Gweer'-style rifle, which greatly improved the effectiveness and killing range of these units."
+ #
+ #Japanese cavalry units missing locs
+ japanese_skrimish_cavalry: "Ashigaru Spear Cavalry"
+ japanese_skrimish_cavalryDESCR: "These cavalry units carry the traditionally-made Yari spear, a Japanese blade in the form of a spear or more specifically a straight-headed spear blade derived from a design of Chinese origin."
+ #
+ japanese_horse_archer: "Ashiagaru Horse Archers"
+ japanese_horse_archerDESCR: "These cavalry units carry a traditionally-made Japanese longbow known as a Yumi as their primary weapon alongside their Katanas, charging at their enemies before pulling on their bows and releasing a deadly hail of missiles."
+ #
+ japanese_warrior_monk: "Warrior Monk"
+ japanese_warrior_monkDESCR: "These very devout Monks and or holy men carry a metal and wood polearm pointed with a traditionally-made Japanese curved blade known as a Naginata. A preferred choice of weaponry that is considered deadly in the hands of well trained and disciplined individuals."
+ #
+ japanese_warrior_monk_archer: "Warrior Monk Archer"
+ japanese_warrior_monk_archerDESCR: "These Monks riding on hose back carry a traditionally-made Japanese longbow known as a Yumi as their primary weapon alongside their Nagitanas, charging at their enemies before pulling on their bows and releasing a deadly hail of missiles."
+ #
+ japanese_charge_cavalry: "Ashigaru Charge Cavalry"
+ japanese_charge_cavalryDESCR: "These cavalry units carry the traditionally-made Yari spear, a Japanese blade in the form of a spear or more specifically a straight-headed spear blade derived from a design of Chinese origin."
+ #
+ japanese_banner_cavalry: "Ashigaru Banner Cavalry"
+ japanese_banner_cavalryDESCR: "."
+ #
+ japanese_dragoon: "Bajo-zutsu Cavalry"
+ japanese_dragoonDESCR: "These cavalry units carry Bajo-zutsu guns, a Japanese version of the European flintlock rifle. These units employ a ride up and shoot tactic, getting close up to their enemies, aiming and then firing en-masse."
+ #
+ reformed_japanese_cavalry: "Odachi Cavalry"
+ reformed_japanese_cavalryDESCR: "These cavalry men entered battle wielding Katanas or Odachi sabres, utilising a swift charge tactic where they would scream and shout before slicing off the heads and limbs of unlucky Ashigarus that got in their way."
+ #
+ reformed_japanese_rifle: "Kobayashi Cavalry"
+ reformed_japanese_rifleDESCR: "These cavalry men entered battle wielding improved variants of Bajo-zutsu guns but this time firing from a far in order to to snipe their enemies from a distance."
+ #
+ #Mercs
+ merc_vu_murica_minutemen: "The Minutemen"
+ merc_vu_murica_minutemenDESCR: "Minutemen are members of organized New England colonial militia companies trained in weaponry, tactics, and military strategies and are known for being ready at a minute's notice, hence the name."
+ #
+ merc_vu_murica_green_mountain_boys: "Green Mountain Boys"
+ merc_vu_murica_green_mountain_boysDESCR: "The Green Linnets, also the Green Boys of Dublin was a regiment raised in Ireland which embarked in March 1781 from Poolbeg, Dublin to Jamaica to serve in the American Revolutionary War. The nicknames came from the colour of their coats."
+ #
+ ribauldequin: "Organ Gun"
+ ribauldequinDESCR: "A ribauldequin, also known as an organ gun, is small-caliber iron barrelled gun that is set up parallel on a platform. An Organ gun is also lighter and more mobile than previous artillery pieces, making it more suitable for engaging enemy personnel rather than fixed fortifications such as castles, and its name comes from the gun's resemblance to that of a church pipe organ."
+ #
+ small_cannon: "Serpantine"
+ small_cannonDESCR: "The Serpentine gun is so aptly named due to its long slender barrel which resembles the shape of a snake. It is also a gun designed for attacking enemy soldiers, rather than walls and its small calibre ammunition makes it quicker to reload than heavier pieces, whilst its long thin barrel gives it good range and accuracy."
+ #
+ bombard: "Basilisk"
+ bombardDESCR: "The Basilisk is a very heavy bronze cannon employed during the Late Middle Ages that had a barrel weighing up to 1,800 kg (4,000 lb) and it had a calibre of up to 13 cm (5 inches). The cannon got its name from the mythological Basilisk, a fire-breathing venomous serpent that could cause large-scale destruction and kill its victims with one glance. It is said that the very sight of this gun and its 72 kg (160 lb) shots are enough to scare any enemy to death, forcing them to either cower in fear and or retreat."
+ #
+ war_wagon: "Murder Wagon"
+ war_wagonDESCR: "The Murder Wagon as it is so aptly named is a carriage and or wagon made of wood with metal framing that is usually crewed by up to 18 people and once deployed literally becomes a stationary gun platform. The earliest of its kind in the world and so efficiently used by Czech General Jan Zizka during the Hussite wars."
+ merc_mor_black_guard: "§JBlack Guard§!" # Missing mercenary company names - vu_Mercenaries.txt
+ merc_mor_ottoman_mercenaries: "Ottoman Auxiliaries"
+ vu_tim_war_elephants: "War Elephants"
+ vu_tim_war_elephants_upgraded: "Royal War Elephants"
+
+ # Western / European / American units missing loc
+ chinese_archerDESCR: "Armed with powerful composite bows, these East Asian archers form the ranged backbone of armies across the region, capable of laying down sustained volleys of arrows at both short and long range."
+ armored_horseDESCR: "Heavy cavalry clad in plate and mail armour, relying on shock impact to break enemy formations. The armoured horse represents the peak of medieval cavalry doctrine."
+
+ billmen_infantry: "Billmen"
+ billmen_infantryDESCR: "Infantry armed with bills, a pole weapon derived from the agricultural hedging bill. Bills proved highly effective against cavalry, combining the reach of a spear with a hook capable of unseating mounted opponents."
+
+ charge_chevauchee: "Chevauchee Raiders"
+ charge_chevaucheeDESCR: "Mounted raiders practising the chevauchee, a strategy of mounted ravaging intended to undermine the enemy's economy and morale by burning crops, looting towns, and driving the population into destitution."
+
+ defensive_billmen: "Defensive Billmen"
+ defensive_billmenDESCR: "Billmen trained and deployed primarily in a defensive role, using their pole weapons to form a bristling wall against cavalry charges and to protect the flanks of supporting archers."
+
+ english_knights: "English Knights"
+ english_knightsDESCR: "The mounted knights of England, trained from youth in the arts of war. English knights fought in the continental style of heavy cavalry but were equally at home dismounting to reinforce the famous English archer lines."
+
+ french_common_infantry: "French Common Infantry"
+ french_common_infantryDESCR: "The backbone of French medieval armies, these common foot soldiers carried spears, bills, and swords. Drawn from the towns and villages of France, they formed the mass of the army behind the noble cavalry."
+
+ french_early_knights: "French Men-at-Arms"
+ french_early_knightsDESCR: "The flower of French chivalry, these heavily armoured knights on barded warhorses formed the decisive arm of medieval French armies, relying on the crushing impact of a massed charge to shatter enemy formations."
+
+ french_halberd: "French Halberdiers"
+ french_halberdDESCR: "Armed with halberds, a combined spear and axe on a long pole, these versatile foot soldiers could both brace against cavalry and hack through armour. The halberd became a symbol of Swiss and Burgundian military discipline."
+
+ light_hobliers: "Light Hobliers"
+ light_hobliersDESCR: "Light cavalry drawn from the lesser gentry and serving as scouts, skirmishers, and raiders. Hobliers rode smaller, more agile horses than knights and were vital for intelligence gathering and harassing enemy supply lines."
+
+ spanish_medieval_knights: "Spanish Caballeros"
+ spanish_medieval_knightsDESCR: "The noble horsemen of the Iberian kingdoms, hardened by centuries of Reconquista warfare. Spanish caballeros combined the martial virtues of Christian chivalry with the tactical adaptability demanded by frontier fighting against the Moors."
+
+ spanish_medieval_infantry: "Spanish Medieval Infantry"
+ spanish_medieval_infantryDESCR: "Foot soldiers of the Iberian kingdoms, experienced in the grinding siege and skirmish warfare of the Reconquista. Armed with spears, swords, and shields, they formed the reliable core of Spanish armies."
+
+ spanish_aggresive_knights: "Spanish Aggressive Knights"
+ spanish_aggresive_knightsDESCR: "Heavy cavalry renowned for their aggressive shock tactics, throwing themselves at the enemy with a ferocity born of generations of frontier warfare. Their bold charges proved decisive on many of the battlefields of Iberia and Italy."
+
+ spanish_pikemen: "Spanish Pikemen"
+ spanish_pikemenDESCR: "Armed with long pikes, these disciplined infantry formed the core of the revolutionary Spanish tercio formation. Their ability to hold firm against cavalry while musketeers delivered volleys transformed European warfare."
+
+ aventurier: "Aventuriers"
+ aventurierDESCR: "French light infantry volunteers who fought for pay and plunder. Aventuriers excelled at skirmishing, ambushes, and the destructive chevauchee raids that were a hallmark of the Hundred Years War."
+
+ dismounted_french_knights: "Dismounted French Men-at-Arms"
+ dismounted_french_knightsDESCR: "French knights who have dismounted to fight on foot, combining their plate armour with hand weapons such as swords, axes, and polearms. Dismounted men-at-arms formed the most heavily armoured infantry on the medieval battlefield."
+
+ english_dismounted_knights: "Dismounted English Knights"
+ english_dismounted_knightsDESCR: "English knights fighting on foot alongside their famed archers. The English tactic of dismounting men-at-arms to anchor the line while longbowmen delivered devastating volleys proved devastatingly effective at battles such as Crecy and Agincourt."
+
+ pavise_crossbowmen: "Pavise Crossbowmen"
+ pavise_crossbowmenDESCR: "Elite crossbowmen equipped with large pavise shields to shelter behind while reloading. These mercenary specialists, often Genoese or Italians, provided formidable ranged firepower and were widely employed across Europe."
+
+ spanish_men_at_arms: "Spanish Men-at-Arms"
+ spanish_men_at_armsDESCR: "Heavily armoured professional soldiers forming the fighting core of Iberian armies. Tested in the wars of the Reconquista and Italian campaigns, Spanish men-at-arms were among the most experienced heavy infantry in Europe."
+
+ yeoman_archers: "Yeoman Archers"
+ yeoman_archersDESCR: "English yeoman longbowmen, whose devastating volleys dominated the battlefields of the Hundred Years War. The English longbow had a range and rate of fire unmatched by any contemporary weapon, and the yeomen who wielded it trained from childhood to develop the enormous strength required."
+
+ french_galloglaigh: "French Galloglass"
+ french_galloglaighDESCR: "Galloglass warriors serving in French forces, heavily armoured Gaelic-Norse mercenaries from Scotland and Ireland wielding large two-handed axes. Their fierce reputation and formidable armour made them valuable shock infantry."
+
+ scottish_galloglaigh: "Scottish Galloglass"
+ scottish_galloglaighDESCR: "The Galloglass were a class of elite mercenary warriors originating in Scotland and the Western Isles, of mixed Gaelic and Norse origin. Armed with massive two-handed axes and clad in iron armour, they were feared throughout the British Isles and beyond."
+
+ spanish_galloglaigh: "Galloglass Mercenaries"
+ spanish_galloglaighDESCR: "Galloglass warriors serving in the armies of the Iberian kingdoms. These fierce Gaelic-Norse mercenaries brought their signature combination of heavy armour and devastating two-handed axes to the battlefields of Spain and Portugal."
+
+ armored_pikemen: "Armoured Pikemen"
+ armored_pikemenDESCR: "Pikemen clad in plate and mail, able to hold their own in melee after the initial clash of pike formations. Armoured pikemen were the bulwark of transitional armies before the pike gave way entirely to the musket and bayonet."
+
+ french_early_line: "French Early Line Infantry"
+ french_early_lineDESCR: "Early French line infantry organised in the new linear formations, combining musketeers and pikemen in coordinated drill. These soldiers marked the transition from the medieval host to the disciplined armies of the gunpowder era."
+
+ french_early_2nd_regiment: "French Early Second Regiment"
+ french_early_2nd_regimentDESCR: "Second-line French infantry of the early gunpowder era, supporting the front-line regiments with volley fire and standing ready to exploit any breakthrough."
+
+ french_early_3rd_regiment: "French Early Third Regiment"
+ french_early_3rd_regimentDESCR: "Third-line reserve infantry providing depth to the French battle line, holding their fire until the decisive moment and prepared to counterattack any enemy penetration."
+
+ scottish_mercenary: "Scottish Mercenary Infantry"
+ scottish_mercenaryDESCR: "Scottish mercenary soldiers who served across Europe, particularly in France under the terms of the Auld Alliance. Renowned for their toughness, these soldiers were experienced veterans who sold their martial skills to the highest bidder."
+
+ spanish_heavy_longpike: "Spanish Heavy Longpikemen"
+ spanish_heavy_longpikeDESCR: "Heavily armoured Spanish infantry wielding extra-long pikes. The weight of their armour and the length of their weapons made them an immovable obstacle, forming the deadly core of the tercio formation that dominated European battlefields for over a century."
+
+ spanish_heavy_infantry: "Spanish Heavy Infantry"
+ spanish_heavy_infantryDESCR: "The veteran heavy infantrymen of Spain, clad in the finest armour and armed with pikes and swords. The experience of wars in Italy, the Americas, and the Netherlands forged them into the most feared heavy foot soldiers in Europe."
+
+ spanish_heavy_mercenary: "Spanish Heavy Mercenaries"
+ spanish_heavy_mercenaryDESCR: "Heavily armed mercenary infantry serving Spanish commanders, combining the discipline of veterans with the flexibility that comes from service across many theatres of war."
+
+ english_mixed_troops: "English Mixed Troops"
+ english_mixed_troopsDESCR: "Combined arms English formations mixing musketeers, pikemen, and cavalry in flexible tactical groupings. The experience of the Civil Wars and continental campaigns produced some of the finest professional soldiers in Christendom."
+
+ french_irregulars_2nd_regiment: "French Irregular Second Regiment"
+ french_irregulars_2nd_regimentDESCR: "French irregular troops supporting the main battle line, providing skirmishing and flanking support to the more regular formations of the army."
+
+ french_irregualrs: "French Irregulars"
+ french_irregualrsDESCR: "French light infantry and partisan fighters, skilled at skirmishing, ambush, and independent action. French irregular troops proved valuable in the difficult terrain of mountain passes and forested regions where regular formations struggled."
+
+ scottish_free_shooter: "Scottish Free Shooter"
+ scottish_free_shooterDESCR: "Scottish sharpshooters operating as independent light infantry, skilled at marksmanship and guerrilla tactics. Their experience in the Highland terrain of Scotland gave them an aptitude for skirmishing that proved valuable in many theatres of war."
+
+ spanish_free_shooter: "Spanish Libre Tirador"
+ spanish_free_shooterDESCR: "Spanish light infantry sharpshooters operating in loose order, engaging the enemy from cover and at extended range. The experience of irregular warfare in the Americas and the mountains of Spain honed their skills in independent skirmishing."
+
+ english_caracolle: "English Caracole Cavalry"
+ english_caracolleDESCR: "English cavalry trained in the caracole, a tactic in which successive ranks of horsemen would trot up to the enemy, discharge their pistols, and wheel away to reload, relying on firepower rather than shock to wear down the foe."
+
+ french_only_caracolle: "French Caracole Cavalry"
+ french_only_caracolleDESCR: "French cavalry trained in the caracole pistol tactic, advancing in successive ranks to fire and retire. French cavalry of this era combined the new firearms-based tactics with the traditional chivalric emphasis on mobility and boldness."
+
+ spanish_caracolle: "Spanish Caracole Cavalry"
+ spanish_caracolleDESCR: "Spanish cavalry employing the caracole tactic, combining the discipline of the tercio system with the firepower of cavalry pistoleers. Spanish caracole horsemen were a common sight on European battlefields of the late sixteenth century."
+
+ english_maurician: "English Maurician Infantry"
+ english_mauricianDESCR: "English infantry trained in the revolutionary Maurician drill, introduced by Maurice of Nassau. Smaller, more flexible tactical units replaced the massive formations of the past, allowing for faster manoeuvre and more effective use of firepower."
+
+ french_close_shot: "French Close-Range Musketeers"
+ french_close_shotDESCR: "French musketeers trained to deliver devastating close-range volleys, holding their fire until the enemy was within a few dozen metres before discharging in a coordinated volley with maximum effect."
+
+ spanish_close_range: "Spanish Close-Range Infantry"
+ spanish_close_rangeDESCR: "Spanish infantry specialising in close-range fire, delivering devastating musket volleys at point-blank range before following up with cold steel. Their disciplined courage made them formidable opponents in the brutal fighting of the age."
+
+ french_charge: "French Charging Cavalry"
+ french_chargeDESCR: "French cavalry trained to deliver the decisive charge at the right moment, abandoning the caracole in favour of the aggressive shock tactics championed by commanders such as Conde and Turenne."
+
+ irish_charge_regiment: "Irish Charge Regiment"
+ irish_charge_regimentDESCR: "Irish cavalry regiments renowned for the ferocity of their charges. The Wild Geese who fled Ireland for service in continental armies brought with them an aggressive cavalry tradition that earned them a fearsome reputation on the battlefields of Europe."
+
+ spanish_charge: "Spanish Charging Cavalry"
+ spanish_chargeDESCR: "Spanish cavalry delivering devastating shock charges, combining the traditional Iberian horsemanship with the aggressive spirit forged in generations of frontier warfare. Spanish heavy cavalry were among the most feared mounted troops in Europe."
+
+ french_gallop: "French Galloping Cavalry"
+ french_gallopDESCR: "French light cavalry capable of the fast gallop, used for pursuit, reconnaissance, and flanking. These swift horsemen excelled at exploiting breakthroughs and running down a broken enemy."
+
+ spanish_gallop: "Spanish Galloping Cavalry"
+ spanish_gallopDESCR: "Swift Spanish light cavalry trained for rapid manoeuvre, pursuit, and screening. Drawing on centuries of mounted warfare on the Iberian frontier, these horsemen were highly adaptable and mobile."
+
+ british_snapshot: "British Snapshot Infantry"
+ british_snapshotDESCR: "British infantry trained in aimed fire rather than mass volleys, a technique known as 'snapshooting'. Individual marksmanship was emphasised alongside discipline, producing infantry capable of engaging targets at greater range and with more precision."
+
+ french_light_regiment: "French Light Infantry Regiment"
+ french_light_regimentDESCR: "French light infantry forming the first line of battle, using their speed and firepower to harass the enemy and screen the heavier regiments behind them. Light infantry doctrine was developed and refined through the wars of Louis XIV."
+
+ french_light_2nd_regiment: "French Light Infantry Second Regiment"
+ french_light_2nd_regimentDESCR: "Second-line French light infantry supporting the front-line light regiments, maintaining pressure on the enemy while the main battle line is prepared."
+
+ french_light_3rd_regiment: "French Light Infantry Third Regiment"
+ french_light_3rd_regimentDESCR: "Third-line French light infantry held in reserve to exploit any advantage gained by the leading regiments or to cover a withdrawal."
+
+ mercenary_scottish_highlander: "Highland Mercenary Company"
+ mercenary_scottish_highlanderDESCR: "Highland mercenary warriors, feared throughout Europe for their ferocious charge. Armed with broadsword and targe, Highland mercenaries brought a style of warfare that was both ancient and devastatingly effective in close combat."
+
+ spanish_early_1st_line: "Spanish Early First Line"
+ spanish_early_1st_lineDESCR: "The front line of early Spanish gunpowder armies, combining veteran pikemen with musketeers in the tercio formation that would come to dominate European battlefields for generations."
+
+ spanish_early_2nd_line: "Spanish Early Second Line"
+ spanish_early_2nd_lineDESCR: "Second-line Spanish infantry supporting the front tercio, ready to advance into the fray or hold firm against an enemy breakthrough."
+
+ spanish_early_3rd_line: "Spanish Early Third Line"
+ spanish_early_3rd_lineDESCR: "Reserve Spanish infantry holding the third line, the final guarantee against a complete rout and the force that could deliver the decisive counterblow at the right moment."
+
+ french_garrison: "French Garrison Infantry"
+ french_garrisonDESCR: "French infantry assigned to garrison duty in fortresses and towns. While not the most glamorous of military roles, skilled garrison troops were essential to the defence of France's extensive system of fortifications."
+
+ french_2nd_garrison: "French Second Garrison Regiment"
+ french_2nd_garrisonDESCR: "Second garrison regiment providing additional defensive depth to French fortresses, manning the walls and bastions of France's frontier defences."
+
+ french_3rd_garrison: "French Third Garrison Regiment"
+ french_3rd_garrisonDESCR: "Third French garrison regiment, holding the deepest works and reserves of a major fortress complex."
+
+ french_ranged_gendarme: "French Ranged Gendarmerie"
+ french_ranged_gendarmeDESCR: "French gendarmerie cavalry equipped with firearms for ranged combat, combining the social prestige and fighting spirit of the traditional heavy cavalry with the firepower of pistol-armed horsemen."
+
+ french_hussar: "French Hussars"
+ french_hussarDESCR: "French light cavalry modelled on the Hungarian hussar, wearing distinctive braided uniforms and excelling at reconnaissance, screening, and raiding. French hussars became one of the most celebrated types of cavalry in the age of horse and musket."
+
+ french_charge_dragoon: "French Charging Dragoons"
+ french_charge_dragoonDESCR: "French dragoons trained and equipped for mounted shock action as well as dismounted fire. Charging dragoons combined the mobility of cavalry with the firepower of infantry, making them one of the most versatile arms of the French army."
+
+ english_line: "English Line Infantry"
+ english_lineDESCR: "English line infantry formed up in the linear formations of the gunpowder age. English redcoats were drilled to deliver disciplined musket volleys and advance with the bayonet, earning a fearsome reputation on battlefields from Europe to the Americas."
+
+ english_caroline: "Caroline Infantry"
+ english_carolineDESCR: "English infantry of the Caroline era, formed during the Restoration and Wars of the Three Kingdoms. These regiments formed the core of the standing army that would eventually become the British Army."
+
+ spanish_garrison: "Spanish Garrison Infantry"
+ spanish_garrisonDESCR: "Spanish infantry garrisoning the empire's vast network of fortresses and presidios, from the Netherlands to the Americas. Garrison duty was essential to maintaining Spanish imperial control across its far-flung dominions."
+
+ spanish_2nd_garrison: "Spanish Second Garrison Regiment"
+ spanish_2nd_garrisonDESCR: "Second Spanish garrison regiment reinforcing the primary garrison and providing additional manpower for the defence of major fortifications."
+
+ spanish_3rd_garrison: "Spanish Third Garrison Regiment"
+ spanish_3rd_garrisonDESCR: "Third Spanish garrison regiment, the last reserve of a major Spanish fortress, prepared to hold the inner works long after the outer defences have fallen."
+
+ british_dragoon: "British Dragoons"
+ british_dragoonDESCR: "British dragoons, originally mounted infantry who rode to battle before dismounting to fight, evolved into true cavalry capable of both mounted and dismounted action. British dragoon regiments served in every theatre of the age of colonial expansion."
+
+ english_ranged_hussar: "English Ranged Hussars"
+ english_ranged_hussarDESCR: "English light cavalry combining hussar mobility with emphasis on firearm use, harassing the enemy with carbine fire before withdrawing to reload. These versatile horsemen excelled at screening, reconnaissance, and pursuit."
+
+ english_small_arms: "English Small Arms Infantry"
+ english_small_armsDESCR: "English infantry fighting with improved small arms, including lighter and more reliable muskets. These soldiers represented the maturing of the linear infantry tradition, capable of delivering sustained and accurate fire in disciplined formations."
+
+ spanish_armed_cavalry: "Spanish Armed Cavalry"
+ spanish_armed_cavalryDESCR: "Spanish cavalry combining traditional horsemanship with firearms, carrying both pistols and swords. These versatile horsemen were equally at home delivering a traditional charge or engaging in the pistol skirmishing of the caracole."
+
+ spanish_dragoon: "Spanish Dragoons"
+ spanish_dragoonDESCR: "Spanish dragoons serving across the empire's vast domains, from the Netherlands to the Philippines. Riding to battle and then fighting on foot when needed, Spanish dragoons were the flexible arm of an army stretched thin across the globe."
+
+ spanish_hussar: "Spanish Hussars"
+ spanish_hussarDESCR: "Spanish light cavalry adopting the hussar style, wearing distinctive uniforms and excelling at the rapid manoeuvre and independent action that made hussars the most glamorous of all cavalry types."
+
+ british_white_regiment: "British White Regiment"
+ british_white_regimentDESCR: "A regiment of the British Army distinguished by white facings on its uniform. Line regiments were identified by their coloured facings and maintained strong traditions and esprit de corps across generations of service."
+
+ british_guard_regiment: "British Guards Regiment"
+ british_guard_regimentDESCR: "An elite Guards regiment of the British Army, originally formed to protect the sovereign and considered the most prestigious infantry formation in the service. Guards regiments received the finest recruits and maintained the highest standards of drill and discipline."
+
+ dismounted_conquistadors: "Dismounted Conquistadors"
+ dismounted_conquistadorsDESCR: "Spanish conquistadors fighting on foot, their horses left behind as they hacked through jungle terrain or stormed native fortifications. Dismounted conquistadors combined plate armour and steel weapons with a ruthless determination that made them formidable opponents in any environment."
+
+ english_blue_regiment: "English Blue Regiment"
+ english_blue_regimentDESCR: "A regiment of the English Army distinguished by its blue uniform facings. The Blue Regiment served with distinction in numerous campaigns and maintained fierce regimental pride across decades of service."
+
+ french_line_regiment: "French Line Infantry Regiment"
+ french_line_regimentDESCR: "The standard infantry regiment of the French Royal Army, drilled in the linear tactics that made French infantry among the most formidable in Europe. Numbered regiments competed fiercely for honour and battle honours."
+
+ french_2nd_line: "French Second Line Regiment"
+ french_2nd_lineDESCR: "A second-line French infantry regiment, providing depth to the battle line and standing ready to exploit any success achieved by the first-line regiments or to plug any dangerous gap in the line."
+
+ french_3rd_line: "French Third Line Regiment"
+ french_3rd_lineDESCR: "A third-line French reserve regiment, the last word in the French order of battle and the force held back to deliver the decisive blow at the crucial moment."
+
+ spanish_line_infantry: "Spanish Line Infantry"
+ spanish_line_infantryDESCR: "The line infantry of the Spanish Royal Army, heirs to the proud tercio tradition. Spanish line infantry combined disciplined musket fire with the cold-steel courage for which the Spanish soldier was renowned across Europe."
+
+ spanish_2nd_line: "Spanish Second Line Infantry"
+ spanish_2nd_lineDESCR: "Second-line Spanish infantry providing support and depth to the main battle formation, ready to advance or hold firm as the tactical situation demands."
+
+ spanish_3rd_line: "Spanish Third Line Infantry"
+ spanish_3rd_lineDESCR: "Third-line Spanish reserve infantry, the final guarantee of tactical stability and the force that might yet turn the tide of a losing battle."
+
+ english_cuirassier: "English Cuirassiers"
+ english_cuirassierDESCR: "English heavy cavalry wearing cuirasses of breast and back plate, providing protection against pistol fire. English cuirassiers combined the armour and discipline of the old men-at-arms with the firearms of the new military era."
+
+ french_only_cuirassier: "French Cuirassiers"
+ french_only_cuirassierDESCR: "French heavy cavalry wearing the cuirass, the last remnant of medieval plate armour in the age of firearms. French cuirassiers delivered crushing charges and were the elite shock arm of the Royal cavalry."
+
+ spanish_cuirassier: "Spanish Cuirassiers"
+ spanish_cuirassierDESCR: "Spanish heavy cavalry in cuirasses, delivering the decisive mounted charge that could break an enemy formation or pursue a fleeing foe to destruction."
+
+ british_impulse: "British Impulse Cavalry"
+ british_impulseDESCR: "British cavalry trained to deliver fast, aggressive charges, exploiting the momentum of a successful breakthrough to maximum effect. British horsemen of the civil war era developed a reputation for devastating charges that could sweep away entire formations."
+
+ english_carabinier: "English Carabiniers"
+ english_carabinierDESCR: "English cavalry armed with carbines, capable of delivering firearms fire from horseback. English carabiniers combined mobility with firepower, screening the army and skirmishing with enemy cavalry while the main forces deployed."
+
+ english_flankers: "English Flanking Cavalry"
+ english_flankersDESCR: "English cavalry assigned to threaten and turn the flanks of enemy formations. Expert at fast manoeuvre and opportunistic attack, English flanking cavalry could decide a battle by striking the enemy at his most vulnerable point."
+
+ french_elite_hussar: "French Elite Hussars"
+ french_elite_hussarDESCR: "The finest hussar regiments of the French army, recruited from the most daring light cavalrymen and trained to the highest standard. French elite hussars were the eyes and sword arm of the Grande Armee."
+
+ french_horse_guards: "French Horse Guards"
+ french_horse_guardsDESCR: "The mounted household troops of the French sovereign, the most prestigious cavalry formation in the army. The French Horse Guards were recruited from the finest families and equipped with the best horses and arms that French money could buy."
+
+ french_only_carabinier: "French Carabiniers"
+ french_only_carabinierDESCR: "Elite French cavalry armed with carbines, combining the firepower of infantry with the mobility of horse. French carabiniers served in the most demanding roles, providing both fire support and shock action as the situation demanded."
+
+ french_elite_impulse: "French Elite Assault Cavalry"
+ french_elite_impulseDESCR: "The most aggressive cavalry in the French army, trained to deliver devastating shock charges at the moment of maximum impact. French elite assault cavalry were the battering ram that Napoleon used to break enemy lines at their most critical point."
+
+ spanish_carabinier: "Spanish Carabineros"
+ spanish_carabinierDESCR: "Spanish cavalry armed with carbines, providing mobile firepower to the Spanish army. Spanish carabineros served in both line and colonial armies, adapting their tactics to the varied terrain of the Spanish empire."
+
+ spanish_impulse: "Spanish Charging Cavalry"
+ spanish_impulseDESCR: "Spanish cavalry specialising in aggressive shock charges, maintaining the tradition of bold mounted action that had made Spanish cavalry feared across Europe and the New World."
+
+ spanish_conquistador: "Conquistador Cavalry"
+ spanish_conquistadorDESCR: "The mounted conquistadors who carved out Spain's American empire. Armed with lances, swords, and sometimes firearms, these horsemen brought a form of warfare utterly alien to the peoples of the Americas, and their psychological impact was as important as their military effectiveness."
+
+ spanish_reformed_hussar: "Spanish Reformed Hussars"
+ spanish_reformed_hussarDESCR: "Modernised Spanish hussar cavalry, retrained and re-equipped along the lines of the best European light cavalry. Spanish reformed hussars combined the traditional bold spirit of Iberian horsemanship with the latest tactical doctrine."
+
+ spanish_square: "Spanish Infantry Square"
+ spanish_squareDESCR: "Spanish infantry formed into the hollow square formation, presenting a wall of bayonets on all sides to defend against cavalry attack. The square was the standard defensive formation of the era, capable of stopping even the most determined cavalry charge."
+
+ british_ambushers: "British Light Infantry Ambushers"
+ british_ambushersDESCR: "British light infantry trained in woodland fighting and ambush tactics, drawing on the hard experience of colonial warfare in America and India. These soldiers could operate independently and deliver devastating fire from concealed positions."
+
+ british_guard_lancers: "British Guard Lancers"
+ british_guard_lancersDESCR: "Elite lancer cavalry drawn from the Guards regiments, combining the prestige of the household troops with the formidable reach and shock power of the lance. Guard lancers were among the most impressive and feared cavalry on the Napoleonic battlefield."
+
+ british_royal_guard: "British Royal Guard"
+ british_royal_guardDESCR: "The most elite infantry in the British Army, the Royal Guard regiments protected the sovereign and led the line in the most critical engagements. Their discipline, courage, and esprit de corps were unrivalled in the army."
+
+ english_drill: "English Drill Infantry"
+ english_drillDESCR: "English infantry trained to an exceptionally high standard of musketry drill, able to deliver faster and more accurate fire than most of their contemporaries. English drill infantry represented the mature development of the linear infantry tradition."
+
+ elite_militia_infantry: "Elite Militia Infantry"
+ elite_militia_infantryDESCR: "Militia infantry trained and equipped to a standard approaching that of regular troops. These soldiers defended their homes and communities with a commitment that regular soldiers could rarely match, combining local knowledge with improved military discipline."
+
+ elite_militia_cavalry: "Elite Militia Cavalry"
+ elite_militia_cavalryDESCR: "Mounted militia raised from the local population and trained beyond the usual standard of irregular forces. These horsemen combined knowledge of the local terrain with genuine military skills, making them valuable both for local defence and for mobile offensive operations."
+
+ french_elite_1st: "French Elite First Regiment"
+ french_elite_1stDESCR: "The first of the elite French regiments, drawn from the best soldiers in the army and trained to an exceptional standard. These regiments led the assault and held the most dangerous positions in the French order of battle."
+
+ french_elite_2nd: "French Elite Second Regiment"
+ french_elite_2ndDESCR: "The second elite French regiment, providing depth to the elite assault formation and standing ready to exploit any success achieved by the first regiment."
+
+ french_elite_3rd: "French Elite Third Regiment"
+ french_elite_3rdDESCR: "The third elite French regiment, the final reserve of the elite assault force and the ultimate expression of French military excellence."
+
+ french_lancers: "French Lancers"
+ french_lancersDESCR: "French cavalry armed with lances, reviving an ancient weapon that proved surprisingly effective against the close-order infantry of the Napoleonic era. French lancers were among the most feared cavalry on the battlefield, able to outreach sworded horsemen and to skewer infantry who had formed square."
+
+ french_royal_guard: "French Royal Guard"
+ french_royal_guardDESCR: "The household cavalry and infantry of the French sovereign, the most prestigious formation in the French army. The Royal Guard was recruited from veterans of long service and distinction, and their presence on the battlefield was worth thousands of ordinary soldiers in terms of morale."
+
+ spanish_elite_1st: "Spanish Elite First Regiment"
+ spanish_elite_1stDESCR: "The premier elite regiment of the Spanish Army, recruited from the finest soldiers and maintained at the highest standard. These veterans led the most dangerous assaults and provided the core of Spanish military excellence."
+
+ spanish_elite_2nd: "Spanish Elite Second Regiment"
+ spanish_elite_2ndDESCR: "The second elite Spanish regiment, reinforcing the assault and providing the depth needed to convert a breakthrough into a decisive victory."
+
+ spanish_elite_3rd: "Spanish Elite Third Regiment"
+ spanish_elite_3rdDESCR: "The third elite Spanish regiment, the final expression of Spanish military prowess and the ultimate reserve in the most desperate engagements."
+
+ spanish_order_cavalry: "Spanish Military Order Cavalry"
+ spanish_order_cavalryDESCR: "Cavalry drawn from the great military orders of Spain, Santiago, Calatrava, and Alcantara. These soldier-monks combined religious fervour with martial excellence, representing the finest traditions of the Reconquista in the modern age of gunpowder warfare."
+
+ spanish_royal_guard: "Spanish Royal Guard"
+ spanish_royal_guardDESCR: "The elite household troops of the Spanish Crown, drawn from the most distinguished families and the most experienced veterans. The Spanish Royal Guard were the last line of defence and the most formidable single formation in the Spanish army."
+
+ spanish_lancers: "Spanish Lancers"
+ spanish_lancersDESCR: "Spanish cavalry armed with lances, combining the traditional emphasis on mounted shock action with the proven effectiveness of the lance against both infantry and cavalry. Spanish lancers served across the empire from Europe to the Americas."
+
+ # Regional late-era firearm variant units
+ reformed_asian_riflesDESCR: "East Asian infantry armed with modernised rifles, a product of the adoption of Western military technology and doctrine. These soldiers combined improved firepower with local fighting traditions."
+ american_percussion_capDESCR: "American infantry armed with percussion-cap rifles, a significant improvement over the flintlock. The percussion-cap mechanism was far more reliable in wet conditions and allowed for faster reloading, greatly increasing the effectiveness of American infantry."
+ african_percussion_capDESCR: "African infantry armed with percussion-cap rifles, representing the adoption of modern firearms technology. These soldiers combined improved firepower with local tactical knowledge and terrain expertise."
+ mayan_percussion_capDESCR: "Mesoamerican infantry armed with percussion-cap rifles, blending modern firearm technology with the fighting traditions of the region."
+ incan_percussion_capDESCR: "Andean infantry armed with percussion-cap rifles, representing the modernisation of South American military forces with the latest firearms technology."
+ ottoman_percussion_capDESCR: "Ottoman infantry armed with percussion-cap rifles, part of the Tanzimat-era military reforms that sought to modernise the Sultan's armies along European lines."
+ muslim_percussion_capDESCR: "Infantry from Islamic polities armed with percussion-cap rifles, representing the adoption of modern firearm technology across the Muslim world."
+ chinese_percussion_capDESCR: "Chinese infantry armed with percussion-cap rifles, part of the effort to modernise Chinese military forces with Western technology."
+ ha_percussion_capDESCR: "Infantry armed with percussion-cap rifles, combining modern firearm technology with local military traditions."
+ indian_percussion_capDESCR: "Indian infantry armed with percussion-cap rifles, as seen among both the forces of native rulers and those trained along European lines."
+ nomad_percussion_capDESCR: "Nomadic cavalry and infantry adopting percussion-cap rifles, combining the mobility of steppe warfare with improved firearms technology."
+ eastern_percussion_capDESCR: "Eastern infantry armed with percussion-cap rifles, representing the spread of modern firearms technology to the armies of the eastern world."
+ nomad_bolt_actionDESCR: "Nomadic forces armed with bolt-action rifles, the most advanced infantry firearm of the era, combining traditional steppe mobility with devastating modern firepower."
+ incan_bolt_actionDESCR: "Andean infantry armed with bolt-action rifles, representing the full adoption of modern military technology by the armies of South America."
+ american_bolt_actionDESCR: "American infantry armed with bolt-action rifles, giving them the firepower and accuracy of the most modern infantry weapons available."
+ mayan_bolt_actionDESCR: "Mesoamerican infantry armed with bolt-action rifles, fully embracing the military technology of the industrial age."
+ muslim_bolt_actionDESCR: "Infantry from Islamic polities armed with bolt-action rifles, representing the full modernisation of their armies with the latest available weapons."
+ indian_bolt_actionDESCR: "Indian infantry armed with bolt-action rifles, fully equipped with the most advanced infantry weapons of the era."
+ chinese_bolt_actionDESCR: "Chinese infantry armed with bolt-action rifles, the product of extensive military reform and adoption of modern weapons technology."
+ ottoman_bolt_actionDESCR: "Ottoman infantry armed with bolt-action rifles, the culmination of decades of military modernisation and reform."
+ african_bolt_actionDESCR: "African infantry armed with bolt-action rifles, representing the full adoption of modern firearms technology in African armies."
+ ha_bolt_actionDESCR: "Infantry armed with bolt-action rifles, combining modern firepower with local military knowledge and fighting spirit."
+ eastern_bolt_actionDESCR: "Eastern infantry armed with bolt-action rifles, fully equipped with the most modern infantry weapons of the industrial age."
+
+ english_gallop: "English Galloping Cavalry"
+ english_gallopDESCR: "English light cavalry trained for rapid manoeuvre, used for pursuit, reconnaissance, and screening the army. Fast English horsemen were essential for intelligence gathering and for running down a broken enemy after a victory."
+
+ english_green_regiment: "English Green Regiment"
+ english_green_regimentDESCR: "An English regiment distinguished by its green uniform facings. Green regiments often served as light infantry or rifle units, the colour reflecting their role as woodland fighters and skirmishers."
+
+ english_heavy_infantry: "English Heavy Infantry"
+ english_heavy_infantryDESCR: "The heavy infantry of England, equipped with the finest arms and armour, assigned to lead assaults and hold the most demanding positions in the battle line."
+
+ english_heavysupport: "English Heavy Infantry Support"
+ english_heavysupportDESCR: "English heavy infantry serving in a supporting role, providing fire support and counterattack capability to the main assault regiments."
+
+ french_open_order_cavalry: "French Open Order Cavalry"
+ french_open_order_cavalryDESCR: "French cavalry deployed in open order formation, maximising mobility and flexibility at the cost of the shock impact of a close formation charge. Open order cavalry excelled at screening, skirmishing, and pursuit."
+
+ french_red_regiment: "French Red Regiment"
+ french_red_regimentDESCR: "A French regiment distinguished by red uniform facings, one of the most storied regiments in the Royal Army. The Red Regiment maintained fierce pride in its battle honours and traditions."
+
+ french_square: "French Infantry Square"
+ french_squareDESCR: "French infantry formed into the defensive square formation against cavalry. The square presented bayonets on all sides and was nearly impregnable to cavalry attack, though it was vulnerable to artillery and required great discipline to maintain under fire."
+
+ iroquis_rifle_scout: "Iroquois Rifle Scouts"
+ iroquis_rifle_scoutDESCR: "Iroquois warriors equipped with rifles and trained in the art of forest warfare. Iroquois rifle scouts combined centuries of woodland hunting and warfare experience with the firepower of modern rifles, making them formidable scouts and skirmishers."
+
+ japanese_riflemen: "Japanese Riflemen"
+ japanese_riflemenDESCR: "Japanese infantry armed with modern rifles, a product of the Meiji-era reforms that transformed the Japanese army along Western lines. These soldiers combined disciplined drill with the martial spirit of the samurai tradition."
+
+
+ north_american_dragoon: "North American Dragoons"
+ north_american_dragoonDESCR: "Mounted soldiers of the North American frontier, trained to ride and fight across the vast distances of the continent. North American dragoons combined cavalry mobility with the practical skills of frontier fighters."
+
+ north_american_horsemen: "North American Horsemen"
+ north_american_horsemenDESCR: "Light cavalry of the North American frontier, skilled riders who could cover enormous distances across the plains and forests of the continent. Their expertise in irregular mounted warfare made them invaluable scouts and raiders."
+
+ north_american_swarm: "North American Swarm Cavalry"
+ north_american_swarmDESCR: "Fast-moving mounted warriors fighting in loose swarm formations, overwhelming the enemy with numbers and speed rather than disciplined close-order tactics. These horsemen excelled at hit-and-run raids and could strike from any direction."

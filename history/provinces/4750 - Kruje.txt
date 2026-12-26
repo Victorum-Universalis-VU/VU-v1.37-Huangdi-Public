@@ -1,0 +1,50 @@
+#4750 - Krujë
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Krujë"
+is_city = yes
+
+#Province Culture
+culture = albanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = rakija
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ABN
+controller = ABN
+add_core = ABN
+
+#Claimants
+add_claim = TUR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes # Krujë Castle
+well = yes #Spartan wannabes - Prussia
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = SP1 controller = SP1 add_core = SP1 } # Albanian territorial lands - By San Felipe

@@ -1,0 +1,33 @@
+#804 - Puno
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hatuncolla"
+is_city = yes
+
+#Province Culture
+culture = aimara
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = alpaca_wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CLA
+controller = CLA
+add_core = CLA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 4

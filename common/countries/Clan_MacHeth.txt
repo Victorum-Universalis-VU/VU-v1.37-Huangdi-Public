@@ -1,0 +1,107 @@
+#MHT - Clan MacHeth
+
+graphical_culture = westerngfx
+
+color = { 72  38  110 }
+revolutionary_colors = { 15 0 15 }
+
+preferred_religion = catholic
+
+historical_idea_groups = {
+	offensive_ideas
+	defensive_ideas
+	aristocracy_ideas
+	quantity_ideas
+	administrative_ideas
+	economic_ideas
+	trade_ideas
+	innovativeness_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	gaelic_galloglaigh
+	gaelic_mercenary
+	gaelic_free_shooter
+	irish_charge
+	scottish_highlander
+	british_redcoat
+	british_hussar
+	british_square
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+	napoleonic_lancers
+}
+
+leader_names = {
+	Aed Ailean Alasdair Aonghas Artair
+	Beathan Brian
+	Cailean Cainnech Cinaed Coinneach Conall Cormac
+	Domhnall Donnchadh Dubhghall Dughall Duncan
+	Eachann Eoghan Erc
+	Fearchar Fergus Fionnlagh
+	Gilleasbuig Gille Griogair
+	Iain Innes
+	Lachlann Lulach
+	Mael Maelcholuim Malcolm Muireadhach Murchadh
+	Niall
+	Raghnall Ruaidhri
+	Somhairle Suibhne
+	Tearlach Torcuil
+	Uilleam Uisdean
+}
+
+monarch_names = {
+	"Domhnall #0" = 60
+	"Uilleam #0" = 50
+	"Cinaed #0" = 40
+	"Gille #0" = 20
+	"Aed #0" = 20
+	"Ruaidhri #0" = 15
+	"Somhairle #0" = 10
+	"Malcolm #4" = 10
+	"Donnchadh #2" = 10
+	"Aonghas #0" = 5
+	"Lachlann #0" = 5
+	"Muireadhach #0" = 5
+	"Fearchar #0" = 1
+	"Torcuil #0" = 1
+	"Alasdair #3" = 1
+	"Eoghan #0" = 0
+	"Niall #0" = 0
+	"Cormac #0" = 0
+	"Suibhne #0" = 0
+	"Raghnall #0" = 0
+	"Mor #0" = -1
+	"Bethoc #0" = -1
+	"Gruoch #0" = -1
+}
+
+ship_names = {
+	"Aileach" "An Ceann Mor" "An Cu Dubh" "Aros"
+	"Birlinn of Moray" "Brochel"
+	"Cailleach" "Caledonia" "Cu Chulainn" "Corryvreckan"
+	"Dun Aengus" "Dun Sgathaich"
+	"Eilean Donn"
+	"Fir Chlis" "Finlaggan"
+	"Gallgaidheil" "Gille Brighde"
+	"Hebridean Maid"
+	"Lord of the Isles"
+	"Minch Runner" "Moray Firth"
+	"Naomh Colum"
+	"Ossian"
+	"Ranald" "Ruaidhri Mor"
+	"Sgian Dubh" "Somerled" "Storm Petrel"
+	"Tir nan Og" "Torridon"
+	"Uisdean Ban" "Ulaidh"
+	"West Wind"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

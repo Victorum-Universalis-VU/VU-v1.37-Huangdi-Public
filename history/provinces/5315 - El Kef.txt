@@ -1,0 +1,41 @@
+#5315 - El Kef
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "El Kef"
+is_city = yes
+
+#Province Culture
+culture = tunisian
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = olive_oil
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUN
+controller = TUN
+add_core = TUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

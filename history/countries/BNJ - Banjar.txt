@@ -1,0 +1,22 @@
+#BNJ - Banjar
+government = monarchy
+add_government_reform = vu_mantri_sakai_system_reform
+primary_culture = banjarese
+religion = hinduism
+technology_group = chinese
+capital = 639	# Banjar
+religious_school = shafii_school
+
+#History by DM
+1444.1.1 = {
+    religion = hinduism
+    monarch = {
+        name = "Sari"
+        dynasty = "Kaburangan"
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    add_piety = 0.1
+}
+

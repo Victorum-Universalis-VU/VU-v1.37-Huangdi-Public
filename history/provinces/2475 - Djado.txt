@@ -1,0 +1,33 @@
+#2475 - Djado
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Djado"
+
+#Province Culture
+culture = tuareg 
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = camel
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AIR
+controller = AIR
+add_core = AIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 

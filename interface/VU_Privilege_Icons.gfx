@@ -1,0 +1,88 @@
+spriteTypes = { 
+	spriteType = {
+		name = "privilege_estate_mamluks_primacy"
+		texturefile = "gfx/interface/privileges/privilege_estate_mamluks_primacy.dds"
+	}
+	spriteType = {
+		name = "privilege_estate_adopt_mamluk_administration"
+		texturefile = "gfx/interface/privileges/privilege_estate_adopt_mamluk_administration.dds"
+	}
+	spriteType = {
+		name = "privilege_estate_mamluks_develop_nile"
+		texturefile = "gfx/interface/privileges/privilege_estate_mamluks_develop_nile.dds"
+	}
+	spriteType = {
+		name = "privilege_estate_mamluks_land_rights"
+		texturefile = "gfx/interface/privileges/privilege_estate_mamluks_land_rights.dds"
+	}
+	spriteType = {
+		name = "privilege_estate_janissaries_aghas"
+		texturefile = "gfx/interface/privileges/privilege_estate_janissaries_aghas.dds"
+	}
+	spriteType = {
+		name = "privilege_estate_janissaries_hereditary"
+		texturefile = "gfx/interface/privileges/privilege_estate_janissaries_hereditary.dds"
+	}
+	spriteType = {
+		name = "privilege_estate_janissaries_professions"
+		texturefile = "gfx/interface/privileges/privilege_estate_janissaries_professions.dds"
+	}
+	spriteType = {
+		name = "privilege_estate_janissaries_toprak"
+		texturefile = "gfx/interface/privileges/privilege_estate_janissaries_toprak.dds"
+	}
+	spriteType = {
+		name = "privilege_estate_janissaries_officers"
+		texturefile = "gfx/interface/privileges/privilege_estate_janissaries_officers.dds"
+	}
+	spriteType = {
+		name = "privilege_estate_guarantee_privileges"
+		texturefile = "gfx/interface/privileges/privilege_estate_guarantee_privileges.dds"
+	}
+
+	# Moved from bt_privileges_pics.gfx
+					
+	spriteType = {
+		name = "privilege_british_strong_marches"
+		texturefile = "gfx/interface/privileges/privilege_british_strong_marches.dds"
+	}
+
+	# VU 2026-10-31 (Modus art) - Jews estate privilege icons, one sprite per privilege so the shared vanilla icons stay untouched
+	spriteType = {
+		name = "vu_privilege_jewish_homes_and_businesses"
+		texturefile = "gfx/interface/privileges/vu_privilege_jewish_homes_and_businesses.dds"
+	}
+	spriteType = {
+		name = "vu_privilege_jews_foster_settlement"
+		texturefile = "gfx/interface/privileges/vu_privilege_jews_foster_settlement.dds"
+	}
+	spriteType = {
+		name = "vu_privilege_build_jewish_quarters"
+		texturefile = "gfx/interface/privileges/vu_privilege_build_jewish_quarters.dds"
+	}
+	spriteType = {
+		name = "vu_privilege_foster_jewish_banking"
+		texturefile = "gfx/interface/privileges/vu_privilege_foster_jewish_banking.dds"
+	}
+	spriteType = {
+		name = "vu_privilege_jews_autonomy"
+		texturefile = "gfx/interface/privileges/vu_privilege_jews_autonomy.dds"
+	}
+	spriteType = {
+		name = "vu_privilege_jews_guaranteed_independence"
+		texturefile = "gfx/interface/privileges/vu_privilege_jews_guaranteed_independence.dds"
+	}
+	spriteType = {
+		name = "vu_privilege_jews_remove_influence"
+		texturefile = "gfx/interface/privileges/vu_privilege_jews_remove_influence.dds"
+	}
+	spriteType = {
+		name = "vu_privilege_jews_expel"
+		texturefile = "gfx/interface/privileges/vu_privilege_jews_expel.dds"
+	}
+	# VU 2026-10-31 (Modus art, Estate Privileges/Islamic Estate/al-Abeed district.png -> 63x60) - Dhimmi Quarters (grants al-Abeed in Gaza)
+	spriteType = {
+		name = "vu_privilege_dhimmi_quarters"
+		texturefile = "gfx/interface/privileges/vu_privilege_dhimmi_quarters.dds"
+	}
+}

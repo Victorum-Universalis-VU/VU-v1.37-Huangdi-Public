@@ -1,0 +1,33 @@
+# 9514 - PROV9514
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2098; reverts to Sphinxy's 1444 data below.
+
+owner = NGP
+controller = NGP
+add_core = NGP
+add_core = SRG
+add_core = RTT
+culture = jharkhandi
+religion = hinduism
+capital = ""
+trade_goods = opium 
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+add_permanent_province_modifier = {
+	name = gondwana_highlands_modifier
+	duration = -1
+}
+
+1444.11.11 = {
+	owner = KRI
+	controller = KRI
+	add_core = KRI
+	remove_core = NGP
+	remove_core = RTT
+	remove_core = SRG
+	culture = kharia
+	religion = sarnaism
+} # VU revert to 1444 (Sphinxy China)

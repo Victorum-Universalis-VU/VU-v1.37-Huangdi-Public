@@ -1,0 +1,38 @@
+#3728 - Saqqez
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Baneh"		#Both Baneh and Saghez were roughly equally important
+is_city = yes
+
+#Province Culture
+culture = kurdish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dyes		#Generic, city has bazar and is on big trade route going through Zagros
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = ARD controller = ARD add_core = ARD }

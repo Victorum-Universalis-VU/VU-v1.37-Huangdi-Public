@@ -1,0 +1,47 @@
+#5692 - Iwaki
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Iwaki"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Kamakura shogunate (Minamoto no Sanetomo, Hojo regency); Hojo held the shugo posts here - VU 2026-10-28)
+owner = KMA
+controller = KMA
+add_core = KMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = IKI
+	controller = IKI
+	add_core = IKI
+	remove_core = KMA
+	remove_core = DTE
+}

@@ -1,0 +1,33 @@
+#3206 - Heilbronn
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Heilbronn"
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HEL
+controller = HEL
+add_core = HEL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4 

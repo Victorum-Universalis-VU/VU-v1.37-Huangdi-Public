@@ -1,0 +1,33 @@
+#6480 - Chuncheon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chuncheon"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 4
+base_manpower = 2

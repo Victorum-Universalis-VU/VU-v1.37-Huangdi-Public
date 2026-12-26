@@ -1,0 +1,41 @@
+#4525 - Rawa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rawa"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables	#region south of Warsaw is intensively specialized in plantations of fruits and vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MAZ
+controller = MAZ
+add_core = MAZ
+
+#Claimants
+add_core = RAW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = PLK controller = PLK add_core = PLK }

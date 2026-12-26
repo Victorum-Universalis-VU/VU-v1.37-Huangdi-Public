@@ -1,0 +1,74 @@
+########################################################################################
+# THE IMPERIAL IMMEDIATES
+#
+# Cambrai, Verdun and Luxeuil are reichsunmittelbar -- they hold DIRECTLY of the Emperor.
+# Not of Sicily. Sicily only holds them in 1215 because Frederick II happens to be King of
+# Sicily AND King of the Romans at the same time, and VU models that correctly
+# (history/diplomacy/hre.txt: 1212.12.9 = { emperor = SIC }).
+#
+# THE PROBLEM: an elected crown cannot be hardcoded. hre.txt already moves the Empire on:
+#     1212 SIC (Frederick II) -> 1355 BOH (Charles IV) -> 1419 HUN -> 1437 STY (Frederick III)
+# ...but the dependencies stayed on SIC. At the 1444 bookmark the Emperor was STYRIA while
+# Cambrai was still a subject of SICILY.
+#
+# THE FIX, in two halves:
+#   1. history/diplomacy/Italian_alliances.txt now hands them along the same chain hre.txt
+#      uses, so BOTH bookmarks are right without any script running.
+#   2. THIS effect, hung on on_emperor_elected and on_successive_emperor, makes it follow the
+#      crown DURING PLAY -- whoever wins the election inherits them, forever, automatically.
+#
+# TO ADD MORE IMPERIAL IMMEDIATES: put the tag in the OR of the matching block below.
+# Nothing else needs touching.
+########################################################################################
+
+# Call this in the EMPEROR's scope.
+vu_transfer_imperial_immediates = {
+	save_event_target_as = vu_the_emperor
+
+	# --- Imperial bishoprics (Reichsbistümer) ---
+	every_country = {
+		limit = {
+			OR = {
+				tag = CMB   # Cambrai
+				tag = VDN   # Verdun
+			}
+			exists = yes
+			NOT = { tag = event_target:vu_the_emperor }
+			NOT = { is_subject_of = event_target:vu_the_emperor }
+		}
+		if = {
+			limit = { is_subject = yes }
+			grant_independence = yes
+		}
+		save_event_target_as = vu_the_immediate
+		event_target:vu_the_emperor = {
+			create_subject = {
+				subject = event_target:vu_the_immediate
+				subject_type = vu_christian_bishopric
+			}
+		}
+	}
+
+	# --- Imperial abbeys (Reichsabteien) ---
+	every_country = {
+		limit = {
+			OR = {
+				tag = LXL   # Luxeuil
+			}
+			exists = yes
+			NOT = { tag = event_target:vu_the_emperor }
+			NOT = { is_subject_of = event_target:vu_the_emperor }
+		}
+		if = {
+			limit = { is_subject = yes }
+			grant_independence = yes
+		}
+		save_event_target_as = vu_the_immediate
+		event_target:vu_the_emperor = {
+			create_subject = {
+				subject = event_target:vu_the_immediate
+				subject_type = vu_christian_abbacy
+			}
+		}
+	}
+}

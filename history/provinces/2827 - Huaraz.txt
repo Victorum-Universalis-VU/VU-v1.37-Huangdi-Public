@@ -1,0 +1,33 @@
+#2827 - Huaraz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Huaraz"
+is_city = yes
+
+#Province Culture
+culture = inca
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = zinc	# Antamina mine, very large zinc deposits
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HJA
+controller = HJA
+add_core = HJA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 

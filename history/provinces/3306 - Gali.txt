@@ -1,0 +1,37 @@
+#3306 - Gali
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ochamchire"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = mingrelian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = IME
+add_core = MGL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 1 

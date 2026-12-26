@@ -1,0 +1,50 @@
+#4118 - Desmond
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Corcaigh"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MNS
+controller = MNS
+add_core = MNS
+
+#Claimants
+add_core = ANI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 2
+base_manpower = 3
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = MCM controller = MCM add_core = MCM } # Mac Carthy/Kingdom of Desmond - Cork/South Munster was Gaelic Irish in 1215
+1444.11.11 = { 
+    owner = MNS 
+    controller = MNS 
+    add_core = MNS 
+    well = yes
+} # Desmond clan territory - By San Felipe

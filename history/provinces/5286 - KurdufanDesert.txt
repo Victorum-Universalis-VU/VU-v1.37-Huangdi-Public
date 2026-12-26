@@ -1,0 +1,33 @@
+#5286 - Kurdufan Desert
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Abu 'Uruq"			#Absolutely no other info on this place other than a dot on a map
+
+#Province Culture
+culture = nubian
+
+#Province Religion
+religion = coptic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FNJ
+controller = FNJ
+add_core = FNJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 

@@ -1,0 +1,36 @@
+#2959 - Tarnów
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tarnów"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POL
+controller = POL
+add_core = POL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 2
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1

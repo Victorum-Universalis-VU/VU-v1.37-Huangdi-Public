@@ -1,0 +1,40 @@
+#10217 - Sukchon (split from 6476, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sukchon"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = GOG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 3
+
+#Resources
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings

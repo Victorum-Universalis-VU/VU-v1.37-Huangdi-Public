@@ -1,0 +1,40 @@
+#8061 - Albuquerque
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Albuquerque"
+is_city = yes
+
+#Province Culture
+culture = leonese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAS
+controller = CAS
+add_core = CAS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD } # Alhomad territorial lands - By San Felipe
+#1350.1.1 = { culture = castillian }
+1444.11.11 = { owner = BDH controller = BDH add_core = BDH remove_core = AMD } # Castilian territorial lands - By San Felipe

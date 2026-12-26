@@ -1,0 +1,38 @@
+#8487 - Etain
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Etain"
+is_city = yes
+
+#Province Culture
+culture = lorraine_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BAR
+controller = BAR 
+add_core = BAR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 1
+
+#Resources
+latent_trade_goods = {
+	coal
+}

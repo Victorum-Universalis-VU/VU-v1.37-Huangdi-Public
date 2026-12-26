@@ -1,0 +1,45 @@
+#4438 - Nander
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nander"
+is_city = yes
+
+#Province Culture
+culture = marathi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = silk
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Yadavas of Devagiri (Singhana II) - VU 2026-10-28)
+owner = YDV
+controller = YDV
+add_core = YDV
+
+#Claimants
+add_core = MAR
+add_core = TLG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 8
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = BAH
+	controller = BAH
+	add_core = BAH
+	remove_core = YDV
+}

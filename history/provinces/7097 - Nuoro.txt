@@ -1,0 +1,42 @@
+#7097 - Nuoro
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ozieri"
+is_city = yes
+
+#Province Culture
+culture = sardinian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese #good grain feed for the stinkiest cheese knowns to man. known to be the most fertile area of Sardinia. As Nikicaga points out, also has wine, though I'm opting to keep poorer grain for the moment.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ARR
+controller = ARR
+add_core = ARR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1420.1.1 = {
+	owner = SAR
+	controller = SAR
+	add_core = SAR
+}

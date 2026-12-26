@@ -1,0 +1,33 @@
+#1216 - Tegali
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Kaduqli"			#vanilla Takala
+
+#Province Culture
+culture = tegali_culture
+
+#Province Religion
+religion = muonyjang #Fetishism
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FNJ
+controller = FNJ
+add_core = FNJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1  
+base_production = 1 
+base_manpower = 1

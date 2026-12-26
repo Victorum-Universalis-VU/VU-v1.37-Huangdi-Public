@@ -1,0 +1,38 @@
+#2775 - Merca
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Merca"
+is_city = yes
+
+#Province Culture
+culture = somali
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AJU
+controller = AJU
+add_core = AJU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 4  
+base_production = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

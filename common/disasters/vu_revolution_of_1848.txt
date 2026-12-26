@@ -1,0 +1,114 @@
+#####################################################################################################
+# THE REVOLUTION OF 1848 - VU content (Darth Modus / VU, 2026-10-15)
+# Replaces the de-integrated Missions Expanded disaster vu_hungarian_revolt. Same pressure mechanics;
+# events rewritten in events/vu_hungary_1848.txt. The vu_use_custom_missions gate was REMOVED
+# (Modus: VU content always applies - players never choose VU vs Paradox).
+#####################################################################################################
+vu_revolution_of_1848 = {
+	ended_by_country_breaking_to_rebels = no
+
+	potential = {
+		OR = {
+			tag = HAB
+			tag = AUT
+		}
+		is_free_or_tributary_trigger = yes
+		current_age = age_of_revolutions
+		NOT = { exists = HUN }
+		NOT = { has_country_flag = vu_hab_1848_crushed }
+		num_of_owned_provinces_with = {
+			value = 10
+			OR = {
+				culture = hungarian
+				culture = slovak
+				culture = transylvanian
+			}
+		}
+	}
+
+	can_start = {
+		has_any_disaster = no
+		NOT = { has_estate_privilege = estate_cultural_minorities_elevate_cultural_status }
+	}
+
+	can_stop = {
+		has_any_disaster = yes
+		has_estate_privilege = estate_cultural_minorities_elevate_cultural_status
+	}
+
+	progress = {
+		modifier = {
+			factor = 1
+			is_at_war = yes
+		}
+		modifier = {
+			factor = 2
+			NOT = {
+				estate_loyalty = {
+					estate = vu_estate_cultural_minorities
+					loyalty = 30
+				}
+			}
+		}
+		modifier = {
+			factor = 2
+			estate_influence = {
+				estate = vu_estate_cultural_minorities
+				influence = 100
+			}
+		}
+		modifier = {
+			factor = 1
+			NOT = { dip = 2 }
+		}
+		modifier = {
+			factor = 2
+			unrest = 0
+		}
+	}
+
+	can_end = {
+		stability = 1
+		OR = {
+			AND = {
+				NOT = { num_of_rebel_armies = 1 }
+				NOT = { num_of_rebel_controlled_provinces = 3 }
+			}
+			custom_trigger_tooltip = {
+				tooltip = vu_revolution_of_1848_lost_hungary_tt
+				NOT = {
+					num_of_owned_provinces_with = {
+						value = 10
+						OR = {
+							culture = hungarian
+							culture = slovak
+							culture = transylvanian
+						}
+					}
+				}
+			}
+		}
+	}
+
+	modifier = {
+		global_unrest = 10
+	}
+
+	on_start = vu_hungary_1848.1
+	on_end = vu_hungary_1848.2
+
+	on_monthly = {
+		events = {
+		}
+		random_events = {
+			600 = 0
+			7 = vu_hungary_1848.3	# Prague Pentecostal Storm
+			20 = vu_hungary_1848.4	# The April Laws
+			20 = vu_hungary_1848.5	# The Tsar's offer
+			5 = vu_hungary_1848.6	# Vienna October Rising
+			7 = vu_hungary_1848.7	# Unrest in Galicia
+			7 = vu_hungary_1848.8	# Lombardy-Venetia
+			7 = vu_hungary_1848.9	# Jelacic marches on Pest
+		}
+	}
+}

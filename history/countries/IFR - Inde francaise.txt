@@ -1,0 +1,11 @@
+#IFR - Inde francaise
+#VU 2026-12: released by the French Crown-rule decision (vu_establish_inde_francaise); never on the map at start
+government = monarchy
+add_government_reform = crown_viceroyalty_vu_government
+government_rank = 7
+technology_group = western
+primary_culture = cosmopolitan_french
+religion = catholic
+unit_type = western
+mercantilism = 25
+capital = 1947

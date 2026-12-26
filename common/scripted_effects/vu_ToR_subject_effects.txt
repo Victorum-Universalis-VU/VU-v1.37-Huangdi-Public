@@ -1,0 +1,6206 @@
+#VU additions by VU for VU ToR 1.37.* release
+#Contributors:
+#San Felipe
+#############################################################
+vu_create_ToR_lordship = {
+    if = { #VU 2026-10-15: Ordensstaat ladder (Modus) - Teutonic / Livonian Order overlords
+        limit = {
+            AND = { OR = { tag = TEU tag = LIV } has_reform = monastic_order_reform }
+        }
+        create_subject = {
+            subject_type = vu_teutonic_lehngut
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Crusader ladder (Modus) - the Hospitallers, and any vassal that is already a crusader subject
+        limit = {
+            OR = {
+                vu_is_crusader_overlord = yes
+                FROM = { is_vu_ToR_crusader_subject_type = yes NOT = { is_subject_of_type = vu_christian_holy_order } }
+            }
+        }
+        create_subject = {
+            subject_type = vu_crusader_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_christian_crusader_lordship_reform
+            set_government_rank = 1
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = UKS
+                primary_culture = angevin_UKS
+                primary_culture = anglois
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglois_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ARA
+                primary_culture = aragonese
+                primary_culture = catalan
+            }
+        }
+        create_subject = {
+            subject_type = vu_aragonese_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = AUT
+                tag = STY
+                tag = HAB
+                primary_culture = austrian
+            }
+        }
+        create_subject = {
+            subject_type = vu_austrian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = finno_ugric
+                culture_group = baltic
+                tag = LIV
+            }
+        }
+        create_subject = {
+            subject_type = vu_baltic_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BUR
+                tag = LOT
+                primary_culture = burgundian
+            }
+        }
+        create_subject = {
+            subject_type = vu_burgundian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czechBOH
+                primary_culture = czech_new
+                primary_culture = slovak
+                primary_culture = slovak_new
+                tag = BOH
+            }
+        }
+        create_subject = {
+            subject_type = vu_bohemian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BYZ
+                culture_group = byzantine
+            }
+        }
+        create_subject = {
+            subject_type = vu_byzantine_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = CAS
+                tag = SPA
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = aragonese
+                            primary_culture = catalan
+                        }
+                    }
+                    OR = {
+                        culture_group = iberian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_castilian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NAV
+                culture_group = aquitanian #Basque (Navarre) - VU
+            }
+        }
+        create_subject = {
+            subject_type = vu_navarrese_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = japanese_g
+                tag = JAP
+            }
+        }
+        create_subject = {
+            subject_type = daimyo_vassal
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = daimyo
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = danish
+                tag = DAN
+            }
+        }
+        create_subject = {
+            subject_type = vu_danish_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NED
+                primary_culture = dutch
+                primary_culture = ger_dutch
+                primary_culture = dutch_saxon
+                primary_culture = ger_guelders
+            }
+        }
+        create_subject = {
+            subject_type = vu_dutch_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BEL #VU 2026-12: Belgian ladder, defined but never created until now
+                primary_culture = flemish
+                primary_culture = brabantian
+                primary_culture = wallonian
+            }
+        }
+        create_subject = {
+            subject_type = vu_belgian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        primary_culture = lowland_scottish
+                    }
+                    culture_group = british
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_english_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FRA
+                AND = {
+                    culture_group = french
+                    NOT = {
+                        primary_culture = burgundian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_french_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = GER
+                AND = {
+                    culture_group = germanic
+                    NOT = {
+                        OR = {
+                            primary_culture = prussian
+                            tag = PRU
+                            tag = BRA
+                            has_reform = prussian_monarchy
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_german_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = HUN
+                culture_group = carpathian
+            }
+        }
+        create_subject = {
+            subject_type = vu_hungarian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = latin
+                tag = ITA
+                tag = ROM
+            }
+        }
+        create_subject = {
+            subject_type = vu_italian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = LIT
+                primary_culture = lithuanian
+            }
+        }
+        create_subject = {
+            subject_type = vu_lithuanian_lordship_march
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NOR
+                OR = { primary_culture = norwegian primary_culture = icelandic primary_culture = faroese primary_culture = jan_mayenese } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Iceland submitted to Norway 1262 (Old Covenant)
+            }
+        }
+        create_subject = {
+            subject_type = vu_norwegian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POL
+                tag = PLC
+                AND = {
+                    culture_group = west_slavic
+                    NOT = {
+                        OR = {
+                            primary_culture = czech
+                            primary_culture = czechBOH
+                            primary_culture = czech_new
+                            primary_culture = slovak
+                            primary_culture = slovak_new
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_polish_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POR
+                primary_culture = portugese
+            }
+        }
+        create_subject = {
+            subject_type = vu_portuguese_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = prussian
+                tag = PRU
+                tag = BRA
+                has_reform = prussian_monarchy
+            }
+        }
+        create_subject = {
+            subject_type = vu_prussian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = RUS
+                tag = MOS
+                culture_group = east_slavic
+                primary_culture = bulgarian
+                primary_culture = bulgarian_new
+                primary_culture = bulgar
+            }
+        }
+        create_subject = {
+            subject_type = vu_russian_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = SWE
+                OR = { primary_culture = swedish primary_culture = gotlander } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Gotland
+            }
+        }
+        create_subject = {
+            subject_type = vu_swedish_lordship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Balkan Slav ladder (Modus) - replaces Don's commented balkan_* stub; Hungary keeps its own branch
+        limit = {
+            OR = {
+                culture_group = south_slavic
+                culture_group = dacian
+                culture_group = illyrian
+            }
+            NOT = { OR = { primary_culture = bulgarian primary_culture = bulgarian_new primary_culture = bulgar } } #Bulgarians use the Russian ladder (Don)
+        }
+        create_subject = {
+            subject_type = vu_balkan_kenezate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_lordship_reform
+        }
+    }
+    #else = {
+    #    create_subject = {
+    #        subject_type = generic_lordship
+    #        subject = FROM
+    #        keep_liberty_desire = yes
+    #    }
+    #    FROM = {
+    #       add_government_reform = vu_eue_lordship_reform
+    #    }
+    #}
+    ########################################################
+    # NEW Celtic T1 Lordship Subjects by DM for VU v1.37.* #
+    ########################################################
+    else_if = {
+        limit = {
+            OR = {
+ OR = { primary_culture = celtic_breton_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+            }
+        }
+        create_subject = {
+            subject_type = vu_breton_seigneurie
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = { add_government_reform = vu_breton_seigneurie_reform set_government_rank = 1 } #VU 2026-10-15: Celtic reform has no fixed_rank - set the rank explicitly
+    }
+
+    else_if = {
+        limit = {
+            OR = {
+ OR = { primary_culture = celtic_cornish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+            }
+        }
+        create_subject = {
+            subject_type = vu_cornish_cenedl_1
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = { add_government_reform = vu_cornish_cenedl_reform set_government_rank = 1 } #VU 2026-10-15: Celtic reform has no fixed_rank - set the rank explicitly
+    }
+
+    else_if = {
+        limit = {
+            OR = {
+                OR = { primary_culture = galician primary_culture = galician_celtic } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - VU Galicia uses galician_celtic
+            }
+        }
+        create_subject = {
+            subject_type = vu_galician_solar
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = { add_government_reform = vu_galician_solar_reform set_government_rank = 1 } #VU 2026-10-15: Celtic reform has no fixed_rank - set the rank explicitly
+    }
+
+    else_if = {
+        limit = {
+            OR = {
+                OR = { primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil primary_culture = manx } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys + manx: Gaelic Kingdom of Mann and the Isles
+            }
+        }
+        create_subject = {
+            subject_type = vu_highland_clann
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = { add_government_reform = vu_highland_clan_reform set_government_rank = 1 } #VU 2026-10-15: Celtic reform has no fixed_rank - set the rank explicitly
+    }
+
+    else_if = {
+        limit = {
+            OR = {
+ OR = { primary_culture = celtic_irish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+            }
+        }
+        create_subject = {
+            subject_type = vu_irish_tuath
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = { add_government_reform = vu_irish_clan_reform set_government_rank = 1 } #VU 2026-10-15: Celtic reform has no fixed_rank - set the rank explicitly
+    }
+
+    else_if = {
+        limit = {
+            OR = {
+                OR = { primary_culture = lowland_scottish } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+            }
+        }
+        create_subject = {
+            subject_type = vu_lowland_lairdship
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = { add_government_reform = vu_lowland_clan_reform set_government_rank = 1 } #VU 2026-10-15: Celtic reform has no fixed_rank - set the rank explicitly
+    }
+
+    else_if = {
+        limit = {
+            OR = {
+ OR = { primary_culture = celtic_welsh_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+            }
+        }
+        create_subject = {
+            subject_type = vu_welsh_clan
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = { add_government_reform = vu_welsh_lordship_reform set_government_rank = 1 } #VU 2026-10-15: Celtic reform has no fixed_rank - set the rank explicitly
+    }
+    FROM = { vu_set_celtic_government_reform = yes } #VU 2026-10-29: AFTER the branch above - Welsh/Irish/Scottish/English vassals get the rung their TOP crown decides (Anglo-/Celtic-English)
+}
+
+##############################################################
+vu_create_ToR_barony = {
+    if = { #VU 2026-10-15: Ordensstaat ladder (Modus) - Teutonic / Livonian Order overlords
+        limit = {
+            AND = { OR = { tag = TEU tag = LIV } has_reform = monastic_order_reform }
+        }
+        create_subject = {
+            subject_type = vu_teutonic_pflegeamt
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Crusader ladder (Modus) - the Hospitallers, and any vassal that is already a crusader subject
+        limit = {
+            OR = {
+                vu_is_crusader_overlord = yes
+                FROM = { is_vu_ToR_crusader_subject_type = yes NOT = { is_subject_of_type = vu_christian_holy_order } }
+            }
+        }
+        create_subject = {
+            subject_type = vu_crusader_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_christian_crusader_barony_reform
+            set_government_rank = 2
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = UKS
+                primary_culture = angevin_UKS
+                primary_culture = anglois
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglois_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ARA
+                primary_culture = aragonese
+                primary_culture = catalan
+            }
+        }
+        create_subject = {
+            subject_type = vu_aragonese_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = AUT
+                tag = STY
+                tag = HAB
+                primary_culture = austrian
+            }
+        }
+        create_subject = {
+            subject_type = vu_austrian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = finno_ugric
+                culture_group = baltic
+                tag = LIV
+            }
+        }
+        create_subject = {
+            subject_type = vu_baltic_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BUR
+                tag = LOT
+                primary_culture = burgundian
+            }
+        }
+        create_subject = {
+            subject_type = vu_burgundian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czechBOH
+                primary_culture = czech_new
+                primary_culture = slovak
+                primary_culture = slovak_new
+                tag = BOH
+            }
+        }
+        create_subject = {
+            subject_type = vu_bohemian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BYZ
+                culture_group = byzantine
+            }
+        }
+        create_subject = {
+            subject_type = vu_byzantine_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = CAS
+                tag = SPA
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = aragonese
+                            primary_culture = catalan
+                        }
+                    }
+                    OR = {
+                        culture_group = iberian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_castilian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NAV
+                culture_group = aquitanian #Basque (Navarre) - VU
+            }
+        }
+        create_subject = {
+            subject_type = vu_navarrese_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = japanese_g
+                tag = JAP
+            }
+        }
+        create_subject = {
+            subject_type = vu_daimyo_barony_vassal
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = daimyo_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = danish
+                tag = DAN
+            }
+        }
+        create_subject = {
+            subject_type = vu_danish_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NED
+                primary_culture = dutch
+                primary_culture = ger_dutch
+                primary_culture = dutch_saxon
+                primary_culture = ger_guelders
+            }
+        }
+        create_subject = {
+            subject_type = vu_dutch_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BEL #VU 2026-12: Belgian ladder, defined but never created until now
+                primary_culture = flemish
+                primary_culture = brabantian
+                primary_culture = wallonian
+            }
+        }
+        create_subject = {
+            subject_type = vu_belgian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        primary_culture = lowland_scottish
+                    }
+                    culture_group = british
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_english_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FRA
+                AND = {
+                    culture_group = french
+                    NOT = {
+                        primary_culture = burgundian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_french_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = GER
+                AND = {
+                    culture_group = germanic
+                    NOT = {
+                        OR = {
+                            primary_culture = prussian
+                            tag = PRU
+                            tag = BRA
+                            has_reform = prussian_monarchy
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_german_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = HUN
+                culture_group = carpathian
+            }
+        }
+        create_subject = {
+            subject_type = vu_hungarian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = latin
+                tag = ITA
+                tag = ROM
+            }
+        }
+        create_subject = {
+            subject_type = vu_italian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NOR
+                OR = { primary_culture = norwegian primary_culture = icelandic primary_culture = faroese primary_culture = jan_mayenese } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Iceland submitted to Norway 1262 (Old Covenant)
+            }
+        }
+        create_subject = {
+            subject_type = vu_norwegian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POL
+                tag = PLC
+                AND = {
+                    culture_group = west_slavic
+                    NOT = {
+                        OR = {
+                            primary_culture = czech
+                            primary_culture = czechBOH
+                            primary_culture = czech_new
+                            primary_culture = slovak
+                            primary_culture = slovak_new
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_polish_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POR
+                primary_culture = portugese
+            }
+        }
+        create_subject = {
+            subject_type = vu_portuguese_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = prussian
+                tag = PRU
+                tag = BRA
+                has_reform = prussian_monarchy
+            }
+        }
+        create_subject = {
+            subject_type = vu_prussian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = RUS
+                tag = MOS
+                culture_group = east_slavic
+                primary_culture = bulgarian
+                primary_culture = bulgarian_new
+                primary_culture = bulgar
+            }
+        }
+        create_subject = {
+            subject_type = vu_russian_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = SWE
+                OR = { primary_culture = swedish primary_culture = gotlander } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Gotland
+            }
+        }
+        create_subject = {
+            subject_type = vu_swedish_barony
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Balkan Slav ladder (Modus) - replaces Don's commented balkan_* stub; Hungary keeps its own branch
+        limit = {
+            OR = {
+                culture_group = south_slavic
+                culture_group = dacian
+                culture_group = illyrian
+            }
+            NOT = { OR = { primary_culture = bulgarian primary_culture = bulgarian_new primary_culture = bulgar } } #Bulgarians use the Russian ladder (Don)
+        }
+        create_subject = {
+            subject_type = vu_balkan_zupa
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_barony_reform
+        }
+    }
+    #else = {
+    #    create_subject = {
+    #        subject_type = generic_barony
+    #        subject = FROM
+    #        keep_liberty_desire = yes
+    #    }
+    #    FROM = {
+    #       add_government_reform = vu_eue_barony_reform
+    #    }
+    #}
+    ######################################################
+    # NEW Celtic T2 Barony Subjects by DM for VU v1.37.* #
+    ######################################################
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_breton_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_breton_baroniezh 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_breton_seigneurie_reform
+            set_government_rank = 2 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_cornish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_cornish_cenedl_2
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_cornish_cenedl_reform
+            set_government_rank = 2 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = galician primary_culture = galician_celtic } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - VU Galicia uses galician_celtic
+        }
+        create_subject = { 
+            subject_type = vu_galician_pazo 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_galician_solar_reform
+            set_government_rank = 2 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil primary_culture = manx } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys + manx: Gaelic Kingdom of Mann and the Isles
+        }
+        create_subject = { 
+            subject_type = vu_highland_toiseachd 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_highland_clan_reform
+            set_government_rank = 2 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_irish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_irish_mor_tuath 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_irish_clan_reform
+            set_government_rank = 2 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = lowland_scottish } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_lowland_barony 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_lowland_clan_reform
+            set_government_rank = 2 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_welsh_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_welsh_high_clan_1
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_welsh_lordship_reform
+            set_government_rank = 2 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+    FROM = { vu_set_celtic_government_reform = yes } #VU 2026-10-29: AFTER the branch above - Welsh/Irish/Scottish/English vassals get the rung their TOP crown decides (Anglo-/Celtic-English)
+}
+
+##############################################################
+vu_create_ToR_viscounty = {
+    if = { #VU 2026-10-15: Ordensstaat ladder (Modus) - Teutonic / Livonian Order overlords
+        limit = {
+            AND = { OR = { tag = TEU tag = LIV } has_reform = monastic_order_reform }
+        }
+        create_subject = {
+            subject_type = vu_teutonic_vogtei
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Crusader ladder (Modus) - the Hospitallers, and any vassal that is already a crusader subject
+        limit = {
+            OR = {
+                vu_is_crusader_overlord = yes
+                FROM = { is_vu_ToR_crusader_subject_type = yes NOT = { is_subject_of_type = vu_christian_holy_order } }
+            }
+        }
+        create_subject = {
+            subject_type = vu_crusader_county_1
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_christian_crusader_county_reform
+            set_government_rank = 3
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = UKS
+                primary_culture = angevin_UKS
+                primary_culture = anglois
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglois_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ARA
+                primary_culture = aragonese
+                primary_culture = catalan
+            }
+        }
+        create_subject = {
+            subject_type = vu_aragonese_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = AUT
+                tag = STY
+                tag = HAB
+                primary_culture = austrian
+            }
+        }
+        create_subject = {
+            subject_type = vu_austrian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = finno_ugric
+                culture_group = baltic
+                tag = LIV
+            }
+        }
+        create_subject = {
+            subject_type = vu_baltic_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BUR
+                tag = LOT
+                primary_culture = burgundian
+            }
+        }
+        create_subject = {
+            subject_type = vu_burgundian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czechBOH
+                primary_culture = czech_new
+                primary_culture = slovak
+                primary_culture = slovak_new
+                tag = BOH
+            }
+        }
+        create_subject = {
+            subject_type = vu_bohemian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BYZ
+                culture_group = byzantine
+            }
+        }
+        create_subject = {
+            subject_type = vu_byzantine_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = CAS
+                tag = SPA
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = aragonese
+                            primary_culture = catalan
+                        }
+                    }
+                    OR = {
+                        culture_group = iberian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_castilian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NAV
+                culture_group = aquitanian #Basque (Navarre) - VU
+            }
+        }
+        create_subject = {
+            subject_type = vu_navarrese_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = japanese_g
+                tag = JAP
+            }
+        }
+        create_subject = {
+            subject_type = vu_daimyo_viscounty_vassal
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = daimyo_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = danish
+                tag = DAN
+            }
+        }
+        create_subject = {
+            subject_type = vu_danish_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NED
+                primary_culture = dutch
+                primary_culture = ger_dutch
+                primary_culture = dutch_saxon
+                primary_culture = ger_guelders
+            }
+        }
+        create_subject = {
+            subject_type = vu_dutch_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BEL #VU 2026-12: Belgian ladder, defined but never created until now
+                primary_culture = flemish
+                primary_culture = brabantian
+                primary_culture = wallonian
+            }
+        }
+        create_subject = {
+            subject_type = vu_belgian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        primary_culture = lowland_scottish
+                    }
+                    culture_group = british
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_english_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FRA
+                AND = {
+                    culture_group = french
+                    NOT = {
+                        primary_culture = burgundian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_french_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = GER
+                AND = {
+                    culture_group = germanic
+                    NOT = {
+                        OR = {
+                            primary_culture = prussian
+                            tag = PRU
+                            tag = BRA
+                            has_reform = prussian_monarchy
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_german_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = HUN
+                culture_group = carpathian
+            }
+        }
+        create_subject = {
+            subject_type = vu_hungarian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = latin
+                tag = ITA
+                tag = ROM
+            }
+        }
+        create_subject = {
+            subject_type = vu_italian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NOR
+                OR = { primary_culture = norwegian primary_culture = icelandic primary_culture = faroese primary_culture = jan_mayenese } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Iceland submitted to Norway 1262 (Old Covenant)
+            }
+        }
+        create_subject = {
+            subject_type = vu_norwegian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POL
+                tag = PLC
+                AND = {
+                    culture_group = west_slavic
+                    NOT = {
+                        OR = {
+                            primary_culture = czech
+                            primary_culture = czechBOH
+                            primary_culture = czech_new
+                            primary_culture = slovak
+                            primary_culture = slovak_new
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_polish_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POR
+                primary_culture = portugese
+            }
+        }
+        create_subject = {
+            subject_type = vu_portuguese_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = prussian
+                tag = PRU
+                tag = BRA
+                has_reform = prussian_monarchy
+            }
+        }
+        create_subject = {
+            subject_type = vu_prussian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = RUS
+                tag = MOS
+                culture_group = east_slavic
+                primary_culture = bulgarian
+                primary_culture = bulgarian_new
+                primary_culture = bulgar
+            }
+        }
+        create_subject = {
+            subject_type = vu_russian_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = SWE
+                OR = { primary_culture = swedish primary_culture = gotlander } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Gotland
+            }
+        }
+        create_subject = {
+            subject_type = vu_swedish_viscounty
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Balkan Slav ladder (Modus) - replaces Don's commented balkan_* stub; Hungary keeps its own branch
+        limit = {
+            OR = {
+                culture_group = south_slavic
+                culture_group = dacian
+                culture_group = illyrian
+            }
+            NOT = { OR = { primary_culture = bulgarian primary_culture = bulgarian_new primary_culture = bulgar } } #Bulgarians use the Russian ladder (Don)
+        }
+        create_subject = {
+            subject_type = vu_balkan_podbanate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_viscounty_reform
+        }
+    }
+    #else = {
+    #    create_subject = {
+    #        subject_type = generic_viscounty
+    #        subject = FROM
+    #        keep_liberty_desire = yes
+    #    }
+    #    FROM = {
+    #       add_government_reform = vu_eue_viscounty_reform
+    #    }
+    #}
+    #########################################################
+    # NEW Celtic T3 Viscounty Subjects by DM for VU v1.37.* #
+    #########################################################
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_breton_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_breton_vicompte 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_breton_seigneurie_reform
+            set_government_rank = 3 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_cornish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_cornish_plw 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_cornish_cenedl_reform
+            set_government_rank = 3 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = galician primary_culture = galician_celtic } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - VU Galicia uses galician_celtic
+        }
+        create_subject = { 
+            subject_type = vu_galician_alfoces 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_galician_solar_reform
+            set_government_rank = 3 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil primary_culture = manx } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys + manx: Gaelic Kingdom of Mann and the Isles
+        }
+        create_subject = { 
+            subject_type = vu_highland_mormaerachd_1
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_highland_clan_reform
+            set_government_rank = 3 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_irish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_irish_tricha_cet 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_irish_clan_reform
+            set_government_rank = 3 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = lowland_scottish } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_lowland_sheriffdom 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_lowland_clan_reform
+            set_government_rank = 3 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_welsh_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_welsh_high_clan_2
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_welsh_lordship_reform
+            set_government_rank = 3 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+    FROM = { vu_set_celtic_government_reform = yes } #VU 2026-10-29: AFTER the branch above - Welsh/Irish/Scottish/English vassals get the rung their TOP crown decides (Anglo-/Celtic-English)
+}
+
+##############################################################
+vu_create_ToR_county = {
+    if = { #VU 2026-10-15: Ordensstaat ladder (Modus) - Teutonic / Livonian Order overlords
+        limit = {
+            AND = { OR = { tag = TEU tag = LIV } has_reform = monastic_order_reform }
+        }
+        create_subject = {
+            subject_type = vu_teutonic_komturei
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Crusader ladder (Modus) - the Hospitallers, and any vassal that is already a crusader subject
+        limit = {
+            OR = {
+                vu_is_crusader_overlord = yes
+                FROM = { is_vu_ToR_crusader_subject_type = yes NOT = { is_subject_of_type = vu_christian_holy_order } }
+            }
+        }
+        create_subject = {
+            subject_type = vu_crusader_county_2
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_christian_crusader_county_reform
+            set_government_rank = 4
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = UKS
+                primary_culture = angevin_UKS
+                primary_culture = anglois
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglois_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ARA
+                primary_culture = aragonese
+                primary_culture = catalan
+            }
+        }
+        create_subject = {
+            subject_type = vu_aragonese_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = AUT
+                tag = STY
+                tag = HAB
+                primary_culture = austrian
+            }
+        }
+        create_subject = {
+            subject_type = vu_austrian_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = finno_ugric
+                culture_group = baltic
+                tag = LIV
+            }
+        }
+        create_subject = {
+            subject_type = vu_baltic_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BUR
+                tag = LOT
+                primary_culture = burgundian
+            }
+        }
+        create_subject = {
+            subject_type = vu_burgundian_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czechBOH
+                primary_culture = czech_new
+                primary_culture = slovak
+                primary_culture = slovak_new
+                tag = BOH
+            }
+        }
+        create_subject = {
+            subject_type = vu_bohemian_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BYZ
+                culture_group = byzantine
+            }
+        }
+        create_subject = {
+            subject_type = vu_byzantine_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = CAS
+                tag = SPA
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = aragonese
+                            primary_culture = catalan
+                        }
+                    }
+                    OR = {
+                        culture_group = iberian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_castilian_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NAV
+                culture_group = aquitanian #Basque (Navarre) - VU
+            }
+        }
+        create_subject = {
+            subject_type = vu_navarrese_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = japanese_g
+                tag = JAP
+            }
+        }
+        create_subject = {
+            subject_type = vu_daimyo_county_vassal
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = { add_government_reform = daimyo_county_reform } #VU 2026-10-15: was unscoped - gave the OVERLORD the county reform
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = danish
+                tag = DAN
+            }
+        }
+        create_subject = {
+            subject_type = vu_danish_jarldom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NED
+                primary_culture = dutch
+                primary_culture = ger_dutch
+                primary_culture = dutch_saxon
+                primary_culture = ger_guelders
+            }
+        }
+        create_subject = {
+            subject_type = vu_dutch_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BEL #VU 2026-12: Belgian ladder, defined but never created until now
+                primary_culture = flemish
+                primary_culture = brabantian
+                primary_culture = wallonian
+            }
+        }
+        create_subject = {
+            subject_type = vu_belgian_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FRA
+                AND = {
+                    culture_group = french
+                    NOT = {
+                        primary_culture = burgundian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_french_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = GER
+                AND = {
+                    culture_group = germanic
+                    NOT = {
+                        OR = {
+                            primary_culture = prussian
+                            tag = PRU
+                            tag = BRA
+                            has_reform = prussian_monarchy
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_german_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = HUN
+                culture_group = carpathian
+            }
+        }
+        create_subject = {
+            subject_type = vu_hungarian_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = latin
+                tag = ITA
+                tag = ROM
+            }
+        }
+        create_subject = {
+            subject_type = vu_italian_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NOR
+                OR = { primary_culture = norwegian primary_culture = icelandic primary_culture = faroese primary_culture = jan_mayenese } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Iceland submitted to Norway 1262 (Old Covenant)
+            }
+        }
+        create_subject = {
+            subject_type = vu_norwegian_jarldom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POL
+                tag = PLC
+                AND = {
+                    culture_group = west_slavic
+                    NOT = {
+                        OR = {
+                            primary_culture = czech
+                            primary_culture = czechBOH
+                            primary_culture = czech_new
+                            primary_culture = slovak
+                            primary_culture = slovak_new
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_polish_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POR
+                primary_culture = portugese
+            }
+        }
+        create_subject = {
+            subject_type = vu_portuguese_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = prussian
+                tag = PRU
+                tag = BRA
+                has_reform = prussian_monarchy
+            }
+        }
+        create_subject = {
+            subject_type = vu_prussian_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = RUS
+                tag = MOS
+                culture_group = east_slavic
+                primary_culture = bulgarian
+                primary_culture = bulgarian_new
+                primary_culture = bulgar
+            }
+        }
+        create_subject = {
+            subject_type = vu_russian_county
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = SWE
+                OR = { primary_culture = swedish primary_culture = gotlander } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Gotland
+            }
+        }
+        create_subject = {
+            subject_type = vu_swedish_jarldom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Balkan Slav ladder (Modus) - replaces Don's commented balkan_* stub; Hungary keeps its own branch
+        limit = {
+            OR = {
+                culture_group = south_slavic
+                culture_group = dacian
+                culture_group = illyrian
+            }
+            NOT = { OR = { primary_culture = bulgarian primary_culture = bulgarian_new primary_culture = bulgar } } #Bulgarians use the Russian ladder (Don)
+        }
+        create_subject = {
+            subject_type = vu_balkan_banate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_county_reform
+        }
+    }
+    #else = {
+    #    create_subject = {
+    #        subject_type = generic_county
+    #        subject = FROM
+    #        keep_liberty_desire = yes
+    #    }
+    #    FROM = {
+    #       add_government_reform = vu_eue_county_reform
+    #    }
+    #}
+    ##################################################
+    # NEW Celtic T4 County Subjects by DM for VU v1.37.*
+    ##################################################
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_breton_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_breton_comptes 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_breton_seigneurie_reform
+            set_government_rank = 4 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = galician primary_culture = galician_celtic } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - VU Galicia uses galician_celtic
+        }
+        create_subject = { 
+            subject_type = vu_galician_comes 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_galician_solar_reform
+            set_government_rank = 4 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+    FROM = { vu_set_celtic_government_reform = yes } #VU 2026-10-29: AFTER the branch above - Welsh/Irish/Scottish/English vassals get the rung their TOP crown decides (Anglo-/Celtic-English)
+}
+
+##############################################################
+vu_create_ToR_earldom = {
+    if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        primary_culture = lowland_scottish
+                    }
+                    culture_group = british
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_english_earldom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = { add_government_reform = vu_eng_earldom_reform } #VU 2026-10-15: was unscoped - gave the OVERLORD (England) the earldom reform instead of the new earl
+    }
+    #######################################################
+    # NEW Celtic T4 Earldom Subjects by DM for VU v1.37.* #
+    #######################################################
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_cornish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_cornish_plou 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_celtic_earldom_reform 
+        }
+    }
+    else_if = {
+        limit = { 
+            OR = { primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil primary_culture = manx } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys + manx: Gaelic Kingdom of Mann and the Isles
+        }
+        create_subject = { 
+            subject_type = vu_highland_mormaerachd_2
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        if = { #VU 2026-10-29: the Crown of Scotland's earls hold a Scottish Earldom (Modus)
+        	limit = { OR = { tag = SCO has_reform = scottish_monarchy } }
+        	FROM = { add_government_reform = vu_sco_earldom_reform }
+        }
+        else = { FROM = { add_government_reform = vu_celtic_earldom_reform } }
+    }
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_irish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_irish_cuige 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_celtic_earldom_reform 
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = lowland_scottish } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_lowland_earldom 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        if = { #VU 2026-10-29: the Crown of Scotland's earls hold a Scottish Earldom (Modus)
+        	limit = { OR = { tag = SCO has_reform = scottish_monarchy } }
+        	FROM = { add_government_reform = vu_sco_earldom_reform }
+        }
+        else = { FROM = { add_government_reform = vu_celtic_earldom_reform } }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_welsh_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_welsh_arglwyddiaeth 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_celtic_earldom_reform 
+        }
+    }
+    FROM = { vu_set_celtic_government_reform = yes } #VU 2026-10-29: AFTER the branch above - Welsh/Irish/Scottish/English vassals get the rung their TOP crown decides (Anglo-/Celtic-English)
+}
+
+##############################################################
+vu_create_ToR_marquisate = {
+    if = { #VU 2026-10-16: Crusader ladder (Modus) - crusader overlords, and vassals that are already crusader subjects
+        limit = {
+            OR = {
+                vu_is_crusader_overlord = yes
+                FROM = { is_vu_ToR_crusader_subject_type = yes NOT = { is_subject_of_type = vu_christian_holy_order } }
+            }
+        }
+        create_subject = {
+            subject_type = vu_crusader_march
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_christian_crusader_march_reform
+            set_government_rank = 5
+        }
+    }
+    else_if = { #VU 2026-10-15: Ordensstaat ladder (Modus) - Teutonic / Livonian Order overlords
+        limit = {
+            AND = { OR = { tag = TEU tag = LIV } has_reform = monastic_order_reform }
+        }
+        create_subject = {
+            subject_type = vu_teutonic_ballei
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = UKS
+                primary_culture = angevin_UKS
+                primary_culture = anglois
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglois_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ARA
+                primary_culture = aragonese
+                primary_culture = catalan
+            }
+        }
+        create_subject = {
+            subject_type = vu_aragonese_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = AUT
+                tag = STY
+                tag = HAB
+                primary_culture = austrian
+            }
+        }
+        create_subject = {
+            subject_type = vu_austrian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = finno_ugric
+                culture_group = baltic
+                tag = LIV
+            }
+        }
+        create_subject = {
+            subject_type = vu_baltic_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BUR
+                tag = LOT
+                primary_culture = burgundian
+            }
+        }
+        create_subject = {
+            subject_type = vu_burgundian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czechBOH
+                primary_culture = czech_new
+                primary_culture = slovak
+                primary_culture = slovak_new
+                tag = BOH
+            }
+        }
+        create_subject = {
+            subject_type = vu_bohemian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BYZ
+                culture_group = byzantine
+            }
+        }
+        create_subject = {
+            subject_type = vu_byzantine_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = CAS
+                tag = SPA
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = aragonese
+                            primary_culture = catalan
+                        }
+                    }
+                    OR = {
+                        culture_group = iberian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_castilian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NAV
+                culture_group = aquitanian #Basque (Navarre) - VU
+            }
+        }
+        create_subject = {
+            subject_type = vu_navarrese_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = japanese_g
+                tag = JAP
+            }
+        }
+        create_subject = {
+            subject_type = vu_daimyo_marquisate_vassal
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = daimyo_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = danish
+                tag = DAN
+            }
+        }
+        create_subject = {
+            subject_type = vu_danish_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NED
+                primary_culture = dutch
+                primary_culture = ger_dutch
+                primary_culture = dutch_saxon
+                primary_culture = ger_guelders
+            }
+        }
+        create_subject = {
+            subject_type = vu_dutch_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BEL #VU 2026-12: Belgian ladder, defined but never created until now
+                primary_culture = flemish
+                primary_culture = brabantian
+                primary_culture = wallonian
+            }
+        }
+        create_subject = {
+            subject_type = vu_belgian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        primary_culture = lowland_scottish
+                    }
+                    culture_group = british
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_english_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FRA
+                AND = {
+                    culture_group = french
+                    NOT = {
+                        primary_culture = burgundian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_french_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = GER
+                AND = {
+                    culture_group = germanic
+                    NOT = {
+                        OR = {
+                            primary_culture = prussian
+                            tag = PRU
+                            tag = BRA
+                            has_reform = prussian_monarchy
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_german_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = HUN
+                culture_group = carpathian
+            }
+        }
+        create_subject = {
+            subject_type = vu_hungarian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = latin
+                tag = ITA
+                tag = ROM
+            }
+        }
+        create_subject = {
+            subject_type = vu_italian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NOR
+                OR = { primary_culture = norwegian primary_culture = icelandic primary_culture = faroese primary_culture = jan_mayenese } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Iceland submitted to Norway 1262 (Old Covenant)
+            }
+        }
+        create_subject = {
+            subject_type = vu_norwegian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    #VU 2026-10-15: removed an unreachable duplicate NOR branch that created vu_norwegian_scat (same limit as the marquisate above).
+    #Skattland (Mann/Isles/Orkney tax-lands) is set in history/diplomacy only and deliberately does NOT take the marquisate reform.
+    else_if = {
+        limit = {
+            OR = {
+                tag = POL
+                tag = PLC
+                AND = {
+                    culture_group = west_slavic
+                    NOT = {
+                        OR = {
+                            primary_culture = czech
+                            primary_culture = czechBOH
+                            primary_culture = czech_new
+                            primary_culture = slovak
+                            primary_culture = slovak_new
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_polish_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POR
+                primary_culture = portugese
+            }
+        }
+        create_subject = {
+            subject_type = vu_portuguese_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = prussian
+                tag = PRU
+                tag = BRA
+                has_reform = prussian_monarchy
+            }
+        }
+        create_subject = {
+            subject_type = vu_prussian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = RUS
+                tag = MOS
+                culture_group = east_slavic
+                primary_culture = bulgarian
+                primary_culture = bulgarian_new
+                primary_culture = bulgar
+            }
+        }
+        create_subject = {
+            subject_type = vu_russian_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = SWE
+                OR = { primary_culture = swedish primary_culture = gotlander } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Gotland
+            }
+        }
+        create_subject = {
+            subject_type = vu_swedish_marquisate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Balkan Slav ladder (Modus) - replaces Don's commented balkan_* stub; Hungary keeps its own branch
+        limit = {
+            OR = {
+                culture_group = south_slavic
+                culture_group = dacian
+                culture_group = illyrian
+            }
+            NOT = { OR = { primary_culture = bulgarian primary_culture = bulgarian_new primary_culture = bulgar } } #Bulgarians use the Russian ladder (Don)
+        }
+        create_subject = {
+            subject_type = vu_balkan_krajina
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_marquisate_reform
+        }
+    }
+    #else = {
+    #    create_subject = {
+    #        subject_type = generic_marquisate
+    #        subject = FROM
+    #        keep_liberty_desire = yes
+    #    }
+    #    FROM = {
+    #       add_government_reform = vu_eue_marquisate_reform
+    #    }
+    #}
+    ##########################################################
+    # NEW Celtic T5 Marquisate Subjects by DM for VU v1.37.* #
+    ##########################################################
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_breton_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_breton_estates 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_breton_seigneurie_reform
+            set_government_rank = 5 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_cornish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_cornish_mach 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_cornish_cenedl_reform
+            set_government_rank = 5 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = galician primary_culture = galician_celtic } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - VU Galicia uses galician_celtic
+        }
+        create_subject = { 
+            subject_type = vu_galician_concejos 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_galician_solar_reform
+            set_government_rank = 5 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil primary_culture = manx } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys + manx: Gaelic Kingdom of Mann and the Isles
+        }
+        create_subject = { 
+            subject_type = vu_highland_mor_mormaerachd 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_highland_clan_reform
+            set_government_rank = 5 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_irish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_irish_forbhais 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_irish_high_clan_reform
+            set_government_rank = 5 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = lowland_scottish } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_lowland_marcher_lordship 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_lowland_clan_reform
+            set_government_rank = 5 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_welsh_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_welsh_marcher_lordship 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_welsh_lordship_reform
+            set_government_rank = 5 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+    FROM = { vu_set_celtic_government_reform = yes } #VU 2026-10-29: AFTER the branch above - Welsh/Irish/Scottish/English vassals get the rung their TOP crown decides (Anglo-/Celtic-English)
+}
+
+##############################################################
+vu_create_ToR_duchy = {
+    if = { #VU 2026-10-16: Crusader ladder (Modus) - crusader overlords, and vassals that are already crusader subjects
+        limit = {
+            OR = {
+                vu_is_crusader_overlord = yes
+                FROM = { is_vu_ToR_crusader_subject_type = yes NOT = { is_subject_of_type = vu_christian_holy_order } }
+            }
+        }
+        create_subject = {
+            subject_type = vu_crusader_principality_1
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_christian_crusader_principality_reform
+            set_government_rank = 6
+        }
+    }
+    else_if = { #VU 2026-10-15: Ordensstaat ladder (Modus) - Teutonic / Livonian Order overlords
+        limit = {
+            AND = { OR = { tag = TEU tag = LIV } has_reform = monastic_order_reform }
+        }
+        create_subject = {
+            subject_type = vu_teutonic_landmeistertum
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = UKS
+                primary_culture = angevin_UKS
+                primary_culture = anglois
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglois_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ARA
+                primary_culture = aragonese
+                primary_culture = catalan
+            }
+        }
+        create_subject = {
+            subject_type = vu_aragonese_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = AUT
+                tag = STY
+                tag = HAB
+                primary_culture = austrian
+            }
+        }
+        create_subject = {
+            subject_type = vu_austrian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = finno_ugric
+                culture_group = baltic
+                tag = LIV
+            }
+        }
+        create_subject = {
+            subject_type = vu_baltic_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BUR
+                tag = LOT
+                primary_culture = burgundian
+            }
+        }
+        create_subject = {
+            subject_type = vu_burgundian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czechBOH
+                primary_culture = czech_new
+                primary_culture = slovak
+                primary_culture = slovak_new
+                tag = BOH
+            }
+        }
+        create_subject = {
+            subject_type = vu_bohemian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BYZ
+                culture_group = byzantine
+            }
+        }
+        create_subject = {
+            subject_type = vu_byzantine_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = CAS
+                tag = SPA
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = aragonese
+                            primary_culture = catalan
+                        } 
+                    }
+                    OR = {
+                        culture_group = iberian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_castilian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NAV
+                culture_group = aquitanian #Basque (Navarre) - VU
+            }
+        }
+        create_subject = {
+            subject_type = vu_navarrese_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = japanese_g
+                tag = JAP
+            }
+        }
+        create_subject = {
+            subject_type = vu_daimyo_duchy_vassal
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = daimyo_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = danish
+                tag = DAN
+            }
+        }
+        create_subject = {
+            subject_type = vu_danish_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NED
+                primary_culture = dutch
+                primary_culture = ger_dutch
+                primary_culture = dutch_saxon
+                primary_culture = ger_guelders
+            }
+        }
+        create_subject = {
+            subject_type = vu_dutch_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BEL #VU 2026-12: Belgian ladder, defined but never created until now
+                primary_culture = flemish
+                primary_culture = brabantian
+                primary_culture = wallonian
+            }
+        }
+        create_subject = {
+            subject_type = vu_belgian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        primary_culture = lowland_scottish
+                    }
+                    culture_group = british
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_english_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FRA
+                AND = {
+                    culture_group = french
+                    NOT = {
+                        primary_culture = burgundian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_french_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = GER
+                AND = {
+                    culture_group = germanic
+                    NOT = {
+                        OR = {
+                            primary_culture = prussian
+                            tag = PRU
+                            tag = BRA
+                            has_reform = prussian_monarchy
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_german_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = HUN
+                culture_group = carpathian
+            }
+        }
+        create_subject = {
+            subject_type = vu_hungarian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = latin
+                tag = ITA
+                tag = ROM
+            }
+        }
+        create_subject = {
+            subject_type = vu_italian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = LIT
+                primary_culture = lithuanian
+            }
+        }
+        create_subject = {
+            subject_type = vu_lithuanian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NOR
+                OR = { primary_culture = norwegian primary_culture = icelandic primary_culture = faroese primary_culture = jan_mayenese } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Iceland submitted to Norway 1262 (Old Covenant)
+            }
+        }
+        create_subject = {
+            subject_type = vu_norwegian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POL
+                tag = PLC
+                AND = {
+                    culture_group = west_slavic
+                    NOT = {
+                        OR = {
+                            primary_culture = czech
+                            primary_culture = czechBOH
+                            primary_culture = czech_new
+                            primary_culture = slovak
+                            primary_culture = slovak_new
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_polish_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POR
+                primary_culture = portugese
+            }
+        }
+        create_subject = {
+            subject_type = vu_portuguese_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = prussian
+                tag = PRU
+                tag = BRA
+                has_reform = prussian_monarchy
+            }
+        }
+        create_subject = {
+            subject_type = vu_prussian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = RUS
+                tag = MOS
+                culture_group = east_slavic
+                primary_culture = bulgarian
+                primary_culture = bulgarian_new
+                primary_culture = bulgar
+            }
+        }
+        create_subject = {
+            subject_type = vu_russian_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = SWE
+                OR = { primary_culture = swedish primary_culture = gotlander } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Gotland
+            }
+        }
+        create_subject = {
+            subject_type = vu_swedish_duchy
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Balkan Slav ladder (Modus) - replaces Don's commented balkan_* stub; Hungary keeps its own branch
+        limit = {
+            OR = {
+                culture_group = south_slavic
+                culture_group = dacian
+                culture_group = illyrian
+            }
+            NOT = { OR = { primary_culture = bulgarian primary_culture = bulgarian_new primary_culture = bulgar } } #Bulgarians use the Russian ladder (Don)
+        }
+        create_subject = {
+            subject_type = vu_balkan_voivodate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_duchy_reform
+        }
+    }
+    #else = {
+    #    create_subject = {
+    #        subject_type = generic_duchy
+    #        subject = FROM
+    #        keep_liberty_desire = yes
+    #    }
+    #    FROM = {
+    #       add_government_reform = vu_eue_duchy_reform
+    #    }
+    #}
+    #####################################################
+    # NEW Celtic T6 Duchy Subjects by DM for VU v1.37.* #
+    #####################################################
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_breton_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_breton_dugelezh_1
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_breton_dugelezh_reform
+            set_government_rank = 6 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_cornish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_cornish_kernow 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_cornish_kernow_reform
+            set_government_rank = 6 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = galician primary_culture = galician_celtic } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - VU Galicia uses galician_celtic
+        }
+        create_subject = { 
+            subject_type = vu_galician_honorias 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_galician_honorias_reform
+            set_government_rank = 6 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil primary_culture = manx } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys + manx: Gaelic Kingdom of Mann and the Isles
+        }
+        create_subject = { 
+            subject_type = vu_highland_rioghachd_bhig 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_highland_clan_reform
+            set_government_rank = 6 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_irish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_irish_ri_tuaithe 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_irish_petty_kingdom_reform
+            set_government_rank = 6 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = lowland_scottish } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_lowland_mormaerdom 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_lowland_clan_reform
+            set_government_rank = 6 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_welsh_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_welsh_petty_kingdom 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_welsh_principality_reform
+            set_government_rank = 6 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+    FROM = { vu_set_celtic_government_reform = yes } #VU 2026-10-29: AFTER the branch above - Welsh/Irish/Scottish/English vassals get the rung their TOP crown decides (Anglo-/Celtic-English)
+}
+
+##############################################################
+vu_create_ToR_principality = {
+    if = { #VU 2026-10-16: Crusader ladder (Modus) - crusader overlords, and vassals that are already crusader subjects
+        limit = {
+            OR = {
+                vu_is_crusader_overlord = yes
+                FROM = { is_vu_ToR_crusader_subject_type = yes NOT = { is_subject_of_type = vu_christian_holy_order } }
+            }
+        }
+        create_subject = {
+            subject_type = vu_crusader_principality_2
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_christian_crusader_principality_reform
+            set_government_rank = 7
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = UKS
+                primary_culture = angevin_UKS
+                primary_culture = anglois
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglois_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ARA
+                primary_culture = aragonese
+                primary_culture = catalan
+            }
+        }
+        create_subject = {
+            subject_type = vu_aragonese_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = AUT
+                tag = STY
+                tag = HAB
+                primary_culture = austrian
+            }
+        }
+        create_subject = {
+            subject_type = vu_austrian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = finno_ugric
+                culture_group = baltic
+                tag = LIV
+            }
+        }
+        create_subject = {
+            subject_type = vu_baltic_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BUR
+                tag = LOT
+                primary_culture = burgundian
+            }
+        }
+        create_subject = {
+            subject_type = vu_burgundian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czechBOH
+                primary_culture = czech_new
+                primary_culture = slovak
+                primary_culture = slovak_new
+                tag = BOH
+            }
+        }
+        create_subject = {
+            subject_type = vu_bohemian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BYZ
+                culture_group = byzantine
+            }
+        }
+        create_subject = {
+            subject_type = vu_byzantine_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = CAS
+                tag = SPA
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = aragonese
+                            primary_culture = catalan
+                        }
+                    }
+                    OR = {
+                        culture_group = iberian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_castilian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NAV
+                culture_group = aquitanian #Basque (Navarre) - VU
+            }
+        }
+        create_subject = {
+            subject_type = vu_navarrese_duchy #Navarre has no principality tier: Dukerria covers ranks 6-7 - VU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = japanese_g
+                tag = JAP
+            }
+        }
+        create_subject = {
+            subject_type = vu_daimyo_principality_vassal
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = daimyo_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = danish
+                tag = DAN
+            }
+        }
+        create_subject = {
+            subject_type = vu_danish_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NED
+                primary_culture = dutch
+                primary_culture = ger_dutch
+                primary_culture = dutch_saxon
+                primary_culture = ger_guelders
+            }
+        }
+        create_subject = {
+            subject_type = vu_dutch_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BEL #VU 2026-12: Belgian ladder, defined but never created until now
+                primary_culture = flemish
+                primary_culture = brabantian
+                primary_culture = wallonian
+            }
+        }
+        create_subject = {
+            subject_type = vu_belgian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = lowland_scottish
+                            primary_culture = celtic_welsh_culture
+                        }
+                    }
+                    culture_group = british
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_english_principality #For Non
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FRA
+                AND = {
+                    culture_group = french
+                    NOT = {
+                        primary_culture = burgundian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_french_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = GER
+                AND = {
+                    culture_group = germanic
+                    NOT = {
+                        OR = {
+                            primary_culture = prussian
+                            tag = PRU
+                            tag = BRA
+                            has_reform = prussian_monarchy
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_german_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = HUN
+                culture_group = carpathian
+            }
+        }
+        create_subject = {
+            subject_type = vu_hungarian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = latin
+                tag = ITA
+                tag = ROM
+            }
+        }
+        create_subject = {
+            subject_type = vu_italian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = lithuanian
+                tag = LIT
+            }
+        }
+        create_subject = {
+            subject_type = vu_lithuanian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NOR
+                OR = { primary_culture = norwegian primary_culture = icelandic primary_culture = faroese primary_culture = jan_mayenese } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Iceland submitted to Norway 1262 (Old Covenant)
+            }
+        }
+        create_subject = {
+            subject_type = vu_norwegian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POL
+                tag = PLC
+                AND = {
+                    culture_group = west_slavic
+                    NOT = {
+                        OR = {
+                            primary_culture = czech
+                            primary_culture = czechBOH
+                            primary_culture = czech_new
+                            primary_culture = slovak
+                            primary_culture = slovak_new
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_polish_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POR
+                primary_culture = portugese
+            }
+        }
+        create_subject = {
+            subject_type = vu_portuguese_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = prussian
+                tag = PRU
+                tag = BRA
+                has_reform = prussian_monarchy
+            }
+        }
+        create_subject = {
+            subject_type = vu_prussian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = RUS
+                tag = MOS
+                culture_group = east_slavic
+                primary_culture = bulgarian
+                primary_culture = bulgarian_new
+                primary_culture = bulgar
+            }
+        }
+        create_subject = {
+            subject_type = vu_russian_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = SWE
+                OR = { primary_culture = swedish primary_culture = gotlander } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Gotland
+            }
+        }
+        create_subject = {
+            subject_type = vu_swedish_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = WLS
+                tag = GND
+                primary_culture = celtic_welsh_culture
+            }
+        }
+        create_subject = {
+            subject_type = vu_welsh_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        primary_culture = lowland_scottish
+                    }
+                    culture_group = british
+                    primary_culture = celtic_welsh_culture
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglo_welsh_principality
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Balkan Slav ladder (Modus) - replaces Don's commented balkan_* stub; Hungary keeps its own branch
+        limit = {
+            OR = {
+                culture_group = south_slavic
+                culture_group = dacian
+                culture_group = illyrian
+            }
+            NOT = { OR = { primary_culture = bulgarian primary_culture = bulgarian_new primary_culture = bulgar } } #Bulgarians use the Russian ladder (Don)
+        }
+        create_subject = {
+            subject_type = vu_balkan_despotate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_principality_reform
+        }
+    }
+    #else = {
+    #    create_subject = {
+    #        subject_type = generic_principality
+    #        subject = FROM
+    #        keep_liberty_desire = yes
+    #    }
+    #    FROM = {
+    #        add_government_reform = vu_eue_principality_reform
+    #    }
+    #}
+    ############################################################
+    # NEW Celtic T7 Principality Subjects by DM for VU v1.37.* #
+    ############################################################
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_breton_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_breton_dugelezh_2
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_breton_dugelezh_reform
+            set_government_rank = 7 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_cornish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_cornish_kernow 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_cornish_kernow_reform
+            set_government_rank = 7 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = galician primary_culture = galician_celtic } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - VU Galicia uses galician_celtic
+        }
+        create_subject = { 
+            subject_type = vu_galician_reyno_1
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_galician_honorias_reform
+            set_government_rank = 7 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil primary_culture = manx } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys + manx: Gaelic Kingdom of Mann and the Isles
+        }
+        create_subject = { 
+            subject_type = vu_highland_ard_rioghachd 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_highland_clan_reform
+            set_government_rank = 7 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_irish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_irish_ri_ruirech 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_irish_petty_kingdom_reform
+            set_government_rank = 7 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = lowland_scottish } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_lowland_high_mormaerdom 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_lowland_clan_reform
+            set_government_rank = 7 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_welsh_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_welsh_principality 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_welsh_principality_reform
+            set_government_rank = 7 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    FROM = { vu_set_celtic_government_reform = yes } #VU 2026-10-29: AFTER the branch above - Welsh/Irish/Scottish/English vassals get the rung their TOP crown decides (Anglo-/Celtic-English)
+}
+
+##############################################################
+vu_create_ToR_kingdom = {
+    if = { #VU 2026-10-16: Crusader ladder (Modus) - crusader overlords, and vassals that are already crusader subjects
+        limit = {
+            OR = {
+                vu_is_crusader_overlord = yes
+                FROM = { is_vu_ToR_crusader_subject_type = yes NOT = { is_subject_of_type = vu_christian_holy_order } }
+            }
+        }
+        create_subject = {
+            subject_type = vu_crusader_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_christian_crusader_kingdom_reform
+            set_government_rank = 8
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = UKS
+                primary_culture = angevin_UKS
+                primary_culture = anglois
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglois_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ARA
+                primary_culture = aragonese
+                primary_culture = catalan
+            }
+        }
+        create_subject = {
+            subject_type = vu_aragonese_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = AUT
+                tag = STY
+                tag = HAB
+                primary_culture = austrian
+            }
+        }
+        create_subject = {
+            subject_type = vu_austrian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = finno_ugric
+                culture_group = baltic
+                tag = LIV
+            }
+        }
+        create_subject = {
+            subject_type = vu_baltic_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BUR
+                tag = LOT
+                primary_culture = burgundian
+            }
+        }
+        create_subject = {
+            subject_type = vu_burgundian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czechBOH
+                primary_culture = czech_new
+                primary_culture = slovak
+                primary_culture = slovak_new
+                tag = BOH
+            }
+        }
+        create_subject = {
+            subject_type = vu_bohemian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BYZ
+                culture_group = byzantine
+            }
+        }
+        create_subject = {
+            subject_type = vu_byzantine_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = CAS
+                tag = SPA
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = aragonese
+                            primary_culture = catalan
+                        }
+                    }
+                    OR = {
+                        culture_group = iberian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_castilian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NAV
+                culture_group = aquitanian #Basque (Navarre) - VU
+            }
+        }
+        create_subject = {
+            subject_type = vu_navarrese_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = danish
+                tag = DAN
+            }
+        }
+        create_subject = {
+            subject_type = vu_danish_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NED
+                primary_culture = dutch
+                primary_culture = ger_dutch
+                primary_culture = dutch_saxon
+                primary_culture = ger_guelders
+            }
+        }
+        create_subject = {
+            subject_type = vu_dutch_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BEL #VU 2026-12: Belgian ladder, defined but never created until now
+                primary_culture = flemish
+                primary_culture = brabantian
+                primary_culture = wallonian
+            }
+        }
+        create_subject = {
+            subject_type = vu_belgian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        primary_culture = lowland_scottish
+                    }
+                    culture_group = british
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_english_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FRA
+                AND = {
+                    culture_group = french
+                    NOT = {
+                        primary_culture = burgundian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_french_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = GER
+                AND = {
+                    culture_group = germanic
+                    NOT = {
+                        OR = {
+                            primary_culture = prussian
+                            tag = PRU
+                            tag = BRA
+                            has_reform = prussian_monarchy
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_german_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = HUN
+                culture_group = carpathian
+            }
+        }
+        create_subject = {
+            subject_type = vu_hungarian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = latin
+                tag = ITA
+                tag = ROM
+            }
+        }
+        create_subject = {
+            subject_type = vu_italian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NOR
+                OR = { primary_culture = norwegian primary_culture = icelandic primary_culture = faroese primary_culture = jan_mayenese } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Iceland submitted to Norway 1262 (Old Covenant)
+            }
+        }
+        create_subject = {
+            subject_type = vu_norwegian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POL
+                tag = PLC
+                AND = {
+                    culture_group = west_slavic
+                    NOT = {
+                        OR = {
+                            primary_culture = czech
+                            primary_culture = czechBOH
+                            primary_culture = czech_new
+                            primary_culture = slovak
+                            primary_culture = slovak_new
+                        }
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_polish_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POR
+                primary_culture = portugese
+            }
+        }
+        create_subject = {
+            subject_type = vu_portuguese_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = prussian
+                tag = PRU
+                tag = BRA
+                has_reform = prussian_monarchy
+            }
+        }
+        create_subject = {
+            subject_type = vu_prussian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = RUS
+                tag = MOS
+                culture_group = east_slavic
+                primary_culture = bulgarian
+                primary_culture = bulgarian_new
+                primary_culture = bulgar
+            }
+        }
+        create_subject = {
+            subject_type = vu_russian_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = SWE
+                OR = { primary_culture = swedish primary_culture = gotlander } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - Gotland
+            }
+        }
+        create_subject = {
+            subject_type = vu_swedish_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    else_if = { #VU 2026-10-15: Balkan Slav ladder (Modus) - replaces Don's commented balkan_* stub; Hungary keeps its own branch
+        limit = {
+            OR = {
+                culture_group = south_slavic
+                culture_group = dacian
+                culture_group = illyrian
+            }
+            NOT = { OR = { primary_culture = bulgarian primary_culture = bulgarian_new primary_culture = bulgar } } #Bulgarians use the Russian ladder (Don)
+        }
+        create_subject = {
+            subject_type = vu_balkan_kingdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_eue_kingdom_reform
+        }
+    }
+    #else = {
+    #    create_subject = {
+    #        subject_type = generic_kingdom
+    #        subject = FROM
+    #        keep_liberty_desire = yes
+    #    }
+    #    FROM = {
+    #        add_government_reform = vu_eue_kingdom_reform
+    #    }
+    #}
+    ###############################################
+    # CELTIC T8 - KINGDOM TIER
+    ###############################################
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_breton_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_breton_dugelezh_3
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_breton_dugelezh_reform
+            set_government_rank = 8 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_cornish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_cornish_pow 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_cornish_kernow_reform
+            set_government_rank = 8 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = galician primary_culture = galician_celtic } #VU 2026-10-15: mapped onto an existing ladder (no own branch) - VU Galicia uses galician_celtic
+        }
+        create_subject = { 
+            subject_type = vu_galician_reyno_2
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_galician_honorias_reform
+            set_government_rank = 8 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil primary_culture = manx } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys + manx: Gaelic Kingdom of Mann and the Isles
+        }
+        create_subject = { 
+            subject_type = vu_highland_rioghachd 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_highland_clan_reform
+            set_government_rank = 8 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_irish_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_irish_ard_ri 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_irish_kingdom_reform 
+        }
+    }
+
+    else_if = {
+        limit = { 
+            OR = { primary_culture = lowland_scottish } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_lowland_kingdom 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_lowland_clan_reform
+            set_government_rank = 8 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+
+    else_if = {
+        limit = { 
+ OR = { primary_culture = celtic_welsh_culture } #VU 2026-10-15: VU Celtic tags use unified_celtic_group keys
+        }
+        create_subject = { 
+            subject_type = vu_welsh_kingdom 
+            subject = FROM 
+            keep_liberty_desire = yes 
+        }
+        FROM = { 
+            add_government_reform = vu_welsh_principality_reform
+            set_government_rank = 8 #VU 2026-10-15: this Celtic reform has no fixed_rank - without it the subject kept its old rank and rein-in could never move it up
+        }
+    }
+    FROM = { vu_set_celtic_government_reform = yes } #VU 2026-10-29: AFTER the branch above - Welsh/Irish/Scottish/English vassals get the rung their TOP crown decides (Anglo-/Celtic-English)
+}
+
+#######################################################################################################################
+
+vu_create_ToR_crown = {
+    if = {
+        limit = {
+            has_country_flag = ENG_Angevin_Missions
+            OR = {
+                tag = UKS
+                primary_culture = english
+                primary_culture = gascon
+                primary_culture = normand
+                primary_culture = cosmopolitan_french
+            }
+        }
+        create_subject = {
+            subject_type = vu_anglois_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = unified_celtic_group #VU 2026-10-29: VU Celtic cultures + Lowland Scots (British group since pass 3)
+                primary_culture = lowland_scottish
+            }
+        }
+        create_subject = {
+            subject_type = vu_celtic_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ARA
+                primary_culture = aragonese
+                primary_culture = catalan
+            }
+        }
+        create_subject = {
+            subject_type = vu_aragonese_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = AUT
+                tag = STY
+                tag = HAB
+                primary_culture = austrian
+            }
+        }
+        create_subject = {
+            subject_type = vu_austrian_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FIN
+                primary_culture = baltic_german
+                primary_culture = estonian
+                primary_culture = finnish
+                primary_culture = latvian
+            }
+        }
+        create_subject = {
+            subject_type = vu_baltic_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BUR
+                tag = LOT
+                primary_culture = burgundian
+            }
+        }
+        create_subject = {
+            subject_type = vu_burgundian_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BEL #VU 2026-12: Low Countries crown, defined but never created until now
+                primary_culture = flemish
+                primary_culture = dutch
+                tag = NED
+                primary_culture = brabantian
+                primary_culture = wallonian
+            }
+        }
+        create_subject = {
+            subject_type = vu_benelux_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czechBOH
+                primary_culture = czech_new
+                primary_culture = slovak
+                primary_culture = slovak_new
+                tag = BOH
+            }
+        }
+        create_subject = {
+            subject_type = vu_bohemian_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = BYZ
+                culture_group = byzantine
+            }
+        }
+        create_subject = {
+            subject_type = vu_byzantine_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = CAS
+                tag = SPA
+                AND = {
+                    NOT = {
+                        OR = {
+                            primary_culture = aragonese
+                            primary_culture = catalan
+                        }
+                    }
+                    OR = {
+                        culture_group = iberian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_spanish_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NAV
+                culture_group = aquitanian #Basque (Navarre) - VU
+            }
+        }
+        create_subject = {
+            subject_type = vu_navarrese_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = danish
+                tag = DAN
+            }
+        }
+        create_subject = {
+            subject_type = vu_danish_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = ENG
+                tag = GBR
+                AND = {
+                    NOT = {
+                        primary_culture = lowland_scottish
+                    }
+                    culture_group = british
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_english_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = FRA
+                AND = {
+                    culture_group = french
+                    NOT = {
+                        primary_culture = burgundian
+                    }
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_french_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = GER
+                culture_group = germanic
+            }
+        }
+        create_subject = {
+            subject_type = vu_german_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = HUN
+                culture_group = carpathian
+                culture_group = south_slavic
+            }
+        }
+        create_subject = {
+            subject_type = vu_hungarian_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                culture_group = latin
+                tag = ITA
+                tag = ROM
+            }
+        }
+        create_subject = {
+            subject_type = vu_italian_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = NOR
+                primary_culture = norwegian
+            }
+        }
+        create_subject = {
+            subject_type = vu_norwegian_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POL
+                tag = PLC
+                primary_culture = polish
+                primary_culture = polish_new
+            }
+        }
+        create_subject = {
+            subject_type = vu_polish_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = POR
+                primary_culture = portugese
+            }
+        }
+        create_subject = {
+            subject_type = vu_portuguese_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = PRU
+                primary_culture = prussian
+            }
+        }
+        create_subject = {
+            subject_type = vu_prussian_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = RUS
+                tag = MOS
+                culture_group = east_slavic
+                primary_culture = bulgarian
+                primary_culture = bulgarian_new
+                primary_culture = bulgar
+            }
+        }
+        create_subject = {
+            subject_type = vu_russian_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            tag = SWE
+            primary_culture = swedish
+        }
+        create_subject = {
+            subject_type = vu_swedish_crown_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    else_if = {
+        limit = {
+            religion_group = muslim
+        }
+        create_subject = {
+            subject_type = vu_islamic_nikkah_PU
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+    }
+    #else = {
+    #    create_subject = {
+    #        subject_type = generic_crown_PU
+    #        subject = FROM
+    #        keep_liberty_desire = yes
+    #    }
+    #}
+}
+
+vu_create_muslim_subject = {
+    #FROM is subject ROOT is overlord
+    if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_islamic_taifa
+                    government_rank = 7
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_islamic_malikate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = islamic_malikate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_islamic_sultanate
+                    government_rank = 6
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_islamic_taifa
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = islamic_taifa_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_islamic_emirate
+                    government_rank = 5
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_islamic_sultanate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = islamic_sultanate_reform			#Yani sees no issues with this, it just works - Todd Howard.
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                tag = MUG
+                tag = TIM
+                tag = YUA
+                religion = ibadi
+            }
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_islamic_sharifate
+                    government_rank = 4
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_islamic_governate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = islamic_governate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_islamic_sharifate
+                    government_rank = 4
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_islamic_emirate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = islamic_emirate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_islamic_sheikdom
+                    government_rank = 3
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_islamic_sharifate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = islamic_sharifate_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_islamic_grand_muftate
+                    government_rank = 2
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_islamic_sheikdom
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = islamic_sheikdom_reform
+        }
+    }
+    else = {
+        create_subject = {
+            subject_type = vu_islamic_grand_muftate
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = islamic_grand_muftate_reform
+        }
+    }
+}
+
+vu_ToR_removed_EUE_gov_reform = {
+    if = {
+        limit = {
+            government_rank = 9
+        }
+        add_government_reform = vu_unlocked_eue_empire_reform
+    }
+    else_if = {
+        limit = {
+            government_rank = 8
+        }
+        add_government_reform = vu_unlocked_eue_kingdom_reform
+    }
+    else_if = {
+        limit = {
+            government_rank = 7
+        }
+        add_government_reform = vu_unlocked_eue_principality_reform
+    }
+    else_if = {
+        limit = {
+            government_rank = 6
+        }
+        add_government_reform = vu_unlocked_eue_duchy_reform
+    }
+    else_if = {
+        limit = {
+            government_rank = 5
+        }
+        add_government_reform = vu_unlocked_eue_marquisate_reform
+    }
+    else_if = {
+        limit = {
+            government_rank = 4
+        }
+        add_government_reform = vu_unlocked_eue_county_reform
+    }
+    else_if = {
+        limit = {
+            government_rank = 3
+        }
+        add_government_reform = vu_unlocked_eue_viscounty_reform
+    }
+    else_if = {
+        limit = {
+            government_rank = 2
+        }
+        add_government_reform = vu_unlocked_eue_barony_reform
+    }
+    else_if = {
+        limit = {
+            government_rank = 1
+        }
+        add_government_reform = vu_unlocked_eue_lordship_reform
+    }
+}
+
+vu_ToR_set_theocracy_gov_reform = {
+    if = {
+        limit = {
+            tag = AOR
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_andoran_co_prince_abbacy
+            }
+            add_government_reform = prince_abbacy_of_andorra_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_andoran_co_prince_bishopric
+            }
+            add_government_reform = prince_bishopric_of_andorra_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_andoran_co_prince_archbishopric
+            }
+            add_government_reform = prince_archbishopric_of_andorra_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = bulgarian_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_balkans_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_balkans_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_balkans_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            OR = {
+                primary_culture = baltic_german
+                primary_culture = prussian
+            }
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_baltics_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_baltics_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_baltics_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = bohemian_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_bohemia_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_bohemia_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_bohemia_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            primary_culture = danish
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_denmark_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_denmark_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_denmark_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = english_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_england_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_england_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_england_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = french_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_france_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_france_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_france_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = german_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_germany_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_germany_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_germany_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = hungarian_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_hungary_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_hungary_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_hungary_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = italian_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_italy_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_italy_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_italy_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = dutch_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_lotharingia_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_lotharingia_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_lotharingia_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            primary_culture = norwegian
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_norway_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_norway_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_norway_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = polish_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_poland_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_poland_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_poland_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = portuguese_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_portugal_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_portugal_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_portugal_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            primary_culture = swedish
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_sweden_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_sweden_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_sweden_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = spanish_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_spain_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_spain_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_spain_archbishopric_reform
+        }
+    }
+    else_if = {
+        limit = {
+            technology_group = swiss_tech_group
+        }
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_switzerland_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_switzerland_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_switzerland_archbishopric_reform
+        }
+    }
+    else = {
+        if = {
+            limit = {
+                is_subject_of_type = vu_christian_abbacy
+            }
+            add_government_reform = church_of_generic_abbacy_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_bishopric
+            }
+            add_government_reform = church_of_generic_bishopric_reform
+        }
+        else_if = {
+            limit = {
+                is_subject_of_type = vu_christian_archbishopric
+            }
+            add_government_reform = church_of_generic_archbishopric_reform
+        }
+    }
+}
+
+#New Republican Subject Types
+vu_create_republic_ToR_subject = {
+    #FROM is subject ROOT is overlord
+    #VU 2026-12: the colonial republic ladder (parish > territory > province > state > commonwealth)
+    #and the Swiss canton > great canton step had no way up; they climb by type before the rank checks below
+    if = {
+        limit = {
+            FROM = { is_subject_of_type = vu_rep_parish_subject }
+            government_rank = 7 #the new rung must sit below the overlord
+        }
+        create_subject = {
+            subject_type = vu_rep_territory_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_territory_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = { is_subject_of_type = vu_rep_territory_subject }
+            government_rank = 8 #the new rung must sit below the overlord
+        }
+        create_subject = {
+            subject_type = vu_rep_province_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_province_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = { is_subject_of_type = vu_rep_province_subject }
+            government_rank = 9 #the new rung must sit below the overlord
+        }
+        create_subject = {
+            subject_type = vu_rep_state_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_state_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = { is_subject_of_type = vu_rep_state_subject }
+            government_rank = 9 #the new rung must sit below the overlord
+        }
+        create_subject = {
+            subject_type = vu_rep_commonwealth_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_commonwealth_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = { is_subject_of_type = vu_rep_canton_subject }
+            government_rank = 6 #the new rung must sit below the overlord
+        }
+        create_subject = {
+            subject_type = vu_rep_swiss_great_canton_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_swiss_great_canton_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_commercial_metropolitan_subject
+                    government_rank = 8
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_commercial_capital_territory_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_capital_territory_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_commercial_city_state_subject
+                    government_rank = 7
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_commercial_metropolitan_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_metropolitan_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_commercial_town_subject
+                    government_rank = 6
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_commercial_city_state_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_city_state_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_commercial_borough_subject
+                    government_rank = 5
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_commercial_town_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_town_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_commercial_village_subject
+                    government_rank = 4
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_commercial_borough_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_borough_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_commercial_settlement_subject
+                    government_rank = 3
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_commercial_village_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_village_reform
+        }
+    }
+    else_if = {
+        limit = {
+            FROM = {
+                OR = {
+                    is_subject_of_type = vu_commercial_outpost_subject
+                    government_rank = 2
+                }
+            }
+        }
+        create_subject = {
+            subject_type = vu_commercial_settlement_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_settlement_reform
+        }
+    }
+    else = {
+        #new commercial subject (rank 1) starts as outpost
+        create_subject = {
+            subject_type = vu_commercial_outpost_subject
+            subject = FROM
+            keep_liberty_desire = yes
+        }
+        FROM = {
+            add_government_reform = vu_rep_outpost_reform
+        }
+    }
+}

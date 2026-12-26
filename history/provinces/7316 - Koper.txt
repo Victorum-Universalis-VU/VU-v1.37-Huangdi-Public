@@ -1,0 +1,42 @@
+#7316 - Koper
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Koper"
+is_city = yes
+
+#Province Culture
+culture = friulian_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish	# many small fishing towns, Istria is famous for fish delicacies. Could also be Naval Supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AQU
+controller = AQU
+add_core = AQU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1283.1.1 = {
+	owner = CNL
+	controller = CNL
+	add_core = CNL
+}

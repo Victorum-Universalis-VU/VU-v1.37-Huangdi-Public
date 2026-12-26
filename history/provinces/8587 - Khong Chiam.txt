@@ -1,0 +1,46 @@
+#8587 - Khong Chiam
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Khong Chiam"
+is_city = yes
+
+#Province Culture
+culture = khmer
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Khmer Empire of Jayavarman VII at its greatest extent (Lavo, Suvarnapura, Sukhothai, Phimai, Say Fong) - VU 2026-10-28)
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Claimants
+add_core = CHK
+add_core = VIE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = CHK
+	controller = CHK
+	add_core = CHK
+	remove_core = KHM
+	remove_core = LXA
+}

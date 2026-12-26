@@ -1,0 +1,90 @@
+#CTN - Cortona
+government = monarchy
+technology_group = italian_tech_group
+unit_type = western
+primary_culture = tuscan
+religion = catholic
+capital = 7046
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Cortona operated as an independent municipal commune
+    # and noble Casali lordship, not a Duchy. Setting to independent Lordship (Rank 1).
+    add_government_reform = vu_unlocked_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = ARE # Arezzo / Bitter neighboring Tuscan Ghibelline rival contesting borders
+    historical_rival = PGA # Perugia / Synced to your active database tag
+    historical_friend = PAP # Papal States / Strategic ecclesiastical sovereign and protective ally
+
+    monarch = {
+        name = "Ranieri"
+        monarch_name = "Ranieri I"
+        dynasty = "da Cortona"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    heir = {
+        name = "Uguccio"
+        monarch_name = "Uguccio I"
+        dynasty = "da Cortona"
+        birth_date = 1202.1.1
+        death_date = 1262.4.15
+        claim = 100
+        adm = 2
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Valdichiana Vanguard Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CORRECTION: Cortona was NEVER an independent or subject Rank 6 Duchy in 1444.
+    # The independent Lordship under the Casali family collapsed when King Ladislaus of Naples sold
+    # the city to Florence in 1411. By 1444, it was ruled as a highly dependent, integrated frontier
+    # Captaincy/Vicariate under the Republic of Florence. Using the dependent Lordship format:
+    add_government_reform = vu_eue_lordship_reform
+    set_government_rank = 1 # Subject Lordship / Captaincy Tier
+
+    historical_rival = ARE # Arezzo / Continuous localized municipal tension over border estate custom tolls
+    historical_friend = LAN # Florence / Synced to your active database tag
+    historical_friend = PAP # Papal States / Geopolitical neighbor balancing Tuscan influence
+
+    monarch = {
+        name = "Francesco"
+        monarch_name = "Francesco I"
+        dynasty = "Casali"
+        birth_date = 1395.3.12
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Pier-Giacomo"
+        monarch_name = "Pier-Giacomo I"
+        dynasty = "Casali"
+        birth_date = 1422.11.1
+        death_date = 1485.4.19
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Cortona Citadel Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

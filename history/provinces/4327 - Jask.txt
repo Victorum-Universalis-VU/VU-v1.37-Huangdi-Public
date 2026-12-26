@@ -1,0 +1,42 @@
+#4327 - Jask
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jask"
+is_city = yes
+
+#Province Culture
+culture = gulf_arabic
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = BAL
+add_core = TIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = ORM controller = ORM add_core = ORM }

@@ -1,0 +1,19 @@
+#HAA - Hata
+# From Sphinxy's VU China Alpha (his tag HTA).
+government = monarchy
+add_government_reform = daimyo
+government_rank = 1 #Daimyo_Lordship
+primary_culture = kyushuan
+religion = shinto
+technology_group = japanese
+capital = 10154
+
+1438.1.1 = {
+	monarch = {
+		name = "Yoshinori" 
+		dynasty = "Hata"
+		adm = 2
+		dip = 2
+		mil = 2
+		}
+}

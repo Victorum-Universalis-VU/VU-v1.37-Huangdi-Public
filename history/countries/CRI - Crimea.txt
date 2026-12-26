@@ -1,0 +1,72 @@
+#CRI - Crimea
+government = tribal
+technology_group = nomad_group
+primary_culture = crimean
+religion = sunni
+capital = 7192 # Qirq Yer
+
+#History by DM
+1215.5.3 = {
+    # Victorum Universalis / High Medieval Era (Ulus of Jochi Dependency)
+    add_government_reform = steppe_horde
+    government_rank = 8 # Khanate Tier
+
+    historical_friend = GLH # Core connection to the greater Golden Horde structure
+    historical_rival = GEN # Early friction with Italian merchants over Black Sea trade ports
+
+    monarch = {
+        name = "Jochi"
+        monarch_name = "Jochi I"
+        dynasty = "Borjigin"
+        birth_date = 1181.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+
+1380.1.1 = {
+    # Late Medieval Era / Tokhtamysh Restoration
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    monarch = {
+        name = "Tokhtamysh"
+        monarch_name = "Tokhtamysh I"
+        dynasty = "Borjigin"
+        birth_date = 1342.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+
+1441.1.1 = {
+    # Declaration of Independence / Sovereign Crimean Khanate Era
+    # Splintering from Sarai converts the Golden Horde into our mortal enemy
+    remove_historical_friend = GLH
+    historical_rival = GLH
+
+    monarch = {
+        name = "Haji I"
+        dynasty = "Giray"
+        birth_date = 1397.1.1
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Nur Devlet"
+        monarch_name = "Nur Devlet I"
+        dynasty = "Giray"
+        birth_date = 1420.1.1
+        death_date = 1503.1.1
+        claim = 95
+        adm = 0
+        dip = 0
+        mil = 2
+    }
+
+    add_piety = 0.2
+    clear_scripted_personalities = yes
+    add_ruler_personality = silver_tongue_personality
+    add_heir_personality = naive_personality
+}

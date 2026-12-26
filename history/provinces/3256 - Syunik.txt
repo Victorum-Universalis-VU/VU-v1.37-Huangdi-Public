@@ -1,0 +1,42 @@
+#3256 - Syunik
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tatev"
+is_city = yes
+
+#Province Culture
+culture = armenian
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = ARM 
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1402.1.1 = { owner = QAR controller = QAR add_core = QAR }
+1435.1.1 = { revolt_risk = 10 }

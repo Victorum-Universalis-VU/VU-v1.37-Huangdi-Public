@@ -1,0 +1,51 @@
+#4238 - Leignitz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lehnice"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = silver	# Silver + copper rich region
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SIL
+controller = SIL
+add_core = SIL
+
+#Claimants
+add_core = POL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 2 
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = LEG
+	controller = LEG
+	remove_core = SIL
+	remove_core = POL
+	add_core = LEG
+	culture = silesian_german
+}

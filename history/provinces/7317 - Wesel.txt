@@ -1,0 +1,33 @@
+#7317 - Wesel
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wesel"
+is_city = yes
+
+#Province Culture
+culture = hessian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KLE
+controller = KLE
+add_core = KLE
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 3 

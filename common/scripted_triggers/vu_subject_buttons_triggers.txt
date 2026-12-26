@@ -1,0 +1,1100 @@
+# Subject buttons (Policies, Call to War, Raise Levies, Demand Tribute, Reward Subjects, Build)
+# Buttons: common/custom_gui/vu_subject_buttons.txt. Menus: events/VU_Subject_Buttons_Events.txt.
+# Every trigger here runs in the SUBJECT's scope, with ROOT = the overlord.
+
+# The game's own limit of 25% for extra levies is used for everything that takes from a subject. Each of these
+# adds 25% liberty desire, so a subject at or above 25% would reach 50% and become disloyal.
+vu_sb_loyal_enough_to_give = {
+	NOT = { liberty_desire = 25 }
+}
+
+vu_sb_is_chinese_noble = {
+	OR = {
+		is_subject_of_type = vu_chinese_heaven_principality
+		is_subject_of_type = vu_chinese_lake_principality
+		is_subject_of_type = vu_chinese_fire_principality
+		is_subject_of_type = vu_chinese_thunder_principality
+		is_subject_of_type = vu_chinese_wind_principality
+		is_subject_of_type = vu_chinese_water_principality
+		is_subject_of_type = vu_chinese_mountain_principality
+		is_subject_of_type = vu_chinese_earth_principality
+		is_subject_of_type = vu_chinese_pacification_commission
+	}
+}
+
+# Is this subject in the group picked in the menu?
+vu_sb_in_group = {
+	OR = {
+		ROOT = { has_country_flag = vu_sb_group_all }
+		AND = {
+			ROOT = { has_country_flag = vu_sb_group_tusi }
+			is_subject_of_type = tusi_chiefdom
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_group_noble }
+			vu_sb_is_chinese_noble = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_group_tributary }
+			vu_mb_is_tributary_subject = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_group_other }
+			NOT = { is_subject_of_type = tusi_chiefdom }
+			NOT = { vu_sb_is_chinese_noble = yes }
+			NOT = { vu_mb_is_tributary_subject = yes }
+		}
+	}
+}
+
+#############################################
+# POLICIES: same conditions as the single-subject actions in vu_panthera_subject_policies.txt
+#############################################
+vu_sb_can_forbid_culture = {
+	NOT = { vu_mb_is_tributary_subject = yes }
+	NOT = { has_country_flag = subject_disallowed_to_convert_culture }
+	NOT = { liberty_desire = 50 }
+}
+vu_sb_can_allow_culture = {
+	has_country_flag = subject_disallowed_to_convert_culture
+}
+vu_sb_can_forbid_colonies = {
+	NOT = { vu_mb_is_tributary_subject = yes }
+	NOT = { has_country_flag = subject_disallowed_to_colonize }
+	is_colonial_nation = no
+	is_former_colonial_nation = no
+	is_at_war = no
+	ROOT = { is_at_war = no }
+	NOT = { liberty_desire = 50 }
+	capital_scope = { NOT = { vu_province_in_colonial_region = yes } }
+}
+vu_sb_can_allow_colonies = {
+	has_country_flag = subject_disallowed_to_colonize
+}
+vu_sb_can_forbid_wars = {
+	NOT = { has_country_flag = subject_disallowed_to_declare_war }
+	NOT = { vu_is_war_locked_subject = yes }
+	is_at_war = no
+	NOT = { liberty_desire = 50 }
+}
+vu_sb_can_allow_wars = {
+	has_country_flag = subject_disallowed_to_declare_war
+}
+vu_sb_can_allow_forming = {
+	is_colonial_nation = no
+	NOT = { vu_mb_is_tributary_subject = yes }
+	NOT = { has_country_flag = subject_allowed_to_form_nation }
+	NOT = { liberty_desire = 50 }
+}
+vu_sb_can_forbid_forming = {
+	has_country_flag = subject_allowed_to_form_nation
+}
+
+#############################################
+# RAISE LEVIES
+# Tusi: only while the overlord is at war, and only if near an enemy (flag set by vu_sb_mark_near_war).
+# The game's own Request Extra Levies stays off for Tusi, because it has none of these limits.
+#############################################
+vu_sb_can_raise_levies = {
+	OR = {
+		AND = {
+			is_subject_of_type = tusi_chiefdom
+			ROOT = { is_at_war = yes }
+			has_country_flag = vu_sb_near_war
+		}
+		vu_sb_type_gives_levies = yes
+	}
+	vu_sb_loyal_enough_to_give = yes
+	NOT = { war_with = ROOT }
+	manpower_percentage = 0.25
+	OR = { # 60 months, as in the game's own action
+		NOT = { has_country_flag = vu_sb_levies_raised }
+		had_country_flag = { flag = vu_sb_levies_raised days = 1825 }
+	}
+}
+
+#############################################
+# DEMAND TRIBUTE
+#############################################
+vu_sb_can_give_tribute = {
+	vu_sb_type_gives_tribute = yes
+	vu_sb_loyal_enough_to_give = yes
+	NOT = { war_with = ROOT }
+	years_of_income = 0.25 # can pay the quarter year asked for
+	OR = {
+		NOT = { has_country_flag = vu_sb_tribute_demanded }
+		had_country_flag = { flag = vu_sb_tribute_demanded days = 1825 }
+	}
+}
+vu_sb_can_give_artifacts = {
+	vu_sb_type_gives_artifacts = yes
+	vu_sb_loyal_enough_to_give = yes
+	NOT = { war_with = ROOT }
+	prestige = 0
+	ROOT = {
+		NOT = { prestige = 100 }
+		OR = {
+			NOT = { has_country_flag = vu_sb_artifacts_demanded }
+			had_country_flag = { flag = vu_sb_artifacts_demanded days = 1825 }
+		}
+	}
+}
+vu_sb_can_give_court_resources = {
+	vu_sb_type_gives_court_resources = yes
+	vu_sb_loyal_enough_to_give = yes
+	NOT = { war_with = ROOT }
+	OR = { # 180 months, as in the game's own action
+		NOT = { has_country_flag = vu_sb_court_resources_taken }
+		had_country_flag = { flag = vu_sb_court_resources_taken days = 5475 }
+	}
+}
+
+#############################################
+# REWARD SUBJECTS: only subjects at 25% liberty desire or more, so nothing is spent on loyal ones
+#############################################
+vu_sb_can_get_gift = {
+	vu_sb_type_gets_gifts = yes
+	OR = { # once a year
+		NOT = { has_country_flag = vu_sb_rewarded_gift }
+		had_country_flag = { flag = vu_sb_rewarded_gift days = 365 }
+	}
+	liberty_desire = 25
+	NOT = { war_with = ROOT }
+}
+vu_sb_can_get_troops = {
+	vu_sb_type_gets_troops = yes
+	OR = { # once a year
+		NOT = { has_country_flag = vu_sb_rewarded_troops }
+		had_country_flag = { flag = vu_sb_rewarded_troops days = 365 }
+	}
+	liberty_desire = 25
+	is_at_war = yes
+	NOT = { war_with = ROOT }
+}
+vu_sb_can_be_placated = {
+	vu_sb_type_can_be_placated = yes
+	OR = { # once a year
+		NOT = { has_country_flag = vu_sb_rewarded_placate }
+		had_country_flag = { flag = vu_sb_rewarded_placate days = 365 }
+	}
+	liberty_desire = 25
+	NOT = { war_with = ROOT }
+}
+
+#############################################
+# Does this subject qualify for the action picked in the menu?
+#############################################
+vu_sb_qualifies = {
+	OR = {
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_forbid_culture }
+			vu_sb_can_forbid_culture = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_allow_culture }
+			vu_sb_can_allow_culture = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_forbid_colonies }
+			vu_sb_can_forbid_colonies = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_allow_colonies }
+			vu_sb_can_allow_colonies = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_forbid_wars }
+			vu_sb_can_forbid_wars = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_allow_wars }
+			vu_sb_can_allow_wars = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_allow_forming }
+			vu_sb_can_allow_forming = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_forbid_forming }
+			vu_sb_can_forbid_forming = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_levies }
+			vu_sb_can_raise_levies = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_tribute }
+			vu_sb_can_give_tribute = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_artifacts }
+			vu_sb_can_give_artifacts = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_court }
+			vu_sb_can_give_court_resources = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_gifts }
+			vu_sb_can_get_gift = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_troops }
+			vu_sb_can_get_troops = yes
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_sb_act_placate }
+			vu_sb_can_be_placated = yes
+		}
+	}
+}
+
+#############################################
+# SUBJECT TYPES
+# These follow the interactions switched on in common/subject_types. When a type gains or loses one of these
+# interactions there, change its line here too.
+#############################################
+# request_extra_levies = yes (Tusi are handled above)
+vu_sb_type_gives_levies = {
+	OR = {
+		is_subject_of_type = appanage
+		is_subject_of_type = islamic_corsair_regency
+		is_subject_of_type = islamic_fief_r1
+		is_subject_of_type = islamic_fief_r2
+		is_subject_of_type = islamic_fief_r3
+		is_subject_of_type = islamic_fief_r4
+		is_subject_of_type = islamic_fief_r5
+		is_subject_of_type = islamic_fief_r6
+		is_subject_of_type = islamic_fief_r7
+		is_subject_of_type = islamic_protected_caliphate
+		is_subject_of_type = islamic_tribal_confederacy
+		is_subject_of_type = islamic_wilayah_r1
+		is_subject_of_type = islamic_wilayah_r2
+		is_subject_of_type = islamic_wilayah_r3
+		is_subject_of_type = islamic_wilayah_r4
+		is_subject_of_type = islamic_wilayah_r5
+		is_subject_of_type = islamic_wilayah_r6
+		is_subject_of_type = vu_african_soba
+		is_subject_of_type = vu_anglo_welsh_principality
+		is_subject_of_type = vu_anglois_barony
+		is_subject_of_type = vu_anglois_county
+		is_subject_of_type = vu_anglois_duchy
+		is_subject_of_type = vu_anglois_kingdom
+		is_subject_of_type = vu_anglois_lordship
+		is_subject_of_type = vu_anglois_marquisate
+		is_subject_of_type = vu_anglois_principality
+		is_subject_of_type = vu_anglois_viscounty
+		is_subject_of_type = vu_aragonese_barony
+		is_subject_of_type = vu_aragonese_county
+		is_subject_of_type = vu_aragonese_duchy
+		is_subject_of_type = vu_aragonese_kingdom
+		is_subject_of_type = vu_aragonese_lordship
+		is_subject_of_type = vu_aragonese_marquisate
+		is_subject_of_type = vu_aragonese_principality
+		is_subject_of_type = vu_aragonese_viscounty
+		is_subject_of_type = vu_austrian_barony
+		is_subject_of_type = vu_austrian_county
+		is_subject_of_type = vu_austrian_duchy
+		is_subject_of_type = vu_austrian_kingdom
+		is_subject_of_type = vu_austrian_lordship
+		is_subject_of_type = vu_austrian_marquisate
+		is_subject_of_type = vu_austrian_principality
+		is_subject_of_type = vu_austrian_viscounty
+		is_subject_of_type = vu_aztec_alliance_partner
+		is_subject_of_type = vu_aztec_calpixqui_province
+		is_subject_of_type = vu_aztec_lordship_subject
+		is_subject_of_type = vu_aztec_strategic_province
+		is_subject_of_type = vu_balkan_banate
+		is_subject_of_type = vu_balkan_despotate
+		is_subject_of_type = vu_balkan_kenezate
+		is_subject_of_type = vu_balkan_kingdom
+		is_subject_of_type = vu_balkan_krajina
+		is_subject_of_type = vu_balkan_podbanate
+		is_subject_of_type = vu_balkan_voivodate
+		is_subject_of_type = vu_balkan_zupa
+		is_subject_of_type = vu_baltic_barony
+		is_subject_of_type = vu_baltic_county
+		is_subject_of_type = vu_baltic_duchy
+		is_subject_of_type = vu_baltic_kingdom
+		is_subject_of_type = vu_baltic_lordship
+		is_subject_of_type = vu_baltic_marquisate
+		is_subject_of_type = vu_baltic_principality
+		is_subject_of_type = vu_baltic_viscounty
+		is_subject_of_type = vu_baronial_coalition_member
+		is_subject_of_type = vu_belgian_barony
+		is_subject_of_type = vu_belgian_county
+		is_subject_of_type = vu_belgian_duchy
+		is_subject_of_type = vu_belgian_kingdom
+		is_subject_of_type = vu_belgian_lordship
+		is_subject_of_type = vu_belgian_marquisate
+		is_subject_of_type = vu_belgian_principality
+		is_subject_of_type = vu_belgian_viscounty
+		is_subject_of_type = vu_bohemian_barony
+		is_subject_of_type = vu_bohemian_county
+		is_subject_of_type = vu_bohemian_duchy
+		is_subject_of_type = vu_bohemian_kingdom
+		is_subject_of_type = vu_bohemian_lordship
+		is_subject_of_type = vu_bohemian_marquisate
+		is_subject_of_type = vu_bohemian_principality
+		is_subject_of_type = vu_bohemian_viscounty
+		is_subject_of_type = vu_bosnian_banat_kingdom
+		is_subject_of_type = vu_breton_baroniezh
+		is_subject_of_type = vu_breton_comptes
+		is_subject_of_type = vu_breton_dugelezh_1
+		is_subject_of_type = vu_breton_dugelezh_2
+		is_subject_of_type = vu_breton_dugelezh_3
+		is_subject_of_type = vu_breton_seigneurie
+		is_subject_of_type = vu_breton_vicompte
+		is_subject_of_type = vu_buddhist_bodhisattva_prince
+		is_subject_of_type = vu_buddhist_hinayana_prince
+		is_subject_of_type = vu_buddhist_sakya_prince
+		is_subject_of_type = vu_burgundian_barony
+		is_subject_of_type = vu_burgundian_county
+		is_subject_of_type = vu_burgundian_duchy
+		is_subject_of_type = vu_burgundian_kingdom
+		is_subject_of_type = vu_burgundian_lordship
+		is_subject_of_type = vu_burgundian_marquisate
+		is_subject_of_type = vu_burgundian_principality
+		is_subject_of_type = vu_burgundian_viscounty
+		is_subject_of_type = vu_byzantine_barony
+		is_subject_of_type = vu_byzantine_county
+		is_subject_of_type = vu_byzantine_duchy
+		is_subject_of_type = vu_byzantine_kingdom
+		is_subject_of_type = vu_byzantine_lordship
+		is_subject_of_type = vu_byzantine_marquisate
+		is_subject_of_type = vu_byzantine_principality
+		is_subject_of_type = vu_byzantine_viscounty
+		is_subject_of_type = vu_castilian_barony
+		is_subject_of_type = vu_castilian_county
+		is_subject_of_type = vu_castilian_duchy
+		is_subject_of_type = vu_castilian_kingdom
+		is_subject_of_type = vu_castilian_lordship
+		is_subject_of_type = vu_castilian_marquisate
+		is_subject_of_type = vu_castilian_principality
+		is_subject_of_type = vu_castilian_viscounty
+		is_subject_of_type = vu_chinese_earth_principality
+		is_subject_of_type = vu_chinese_fire_principality
+		is_subject_of_type = vu_chinese_heaven_principality
+		is_subject_of_type = vu_chinese_lake_principality
+		is_subject_of_type = vu_chinese_mountain_principality
+		is_subject_of_type = vu_chinese_pacification_commission
+		is_subject_of_type = vu_chinese_thunder_principality
+		is_subject_of_type = vu_chinese_water_principality
+		is_subject_of_type = vu_chinese_wind_principality
+		is_subject_of_type = vu_christian_abbacy
+		is_subject_of_type = vu_christian_andoran_co_prince_abbacy
+		is_subject_of_type = vu_christian_andoran_co_prince_archbishopric
+		is_subject_of_type = vu_christian_andoran_co_prince_bishopric
+		is_subject_of_type = vu_christian_archbishopric
+		is_subject_of_type = vu_christian_bishopric
+		is_subject_of_type = vu_cornish_cenedl_1
+		is_subject_of_type = vu_cornish_cenedl_2
+		is_subject_of_type = vu_cornish_kernow
+		is_subject_of_type = vu_cornish_plou
+		is_subject_of_type = vu_cornish_plw
+		is_subject_of_type = vu_cornish_pow
+		is_subject_of_type = vu_danish_barony
+		is_subject_of_type = vu_danish_duchy
+		is_subject_of_type = vu_danish_jarldom
+		is_subject_of_type = vu_danish_kingdom
+		is_subject_of_type = vu_danish_lordship
+		is_subject_of_type = vu_danish_marquisate
+		is_subject_of_type = vu_danish_principality
+		is_subject_of_type = vu_danish_viscounty
+		is_subject_of_type = vu_dutch_barony
+		is_subject_of_type = vu_dutch_county
+		is_subject_of_type = vu_dutch_duchy
+		is_subject_of_type = vu_dutch_kingdom
+		is_subject_of_type = vu_dutch_lordship
+		is_subject_of_type = vu_dutch_marquisate
+		is_subject_of_type = vu_dutch_principality
+		is_subject_of_type = vu_dutch_viscounty
+		is_subject_of_type = vu_english_barony
+		is_subject_of_type = vu_english_duchy
+		is_subject_of_type = vu_english_earldom
+		is_subject_of_type = vu_english_kingdom
+		is_subject_of_type = vu_english_lordship
+		is_subject_of_type = vu_english_marquisate
+		is_subject_of_type = vu_english_principality
+		is_subject_of_type = vu_english_sheriffdom
+		is_subject_of_type = vu_english_viscounty
+		is_subject_of_type = vu_feudal_republic
+		is_subject_of_type = vu_french_barony
+		is_subject_of_type = vu_french_county
+		is_subject_of_type = vu_french_duchy
+		is_subject_of_type = vu_french_kingdom
+		is_subject_of_type = vu_french_lordship
+		is_subject_of_type = vu_french_marquisate
+		is_subject_of_type = vu_french_principality
+		is_subject_of_type = vu_french_viscounty
+		is_subject_of_type = vu_galician_alfoces
+		is_subject_of_type = vu_galician_comes
+		is_subject_of_type = vu_galician_honorias
+		is_subject_of_type = vu_galician_pazo
+		is_subject_of_type = vu_galician_reyno_1
+		is_subject_of_type = vu_galician_reyno_2
+		is_subject_of_type = vu_galician_solar
+		is_subject_of_type = vu_german_barony
+		is_subject_of_type = vu_german_county
+		is_subject_of_type = vu_german_duchy
+		is_subject_of_type = vu_german_kingdom
+		is_subject_of_type = vu_german_lordship
+		is_subject_of_type = vu_german_marquisate
+		is_subject_of_type = vu_german_principality
+		is_subject_of_type = vu_german_viscounty
+		is_subject_of_type = vu_gutasaga_subject
+		is_subject_of_type = vu_highland_ard_rioghachd
+		is_subject_of_type = vu_highland_clann
+		is_subject_of_type = vu_highland_mormaerachd_1
+		is_subject_of_type = vu_highland_mormaerachd_2
+		is_subject_of_type = vu_highland_rioghachd
+		is_subject_of_type = vu_highland_rioghachd_bhig
+		is_subject_of_type = vu_highland_toiseachd
+		is_subject_of_type = vu_hindu_brahma_prince
+		is_subject_of_type = vu_hindu_lakshimi_prince
+		is_subject_of_type = vu_hindu_parvarti_prince
+		is_subject_of_type = vu_hindu_samanta
+		is_subject_of_type = vu_hindu_saraswati_prince
+		is_subject_of_type = vu_hindu_shiva_prince
+		is_subject_of_type = vu_hindu_vishnu_prince
+		is_subject_of_type = vu_hungarian_barony
+		is_subject_of_type = vu_hungarian_county
+		is_subject_of_type = vu_hungarian_duchy
+		is_subject_of_type = vu_hungarian_kingdom
+		is_subject_of_type = vu_hungarian_lordship
+		is_subject_of_type = vu_hungarian_marquisate
+		is_subject_of_type = vu_hungarian_principality
+		is_subject_of_type = vu_hungarian_viscounty
+		is_subject_of_type = vu_inca_allied_kuraka
+		is_subject_of_type = vu_inca_lordship_subject
+		is_subject_of_type = vu_inca_suyu
+		is_subject_of_type = vu_inca_wamani
+		is_subject_of_type = vu_irish_ard_ri
+		is_subject_of_type = vu_irish_cuige
+		is_subject_of_type = vu_irish_mor_tuath
+		is_subject_of_type = vu_irish_ri_ruirech
+		is_subject_of_type = vu_irish_ri_tuaithe
+		is_subject_of_type = vu_irish_tricha_cet
+		is_subject_of_type = vu_irish_tuath
+		is_subject_of_type = vu_iroquois_confederacy_member
+		is_subject_of_type = vu_islamic_emirate
+		is_subject_of_type = vu_islamic_governate
+		is_subject_of_type = vu_islamic_grand_muftate
+		is_subject_of_type = vu_islamic_imamate
+		is_subject_of_type = vu_islamic_malikate
+		is_subject_of_type = vu_islamic_sharifate
+		is_subject_of_type = vu_islamic_sheikdom
+		is_subject_of_type = vu_islamic_sultanate
+		is_subject_of_type = vu_islamic_taifa
+		is_subject_of_type = vu_issiak_assur
+		is_subject_of_type = vu_italian_barony
+		is_subject_of_type = vu_italian_county
+		is_subject_of_type = vu_italian_duchy
+		is_subject_of_type = vu_italian_kingdom
+		is_subject_of_type = vu_italian_lordship
+		is_subject_of_type = vu_italian_marquisate
+		is_subject_of_type = vu_italian_principality
+		is_subject_of_type = vu_italian_viscounty
+		is_subject_of_type = vu_japanese_imperial_warlord
+		is_subject_of_type = vu_kipchak_confederation_member
+		is_subject_of_type = vu_lezhe_league_member
+		is_subject_of_type = vu_lithuanian_duchy
+		is_subject_of_type = vu_lithuanian_lordship_march
+		is_subject_of_type = vu_lithuanian_principality
+		is_subject_of_type = vu_lowland_barony
+		is_subject_of_type = vu_lowland_earldom
+		is_subject_of_type = vu_lowland_high_mormaerdom
+		is_subject_of_type = vu_lowland_kingdom
+		is_subject_of_type = vu_lowland_lairdship
+		is_subject_of_type = vu_lowland_mormaerdom
+		is_subject_of_type = vu_lowland_sheriffdom
+		is_subject_of_type = vu_mayan_lordship_subject
+		is_subject_of_type = vu_mongolian_vassal
+		is_subject_of_type = vu_navarrese_barony
+		is_subject_of_type = vu_navarrese_county
+		is_subject_of_type = vu_navarrese_duchy
+		is_subject_of_type = vu_navarrese_kingdom
+		is_subject_of_type = vu_navarrese_lordship
+		is_subject_of_type = vu_navarrese_marquisate
+		is_subject_of_type = vu_navarrese_viscounty
+		is_subject_of_type = vu_norwegian_barony
+		is_subject_of_type = vu_norwegian_duchy
+		is_subject_of_type = vu_norwegian_jarldom
+		is_subject_of_type = vu_norwegian_kingdom
+		is_subject_of_type = vu_norwegian_lordship
+		is_subject_of_type = vu_norwegian_marquisate
+		is_subject_of_type = vu_norwegian_principality
+		is_subject_of_type = vu_norwegian_scat
+		is_subject_of_type = vu_norwegian_viscounty
+		is_subject_of_type = vu_polish_barony
+		is_subject_of_type = vu_polish_county
+		is_subject_of_type = vu_polish_duchy
+		is_subject_of_type = vu_polish_kingdom
+		is_subject_of_type = vu_polish_lordship
+		is_subject_of_type = vu_polish_marquisate
+		is_subject_of_type = vu_polish_principality
+		is_subject_of_type = vu_polish_viscounty
+		is_subject_of_type = vu_portuguese_barony
+		is_subject_of_type = vu_portuguese_county
+		is_subject_of_type = vu_portuguese_duchy
+		is_subject_of_type = vu_portuguese_kingdom
+		is_subject_of_type = vu_portuguese_lordship
+		is_subject_of_type = vu_portuguese_marquisate
+		is_subject_of_type = vu_portuguese_principality
+		is_subject_of_type = vu_portuguese_viscounty
+		is_subject_of_type = vu_prussian_barony
+		is_subject_of_type = vu_prussian_county
+		is_subject_of_type = vu_prussian_duchy
+		is_subject_of_type = vu_prussian_kingdom
+		is_subject_of_type = vu_prussian_lordship
+		is_subject_of_type = vu_prussian_marquisate
+		is_subject_of_type = vu_prussian_principality
+		is_subject_of_type = vu_prussian_viscounty
+		is_subject_of_type = vu_russian_barony
+		is_subject_of_type = vu_russian_county
+		is_subject_of_type = vu_russian_duchy
+		is_subject_of_type = vu_russian_kingdom
+		is_subject_of_type = vu_russian_lordship
+		is_subject_of_type = vu_russian_marquisate
+		is_subject_of_type = vu_russian_principality
+		is_subject_of_type = vu_russian_viscounty
+		is_subject_of_type = vu_slavic_vojvodina
+		is_subject_of_type = vu_swedish_barony
+		is_subject_of_type = vu_swedish_duchy
+		is_subject_of_type = vu_swedish_jarldom
+		is_subject_of_type = vu_swedish_kingdom
+		is_subject_of_type = vu_swedish_lordship
+		is_subject_of_type = vu_swedish_marquisate
+		is_subject_of_type = vu_swedish_principality
+		is_subject_of_type = vu_swedish_viscounty
+		is_subject_of_type = vu_teutonic_ballei
+		is_subject_of_type = vu_teutonic_komturei
+		is_subject_of_type = vu_teutonic_landmeistertum
+		is_subject_of_type = vu_teutonic_lehngut
+		is_subject_of_type = vu_teutonic_pflegeamt
+		is_subject_of_type = vu_teutonic_vogtei
+		is_subject_of_type = vu_turkish_tributary_beylik_vassal
+		is_subject_of_type = vu_welsh_arglwyddiaeth
+		is_subject_of_type = vu_welsh_clan
+		is_subject_of_type = vu_welsh_high_clan_1
+		is_subject_of_type = vu_welsh_high_clan_2
+		is_subject_of_type = vu_welsh_kingdom
+		is_subject_of_type = vu_welsh_petty_kingdom
+		is_subject_of_type = vu_welsh_principality
+	}
+}
+
+# demand_additional_tribute = yes
+vu_sb_type_gives_tribute = {
+	OR = {
+		is_subject_of_type = cultural_sphere_of_influence_subject
+		is_subject_of_type = islamic_ahd_tributary
+		is_subject_of_type = islamic_sulh_tributary
+		is_subject_of_type = islamic_trib_r1
+		is_subject_of_type = islamic_trib_r2
+		is_subject_of_type = islamic_trib_r3
+		is_subject_of_type = islamic_trib_r4
+		is_subject_of_type = islamic_trib_r5
+		is_subject_of_type = islamic_trib_r6
+		is_subject_of_type = islamic_trib_r7
+		is_subject_of_type = islamic_trib_r8
+		is_subject_of_type = nahuatl_tributary
+		is_subject_of_type = tributary_state
+		is_subject_of_type = vu_african_soba
+		is_subject_of_type = vu_asian_tributary_state
+		is_subject_of_type = vu_aztec_calpixqui_province
+		is_subject_of_type = vu_caucasian_mountain_tribe
+		is_subject_of_type = vu_imperial_tributary_state
+		is_subject_of_type = vu_inca_lordship_subject
+		is_subject_of_type = vu_inca_wamani
+		is_subject_of_type = vu_islamic_tributary_vassal
+		is_subject_of_type = vu_mandala_trade_vassal
+		is_subject_of_type = vu_turkish_tributary_beylik_vassal
+	}
+}
+
+# demand_artifacts = yes
+vu_sb_type_gives_artifacts = {
+	OR = {
+		is_subject_of_type = cultural_sphere_of_influence_subject
+		is_subject_of_type = islamic_ahd_tributary
+		is_subject_of_type = islamic_sulh_tributary
+		is_subject_of_type = islamic_trib_r1
+		is_subject_of_type = islamic_trib_r2
+		is_subject_of_type = islamic_trib_r3
+		is_subject_of_type = islamic_trib_r4
+		is_subject_of_type = islamic_trib_r5
+		is_subject_of_type = islamic_trib_r6
+		is_subject_of_type = islamic_trib_r7
+		is_subject_of_type = islamic_trib_r8
+		is_subject_of_type = tributary_state
+		is_subject_of_type = vu_asian_tributary_state
+		is_subject_of_type = vu_mandala_trade_vassal
+		is_subject_of_type = vu_pagan_chiefdom
+		is_subject_of_type = vu_pirate_brotherhood_vassal
+		is_subject_of_type = vu_trade_outpost
+	}
+}
+
+# seize_court_resources = yes
+vu_sb_type_gives_court_resources = {
+	OR = {
+		is_subject_of_type = appanage
+		is_subject_of_type = vu_anglo_welsh_principality
+		is_subject_of_type = vu_anglois_barony
+		is_subject_of_type = vu_anglois_county
+		is_subject_of_type = vu_anglois_duchy
+		is_subject_of_type = vu_anglois_kingdom
+		is_subject_of_type = vu_anglois_lordship
+		is_subject_of_type = vu_anglois_marquisate
+		is_subject_of_type = vu_anglois_principality
+		is_subject_of_type = vu_anglois_viscounty
+		is_subject_of_type = vu_aragonese_barony
+		is_subject_of_type = vu_aragonese_county
+		is_subject_of_type = vu_aragonese_duchy
+		is_subject_of_type = vu_aragonese_kingdom
+		is_subject_of_type = vu_aragonese_lordship
+		is_subject_of_type = vu_aragonese_marquisate
+		is_subject_of_type = vu_aragonese_principality
+		is_subject_of_type = vu_aragonese_viscounty
+		is_subject_of_type = vu_austrian_barony
+		is_subject_of_type = vu_austrian_county
+		is_subject_of_type = vu_austrian_duchy
+		is_subject_of_type = vu_austrian_kingdom
+		is_subject_of_type = vu_austrian_lordship
+		is_subject_of_type = vu_austrian_marquisate
+		is_subject_of_type = vu_austrian_principality
+		is_subject_of_type = vu_austrian_viscounty
+		is_subject_of_type = vu_aztec_alliance_partner
+		is_subject_of_type = vu_aztec_calpixqui_province
+		is_subject_of_type = vu_aztec_lordship_subject
+		is_subject_of_type = vu_aztec_strategic_province
+		is_subject_of_type = vu_balkan_banate
+		is_subject_of_type = vu_balkan_despotate
+		is_subject_of_type = vu_balkan_kenezate
+		is_subject_of_type = vu_balkan_kingdom
+		is_subject_of_type = vu_balkan_krajina
+		is_subject_of_type = vu_balkan_podbanate
+		is_subject_of_type = vu_balkan_voivodate
+		is_subject_of_type = vu_balkan_zupa
+		is_subject_of_type = vu_baltic_barony
+		is_subject_of_type = vu_baltic_county
+		is_subject_of_type = vu_baltic_duchy
+		is_subject_of_type = vu_baltic_kingdom
+		is_subject_of_type = vu_baltic_lordship
+		is_subject_of_type = vu_baltic_marquisate
+		is_subject_of_type = vu_baltic_principality
+		is_subject_of_type = vu_baltic_viscounty
+		is_subject_of_type = vu_belgian_barony
+		is_subject_of_type = vu_belgian_county
+		is_subject_of_type = vu_belgian_duchy
+		is_subject_of_type = vu_belgian_kingdom
+		is_subject_of_type = vu_belgian_lordship
+		is_subject_of_type = vu_belgian_marquisate
+		is_subject_of_type = vu_belgian_principality
+		is_subject_of_type = vu_belgian_viscounty
+		is_subject_of_type = vu_bohemian_barony
+		is_subject_of_type = vu_bohemian_county
+		is_subject_of_type = vu_bohemian_duchy
+		is_subject_of_type = vu_bohemian_kingdom
+		is_subject_of_type = vu_bohemian_lordship
+		is_subject_of_type = vu_bohemian_marquisate
+		is_subject_of_type = vu_bohemian_principality
+		is_subject_of_type = vu_bohemian_viscounty
+		is_subject_of_type = vu_bosnian_banat_kingdom
+		is_subject_of_type = vu_breton_baroniezh
+		is_subject_of_type = vu_breton_comptes
+		is_subject_of_type = vu_breton_dugelezh_1
+		is_subject_of_type = vu_breton_dugelezh_2
+		is_subject_of_type = vu_breton_dugelezh_3
+		is_subject_of_type = vu_breton_estates
+		is_subject_of_type = vu_breton_seigneurie
+		is_subject_of_type = vu_breton_vicompte
+		is_subject_of_type = vu_buddhist_bodhisattva_prince
+		is_subject_of_type = vu_buddhist_hinayana_prince
+		is_subject_of_type = vu_buddhist_sakya_prince
+		is_subject_of_type = vu_burgundian_barony
+		is_subject_of_type = vu_burgundian_county
+		is_subject_of_type = vu_burgundian_duchy
+		is_subject_of_type = vu_burgundian_kingdom
+		is_subject_of_type = vu_burgundian_lordship
+		is_subject_of_type = vu_burgundian_marquisate
+		is_subject_of_type = vu_burgundian_principality
+		is_subject_of_type = vu_burgundian_viscounty
+		is_subject_of_type = vu_byzantine_barony
+		is_subject_of_type = vu_byzantine_county
+		is_subject_of_type = vu_byzantine_duchy
+		is_subject_of_type = vu_byzantine_kingdom
+		is_subject_of_type = vu_byzantine_lordship
+		is_subject_of_type = vu_byzantine_marquisate
+		is_subject_of_type = vu_byzantine_principality
+		is_subject_of_type = vu_byzantine_viscounty
+		is_subject_of_type = vu_cadet_branch
+		is_subject_of_type = vu_castilian_barony
+		is_subject_of_type = vu_castilian_county
+		is_subject_of_type = vu_castilian_duchy
+		is_subject_of_type = vu_castilian_kingdom
+		is_subject_of_type = vu_castilian_lordship
+		is_subject_of_type = vu_castilian_marquisate
+		is_subject_of_type = vu_castilian_principality
+		is_subject_of_type = vu_castilian_viscounty
+		is_subject_of_type = vu_chinese_earth_principality
+		is_subject_of_type = vu_chinese_fire_principality
+		is_subject_of_type = vu_chinese_heaven_principality
+		is_subject_of_type = vu_chinese_lake_principality
+		is_subject_of_type = vu_chinese_mountain_principality
+		is_subject_of_type = vu_chinese_pacification_commission
+		is_subject_of_type = vu_chinese_thunder_principality
+		is_subject_of_type = vu_chinese_water_principality
+		is_subject_of_type = vu_chinese_wind_principality
+		is_subject_of_type = vu_christian_abbacy
+		is_subject_of_type = vu_christian_andoran_co_prince_abbacy
+		is_subject_of_type = vu_christian_andoran_co_prince_archbishopric
+		is_subject_of_type = vu_christian_andoran_co_prince_bishopric
+		is_subject_of_type = vu_christian_archbishopric
+		is_subject_of_type = vu_christian_bishopric
+		is_subject_of_type = vu_cornish_cenedl_1
+		is_subject_of_type = vu_cornish_cenedl_2
+		is_subject_of_type = vu_cornish_kernow
+		is_subject_of_type = vu_cornish_mach
+		is_subject_of_type = vu_cornish_plou
+		is_subject_of_type = vu_cornish_plw
+		is_subject_of_type = vu_cornish_pow
+		is_subject_of_type = vu_county_palatinate
+		is_subject_of_type = vu_danish_barony
+		is_subject_of_type = vu_danish_duchy
+		is_subject_of_type = vu_danish_jarldom
+		is_subject_of_type = vu_danish_kingdom
+		is_subject_of_type = vu_danish_lordship
+		is_subject_of_type = vu_danish_marquisate
+		is_subject_of_type = vu_danish_principality
+		is_subject_of_type = vu_danish_viscounty
+		is_subject_of_type = vu_dutch_barony
+		is_subject_of_type = vu_dutch_county
+		is_subject_of_type = vu_dutch_duchy
+		is_subject_of_type = vu_dutch_kingdom
+		is_subject_of_type = vu_dutch_lordship
+		is_subject_of_type = vu_dutch_marquisate
+		is_subject_of_type = vu_dutch_principality
+		is_subject_of_type = vu_dutch_viscounty
+		is_subject_of_type = vu_english_barony
+		is_subject_of_type = vu_english_duchy
+		is_subject_of_type = vu_english_earldom
+		is_subject_of_type = vu_english_kingdom
+		is_subject_of_type = vu_english_lordship
+		is_subject_of_type = vu_english_marquisate
+		is_subject_of_type = vu_english_principality
+		is_subject_of_type = vu_english_sheriffdom
+		is_subject_of_type = vu_english_viscounty
+		is_subject_of_type = vu_feudal_republic
+		is_subject_of_type = vu_french_barony
+		is_subject_of_type = vu_french_county
+		is_subject_of_type = vu_french_duchy
+		is_subject_of_type = vu_french_kingdom
+		is_subject_of_type = vu_french_lordship
+		is_subject_of_type = vu_french_marquisate
+		is_subject_of_type = vu_french_principality
+		is_subject_of_type = vu_french_viscounty
+		is_subject_of_type = vu_galician_alfoces
+		is_subject_of_type = vu_galician_comes
+		is_subject_of_type = vu_galician_concejos
+		is_subject_of_type = vu_galician_honorias
+		is_subject_of_type = vu_galician_pazo
+		is_subject_of_type = vu_galician_reyno_1
+		is_subject_of_type = vu_galician_reyno_2
+		is_subject_of_type = vu_galician_solar
+		is_subject_of_type = vu_german_barony
+		is_subject_of_type = vu_german_county
+		is_subject_of_type = vu_german_duchy
+		is_subject_of_type = vu_german_kingdom
+		is_subject_of_type = vu_german_lordship
+		is_subject_of_type = vu_german_marquisate
+		is_subject_of_type = vu_german_principality
+		is_subject_of_type = vu_german_viscounty
+		is_subject_of_type = vu_highland_ard_rioghachd
+		is_subject_of_type = vu_highland_clann
+		is_subject_of_type = vu_highland_mor_mormaerachd
+		is_subject_of_type = vu_highland_mormaerachd_1
+		is_subject_of_type = vu_highland_mormaerachd_2
+		is_subject_of_type = vu_highland_rioghachd
+		is_subject_of_type = vu_highland_rioghachd_bhig
+		is_subject_of_type = vu_highland_toiseachd
+		is_subject_of_type = vu_hindu_brahma_prince
+		is_subject_of_type = vu_hindu_lakshimi_prince
+		is_subject_of_type = vu_hindu_parvarti_prince
+		is_subject_of_type = vu_hindu_samanta
+		is_subject_of_type = vu_hindu_saraswati_prince
+		is_subject_of_type = vu_hindu_shiva_prince
+		is_subject_of_type = vu_hindu_vishnu_prince
+		is_subject_of_type = vu_hungarian_barony
+		is_subject_of_type = vu_hungarian_county
+		is_subject_of_type = vu_hungarian_duchy
+		is_subject_of_type = vu_hungarian_kingdom
+		is_subject_of_type = vu_hungarian_lordship
+		is_subject_of_type = vu_hungarian_marquisate
+		is_subject_of_type = vu_hungarian_principality
+		is_subject_of_type = vu_hungarian_viscounty
+		is_subject_of_type = vu_inca_allied_kuraka
+		is_subject_of_type = vu_inca_lordship_subject
+		is_subject_of_type = vu_inca_suyu
+		is_subject_of_type = vu_inca_wamani
+		is_subject_of_type = vu_irish_ard_ri
+		is_subject_of_type = vu_irish_cuige
+		is_subject_of_type = vu_irish_forbhais
+		is_subject_of_type = vu_irish_mor_tuath
+		is_subject_of_type = vu_irish_ri_ruirech
+		is_subject_of_type = vu_irish_ri_tuaithe
+		is_subject_of_type = vu_irish_tricha_cet
+		is_subject_of_type = vu_irish_tuath
+		is_subject_of_type = vu_iroquois_confederacy_member
+		is_subject_of_type = vu_islamic_emirate
+		is_subject_of_type = vu_islamic_governate
+		is_subject_of_type = vu_islamic_grand_muftate
+		is_subject_of_type = vu_islamic_imamate
+		is_subject_of_type = vu_islamic_malikate
+		is_subject_of_type = vu_islamic_sharifate
+		is_subject_of_type = vu_islamic_sheikdom
+		is_subject_of_type = vu_islamic_sultanate
+		is_subject_of_type = vu_islamic_taifa
+		is_subject_of_type = vu_issiak_assur
+		is_subject_of_type = vu_italian_barony
+		is_subject_of_type = vu_italian_county
+		is_subject_of_type = vu_italian_duchy
+		is_subject_of_type = vu_italian_kingdom
+		is_subject_of_type = vu_italian_lordship
+		is_subject_of_type = vu_italian_marquisate
+		is_subject_of_type = vu_italian_principality
+		is_subject_of_type = vu_italian_viscounty
+		is_subject_of_type = vu_japanese_imperial_warlord
+		is_subject_of_type = vu_kipchak_confederation_member
+		is_subject_of_type = vu_lezhe_league_member
+		is_subject_of_type = vu_lithuanian_duchy
+		is_subject_of_type = vu_lithuanian_lordship_march
+		is_subject_of_type = vu_lithuanian_principality
+		is_subject_of_type = vu_lowland_barony
+		is_subject_of_type = vu_lowland_earldom
+		is_subject_of_type = vu_lowland_high_mormaerdom
+		is_subject_of_type = vu_lowland_kingdom
+		is_subject_of_type = vu_lowland_lairdship
+		is_subject_of_type = vu_lowland_marcher_lordship
+		is_subject_of_type = vu_lowland_mormaerdom
+		is_subject_of_type = vu_lowland_sheriffdom
+		is_subject_of_type = vu_mayan_lordship_subject
+		is_subject_of_type = vu_mongolian_vassal
+		is_subject_of_type = vu_navarrese_barony
+		is_subject_of_type = vu_navarrese_county
+		is_subject_of_type = vu_navarrese_duchy
+		is_subject_of_type = vu_navarrese_kingdom
+		is_subject_of_type = vu_navarrese_lordship
+		is_subject_of_type = vu_navarrese_marquisate
+		is_subject_of_type = vu_navarrese_viscounty
+		is_subject_of_type = vu_norwegian_barony
+		is_subject_of_type = vu_norwegian_duchy
+		is_subject_of_type = vu_norwegian_jarldom
+		is_subject_of_type = vu_norwegian_kingdom
+		is_subject_of_type = vu_norwegian_lordship
+		is_subject_of_type = vu_norwegian_marquisate
+		is_subject_of_type = vu_norwegian_principality
+		is_subject_of_type = vu_norwegian_scat
+		is_subject_of_type = vu_norwegian_viscounty
+		is_subject_of_type = vu_polish_barony
+		is_subject_of_type = vu_polish_county
+		is_subject_of_type = vu_polish_duchy
+		is_subject_of_type = vu_polish_kingdom
+		is_subject_of_type = vu_polish_lordship
+		is_subject_of_type = vu_polish_marquisate
+		is_subject_of_type = vu_polish_principality
+		is_subject_of_type = vu_polish_viscounty
+		is_subject_of_type = vu_portuguese_barony
+		is_subject_of_type = vu_portuguese_county
+		is_subject_of_type = vu_portuguese_duchy
+		is_subject_of_type = vu_portuguese_kingdom
+		is_subject_of_type = vu_portuguese_lordship
+		is_subject_of_type = vu_portuguese_marquisate
+		is_subject_of_type = vu_portuguese_principality
+		is_subject_of_type = vu_portuguese_viscounty
+		is_subject_of_type = vu_prussian_barony
+		is_subject_of_type = vu_prussian_county
+		is_subject_of_type = vu_prussian_duchy
+		is_subject_of_type = vu_prussian_kingdom
+		is_subject_of_type = vu_prussian_lordship
+		is_subject_of_type = vu_prussian_marquisate
+		is_subject_of_type = vu_prussian_principality
+		is_subject_of_type = vu_prussian_viscounty
+		is_subject_of_type = vu_russian_barony
+		is_subject_of_type = vu_russian_county
+		is_subject_of_type = vu_russian_duchy
+		is_subject_of_type = vu_russian_kingdom
+		is_subject_of_type = vu_russian_lordship
+		is_subject_of_type = vu_russian_marquisate
+		is_subject_of_type = vu_russian_principality
+		is_subject_of_type = vu_russian_viscounty
+		is_subject_of_type = vu_slavic_vojvodina
+		is_subject_of_type = vu_swedish_barony
+		is_subject_of_type = vu_swedish_duchy
+		is_subject_of_type = vu_swedish_jarldom
+		is_subject_of_type = vu_swedish_kingdom
+		is_subject_of_type = vu_swedish_lordship
+		is_subject_of_type = vu_swedish_marquisate
+		is_subject_of_type = vu_swedish_principality
+		is_subject_of_type = vu_swedish_viscounty
+		is_subject_of_type = vu_teutonic_ballei
+		is_subject_of_type = vu_teutonic_komturei
+		is_subject_of_type = vu_teutonic_landmeistertum
+		is_subject_of_type = vu_teutonic_lehngut
+		is_subject_of_type = vu_teutonic_pflegeamt
+		is_subject_of_type = vu_teutonic_vogtei
+		is_subject_of_type = vu_welsh_arglwyddiaeth
+		is_subject_of_type = vu_welsh_clan
+		is_subject_of_type = vu_welsh_high_clan_1
+		is_subject_of_type = vu_welsh_high_clan_2
+		is_subject_of_type = vu_welsh_kingdom
+		is_subject_of_type = vu_welsh_marcher_lordship
+		is_subject_of_type = vu_welsh_petty_kingdom
+		is_subject_of_type = vu_welsh_principality
+	}
+}
+
+# bestow_gifts = yes
+vu_sb_type_gets_gifts = {
+	OR = {
+		is_subject_of_type = cultural_sphere_of_influence_subject
+		is_subject_of_type = islamic_corsair_regency
+		is_subject_of_type = islamic_dhimmi_kharaj_r1
+		is_subject_of_type = islamic_dhimmi_kharaj_r2
+		is_subject_of_type = islamic_dhimmi_kharaj_r3
+		is_subject_of_type = islamic_dhimmi_kharaj_r4
+		is_subject_of_type = islamic_dhimmi_papacy
+		is_subject_of_type = islamic_dhimmi_vassal
+		is_subject_of_type = islamic_fief_r1
+		is_subject_of_type = islamic_fief_r2
+		is_subject_of_type = islamic_fief_r3
+		is_subject_of_type = islamic_fief_r4
+		is_subject_of_type = islamic_fief_r5
+		is_subject_of_type = islamic_fief_r6
+		is_subject_of_type = islamic_fief_r7
+		is_subject_of_type = islamic_march
+		is_subject_of_type = islamic_protected_caliphate
+		is_subject_of_type = islamic_tribal_confederacy
+		is_subject_of_type = islamic_wilayah_r1
+		is_subject_of_type = islamic_wilayah_r2
+		is_subject_of_type = islamic_wilayah_r3
+		is_subject_of_type = islamic_wilayah_r4
+		is_subject_of_type = islamic_wilayah_r5
+		is_subject_of_type = islamic_wilayah_r6
+		is_subject_of_type = tributary_state
+		is_subject_of_type = tusi_chiefdom
+		is_subject_of_type = vu_asian_tributary_state
+		is_subject_of_type = vu_banking_family_subject
+		is_subject_of_type = vu_canadian_province_subject
+		is_subject_of_type = vu_christian_holy_order
+		is_subject_of_type = vu_commonwealth_subject
+		is_subject_of_type = vu_crusader_barony
+		is_subject_of_type = vu_crusader_county_1
+		is_subject_of_type = vu_crusader_county_2
+		is_subject_of_type = vu_crusader_kingdom
+		is_subject_of_type = vu_crusader_lordship
+		is_subject_of_type = vu_crusader_march
+		is_subject_of_type = vu_crusader_principality_1
+		is_subject_of_type = vu_crusader_principality_2
+		is_subject_of_type = vu_dutch_province_subject
+		is_subject_of_type = vu_overseas_territory
+		is_subject_of_type = vu_peasant_vassal
+		is_subject_of_type = vu_turkish_tributary_beylik_vassal
+	}
+}
+
+# send_additional_troops = yes
+vu_sb_type_gets_troops = {
+	OR = {
+		is_subject_of_type = cultural_sphere_of_influence_subject
+		is_subject_of_type = hereditary_pronoia_subject_type
+		is_subject_of_type = islamic_ahd_tributary
+		is_subject_of_type = islamic_sulh_tributary
+		is_subject_of_type = islamic_trib_r1
+		is_subject_of_type = islamic_trib_r2
+		is_subject_of_type = islamic_trib_r3
+		is_subject_of_type = islamic_trib_r4
+		is_subject_of_type = islamic_trib_r5
+		is_subject_of_type = islamic_trib_r6
+		is_subject_of_type = islamic_trib_r7
+		is_subject_of_type = islamic_trib_r8
+		is_subject_of_type = pronoia_subject_type
+		is_subject_of_type = soyurghal_subject_type
+		is_subject_of_type = tributary_state
+		is_subject_of_type = tusi_chiefdom
+		is_subject_of_type = vu_asian_tributary_state
+		is_subject_of_type = vu_cadet_branch
+		is_subject_of_type = vu_christian_holy_order
+		is_subject_of_type = vu_crusader_barony
+		is_subject_of_type = vu_crusader_county_1
+		is_subject_of_type = vu_crusader_county_2
+		is_subject_of_type = vu_crusader_kingdom
+		is_subject_of_type = vu_crusader_lordship
+		is_subject_of_type = vu_crusader_march
+		is_subject_of_type = vu_crusader_principality_1
+		is_subject_of_type = vu_crusader_principality_2
+		is_subject_of_type = vu_islamic_tributary_vassal
+		is_subject_of_type = vu_mandala_trade_vassal
+		is_subject_of_type = vu_satellite_state
+		is_subject_of_type = vu_sister_republic
+		is_subject_of_type = vu_slavic_vojvodina
+	}
+}
+
+# placate_rulers = yes for every type except these
+vu_sb_type_can_be_placated = {
+	NOT = { OR = {
+		is_subject_of_type = cultural_sphere_of_influence_subject
+		is_subject_of_type = integrated_personal_union
+		is_subject_of_type = islamic_ahd_tributary
+		is_subject_of_type = islamic_sulh_tributary
+		is_subject_of_type = islamic_trib_r1
+		is_subject_of_type = islamic_trib_r2
+		is_subject_of_type = islamic_trib_r3
+		is_subject_of_type = islamic_trib_r4
+		is_subject_of_type = islamic_trib_r5
+		is_subject_of_type = islamic_trib_r6
+		is_subject_of_type = islamic_trib_r7
+		is_subject_of_type = islamic_trib_r8
+		is_subject_of_type = mongol_brother_realm
+		is_subject_of_type = personal_union
+		is_subject_of_type = theodoro_personal_union
+		is_subject_of_type = tributary_state
+		is_subject_of_type = vu_anglois_crown_PU
+		is_subject_of_type = vu_aragonese_crown_PU
+		is_subject_of_type = vu_asian_tributary_state
+		is_subject_of_type = vu_austrian_crown_PU
+		is_subject_of_type = vu_baltic_crown_PU
+		is_subject_of_type = vu_benelux_crown_PU
+		is_subject_of_type = vu_bohemian_crown_PU
+		is_subject_of_type = vu_burgundian_crown_PU
+		is_subject_of_type = vu_byzantine_crown_PU
+		is_subject_of_type = vu_canadian_province_subject
+		is_subject_of_type = vu_celtic_crown_PU
+		is_subject_of_type = vu_christian_french_hre_subject
+		is_subject_of_type = vu_christian_papal_subject
+		is_subject_of_type = vu_commonwealth_subject
+		is_subject_of_type = vu_danish_crown_PU
+		is_subject_of_type = vu_dutch_province_subject
+		is_subject_of_type = vu_english_crown_PU
+		is_subject_of_type = vu_first_nations_reserve
+		is_subject_of_type = vu_french_crown_PU
+		is_subject_of_type = vu_german_crown_PU
+		is_subject_of_type = vu_hungarian_crown_PU
+		is_subject_of_type = vu_islamic_nikkah_PU
+		is_subject_of_type = vu_italian_crown_PU
+		is_subject_of_type = vu_navarrese_crown_PU
+		is_subject_of_type = vu_norwegian_crown_PU
+		is_subject_of_type = vu_peasant_vassal
+		is_subject_of_type = vu_polish_crown_PU
+		is_subject_of_type = vu_portuguese_crown_PU
+		is_subject_of_type = vu_prussian_crown_PU
+		is_subject_of_type = vu_revolution_subject
+		is_subject_of_type = vu_russian_crown_PU
+		is_subject_of_type = vu_sister_republic
+		is_subject_of_type = vu_spanish_crown_PU
+		is_subject_of_type = vu_swedish_crown_PU
+		is_subject_of_type = vu_viceroyalty
+	} }
+}

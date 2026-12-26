@@ -1,0 +1,46 @@
+#7045 - Bardi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bardi"
+is_city = yes
+
+#Province Culture
+culture = romagnan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PCZ
+controller = PCZ
+add_core = PCZ
+
+#Claimants
+add_core = BRD
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = BRD controller = BRD add_core = BRD } # Bardi territorial lands - By San Felipe
+1336.1.1 = {
+	owner = MLO
+	controller = MLO
+	add_core = MLO
+} # Visconti take Piacenza

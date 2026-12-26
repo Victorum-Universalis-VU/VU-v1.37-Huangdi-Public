@@ -1,0 +1,57 @@
+#VRD - Vermandois
+government = monarchy
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+primary_culture = cosmopolitan_french
+religion = catholic
+capital = 182 #Vermandois
+
+#History by DM
+1214.1.1 = {
+    # 1214 Threshold Calibration: Following the death of Eleanor of Vermandois,
+    # the county is annexed into the Royal Domain of France as an autonomous subject comtal honor.
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = vu_eue_county_reform
+    government_rank = 4 # County Tier
+
+    historical_rival = FLA # Flanders / Traditional northern neighbor and border trade competitor
+    historical_friend = FRA # Kingdom of France / Core protective crown anchor and direct sovereign overlord
+
+    monarch = {
+        name = "Louis"
+        monarch_name = "Louis VIII" # Held directly under the French Capetian royal lines
+        dynasty = "Capet"
+        birth_date = 1187.9.5
+        adm = 4
+        dip = 3
+        mil = 4 # Hardened field commander veteran of major campaigns against the Plantagenets
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Re-aligned during the late stage of the Hundred Years' War.
+    # Vermandois is governed as an integrated noble estate, preserving its comtal setup.
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1214.
+    historical_rival = BUR # Burgundy / Existential frontier threat attempting expansion into Picardy
+    historical_friend = FRA # Kingdom of France / Core royal Valois crown alignment status preserved
+
+    monarch = {
+        name = "Charles"
+        monarch_name = "Charles VII"
+        dynasty = "Valois"
+        birth_date = 1403.2.22
+        adm = 4 # Astute domestic lord who rebuilt administrative systems and financial registries
+        dip = 4 # Shrewd high court diplomat who turned the diplomatic tide against the English alliance
+        mil = 4 # Veteran military commander who restructured the French standing professional vanguard armies
+    }
+    heir = {
+        name = "Louis"
+        monarch_name = "Louis XI"
+        birth_date = 1423.7.3
+        claim = 95
+        adm = 5
+        dip = 5
+        mil = 3
+    }
+}

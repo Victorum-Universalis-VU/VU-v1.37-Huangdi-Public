@@ -1,0 +1,81 @@
+#BR0 - Braose
+government = monarchy
+technology_group = english_tech_group
+unit_type = western
+primary_culture = normand_UKS
+add_accepted_culture = english
+religion = catholic
+capital = 3155	#Swansea
+
+#History by DM
+1073.1.1 = {
+    add_government_reform = vu_welsh_lordship_reform
+    government_rank = 1 #Lordship
+}
+1175.12.25 = { #The Abergavenny Massacre / Unquenchable blood feud with Gwent
+    historical_rival = GWN #Kingdom of Gwent
+}
+1195.1.1 = { #Mortimer expansion into the central March / Cymaron Castle flashpoint
+    historical_rival = M0R #Mortimer Lordship
+}
+1203.2.24 = { #Braose acquires Gower / Western encirclement feud with Clare
+    historical_rival = CL4 #House of Clare / Morgannwg
+}
+1208.4.15 = { #King John's tyranny / Seizure of Brecon and starvation of Maud de Braose
+    add_government_reform = vu_unlocked_eue_lordship_reform
+    government_rank = 1 #Lordship
+    historical_rival = ENG #Kingdom of England
+}
+1215.5.3 = {
+    #Giles de Braose (Bishop of Hereford & Lord of Brycheiniog/Brecon) - Unmarried
+    add_government_reform = vu_welsh_lordship_reform
+    government_rank = 1 #Lordship
+    monarch = {
+        name = "Giles"
+        dynasty = "de Braose"
+        birth_date = 1170.1.1
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    #Reginald de Braose (The hardline rebel brother who inherits in late 1215)
+    heir = {
+        name = "Reginald"
+        monarch_name = "Reginald I"
+        dynasty = "de Braose" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1175.1.1 #We have burger all - Prussia
+        death_date = 1228.6.9
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+1215.11.17 = {
+    #Death of Giles; Reginald ascends the throne and marries Gwladus Ddu of Gwynedd
+    queen = {
+        country_of_origin = GND
+        name = "Gwladus"
+        dynasty = "Aberffraw"
+        birth_date = 1195.1.1
+        death_date = 1251.1.1
+        female = yes
+        adm = 3
+        dip = 4
+        mil = 2
+    }
+}
+1217.9.12 = {
+    #Henry de Bohun, 1st Earl of Hereford (Magna Carta Baronial Executor)
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 #Lordship
+}
+1277.11.1 = {
+    #Treaty of Aberconwy / Post-Conquest Re-alignment of the March
+    remove_historical_rival = ENG
+    remove_historical_rival = M0R
+    remove_historical_rival = CL4
+    remove_historical_rival = GWN
+    historical_rival = GND #Shift focus to crushing native northern Welsh resurgence
+}
+#Extinct in 1444

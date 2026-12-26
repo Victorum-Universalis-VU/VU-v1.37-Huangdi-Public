@@ -1,0 +1,90 @@
+# The six buttons in the subjects window. ROOT = the country whose window is open.
+# The matching buttons and their positions are in interface/countrysubjectsview.gui.
+# Keep potential and trigger simple: the game checks them the whole time the window is open.
+
+custom_button = {
+	name = vu_subject_button_policies
+	potential = {
+		num_of_subjects = 1
+	}
+	tooltip = vu_subject_button_policies_tt
+	effect = {
+		hidden_effect = {
+			country_event = { id = vu_subject_buttons.1 }
+		}
+	}
+}
+
+custom_button = {
+	name = vu_subject_button_call_to_war
+	potential = {
+		num_of_subjects = 1
+	}
+	trigger = {
+		is_at_war = yes
+		custom_trigger_tooltip = {
+			tooltip = vu_call_subjects_cooldown_tt
+			vu_call_subject_wave_ready = yes
+		}
+	}
+	tooltip = vu_subject_button_call_to_war_tt
+	effect = {
+		hidden_effect = {
+			country_event = { id = vu_subject_buttons.2 }
+		}
+	}
+}
+
+custom_button = {
+	name = vu_subject_button_raise_levies
+	potential = {
+		num_of_subjects = 1
+	}
+	tooltip = vu_subject_button_raise_levies_tt
+	effect = {
+		hidden_effect = {
+			vu_sb_choose_action = { action = levies }
+		}
+	}
+}
+
+custom_button = {
+	name = vu_subject_button_demand_tribute
+	potential = {
+		num_of_subjects = 1
+	}
+	tooltip = vu_subject_button_demand_tribute_tt
+	effect = {
+		hidden_effect = {
+			country_event = { id = vu_subject_buttons.3 }
+		}
+	}
+}
+
+custom_button = {
+	name = vu_subject_button_reward
+	potential = {
+		num_of_subjects = 1
+	}
+	tooltip = vu_subject_button_reward_tt
+	effect = {
+		hidden_effect = {
+			country_event = { id = vu_subject_buttons.4 }
+		}
+	}
+}
+
+custom_button = {
+	name = vu_subject_button_build
+	potential = {
+		num_of_subjects = 1
+	}
+	tooltip = vu_subject_button_build_tt
+	effect = {
+		hidden_effect = {
+			clr_country_flag = vu_mb_mode_single_subject
+			set_country_flag = vu_mb_mode_all_subjects
+			country_event = { id = vu_mass_building.1 }
+		}
+	}
+}

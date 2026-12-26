@@ -1,0 +1,49 @@
+#8038 - Eonavia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Navia"
+is_city = yes
+
+#Province Culture
+culture = asturian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ASU
+controller = ASU
+add_core = ASU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = {
+	add_core = LON
+}
+1350.1.1 = {
+    #culture = castillian
+    add_core = CAS
+}
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = CAS
+}

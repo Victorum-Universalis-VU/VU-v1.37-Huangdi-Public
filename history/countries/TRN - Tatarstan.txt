@@ -1,0 +1,56 @@
+#TRN - Tatarstan
+government = tribal
+primary_culture = kazani
+religion = sunni
+technology_group = nomad_group
+capital = 1082	# Kazan
+religious_school = hanafi_school
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent Volga-Tatar nomadic
+    # confederacy operating under your standard Rank 6 Steppe Horde layout.
+    add_government_reform = steppe_horde
+    government_rank = 6 # Steppe Horde Tier
+
+    historical_rival = BUL # Volga Bulgaria / Immediate competitive regional river trade powerhouse
+    historical_rival = CUM # Cumania / Dominant Western Steppe nomadic competitor pressing pasture borders
+    historical_friend = GLH # Golden Horde / Sibling ancestral Mongol-Turkic core network anchor
+
+    monarch = {
+        name = "Batu"
+        monarch_name = "Batu I"
+        dynasty = "Borjigin" # High-prestige Genghisid ancestral line
+        birth_date = 1205.1.1 # Actively living, legitimate 10-year-old child prince at startup threshold
+        adm = 4
+        dip = 3
+        mil = 5 # Masterful military commander specialized in rapid dynamic steppe movement loops
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = MOS # Muscovy / Encroaching eastern Slavic principality threat pressing borders
+    historical_friend = KAZ # Kazan / Core regional political and trade alliance network preserved
+
+    monarch = {
+        name = "Ulugh"
+        monarch_name = "Ulugh Mohammad I" # Historically foundational late-medieval Khan of Kazan and Tatarstan
+        dynasty = "Borjigin"
+        birth_date = 1395.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 4 # Astute domestic manager who organized extensive frontier custom registries and fortresses
+        dip = 4 # Shrewd high-stakes court negotiator active within volatile post-Golden Horde politics
+        mil = 4 # Experienced marcher commander veteran of major frontier defensive actions
+    }
+    heir = {
+        name = "Mahmud"
+        monarch_name = "Mahmud I"
+        dynasty = "Borjigin"
+        birth_date = 1416.1.1
+        death_date = 1465.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

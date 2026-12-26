@@ -1,0 +1,15 @@
+# 9779 - PROV9779
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4471; reverts to Sphinxy's 1444 data below.
+
+owner = MBL
+controller = MBL
+add_core = MBL
+culture = bengali
+religion = hinduism
+capital = ""
+trade_goods = cloth
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 6
+is_city = yes

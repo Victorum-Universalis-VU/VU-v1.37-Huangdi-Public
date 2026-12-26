@@ -1,0 +1,33 @@
+#8577 - Songkhla
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Songkhla"
+is_city = yes
+
+#Province Culture
+culture = pak_tai
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIG #Conquered from Langkasuka in 1295
+controller = LIG
+add_core = LIG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

@@ -1,0 +1,71 @@
+#ATL - Earldom (Mormaerdom) of Atholl
+
+graphical_culture = westerngfx
+
+color = { 64  104  120 }
+revolutionary_colors = { 3 7 9 }
+
+preferred_religion = reformed
+
+historical_idea_groups = {
+	defensive_ideas
+	quality_ideas
+	offensive_ideas
+	aristocracy_ideas
+	administrative_ideas
+	economic_ideas
+	quantity_ideas
+	religious_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	gaelic_galloglaigh
+	gaelic_mercenary
+	gaelic_free_shooter
+	irish_charge
+	scottish_highlander
+	british_redcoat
+	british_hussar
+	british_square
+}
+
+leader_names = {
+	Thomas Henry Malcolm David Patrick Conan
+	"of Atholl" Stewart Robertson "of Galloway" Duncan
+}
+
+monarch_names = {
+	"Thomas #1" = 50
+	"Henry #1" = 40
+	"Malcolm #1" = 20
+	"Patrick #1" = 20
+	"David #1" = 15
+	"Conan #1" = 10
+	"Donnchadh #0" = 5
+	"Aedh #0" = 0
+	"Domhnall #0" = 0
+	"Isabella #0" = -10
+	"Forueleth #0" = -1
+}
+
+ship_names = {
+	Atholl 
+	Blair 
+	Dunkeld 
+	Tummel 
+	Garry 
+	Rannoch 
+	Strathtay 
+	Tay
+	Malcolm
+	Domhnall
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

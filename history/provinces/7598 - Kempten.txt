@@ -1,0 +1,33 @@
+#7598 - Kempten
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kempten"
+is_city = yes
+
+#Province Culture
+culture = bavarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = paper	
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KMP	
+controller = KMP
+add_core = KMP
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 16			
+base_production = 16			
+base_manpower = 8

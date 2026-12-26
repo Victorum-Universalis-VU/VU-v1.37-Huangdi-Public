@@ -1,0 +1,121 @@
+#CBL - Clan Balliol
+government = monarchy
+add_government_reform = vu_lowland_clan_reform
+government_rank = 1 #Clan
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = lowland_scottish
+capital = 3008 #Buittle Castle (Dumfries)
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Intense regional friction over Galloway inheritance claims and Lowland borders
+    historical_rival = BRC #Clan Bruce / Arch-rival dynastic competitor in the Lowlands
+    historical_rival = CBD #Cumberland / Aggressive English frontier march to the south
+    historical_friend = SCO #Kingdom of Scotland / Sovereign lord and protector
+
+    #Ruler: Hugh I (Hugh de Balliol, Lord of Barnard Castle and bi-border magnate)
+    monarch = {
+        name = "Hugh"
+        monarch_name = "Hugh I"
+        dynasty = "de Balliol"
+        birth_date = 1178.1.1
+        adm = 3 #Focused on consolidating cross-border land charters and town markets
+        dip = 4 #Shrewd political broker maintaining delicate Anglo-Scottish legal channels
+        mil = 3 #Capable march guardian maintaining a professional knightly retinue
+    }
+
+    #Queen Consort: Cecily de Fontaines (Bringing crucial high-nobility continental ties)
+    queen = {
+        country_of_origin = FRA
+        name = "Cecily"
+        dynasty = "de Fontaines"
+        birth_date = 1185.3.10
+        death_date = 1242.11.15
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: John (The future Founder of Balliol College and massive Lowland lord)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "de Balliol"
+        birth_date = 1202.4.12
+        death_date = 1268.10.25
+        claim = 100
+        adm = 4 #Highly astute administrator who amasses immense wealth and political capital
+        dip = 4
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Hugh de Balliol personally leading localized border vanguard retinues
+    leader = {
+        name = "Hugh de Balliol"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by localized marcher skirmishing
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned following the historical collapse of the main royal claim and transition to cadet remnants
+    historical_rival = BRC #Clan Bruce / Undying ancestral dynastic blood feud
+    historical_friend = SCO #Kingdom of Scotland
+
+    #Ruler: Edward I (Edward Balliol remnant branch lord, preserving family survival)
+    monarch = {
+        name = "Edward"
+        monarch_name = "Edward I"
+        dynasty = "Balliol"
+        birth_date = 1398.5.15
+        adm = 4 #Astute financial lord focused on managing the remaining comtal estate lands
+        dip = 3 #Resilient negotiator navigating complex late-medieval Scottish noble feuds
+        mil = 3 #Relied on heavily fortified stone tower houses and local clan bonds
+    }
+
+    #Queen Consort: Margaret Dunbar (Bringing vital defensive alliances from southern Lowland lines)
+    queen = {
+        country_of_origin = SCO
+        name = "Margaret"
+        dynasty = "Dunbar"
+        birth_date = 1406.9.22
+        death_date = 1464.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Thomas (Groomed successor ensuring stable continuity for the remaining lineages)
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "Balliol"
+        birth_date = 1422.1.1
+        death_date = 1488.4.19
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier kingdom legal arbitrations
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Clan Marshal commissioned to protect the critical Dumfries path corridors
+    leader = {
+        name = "Balliol Clan Captain"
+        type = general
+        manuever = 4 #Superb knowledge of local lowland mosses, hills, and river bottlenecks
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

@@ -1,0 +1,2130 @@
+spriteTypes = {
+    #######################################################################
+    #VU additions for v1.37 by SF & Prussia
+    #Albania
+    spriteType = {
+        name = "GFX_icon_albanian_league_of_lezhe_member"
+        texturefile = "gfx/interface/balkan_subjects/icon_albanian_league_of_lezhe_member.dds"
+    }
+
+    #Lead Albanian League
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_league_of_lezhe"
+        texturefile = "gfx/interface/balkan_subjects/icon_diplomacy_lead_league_of_lezhe.dds"
+    }
+
+    #Am Albanian League
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_league_of_lezhe"
+        texturefile = "gfx/interface/balkan_subjects/icon_diplomacy_am_league_of_lezhe.dds"
+    }
+
+    #Angevin
+    spriteType = {
+        name = "GFX_icon_vu_anglois_lordship"
+        texturefile = "gfx/interface/anglois_subjects/icon_anglois_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_anglois_barony"
+        texturefile = "gfx/interface/anglois_subjects/icon_anglois_barony.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_anglois_viscounty"
+        texturefile = "gfx/interface/anglois_subjects/icon_anglois_viscounty.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_anglois_earldom"
+        texturefile = "gfx/interface/anglois_subjects/icon_anglois_earldom.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_anglois_marquisate"
+        texturefile = "gfx/interface/anglois_subjects/icon_anglois_marquisat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_anglois_duchy"
+        texturefile = "gfx/interface/anglois_subjects/icon_anglois_duchy.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_anglois_principality"
+        texturefile = "gfx/interface/anglois_subjects/icon_anglois_principality.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_anglois_kingdom"
+        texturefile = "gfx/interface/anglois_subjects/icon_anglois_royaume.dds"
+    }
+
+    #Lead Anglois Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_anglois_aristocracy"
+        texturefile = "gfx/interface/anglois_subjects/icon_diplomacy_lead_anglois_aristocracy.dds"
+    }
+
+    #Am Anglois Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_anglois_aristocracy"
+        texturefile = "gfx/interface/anglois_subjects/icon_diplomacy_am_anglois_aristocracy.dds"
+    }
+
+    ##############################################################################
+
+    #Aragon
+    spriteType = {
+        name = "GFX_icon_vu_aragonese_lordship"
+        texturefile = "gfx/interface/aragonese_subjects/icon_aragonese_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_aragonese_barony"
+        texturefile = "gfx/interface/aragonese_subjects/icon_aragonese_baronia.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_aragonese_viscounty"
+        texturefile = "gfx/interface/aragonese_subjects/icon_aragonese_viscomptat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_aragonese_county"
+        texturefile = "gfx/interface/aragonese_subjects/icon_aragonese_comptat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_aragonese_marquisate"
+        texturefile = "gfx/interface/aragonese_subjects/icon_aragonese_marquesat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_aragonese_duchy"
+        texturefile = "gfx/interface/aragonese_subjects/icon_aragonese_ducat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_aragonese_principality"
+        texturefile = "gfx/interface/aragonese_subjects/icon_aragonese_principat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_aragonese_kingdom"
+        texturefile = "gfx/interface/aragonese_subjects/icon_aragonese_regne.dds"
+    }
+
+    #Lead Aragonese Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_aragonese_aristocracy"
+        texturefile = "gfx/interface/aragonese_subjects/icon_diplomacy_lead_aragonese_aristocracy.dds"
+    }
+
+    #Am Aragonese Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_aragonese_aristocracy"
+        texturefile = "gfx/interface/aragonese_subjects/icon_diplomacy_am_aragonese_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Austria
+    spriteType = {
+        name = "GFX_icon_vu_austrian_lordship"
+        texturefile = "gfx/interface/austrian_subjects/icon_austrian_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_austrian_barony"
+        texturefile = "gfx/interface/austrian_subjects/icon_austrian_baronie.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_austrian_viscounty"
+        texturefile = "gfx/interface/austrian_subjects/icon_austrian_burgraf.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_austrian_county"
+        texturefile = "gfx/interface/austrian_subjects/icon_austrian_graf.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_austrian_marquisate"
+        texturefile = "gfx/interface/austrian_subjects/icon_austrian_marquise.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_austrian_duchy"
+        texturefile = "gfx/interface/austrian_subjects/icon_austrian_herzogtum.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_austrian_principality"
+        texturefile = "gfx/interface/austrian_subjects/icon_austrian_herzogtum.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_austrian_kingdom"
+        texturefile = "gfx/interface/austrian_subjects/icon_austrian_konigreich.dds"
+    }
+
+    #Lead Austrian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_austrian_aristocracy"
+        texturefile = "gfx/interface/austrian_subjects/icon_diplomacy_lead_austrian_aristocracy.dds"
+    }
+
+    #Am Austrian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_austrian_aristocracy"
+        texturefile = "gfx/interface/austrian_subjects/icon_diplomacy_am_austrian_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Baltic
+    spriteType = {
+        name = "GFX_icon_vu_baltic_lordship"
+        texturefile = "gfx/interface/baltic_subjects/icon_baltic_subject.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_baltic_barony"
+        texturefile = "gfx/interface/baltic_subjects/icon_baltic_subject.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_baltic_county"
+        texturefile = "gfx/interface/baltic_subjects/icon_baltic_subject.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_baltic_viscounty"
+        texturefile = "gfx/interface/baltic_subjects/icon_baltic_subject.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_baltic_marquisate"
+        texturefile = "gfx/interface/baltic_subjects/icon_baltic_subject_2.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_baltic_duchy"
+        texturefile = "gfx/interface/baltic_subjects/icon_baltic_subject_2.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_baltic_principality"
+        texturefile = "gfx/interface/baltic_subjects/icon_baltic_subject_2.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_baltic_kingdom"
+        texturefile = "gfx/interface/baltic_subjects/icon_baltic_subject_2.dds"
+    }
+
+    #Lead Baltic Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_baltic_aristocracy"
+        texturefile = "gfx/interface/baltic_subjects/icon_diplomacy_lead_baltic_aristocracy.dds"
+    }
+
+    #Am Baltic Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_baltic_aristocracy"
+        texturefile = "gfx/interface/baltic_subjects/icon_diplomacy_am_baltic_aristocracy.dds"
+    }
+
+    ##########################################################################################
+
+    #Belgium
+    spriteType = {
+        name = "GFX_icon_vu_belgian_lordship"
+        texturefile = "gfx/interface/belgian_subjects/icon_belgian_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_belgian_barony"
+        texturefile = "gfx/interface/belgian_subjects/icon_belgian_baronie.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_belgian_county"
+        texturefile = "gfx/interface/belgian_subjects/icon_belgian_burggraafschap.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_belgian_viscounty"
+        texturefile = "gfx/interface/belgian_subjects/icon_belgian_graafschap.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_belgian_marquisate"
+        texturefile = "gfx/interface/belgian_subjects/icon_belgian_markiezaat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_belgian_duchy"
+        texturefile = "gfx/interface/belgian_subjects/icon_belgian_hertogdom.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_belgian_principality"
+        texturefile = "gfx/interface/belgian_subjects/icon_belgian_hertogdom.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_belgian_kingdom"
+        texturefile = "gfx/interface/belgian_subjects/icon_belgian_koninkrijk.dds"
+    }
+
+    #Lead Belgian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_belgian_aristocracy"
+        texturefile = "gfx/interface/belgian_subjects/icon_diplomacy_lead_belgian_aristocracy.dds"
+    }
+
+    #Am Belgian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_belgian_aristocracy"
+        texturefile = "gfx/interface/belgian_subjects/icon_diplomacy_am_belgian_aristocracy.dds"
+    }
+
+    ##################################################################################
+
+    #Bohemia
+    spriteType = {
+        name = "GFX_icon_vu_bohemian_lordship"
+        texturefile = "gfx/interface/bohemian_subjects/icon_bohemian_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_bohemian_barony"
+        texturefile = "gfx/interface/bohemian_subjects/icon_bohemian_baronstvi.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_bohemian_county"
+        texturefile = "gfx/interface/bohemian_subjects/icon_bohemian_hrabstvi.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_bohemian_viscounty"
+        texturefile = "gfx/interface/bohemian_subjects/icon_bohemian_vikomstvi.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_bohemian_marquisate"
+        texturefile = "gfx/interface/bohemian_subjects/icon_bohemian_markyza.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_bohemian_duchy"
+        texturefile = "gfx/interface/bohemian_subjects/icon_bohemian_vevodstvi.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_bohemian_principality"
+        texturefile = "gfx/interface/bohemian_subjects/icon_bohemian_vevodstvi.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_bohemian_kingdom"
+        texturefile = "gfx/interface/bohemian_subjects/icon_bohemian_kralovstvi.dds"
+    }
+
+    #Lead Bohemian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_bohemian_aristocracy"
+        texturefile = "gfx/interface/bohemian_subjects/icon_diplomacy_lead_bohemian_aristocracy.dds"
+    }
+
+    #Am Bohemian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_bohemian_aristocracy"
+        texturefile = "gfx/interface/bohemian_subjects/icon_diplomacy_am_bohemian_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Burgundy
+    spriteType = {
+        name = "GFX_icon_vu_burgundian_lordship"
+        texturefile = "gfx/interface/burgundian_subjects/icon_burgundian_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_burgundian_barony"
+        texturefile = "gfx/interface/burgundian_subjects/icon_burgundian_baronnie.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_burgundian_viscounty"
+        texturefile = "gfx/interface/burgundian_subjects/icon_burgundian_vicompte.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_burgundian_county"
+        texturefile = "gfx/interface/burgundian_subjects/icon_burgundian_compte.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_burgundian_marquisate"
+        texturefile = "gfx/interface/burgundian_subjects/icon_burgundian_marquisat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_burgundian_duchy"
+        texturefile = "gfx/interface/burgundian_subjects/icon_burgundian_duche.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_burgundian_principality"
+        texturefile = "gfx/interface/burgundian_subjects/icon_burgundian_duche.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_burgundian_kingdom"
+        texturefile = "gfx/interface/burgundian_subjects/icon_burgundian_royaume.dds"
+    }
+
+    #Lead Burgundian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_burgundian_aristocracy"
+        texturefile = "gfx/interface/burgundian_subjects/icon_diplomacy_lead_burgundian_aristocracy.dds"
+    }
+
+    #Am Burgundian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_burgundian_aristocracy"
+        texturefile = "gfx/interface/burgundian_subjects/icon_diplomacy_am_burgundian_aristocracy.dds"
+    }
+
+    ###############################################################################
+    #Bosnia Banat-Kingdom
+    spriteType = {
+        name = "GFX_icon_vu_bosnian_banat_kingdom"
+        texturefile = "gfx/interface/balkan_subjects/icon_bosnian_banat_kingdom.dds"
+    }
+
+    #Lead Bosnia Banat-Kingdom
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_bosnian_banat_kingdom"
+        texturefile = "gfx/interface/balkan_subjects/icon_diplomacy_lead_bosnian_aristocracy.dds"
+    }
+
+    #Am Bosnia Banat-Kingdom
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_bosnian_banat_kingdom"
+        texturefile = "gfx/interface/balkan_subjects/icon_diplomacy_am_bosnian_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Byzantium
+    spriteType = {
+        name = "GFX_icon_vu_byzantine_lordship"
+        texturefile = "gfx/interface/byzantine_subjects/icon_byzantine_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_byzantine_barony"
+        texturefile = "gfx/interface/byzantine_subjects/icon_byzantine_varoniea.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_byzantine_viscounty"
+        texturefile = "gfx/interface/byzantine_subjects/icon_byzantine_ypokomiteia.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_byzantine_county"
+        texturefile = "gfx/interface/byzantine_subjects/icon_byzantine_komiteia.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_byzantine_marquisate"
+        texturefile = "gfx/interface/byzantine_subjects/icon_byzantine_markisia.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_byzantine_duchy"
+        texturefile = "gfx/interface/byzantine_subjects/icon_byzantine_doukato.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_byzantine_principality"
+        texturefile = "gfx/interface/byzantine_subjects/icon_byzantine_doukato.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_byzantine_kingdom"
+        texturefile = "gfx/interface/byzantine_subjects/icon_byzantine_vasileio.dds"
+    }
+
+    #Lead Byzantine Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_byzantine_aristocracy"
+        texturefile = "gfx/interface/byzantine_subjects/icon_diplomacy_lead_byzantine_aristocracy.dds"
+    }
+
+    #Am Byzantine Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_byzantine_aristocracy"
+        texturefile = "gfx/interface/byzantine_subjects/icon_diplomacy_am_byzantine_aristocracy.dds"
+    }
+
+    ##############################################################################
+
+    #Castile
+    spriteType = {
+        name = "GFX_icon_vu_castilian_lordship"
+        texturefile = "gfx/interface/castilian_subjects/icon_castilian_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_castilian_barony"
+        texturefile = "gfx/interface/castilian_subjects/icon_castilian_senorio.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_castilian_viscounty"
+        texturefile = "gfx/interface/castilian_subjects/icon_castilian_vizcondado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_castilian_county"
+        texturefile = "gfx/interface/castilian_subjects/icon_castilian_condado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_castilian_marquisate"
+        texturefile = "gfx/interface/castilian_subjects/icon_castilian_marquesado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_castilian_duchy"
+        texturefile = "gfx/interface/castilian_subjects/icon_castilian_ducado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_castilian_principality"
+        texturefile = "gfx/interface/castilian_subjects/icon_castilian_ducado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_castilian_kingdom"
+        texturefile = "gfx/interface/castilian_subjects/icon_castilian_reino.dds"
+    }
+
+    #Lead Castilian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_castilian_aristocracy"
+        texturefile = "gfx/interface/castilian_subjects/icon_diplomacy_lead_castilian_aristocracy.dds"
+    }
+
+    #Am Castilian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_castilian_aristocracy"
+        texturefile = "gfx/interface/castilian_subjects/icon_diplomacy_am_castilian_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Navarre - VU
+    spriteType = {
+        name = "GFX_icon_vu_navarrese_lordship"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_lordship.dds"
+    }
+
+    #Lead Navarrese Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_navarrese_aristocracy"
+        texturefile = "gfx/interface/navarrese_subjects/icon_diplomacy_lead_navarrese_aristocracy.dds"
+    }
+
+    #Am Navarrese Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_navarrese_aristocracy"
+        texturefile = "gfx/interface/navarrese_subjects/icon_diplomacy_am_navarrese_aristocracy.dds"
+    }
+
+    #Navarrese Barony (Baronia)
+    spriteType = {
+        name = "GFX_icon_vu_navarrese_barony"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_barony.dds"
+    }
+
+    #Navarrese Viscounty (Bizkonderria)
+    spriteType = {
+        name = "GFX_icon_vu_navarrese_viscounty"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_viscounty.dds"
+    }
+
+    #Navarrese County (Konderria)
+    spriteType = {
+        name = "GFX_icon_vu_navarrese_county"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_county.dds"
+    }
+
+    #Navarrese Marquisate (Markesgoa)
+    spriteType = {
+        name = "GFX_icon_vu_navarrese_marquisate"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_marquisate.dds"
+    }
+
+    #Navarrese Duchy (Dukerria)
+    spriteType = {
+        name = "GFX_icon_vu_navarrese_duchy"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_duchy.dds"
+    }
+
+    #Navarrese Kingdom (Erreinua)
+    spriteType = {
+        name = "GFX_icon_vu_navarrese_kingdom"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_kingdom.dds"
+    }
+
+    #Navarrese Crown
+    spriteType = {
+        name = "GFX_icon_vu_navarrese_crown_PU"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_diplomacy_inunion.dds" #VU convention: crown-PU icon reuses the "in union" image (as GFX_court_*_union do)
+    }
+
+    #Navarrese Crown
+    spriteType = {
+        name = "GFX_navarrese_diplomacy_leadunions"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_diplomacy_lead_unions.dds"
+    }
+
+    #Navarrese Crown
+    spriteType = {
+        name = "GFX_navarrese_diplomacy_inunion"
+        texturefile = "gfx/interface/navarrese_subjects/icon_navarrese_diplomacy_inunion.dds"
+    }
+
+    ###############################################################################
+
+    #Denmark
+    spriteType = {
+        name = "GFX_icon_vu_danish_lordship"
+        texturefile = "gfx/interface/danish_subjects/icon_danish_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_danish_barony"
+        texturefile = "gfx/interface/danish_subjects/icon_danish_baroni.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_danish_viscounty"
+        texturefile = "gfx/interface/danish_subjects/icon_danish_jarl.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_danish_jarldom"
+        texturefile = "gfx/interface/danish_subjects/icon_danish_amt.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_danish_marquisate"
+        texturefile = "gfx/interface/danish_subjects/icon_danish_markisatet.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_danish_duchy"
+        texturefile = "gfx/interface/danish_subjects/icon_danish_hertugdommet.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_danish_principality"
+        texturefile = "gfx/interface/danish_subjects/icon_danish_hertugdommet.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_danish_kingdom"
+        texturefile = "gfx/interface/danish_subjects/icon_danish_kongerige.dds"
+    }
+
+    #Lead Danish Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_danish_aristocracy"
+        texturefile = "gfx/interface/danish_subjects/icon_diplomacy_lead_danish_aristocracy.dds"
+    }
+
+    #Am Danish Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_danish_aristocracy"
+        texturefile = "gfx/interface/danish_subjects/icon_diplomacy_am_danish_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    ###############################################################################
+
+    #Holland
+    spriteType = {
+        name = "GFX_icon_vu_dutch_lordship"
+        texturefile = "gfx/interface/dutch_subjects/icon_dutch_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_dutch_barony"
+        texturefile = "gfx/interface/dutch_subjects/icon_dutch_baronie.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_dutch_county"
+        texturefile = "gfx/interface/dutch_subjects/icon_dutch_burggraafschap.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_dutch_viscounty"
+        texturefile = "gfx/interface/dutch_subjects/icon_dutch_graafschap.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_dutch_marquisate"
+        texturefile = "gfx/interface/dutch_subjects/icon_dutch_markiezaat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_dutch_duchy"
+        texturefile = "gfx/interface/dutch_subjects/icon_dutch_hertogdom.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_dutch_principality"
+        texturefile = "gfx/interface/dutch_subjects/icon_dutch_hertogdom.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_dutch_kingdom"
+        texturefile = "gfx/interface/dutch_subjects/icon_dutch_koninkrijk.dds"
+    }
+
+    #Lead Dutch Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_dutch_aristocracy"
+        texturefile = "gfx/interface/dutch_subjects/icon_diplomacy_lead_dutch_aristocracy.dds"
+    }
+
+    #Am Dutch Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_dutch_aristocracy"
+        texturefile = "gfx/interface/dutch_subjects/icon_diplomacy_am_dutch_aristocracy.dds"
+    }
+
+    ##################################################################################
+
+    #English/British
+    spriteType = {
+        name = "GFX_icon_vu_english_lordship"
+        texturefile = "gfx/interface/english_subjects/icon_english_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_english_barony"
+        texturefile = "gfx/interface/english_subjects/icon_english_barony.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_english_viscounty"
+        texturefile = "gfx/interface/english_subjects/icon_english_viscounty.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_english_earldom"
+        texturefile = "gfx/interface/english_subjects/icon_english_earldom.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_english_marquisate"
+        texturefile = "gfx/interface/english_subjects/icon_english_marquisate.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_english_duchy"
+        texturefile = "gfx/interface/english_subjects/icon_english_duchy.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_english_principality"
+        texturefile = "gfx/interface/english_subjects/icon_english_duchy.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_english_kingdom"
+        texturefile = "gfx/interface/english_subjects/icon_english_kingdom.dds"
+    }
+
+    #Lead English Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_english_aristocracy"
+        texturefile = "gfx/interface/english_subjects/icon_diplomacy_lead_english_aristocracy.dds"
+    }
+
+    #Am English Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_english_aristocracy"
+        texturefile = "gfx/interface/english_subjects/icon_diplomacy_am_english_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #France
+    spriteType = {
+        name = "GFX_icon_vu_french_lordship"
+        texturefile = "gfx/interface/french_subjects/icon_french_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_french_barony"
+        texturefile = "gfx/interface/french_subjects/icon_french_baronie.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_french_viscounty"
+        texturefile = "gfx/interface/french_subjects/icon_french_vicompte.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_french_county"
+        texturefile = "gfx/interface/french_subjects/icon_french_compte.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_french_marquisate"
+        texturefile = "gfx/interface/french_subjects/icon_french_marquisat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_french_duchy"
+        texturefile = "gfx/interface/french_subjects/icon_french_duche.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_french_principality"
+        texturefile = "gfx/interface/french_subjects/icon_french_duche.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_french_kingdom"
+        texturefile = "gfx/interface/french_subjects/icon_french_royaume.dds"
+    }
+
+    #Lead French Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_french_aristocracy"
+        texturefile = "gfx/interface/french_subjects/icon_diplomacy_lead_french_aristocracy.dds"
+    }
+
+    #Am French Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_french_aristocracy"
+        texturefile = "gfx/interface/french_subjects/icon_diplomacy_am_french_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Germany
+    spriteType = {
+        name = "GFX_icon_vu_german_lordship"
+        texturefile = "gfx/interface/german_subjects/icon_german_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_german_barony"
+        texturefile = "gfx/interface/german_subjects/icon_german_baronie.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_german_viscounty"
+        texturefile = "gfx/interface/german_subjects/icon_german_burgraf.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_german_county"
+        texturefile = "gfx/interface/german_subjects/icon_german_graf.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_german_marquisate"
+        texturefile = "gfx/interface/german_subjects/icon_german_marquise.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_german_duchy"
+        texturefile = "gfx/interface/german_subjects/icon_german_herzogtum.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_german_principality"
+        texturefile = "gfx/interface/german_subjects/icon_german_herzogtum.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_german_kingdom"
+        texturefile = "gfx/interface/german_subjects/icon_german_kingdom.dds"
+    }
+
+    #Lead German Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_german_aristocracy"
+        texturefile = "gfx/interface/german_subjects/icon_diplomacy_lead_german_aristocracy.dds"
+    }
+
+    #Am German Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_german_aristocracy"
+        texturefile = "gfx/interface/german_subjects/icon_diplomacy_am_german_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Hungary
+    spriteType = {
+        name = "GFX_icon_vu_hungarian_lordship"
+        texturefile = "gfx/interface/hungarian_subjects/icon_hungarian_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_hungarian_barony"
+        texturefile = "gfx/interface/hungarian_subjects/icon_hungarian_barosag.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_hungarian_county"
+        texturefile = "gfx/interface/hungarian_subjects/icon_hungarian_magnas.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_hungarian_viscounty"
+        texturefile = "gfx/interface/hungarian_subjects/icon_hungarian_megye.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_hungarian_marquisate"
+        texturefile = "gfx/interface/hungarian_subjects/icon_hungarian_urgrof.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_hungarian_duchy"
+        texturefile = "gfx/interface/hungarian_subjects/icon_hungarian_hercegseg.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_hungarian_principality"
+        texturefile = "gfx/interface/hungarian_subjects/icon_hungarian_hercegseg.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_hungarian_kingdom"
+        texturefile = "gfx/interface/hungarian_subjects/icon_hungarian_kiralysag.dds"
+    }
+
+    #Lead Hungarian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_hungarian_aristocracy"
+        texturefile = "gfx/interface/hungarian_subjects/icon_diplomacy_lead_hungarian_aristocracy.dds"
+    }
+
+    #Am Hungarian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_hungarian_aristocracy"
+        texturefile = "gfx/interface/hungarian_subjects/icon_diplomacy_am_hungarian_aristocracy.dds"
+    }
+
+    ##################################################################################
+
+    #Italy
+    spriteType = {
+        name = "GFX_icon_vu_italian_lordship"
+        texturefile = "gfx/interface/italian_subjects/icon_italian_baronia.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_italian_barony"
+        texturefile = "gfx/interface/italian_subjects/icon_italian_baronia.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_italian_viscounty"
+        texturefile = "gfx/interface/italian_subjects/icon_italian_viscontea.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_italian_county"
+        texturefile = "gfx/interface/italian_subjects/icon_italian_contea.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_italian_marquisate"
+        texturefile = "gfx/interface/italian_subjects/icon_italian_marchesato.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_italian_duchy"
+        texturefile = "gfx/interface/italian_subjects/icon_italian_ducato.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_italian_principality"
+        texturefile = "gfx/interface/italian_subjects/icon_italian_ducato.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_italian_kingdom"
+        texturefile = "gfx/interface/italian_subjects/icon_italian_regno.dds"
+    }
+
+    #Lead Italian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_italian_aristocracy"
+        texturefile = "gfx/interface/italian_subjects/icon_diplomacy_lead_italian_aristocracy.dds"
+    }
+
+    #Am Italian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_italian_aristocracy"
+        texturefile = "gfx/interface/italian_subjects/icon_diplomacy_am_italian_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Lithuanian
+    spriteType = {
+        name = "GFX_icon_vu_lithuanian_lordship_march"
+        texturefile = "gfx/interface/lithuanian_subjects/icon_lithuanian_bajoras.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_lithuanian_duchy"
+        texturefile = "gfx/interface/lithuanian_subjects/icon_lithuanian_seimas.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_lithuanian_principality"
+        texturefile = "gfx/interface/lithuanian_subjects/icon_lithuanian_magnatas.dds"
+    }
+
+    #Lead Lithuanian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_lithuanian_aristocracy"
+        texturefile = "gfx/interface/lithuanian_subjects/icon_diplomacy_lead_lithuanian_aristocracy.dds"
+    }
+
+    #Am Lithuanian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_lithuanian_aristocracy"
+        texturefile = "gfx/interface/lithuanian_subjects/icon_diplomacy_am_lithuanian_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Norway
+    spriteType = {
+        name = "GFX_icon_vu_norwegian_lordship"
+        texturefile = "gfx/interface/norwegian_subjects/icon_norwegian_baroni.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_norwegian_barony"
+        texturefile = "gfx/interface/norwegian_subjects/icon_norwegian_baroni.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_norwegian_viscounty"
+        texturefile = "gfx/interface/norwegian_subjects/icon_norwegian_jarl.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_norwegian_jarldom"
+        texturefile = "gfx/interface/norwegian_subjects/icon_norwegian_fylke.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_norwegian_marquisate"
+        texturefile = "gfx/interface/norwegian_subjects/icon_norwegian_markisatet.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_norwegian_scat"
+        texturefile = "gfx/interface/norwegian_subjects/icon_norwegian_scat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_norwegian_duchy"
+        texturefile = "gfx/interface/norwegian_subjects/icon_norwegian_hertugdommet.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_norwegian_principality"
+        texturefile = "gfx/interface/norwegian_subjects/icon_norwegian_hertugdommet.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_norwegian_kingdom"
+        texturefile = "gfx/interface/norwegian_subjects/icon_norwegian_kongedomme.dds"
+    }
+
+    #Lead Norwegian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_norwegian_aristocracy"
+        texturefile = "gfx/interface/norwegian_subjects/icon_diplomacy_lead_norwegian_aristocracy.dds"
+    }
+
+    #Am Norwegian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_norwegian_aristocracy"
+        texturefile = "gfx/interface/norwegian_subjects/icon_diplomacy_am_norwegian_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Poland
+    spriteType = {
+        name = "GFX_icon_vu_polish_lordship"
+        texturefile = "gfx/interface/polish_subjects/icon_polish_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_polish_barony"
+        texturefile = "gfx/interface/polish_subjects/icon_polish_okreg.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_polish_viscounty"
+        texturefile = "gfx/interface/polish_subjects/icon_polish_wicehrabstwo.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_polish_county"
+        texturefile = "gfx/interface/polish_subjects/icon_polish_hrabstwo.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_polish_marquisate"
+        texturefile = "gfx/interface/polish_subjects/icon_polish_markizat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_polish_duchy"
+        texturefile = "gfx/interface/polish_subjects/icon_polish_voivode.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_polish_principality"
+        texturefile = "gfx/interface/polish_subjects/icon_polish_voivode.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_polish_kingdom"
+        texturefile = "gfx/interface/polish_subjects/icon_polish_krolestwo.dds"
+    }
+
+    #Lead Polish Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_polish_aristocracy"
+        texturefile = "gfx/interface/polish_subjects/icon_diplomacy_lead_polish_aristocracy.dds"
+    }
+
+    #Am Polish Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_polish_aristocracy"
+        texturefile = "gfx/interface/polish_subjects/icon_diplomacy_am_polish_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Portugal
+    spriteType = {
+        name = "GFX_icon_vu_portuguese_lordship"
+        texturefile = "gfx/interface/portuguese_subjects/icon_portuguese_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_portuguese_barony"
+        texturefile = "gfx/interface/portuguese_subjects/icon_portuguese_baronato.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_portuguese_viscounty"
+        texturefile = "gfx/interface/portuguese_subjects/icon_portuguese_viscondado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_portuguese_county"
+        texturefile = "gfx/interface/portuguese_subjects/icon_portuguese_condado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_portuguese_marquisate"
+        texturefile = "gfx/interface/portuguese_subjects/icon_portuguese_marquesado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_portuguese_duchy"
+        texturefile = "gfx/interface/portuguese_subjects/icon_portuguese_ducado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_portuguese_principality"
+        texturefile = "gfx/interface/portuguese_subjects/icon_portuguese_ducado.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_portuguese_kingdom"
+        texturefile = "gfx/interface/portuguese_subjects/icon_portuguese_reino.dds"
+    }
+
+    #Lead Portuguese Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_portuguese_aristocracy"
+        texturefile = "gfx/interface/portuguese_subjects/icon_diplomacy_lead_portuguese_aristocracy.dds"
+    }
+
+    #Am Portuguese Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_portuguese_aristocracy"
+        texturefile = "gfx/interface/portuguese_subjects/icon_diplomacy_am_portuguese_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Prussia
+    spriteType = {
+        name = "GFX_icon_vu_prussian_lordship"
+        texturefile = "gfx/interface/prussian_subjects/icon_prussian_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_prussian_barony"
+        texturefile = "gfx/interface/prussian_subjects/icon_prussian_baronie.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_prussian_viscounty"
+        texturefile = "gfx/interface/prussian_subjects/icon_prussian_burggraf.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_prussian_county"
+        texturefile = "gfx/interface/prussian_subjects/icon_prussian_graf.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_prussian_marquisate"
+        texturefile = "gfx/interface/prussian_subjects/icon_prussian_marquise.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_prussian_duchy"
+        texturefile = "gfx/interface/prussian_subjects/icon_prussian_herzogtum.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_prussian_principality"
+        texturefile = "gfx/interface/prussian_subjects/icon_prussian_herzogtum.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_prussian_kingdom"
+        texturefile = "gfx/interface/prussian_subjects/icon_prussian_konigreich.dds"
+    }
+
+    #Lead Prussian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_prussian_aristocracy"
+        texturefile = "gfx/interface/prussian_subjects/icon_diplomacy_lead_prussian_aristocracy.dds"
+    }
+
+    #Am Prussian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_prussian_aristocracy"
+        texturefile = "gfx/interface/prussian_subjects/icon_diplomacy_am_prussian_aristocracy.dds"
+    }
+
+    ###############################################################################
+
+    #Russia
+    spriteType = {
+        name = "GFX_icon_vu_russian_lordship"
+        texturefile = "gfx/interface/russian_subjects/icon_russian_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_russian_barony"
+        texturefile = "gfx/interface/russian_subjects/icon_russian_baronstvo.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_russian_viscounty"
+        texturefile = "gfx/interface/russian_subjects/icon_russian_vikontstvo.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_russian_county"
+        texturefile = "gfx/interface/russian_subjects/icon_russian_grafstvo.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_russian_marquisate"
+        texturefile = "gfx/interface/russian_subjects/icon_russian_markiz.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_russian_duchy"
+        texturefile = "gfx/interface/russian_subjects/icon_russian_gertsogstvo.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_russian_principality"
+        texturefile = "gfx/interface/russian_subjects/icon_russian_gertsogstvo.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_russian_kingdom"
+        texturefile = "gfx/interface/russian_subjects/icon_russian_korolevstvo.dds"
+    }
+
+    #Lead Russian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_russian_aristocracy"
+        texturefile = "gfx/interface/russian_subjects/icon_diplomacy_lead_russian_aristocracy.dds"
+    }
+
+    #Am Russian Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_russian_aristocracy"
+        texturefile = "gfx/interface/russian_subjects/icon_diplomacy_am_russian_aristocracy.dds"
+    }
+
+    ###############################################################################
+    #Slavic Vojvodina
+    spriteType = {
+        name = "GFX_icon_vu_slavic_vojvodina"
+        texturefile = "gfx/interface/balkan_subjects/icon_slavic_vojvodina.dds"
+    }
+
+    #Lead Slavic Vojvodina
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_slavic_vojvodina"
+        texturefile = "gfx/interface/balkan_subjects/icon_diplomacy_lead_slavic_vojvodina.dds"
+    }
+
+    #Am Slavic Vojvodina
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_slavic_vojvodina"
+        texturefile = "gfx/interface/balkan_subjects/icon_diplomacy_am_slavic_vojvodina.dds"
+    }
+
+    ###############################################################################
+
+    #Sweden
+    spriteType = {
+        name = "GFX_icon_vu_swedish_lordship"
+        texturefile = "gfx/interface/swedish_subjects/icon_swedish_lordship.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_swedish_barony"
+        texturefile = "gfx/interface/swedish_subjects/icon_swedish_baroni.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_swedish_viscounty"
+        texturefile = "gfx/interface/swedish_subjects/icon_swedish_jarl.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_swedish_jarldom"
+        texturefile = "gfx/interface/swedish_subjects/icon_swedish_grevskap.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_swedish_marquisate"
+        texturefile = "gfx/interface/swedish_subjects/icon_swedish_markisatet.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_swedish_duchy"
+        texturefile = "gfx/interface/swedish_subjects/icon_swedish_hertigdomet.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_swedish_principality"
+        texturefile = "gfx/interface/swedish_subjects/icon_swedish_hertigdomet.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_swedish_kingdom"
+        texturefile = "gfx/interface/swedish_subjects/icon_swedish_rike.dds"
+    }
+
+    #Lead Swedish Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_swedish_aristocracy"
+        texturefile = "gfx/interface/swedish_subjects/icon_diplomacy_lead_swedish_aristocracy.dds"
+    }
+
+    #Am Swedish Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_swedish_aristocracy"
+        texturefile = "gfx/interface/swedish_subjects/icon_diplomacy_am_swedish_aristocracy.dds"
+    }
+
+    ##################################################################################
+
+    #SCOTTISH CLANS
+    spriteType = {
+        name = "GFX_icon_scottish_clans"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+
+    #Lead Scottish Clans
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_scottish_clans"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+
+    #Am Scottish Clans
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_scottish_clans"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+
+    ##################################################################################
+
+    #Islamic Subjects
+    #Imamate
+    spriteType = {
+        name = "GFX_icon_vu_islamic_imamate"
+        texturefile = "gfx/interface/islamic_subjects/icon_islamic_imamate.dds"
+    }
+
+    #Grand Muftate
+    spriteType = {
+        name = "GFX_icon_vu_islamic_grand_muftate"
+        texturefile = "gfx/interface/islamic_subjects/icon_islamic_grand_muftate.dds"
+    }
+
+    #Sheikdom
+    spriteType = {
+        name = "GFX_icon_vu_islamic_sheikdom"
+        texturefile = "gfx/interface/islamic_subjects/icon_islamic_sheikdom.dds"
+    }
+
+    #Sharifate
+    spriteType = {
+        name = "GFX_icon_vu_islamic_sharifate"
+        texturefile = "gfx/interface/islamic_subjects/icon_islamic_sharifate.dds"
+    }
+
+    #Emirate
+    spriteType = {
+        name = "GFX_icon_vu_islamic_emirate"
+        texturefile = "gfx/interface/islamic_subjects/icon_islamic_emirate.dds"
+    }
+
+    #Governate
+    spriteType = {
+        name = "GFX_icon_vu_islamic_governate"
+        texturefile = "gfx/interface/islamic_subjects/icon_islamic_governate.dds"
+    }
+
+    #Sultanate
+    spriteType = {
+        name = "GFX_icon_vu_islamic_sultanate"
+        texturefile = "gfx/interface/islamic_subjects/icon_islamic_sultanate.dds"
+    }
+
+    #Taifa
+    spriteType = {
+        name = "GFX_icon_vu_islamic_taifa"
+        texturefile = "gfx/interface/islamic_subjects/icon_islamic_taifa.dds"
+    }
+
+    #Malikate
+    spriteType = {
+        name = "GFX_icon_vu_islamic_malikate"
+        texturefile = "gfx/interface/islamic_subjects/icon_islamic_malikate.dds"
+    }
+
+    #Lead Islamic Subject
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_islamic_subjects"
+        texturefile = "gfx/interface/islamic_subjects/icon_diplomacy_lead_islamic_subjects.dds"
+    }
+
+    #Am Islamic Subject
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_islamic_subjects"
+        texturefile = "gfx/interface/islamic_subjects/icon_diplomacy_am_islamic_subjects.dds"
+    }
+
+    ####################### Assyrian Issiak ###########################
+
+    spriteType = {
+        name = "GFX_icon_vu_issiak_assur"
+        texturefile = "gfx/interface/assyrian_subjects/icon_issiak_assur.dds"
+    }
+
+    #Lead Assyrian Issiak
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_assyrian_issiak"
+        texturefile = "gfx/interface/assyrian_subjects/icon_diplomacy_lead_assyrian_issiak.dds"
+    }
+
+    #Am Assyrian Issiak
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_assyrian_issiak"
+        texturefile = "gfx/interface/assyrian_subjects/icon_diplomacy_am_assyrian_issiak.dds"
+    }
+
+    ######################### Mongolian Vassal ###########################
+
+    spriteType = {
+        name = "GFX_icon_vu_mongolian_vassal"
+        texturefile = "gfx/interface/mongolian_subjects/icon_mongolian_vassal.dds"
+    }
+
+    #Lead Assyrian Issiak
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_mongolian_vassal"
+        texturefile = "gfx/interface/mongolian_subjects/icon_diplomacy_lead_mongolian_aristocracy.dds"
+    }
+
+    #Am Assyrian Issiak
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_mongolian_vassal"
+        texturefile = "gfx/interface/mongolian_subjects/icon_diplomacy_am_mongolian_aristocracy.dds"
+    }
+
+    #Dual Subjects (moved out of vanilla-named general_stuff.gfx so these custom VU sprites register reliably)
+    spriteType = {
+        name = "GFX_icon_vu_anglo_welsh_principality"
+        texturefile = "gfx/interface/welsh_subjects/icon_anglo_welsh_principality.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_anglo_welsh_principality"
+        texturefile = "gfx/interface/welsh_subjects/icon_diplomacy_lead_anglo_welsh_principality.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_anglo_welsh_principality"
+        texturefile = "gfx/interface/welsh_subjects/icon_diplomacy_am_anglo_welsh_principality.dds"
+    }
+
+    spriteType = {
+        name = "GFX_icon_vu_christian_french_hre_subject"
+        texturefile = "gfx/interface/christian_subjects/icon_christian_french_hre_subject.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_lead_christian_french_hre_subject"
+        texturefile = "gfx/interface/christian_subjects/icon_lead_christian_french_hre_subject.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_am_christian_french_hre_subject"
+        texturefile = "gfx/interface/christian_subjects/icon_am_christian_french_hre_subject.dds"
+    }
+
+    #WELSH SUBJECTS
+    spriteType = {
+        name = "GFX_icon_vu_welsh_clan"
+        texturefile = "gfx/interface/welsh_subjects/icon_welsh_clan.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_welsh_lordship"
+        texturefile = "gfx/interface/welsh_subjects/icon_welsh_lordship.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_welsh_march"
+        texturefile = "gfx/interface/welsh_subjects/icon_welsh_march.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_welsh_principality"
+        texturefile = "gfx/interface/welsh_subjects/icon_welsh_principality.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_welsh_kingdom"
+        texturefile = "gfx/interface/welsh_subjects/icon_welsh_kingdom.dds"
+    }
+    #Lead Welsh Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_welsh_aristocracy"
+        texturefile = "gfx/interface/welsh_subjects/icon_diplomacy_lead_welsh_aristocracy.dds"
+    }
+
+    #Am Welsh Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_welsh_aristocracy"
+        texturefile = "gfx/interface/welsh_subjects/icon_diplomacy_am_welsh_aristocracy.dds"
+    }
+
+    #IRISH SUBJECTS
+    spriteType = {
+        name = "GFX_icon_irish_clan"
+        texturefile = "gfx/interface/irish_subjects/icon_irish_clan.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_irish_high_clan"
+        texturefile = "gfx/interface/irish_subjects/icon_irish_high_clan.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_irish_earldom"
+        texturefile = "gfx/interface/irish_subjects/icon_irish_earldom.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_irish_march"
+        texturefile = "gfx/interface/irish_subjects/icon_irish_march.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_irish_petty_kingdom"
+        texturefile = "gfx/interface/irish_subjects/icon_irish_petty_kingdom.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_irish_kingdom"
+        texturefile = "gfx/interface/irish_subjects/icon_irish_kingdom.dds"
+    }
+    #Lead Irish Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_irish_aristocracy"
+        texturefile = "gfx/interface/irish_subjects/icon_diplomacy_lead_irish_aristocracy.dds"
+    }
+
+    #Am Irish Aristocracy
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_irish_aristocracy"
+        texturefile = "gfx/interface/irish_subjects/icon_diplomacy_am_irish_aristocracy.dds"
+    }
+
+    # VU: Swiss canton subject icons. The art existed in gfx/interface/subjects/
+    # but no spriteType ever pointed at it, so the icons rendered blank.
+    spriteType = {
+        name = "GFX_icon_vu_canton"
+        texturefile = "gfx/interface/subjects/vu_swiss_canton.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_vu_canton"
+        texturefile = "gfx/interface/subjects/vu_swiss_canton_amsenior.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_vu_canton"
+        texturefile = "gfx/interface/subjects/vu_swiss_canton_amjunior.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_autonomous_canton"
+        texturefile = "gfx/interface/subjects/vu_swiss_canton.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_vu_autonomous_canton"
+        texturefile = "gfx/interface/subjects/vu_swiss_canton_amsenior.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_vu_autonomous_canton"
+        texturefile = "gfx/interface/subjects/vu_swiss_canton_amjunior.dds"
+    }
+
+    # VU: Highland/Lowland ToR peerages. These referenced sprites that were never
+    # defined, so their icons fell back to EU4's default. Wired to the existing
+    # Scottish clan art (gfx/interface/icon_scottish_clans*.dds), which was drawn
+    # for the old vu_scottish_clan subject type and was otherwise unused.
+    spriteType = {
+        name = "GFX_diplomacy_am_highland_ard_rioghachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_highland_clann"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_highland_mor_mormaerachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_highland_mormaerachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_highland_rioghachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_highland_rioghachd_bhig"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_highland_toiseachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_lowland_barony"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_lowland_earldom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_lowland_high_mormaerdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_lowland_kingdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_lowland_lairdship"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_lowland_marcher_lordship"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_lowland_mormaerdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_lowland_sheriffdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_am_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_highland_ard_rioghachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_highland_clann"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_highland_mor_mormaerachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_highland_mormaerachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_highland_rioghachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_highland_rioghachd_bhig"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_highland_toiseachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_lowland_barony"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_lowland_earldom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_lowland_high_mormaerdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_lowland_kingdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_lowland_lairdship"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_lowland_marcher_lordship"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_lowland_mormaerdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_lowland_sheriffdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_diplomacy_lead_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_highland_ard_rioghachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_highland_clann"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_highland_mor_mormaerachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_highland_mormaerachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_highland_rioghachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_highland_rioghachd_bhig"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_highland_toiseachd"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_lowland_barony"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_lowland_earldom"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_lowland_high_mormaerdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_lowland_kingdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_lowland_lairdship"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_lowland_marcher_lordship"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_lowland_mormaerdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_lowland_sheriffdom"
+        texturefile = "gfx/interface/scottish_subjects/icon_scottish_clans.dds"
+    }
+
+    # VU: Breton Dugelezh (duchy) subject icons -- art in gfx/interface/breton_subjects/
+    spriteType = {
+        name = "GFX_icon_vu_breton_dugelezh"
+        texturefile = "gfx/interface/breton_subjects/icon_breton_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_breton_dugelezh"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_lead_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_breton_dugelezh"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_am_breton_aristocracy.dds"
+    }
+
+    # VU: Breton + Cornish subject icons. Every rank in each family shares the
+    # family art for now (Modus, 2026-07-13) -- per-rank art still to be drawn.
+    spriteType = {
+        name = "GFX_diplomacy_am_breton_baroniezh"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_am_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_breton_comptes"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_am_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_breton_estates"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_am_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_breton_seigneurie"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_am_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_breton_vicompte"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_am_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_cornish_cenedl"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_am_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_cornish_kernow"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_am_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_cornish_mach"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_am_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_cornish_plou"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_am_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_cornish_plw"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_am_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_cornish_pow"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_am_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_breton_baroniezh"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_lead_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_breton_comptes"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_lead_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_breton_estates"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_lead_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_breton_seigneurie"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_lead_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_breton_vicompte"
+        texturefile = "gfx/interface/breton_subjects/icon_diplomacy_lead_breton_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_cornish_cenedl"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_lead_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_cornish_kernow"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_lead_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_cornish_mach"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_lead_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_cornish_plou"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_lead_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_cornish_plw"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_lead_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_cornish_pow"
+        texturefile = "gfx/interface/cornish_subjects/icon_diplomacy_lead_cornish_dumnonia_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_breton_baroniezh"
+        texturefile = "gfx/interface/breton_subjects/icon_breton_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_breton_comptes"
+        texturefile = "gfx/interface/breton_subjects/icon_breton_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_breton_estates"
+        texturefile = "gfx/interface/breton_subjects/icon_breton_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_breton_seigneurie"
+        texturefile = "gfx/interface/breton_subjects/icon_breton_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_breton_vicompte"
+        texturefile = "gfx/interface/breton_subjects/icon_breton_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_cornish_cenedl"
+        texturefile = "gfx/interface/cornish_subjects/icon_cornish_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_cornish_kernow"
+        texturefile = "gfx/interface/cornish_subjects/icon_cornish_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_cornish_mach"
+        texturefile = "gfx/interface/cornish_subjects/icon_cornish_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_cornish_plou"
+        texturefile = "gfx/interface/cornish_subjects/icon_cornish_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_cornish_plw"
+        texturefile = "gfx/interface/cornish_subjects/icon_cornish_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_cornish_pow"
+        texturefile = "gfx/interface/cornish_subjects/icon_cornish_duchy.dds"
+    }
+
+    # VU: Galician subject icons. All ranks share the family art for now
+    # (Modus, 2026-07-13) -- per-rank art still to be drawn.
+    spriteType = {
+        name = "GFX_diplomacy_am_galician_alfoces"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_am_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_galician_comes"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_am_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_galician_concejos"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_am_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_galician_honorias"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_am_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_galician_pazo"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_am_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_galician_reyno"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_am_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_am_galician_solar"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_am_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_galician_alfoces"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_lead_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_galician_comes"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_lead_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_galician_concejos"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_lead_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_galician_honorias"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_lead_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_galician_pazo"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_lead_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_galician_reyno"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_lead_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_diplomacy_lead_galician_solar"
+        texturefile = "gfx/interface/galician_subjects/icon_diplomacy_lead_galician_aristocracy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_galician_alfoces"
+        texturefile = "gfx/interface/galician_subjects/icon_galician_kingdom.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_galician_comes"
+        texturefile = "gfx/interface/galician_subjects/icon_galician_kingdom.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_galician_concejos"
+        texturefile = "gfx/interface/galician_subjects/icon_galician_kingdom.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_galician_honorias"
+        texturefile = "gfx/interface/galician_subjects/icon_galician_kingdom.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_galician_pazo"
+        texturefile = "gfx/interface/galician_subjects/icon_galician_kingdom.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_galician_reyno"
+        texturefile = "gfx/interface/galician_subjects/icon_galician_kingdom.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_galician_solar"
+        texturefile = "gfx/interface/galician_subjects/icon_galician_kingdom.dds"
+    }
+
+    ##################################################################################
+    # VU Balkan Slav ladder (2026-10-15) - PLACEHOLDER art (vanilla vassal icons)
+    ##################################################################################
+    spriteType = {
+        name = "GFX_icon_vu_balkan_kenezate"
+        texturefile = "gfx/interface/balkan_subjects/icon_vu_balkan_kenezate.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_balkan_zupa"
+        texturefile = "gfx/interface/balkan_subjects/icon_vu_balkan_zupa.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_balkan_podbanate"
+        texturefile = "gfx/interface/balkan_subjects/icon_vu_balkan_podbanate.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_balkan_banate"
+        texturefile = "gfx/interface/balkan_subjects/icon_bosnian_banat_kingdom.dds" #VU 2026-10-15: reuses the Bosnian Banate art (Modus)
+    }
+    spriteType = {
+        name = "GFX_icon_vu_balkan_krajina"
+        texturefile = "gfx/interface/balkan_subjects/icon_vu_balkan_krajina.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_balkan_voivodate"
+        texturefile = "gfx/interface/balkan_subjects/icon_vu_balkan_voivodate.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_balkan_despotate"
+        texturefile = "gfx/interface/balkan_subjects/icon_vu_balkan_despotate.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_balkan_kingdom"
+        texturefile = "gfx/interface/balkan_subjects/icon_vu_balkan_kingdom.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_balkan_nobility"
+        texturefile = "gfx/interface/balkan_subjects/icon_diplomacy_lead_balkan_nobility.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_balkan_nobility"
+        texturefile = "gfx/interface/balkan_subjects/icon_diplomacy_am_balkan_nobility.dds"
+    }
+
+    ##################################################################################
+    # VU Ordensstaat ladder (2026-10-15) - PLACEHOLDER art (vanilla vassal icons)
+    ##################################################################################
+    spriteType = {
+        name = "GFX_icon_vu_teutonic_lehngut"
+        texturefile = "gfx/interface/teutonic_subjects/icon_teutonic_lordship.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_teutonic_pflegeamt"
+        texturefile = "gfx/interface/teutonic_subjects/icon_teutonic_barony.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_teutonic_vogtei"
+        texturefile = "gfx/interface/teutonic_subjects/icon_teutonic_viscounty.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_teutonic_komturei"
+        texturefile = "gfx/interface/teutonic_subjects/icon_teutonic_county.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_teutonic_ballei"
+        texturefile = "gfx/interface/teutonic_subjects/icon_teutonic_marquisate.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_vu_teutonic_landmeistertum"
+        texturefile = "gfx/interface/teutonic_subjects/icon_teutonic_duchy.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_lead_teutonic_order"
+        texturefile = "gfx/interface/teutonic_subjects/icon_diplomacy_lead_teutonic_order.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_diplomacy_am_teutonic_order"
+        texturefile = "gfx/interface/teutonic_subjects/icon_diplomacy_am_teutonic_order.dds"
+    }
+}

@@ -1,0 +1,38 @@
+﻿l_english:
+
+ #################################################################
+ # THE PRINCIPALITY OF WALES - VU original
+ #################################################################
+
+ # --- 1267: the Treaty of Montgomery ---
+ vu_wales.1.t: "The Treaty of Montgomery"
+ vu_wales.1.d: "The King of England has put it in writing.\n\nPrince of Wales. Not prince of Gwynedd, not lord of Snowdon, not one more Welsh king among the several — Prince of Wales, and the other princes of Wales to do homage to him, and he to do homage to the King of England, and Henry's seal upon it.\n\nIt costs twenty-five thousand marks and it costs a knee. Llywelyn ap Gruffudd has decided both are worth it, because what he buys is the thing no Welshman has ever held: a title England admits exists.\n\nThe difficulty with a title England admits exists is that England can also decide it does not."
+ vu_wales.1.a: "Prince of Wales. Let it be written down, and let England sign it."
+ vu_wales.1.b: "Homage to an English king, for what is already mine? No."
+
+ # --- 1282: Edward I's conquest ---
+ vu_wales.2.t: "Edward I and the Conquest of Wales"
+ vu_wales.2.d: "It began on Palm Sunday, and it was not our doing.\n\nDafydd ap Gruffudd, Llywelyn's own brother, who has already betrayed him to the English twice, stormed Hawarden Castle and started a war his brother did not want and could not refuse. Now Edward is coming, and Edward does not raid. He brings an army, a fleet, a treasury and an engineer.\n\nHe will take Anglesey first, because Anglesey is the granary, and a Gwynedd that cannot eat cannot hold out through a winter in the mountains.\n\nThen he will build. Not timber mottes that burn in the spring, but Caernarfon, Conwy, Harlech and Beaumaris: rings of stone around the coast, supplied from the sea, that no Welsh army can starve out or storm. Caernarfon's walls will be banded in coloured stone like the walls of Constantinople, so nobody misses the point.\n\nThis is not a punitive expedition. It is a conquest, and it is meant to be the last one."
+ vu_wales.2.a: "Take it. All of it. And build in stone, so it is never taken back."
+ vu_wales.2.b: "Let the Welsh keep Wales. We have wars enough."
+
+ # --- 1284: the Statute of Rhuddlan ---
+ vu_wales.3.t: "The Statute of Rhuddlan"
+ vu_wales.3.d: "Llywelyn was killed at Irfon Bridge in December 1282, drawn away from his army and run through with a lance by a man who did not know who he was killing. They sent the head to London, crowned it with ivy and set it on the Tower, because there was a prophecy that a Welshman would one day be crowned in London, and the King has a sense of humour.\n\nHis brother Dafydd, who started the war, was taken the next summer, tried at Shrewsbury and hanged, then cut down alive and drawn and quartered. No man of his rank in memory had been killed that way. Edward is making things up as he goes.\n\nNow comes the statute. Wales is annexed to the Crown of England and divided into shires like any English county, with sheriffs, coroners and county courts. Welsh law is kept for land and English law imposed for crime. The old princes are gone for good.\n\nWhat the English crown could not hold for two hundred years, Edward has settled in two."
+ vu_wales.3.a: "Shire it. Sheriffs, courts, coroners. Govern it like Chester."
+
+ # --- 1301: Edward of Caernarfon ---
+ vu_wales.4.t: "A Prince Born in Wales"
+ vu_wales.4.d: "The story will be told for centuries, and it is almost certainly made up.\n\nIt goes like this. The Welsh asked Edward for a prince born in Wales who spoke no English, the King agreed, and he held up his newborn son, born at Caernarfon in the shell of the castle he was building over the ruins of their kingdom. The child was Welsh-born and spoke no English, being three days old.\n\nIt never happened. The boy was born at Caernarfon in 1284, but he was a second son and nobody's prince, and the tale was not written down for another two hundred years.\n\nWhat did happen is colder. In February 1301, at the parliament at Lincoln, Edward of Caernarfon, now sixteen and now the heir, was created PRINCE OF WALES and given the royal lands in Wales to hold as his own.\n\nSo the title survives. It was Llywelyn's title, bought with twenty-five thousand marks and taken off his corpse, and from now on it belongs to the English king's eldest son."
+ vu_wales.4.a: "Give it to the boy. Let England's heir be Prince of Wales — and born there."
+ vu_wales.4.b: "Wales is the King's, and the King needs no proxy in it."
+
+ #################################################################
+ # Modifiers
+ #################################################################
+
+ vu_prince_of_wales: "Prince of Wales"
+ desc_vu_prince_of_wales: "Recognised at Montgomery in 1267: not one Welsh king among several, but Prince of Wales, to whom the other princes of Wales owe homage. The first title of its kind England ever admitted existed."
+
+ vu_statute_of_rhuddlan: "The Statute of Rhuddlan"
+ desc_vu_statute_of_rhuddlan: "Annexed to the Crown and shired like an English county — sheriffs, coroners, county courts. Welsh law for land, English law for crime. There will be no more princes."

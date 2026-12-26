@@ -1,0 +1,152 @@
+# usage:
+## province_is_trade_node_center_province = yes
+province_is_trade_node_center_province = {
+	custom_trigger_tooltip = {
+		tooltip = province_is_trade_node_center_province_tt
+		OR = {
+			province_id = 4980 #northwest_territories
+			province_id = 1558 #columbia
+			province_id = 1560 #alaska
+			province_id = 1412 #australia
+			province_id = 2868 #patagonia
+			province_id = 2890 #amazonas_node
+			province_id = 1556 #california
+			province_id = 2499 #rio_grande
+			province_id = 1507 #mississippi_river
+			province_id = 1487 #james_bay
+			province_id = 948 #ohio
+			province_id = 1536 #laplata
+			province_id = 800 #cuiaba
+			province_id = 809 #lima
+			province_id = 1551 #mexico
+			province_id = 4064 #african_great_lakes
+			province_id = 4097 #kongo
+			province_id = 5393 #namibia_trade
+			province_id = 1191 #zambezi
+			province_id = 1149 #katsina
+			province_id = 1224 #ethiopia
+			province_id = 1132 #timbuktu
+			province_id = 730 #girin
+			province_id = 677 #lhasa
+			province_id = 584 #burma
+			province_id = 679 #chengdu
+			province_id = 1365 #gulf_of_siam
+			province_id = 7398 #vu_canton
+			province_id = 1357 #the_moluccas
+			province_id = 6081 #philippines
+			province_id = 1692 #polynesia_node
+			province_id = 1376 #nippon
+			province_id = 684 #hangzhou
+			province_id = 700 #xian
+			province_id = 1361 #malacca
+			province_id = 1064 #siberia
+			province_id = 707 #yumen
+			province_id = 695 #beijing
+			province_id = 1343 #ganges_delta
+			province_id = 524 #doab
+			province_id = 507 #lahore
+			province_id = 1948 #deccan
+			province_id = 1340 #comorin_cape
+			province_id = 504 #gujarat
+			province_id = 1331 #gulf_of_aden
+			province_id = 385 #makkah_trade
+			province_id = 1228 #dongola_trade
+			province_id = 1334 #hormuz
+			province_id = 1335 #basra
+			province_id = 454 #samarkand
+			province_id = 426 #persia
+			province_id = 410 #baghdad_trade
+			province_id = 423 #tbilisi_trade
+			province_id = 330 #pontus_trade
+			province_id = 377 #aleppo
+			province_id = 464 #astrakhan
+			province_id = 1082 #kazan
+			province_id = 1448 #zanzibar
+			province_id = 1460 #cape_of_good_hope
+			province_id = 1466 #ivory_coast
+			province_id = 835 #panama
+			province_id = 1531 #brazil
+			province_id = 1516 #carribean_trade
+			province_id = 1500 #chesapeake_bay
+			province_id = 1490 #st_lawrence
+			province_id = 1652 #white_sea
+			province_id = 300 #murava
+			province_id = 295 #moscow_trade
+			province_id = 1322 #crimea
+			province_id = 280 #kiev
+			province_id = 33 #novgorod
+			province_id = 161 #tirgoviste_trade
+			province_id = 148 #selanik_trade
+			province_id = 149 #edirne_trade
+			province_id = 5156 #gallipoli_trade
+			province_id = 326 #ankara_trade
+			province_id = 328 #sinop_trade
+			province_id = 1320 #constantinople
+			province_id = 324 #karaman_trade
+			province_id = 318 #izmir_trade
+			province_id = 1854 #jaffa_trade
+			province_id = 358 #alexandria
+			province_id = 5493 #aegean_trade
+			province_id = 341 #tunis
+			province_id = 345 #safi
+			province_id = 1765 #sofia_trade
+			province_id = 4239 #pest
+			province_id = 156 #temes_trade
+			province_id = 262 #krakow
+			province_id = 1309 #ragusa
+			province_id = 38 #riga_trade
+			province_id = 43 #danzig_trade
+			province_id = 1 #baltic_sea
+			province_id = 121 #napoli
+			province_id = 227 #porto_trade
+			province_id = 1293 #sevilla
+			province_id = 1295 #valencia
+			province_id = 1308 #venice
+			province_id = 1298 #genua
+			province_id = 153 #buda_trade
+			province_id = 134 #wien
+			province_id = 1284 #irish_sea
+			province_id = 1975 #north_sea
+			province_id = 45 #lubeck
+			province_id = 59 #saxony
+			province_id = 203 #lyon_trade
+			province_id = 174 #bordeaux
+			province_id = 1876 #rheinland
+			province_id = 85 #koeln_trade
+			province_id = 167 #rouen_trade
+			province_id = 183 #champagne
+			province_id = 1269 #english_channel
+		}
+	}
+}
+
+# usage:
+## province_is_in_trade_node = { center = 45 }
+### the node centers can be found in Europa Universalis IV/common/tradenodes
+province_is_in_trade_node = {
+	custom_trigger_tooltip = {
+		tooltip = province_is_in_trade_node_tt_$center$
+		OR = {
+			province_id = $center$
+			any_trade_node_member_province = {
+				province_id = $center$
+			}
+		}
+	}
+}
+
+is_privateering_or_protecting_trade_10_percent = {
+	custom_trigger_tooltip = {
+		tooltip = is_privateering_or_protecting_trade_10_percent_tt
+		OR = {
+			has_privateer_share_in_trade_node = {
+				who = ROOT
+				share = 0.1 #wrong value, it should a percentage. Was 10, set it to 0.1
+			}
+			trade_share = {
+				country = ROOT
+				share = 10
+			}
+		}
+	}
+}

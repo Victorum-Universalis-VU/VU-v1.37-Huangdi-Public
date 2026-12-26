@@ -1,0 +1,21 @@
+#HRG - Hiraga
+#VU 2026-10-28: 1215 Japan tag (see vu_dev_notes / memory project_japan_1215)
+government = monarchy
+add_government_reform = daimyo_marquisate_reform
+government_rank = 5
+primary_culture = tokai
+religion = shinto
+technology_group = japanese
+capital = 1835
+
+#Ouchi Koreyoshi of the Hiraga (Shinano Genji), shugo of Iga, Ise, Mino, Echizen and other Kinai provinces; his son Korenobu sided with Go-Toba in 1221. Not the Ouchi of Suo (OUC). Birth year approximate.
+1205.1.1 = {
+	monarch = {
+		name = "Koreyoshi"
+		dynasty = "Hiraga"
+		birth_date = 1158.1.1
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}

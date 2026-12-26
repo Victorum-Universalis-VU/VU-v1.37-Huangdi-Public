@@ -1,0 +1,39 @@
+#1963 - Cherdyn
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cherdyn"
+is_city = yes
+
+#Province Culture
+culture = vu_komi
+
+#Province Religion
+religion = siberian
+
+#Province Trade Goods
+trade_goods = fur			#changed to fur, was a fur trading capital and the salt was mostly south of here
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRM
+controller = PRM
+add_core = PRM
+
+#Claimants
+add_core = KOM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 3 
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 2

@@ -1,0 +1,33 @@
+#8512 - Heerlen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Zundert"
+
+#Province Culture
+culture = ger_limburgish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LBG
+controller = LBG
+add_core = LBG
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2

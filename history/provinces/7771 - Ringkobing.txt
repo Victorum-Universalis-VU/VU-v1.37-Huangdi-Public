@@ -1,0 +1,41 @@
+#7771 - Ringkobing
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ringkobing"
+is_city = yes
+
+#Province Culture
+culture = danish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DAN
+controller = DAN
+add_core = DAN
+
+#Claimants
+add_core = JUT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1375.1.1 = { base_tax = 2 base_production = 2  }	#One of the first and largest cities in Jutland, but couldn't keep up with the growth of some other rising cities like Aarhus, Aalborg, or especially Ribe

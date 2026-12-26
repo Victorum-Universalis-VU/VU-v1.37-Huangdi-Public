@@ -1,0 +1,37 @@
+#4023 - Tsimihety
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tsimihety"
+
+#Province Culture
+culture = madagasque
+
+#Province Religion
+religion = fomba_gasy #Fetishism
+
+#Province Trade Goods
+trade_goods = vanilla
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BTS
+controller = BTS
+add_core = BTS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50 #Almost no central control prior to the late 18th century.

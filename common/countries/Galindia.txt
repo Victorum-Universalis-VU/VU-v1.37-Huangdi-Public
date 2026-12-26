@@ -1,0 +1,91 @@
+#GLN - Galindia
+# Pagan Prussian tribal chiefdom. In 1215 the Teutonic Order held NOTHING here -- it was in
+# Burzenland (Transylvania) until Andrew II expelled it in 1225. Konrad of Masovia invited the
+# Order in 1226, the Golden Bull of Rimini granted it Prussia the same year, and campaigning
+# began in 1230. Every province below reverts to TEU at the 1444 bookmark.
+# Names are REAL attested Prussian/Baltic names from the chronicles and the uprisings.
+
+graphical_culture = easterngfx
+
+color = { 112  92 142 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	religious_ideas
+	economic_ideas
+	quality_ideas
+	trade_ideas
+	administrative_ideas
+	innovativeness_ideas
+}
+
+historical_units = {
+	eastern_medieval_infantry
+	eastern_knights
+	eastern_militia
+	polish_hussar
+	polish_tercio
+	polish_winged_hussar
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+	napoleonic_lancers
+}
+
+monarch_names = {
+	"Herkus #0" = 40
+	"Diwanus #0" = 40
+	"Glappo #0" = 30
+	"Auktume #0" = 30
+	"Skomantas #0" = 30
+	"Glande #0" = 25
+	"Nalube #0" = 20
+	"Sclodo #0" = 20
+	"Warpoda #0" = 20
+	"Girdaw #0" = 20
+	"Linka #0" = 15
+	"Draiko #0" = 15
+	"Kantegerde #0" = 15
+	"Waltune #0" = 15
+	"Missino #0" = 15
+	"Gedete #0" = 10
+	"Bulzinus #0" = 10
+	"Skumand #0" = 10
+	"Sudargas #0" = 10
+	"Lengvenis #0" = 10
+	"Steinis #0" = 5
+	"Tirsko #0" = 5
+	"Wargule #0" = 5
+	"Surwille #0" = 5
+	"Preidin #0" = 5
+	"Samile #0" = 5
+
+	"Kadre #0" = -1
+	"Milda #0" = -1
+	"Ryngele #0" = -1
+}
+
+leader_names = {
+	"Monte" "Diwanus" "Glappo" "Auktume" "Skomantas"
+	"Glande" "Nalube" "Sclodo" "Warpoda" "Girdaw"
+	"Linka" "Draiko" "Kantegerde" "Waltune" "Missino"
+	"Gedete" "Bulzinus" "Skumand" "Sudargas" "Lengvenis"
+	"Steinis" "Tirsko" "Wargule" "Surwille" "Preidin"
+}
+
+ship_names = {
+	Ragnit Memel Nadruva Skalva Galinda
+	Barta Sudova Pogesania Natanga Sasna
+	Romuva Nemunas Pregolia Kurshiai Aistmares
+	Perkunas Patrimpas Patulas Kurko Puskaitis
+	Rikoyoto Kriwe Waidewut Bruteno Widewuto
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}
+
+army_names = {
+	"Pulkas"
+}

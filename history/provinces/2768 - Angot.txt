@@ -1,0 +1,36 @@
+#2768 - Ashenge
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Manadeley"
+is_city = yes
+
+#Province Culture
+culture = afar
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ETH
+controller = ETH
+add_core = ETH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 2  
+base_production = 2
+
+#Commerce
+center_of_trade = 1

@@ -1,0 +1,46 @@
+#JER - JerseyandGuernsey
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = normand
+add_accepted_culture = english
+religion = catholic
+capital = 3110 # Jersey
+fixed_capital = 3110 # Jersey
+historical_friend = ENG
+historical_friend = GBR
+
+
+#History by DM
+1412.1.1 = {
+	monarch = {
+		name = "James Cocquerel"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1433.1.1 = {
+	monarch = {
+		name = "Thomas de la Court"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1445.1.1 = {
+	monarch = {
+		name = "Bailiff's Council"
+		adm = 1
+		dip = 1
+		mil = 1
+		regent = yes
+	}
+}
+
+1585.1.1 = { religion = protestant }

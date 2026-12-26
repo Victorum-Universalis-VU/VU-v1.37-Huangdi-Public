@@ -1,0 +1,128 @@
+#GDH - Gandersheim
+government = monarchy
+add_government_reform = church_of_germany_abbacy_reform
+government_rank = 1 #Abbacy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = lower_saxon
+capital = 3388 #Gandersheim
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR GDH
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Persistent defense of Imperial Immediacy against encroaching Brunswick-Welf expansion
+    historical_rival = BRU #Brunswick / Direct, aggressive neighboring Welf powerhouse threat
+    historical_rival = DAS #County of Dassel / Competitive neighboring Lower Saxon local rival
+    historical_friend = HAB #House of Habsburg / Austria / Strategic high imperial protector and anchor
+
+    #Ruler: Mechthild I (Mechthild von Wohldenberg, Princess-Abbess steering the imperial convent)
+    monarch = {
+        name = "Mechthild"
+        monarch_name = "Mechthild I"
+        dynasty = "von Wohldenberg"
+        birth_date = 1172.1.1
+        female = yes
+        adm = 4 #Astute management of extensive territorial church property deeds and salt tolls
+        dip = 3 #Maintained strict compliance pathways with the Hohenstaufen court to defend autonomy
+        mil = 2 #Relied entirely on the natural valley bottlenecks and defensive stone monastic walls
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE CONVENT BLOCK]
+    queen = {
+        country_of_origin = GDH
+        name = "Gisela"
+        dynasty = "Monastic Guild"
+        birth_date = 1180.1.1
+        death_date = 1240.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Oda (Groomed scholastic successor from local high-tier Saxon noble lines)
+    heir = {
+        name = "Oda"
+        monarch_name = "Oda I"
+        dynasty = "von Wohldenberg"
+        birth_date = 1195.5.10
+        death_date = 1245.11.4
+        claim = 100
+        female = yes
+        adm = 4 #Highly capable canonist administrator consolidating the abbey's central revenue records
+        dip = 3
+        mil = 1
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Abbey Vogt commissioned to command the localized monastic estate guard
+    leader = {
+        name = "Gandersheim Vogt"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3 #Trained to defend narrow valley causeways and abbey gate barricades
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the late-medieval landscape to resist aggressive regional counts
+    historical_rival = BRU #Brunswick / Continuous existential friction over secularization attempts
+    historical_friend = HAN #Hanover / Crucial defensive partner balancing the Welf principalities
+
+    #Ruler: Agnes I (Princess-Abbess Agnes von Braunschweig-Grubenhagen, navigating local family strings)
+    monarch = {
+        name = "Agnes"
+        monarch_name = "Agnes I"
+        dynasty = "Welf"
+        birth_date = 1406.3.15
+        female = yes
+        adm = 4 # Astute domestic manager who successfully stabilized the see's internal treasury system
+        dip = 4 # Shrewd negotiator who leveraged her Welf family ties to preserve the abbey's immediacy
+        mil = 1 # Relied entirely on heavily fortified curtain walls and professional town militias
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE REICHSKLOSTER CONVENT]
+    queen = {
+        country_of_origin = GDH
+        name = "Elisabeth"
+        dynasty = "Monastic Guild"
+        birth_date = 1410.1.1
+        death_date = 1470.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Margarethe (The future celebrated Princess-Abbess Margarethe von Braunschweig-Grubenhagen)
+    heir = {
+        name = "Margarethe"
+        monarch_name = "Margarethe I"
+        dynasty = "Welf"
+        birth_date = 1416.7.20
+        death_date = 1485.4.3
+        claim = 95
+        female = yes
+        adm = 5 # Brilliant Renaissance administrator who heavily modernized the abbey's libraries
+        dip = 3
+        mil = 2
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Secular bailiff contracted to safeguard the critical Harz mountain approach corridors
+    leader = {
+        name = "Abbey Kastvogt"
+        type = general
+        manuever = 4 # Excellent operational movement through local dense woodlands and rugged hill lines
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

@@ -1,0 +1,36 @@
+#1077 - Solikamsk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Solikamsk"			#Formerly -Usolye Kamskoye- and changed to -Solikamsk- in 1600. Solikamsk was actually founded first, as far as I can tell
+is_city = yes
+
+#Province Culture
+culture = vu_komi
+
+#Province Religion
+religion = siberian
+
+#Province Trade Goods
+trade_goods = salt # was center of salt mining
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRM
+controller = PRM
+add_core = PRM
+
+#Claimants
+add_core = KOM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2  #Salt Mines
+base_manpower = 2 

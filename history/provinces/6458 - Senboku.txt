@@ -1,0 +1,33 @@
+#6458 - Senboku
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Masaka"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = medicaments
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KSA
+controller = KSA
+add_core = KSA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2

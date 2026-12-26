@@ -1,0 +1,33 @@
+#5310 - Nalut
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nalut"
+is_city = yes
+
+#Province Culture
+culture = libyan_berber_culture
+
+#Province Religion
+religion = ibadi
+
+#Province Trade Goods
+trade_goods = camel
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GDM
+controller = GDM
+add_core = GDM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 

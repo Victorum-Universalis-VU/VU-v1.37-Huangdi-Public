@@ -1,0 +1,18 @@
+government = tribal
+add_government_reform = life_on_the_plateau_reform
+primary_culture = amdo
+religion = tantra
+technology_group = chinese
+capital = 9142
+government_rank = 1
+
+1430.1.1 = {
+	monarch = {
+		name = "Sengge"
+		dynasty = "Dasima"
+		birth_date = 1423.1.1
+		adm = 4
+		dip = 5
+		mil = 1
+	}
+}

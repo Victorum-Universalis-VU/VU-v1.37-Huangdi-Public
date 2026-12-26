@@ -1,0 +1,24 @@
+# 9619 - PROV9619
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 503; reverts to Sphinxy's 1444 data below.
+
+owner = GUJ
+controller = GUJ
+add_core = GUJ
+add_core = GUJ
+culture = saurashtri
+religion = hinduism
+capital = ""
+trade_goods = grain
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	owner = KAT
+	controller = KAT
+	add_core = KAT
+	remove_core = GUJ
+	culture = kutchi
+} # VU revert to 1444 (Sphinxy China)

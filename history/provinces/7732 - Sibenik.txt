@@ -1,0 +1,41 @@
+#7732 - Sibenik
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Šibenik"
+is_city = yes
+
+#Province Culture
+culture = croatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = salt			#Salt monopoly. In 1412 it became the main customs ofive and seat of the salt consumer office with a stong monopoly on the whole Adriatic.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CRO
+controller = CRO
+add_core = CRO
+
+#Claimants
+add_core = DAL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = VEN controller = VEN add_core = VEN } # Venetian territorial lands - By San Felipe

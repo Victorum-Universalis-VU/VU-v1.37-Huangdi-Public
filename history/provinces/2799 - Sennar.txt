@@ -1,0 +1,38 @@
+#2799 - Sennar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sennar"
+is_city = yes
+
+#Province Culture
+culture = berta_culture
+
+#Province Religion
+religion = coptic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALO
+controller = ALO
+add_core = ALO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 1 
+base_tax = 2  
+base_production = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 95

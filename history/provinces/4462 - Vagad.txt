@@ -1,0 +1,45 @@
+#4462 - Vagad
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dungarpur"
+is_city = yes
+
+#Province Culture
+culture = bhili
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MER #Dungarpur State
+controller = MER
+add_core = MER
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes
+
+1444.11.11 = {
+	owner = DGP
+	controller = DGP
+	add_core = DGP
+	remove_core = MER
+} # VU revert to 1444 (Sphinxy China)

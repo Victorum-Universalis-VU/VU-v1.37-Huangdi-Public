@@ -1,0 +1,32 @@
+# 8990 - Fenggang
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 674; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+add_core = CDL
+add_core = CYI
+culture = yi
+religion = animism
+capital = "Fenggang"
+trade_goods = saffron
+hre = no
+base_tax = 3  
+base_production = 3 
+base_manpower = 2
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = nomad_group
+#discovered_by = indian
+
+1444.11.11 = {
+	owner = BOZ
+	controller = BOZ
+	add_core = BOZ
+	remove_core = CDL
+	remove_core = CYI
+	remove_core = SNG
+	culture = miao
+	religion = wuism
+} # VU revert to 1444 (Sphinxy China)

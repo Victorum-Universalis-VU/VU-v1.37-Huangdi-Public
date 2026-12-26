@@ -1,0 +1,38 @@
+#5659 - Dmitrov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dmitrov"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOS
+controller = MOS
+add_core = MOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4 
+
+#Resources
+latent_trade_goods = {
+	coal
+}

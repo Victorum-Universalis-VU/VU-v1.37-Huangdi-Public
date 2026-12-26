@@ -1,0 +1,124 @@
+#BZN - Bilzingsleben
+government = monarchy
+add_government_reform = vu_unlocked_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = saxon
+capital = 7636 #Schoningen / Thuringian-Saxon Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR BZN
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce local jurisdiction and advocacy feuds within the Thuringian-Saxon borderlands
+    historical_rival = ERF #Erfurt / Encroaching southern regional ecclesiastical power
+    historical_rival = WBG #Wurzburg / Western competitive local lordship friction
+    historical_friend = THU #Landgraviate of Thuringia / The primary regional protector and liege
+
+    #Ruler: Siegfried I (Foundational Thuringian ministerial lord anchoring the early family estate)
+    monarch = {
+        name = "Siegfried"
+        monarch_name = "Siegfried I"
+        dynasty = "von Bilzingsleben"
+        birth_date = 1172.4.15
+        adm = 3 #Focused on expanding local agrarian settlements and clearing dense woodland properties
+        dip = 3 #Maintained close compliance pathways with the Thuringian landgravial court
+        mil = 4 #Capable marcher commander veteran in stockade and stone keep architecture
+    }
+
+    #Queen Consort: Doña Gertrud (Ties to prominent local regional Saxon-Thuringian noble lines)
+    queen = {
+        country_of_origin = BZN
+        name = "Gertrud"
+        dynasty = "von Bilzingsleben"
+        birth_date = 1180.9.12
+        death_date = 1239.11.20
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Heinrich (Groomed successor managing local toll houses and valley militias)
+    heir = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Bilzingsleben"
+        birth_date = 1198.1.1
+        death_date = 1252.5.14
+        claim = 100
+        adm = 4 #Strong legalistic mind expanding early manor house property definitions
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Siegfried von Bilzingsleben commanding valley forces to guard the local frontier corridors
+    leader = {
+        name = "Siegfried von Bilzingsleben"
+        type = general
+        manuever = 4 #Capable tactical movement through tricky dense forests and river bottlenecks
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Adjusted to mirror the highly dangerous, consolidative late-medieval Saxon landscape
+    historical_rival = ERF #Erfurt / Continuous high friction over local territorial boundaries
+    historical_friend = SAX #Electorate of Saxony / Crucial regional sovereign anchor and protector
+
+    #Ruler: Melchior I (Melchior von Bilzingsleben, defending the remnants of family autonomy)
+    monarch = {
+        name = "Melchior"
+        monarch_name = "Melchior I"
+        dynasty = "von Bilzingsleben"
+        birth_date = 1402.3.12
+        adm = 4 #Astute administrator who expanded the grand manor estate borders and farming yields
+        dip = 3 #Resilient negotiator who successfully protected his autonomy from encroaching regional counts
+        mil = 4 #Experienced frontier marshal who heavily modernized the local castle defences
+    }
+
+    #Queen Consort: Anna von Kotze (Strategic dynastic link to powerful regional high noble lines)
+    queen = {
+        country_of_origin = SAX
+        name = "Anna"
+        dynasty = "von Kotze"
+        birth_date = 1410.7.19
+        death_date = 1468.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Hans (The future celebrated military commander and lineage successor)
+    heir = {
+        name = "Hans"
+        monarch_name = "Hans I"
+        dynasty = "von Bilzingsleben"
+        birth_date = 1428.11.1
+        death_date = 1489.4.18
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in regional comtal jurisprudence
+        mil = 4 #Capable young tactician trained extensively in central heavy warfare
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Melchior von Bilzingsleben leading specialized garrison defensive forces
+    leader = {
+        name = "Melchior von Bilzingsleben"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander specialized in narrow valley and forest pass skirmishes
+        siege = 2
+    }
+}

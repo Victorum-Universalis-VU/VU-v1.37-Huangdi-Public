@@ -1,0 +1,40 @@
+#2524 - Wabash
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Wabash"
+
+#Province Culture
+culture = osage
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SHA
+controller = SHA
+add_core = SHA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1  
+base_production = 1 
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2

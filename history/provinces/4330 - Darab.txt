@@ -1,0 +1,41 @@
+#4330 - Darab and Neyriz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Darab"
+is_city = yes
+
+#Province Culture
+culture = persian
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = saffron #Saffron - Could also produce salt due to the salt lakes
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = TIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = FRS controller = FRS add_core = FRS }

@@ -1,0 +1,40 @@
+#4445 - Kanker
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kanker"
+is_city = yes
+
+#Province Culture
+culture = chhattisgarhi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BST
+controller = BST
+add_core = BST
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = KKK
+	controller = KKK
+	add_core = KKK
+	remove_core = BST
+} # VU revert to 1444 (Sphinxy China)

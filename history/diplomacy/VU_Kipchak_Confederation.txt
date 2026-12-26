@@ -1,0 +1,106 @@
+###############################################################
+# VU: Kipchak Confederation (1215 steppe overlay) - DM
+# Terteroba (TRB) heads a loose league of steppe clans; Bolghar
+# (BOG) holds the Volga-Finnic peoples. Dissolves before the 1444
+# bookmark (provinces revert; clans go dormant).
+###############################################################
+
+# Terteroba -> OLB
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = TRB
+	second = OLB
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}
+
+# Terteroba -> KGL
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = TRB
+	second = KGL
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}
+
+# Terteroba -> KNL
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = TRB
+	second = KNL
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}
+
+# Terteroba -> KMK
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = TRB
+	second = KMK
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}
+
+# Terteroba -> BR1
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = TRB
+	second = BR1
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}
+
+# Terteroba -> ULA
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = TRB
+	second = ULA
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}
+
+# Terteroba -> BOG
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = TRB
+	second = BOG
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}
+
+# Bolghar -> UMA
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = BOG
+	second = UMA
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}
+
+# Bolghar -> UDM
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = BOG
+	second = UDM
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}
+
+# Bolghar -> ERZ
+
+dependency = {
+	subject_type = vu_kipchak_confederation_member
+	first = BOG
+	second = ERZ
+	start_date = 1215.5.3
+	end_date = 1444.10.10
+}

@@ -1,0 +1,2277 @@
+#Updated for VU 1.37.* by San Felipe
+#country_has_both_paradox_and_golden_bull_missions = {}
+#Contributors:
+#Altan
+#San Felipe
+#VU building triggers - Altan
+has_vu_EDUMAC_EB_education_building_trigger = {
+    OR = {
+        has_building = library
+        has_building = school
+    }
+}
+
+has_vu_VDG_TB_transportation_trigger = {
+    OR = {
+        has_building = road_system		#VU addition
+        has_building = canal_system		#VU addition
+        has_building = railway_system		#VU addition
+    }
+}
+
+#VU subject triggers - Altan, appended with some modifications + new ones
+is_vu_ToR_daimyo_subject_type = {
+    OR = {
+        is_subject_of_type = daimyo_vassal
+        is_subject_of_type = vu_daimyo_barony_vassal
+        is_subject_of_type = vu_daimyo_viscounty_vassal
+        is_subject_of_type = vu_daimyo_county_vassal
+        is_subject_of_type = vu_daimyo_marquisate_vassal
+        is_subject_of_type = vu_daimyo_duchy_vassal
+        is_subject_of_type = vu_daimyo_principality_vassal
+    }
+}
+
+is_vu_ToR_lordship_subject_type = {
+    #check if the subject is any type of lordship
+    OR = {
+        is_subject_of_type = vu_teutonic_lehngut #VU 2026-10-15: Ordensstaat ladder
+        is_subject_of_type = vu_balkan_kenezate #VU 2026-10-15: Balkan Slav ladder
+        is_subject_of_type = vu_cornish_cenedl_1 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_peasant_vassal
+        is_subject_of_type = vu_anglois_lordship
+        is_subject_of_type = vu_aragonese_lordship
+        is_subject_of_type = vu_austrian_lordship
+        is_subject_of_type = vu_baltic_lordship
+        is_subject_of_type = vu_belgian_lordship
+        is_subject_of_type = vu_bohemian_lordship
+        is_subject_of_type = vu_breton_seigneurie
+        is_subject_of_type = vu_burgundian_lordship
+        is_subject_of_type = vu_byzantine_lordship
+        is_subject_of_type = vu_castilian_lordship
+        is_subject_of_type = vu_navarrese_lordship
+        is_subject_of_type = daimyo_vassal
+        is_subject_of_type = vu_danish_lordship
+        is_subject_of_type = vu_dutch_lordship
+        is_subject_of_type = vu_english_lordship
+        is_subject_of_type = vu_french_lordship
+        is_subject_of_type = vu_galician_solar
+        is_subject_of_type = vu_german_lordship
+        is_subject_of_type = vu_highland_clann
+        is_subject_of_type = vu_hungarian_lordship
+        is_subject_of_type = vu_irish_tuath
+        is_subject_of_type = vu_italian_lordship
+        is_subject_of_type = vu_lithuanian_lordship_march
+        is_subject_of_type = vu_lowland_lairdship
+        is_subject_of_type = vu_norwegian_lordship
+        is_subject_of_type = vu_polish_lordship
+        is_subject_of_type = vu_portuguese_lordship
+        is_subject_of_type = vu_prussian_lordship
+        is_subject_of_type = vu_russian_lordship
+        is_subject_of_type = vu_swedish_lordship
+        is_subject_of_type = vu_welsh_clan
+    }
+}
+
+is_vu_ToR_barony_subject_type = {
+    #check if the subject is any type of barony
+    OR = {
+        is_subject_of_type = vu_teutonic_pflegeamt #VU 2026-10-15: Ordensstaat ladder
+        is_subject_of_type = vu_balkan_zupa #VU 2026-10-15: Balkan Slav ladder
+        is_subject_of_type = vu_welsh_high_clan_1 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_cornish_cenedl_2 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_anglois_barony
+        is_subject_of_type = vu_aragonese_barony
+        is_subject_of_type = vu_austrian_barony
+        is_subject_of_type = vu_baltic_barony
+        is_subject_of_type = vu_belgian_barony
+        is_subject_of_type = vu_bohemian_barony
+        is_subject_of_type = vu_breton_baroniezh
+        is_subject_of_type = vu_burgundian_barony
+        is_subject_of_type = vu_byzantine_barony
+        is_subject_of_type = vu_castilian_barony
+        is_subject_of_type = vu_navarrese_barony
+        is_subject_of_type = vu_daimyo_barony_vassal
+        is_subject_of_type = vu_danish_barony
+        is_subject_of_type = vu_dutch_barony
+        is_subject_of_type = vu_english_barony
+        is_subject_of_type = vu_french_barony
+        is_subject_of_type = vu_galician_pazo
+        is_subject_of_type = vu_german_barony
+        is_subject_of_type = vu_highland_toiseachd
+        is_subject_of_type = vu_hungarian_barony
+        is_subject_of_type = vu_irish_mor_tuath
+        is_subject_of_type = vu_italian_barony
+        is_subject_of_type = vu_lowland_barony
+        is_subject_of_type = vu_norwegian_barony
+        is_subject_of_type = vu_polish_barony
+        is_subject_of_type = vu_portuguese_barony
+        is_subject_of_type = vu_prussian_barony
+        is_subject_of_type = vu_russian_barony
+        is_subject_of_type = vu_swedish_barony
+    }
+}
+
+is_vu_ToR_viscounty_subject_type = {
+    #check if the subject is any type of viscounty
+    OR = {
+        is_subject_of_type = vu_teutonic_vogtei #VU 2026-10-15: Ordensstaat ladder
+        is_subject_of_type = vu_balkan_podbanate #VU 2026-10-15: Balkan Slav ladder
+        is_subject_of_type = vu_highland_mormaerachd_1 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_welsh_high_clan_2 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_anglois_viscounty
+        is_subject_of_type = vu_aragonese_viscounty
+        is_subject_of_type = vu_austrian_viscounty
+        is_subject_of_type = vu_baltic_viscounty
+        is_subject_of_type = vu_belgian_viscounty
+        is_subject_of_type = vu_bohemian_viscounty
+        is_subject_of_type = vu_breton_vicompte
+        is_subject_of_type = vu_burgundian_viscounty
+        is_subject_of_type = vu_byzantine_viscounty
+        is_subject_of_type = vu_castilian_viscounty
+        is_subject_of_type = vu_navarrese_viscounty
+        is_subject_of_type = vu_cornish_plw
+        is_subject_of_type = vu_daimyo_viscounty_vassal
+        is_subject_of_type = vu_danish_viscounty
+        is_subject_of_type = vu_dutch_viscounty
+        is_subject_of_type = vu_english_viscounty
+        is_subject_of_type = vu_french_viscounty
+        is_subject_of_type = vu_galician_alfoces
+        is_subject_of_type = vu_german_viscounty
+        is_subject_of_type = vu_hungarian_viscounty
+        is_subject_of_type = vu_irish_tricha_cet
+        is_subject_of_type = vu_italian_viscounty
+        is_subject_of_type = vu_lowland_sheriffdom
+        is_subject_of_type = vu_english_sheriffdom #Nottingham etc. (VU 2026-10-15)
+        is_subject_of_type = vu_norwegian_viscounty
+        is_subject_of_type = vu_polish_viscounty
+        is_subject_of_type = vu_portuguese_viscounty
+        is_subject_of_type = vu_prussian_viscounty
+        is_subject_of_type = vu_russian_viscounty
+        is_subject_of_type = vu_swedish_viscounty
+    }
+}
+
+is_vu_ToR_county_subject_type = {
+    #check if the subject is any type of county
+    OR = {
+        is_subject_of_type = vu_teutonic_komturei #VU 2026-10-15: Ordensstaat ladder
+        is_subject_of_type = vu_balkan_banate #VU 2026-10-15: Balkan Slav ladder
+        is_subject_of_type = vu_anglois_county
+        is_subject_of_type = vu_aragonese_county
+        is_subject_of_type = vu_austrian_county
+        is_subject_of_type = vu_baltic_county
+        is_subject_of_type = vu_belgian_county
+        is_subject_of_type = vu_bohemian_county
+        is_subject_of_type = vu_breton_comptes
+        is_subject_of_type = vu_burgundian_county
+        is_subject_of_type = vu_byzantine_county
+        is_subject_of_type = vu_castilian_county
+        is_subject_of_type = vu_navarrese_county
+        is_subject_of_type = vu_daimyo_county_vassal
+        is_subject_of_type = vu_danish_jarldom
+        is_subject_of_type = vu_dutch_county
+        is_subject_of_type = vu_french_county
+        is_subject_of_type = vu_galician_comes
+        is_subject_of_type = vu_german_county
+        is_subject_of_type = vu_hungarian_county
+        is_subject_of_type = vu_italian_county
+        is_subject_of_type = vu_norwegian_jarldom
+        is_subject_of_type = vu_polish_county
+        is_subject_of_type = vu_portuguese_county
+        is_subject_of_type = vu_prussian_county
+        is_subject_of_type = vu_russian_county
+        is_subject_of_type = vu_swedish_jarldom
+    }
+}
+
+is_vu_ToR_earldom_subject_type = {
+    #check if the subject is any type of earldom
+    OR = {
+        is_subject_of_type = vu_highland_mormaerachd_2 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_cornish_plou
+        is_subject_of_type = vu_english_earldom
+        is_subject_of_type = vu_irish_cuige
+        is_subject_of_type = vu_lowland_earldom
+        is_subject_of_type = vu_welsh_arglwyddiaeth
+    }
+}
+
+is_vu_ToR_marquisate_subject_type = {
+    #check if the subject is any type of marqiosate
+    OR = {
+        is_subject_of_type = vu_teutonic_ballei #VU 2026-10-15: Ordensstaat ladder
+        is_subject_of_type = vu_balkan_krajina #VU 2026-10-15: Balkan Slav ladder
+        is_subject_of_type = vu_HRE_palatinate_vassal
+        is_subject_of_type = vu_defensive_march
+        is_subject_of_type = vu_anglois_marquisate
+        is_subject_of_type = vu_aragonese_marquisate
+        is_subject_of_type = vu_austrian_marquisate
+        is_subject_of_type = vu_baltic_marquisate
+        is_subject_of_type = vu_belgian_marquisate
+        is_subject_of_type = vu_bohemian_marquisate
+        is_subject_of_type = vu_breton_estates
+        is_subject_of_type = vu_burgundian_marquisate
+        is_subject_of_type = vu_byzantine_marquisate
+        is_subject_of_type = vu_castilian_marquisate
+        is_subject_of_type = vu_navarrese_marquisate
+        is_subject_of_type = vu_cornish_mach
+        is_subject_of_type = vu_county_palatinate
+        is_subject_of_type = vu_daimyo_marquisate_vassal
+        is_subject_of_type = vu_danish_marquisate
+        is_subject_of_type = vu_dutch_marquisate
+        is_subject_of_type = vu_english_marquisate
+        is_subject_of_type = vu_french_marquisate
+        is_subject_of_type = vu_galician_concejos
+        is_subject_of_type = vu_german_marquisate
+        is_subject_of_type = vu_highland_mor_mormaerachd
+        is_subject_of_type = vu_hungarian_marquisate
+        is_subject_of_type = vu_irish_forbhais
+        is_subject_of_type = vu_italian_marquisate
+        is_subject_of_type = vu_lowland_marcher_lordship
+        is_subject_of_type = vu_norwegian_marquisate
+        is_subject_of_type = vu_norwegian_scat
+        is_subject_of_type = vu_polish_marquisate
+        is_subject_of_type = vu_portuguese_marquisate
+        is_subject_of_type = vu_prussian_marquisate
+        is_subject_of_type = vu_russian_marquisate
+        is_subject_of_type = vu_swedish_marquisate
+        is_subject_of_type = vu_welsh_marcher_lordship
+    }
+}
+
+is_vu_ToR_duchy_subject_type = {
+    #check if the subject is any type of duchy
+    OR = {
+        is_subject_of_type = vu_teutonic_landmeistertum #VU 2026-10-15: Ordensstaat ladder
+        is_subject_of_type = vu_balkan_voivodate #VU 2026-10-15: Balkan Slav ladder
+        is_subject_of_type = vu_breton_dugelezh_1 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_silesian_duke
+        is_subject_of_type = vu_anglois_duchy
+        is_subject_of_type = vu_aragonese_duchy
+        is_subject_of_type = vu_austrian_duchy
+        is_subject_of_type = vu_baltic_duchy
+        is_subject_of_type = vu_belgian_duchy
+        is_subject_of_type = vu_bohemian_duchy
+        is_subject_of_type = vu_burgundian_duchy
+        is_subject_of_type = vu_byzantine_duchy
+        is_subject_of_type = vu_castilian_duchy
+        is_subject_of_type = vu_navarrese_duchy
+        is_subject_of_type = vu_cornish_kernow
+        is_subject_of_type = vu_daimyo_duchy_vassal
+        is_subject_of_type = vu_danish_duchy
+        is_subject_of_type = vu_dutch_duchy
+        is_subject_of_type = vu_english_duchy
+        is_subject_of_type = vu_french_duchy
+        is_subject_of_type = vu_galician_honorias
+        is_subject_of_type = vu_german_duchy
+        is_subject_of_type = vu_highland_rioghachd_bhig
+        is_subject_of_type = vu_hungarian_duchy
+        is_subject_of_type = vu_irish_ri_tuaithe
+        is_subject_of_type = vu_italian_duchy
+        is_subject_of_type = vu_lithuanian_duchy
+        is_subject_of_type = vu_lowland_mormaerdom
+        is_subject_of_type = vu_norwegian_duchy
+        is_subject_of_type = vu_polish_duchy
+        is_subject_of_type = vu_portuguese_duchy
+        is_subject_of_type = vu_prussian_duchy
+        is_subject_of_type = vu_russian_duchy
+        is_subject_of_type = vu_swedish_duchy
+        is_subject_of_type = vu_welsh_petty_kingdom
+    }
+}
+
+is_vu_ToR_principality_subject_type = {
+    #check if the subject is any type of principality
+    OR = {
+        is_subject_of_type = vu_balkan_despotate #VU 2026-10-15: Balkan Slav ladder
+        is_subject_of_type = vu_breton_dugelezh_2 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_galician_reyno_1 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_anglois_principality
+        is_subject_of_type = vu_aragonese_principality
+        is_subject_of_type = vu_austrian_principality
+        is_subject_of_type = vu_baltic_principality
+        is_subject_of_type = vu_belgian_principality
+        is_subject_of_type = vu_bohemian_principality
+        is_subject_of_type = vu_burgundian_principality
+        is_subject_of_type = vu_byzantine_principality
+        is_subject_of_type = vu_castilian_principality
+        is_subject_of_type = vu_daimyo_principality_vassal
+        is_subject_of_type = vu_danish_principality
+        is_subject_of_type = vu_anglo_welsh_principality
+        is_subject_of_type = vu_dutch_principality
+        is_subject_of_type = vu_english_principality
+        is_subject_of_type = vu_french_principality
+        is_subject_of_type = vu_german_principality
+        is_subject_of_type = vu_highland_ard_rioghachd
+        is_subject_of_type = vu_hungarian_principality
+        is_subject_of_type = vu_irish_ri_ruirech
+        is_subject_of_type = vu_italian_principality
+        is_subject_of_type = vu_lithuanian_principality
+        is_subject_of_type = vu_lowland_high_mormaerdom
+        is_subject_of_type = vu_norwegian_principality
+        is_subject_of_type = vu_polish_principality
+        is_subject_of_type = vu_portuguese_principality
+        is_subject_of_type = vu_prussian_principality
+        is_subject_of_type = vu_russian_principality
+        is_subject_of_type = vu_swedish_principality
+        is_subject_of_type = vu_welsh_principality
+    }
+}
+
+is_vu_ToR_kingdom_subject_type = {
+    #check if the subject is any type of kingdom
+    OR = {
+        is_subject_of_type = vu_balkan_kingdom #VU 2026-10-15: Balkan Slav ladder
+        is_subject_of_type = vu_breton_dugelezh_3 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_galician_reyno_2 #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+        is_subject_of_type = vu_anglois_kingdom
+        is_subject_of_type = vu_aragonese_kingdom
+        is_subject_of_type = vu_austrian_kingdom
+        is_subject_of_type = vu_baltic_kingdom
+        is_subject_of_type = vu_belgian_kingdom
+        is_subject_of_type = vu_bohemian_kingdom
+        is_subject_of_type = vu_burgundian_kingdom
+        is_subject_of_type = vu_byzantine_kingdom
+        is_subject_of_type = vu_castilian_kingdom
+        is_subject_of_type = vu_navarrese_kingdom
+        is_subject_of_type = vu_cornish_pow
+        is_subject_of_type = vu_danish_kingdom
+        is_subject_of_type = vu_dutch_kingdom
+        is_subject_of_type = vu_english_kingdom
+        is_subject_of_type = vu_french_kingdom
+        is_subject_of_type = vu_german_kingdom
+        is_subject_of_type = vu_highland_rioghachd
+        is_subject_of_type = vu_hungarian_kingdom
+        is_subject_of_type = vu_irish_ard_ri
+        is_subject_of_type = vu_italian_kingdom
+        is_subject_of_type = vu_lowland_kingdom
+        is_subject_of_type = vu_norwegian_kingdom
+        is_subject_of_type = vu_polish_kingdom
+        is_subject_of_type = vu_portuguese_kingdom
+        is_subject_of_type = vu_prussian_kingdom
+        is_subject_of_type = vu_russian_kingdom
+        is_subject_of_type = vu_swedish_kingdom
+        is_subject_of_type = vu_welsh_kingdom
+    }
+}
+
+is_vu_ToR_crown_subject_type = {
+    OR = {
+        is_subject_of_type = vu_anglois_crown_PU
+        is_subject_of_type = vu_aragonese_crown_PU
+        is_subject_of_type = vu_austrian_crown_PU
+        is_subject_of_type = vu_baltic_crown_PU
+        is_subject_of_type = vu_benelux_crown_PU
+        is_subject_of_type = vu_bohemian_crown_PU
+        is_subject_of_type = vu_burgundian_crown_PU
+        is_subject_of_type = vu_byzantine_crown_PU
+        is_subject_of_type = vu_celtic_crown_PU
+        is_subject_of_type = vu_danish_crown_PU
+        is_subject_of_type = vu_english_crown_PU
+        is_subject_of_type = vu_french_crown_PU
+        is_subject_of_type = vu_german_crown_PU
+        is_subject_of_type = vu_hungarian_crown_PU
+        is_subject_of_type = vu_italian_crown_PU
+        is_subject_of_type = vu_norwegian_crown_PU
+        is_subject_of_type = vu_polish_crown_PU
+        is_subject_of_type = vu_portuguese_crown_PU
+        is_subject_of_type = vu_prussian_crown_PU
+        is_subject_of_type = vu_russian_crown_PU
+        is_subject_of_type = vu_spanish_crown_PU
+        is_subject_of_type = vu_navarrese_crown_PU
+        is_subject_of_type = vu_swedish_crown_PU
+        is_subject_of_type = personal_union
+        is_subject_of_type = integrated_personal_union
+        is_subject_of_type = vu_islamic_nikkah_PU
+    }
+}
+
+has_vu_ToR_government_reform = {
+    OR = {
+        has_reform = vu_eue_lordship_reform
+        has_reform = vu_unlocked_eue_lordship_reform
+        has_reform = vu_eue_barony_reform
+        has_reform = vu_unlocked_eue_barony_reform
+        has_reform = vu_eue_viscounty_reform
+        has_reform = vu_unlocked_eue_viscounty_reform
+        has_reform = vu_eue_county_reform
+        has_reform = vu_unlocked_eue_county_reform
+        has_reform = vu_eng_earldom_reform
+        has_reform = vu_sco_earldom_reform #VU 2026-10-29
+        has_reform = vu_unlocked_eng_earldom_reform
+        has_reform = vu_eue_marquisate_reform
+        has_reform = vu_unlocked_eue_marquisate_reform
+        has_reform = vu_eue_duchy_reform
+        has_reform = vu_unlocked_eue_duchy_reform
+        has_reform = vu_eue_principality_reform
+        has_reform = vu_unlocked_eue_principality_reform
+        has_reform = vu_eue_kingdom_reform
+        has_reform = vu_unlocked_eue_kingdom_reform
+        has_reform = vu_eue_county_palatinate_reform
+        has_reform = vu_unlocked_eue_county_palatinate_reform
+    }
+}
+
+#VU 2026-12: unused has_vu_ToR_republican_government_reform removed (no references anywhere in the mod)
+
+has_vu_ToR_unique_government_reform = {
+    OR = {
+        has_reform = vu_welsh_principality		                 #Welsh Principality
+        has_reform = english_monarchy		                 #English Monarchy
+        has_reform = british_monarchy		                 #British Monarchy
+        has_reform = scottish_monarchy		                 #Scottish Monarchy
+        has_reform = vu_anglo_irish_kingdom_reform              #Anglo-Irish Monarchy
+        has_reform = vu_welsh_principality_reform		         #Welsh Monarchy
+        has_reform = absolute_british_monarchy		         #Absolute British Monarchy
+        has_reform = burgundian_state_reform		         #Burgundian State
+        has_reform = feudal_france_reform		             #French Feudalism
+        has_reform = bourgeoisie_aristocracy_reform		     #Bourgeoisie Aristocracy
+        has_reform = french_absolutism		                 #Royaume du Soleil
+        has_reform = french_kingdom_reform		             #French Monarchy
+        has_reform = french_orleanist_restoration_reform     #French Orleanist Monarchy
+        has_reform = vu_christian_crusader_lordship_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_unlocked_christian_crusader_lordship_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_christian_crusader_barony_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_unlocked_christian_crusader_barony_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_christian_crusader_county_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_unlocked_christian_crusader_county_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_christian_crusader_march_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_unlocked_christian_crusader_march_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_christian_crusader_principality_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_unlocked_christian_crusader_principality_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_christian_crusader_kingdom_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = vu_unlocked_christian_crusader_kingdom_reform #VU 2026-10-16: replaces the deleted Crusader State reform
+        has_reform = french_monarchic_restoration_reform	 #French Bourbon Monarchy
+        has_reform = courts_of_navarra		                 #Courts of Navarra
+        has_reform = kingdom_of_castile_and_leon		     #Kingdom of Castile and Leon
+        has_reform = crown_of_castile		                 #Crown of Castile
+        has_reform = hispanic_kingdom		                 #Hispanic Kingdom
+        has_reform = spanish_parliamentary_monarchy		     #Cortes Generales
+        has_reform = system_of_councils_reform		         #System of Councils
+        has_reform = aragonese_cortes_reform		         #Cortz d'Aragon
+        has_reform = crown_of_aragon		                 #Crown of Aragon
+        has_reform = respect_union_reform		             #Composite Monarchy
+        has_reform = portuguese_monarchy_reform		         #Portuguese Monarchy
+        has_reform = kingdom_of_portugal_and_azures		     #Portuguese Thassalocracy
+        has_reform = portuguese_empire_reform		         #Portuguese Empire
+        has_reform = bohemian_elective_kingdom_reform		 #Bohemian Elective Monarchy
+        has_reform = polish_great_sejm		                 #Great Sejm
+        has_reform = polish_elective_monarchy                #Polish Elective Monarchy
+        has_reform = polish_constitutionalism_reform         #Polish Constitutionalism
+        has_reform = grand_duchy_reform		                 #Grand Duchy
+        has_reform = norwegian_parliamentary_monarchy		 #Norwegian Monarchy
+        has_reform = office_of_lord_regent_reform		     #Office of the Lord Regent
+        has_reform = tsardom		                         #Tsardom
+        has_reform = german_kaiserreich		                 #German Kaiserreich
+        has_reform = prussian_monarchy		                 #Prussian Monarchy
+        has_reform = prussian_republic                       #Stratocratic Administration
+        has_reform = german_prussian_reform		             #Army with a State
+        has_reform = savoia_reform		                     #I Savoia
+        has_reform = visconti_dukes_of_milan		         #Visconti Dukes of Milan
+        has_reform = house_of_este_reform		             #House of Este
+        has_reform = house_of_gonzaga_reform		         #House of Gonzaga
+        has_reform = palaiologos_montferrat_reform           #Palaiologos of Montferrat
+        has_reform = autocracy_reform		                 #Autocracy
+        has_reform = kingdom_of_sicily_reform		         #Kingdom of Sicily
+        has_reform = italian_monarchy_reform		         #Italian Monarchy
+        has_reform = giudicati_sardi_reform		             #Giudicati Sardi
+        has_reform = apostolic_kingdom		                 #Apostolic Kingdom
+        has_reform = stadthalter_monarchy_reform		     #Stadhouder Monarchy
+        has_reform = elective_monarchy_reform		         #Elective Monarchy
+        has_reform = kalmar_union		                     #Kalmar Union
+        has_reform = byzantine_autocracy_reform		         #Byzantine Autocracy
+        has_reform = belgian_kingdom_reform		             #Belgian Kingdom
+        has_reform = austrian_duchy_reform		             #Austrian Duchy
+        has_reform = austrian_archduchy_reform		         #Austrian Archduchy
+        has_reform = austrian_absolute_monarchy		         #Austrian Absolute Monarchy
+        has_reform = hessian_militarized_monarchy_reform     #Hessian Militarized Monarchy
+        has_reform = granadan_iqta_reform		             #Granadan Iqta
+        has_reform = kingdom_of_gao_reform		             #Kingdom of Gao
+        has_reform = ajuuraan_theocracy_reform		         #Somalian Theocracy
+        has_reform = jewish_patriarchate_reform		         #Patriarhiya
+        has_reform = margrave_of_brandenburg                 #Brandenburg
+    }
+}
+
+has_vu_ToR_muslim_government_reform = {
+    OR = {
+        has_reform = iqta
+        has_reform = mamluk_government
+        has_reform = barbary_sultanate_reform
+        has_reform = islamic_imamate_reform
+        has_reform = unlocked_islamic_imamate_reform
+        has_reform = islamic_grand_muftate_reform
+        has_reform = unlocked_islamic_grand_muftate_reform
+        has_reform = islamic_sheikdom_reform
+        has_reform = unlocked_islamic_sheikdom_reform
+        has_reform = islamic_sharifate_reform
+        has_reform = unlocked_islamic_sharifate_reform
+        has_reform = islamic_governate_reform
+        has_reform = unlocked_islamic_governate_reform
+        has_reform = islamic_emirate_reform
+        has_reform = unlocked_islamic_emirate_reform
+        has_reform = islamic_sultanate_reform
+        has_reform = unlocked_islamic_sultanate_reform
+        has_reform = vu_melayu_islam_beraja_reform
+        has_reform = vu_unlocked_melayu_islam_beraja_reform
+        has_reform = islamic_taifa_reform
+        has_reform = unlocked_islamic_taifa_reform
+        has_reform = islamic_malikate_reform
+        has_reform = unlocked_islamic_malikate_reform
+        has_reform = islamic_mystic_order_reform
+    }
+}
+
+is_vu_ToR_muslim_subject_type = {
+    OR = {
+        is_subject_of_type = vu_islamic_imamate
+        is_subject_of_type = vu_islamic_grand_muftate
+        is_subject_of_type = vu_islamic_sheikdom
+        is_subject_of_type = vu_islamic_sharifate
+        is_subject_of_type = vu_islamic_governate
+        is_subject_of_type = vu_islamic_emirate
+        is_subject_of_type = vu_islamic_sultanate
+        is_subject_of_type = vu_islamic_taifa
+        is_subject_of_type = vu_islamic_malikate
+    }
+}
+
+#THE CRUSADER STATE SERIES - the Latin East, T1 to T8.
+#Its own ladder, not the feudal one: a castellany, the counties of Tripoli and Edessa, the
+#military orders, the Principality of Antioch, and the Kingdom of Jerusalem above them all.
+#The colonial peerage - realms held overseas, from a chartered trade outpost to a
+#self-governing dominion that is a nation in all but name.
+is_vu_ToR_colonial_subject_type = {
+    OR = {
+        is_subject_of_type = vu_trade_outpost
+        is_subject_of_type = vu_first_nations_reserve
+        is_subject_of_type = vu_canadian_province_subject
+        is_subject_of_type = vu_overseas_territory
+        is_subject_of_type = vu_commonwealth_subject
+        is_subject_of_type = vu_viceroyalty
+        is_subject_of_type = vu_self_governing_dominion
+    }
+}
+
+#The lordships and confederacies of the New World and the pagan frontier - bound by
+#tribute and kinship rather than by charter.
+is_vu_ToR_native_subject_type = {
+    OR = {
+        is_subject_of_type = vu_aztec_lordship_subject
+        is_subject_of_type = vu_inca_lordship_subject
+        is_subject_of_type = vu_mayan_lordship_subject
+        is_subject_of_type = vu_iroquois_confederacy_member
+        is_subject_of_type = vu_pagan_chiefdom
+        is_subject_of_type = vu_african_soba
+        is_subject_of_type = vu_caucasian_mountain_tribe
+        is_subject_of_type = vu_aztec_alliance_partner #VU 2026-12: the Aztec and Inca provincial tiers had no ToR family
+        is_subject_of_type = vu_aztec_calpixqui_province
+        is_subject_of_type = vu_aztec_strategic_province
+        is_subject_of_type = vu_inca_allied_kuraka
+        is_subject_of_type = vu_inca_suyu
+        is_subject_of_type = vu_inca_wamani
+    }
+}
+
+#Tribute-payers and client kings - they keep their own throne and their own law, and
+#buy their peace in silver.
+is_vu_ToR_tributary_subject_type = {
+    OR = {
+        is_subject_of_type = vu_imperial_tributary_state
+        is_subject_of_type = vu_mandala_trade_vassal
+        is_subject_of_type = vu_islamic_tributary_vassal
+        is_subject_of_type = vu_asian_tributary_state #VU 2026-12
+        vu_is_islamic_a4_subject = yes #VU 2026-12: treaty tributaries, also keeps them out of "Call Relevant Subjects"
+        is_subject_of_type = islamic_sulh_tributary
+        is_subject_of_type = islamic_ahd_tributary
+        is_subject_of_type = vu_persian_satrapy
+        is_subject_of_type = vu_roman_client_kingdom
+        is_subject_of_type = vu_selucid_satrapy
+        is_subject_of_type = vu_issiak_assur
+    }
+}
+
+#The steppe bond - a confederation of horsemen who follow a khan because he wins, and
+#stop following the day he does not.
+is_vu_ToR_steppe_subject_type = {
+    OR = {
+        is_subject_of_type = vu_kipchak_confederation_member
+        is_subject_of_type = vu_mongolian_vassal
+        is_subject_of_type = vu_cossack_subject
+        is_subject_of_type = steppe_tribe #VU 2026-12: Sphinxy's Steppe Tribe
+    }
+}
+
+is_vu_ToR_crusader_subject_type = {
+    OR = {
+        is_subject_of_type = vu_crusader_lordship
+        is_subject_of_type = vu_crusader_barony
+        is_subject_of_type = vu_crusader_county_1
+        is_subject_of_type = vu_crusader_county_2
+        is_subject_of_type = vu_christian_holy_order
+        is_subject_of_type = vu_crusader_principality_1
+        is_subject_of_type = vu_crusader_principality_2
+        is_subject_of_type = vu_crusader_march #VU 2026-10-16: Crusader March (rank 5)
+        is_subject_of_type = vu_crusader_kingdom
+    }
+}
+
+is_vu_ToR_slavic_subject_type = {
+    OR = {
+        is_subject_of_type = vu_bosnian_banat_kingdom
+        is_subject_of_type = vu_slavic_vojvodina
+    }
+}
+
+is_vu_ToR_theocratic_subject_type = {
+    OR = {
+        is_subject_of_type = vu_christian_abbacy
+        is_subject_of_type = vu_christian_papal_subject
+        is_subject_of_type = vu_christian_andoran_co_prince_abbacy
+        is_subject_of_type = vu_christian_bishopric
+        is_subject_of_type = vu_christian_andoran_co_prince_bishopric
+        is_subject_of_type = vu_christian_archbishopric
+        is_subject_of_type = vu_christian_andoran_co_prince_archbishopric
+    }
+}
+
+is_vu_ToR_republican_subject_type = {
+    OR = {
+        is_subject_of_type = vu_canton
+        is_subject_of_type = vu_autonomous_canton
+        is_subject_of_type = vu_rep_canton_subject
+        is_subject_of_type = vu_rep_swiss_great_canton_subject
+        is_subject_of_type = vu_sister_republic
+        is_subject_of_type = vu_dutch_province_subject
+        is_subject_of_type = vu_revolution_subject
+        is_subject_of_type = vu_pirate_brotherhood_vassal
+        is_subject_of_type = vu_hanseatic_league_member
+        is_subject_of_type = vu_banking_family_subject
+        is_subject_of_type = vu_rep_commonwealth_subject
+        is_subject_of_type = vu_rep_parish_subject
+        is_subject_of_type = vu_rep_province_subject
+        is_subject_of_type = vu_rep_state_subject
+        is_subject_of_type = vu_rep_territory_subject
+        is_subject_of_type = vu_feudal_republic
+        is_subject_of_type = vu_merchantlist_republic
+        is_subject_of_type = vu_venetian_republic
+        is_subject_of_type = vu_genoese_commercial_republic
+        is_subject_of_type = vu_commercial_outpost_subject
+        is_subject_of_type = vu_commercial_settlement_subject
+        is_subject_of_type = vu_commercial_village_subject
+        is_subject_of_type = vu_commercial_borough_subject
+        is_subject_of_type = vu_self_governing_city_subject #City of London (VU 2026-10-14)
+        is_subject_of_type = vu_commercial_town_subject
+        is_subject_of_type = vu_commercial_city_state_subject
+        is_subject_of_type = vu_commercial_metropolitan_subject
+        is_subject_of_type = vu_commercial_capital_territory_subject
+        is_subject_of_type = vu_gutasaga_subject
+    }
+}
+
+#Panthera's Islamic subjects: provinces, fiefs, marches, treaty tributaries, dhimmi and special subjects.
+#Kept apart from the older Muslim peerage above, because they are promoted and demoted by their own actions.
+is_vu_ToR_islamic_empire_subject_type = {
+    OR = {
+        vu_is_islamic_a1_subject = yes
+        vu_is_islamic_a2_subject = yes
+        is_subject_of_type = islamic_march
+        vu_is_islamic_a4_subject = yes
+        vu_is_islamic_dhimmi_or_sulh_subject = yes
+        vu_is_islamic_special_subject = yes
+    }
+}
+
+#VU 2026-12: every subject type that is not a vanilla one is a ToR subject. New types are picked up by themselves,
+#nothing has to be added here. The list below holds the vanilla types only (the game cannot tell them apart by itself).
+#daimyo_vassal, personal_union and integrated_personal_union are vanilla too, but VU's ladders use them, so they count as ToR.
+is_vu_ToR_subject_type = {
+    is_subject = yes
+    NOT = {
+        OR = {
+            is_subject_of_type = vassal
+            is_subject_of_type = march
+            is_subject_of_type = client_vassal
+            is_subject_of_type = client_march
+            is_subject_of_type = colony
+            is_subject_of_type = crown_colony
+            is_subject_of_type = private_enterprise
+            is_subject_of_type = self_governing_colony
+            is_subject_of_type = european_colony
+            is_subject_of_type = commercial_enterprise
+            is_subject_of_type = trade_protectorate
+            is_subject_of_type = tributary_state
+            is_subject_of_type = nahuatl_tributary
+            is_subject_of_type = eyalet
+            is_subject_of_type = core_eyalet
+            is_subject_of_type = pronoia_subject_type
+            is_subject_of_type = hereditary_pronoia_subject_type
+            is_subject_of_type = cultural_sphere_of_influence_subject
+            is_subject_of_type = theodoro_personal_union
+            is_subject_of_type = incorporated_vassal
+            is_subject_of_type = mongol_brother_realm
+            is_subject_of_type = soyurghal_subject_type
+            is_subject_of_type = appanage
+        }
+    }
+}
+
+is_vu_ToR_rein_in_able = {
+    OR = {
+        AND = { is_vu_ToR_crusader_subject_type = yes NOT = { government_rank = 8 } NOT = { is_subject_of_type = vu_christian_holy_order } } #VU 2026-10-16: full Crusader ladder 1-8; a Holy Order is never reined into a secular rung #VU 2026-10-15: Crusader ladder ranks 1-3 can be reined in (to 2-4); rank 5 = Holy Order waits for the Crusader redesign
+        is_vu_ToR_lordship_subject_type = yes
+        is_vu_ToR_barony_subject_type = yes
+        is_vu_ToR_viscounty_subject_type = yes
+        is_vu_ToR_county_subject_type = yes
+        is_vu_ToR_earldom_subject_type = yes
+        is_vu_ToR_marquisate_subject_type = yes
+        is_vu_ToR_duchy_subject_type = yes
+        is_vu_ToR_principality_subject_type = yes
+        is_vu_ToR_kingdom_subject_type = yes
+        #is_vu_ToR_crown_subject_type = yes
+        is_vu_ToR_muslim_subject_type = yes
+    }
+}
+
+#By Prussia
+is_vu_ToR_asian_principality_subject_type = {
+  OR = { #VU 2026-10-15: had no OR wrapper - ANDed 17 subject types, so it could never be true
+    is_subject_of_type = vu_chinese_earth_principality
+    is_subject_of_type = vu_chinese_fire_principality
+    is_subject_of_type = vu_chinese_heaven_principality
+    is_subject_of_type = vu_chinese_lake_principality
+    is_subject_of_type = vu_chinese_mountain_principality
+    is_subject_of_type = vu_chinese_thunder_principality
+    is_subject_of_type = vu_chinese_water_principality
+    is_subject_of_type = vu_chinese_wind_principality
+    is_subject_of_type = vu_hindu_brahma_prince
+    is_subject_of_type = vu_hindu_lakshimi_prince
+    is_subject_of_type = vu_hindu_parvarti_prince
+    is_subject_of_type = vu_hindu_saraswati_prince
+    is_subject_of_type = vu_hindu_shiva_prince
+    is_subject_of_type = vu_hindu_vishnu_prince
+    is_subject_of_type = vu_buddhist_bodhisattva_prince
+    is_subject_of_type = vu_buddhist_hinayana_prince
+    is_subject_of_type = vu_buddhist_sakya_prince
+    is_subject_of_type = vu_hindu_samanta #VU 2026-12
+  }
+}
+
+is_vu_ToR_chinese_pacification_commission_subject_type = {
+    is_subject_of_type = vu_chinese_pacification_commission
+}
+
+#VU 2026-12
+is_vu_ToR_tusi_chiefdom_subject_type = {
+    is_subject_of_type = tusi_chiefdom
+}
+
+#VU 2026-12
+is_vu_ToR_steppe_tribe_subject_type = {
+    is_subject_of_type = steppe_tribe
+}
+
+#By Prussia
+is_vu_ToR_japanese_subject_type = {
+  OR = { #VU 2026-10-15: had no OR wrapper (ANDed = never true); duplicate county line removed (kept the one in ladder order); barony was missing
+    is_subject_of_type = vu_daimyo_barony_vassal
+    is_subject_of_type = vu_daimyo_viscounty_vassal
+    is_subject_of_type = vu_daimyo_county_vassal
+    is_subject_of_type = vu_daimyo_marquisate_vassal
+    is_subject_of_type = vu_daimyo_duchy_vassal
+    is_subject_of_type = vu_daimyo_principality_vassal
+    is_subject_of_type = vu_japanese_imperial_colony
+    is_subject_of_type = vu_japanese_imperial_directorate
+    is_subject_of_type = vu_japanese_imperial_governate
+    is_subject_of_type = vu_japanese_imperial_warlord
+  }
+}
+
+is_vu_ToR_colourable_subject_type = {
+    NOT = { is_subject_of_type = tributary_state }
+    NOT = { is_subject_of_type = vu_cadet_branch }
+    # Exclude Islamic tributaries from overlord color decision - Panthera
+    NOT = { vu_is_islamic_a4_subject = yes }
+    NOT = { is_subject_of_type = islamic_sulh_tributary }
+    NOT = { is_subject_of_type = islamic_ahd_tributary }
+}
+
+#VU 2026-12: unused vu_ToR_can_change_colour removed (no references anywhere in the mod)
+
+#ToR_subject_limit_reached = { #Hashed these out so they are turned off by default. If people want to turn this on, they can do so themselves. - Prussia
+#	calc_true_if = {
+#		all_subject_country = {
+#			is_vu_ToR_subject_type = yes
+#		}
+#		amount = 25		#Total limit for Subjects, By Don not approved by Prussia
+#	}
+#}
+
+#ToR_feudal_republic_subject_limit_reached = {
+#	calc_true_if = {
+#		all_subject_country = {
+#			is_subject_of_type = vu_feudal_republic
+#		}
+#		amount = 10		#Total limit for Subjects, By Don not approved by Prussia
+#	}
+#}
+
+#ToR_bishoprics_subject_limit_reached = {
+#	calc_true_if = {
+#		all_subject_country = {
+#			OR = {
+#				is_subject_of_type = vu_christian_abbacy
+#				is_subject_of_type = vu_christian_bishopric
+#			}
+#		}
+#		amount = 7		#Total limit for Subjects, By Don not approved by Prussia
+#	}
+#}
+
+#ToR_archbishoprics_subject_limit_reached = {
+#	calc_true_if = {
+#		all_subject_country = {
+#			is_subject_of_type = vu_christian_archbishopric
+#		}
+#		amount = 3		#Total limit for Subjects, By Don not approved by Prussia
+#	}
+#}
+
+#ToR_Muslim_subject_limit_reached = {
+#	calc_true_if = {
+#		all_subject_country = {
+#			is_vu_ToR_muslim_subject_type = yes
+#		}
+#		amount = 25		#Total limit for Subjects, By Don not approved by Prussia
+#	}
+#}
+
+#VU 2026-12: unused vu_ToR_protected_government_reforms removed (no references anywhere in the mod)
+
+vu_is_ToR_caliphate = {
+    OR = {
+        AND = {
+            religion_group = muslim
+            is_defender_of_faith = yes
+            government_rank = 9
+        }
+        has_reform = caliphate_theocracy_reform
+        has_reform = timurid_amirate_reform
+        has_reform = ghazi_reform
+        has_reform = islamic_protected_caliphate_reform
+        AND = {
+            religion_group = muslim
+            any_subject_country = {
+                is_subject_of_type = islamic_protected_caliphate
+                NOT = { liberty_desire = 50 }
+            }
+        }
+        vu_caliphate_has_any_reform = yes		#Contains the vanilla + ME caliphates
+    }
+}
+
+## ALL RULER PERSONAILITIES ###
+################ GOOD ###################---------------------------------------------------------
+# just_personality 						| global_unrest = -2
+# righteous_personality 				| legitimacy = 1, republican_tradition = 0.5
+# tolerant_personality 					| tolerance_heretic = 1, tolerance_heathen = 1
+# kind_hearted_personality 				| war_exhaustion = -0.05
+# free_thinker_personality 				| idea_cost = -0.05
+# well_connected_personality 			| advisor_cost = -0.2
+# secretive_personality 				| global_spy_defence = 0.2
+# intricate_web_weaver_personality 		| spy_offence = 0.3
+# fertile_personality 					| heir_chance = 0.5
+# well_advised_personality 				| advisor_pool = 1
+# benevolent_personality 				| reduced_liberty_desire = 5
+# pious_personality 					| devotion = 1
+# lawgiver_personality 					| global_autonomy = -0.05
+# midas_touched_personality 			| global_tax_modifier = 0.1
+# architectural_visionary_personality 	| build_cost = -0.1
+# entrepreneur_personality 				| trade_efficiency = 0.1
+# industrious_personality 				| global_trade_goods_size_modifier = 0.1
+# expansionist_personality 				| global_colonial_growth = 15
+# charismatic_negotiator_personality 	| diplomatic_reputation = 1
+# conqueror_personality 				| years_of_nationalism = -5
+# vu_defender_personality               | defensiveness = 0.10, garrison_size = 0.10, land_attrition = -0.10
+# tactical_genius_personality 			| leader_land_manuever = 1
+# bold_fighter_personality 				| leader_land_shock = 1
+# inspiring_leader_personality 			| land_morale = 0.05
+# martial_educator_personality 			| army_tradition_decay = -0.01
+# navigator_personality 				| ship_durability = 0.1
+# fierce_negotiator_personality 		| merc_maintenance_modifier = -0.25
+############## VERY GOOD ################---------------------------------------------------------
+# reformist_personality 				|
+# strict_personality 					| discipline = 0.05
+# silver_tongue_personality 			| improve_relation_modifier = 0.2
+# entrepreneur_personality_upgrade		| trade_efficiency = 0.2
+# scholar_personality 					| technology_cost = -0.05
+# zealot_personality 					| global_missionary_strength = 0.01
+# calm_personality 						| stability_cost_modifier = -0.1
+# careful_personality 					| ae_impact = -0.1
+# incorruptible_personality 			| yearly_corruption = -0.05
+################# BAD ###################---------------------------------------------------------
+# drunkard_personality 					| trade_efficiency = -0.1
+# sinner_personality 					| tolerance_own = -2
+# greedy_personality 					| global_tax_modifier = -0.1
+# naive_personality 					| improve_relation_modifier = -0.2
+# craven_personality 					| land_morale = -0.05
+# loose_lips_personality 				| global_spy_defence = -0.2
+# obsessive_perfectionist_personality	| build_cost = 0.1
+############### VERY BAD ################---------------------------------------------------------
+# embezzler_personality 				| yearly_corruption = 0.05
+# malevolent_personality 				| reduced_liberty_desire = -5
+# babbling_buffoon_personality 			| diplomatic_reputation = -1
+# infertile_personality 				| heir_chance = -0.5
+# cruel_personality 					| global_unrest = 2
+################## N/A ##################---------------------------------------------------------
+# immortal_personality 					|
+# legendary_pirate_personality 			|
+# legendary_conqueror_personality		|
+# vu_legendary_defender_personality     |
+# great_engineer_personality			|
+# patron_of_arts_personality			| #EU4 vanilla Timurid specific entry
+# vu_patron_of_arts_personality			| #VU vanilla generic entry
+# papal_puppetmaster_personality 		|
+# iron_crowned_personality				|
+# peasant_revolt_leader_personality		|
+# merchant_basileus_personality			|
+# orangist_stadholder_personality		|
+# reaver_personality					|
+# last_knight_personality				|
+#########################################---------------------------------------------------------
+#VU 2026-12: unused vu_ToR_ruler_has_bad_personality_trait removed (no references anywhere in the mod)
+
+#VU 2026-12: unused vu_ToR_ruler_has_very_bad_personality_trait removed (no references anywhere in the mod)
+
+#VU 2026-12: unused vu_ToR_ruler_has_good_personality_trait removed (no references anywhere in the mod)
+
+#VU 2026-12: unused vu_ToR_ruler_has_very_good_personality_trait removed (no references anywhere in the mod)
+
+vu_ToR_province_in_west_afrika = {
+    OR = {
+        trade_company_region = trade_company_senegal
+        trade_company_region = trade_company_gambia
+        trade_company_region = trade_company_bissau
+        trade_company_region = trade_company_guinea
+        trade_company_region = trade_company_sierra_leone
+        trade_company_region = trade_company_liberia
+        trade_company_region = trade_company_ivory_coast
+        trade_company_region = trade_company_ghana
+        trade_company_region = trade_company_togo
+        trade_company_region = trade_company_benin
+        trade_company_region = trade_company_nigeria
+        trade_company_region = trade_company_mali
+        trade_company_region = trade_company_mauritania
+        trade_company_region = trade_company_burkina
+        trade_company_region = trade_company_niger
+    }
+}
+
+vu_ToR_province_in_east_afrika = {
+    OR = {
+        trade_company_region = trade_company_angola
+        trade_company_region = trade_company_namibia
+        trade_company_region = trade_company_kongo
+        trade_company_region = trade_company_gabon
+        trade_company_region = trade_company_cameroon
+        trade_company_region = trade_company_central_africa
+        trade_company_region = trade_company_chad
+        trade_company_region = trade_company_tanganyika
+        trade_company_region = trade_company_kenya
+        trade_company_region = trade_company_zambezi
+        trade_company_region = trade_company_mozambique
+        trade_company_region = trade_company_madagascar
+        trade_company_region = trade_company_buganda
+    }
+}
+
+##################
+## VU's New AI ##
+##################
+vu_VDG_ITECO_BRO_economy_ai_never_do_when = {
+    OR = {
+        num_of_loans = 5
+        governing_capacity_percentage = 0.8
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_avoid_doing_when = {
+    OR = {
+        is_in_deficit = yes
+        NOT = {
+            years_of_income = 0.25
+        }
+        is_at_war = yes
+        num_of_loans = 1
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_never_build_in = {
+    OR = {
+        has_terrain = glacier
+        has_terrain = cold_mountains
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_avoid_building_in = {
+    OR = {
+        has_climate = arctic
+        has_climate = arid
+        has_climate = tropical
+        has_terrain = mountain
+        has_terrain = swamp
+        has_terrain = marsh
+        has_terrain = hills
+        has_terrain = highlands
+        has_terrain = fertile_highlands
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_trade_in = {
+    OR = {
+        has_river_estuary_trigger = yes
+        has_special_trade_modifier = yes
+        vu_province_has_naval_base = yes
+        province_has_center_of_trade_of_level = 1
+        trade_goods = fur
+        trade_goods = tobacco
+        trade_goods = silk
+        trade_goods = dyes
+        trade_goods = palm_oil
+        trade_goods = cloves
+        trade_goods = tin
+        trade_goods = carpet
+        trade_goods = exotic_animals
+        trade_goods = vanilla
+        trade_goods = jewellery
+        trade_goods = indigo
+        trade_goods = sea_turtle
+        trade_goods = String_Instruments
+        trade_goods = bison_hides
+        trade_goods = lace
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_manpower_in = {
+    OR = {
+        base_manpower = 10
+        trade_goods = fruit
+        trade_goods = cocoa
+        trade_goods = rice
+        trade_goods = dates
+        trade_goods = maize
+        trade_goods = tomato
+        trade_goods = agave
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_manpower_when = {
+    # Fixed: the original NOT { manpower_percentage = 0.5 } fired when manpower was BELOW
+    # 50%, making AI rush to build barracks while depleted — exactly the wrong time.
+    # This fed the doom-stack loop: war -> low manpower -> build barracks -> more FL ->
+    # recruit empty regiments. Now fires when manpower is healthy (75%+), so AI builds
+    # manpower infrastructure as forward preparation, not as a panic response.
+    OR = {
+        max_manpower = 20
+        manpower_percentage = 0.75
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_forcelimit_in = {
+    OR = {
+        base_manpower = 10
+        trade_goods = grain
+        trade_goods = wine
+        trade_goods = tea
+        trade_goods = livestock
+        trade_goods = beer
+        trade_goods = rice
+        trade_goods = horses
+        trade_goods = cheese
+        trade_goods = millet
+        trade_goods = oats
+        trade_goods = sweet_confectioneries
+        trade_goods = vegetables
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_forcelimit_when = {
+    OR = {
+        army_size_percentage = 0.9
+        NOT = {
+            army_size = 5
+        }
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_naval_forcelimit_in = {
+    OR = {
+        vu_province_has_naval_base = yes
+        trade_goods = fish
+        trade_goods = naval_supplies
+        trade_goods = lumber
+        trade_goods = seafood
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_naval_forcelimit_when = {
+    OR = {
+        navy_size_percentage = 0.9
+        NOT = {
+            navy_size = 5
+        }
+        num_of_galleass = 1
+        num_of_man_of_war = 1
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_sailors_in = {
+    OR = {
+        vu_province_has_naval_base = yes
+        trade_goods = fish
+        trade_goods = seafood
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_sailors_when = {
+    OR = {
+        num_of_marines = 1
+        NOT = {
+            sailors_percentage = 0.5
+        }
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_government_when = {
+    OR = {
+        governing_capacity_percentage = 0.75
+        average_autonomy_above_min = 25
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_government_never_do_when = {
+    # Fixed logic: NOT { A B C } evaluates as NOT(A AND B AND C), meaning it fired
+    # whenever any single condition was false — i.e., almost always. The intent is
+    # "never build government buildings when none of the distress signals are present."
+    # Correct form is NOT { OR { A B C } }.
+    NOT = {
+        OR = {
+            governing_capacity_percentage = 0.5
+            average_autonomy_above_min = 25
+            num_of_loans = 1
+        }
+    }
+}
+
+vu_VDG_ITECO_AND_EDUMAC_BRO_economy_ai_education_when = {
+    is_lacking_institutions = yes
+}
+
+vu_VDG_ITECO_AND_EDUMAC_BRO_economy_ai_education_in = {
+    OR = {
+        NOT = {
+            current_institution = 100
+        }
+        development = 15
+    }
+}
+
+vu_VDG_ITS_THE_economy_ai_church_when = {
+    NOT = {
+        religious_unity = 0.5
+    }
+}
+
+vu_VDG_ITS_THE_economy_ai_church_in = {
+    OR = {
+        base_tax = 10
+        trade_goods = gems
+        trade_goods = pearls
+        trade_goods = diamonds
+        NOT = {
+            religion = owner
+        }
+    }
+}
+
+# Where the AI may place forts. FROM is the builder.
+# A fort only blocks movement in the provinces that touch it, so a banned terrain leaves gaps armies walk through.
+# Only the builder's own forts count: a foreign fort across the border must not stop the AI from guarding its side.
+vu_VDG_ITECO_BRO_economy_ai_fort_site_never_in = {
+    any_neighbor_province = {
+        owned_by = FROM
+        OR = {
+            has_building = fort_15th
+            has_building = fort_16th
+            has_building = fort_17th
+            has_building = fort_18th
+        }
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_fort_site_avoid_in = {
+    any_province_in_state = {
+        owned_by = FROM
+        OR = {
+            has_building = fort_15th
+            has_building = fort_16th
+            has_building = fort_17th
+            has_building = fort_18th
+        }
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_fortress_never_in = {
+    OR = {
+        any_neighbor_province = {
+            OR = {
+                has_building = fort_15th
+                has_building = fort_16th
+                has_building = fort_17th
+                has_building = fort_18th
+            }
+        }
+        has_terrain = grasslands
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_fortress_avoid_in = {
+    any_province_in_state = {
+        OR = {
+            has_building = fort_15th
+            has_building = fort_16th
+            has_building = fort_17th
+            has_building = fort_18th
+        }
+    }
+}
+
+vu_VDG_ITECO_BRO_economy_ai_infrastructure_in = {
+    OR = {
+        development = 10
+        is_capital = yes
+        NOT = {
+            num_free_building_slots = 1
+        }
+    }
+}
+
+##############################
+## VU's Performance Update ##
+##############################
+#
+#Older also working version, swapped it for the new one as it's slightly more optimised
+#vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger = {
+#	if = {
+#		limit = {
+#			$trigger$
+#		}
+#		NOT = {
+#			has_country_modifier = $modifier$
+#		}
+#	}
+#	else_if = {
+#		limit = {
+#			NOT = {
+#				AND = {
+#					$trigger$
+#				}
+#			}
+#		}
+#		has_country_modifier = $modifier$
+#	}
+#}
+#
+#############################################################################################
+# VU't touch this, if this breaks the whole system's fucked
+#############################################################################################
+vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger = {
+    if = {
+        limit = {
+            has_country_modifier = $modifier$
+        }
+        NOT = {
+            AND = {
+                $trigger$
+            }
+        }
+    }
+    else_if = {
+        limit = {
+            NOT = {
+                has_country_modifier = $modifier$
+            }
+        }
+        $trigger$
+    }
+}
+
+#############################################################################################
+#
+#Examples of the alternative "" proof triggered modifiers:
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_6_trigger = {
+    if = {
+        limit = {
+            has_country_modifier = MOR_marinids
+        }
+        NOT = {
+            AND = {
+                tag = MOR
+                has_country_flag = MOR_marinid_buff
+                OR = {
+                    dynasty = "Marinid"
+                    AND = {
+                        has_regency = yes
+                        heir_dynasty = "Marinid"
+                    }
+                }
+            }
+        }
+    }
+    else_if = {
+        limit = {
+            NOT = {
+                has_country_modifier = MOR_marinids
+            }
+        }
+        tag = MOR
+        has_country_flag = MOR_marinid_buff
+        OR = {
+            dynasty = "Marinid"
+            AND = {
+                has_regency = yes
+                heir_dynasty = "Marinid"
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_7_trigger = {
+    if = {
+        limit = {
+            has_country_modifier = MOR_wattasids
+        }
+        NOT = {
+            AND = {
+                tag = MOR
+                has_country_flag = MOR_wattasid_buff
+                OR = {
+                    dynasty = "Wattasid"
+                    AND = {
+                        has_regency = yes
+                        heir_dynasty = "Wattasid"
+                    }
+                }
+            }
+        }
+    }
+    else_if = {
+        limit = {
+            NOT = {
+                has_country_modifier = MOR_wattasids
+            }
+        }
+        tag = MOR
+        has_country_flag = MOR_wattasid_buff
+        OR = {
+            dynasty = "Wattasid"
+            AND = {
+                has_regency = yes
+                heir_dynasty = "Wattasid"
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_103_trigger = {
+    if = {
+        limit = {
+            has_country_modifier = bavaria_dynasty_wittelsbach_triggered_modifier
+        }
+        NOT = {
+            AND = {
+                # if you change this modifier, make sure to change bavaria_dynasty_wittelsbach_tooltip_modifier accordingly
+                has_country_flag = bav_dynasty_wittelsbach
+                OR = {
+                    dynasty = "von Wittelsbach"
+                    AND = {
+                        has_regency = yes
+                        heir_dynasty = "von Wittelsbach"
+                    }
+                }
+            }
+        }
+    }
+    else_if = {
+        limit = {
+            NOT = {
+                has_country_modifier = bavaria_dynasty_wittelsbach_triggered_modifier
+            }
+        }
+        # if you change this modifier, make sure to change bavaria_dynasty_wittelsbach_tooltip_modifier accordingly
+        has_country_flag = bav_dynasty_wittelsbach
+        OR = {
+            dynasty = "von Wittelsbach"
+            AND = {
+                has_regency = yes
+                heir_dynasty = "von Wittelsbach"
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_104_trigger = {
+    if = {
+        limit = {
+            has_country_modifier = bavaria_dynasty_welf_triggered_modifier
+        }
+        NOT = {
+            AND = {
+                # if you change this modifier, make sure to change bavaria_dynasty_welf_tooltip_modifier accordingly
+                has_country_flag = bav_dynasty_welf
+                OR = {
+                    dynasty = "von Welf"
+                    AND = {
+                        has_regency = yes
+                        heir_dynasty = "von Welf"
+                    }
+                }
+            }
+        }
+    }
+    else_if = {
+        limit = {
+            NOT = {
+                has_country_modifier = bavaria_dynasty_welf_triggered_modifier
+            }
+        }
+        # if you change this modifier, make sure to change bavaria_dynasty_welf_tooltip_modifier accordingly
+        has_country_flag = bav_dynasty_welf
+        OR = {
+            dynasty = "von Welf"
+            AND = {
+                has_regency = yes
+                heir_dynasty = "von Welf"
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_159_trigger = {
+    if = {
+        limit = {
+            has_country_modifier = papal_subjugation
+        }
+        NOT = {
+            AND = {
+                normal_or_historical_nations = yes
+                religion = catholic
+                NOT = {
+                    tag = PAP
+                    tag = ITL
+                    tag = ITA
+                }
+                #VU
+                overlord_of = PAP
+                if = {
+                    limit = {
+                        is_emperor = yes
+                        has_dlc = "Emperor"
+                    }
+                    OR = {
+                        PAP = {
+                            NOT = {
+                                is_part_of_hre = yes
+                            }
+                            #Needs to be written like that for localization purpose
+                        }
+                        NOT = {
+                            hre_reform_passed = emperor_privilegia_de_non_appelando
+                        }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        is_emperor = yes
+                        NOT = {
+                            has_dlc = "Emperor"
+                        }
+                    }
+                    OR = {
+                        PAP = {
+                            NOT = {
+                                is_part_of_hre = yes
+                            }
+                            #Needs to be written like that for localization purpose
+                        }
+                        NOT = {
+                            hre_reform_passed = privilegia_de_non_appelando
+                        }
+                    }
+                }
+                NOT = {
+                    has_country_flag = general_flag_Rome_flag
+                }
+            }
+        }
+    }
+    else_if = {
+        limit = {
+            NOT = {
+                has_country_modifier = papal_subjugation
+            }
+        }
+        normal_or_historical_nations = yes
+        religion = catholic
+        NOT = {
+            tag = PAP
+            tag = ITL
+            tag = ITA
+        }
+        #VU
+        overlord_of = PAP
+        if = {
+            limit = {
+                is_emperor = yes
+                has_dlc = "Emperor"
+            }
+            OR = {
+                PAP = {
+                    NOT = {
+                        is_part_of_hre = yes
+                    }
+                    #Needs to be written like that for localization purpose
+                }
+                NOT = {
+                    hre_reform_passed = emperor_privilegia_de_non_appelando
+                }
+            }
+        }
+        else_if = {
+            limit = {
+                is_emperor = yes
+                NOT = {
+                    has_dlc = "Emperor"
+                }
+            }
+            OR = {
+                PAP = {
+                    NOT = {
+                        is_part_of_hre = yes
+                    }
+                    #Needs to be written like that for localization purpose
+                }
+                NOT = {
+                    hre_reform_passed = privilegia_de_non_appelando
+                }
+            }
+        }
+        NOT = {
+            has_country_flag = general_flag_Rome_flag
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_167_trigger = {
+    if = {
+        limit = {
+            has_country_modifier = waging_war_for_china
+        }
+        NOT = {
+            AND = {
+                has_reform = celestial_empire
+                has_dlc = "Mandate of Heaven"
+                is_in_war = {
+                    attacker_leader = root
+                    casus_belli = cb_chinese_unification
+                }
+            }
+        }
+    }
+    else_if = {
+        limit = {
+            NOT = {
+                has_country_modifier = waging_war_for_china
+            }
+        }
+        has_reform = celestial_empire
+        has_dlc = "Mandate of Heaven"
+        is_in_war = {
+            attacker_leader = root
+            casus_belli = cb_chinese_unification
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_177_trigger = {
+    if = {
+        limit = {
+            has_country_modifier = defense_of_the_empire_modifier
+        }
+        NOT = {
+            AND = {
+                has_dlc = "Emperor"
+                OR = {
+                    is_emperor = yes
+                    is_elector = yes
+                }
+                hre_reform_passed = emperor_reichskrieg
+                any_country = {
+                    war_with = ROOT
+                    NOT = {
+                        is_part_of_hre = yes
+                    }
+                }
+            }
+        }
+    }
+    else_if = {
+        limit = {
+            NOT = {
+                has_country_modifier = defense_of_the_empire_modifier
+            }
+        }
+        has_dlc = "Emperor"
+        OR = {
+            is_emperor = yes
+            is_elector = yes
+        }
+        hre_reform_passed = emperor_reichskrieg
+        any_country = {
+            war_with = ROOT
+            NOT = {
+                is_part_of_hre = yes
+            }
+        }
+    }
+}
+
+#Examples of the alternative triggered modifiers:
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_57_trigger = {
+    is_subject = yes
+    has_country_flag = vu_persia_indian_hegemony_mechanic_subject
+    overlord = {
+        has_country_flag = vu_persia_indian_hegemony_mechanic
+    }
+    OR = {
+        owns = 522
+        owns = 563
+        owns = 1948
+        owns = 541
+    }
+    is_subject_of_type = march
+    if = {
+        limit = {
+            owns = 522
+        }
+        num_of_owned_provinces_with = {
+            value = 35
+            trade_company_region = trade_company_north_india
+        }
+    }
+    else_if = {
+        limit = {
+            owns = 563
+        }
+        num_of_owned_provinces_with = {
+            value = 35
+            trade_company_region = trade_company_east_india
+        }
+    }
+    else_if = {
+        limit = {
+            owns = 1948
+        }
+        num_of_owned_provinces_with = {
+            value = 30
+            trade_company_region = trade_company_deccan
+        }
+    }
+    else_if = {
+        limit = {
+            owns = 541
+        }
+        num_of_owned_provinces_with = {
+            value = 40
+            trade_company_region = trade_company_coromandel
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_58_trigger = {
+    has_country_flag = vu_persia_indian_hegemony_mechanic
+    owns_or_subject_of = 522
+    522 = {
+        owner = {
+            exclude_from_progress = {
+                num_of_cities = 35
+            }
+            has_country_modifier = persia_indian_hegemony_march_triggered_modifier
+        }
+    }
+    NOT = {
+        any_country = {
+            NOT = {
+                tag = ROOT
+            }
+            NOT = {
+                overlord_of = ROOT
+            }
+            NOT = {
+                is_subject_of = ROOT
+            }
+            capital_scope = {
+                superregion = india_superregion
+            }
+            total_development = 300
+        }
+    }
+    NOT = {
+        any_country = {
+            NOT = {
+                tag = ROOT
+            }
+            NOT = {
+                overlord_of = ROOT
+            }
+            NOT = {
+                is_subject_of = ROOT
+            }
+            capital_scope = {
+                NOT = {
+                    superregion = india_superregion
+                }
+            }
+            total_development = 250
+            india_superregion = {
+                owned_by = PREV
+            }
+        }
+    }
+    has_country_flag = vu_persia_indian_hegemony_mechanic
+    owns_or_subject_of = 563
+    563 = {
+        owner = {
+            exclude_from_progress = {
+                num_of_cities = 35
+            }
+            has_country_modifier = persia_indian_hegemony_march_triggered_modifier
+        }
+    }
+    NOT = {
+        any_country = {
+            NOT = {
+                tag = ROOT
+            }
+            NOT = {
+                overlord_of = ROOT
+            }
+            NOT = {
+                is_subject_of = ROOT
+            }
+            capital_scope = {
+                superregion = india_superregion
+            }
+            total_development = 300
+        }
+    }
+    NOT = {
+        any_country = {
+            NOT = {
+                tag = ROOT
+            }
+            NOT = {
+                overlord_of = ROOT
+            }
+            NOT = {
+                is_subject_of = ROOT
+            }
+            capital_scope = {
+                NOT = {
+                    superregion = india_superregion
+                }
+            }
+            total_development = 250
+            india_superregion = {
+                owned_by = PREV
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_59_trigger = {
+    owns_or_subject_of = 1948
+    1948 = {
+        owner = {
+            exclude_from_progress = {
+                num_of_cities = 30
+            }
+            has_country_modifier = persia_indian_hegemony_march_triggered_modifier
+        }
+    }
+    NOT = {
+        any_country = {
+            NOT = {
+                tag = ROOT
+            }
+            NOT = {
+                overlord_of = ROOT
+            }
+            NOT = {
+                is_subject_of = ROOT
+            }
+            capital_scope = {
+                superregion = india_superregion
+            }
+            total_development = 300
+        }
+    }
+    NOT = {
+        any_country = {
+            NOT = {
+                tag = ROOT
+            }
+            NOT = {
+                overlord_of = ROOT
+            }
+            NOT = {
+                is_subject_of = ROOT
+            }
+            capital_scope = {
+                NOT = {
+                    superregion = india_superregion
+                }
+            }
+            total_development = 250
+            india_superregion = {
+                owned_by = PREV
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_60_trigger = {
+    has_country_flag = vu_persia_indian_hegemony_mechanic
+    owns_or_subject_of = 541
+    541 = {
+        owner = {
+            exclude_from_progress = {
+                num_of_cities = 40
+            }
+            has_country_modifier = persia_indian_hegemony_march_triggered_modifier
+        }
+    }
+    NOT = {
+        any_country = {
+            NOT = {
+                tag = ROOT
+            }
+            NOT = {
+                overlord_of = ROOT
+            }
+            NOT = {
+                is_subject_of = ROOT
+            }
+            capital_scope = {
+                superregion = india_superregion
+            }
+            total_development = 300
+        }
+    }
+    NOT = {
+        any_country = {
+            NOT = {
+                tag = ROOT
+            }
+            NOT = {
+                overlord_of = ROOT
+            }
+            NOT = {
+                is_subject_of = ROOT
+            }
+            capital_scope = {
+                NOT = {
+                    superregion = india_superregion
+                }
+            }
+            total_development = 250
+            india_superregion = {
+                owned_by = PREV
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_71_trigger = {
+    OR = {
+        tag = ITA
+        tag = VEN
+        tag = PIS
+        tag = GEN
+        AND = {
+            OR = {
+                tag = NAP
+                tag = TTS
+            }
+            OR = {
+                owns_core_province = 2983 #Salerno
+                owns_core_province = 3435 #Amalfi
+                2983 = { has_province_modifier = nap_restore_republic }
+                3435 = { has_province_modifier = nap_restore_republic }
+            }
+        }
+    }
+    OR = {
+        owns_core_province = 2983
+        2983 = {
+            owner = {
+                alliance_with = ROOT
+            }
+        }
+    }
+    OR = {
+        owns_core_province = 3435
+        3435 = {
+            owner = {
+                alliance_with = ROOT
+            }
+        }
+    }
+    OR = {
+        owns_core_province = 101
+        101 = {
+            owner = {
+                alliance_with = ROOT
+            }
+        }
+    }
+    OR = {
+        owns_core_province = 115
+        115 = {
+            owner = {
+                alliance_with = ROOT
+            }
+        }
+    }
+    OR = {
+        owns_core_province = 112
+        112 = {
+            owner = {
+                alliance_with = ROOT
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_110_trigger = {
+    has_country_flag = ARB_china_trade_flag
+    if = {
+        limit = {
+            has_saved_event_target = EmperorOfChina
+        }
+        OR = {
+            is_emperor_of_china = yes
+            event_target:EmperorOfChina = {
+                has_opinion = {
+                    who = ROOT
+                    value = 75
+                }
+            }
+        }
+    }
+    else = {
+        1816 = {
+            OR = {
+                country_or_non_sovereign_subject_holds = ROOT
+                owner = {
+                    has_opinion = {
+                        who = ROOT
+                        value = 75
+                    }
+                }
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_156_trigger = {
+    num_of_ports = 1
+    vu_downstream_of_india = yes
+    has_discovered = 1460
+    OR = {
+        AND = {
+            504 = {
+                has_merchant = ROOT				#Gujarat
+            }
+            1448 = {
+                has_merchant = ROOT				#Zanzibar
+            }
+        }
+        1340 = {
+            has_merchant = ROOT			#Coromandel
+        }
+    }
+    1460 = {
+        has_merchant = ROOT		#Cape of Good Hope
+    }
+    1466 = {
+        has_merchant = ROOT		#Ivory Coast
+    }
+    OR = {
+        AND = {
+            345 = {
+                has_merchant = ROOT				#Safi
+            }
+            227 = {
+                has_merchant = ROOT				#Lisbon
+            }
+        }
+        AND = {
+            345 = {
+                has_merchant = ROOT				#Safi
+            }
+            224 = {
+                has_merchant = ROOT				#Seville
+            }
+        }
+        AND = {
+            1516 = {
+                has_merchant = ROOT				#Caribbean
+            }
+            224 = {
+                has_merchant = ROOT				#Seville
+            }
+        }
+        AND = {
+            1516 = {
+                has_merchant = ROOT				#Caribbean
+            }
+            174 = {
+                has_merchant = ROOT				#Bordeaux
+            }
+        }
+        AND = {
+            1516 = {
+                has_merchant = ROOT				#Caribbean
+            }
+            1269 = {
+                has_merchant = ROOT				#English Channel
+            }
+        }
+        AND = {
+            1516 = {
+                has_merchant = ROOT				#Caribbean
+            }
+            1500 = {
+                has_merchant = ROOT				#Chesapeake Bay
+            }
+            1490 = {
+                has_merchant = ROOT				#St Lawrence
+            }
+            1284 = {
+                has_merchant = ROOT				#Irish Sea
+            }
+        }
+    }
+}
+
+vu_VDG_TRUST_ME_BRO_triggered_modifier_event_176_trigger = {
+    has_global_flag = italian_wars_global_flag
+    religion_group = christian
+    OR = {
+        AND = {
+            capital_scope = {
+                region = italy_region
+            }
+            any_country = {
+                war_with = ROOT
+                religion_group = christian
+                capital_scope = {
+                    continent = europe
+                }
+                total_development = 300				#VU Dev Doubling
+            }
+        }
+        AND = {
+            NOT = {
+                capital_scope = {
+                    region = italy_region
+                }
+            }
+            total_development = 300			#VU Dev Doubling
+            any_country = {
+                war_with = ROOT
+                capital_scope = {
+                    region = italy_region
+                }
+            }
+        }
+    }
+}
+
+########################################
+# VU French Nation Scripted Trigger    #
+# True for all VU French progression   #
+# tags, plus any French culture nation #
+# when FRA does not exist.             #
+########################################
+is_vu_VDG_ENCHANTE_french_nation = {
+    OR = {
+        tag = FRA
+        tag = BFR
+        tag = FSE
+        tag = FSR
+        tag = NPF
+        tag = OFR
+        tag = RVF
+        tag = TFR
+        AND = {
+            culture_group = french
+            NOT = { exists = FRA }
+        }
+    }
+}
+
+# Any Prussian ToR subject (replaces the retired vu_prussian_vassal).
+is_vu_prussian_subject_type = {
+    OR = {
+        is_subject_of_type = vu_prussian_lordship
+        is_subject_of_type = vu_prussian_barony
+        is_subject_of_type = vu_prussian_viscounty
+        is_subject_of_type = vu_prussian_county
+        is_subject_of_type = vu_prussian_marquisate
+        is_subject_of_type = vu_prussian_duchy
+        is_subject_of_type = vu_prussian_principality
+        is_subject_of_type = vu_prussian_kingdom
+        is_subject_of_type = vu_prussian_crown_PU
+    }
+}
+
+#VU 2026-10-15 (Modus): "a subject should not see any alternative reforms until it becomes independent".
+#Used in the potential of every non-subject reform in each government's FIRST reform level (Power Structure):
+#a locked country only keeps the reform it already holds. Exceptions = subjects that govern themselves:
+#tributaries and Japanese daimyos. The 1215 baronial coalition (members AND head) IS locked - rebels keep
+#their held (independent) reform only.
+vu_is_tier1_locked_subject = {
+    OR = {
+        AND = {
+            is_subject = yes
+            NOT = {
+                OR = {
+                    is_subject_of_type = tributary_state
+                    is_subject_of_type = vu_imperial_tributary_state
+                    is_subject_of_type = nahuatl_tributary
+                    is_subject_of_type = daimyo_vassal
+                    is_subject_of_type = vu_daimyo_barony_vassal
+                    is_subject_of_type = vu_daimyo_viscounty_vassal
+                    is_subject_of_type = vu_daimyo_county_vassal
+                    is_subject_of_type = vu_daimyo_marquisate_vassal
+                    is_subject_of_type = vu_daimyo_duchy_vassal
+                    is_subject_of_type = vu_daimyo_principality_vassal
+                }
+            }
+        }
+        #the 1215 baronial coalition HEAD (Norfolk) - independent only so it can lead the First Barons' War;
+        #Modus 2026-10-15: "Norfolk is a subject earldom, it shouldn't see anything else".
+        any_subject_country = { is_subject_of_type = vu_baronial_coalition_member }
+    }
+}
+
+#VU 2026-10-15 (Modus): "borough reforms should only be seen by actual borough govs" - the republican
+#rank ladder (outpost..commonwealth, NOT the Swiss canton ladder) is visible only to countries already on it.
+vu_on_rep_rank_ladder = {
+    OR = {
+        has_reform = vu_rep_outpost_reform
+        has_reform = vu_rep_parish_reform
+        has_reform = vu_rep_settlement_reform
+        has_reform = vu_rep_village_reform
+        has_reform = vu_rep_borough_reform
+        has_reform = vu_rep_town_reform
+        has_reform = vu_rep_city_state_reform
+        has_reform = vu_rep_metropolitan_reform
+        has_reform = vu_rep_capital_territory_reform
+        has_reform = vu_rep_territory_reform
+        has_reform = vu_rep_province_reform
+        has_reform = vu_rep_state_reform
+        has_reform = vu_rep_commonwealth_reform
+        has_reform = vu_unlocked_rep_outpost_reform
+        has_reform = vu_unlocked_rep_parish_reform
+        has_reform = vu_unlocked_rep_settlement_reform
+        has_reform = vu_unlocked_rep_village_reform
+        has_reform = vu_unlocked_rep_borough_reform
+        has_reform = vu_unlocked_rep_town_reform
+        has_reform = vu_unlocked_rep_city_state_reform
+        has_reform = vu_unlocked_rep_metropolitan_reform
+        has_reform = vu_unlocked_rep_capital_territory_reform
+        has_reform = vu_unlocked_rep_territory_reform
+        has_reform = vu_unlocked_rep_province_reform
+        has_reform = vu_unlocked_rep_state_reform
+        has_reform = vu_unlocked_rep_commonwealth_reform
+    }
+}
+
+
+#VU 2026-10-15 (Modus): who may hold Table-of-Ranks subjects. Normally the vu_has_ToR_subjects government attribute;
+# the Knights Hospitaller (KNI, monastic_order_reform) are added because they really granted noble fiefs
+# (Rhodes: Vignolo de' Vignoli 1306, Lardos "in feudum nobile" 1325). TEU/LIV added with their Ordensstaat ladder.
+# Templars (KNT) deliberately excluded: never a sovereign state with vassals.
+vu_can_hold_ToR_subjects = {
+    OR = {
+        has_government_attribute = vu_has_ToR_subjects
+        AND = { tag = KNI has_reform = monastic_order_reform }
+        AND = { OR = { tag = TEU tag = LIV } has_reform = monastic_order_reform } #VU 2026-10-15: Teutonic + Livonian Orders - own Ordensstaat ladder (vu_teutonic_subjects.txt)
+    }
+}
+
+
+#VU 2026-10-16 (Modus): a realm whose own vassals follow the CRUSADER ladder - any crusader rank reform, or the
+# Hospitallers (KNI, monastic_order_reform). Used by the crusader branches of the vu_create_ToR_* effects.
+vu_is_crusader_overlord = {
+    OR = {
+        has_reform = vu_christian_crusader_lordship_reform
+        has_reform = vu_unlocked_christian_crusader_lordship_reform
+        has_reform = vu_christian_crusader_barony_reform
+        has_reform = vu_unlocked_christian_crusader_barony_reform
+        has_reform = vu_christian_crusader_county_reform
+        has_reform = vu_unlocked_christian_crusader_county_reform
+        has_reform = vu_christian_crusader_march_reform
+        has_reform = vu_unlocked_christian_crusader_march_reform
+        has_reform = vu_christian_crusader_principality_reform
+        has_reform = vu_unlocked_christian_crusader_principality_reform
+        has_reform = vu_christian_crusader_kingdom_reform
+        has_reform = vu_unlocked_christian_crusader_kingdom_reform
+        AND = { tag = KNI has_reform = monastic_order_reform }
+    }
+}
+
+#VU 2026-12: "Call Relevant Subjects" - which subjects the button picks. Scope: the subject. ROOT: the overlord.
+#The event ranks eligible subjects by distance; there is no development bypass.
+vu_call_subject_is_relevant = {
+	is_subject_of = ROOT
+	NOT = { OR = { # Tributaries are never included in the batch call.
+		is_subject_of_type = tributary_state
+		is_subject_of_type = nahuatl_tributary
+		is_vu_ToR_tributary_subject_type = yes
+		is_subject_of_type = vu_turkish_tributary_beylik_vassal
+	} }
+	NOT = { war_with = ROOT }
+	NOT = { liberty_desire = 50 }
+	NOT = { is_in_war = { attackers = ROOT } }	#already fighting on our side
+	NOT = { is_in_war = { defenders = ROOT } }
+}
+
+vu_call_subject_wave_ready = {
+	OR = {
+		NOT = { has_country_flag = vu_call_wave_cooldown }
+		had_country_flag = { flag = vu_call_wave_cooldown days = 180 }
+	}
+}
+
+#VU 2026-12: Subject Levies - a loyal subject that is not fighting in its overlord's war. Scope: subject. ROOT: overlord.
+vu_subject_levy_eligible = {
+	NOT = { war_with = ROOT }
+	NOT = { liberty_desire = 50 }
+	NOT = { is_in_war = { attackers = ROOT } }
+	NOT = { is_in_war = { defenders = ROOT } }
+}

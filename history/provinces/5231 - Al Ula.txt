@@ -1,0 +1,38 @@
+#5231 - Al Ula
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Al-`Ula"			#Also Dedan
+is_city = yes
+
+#Province Culture
+culture = hejazi_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = horses			#mid level city here, and somewhat large for the region actually, so cloth might work. Also a major stop on the incense road, so spices could work too, but going with livestock for now
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY               #Ayyubid Sultanate; Transjordanian fortress under al-Adil's direct control
+controller = AYY
+add_core = AYY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 			#More dev might be ideal, but I want to keep Arabia generally low dev, and represent all the historical divisions, so a few regions (mostly NW and SE corners) get slightly lower dev than maybe thry should at this point
+base_production = 3 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MDA controller = MDA add_core = MDA } # Medina territorial lands - By San Felipe

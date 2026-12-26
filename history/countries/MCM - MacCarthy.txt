@@ -1,0 +1,125 @@
+#MCM - MacCarthy
+government = monarchy
+add_government_reform = vu_irish_petty_kingdom_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_irish_culture #Was irish
+add_accepted_culture = gallgaidheil			#The distinction between Gallgael and Gael was minimal by the 15th century, if not much sooner, but Ive already recieved multiple requests for this subculture, so give the people that for which they clamour...
+religion = catholic
+capital = 4378	# Kingdom of Desmond
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR MACCARTHY (MCM)
+#==========================================================
+
+#---CHRONOLOGICAL RIVALRY LIFESPANS---
+
+1177.10.18 = { #Speculative grant of Cork / Anglo-Norman marcher invasion opens total war
+    historical_rival = ENG #Kingdom of England / Lordship of Ireland
+}
+
+1178.1.1 = { #Expulsion from Cashel / Unquenchable provincial blood feud with the O'Briens
+    historical_rival = MUN #Munster / O'Brien
+}
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    #---NOTE: TANISTRY IS CONFIGURED AS THE BASE REFORM AT THE TOP OF FILE OR MOD FILE POOL---
+    government_rank = 8 #Kingdom
+
+    #Ruler: Dermot mac Donal MacCarthy (Diarmaid Cnaimhneach / King of Desmond)
+    monarch = {
+        name = "Diarmaid I"
+        dynasty = "MacCarthy"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+
+    #Queen Consort: Sadhbh Ní Conchobhair (Princess of Connacht)
+    queen = {
+        country_of_origin = CNN #---INTEGRATED MECHANICAL ORIGIN TOKEN---
+        name = "Sadhbh"
+        dynasty = "O'Connor" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1182.1.1
+        death_date = 1242.1.1
+        female = yes
+        adm = 3
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: Fineen mac Dermot MacCarthy (The future King Fineen / Hero of Callann)
+    heir = {
+        name = "Fínghin"
+        monarch_name = "Fínghin I"
+        dynasty = "MacCarthy" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1205.1.1 #We have burger all - Prussia
+        death_date = 1261.7.23
+        claim = 100
+        adm = 3
+        dip = 2
+        mil = 5
+    }
+}
+
+
+#---LATER TIMELINE ADJUSTMENTS---
+
+1261.7.23 = { #Battle of Callann / Encirclement broken and old Gaelic bounds re-established
+    remove_historical_rival = MUN
+    historical_rival = IRE #Anglo-Ireland / Focus shifts to pushing back the Dublin Pale
+}
+
+1283.1.1 = { #Death of Donal Ruadh / Title is compressed but Tanistry reform stays intact
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 7 #Principality
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = IRE
+
+    #Ruler: Donal Mór MacCarthy Reagh (Prince of Carbery / MacCarthy Dynasty Head)
+    monarch = {
+        name = "Domhnall II"
+        dynasty = "MacCarthy"
+        birth_date = 1398.1.1
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+
+    #Queen Consort: Johanna FitzGerald (Daughter of the Earl of Desmond)
+    queen = {
+        country_of_origin = IRE #---INTEGRATED MECHANICAL ORIGIN TOKEN---
+        name = "Johanna"
+        dynasty = "FitzGerald" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1412.1.1
+        death_date = 1475.1.1
+        female = yes
+        adm = 3
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: Dermot an Dúna MacCarthy (Dermot of the Fortress / Builder of Blarney Castle)
+    heir = {
+        name = "Diarmaid"
+        monarch_name = "Diarmaid III"
+        dynasty = "MacCarthy" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1422.1.1
+        death_date = 1494.1.1
+        claim = 95
+        adm = 5
+        dip = 4
+        mil = 3
+    }
+}

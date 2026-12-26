@@ -1,0 +1,52 @@
+namespace = vu_castile_union
+
+########################################################################################
+# VU - THE UNION OF THE CROWNS, 1230 (Darth Modus, 2026-11-04)
+# Alfonso IX of Leon died on 24 September 1230 leaving Leon to his daughters Sancha and Dulce; their mother Teresa and
+# Ferdinand III's mother Berenguela agreed at Benavente (December 1230) that the girls would renounce for a pension, and
+# Ferdinand became King of Castile and Leon. The CAS-LON personal union in history/diplomacy/Iberian_alliances.txt was
+# moved to 1444 (dated links after the start never apply), so in a 1215 game nothing joined the crowns - until now.
+# Leon's own subjects (Asturias, Badajoz, Galicia...) pass to Castile with it, as in the 1444 setup.
+########################################################################################
+
+country_event = {
+	id = vu_castile_union.1
+	title = vu_castile_union.1.t
+	desc = vu_castile_union.1.d
+	picture = vu_castile_union_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		is_year = 1230
+		NOT = { is_year = 1260 }
+		tag = CAS
+		is_subject = no
+		exists = LON
+		LON = {
+			is_subject = no
+			NOT = { war_with = ROOT }
+		}
+	}
+
+	option = { # Ferdinand III, King of Castile and Leon (historical - the AI always takes it)
+		name = vu_castile_union.1.a
+		ai_chance = { factor = 100 }
+		LON = {
+			every_subject_country = {
+				grant_independence = yes
+				ROOT = { create_subject = { subject_type = vu_spanish_crown_PU who = PREV } }
+			}
+		}
+		create_subject = { subject_type = vu_spanish_crown_PU who = LON }
+		add_prestige = 25
+		set_country_flag = vu_castile_and_leon_united
+	}
+	option = { # Leave Leon to the infantas (what-if)
+		name = vu_castile_union.1.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+		add_legitimacy = -5
+	}
+}

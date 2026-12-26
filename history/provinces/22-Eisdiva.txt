@@ -1,0 +1,46 @@
+#22 - Eisdiva
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hamar"
+is_city = yes
+
+#Province Culture
+culture = norwegian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BGR
+controller = BGR
+add_core = BGR
+
+#Claimants
+add_core = AKE
+add_core = NOR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1440.1.1 = {
+	owner = NOR
+	controller = NOR
+	add_core = NOR
+}

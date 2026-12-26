@@ -1,0 +1,212 @@
+##########################################################################################
+# VU 2026-10-28 - SULAWESI 1215: later polities are founded by event (Debatable Lands pattern).
+# .1 = notice to the new polity (visible). .10+ = hidden founding events, scheduled once at a 1215 start
+# by vu_schedule_sulawesi_polities. A founding only takes land that is still EMPTY.
+##########################################################################################
+namespace = vu_cel_spawn
+
+country_event = {
+	id = vu_cel_spawn.1
+	title = vu_cel_spawn.1.t
+	desc = { trigger = { tag = MKS } desc = vu_cel_spawn.1.d_MKS }
+	desc = { trigger = { tag = LUW } desc = vu_cel_spawn.1.d_LUW }
+	desc = { trigger = { tag = BNE } desc = vu_cel_spawn.1.d_BNE }
+	desc = { trigger = { tag = BTN } desc = vu_cel_spawn.1.d_BTN }
+	desc = { trigger = { tag = SPP } desc = vu_cel_spawn.1.d_SPP }
+	desc = { trigger = { tag = WJO } desc = vu_cel_spawn.1.d_WJO }
+	picture = { trigger = { tag = MKS } picture = VU_CEL_MKS_FOUNDED_eventPicture }
+	picture = { trigger = { tag = LUW } picture = VU_CEL_LUW_FOUNDED_eventPicture }
+	picture = { trigger = { tag = BNE } picture = VU_CEL_BNE_FOUNDED_eventPicture }
+	picture = { trigger = { tag = BTN } picture = VU_CEL_BTN_FOUNDED_eventPicture }
+	picture = { trigger = { tag = SPP } picture = VU_CEL_SPP_FOUNDED_eventPicture }
+	picture = { trigger = { tag = WJO } picture = VU_CEL_WJO_FOUNDED_eventPicture }
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cel_spawn.1.a
+	}
+}
+
+province_event = { #MKS founded 1300.1.1
+	id = vu_cel_spawn.10
+	title = vu_cel_spawn.10.t
+	desc = vu_cel_spawn.10.d
+	picture = VU_CEL_MKS_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_cel_spawn.1
+
+	trigger = {
+		NOT = { exists = MKS }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_cel_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 641 province_id = 4797 }
+			}
+			change_native_size = -100
+			add_core = MKS
+			cede_province = MKS
+		}
+		MKS = {
+			change_religion = animism #Islam only in 1605
+			add_government_reform = plutocratic_reform
+			set_government_rank = 4
+			country_event = { id = vu_cel_spawn.1 }
+		}
+	}
+}
+
+province_event = { #LUW founded 1300.1.1
+	id = vu_cel_spawn.11
+	title = vu_cel_spawn.10.t
+	desc = vu_cel_spawn.10.d
+	picture = VU_CEL_LUW_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_cel_spawn.1
+
+	trigger = {
+		NOT = { exists = LUW }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_cel_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 2715 }
+			}
+			change_native_size = -100
+			add_core = LUW
+			cede_province = LUW
+		}
+		LUW = {
+			country_event = { id = vu_cel_spawn.1 }
+		}
+	}
+}
+
+province_event = { #BNE founded 1330.1.1
+	id = vu_cel_spawn.12
+	title = vu_cel_spawn.10.t
+	desc = vu_cel_spawn.10.d
+	picture = VU_CEL_BNE_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_cel_spawn.1
+
+	trigger = {
+		NOT = { exists = BNE }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_cel_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 4795 province_id = 4798 province_id = 8611 }
+			}
+			change_native_size = -100
+			add_core = BNE
+			cede_province = BNE
+		}
+		BNE = {
+			country_event = { id = vu_cel_spawn.1 }
+		}
+	}
+}
+
+province_event = { #BTN founded 1332.1.1
+	id = vu_cel_spawn.13
+	title = vu_cel_spawn.10.t
+	desc = vu_cel_spawn.10.d
+	picture = VU_CEL_BTN_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_cel_spawn.1
+
+	trigger = {
+		NOT = { exists = BTN }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_cel_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 2716 province_id = 4796 province_id = 5439 province_id = 5440 }
+			}
+			change_native_size = -100
+			add_core = BTN
+			cede_province = BTN
+		}
+		BTN = {
+			country_event = { id = vu_cel_spawn.1 }
+		}
+	}
+}
+
+province_event = { #SPP founded 1350.1.1
+	id = vu_cel_spawn.14
+	title = vu_cel_spawn.10.t
+	desc = vu_cel_spawn.10.d
+	picture = VU_CEL_SPP_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_cel_spawn.1
+
+	trigger = {
+		NOT = { exists = SPP }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_cel_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 8613 }
+			}
+			change_native_size = -100
+			add_core = SPP
+			cede_province = SPP
+		}
+		SPP = {
+			country_event = { id = vu_cel_spawn.1 }
+		}
+	}
+}
+
+province_event = { #WJO founded 1400.1.1
+	id = vu_cel_spawn.15
+	title = vu_cel_spawn.10.t
+	desc = vu_cel_spawn.10.d
+	picture = VU_CEL_WJO_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_cel_spawn.1
+
+	trigger = {
+		NOT = { exists = WJO }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_cel_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 8612 }
+			}
+			change_native_size = -100
+			add_core = WJO
+			cede_province = WJO
+		}
+		WJO = {
+			country_event = { id = vu_cel_spawn.1 }
+		}
+	}
+}
+

@@ -1,0 +1,38 @@
+#4258 - Onega
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ust-Onega"
+is_city = yes
+
+#Province Culture
+culture = novgorodian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = herbs 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOV 
+controller = NOV
+add_core = NOV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1 
+base_manpower = 1 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10

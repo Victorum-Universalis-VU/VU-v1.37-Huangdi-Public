@@ -1,0 +1,50 @@
+#DRK - Drikung
+#VU 2026-10-28 - Tibet 1215 tag.
+
+graphical_culture = asiangfx
+
+color = { 120 90 160 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = {
+	"Jigten Sumgon #0" = 40
+	"Tsangpa #0" = 40
+	"Sonam Drakpa #0" = 40
+	"Dorje Gyalpo #0" = 20
+	"Chenga Drakpa Jungne #0" = 20
+	"Tsamche Drakpa Sonam #0" = 20
+	"Dorje Rinchen #0" = 20
+	"Rinchen Gyaltsen #0" = 20
+	"Chokyi Gyalpo #0" = 20
+	"Nyerpa #0" = 20
+}
+
+leader_names = {
+	Kyura Drikung Gompa Dorje Rinchen Drakpa Sonam Gyaltsen Chokyi Tsondru Yeshe Jungne Namkha Lodro Tashi Phuntsok Tenzin Kunga Ngawang Jampa Thupten
+}
+
+ship_names = {
+	"Lhasa" "Sakya" "Drikung" "Tsang" "Yarlung" "Kailash" "Manasarovar" "Tsangpo" "Namtso" "Yamdrok" "Chomolungma" "Garuda" "Snow Lion" "Dorje" "Padma" "Tara" "Manjushri" "Avalokita" "Vajrapani" "Ratna"
+}

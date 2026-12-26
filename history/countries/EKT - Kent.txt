@@ -1,0 +1,127 @@
+#EKT - Kent
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was estuary_english (accents are province modifiers now)
+add_accepted_culture = english
+religion = catholic
+capital = 235 # Kent
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR KENT
+#==========================================================
+
+#---CHRONOLOGICAL RIVALRY LIFESPANS---
+
+1214.9.29 = { #Post-Bouvines baronial conspiracy / Radical rebel front opens against the Crown
+    historical_rival = ENG #Kingdom of England
+}
+
+1214.9.30 = { #Post-Bouvines baronial conspiracy / Radical rebel front opens against the Crown
+    historical_rival = PEM #Kingdom of England
+}
+
+1214.10.1 = { #Post-Bouvines baronial conspiracy / Radical rebel front opens against the Crown
+    historical_rival = CST #County Palatine of Chester
+}
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    add_government_reform = vu_eng_earldom_reform
+    government_rank = 4
+
+    #Ruler: Hubert de Burgh (Reigning as Count/Justiciar of Kent / Later 1st Earl of Kent)
+    monarch = {
+        name = "Hubert I"
+        dynasty = "de Burgh"
+        birth_date = 1170.1.1
+        adm = 4
+        dip = 4
+        mil = 5
+    }
+
+    #Queen Consort: Beatrice de Warrenne (First wife of Hubert de Burgh)
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (England)---
+        name = "Beatrice"
+        dynasty = "de Warrenne" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1175.1.1
+        death_date = 1214.12.18
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: John de Burgh (Hubert's eldest son and hereditary successor)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "de Burgh" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1210.1.1
+        death_date = 1274.12.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+
+
+#---LATER TIMELINE ADJUSTMENTS---
+
+1337.5.24 = { #Outbreak of the Hundred Years' War / Titles pass back to the central Crown network
+    remove_historical_rival = CST
+    remove_historical_rival = PEM
+    remove_historical_rival = ENG
+    historical_rival = FRA #Focus shifts completely to destroying the French Capetians
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #---REDUNDANT GOVERNMENT ENTRIES REMOVED---
+
+    #Active 1444 Timeline Rivalries
+    historical_rival = FRA
+
+    #Ruler: William Neville, 1st Earl of Kent (Lord Fauconberg / Veteran Commander)
+    monarch = {
+        name = "William I"
+        dynasty = "Neville"
+        birth_date = 1405.1.1
+        adm = 3
+        dip = 4
+        mil = 5
+    }
+
+    #Queen Consort: Joan Fauconberg (Hereditary Heiress of the Fauconberg estates)
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (England)---
+        name = "Joan"
+        dynasty = "Fauconberg" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1406.1.1
+        death_date = 1490.1.1
+        female = yes
+        adm = 4
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Thomas Neville (The 'Bastard of Fauconberg' / Aggressive Yorkist naval commander)
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "Neville" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1429.1.1
+        death_date = 1471.9.22
+        claim = 85
+        adm = 2
+        dip = 2
+        mil = 5
+    }
+}

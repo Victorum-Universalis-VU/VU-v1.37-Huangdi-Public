@@ -1,0 +1,83 @@
+#OGV - Clan Ogilvy
+government = monarchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = celtic_highland_scottish_culture
+capital = 253 #Angos / Forfarshire Core Base
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Subject clan under the Earls of Angus / Scottish Crown
+    add_government_reform = vu_highland_clan_reform
+    government_rank = 1 # Clan Tier
+
+    historical_rival = BRC # Clan Bruce / Lowland powerhouse competitor for northern influence
+    historical_rival = RLL # Russell / Competitive northeastern regional minor power
+    historical_friend = SCO # Kingdom of Scotland / Sovereign lord and protector
+
+    monarch = {
+        name = "Gillebride"
+        monarch_name = "Gillebride I"
+        dynasty = "Ogilvy"
+        birth_date = 1170.1.1
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Gilbert"
+        monarch_name = "Gilbert I"
+        dynasty = "Ogilvy"
+        birth_date = 1202.1.1
+        death_date = 1260.4.12
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Gillebride Ogilvy"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 Alignment: Subject clan holding ancestral Forfarshire estates
+
+    historical_rival = RLL # Russell / Bloody centuries-long feud over northeastern estate rights
+    historical_friend = SCO # Kingdom of Scotland / Core royal dynastic alignment
+
+    monarch = {
+        name = "Walter"
+        monarch_name = "Walter I"
+        dynasty = "Ogilvy"
+        birth_date = 1395.4.12
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Alexander"
+        monarch_name = "Alexander I"
+        dynasty = "Ogilvy"
+        birth_date = 1422.1.1
+        death_date = 1471.7.19
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Angus Clan Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

@@ -1,0 +1,46 @@
+#7279 - Transdniestria
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dubossary"
+is_city = yes
+
+#Province Culture
+culture = cuman			#Note, again, might actually be romanian orthodox
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BR1
+controller = BR1			#Note this is an interesting case, as it appears Moldovia also had strong claim on the region, possible even owned it, but I'm not doing an exclave without better and more reliable evidence.
+add_core = BR1
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = ZAZ
+	controller = ZAZ
+	add_core = ZAZ
+	remove_core = BR1
+	culture = cossack
+	#Claimants
+	add_core = MOL
+} #Crimea cedes Yedisan area to Lithuania in exchange for an alliance against the Great Horde, who was threatening the Khanate's existance. Giving it to Kiev rather than Lithuania for obvious reasons.

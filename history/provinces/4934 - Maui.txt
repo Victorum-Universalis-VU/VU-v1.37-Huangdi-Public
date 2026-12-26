@@ -1,0 +1,38 @@
+#4934 - Maui
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lahaina"
+is_city = yes
+
+#Province Culture
+culture = hawaiian
+
+#Province Religion
+religion = manaist
+
+#Province Trade Goods
+trade_goods = sugar
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = MAU
+owner = MAU
+controller = MAU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+#Resources
+latent_trade_goods = {
+    rubber
+}

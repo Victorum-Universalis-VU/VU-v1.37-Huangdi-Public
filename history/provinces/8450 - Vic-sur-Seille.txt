@@ -1,0 +1,33 @@
+#8450 - Vic-sur-Seille
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vic-sur-Seille"
+is_city = yes
+
+#Province Culture
+culture = lorraine_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LOR
+controller = LOR
+add_core = LOR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 2
+base_manpower = 1

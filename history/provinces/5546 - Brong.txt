@@ -1,0 +1,33 @@
+#5546 - Brong
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Brong"
+
+#Province Culture
+culture = brong 
+
+#Province Religion
+religion = akom #Fetishism
+
+#Province Trade Goods
+trade_goods = coffee #Kola nuts
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BON
+controller = BON
+add_core = BON
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2
+base_manpower = 2 

@@ -1,0 +1,41 @@
+#3631 - Farkhar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Farkhar"
+is_city = yes
+
+#Province Culture
+culture = tajik
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = salt		#Salt mountains of exceeding salt quality
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = AFG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

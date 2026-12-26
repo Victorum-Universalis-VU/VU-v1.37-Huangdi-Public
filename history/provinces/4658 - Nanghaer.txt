@@ -1,0 +1,54 @@
+#4658 - Nanghaer
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nangha'er"
+is_city = yes
+
+#Province Culture
+culture = nivkh
+
+#Province Religion
+religion = saman
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = JIN
+add_core = NVK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 1
+native_hostileness = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = NVK
+	controller = NVK
+	remove_core = JIN
+	remove_core = KHA
+} # VU revert to 1444 - DM

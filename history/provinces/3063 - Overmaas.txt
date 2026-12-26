@@ -1,0 +1,46 @@
+#3063 - Roermond
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Roermond"
+
+#Province Culture
+culture = ger_limburgish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEL
+controller = GEL
+add_core = GEL
+
+#Claimants
+add_core = LBG
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 		#On the banks of the Meuse. Recently joined the Hansa and was an important economic center.
+base_production = 4
+base_manpower = 2 
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

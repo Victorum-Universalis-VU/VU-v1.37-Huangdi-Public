@@ -1,0 +1,44 @@
+#7185 - Agutaya & Cuyo Islands
+
+#Agutaya & Cuyo Islands
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cuyo"
+
+#Province Culture
+culture = cuyonon
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: uncolonised - no polity is recorded here yet; its later state is founded by event - VU 2026-10-28)
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 8
+base_manpower = 4
+
+#Native Inhabitants (VU 2026-10-28: 1215 - stateless barangays)
+native_size = 60
+native_ferocity = 2
+native_hostileness = 4
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of the Philippines in 1215) =====
+1444.11.11 = {
+	is_city = yes
+	add_core = MAS
+	owner = MAS
+	controller = MAS
+}

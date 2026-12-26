@@ -1,0 +1,38 @@
+#82 - Westphalia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Arnsberg"
+is_city = yes
+
+#Province Culture
+culture = hannoverian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOL
+controller = KOL
+add_core = KOL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 2 
+
+#Resources
+latent_trade_goods = {
+	coal
+}

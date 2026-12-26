@@ -1,0 +1,35 @@
+#8673 - Menara
+
+#Menara
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kuala Menara"
+is_city = yes
+
+#Province Culture
+culture = malayan
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PAT
+controller = PAT
+add_core = PAT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

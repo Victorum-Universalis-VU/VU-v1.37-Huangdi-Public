@@ -1,0 +1,49 @@
+#BLK - Lubeck
+government = theocracy
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+primary_culture = holsatian
+religion = catholic
+capital = 7616 #Travemunde
+fixed_capital = 7616
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent Prince-Bishopric of Lübeck (Hochstift).
+    # Operating at your requested independent City-State / Bishopric standard (Rank 3).
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = church_of_germany_bishopric_reform
+    government_rank = 3 # Bishopric Tier
+
+    historical_rival = HSA # Lübeck (Free City) / Immediate urban merchant rival contesting the Trave estuary
+    historical_rival = HOL # Holstein / Aggressive neighboring secular comtal powerhouse threat
+    historical_friend = HLR # Holy Roman Empire / Core protective imperial legal shield and liege anchor
+
+    monarch = {
+        name = "Berthold"
+        monarch_name = "Berthold I"
+        dynasty = "von Holstein" # Sourced from regional high-noble ministerial lines
+        birth_date = 1170.1.1
+        adm = 4 # Capable administrator who secured critical diocesan properties and salt tolls
+        dip = 3
+        mil = 4 # Hardened prelate who heavily fortified the port approaches at Travemünde
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = HSA # Lübeck (Free City) / Continuous intense toll disputes and maritime friction
+    historical_friend = HLR # Holy Roman Empire / Core imperial baseline alignment status preserved
+
+    # Active historical Prince-Bishop of Lübeck in November 1444: Nikolaus II Sachau
+    monarch = {
+        name = "Nikolaus"
+        monarch_name = "Nikolaus II"
+        dynasty = "Sachau" # Historically translated to the active 1444 prelate
+        birth_date = 1385.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 5 # Masterful financial manager who rebalanced the bishopric's accounts and land registers
+        dip = 4 # Shrewd canonist and high diplomat deeply active within the Council of Basel
+        mil = 2
+    }
+}

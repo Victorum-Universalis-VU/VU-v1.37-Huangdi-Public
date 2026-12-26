@@ -1,0 +1,38 @@
+#5295 - Mardin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cizir"			#Kurdish version
+is_city = yes
+
+#Province Culture
+culture = kurdish
+
+#Province Religion
+religion = sunni			#Appears to have been dominantly Yazidi from 1300s to 1800s
+
+#Province Trade Goods
+trade_goods = sugar
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = A2Q
+controller = A2Q
+add_core = A2Q
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = BHT controller = BHT add_core = BHT }

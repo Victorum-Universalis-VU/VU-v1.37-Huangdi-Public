@@ -1,0 +1,48 @@
+#1824 - Wenzhou
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wenzhou"
+is_city = yes
+
+#Province Culture
+culture = mindong
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = chinaware
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Claimants
+add_core = WUU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 6
+center_of_trade = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = SNG
+	remove_core = WUU
+} # VU revert to 1444 - DM

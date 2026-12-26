@@ -1,0 +1,39 @@
+#7126 - Zakynthos
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zakynthos"	
+is_city = yes
+
+#Province Culture
+culture = greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = pottery		#The gold in this province was easter egg from VU... duh
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = EPI
+controller = EPI
+add_core = EPI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = CCN controller = CCN add_core = CCN } # Cephalonian territorial lands - By San Felipe
+1444.11.11 = { owner = EPI controller = EPI add_core = EPI } # Epirus territorial lands - By San Felipe

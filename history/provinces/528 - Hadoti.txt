@@ -1,0 +1,44 @@
+#528 - Hadoti
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kota"
+is_city = yes
+
+#Province Culture
+culture = rajput
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = saffron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Chahamanas of Ranthambore (Balhana, vassal of Iltutmish) - VU 2026-10-28)
+owner = RTB
+controller = RTB
+add_core = RTB
+
+#Claimants
+add_core = KTH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 9
+base_production = 9
+base_manpower = 9
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = HAD
+	controller = HAD
+	add_core = HAD
+	remove_core = RTB
+}

@@ -1,0 +1,49 @@
+#2118 - Urzhar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Urzhar"
+is_city = yes
+
+#Province Culture
+culture = dzungar
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KNL
+controller = KNL
+add_core = KNL
+
+#Claimants
+add_core = OIR
+add_core = ZUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = OIR
+	controller = OIR
+	remove_core = KNL
+} # VU revert to 1444 - DM

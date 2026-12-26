@@ -1,0 +1,59 @@
+#AET - Aeta
+
+graphical_culture = polynesiangfx #asiangfx
+
+color = { 218  129  183 }
+
+historical_idea_groups = {
+	trade_ideas
+	humanist_ideas
+	indigenous_ideas
+	plutocracy_ideas
+	light_ship_ideas
+	religious_ideas
+	health_ideas
+	defensive_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = { #VU 2026-10-29: Aeta/Sambal - figures of the Zambales-Pinatubo-Arayat oral tradition (Apo Namalyari, Aring Sinukuan); no Aeta chiefs are recorded (replaces a copied Panay/Madja-as list)
+	"Namalyari #0" = 30
+	"Sinukuan #0" = 30
+}
+
+leader_names = {
+	Agung
+	Batara
+	Bima
+	Elok
+	Karna
+	Rimba
+	Saleh
+	Satria
+	Sentosa
+	Yuda
+}
+
+ship_names = {
+	Kulassein Pangutaran Panducan Marunggas Cap
+	Laparan Dammail Lapac Siasi Lungus Tapul 
+	Cabingaan Julu Pata Kalingalan Capual Bangalao
+	Simsa Balanguingle Bucutua Suluan
+}
+
+army_names = {
+	"Hukbo ng $PROVINCE$"
+}
+fleet_names = {
+	"Hukbong Dagat ng $PROVINCE$"
+}

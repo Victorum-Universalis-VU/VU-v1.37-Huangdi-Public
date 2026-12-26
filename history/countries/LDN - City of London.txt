@@ -1,0 +1,34 @@
+#LDN - City of London
+#VU 2026-10-14 (Darth Modus). The City had governed itself as a commune since 1191, with a mayor from
+#c.1189 (Henry Fitz-Ailwin); King John's charter of 1215 let the citizens elect their mayor every year,
+#and Magna Carta (cl.13) confirmed London's ancient liberties. In May 1215 the Londoners opened their gates
+#and their money to the rebel barons - the turning point that brought John to Runnymede - and London was
+#the rebels' base for the whole war (Prince Louis was received there in 1216). After the Treaty of
+#Lambeth (Sept 1217) it returned to the King's peace. 1444: London is England's again (province reverts).
+government = republic
+add_government_reform = vu_rep_borough_reform
+government_rank = 4 #City / County Corporate (the City also held the shrievalty of Middlesex)
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was cockney (accents are province modifiers now)
+capital = 236 #London
+fixed_capital = 236
+
+1215.5.3 = {
+    historical_rival = ENG #King John - the City sided with the rebel barons
+    #Serlo le Mercer, Mayor of London (mayor five times in the 1210s; negotiated with the barons in 1215).
+    #Succeeded later in 1215 by William Hardel, the only mayor among the twenty-five sureties of Magna Carta.
+    monarch = {
+        name = "Serlo"
+        monarch_name = "Serlo I"
+        dynasty = "le Mercer"
+        birth_date = 1170.1.1 #not recorded
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+}
+1217.9.12 = { #Treaty of Lambeth - London returns to the King's peace
+    remove_historical_rival = ENG
+}

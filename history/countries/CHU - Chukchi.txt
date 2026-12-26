@@ -1,0 +1,20 @@
+#CHU - Chukchi
+government = tribal
+add_government_reform = siberian_tribe
+government_rank = 6 #Chiefdom
+primary_culture = kamchatkan
+religion = siberian
+technology_group = nomad_group
+capital = 1035
+
+
+1444.11.11 = {
+	capital = 2440		#VU merge: capital moved to an owned province (was 1035, held by None)
+	monarch = {
+		name = "Native Council"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}

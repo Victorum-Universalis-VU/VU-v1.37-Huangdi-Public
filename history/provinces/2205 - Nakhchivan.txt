@@ -1,0 +1,42 @@
+#2205 - Nakhchivan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nakhchevani"
+is_city = yes
+
+#Province Culture
+culture = armenian
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = ARM 
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4 
+base_manpower = 4 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1402.1.1 = { owner = QAR controller = QAR add_core = QAR }
+1435.1.1 = { revolt_risk = 10 }

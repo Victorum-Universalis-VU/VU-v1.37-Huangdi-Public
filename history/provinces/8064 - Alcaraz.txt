@@ -1,0 +1,45 @@
+#8064 - Alcaraz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alcaraz"
+is_city = yes
+
+#Province Culture
+culture = castillian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TLD
+controller = TLD
+add_core = TLD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1350.1.1 = {
+    add_core = CAS
+}
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = CAS
+}

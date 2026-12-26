@@ -1,0 +1,41 @@
+#3628 - Shighnan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Shighnan"
+is_city = yes
+
+#Province Culture
+culture = pamiri
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = gems		#prime site for Ruby mines, known since ancient times
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = AFG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 3
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = BDK controller = BDK add_core = BDK }

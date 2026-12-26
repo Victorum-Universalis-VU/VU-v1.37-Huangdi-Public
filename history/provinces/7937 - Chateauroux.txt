@@ -1,0 +1,36 @@
+#7937 - Chateauroux
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Châteauroux"
+is_city = yes
+
+#Province Culture
+culture = cosmopolitan_french
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = tin #Central Fr*nce is rather rich in Tin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = BER
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

@@ -1,0 +1,66 @@
+# VU 2026-12: 1215 subjects among Sphinxy's new tags (see vu_dev_notes/1215_new_tags.md)
+
+dependency = {
+	subject_type = tusi_chiefdom #VU 2026-12: back on Sphinxy's Tusi, now a ToR type
+	first = SNG
+	second = BOZ
+	start_date = 1215.1.1
+	end_date = 1279.3.19
+}
+
+dependency = {
+	subject_type = tusi_chiefdom #VU 2026-12: back on Sphinxy's Tusi, now a ToR type
+	first = SNG
+	second = SHX
+	start_date = 1215.1.1
+	end_date = 1279.3.19
+}
+
+dependency = {
+	subject_type = tusi_chiefdom #VU 2026-12: back on Sphinxy's Tusi, now a ToR type
+	first = SNG
+	second = SZI
+	start_date = 1215.1.1
+	end_date = 1279.3.19
+}
+
+dependency = {
+	subject_type = tusi_chiefdom #VU 2026-12: back on Sphinxy's Tusi, now a ToR type
+	first = SNG
+	second = YOU
+	start_date = 1215.1.1
+	end_date = 1279.3.19
+}
+
+dependency = {
+	subject_type = tusi_chiefdom #VU 2026-12: back on Sphinxy's Tusi, now a ToR type
+	first = SNG
+	second = YGS
+	start_date = 1215.1.1
+	end_date = 1279.3.19
+}
+
+dependency = {
+	subject_type = tusi_chiefdom #VU 2026-12: back on Sphinxy's Tusi, now a ToR type
+	first = SNG
+	second = SIG
+	start_date = 1215.1.1
+	end_date = 1279.3.19
+}
+
+dependency = {
+	subject_type = tusi_chiefdom #VU 2026-12: back on Sphinxy's Tusi, now a ToR type
+	first = SNG
+	second = WMG
+	start_date = 1215.1.1
+	end_date = 1253.12.1
+}
+
+# Chudasamas of Junagadh, feudatories of the Chaulukya / Vaghela kings of Gujarat
+dependency = {
+	subject_type = vu_hindu_samanta
+	first = GUJ
+	second = JGD
+	start_date = 1215.1.1
+	end_date = 1299.1.1
+}

@@ -1,0 +1,113 @@
+estate_army_officers = {
+	icon = 10
+	
+	trigger = {
+		vu_has_chinese_estates = yes	#VU 2026-12: Korea uses its own estates
+	}
+	
+	# These scale with loyalty & power
+	country_modifier_happy = {
+		has_banners = yes	
+		drill_gain_modifier = 0.10
+		army_tradition = 1
+		yearly_army_professionalism = 0.01	
+		siege_ability = 0.05
+		defensiveness = 0.05
+		yearly_corruption = 0.10
+		estate_aristocracy_loyalty_modifier = -0.10
+		estate_peasantry_loyalty_modifier = -0.10
+		estate_temple_loyalty_modifier = -0.10
+		eunuchs_loyalty_modifier = -0.10
+	}
+	country_modifier_neutral = {
+		has_banners = yes
+		drill_gain_modifier = 0.05
+		army_tradition = 0.5
+		siege_ability = 0.025
+		yearly_corruption = 0.15
+		estate_aristocracy_loyalty_modifier = -0.05
+		estate_peasantry_loyalty_modifier = -0.025
+		estate_temple_loyalty_modifier = -0.025
+	}	
+	country_modifier_angry = {
+		has_banners = yes
+		yearly_army_professionalism = -0.025
+		drill_gain_modifier = -0.10
+		army_tradition = -1
+		siege_ability = -0.10
+		defensiveness = -0.10
+		general_cost = 0.10
+		yearly_corruption = 0.20
+		global_unrest = 2
+	}
+
+	land_ownership_modifier = {
+	}
+	
+	province_independence_weight = {
+		factor = 1
+	}
+	
+	# Influence modifiers
+	base_influence = 10
+	influence_modifier = {	
+		desc = EST_HIGH_DEVELOPMENT_PROVINCE
+		trigger = {
+			any_owned_province = {
+				development = 30
+			}
+		}
+		influence = 5
+	}
+	influence_modifier = {
+		desc = EST_VAL_OTHER_ESTATE_IN_POWER
+		trigger = {
+			OR = {
+				has_disaster = estate_nobility_disaster
+				has_disaster = estate_church_disaster
+				has_disaster = estate_brahmins_disaster
+				has_disaster = estate_jains_disaster
+			}
+		}	
+		influence = -40
+	}
+	
+	privileges = {
+	    estate_army_officers_land_rights_privilege
+		estate_army_officers_hereditary_service_privilege
+		estate_army_officers_military_examination_privilege
+		estate_army_officers_inspect_provincial_garrisons_privilege
+		estate_army_officers_mercantile_commission_privilege
+		estate_army_officers_promote_mongol_officers_privilege		
+		estate_army_officers_mongol_garrisons_privilege
+		estate_army_officers_manpower_muster_privilege		
+		estate_army_officers_pacification_program_privilege
+		estate_army_officers_construction_teams_privilege
+		estate_army_officers_mongol_banners_privilege
+		estate_army_officers_jurchen_banners_privilege
+		estate_army_officers_adopt_mongol_tactics_privilege
+		
+		estate_army_officers_provincal_garrisons
+		estate_army_officers_deployment_labour_corps
+		estate_army_officers_administration_military_subsidies
+		estate_army_officers_administration_punitive_service
+		estate_army_officers_administration_military_commission
+		estate_army_officers_administration_military_advisors
+		estate_army_officers_logistics_arms_mass_production
+		estate_army_officers_logistics_encourage_looting
+		estate_army_officers_logistics_forbid_looting
+		estate_army_officers_logistics_regional_supply_depots
+		estate_army_officers_recruitment_manchu_officers
+		estate_army_officers_recruitment_manchu_garrisons
+		estate_army_officers_social_military_colonies
+		estate_army_officers_social_civilian_overseers
+	}
+	
+	agendas = {
+		
+	}
+
+	color = { 224 134 42 }
+	
+	influence_from_dev_modifier = 1.0
+}

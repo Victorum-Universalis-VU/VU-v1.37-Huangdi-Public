@@ -1,0 +1,52 @@
+#4201 - Jianzhou
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jianzhou"
+is_city = yes
+
+#Province Culture
+culture = manchu
+
+#Province Religion
+religion = saman
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = JIN
+add_core = MJZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 6
+base_manpower = 6
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Triggered Modifiers
+
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MJZ
+	controller = MJZ
+	remove_core = JIN
+	remove_core = KHA
+} # VU revert to 1444 - DM

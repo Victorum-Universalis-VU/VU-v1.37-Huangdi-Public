@@ -1,0 +1,33 @@
+#2040 - Sadiya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sadiya"
+is_city = yes
+
+#Province Culture
+culture = assamese
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = tea
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SDY
+controller = SDY
+add_core = SDY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

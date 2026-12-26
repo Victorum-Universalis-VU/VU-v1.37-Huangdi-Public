@@ -1,0 +1,35 @@
+#8652 - Hamu Lithit
+
+#Hamu Lithit
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hamu Lithit"
+is_city = yes
+
+#Province Culture
+culture = cham
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CHA
+controller = CHA
+add_core = CHA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

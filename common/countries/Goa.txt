@@ -1,0 +1,51 @@
+#GOA - Goa
+graphical_culture = westerngfx
+
+color = { 0  140  120 }
+
+historical_idea_groups = {
+	administrative_ideas
+	defensive_ideas
+	trade_ideas
+	economic_ideas
+	offensive_ideas
+	quality_ideas
+	expansion_ideas
+	influence_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Afonso #0" = 100
+	"João #0" = 100
+	"Manuel #0" = 80
+	"Pedro #0" = 60
+	"Duarte #0" = 40
+	"Fernando #0" = 40
+	"Henrique #0" = 20
+	"Sancho #0" = 20
+	"Sebastião #0" = 20
+	"Diogo #0" = 10
+	"Nuno #0" = 10
+	"Vasco #0" = 10
+}
+
+leader_names = {
+	"de Almeida" "da Gama" "de Castro" Pereira "de Sousa" "de Meneses" Coutinho "de Albuquerque" Pacheco "de Noronha" "da Silva" "de Brito"
+}
+
+ship_names = {
+	"São Gabriel" "São Rafael" Berrio "Flor de la Mar" "São João" "Santa Catarina" "São Bento" "Madre de Deus" "São Filipe" "Bom Jesus" "São Paulo" "Santa Maria"
+}
+
+army_names = {
+	"Ej�rcito de $PROVINCE$"
+}
+fleet_names = {
+	"Armada de $PROVINCE$"
+}

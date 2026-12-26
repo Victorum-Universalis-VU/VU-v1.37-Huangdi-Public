@@ -1,0 +1,12 @@
+#VU merge: Sphinxy's file was a copy of Shun's (its capital and rulers).
+#It owns no land at 1444, so its own culture and religion are kept; the copied Shun rulers are removed.
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism
+primary_culture = taizhou
+capital = 689
+
+1444.1.1 = {
+    set_estate_privilege = estate_aristocracy_holdings_landed_estates
+}

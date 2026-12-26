@@ -1,0 +1,1280 @@
+#Events changing the availability of slaves and the influence different demographics have over a country
+#Mostly set country flags which then have an effect on buildings
+#Made originally for Victorum Universalis by Lord_Bowser
+###################################################################################################################################################################################################
+#Current content:
+#	Events for slaves setting flags for plantations to make them more efficient (3 Stages)
+#	Event for abolition of slavery
+#	Events regarding serfdom (Establishment and gradual removal, and a revolt event)
+#
+#Planned:
+#	Artisans/Middle Class
+#	Nobles/Elite
+#	Soldiers and Sailors
+###################################################################################################################################################################################################
+#For future me (and other people working with this file:
+#The flags are used how the effects were chronologically:
+#Example: 	Slavery became stronger, so the effects on the buildings become stronger with increasing number
+#			Serfdom (generally) became weaker, so the effects on the buildings become weaker with increasing number
+###################################################################################################################################################################################################
+
+namespace = vu_pop_influence
+
+###################################################################################################################################################################################################
+#slaves
+###################################################################################################################################################################################################
+
+
+country_event = {
+	id = vu_pop_influence.1
+	title = "vu_pop_influence.1.t" #Meagre slavery
+	desc = "vu_pop_influence.1.d" #Slaves are arriving on our plantations
+	picture = TRADE_GOODS_PLANTATION_GOODS_IN_WAREHOUSE_eventPicture
+	
+	trigger = {
+		AND = {
+			has_global_flag = triangle_happened
+			trading_part = {
+				trade_goods = slaves
+				value = 0.05
+			}
+			OR = {
+				any_owned_province = {
+					has_building = plantations
+				}
+				AND = {
+					any_owned_province = {
+						has_building = tradecompany
+						OR = {
+							trade_goods = spices
+							trade_goods = cloves
+						}
+					}
+				}
+			}
+			NOT = {
+				OR = {
+					has_country_flag = vu_slaves_size_1
+					has_country_flag = vu_slaves_size_2
+					has_country_flag = vu_slaves_size_3
+				}
+			}
+			NOT = {
+				has_country_modifier = the_abolish_slavery_act
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 240
+		
+		modifier = {
+			factor = 0.75
+			trading_part = {
+				trade_goods = slaves
+				value = 0.1
+			}
+		}
+		modifier = {
+			factor = 0.75
+			trading_part = {
+				trade_goods = slaves
+				value = 0.2
+			}
+		}
+		modifier = {
+			factor = 0.75
+			trading_part = {
+				trade_goods = slaves
+				value = 0.5
+			}
+		}
+		modifier = {
+			factor = 0.5
+			slaves = 1
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = vu_slaves_size_1
+		}
+	}
+	
+	option = {
+		name = "vu_pop_influence.1.a" #This will make our plantations more efficient
+		ai_chance = {
+			factor = 90
+			modifier = {
+				years_of_income = 2.0
+				factor = 0.5
+			}
+			modifier = {
+				years_of_income = 5.0
+				factor = 0.5
+			}
+		}
+		add_years_of_owned_provinces_production_income = {
+			years = 0.5
+			trigger = {
+				OR = {
+					#vanilla trade goods
+					trade_goods = cocoa
+					trade_goods = coffee
+					trade_goods = cotton
+					trade_goods = sugar
+					trade_goods = tea
+					trade_goods = tobacco
+					#vu-added trade goods (originally from trade goods expanded [I think])
+					trade_goods = palm_oil
+					trade_goods = opium
+					trade_goods = dates
+					trade_goods = vanilla
+					trade_goods = nutmeg
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = "vu_pop_influence.1.b" #We shouldn't rely on slave labor
+		ai_chance = { factor = 10 }
+		add_prestige = 10
+		random_owned_province = {
+			limit = {
+				NOT = {
+					OR = {
+					#vanilla trade goods
+					trade_goods = cocoa
+					trade_goods = coffee
+					trade_goods = cotton
+					trade_goods = sugar
+					trade_goods = tea
+					trade_goods = tobacco
+					#vu-added trade goods (originally from trade goods expanded [I think])
+					trade_goods = palm_oil
+					trade_goods = opium
+					trade_goods = dates
+					trade_goods = vanilla
+					trade_goods = nutmeg
+					}
+				}
+			}
+			add_base_production = 2
+			if = {
+				limit = {
+					AND = {
+						has_building = workshop
+						can_build = counting_house
+					}
+				}	
+				add_building = counting_house
+			}
+			else_if = {
+				limit = {
+					AND = {
+						NOT = {
+							OR = {
+								has_building = workshop
+								has_building = counting_house
+							}
+						}
+						can_build = workshop
+					}
+				}
+				add_building = workshop
+			}
+		}
+	}
+}
+
+country_event = {
+	id = vu_pop_influence.2
+	title = "vu_pop_influence.2.t" #We must purchase more slaves
+	desc = "vu_pop_influence.2.d" #More slaves are arriving on our plantations
+	picture = TRADE_GOODS_PLANTATION_GOODS_IN_WAREHOUSE_eventPicture
+	
+	trigger = {
+		AND = {
+			has_country_flag = vu_slaves_size_1
+			trading_part = {
+				trade_goods = slaves
+				value = 0.2
+			}
+			OR = {
+				any_owned_province = {
+					has_building = plantations
+				}
+				AND = {
+					any_owned_province = {
+						has_building = tradecompany
+						OR = {
+							trade_goods = spices
+							trade_goods = cloves
+						}
+					}
+				}
+			}
+			NOT = {
+				OR = {
+					has_country_flag = vu_slaves_size_2
+					has_country_flag = vu_slaves_size_3
+				}
+			}
+			NOT = {
+				has_country_modifier = the_abolish_slavery_act
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 240
+		
+		modifier = {
+			factor = 0.75
+			trading_part = {
+				trade_goods = slaves
+				value = 0.3
+			}
+		}
+		modifier = {
+			factor = 0.75
+			trading_part = {
+				trade_goods = slaves
+				value = 0.4
+			}
+		}
+		modifier = {
+			factor = 0.75
+			trading_part = {
+				trade_goods = slaves
+				value = 0.6
+			}
+		}
+		modifier = {
+			factor = 0.8
+			slaves = 1
+		}
+		modifier = {
+			factor = 0.5
+			slaves = 3
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = vu_slaves_size_2
+			clr_country_flag = vu_slaves_size_1	
+		}
+	}
+	
+	option = {
+		name = "vu_pop_influence.2.a" #This will make our plantations more efficient
+		ai_chance = {
+			factor = 50
+			modifier = {
+				years_of_income = 2.0
+				factor = 0.5
+			}
+			modifier = {
+				years_of_income = 5.0
+				factor = 0.5
+			}
+			modifier = {
+				num_of_loans = 1
+				factor = 1.3
+			}
+			modifier = {
+				num_of_loans = 5
+				factor = 2
+			}
+		}
+		add_years_of_owned_provinces_production_income = {
+			years = 1
+			trigger = {
+				OR = {
+					#vanilla trade goods
+					trade_goods = cocoa
+					trade_goods = coffee
+					trade_goods = cotton
+					trade_goods = sugar
+					trade_goods = tea
+					trade_goods = tobacco
+					#vu-added trade goods (originally from trade goods expanded [I think])
+					trade_goods = palm_oil
+					trade_goods = opium
+					trade_goods = dates
+					trade_goods = vanilla
+					trade_goods = nutmeg
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = "vu_pop_influence.2.b" #We shouldn't rely on slave labor
+		ai_chance = { 
+			factor = 40 
+			modifier = {
+				is_year = 1700
+				factor = 2
+			}
+			modifier = {
+				is_year = 1800
+				factor = 2
+				any_owned_province = {
+                    has_province_modifier = enlightened_modifier
+                    enlightenment = 100
+                }
+			}
+		}
+		add_prestige = 15
+		#counter to make a for loop out of a while loop
+		set_variable = {
+			which = vu_pop_influence_industry_province_counter
+			value = 0
+		}
+		#increases base production in 3 random non-plantation provinces by 2
+		while = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = vu_pop_influence_industry_province_counter
+						value = 3
+					}
+				}
+			}
+			change_variable = {
+				which = vu_pop_influence_industry_province_counter
+				value = 1
+			}
+			random_owned_province = {
+				limit = {
+					NOT = {
+						OR = {
+						#vanilla trade goods
+						trade_goods = cocoa
+						trade_goods = coffee
+						trade_goods = cotton
+						trade_goods = sugar
+						trade_goods = tea
+						trade_goods = tobacco
+						#vu-added trade goods (originally from trade goods expanded [I think])
+						trade_goods = palm_oil
+						trade_goods = opium
+						trade_goods = dates
+						trade_goods = vanilla
+						trade_goods = nutmeg
+						}
+					}
+				}
+				add_base_production = 2
+				if = {
+					limit = {
+						AND = {
+							has_building = workshop
+							can_build = counting_house
+						}
+					}
+					add_building = counting_house
+				}
+				else_if = {
+					limit = {
+						AND = {
+							NOT = {
+								OR = {
+									has_building = workshop
+									has_building = counting_house
+								}
+							}
+						}
+						can_build = workshop
+					}
+					add_building = workshop
+				}
+			}
+		}
+	}
+	option = {
+		name = "vu_pop_influence.2.c" #Let's industrialize
+		highlight = yes
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 5
+				any_owned_province = {
+                    has_province_modifier = enlightened_modifier
+                    enlightenment = 100
+                }
+			}
+			modifier = {
+				factor = 2
+				is_great_power = yes
+			}
+			modifier = {
+				factor = 2
+				production_income_percentage = 0.4
+			}
+			modifier = {
+				factor = 0.5
+				NOT = {
+					production_income_percentage = 0.2
+				}
+			}
+		}
+		trigger = {
+			any_owned_province = {
+				OR = {
+					trade_goods = coal
+					trade_goods = oil
+				}
+			}
+		}
+		random_owned_province = {
+			limit = {
+				OR = {
+					trade_goods = coal
+					trade_goods = oil
+				}
+			}
+			add_base_production = 5
+			if = {
+				limit = {
+					can_build = furnace
+				}
+				add_building = furnace
+			}
+			else = {
+				add_base_production = 2
+			}
+		}
+	}
+}
+
+country_event = {
+	id = vu_pop_influence.3
+	title = "vu_pop_influence.3.t" #Buy all the slaves!
+	desc = "vu_pop_influence.3.d" #Even more slaves are arriving on our plantations
+	picture = TRADE_GOODS_PLANTATION_GOODS_IN_WAREHOUSE_eventPicture
+	
+	trigger = {
+		AND = {
+			has_country_flag = vu_slaves_size_2
+			trading_part = {
+				trade_goods = slaves
+				value = 0.4
+			}
+			OR = {
+				any_owned_province = {
+					has_building = plantations
+				}
+				AND = {
+					any_owned_province = {
+						has_building = tradecompany
+						OR = {
+							trade_goods = spices
+							trade_goods = cloves
+						}
+					}
+				}
+			}
+			NOT = {
+				has_country_flag = vu_slaves_size_3
+			}
+			NOT = {
+				has_country_modifier = the_abolish_slavery_act
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 240
+		
+		modifier = {
+			factor = 0.75
+			trading_part = {
+				trade_goods = slaves
+				value = 0.5
+			}
+		}
+		modifier = {
+			factor = 0.75
+			trading_part = {
+				trade_goods = slaves
+				value = 0.6
+			}
+		}
+		modifier = {
+			factor = 0.5
+			trading_part = {
+				trade_goods = slaves
+				value = 0.8
+			}
+		}
+		modifier = {
+			factor = 0.8
+			slaves = 1
+		}
+		modifier = {
+			factor = 0.5
+			slaves = 3
+		}
+		modifier = {
+			factor = 0.3
+			slaves = 10
+		}
+		modifier = {
+			factor = 0.5
+			has_global_flag = popularization_of_sugar_happened
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = vu_slaves_size_3
+			clr_country_flag = vu_slaves_size_2	
+		}
+	}
+	
+	option = {
+		name = "vu_pop_influence.3.a" #This will make our plantations more efficient!
+		ai_chance = {
+			factor = 30
+			modifier = {
+				years_of_income = 2.0
+				factor = 0.5
+			}
+			modifier = {
+				years_of_income = 5.0
+				factor = 0.5
+			}
+			modifier = {
+				num_of_loans = 1
+				factor = 1.3
+			}
+			modifier = {
+				num_of_loans = 5
+				factor = 2
+			}
+			modifier = {
+				num_of_loans = 10
+				factor = 2
+			}
+		}
+		add_years_of_owned_provinces_production_income = {
+			years = 2
+			trigger = {
+				OR = {
+					#vanilla trade goods
+					trade_goods = cocoa
+					trade_goods = coffee
+					trade_goods = cotton
+					trade_goods = sugar
+					trade_goods = tea
+					trade_goods = tobacco
+					#vu-added trade goods (originally from trade goods expanded [I think])
+					trade_goods = palm_oil
+					trade_goods = opium
+					trade_goods = dates
+					trade_goods = vanilla
+					trade_goods = nutmeg
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = "vu_pop_influence.3.b" #We shouldn't rely on slave labor
+		ai_chance = { 
+			factor = 40 
+			modifier = {
+				is_year = 1700
+				factor = 2
+			}
+			modifier = {
+				is_year = 1800
+				factor = 2
+				any_owned_province = {
+                    has_province_modifier = enlightened_modifier
+                    enlightenment = 100
+                }
+			}
+		}
+		add_prestige = 15
+		#counter to make a for loop out of a while loop
+		set_variable = {
+			which = vu_pop_influence_industry_province_counter
+			value = 0
+		}
+		#increases base production in 5 random non-plantation provinces by 3
+		while = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = vu_pop_influence_industry_province_counter
+						value = 5
+					}
+				}
+			}
+			change_variable = {
+				which = vu_pop_influence_industry_province_counter
+				value = 1
+			}
+			random_owned_province = {
+				limit = {
+					NOT = {
+						OR = {
+						#vanilla trade goods
+						trade_goods = cocoa
+						trade_goods = coffee
+						trade_goods = cotton
+						trade_goods = sugar
+						trade_goods = tea
+						trade_goods = tobacco
+						#vu-added trade goods (originally from trade goods expanded [I think])
+						trade_goods = palm_oil
+						trade_goods = opium
+						trade_goods = dates
+						trade_goods = vanilla
+						trade_goods = nutmeg
+						}
+					}
+				}
+				add_base_production = 3
+				if = {
+					limit = {
+						AND = {
+							has_building = workshop
+							can_build = counting_house
+						}
+					}
+					add_building = counting_house
+				}
+				else_if = {
+					limit = {
+						AND = {
+							NOT = {
+								OR = {
+									has_building = workshop
+									has_building = counting_house
+								}
+							}
+						}
+						can_build = workshop
+					}
+					add_building = workshop
+				}
+			}
+		}
+	}
+	option = {
+		name = "vu_pop_influence.3.c" #Let's industrialize instead!
+		highlight = yes
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 2
+				NOT = {
+					has_institution = manufactories
+				}
+			}
+			modifier = {
+				factor = 5
+				NOT = {
+					has_institution = industrialization
+				}
+			}
+			modifier = {
+				factor = 2
+				is_great_power = yes
+			}
+			modifier = {
+				factor = 2
+				production_income_percentage = 0.4
+			}
+			modifier = {
+				factor = 0.5
+				NOT = {
+					production_income_percentage = 0.2
+				}
+			}
+		}
+		trigger = {
+			any_owned_province = {
+				OR = {
+					trade_goods = coal
+					trade_goods = oil
+				}
+			}
+		}
+		random_owned_province = {
+			limit = {
+				OR = {
+					trade_goods = coal
+					trade_goods = oil
+				}
+			}
+			add_base_production = 5
+			if = {
+				limit = {
+					can_build = furnace
+				}
+				add_building = furnace
+			}
+			else = {
+				add_base_production = 1
+			}
+		}
+	}
+	option = {
+		name = "vu_pop_influence.3.de" #We should stop all this at once!
+		highlight = yes
+		ai_chance = {
+			factor = 5
+			modifier = {
+				factor = 3
+				AND = {
+					OR = {
+		            	technology_group = western
+		            	technology_group = dutch_tech_group
+		            	technology_group = english_tech_group
+		            	technology_group = french_tech_group
+		            	technology_group = german_tech_group
+		            	technology_group = italian_tech_group
+		            	technology_group = portuguese_tech_group
+		            	technology_group = roman_tech_group
+		            	technology_group = scandinavian_tech_group
+		            	technology_group = spanish_tech_group
+		            	technology_group = swiss_tech_group
+		            }
+					is_year = 1830
+				}
+			}
+			modifier = {
+				factor = 10
+				is_year = 1850
+			}
+		}
+		trigger = {
+		    OR = {
+                any_owned_province = {
+                    has_province_modifier = enlightened_modifier
+                    enlightenment = 100
+                }
+                has_global_flag = abolitionism_happened
+            }
+		}
+		add_stability = 1
+		add_prestige = 20
+		change_government_reform_progress = 100
+		add_republican_tradition = 10
+	}
+}
+
+country_event = {
+	id = vu_pop_influence.4
+	title = "vu_pop_influence.4.t" #Abolition of Slavery
+	desc =  "vu_pop_influence.4.d" #Despite the name of this historical event, not all forms of slavery have truly been abolished since there still remains indentured servitude, a program our elites and industrialists hope will alleviate their losses and help provide an alternative means of labour. This programe however does in essence violate the spirit of the new laws introduced by the abolishment slavery due to the fact that abolishing one form of slavery, only to support another is hypocritical in nature.
+	picture = WESTERNISATION_eventPicture
+	
+	trigger = {
+		has_country_modifier = the_abolish_slavery_act
+		OR = {
+			has_country_flag = vu_slaves_size_1
+			has_country_flag = vu_slaves_size_2
+			has_country_flag = vu_slaves_size_3
+		}
+	}
+	mean_time_to_happen = {
+		months = 1
+	}
+	immediate = {
+		hidden_effect = {
+			clr_country_flag = vu_slaves_size_1
+			clr_country_flag = vu_slaves_size_2
+			clr_country_flag = vu_slaves_size_3
+		}
+	}
+	option = {
+		name = "vu_pop_influence.4.a" #Finally, this injustice is over
+		ai_chance = { factor = 100 }
+		add_stability = 1
+		change_government_reform_progress = 25
+	}
+	option = {
+		name = "vu_pop_influence.4.b" #There's no other alternative
+		ai_chance = { factor = 0 }
+		add_stability = -1
+		add_prestige = -15
+		hidden_effect = {
+			set_country_flag = vu_indentured_servants
+		}
+	}
+}
+
+###################################################################################################################################################################################################
+#serfs
+###################################################################################################################################################################################################
+
+#serfdom: manorial serfdom in the feudal west
+country_event = {
+	id = vu_pop_influence.5
+	title = "vu_pop_influence.5.t"
+	desc = "vu_pop_influence.5.d"
+	picture = VU_SERF_BOUND_TO_THE_LAND_eventPicture
+
+	trigger = {
+		has_institution = feudalism
+		vu_serf_west_lands = yes
+		NOT = { has_country_flag = vu_serfs_free }
+		NOT = { vu_has_any_serfdom = yes }
+	}
+
+	mean_time_to_happen = {
+		months = 12
+	}
+
+	option = {
+		name = "vu_pop_influence.5.a" #Bind them to the land
+		ai_chance = { factor = 60 }
+		vu_serfdom_establish = yes
+		add_years_of_income = 0.25
+	}
+	option = {
+		name = "vu_pop_influence.5.b" #Respect the customs of the manor
+		ai_chance = { factor = 40 }
+		vu_serfdom_establish = yes
+		add_stability = 1
+	}
+}
+
+#serfdom: the second serfdom in the east
+country_event = {
+	id = vu_pop_influence.6
+	title = "vu_pop_influence.6.t"
+	desc = "vu_pop_influence.6.d"
+	picture = VU_SERF_SECOND_SERFDOM_eventPicture
+
+	trigger = {
+		is_institution_enabled = new_world_i	#the price revolution and the grain boom
+		OR = {
+			grain = 3
+			estate_influence = {
+				estate = estate_nobles
+				influence = 50
+			}
+		}
+		vu_serf_east_lands = yes
+		NOT = { has_country_flag = vu_second_serfdom }
+		NOT = { has_country_flag = vu_serfs_free }
+		NOT = { has_country_flag = enserfed_peasants }	#already on the Russian serfdom path
+		OR = { NOT = { has_country_flag = vu_refused_second_serfdom } had_country_flag = { flag = vu_refused_second_serfdom days = 18250 } }
+	}
+
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 0.5
+			grain = 6
+		}
+		modifier = {
+			factor = 0.5
+			estate_influence = {
+				estate = estate_nobles
+				influence = 70
+			}
+		}
+		modifier = {
+			factor = 0.75
+			has_reform = elective_monarchy
+		}
+		modifier = {
+			factor = 1.5
+			government = republic
+		}
+	}
+
+	option = {
+		name = "vu_pop_influence.6.a" #The lords may bind their peasants
+		ai_chance = { factor = 70 }
+		vu_serfdom_second = yes
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = { estate = estate_nobles loyalty = 15 }
+		}
+	}
+	option = {
+		name = "vu_pop_influence.6.b" #The crown protects its peasants
+		ai_chance = { factor = 30 }
+		clr_country_flag = vu_refused_second_serfdom
+		set_country_flag = vu_refused_second_serfdom
+		add_stability = -1
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = { estate = estate_nobles loyalty = -15 }
+		}
+		if = {
+			limit = { has_estate = estate_peasants }
+			add_estate_loyalty = { estate = estate_peasants loyalty = 15 }
+		}
+	}
+}
+
+#serfdom: decline in the west after the Black Death
+country_event = {
+	id = vu_pop_influence.7
+	title = "vu_pop_influence.7.t"
+	desc = "vu_pop_influence.7.d"
+	picture = VU_SERF_DECLINING_SERFDOM_eventPicture
+
+	trigger = {
+		has_country_flag = vu_serfs_1
+		OR = {
+			has_global_flag = vu_bd_black_death_over	#the labour shortage after the Black Death
+			has_country_modifier = vu_bd_labour_shortage
+		}
+		vu_serf_west_lands = yes
+		NOT = { has_country_flag = vu_second_serfdom }
+		NOT = { has_country_flag = vu_serfs_revolt }
+	}
+
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 0.5
+			has_country_modifier = vu_bd_labour_shortage
+		}
+		modifier = {
+			factor = 0.75
+			has_country_modifier = vu_bd_commons_concessions
+		}
+		modifier = {
+			factor = 2
+			has_country_flag = vu_bd_commons_crushed
+		}
+		modifier = {
+			factor = 0.75
+			government = republic
+		}
+		modifier = {
+			factor = 0.5
+			OR = {
+				has_idea_group = humanist_ideas
+				has_idea_group = innovativeness_ideas
+			}
+		}
+		modifier = {
+			factor = 0.75
+			estate_influence = {
+				estate = estate_burghers
+				influence = 40
+			}
+		}
+		modifier = {
+			factor = 1.5
+			estate_influence = {
+				estate = estate_nobles
+				influence = 60
+			}
+		}
+	}
+
+	option = {
+		name = "vu_pop_influence.7.a" #Hold them to their old dues!
+		ai_chance = {
+			factor = 30
+			modifier = {
+				factor = 0.5
+				government = republic
+			}
+			modifier = {
+				factor = 2
+				OR = {
+					ruler_has_personality = strict_personality
+					ruler_has_personality = cruel_personality
+				}
+			}
+		}
+		set_country_flag = vu_serfs_revolt
+		add_stability = 1
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = { estate = estate_nobles loyalty = 10 }
+		}
+	}
+	option = {
+		name = "vu_pop_influence.7.b" #Let them buy their freedom
+		ai_chance = { factor = 70 }
+		vu_serfdom_decline = yes
+		add_prestige = 5
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+		}
+	}
+	option = {
+		name = "vu_pop_influence.7.c" #No man shall be a serf in our Republic!
+		trigger = { government = republic }
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 5
+				republican_tradition = 50
+			}
+		}
+		vu_serfdom_abolish = yes
+		add_republican_tradition = 5
+		add_years_of_income = -0.5
+	}
+}
+
+#serfdom: the serfs rise
+country_event = {
+	id = vu_pop_influence.8
+	title = "vu_pop_influence.8.t"
+	desc = "vu_pop_influence.8.d"
+	picture = VU_SERF_SERFS_RISE_eventPicture
+
+	trigger = {
+		has_country_flag = vu_serfs_revolt
+		vu_has_serfdom = yes
+		OR = {
+			is_at_war = yes
+			NOT = { stability = 1 }
+			has_country_modifier = vu_bd_labour_shortage
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 0.5
+			has_disaster = peasant_war
+		}
+		modifier = {
+			factor = 1.5
+			stability = 2
+		}
+		modifier = {
+			factor = 0.75
+			NOT = { stability = 0 }
+		}
+		modifier = {
+			factor = 0.8
+			NOT = { manpower_percentage = 0.3 }
+		}
+		modifier = {
+			factor = 0.8
+			num_of_loans = 5
+		}
+		modifier = {
+			factor = 0.5
+			is_bankrupt = yes
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			clr_country_flag = vu_serfs_revolt
+		}
+	}
+
+	option = {
+		name = "vu_pop_influence.8.a" #We have no option but to concede
+		ai_chance = {
+			factor = 40
+			modifier = {
+				factor = 2
+				NOT = { manpower_percentage = 0.1 }
+			}
+		}
+		vu_serfdom_decline = yes
+		add_prestige = -10
+		if = {
+			limit = { NOT = { stability = 0 } }
+			add_stability = 1
+		}
+	}
+	option = {
+		name = "vu_pop_influence.8.b" #Offer them a compromise
+		ai_chance = { factor = 40 }
+		vu_serfdom_decline = yes
+		add_stability = -1
+		add_dip_power = 50
+	}
+	option = {
+		name = "vu_pop_influence.8.c" #Crush them!
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 0.5
+				NOT = { manpower_percentage = 0.4 }
+			}
+			modifier = {
+				factor = 2
+				ruler_has_personality = cruel_personality
+			}
+		}
+		add_mil_power = -50
+		add_legitimacy = -15
+		random_owned_province = {
+			limit = { same_continent = CAPITAL }
+			spawn_rebels = {
+				type = anti_tax_rebels
+				size = 3
+			}
+		}
+		random_owned_province = {
+			spawn_rebels = {
+				type = anti_tax_rebels
+				size = 2
+			}
+		}
+	}
+}
+
+#serfdom: abolition in the age of enlightenment and revolution
+country_event = {
+	id = vu_pop_influence.9
+	title = "vu_pop_influence.9.t"
+	desc = "vu_pop_influence.9.d"
+	picture = VU_SERF_ABOLITION_eventPicture
+
+	trigger = {
+		vu_has_any_serfdom = yes
+		OR = {
+			has_institution = enlightenment
+			is_revolutionary = yes
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 180
+		modifier = {
+			factor = 0.5
+			has_country_flag = vu_serfs_2
+		}
+		modifier = {
+			factor = 0.25
+			is_revolutionary = yes
+		}
+		modifier = {
+			factor = 2
+			has_country_flag = vu_second_serfdom
+		}
+		modifier = {
+			factor = 1.5
+			estate_influence = {
+				estate = estate_nobles
+				influence = 60
+			}
+		}
+		modifier = {
+			factor = 1.5
+			estate_influence = {
+				estate = estate_nobles
+				influence = 80
+			}
+		}
+		modifier = {
+			factor = 2
+			has_government_mechanic = russian_mechanic
+		}
+		modifier = {
+			factor = 0.5
+			has_disaster = peasant_war
+		}
+		modifier = {
+			factor = 0.75
+			OR = {
+				has_idea_group = humanist_ideas
+				has_idea_group = innovativeness_ideas
+			}
+		}
+	}
+
+	option = {
+		name = "vu_pop_influence.9.a" #Free them now!
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 2
+				is_revolutionary = yes
+			}
+		}
+		vu_serfdom_abolish = yes
+		add_country_modifier = { name = vu_emancipation_unrest duration = 3650 }
+		add_prestige = 10
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = { estate = estate_nobles loyalty = -20 }
+		}
+		if = {
+			limit = { has_estate = estate_burghers }
+			add_estate_loyalty = { estate = estate_burghers loyalty = 10 }
+		}
+		if = {
+			limit = { has_estate = estate_peasants }
+			add_estate_loyalty = { estate = estate_peasants loyalty = 20 }
+		}
+	}
+	option = {
+		name = "vu_pop_influence.9.b" #Free them, and compensate the lords
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 2
+				has_country_flag = vu_second_serfdom
+			}
+		}
+		vu_serfdom_abolish = yes
+		add_years_of_income = -1
+		change_government_reform_progress = 50
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+		}
+		if = {
+			limit = { has_estate = estate_peasants }
+			add_estate_loyalty = { estate = estate_peasants loyalty = 10 }
+		}
+	}
+}
+
+#serfdom: the last bondmen - serfdom simply fades away where it has long been declining
+country_event = {
+	id = vu_pop_influence.10
+	title = "vu_pop_influence.10.t"
+	desc = "vu_pop_influence.10.d"
+	picture = VU_SERF_LAST_BONDMEN_eventPicture
+
+	trigger = {
+		has_country_flag = vu_serfs_2
+		had_country_flag = { flag = vu_serfs_2 days = 36500 }
+		NOT = { has_country_flag = vu_second_serfdom }
+	}
+
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 0.5
+			estate_influence = {
+				estate = estate_burghers
+				influence = 40
+			}
+		}
+		modifier = {
+			factor = 2
+			estate_influence = {
+				estate = estate_nobles
+				influence = 60
+			}
+		}
+	}
+
+	option = {
+		name = "vu_pop_influence.10.a" #Let the old bonds lapse
+		vu_serfdom_abolish = yes
+		add_prestige = 5
+	}
+}

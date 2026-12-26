@@ -1,0 +1,33 @@
+#7712 - Ras
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ras"
+is_city = yes
+
+#Province Culture
+culture = serbian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SER
+controller = SER
+add_core = SER
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

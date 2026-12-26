@@ -1,0 +1,703 @@
+# Stopgap until the culture versions are repainted: these use the general 512x222 pictures
+spriteTypes = {
+	spriteType = {
+		name = "asiangfx_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MERITOCRACY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IKKO_IKKI_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SUFFERING_CHINESE_VILLAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_COLONIZATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRIBUTARY_FLEET_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/east_asian_COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/east_asian_COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_FARMING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FARMING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/GREAT_BUILDING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_POPE_PREACHING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/POPE_PREACHING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PRAYING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGIOUS_CONVERSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IKKO_IKKI_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_RELIGIOUS_WARS_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGIOUS_WARS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "asiangfx_UNIVERSITY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/UNIVERSITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_UNIVERSITY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/UNIVERSITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_UNIVERSITY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/UNIVERSITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_EXPLORERS_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/EXPLORERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_FAMINE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FAMINE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/GOOD_WITH_MONARCH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/REFORM_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_WESTERNISATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/WESTERNISATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_ACCUSATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ACCUSATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ADVISOR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ANGRY_MOB_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ASSASSINATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BAD_WITH_MONARCH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BATTLE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BORDER_TENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CITY_DEVELOPMENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CITY_VIEW_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CIVIL_WAR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_COLONIZATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COLONIZATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CONQUEST_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CORRUPTION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_COUNTRY_COLLAPSE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COUNTRY_COLLAPSE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_CULTURE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CULTURE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_DEATH_OF_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/DEATH_OF_HEIR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_DEBATE_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/DEBATE_REPUBLICAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/DIPLOMACY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ECONOMY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_EXPLORERS_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/EXPLORERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_FAMINE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FAMINE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_FARMING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FARMING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FORT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/GOOD_WITH_MONARCH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_HARBOUR_eventPicture"
+		texturefile = "gfx/event_pictures/malay_event_pictures/malay_HARBOUR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_KING_SICK_IN_BED_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/KING_SICK_IN_BED_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/LAND_MILITARY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/MERCHANTS_TALKING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/MILITARY_CAMP_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_NEW_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/NEW_HEIR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_OVEREXTENSION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/OVEREXTENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_PLAGUE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PLAGUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PRAYING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/REFORM_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGIOUS_CONVERSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGIOUS_TURMOIL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/REVOLUTION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/SHIP_SAILING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_SIEGE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/SIEGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_SPY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/SPY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_STREET_SPEECH_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/STREET_SPEECH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_WESTERNISATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/WESTERNISATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_WOUNDED_SOLDIERS_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/WOUNDED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_ACCUSATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ACCUSATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ADVISOR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_BANKRUPTCY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BANKRUPTCY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_BIG_BOOK_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BIG_BOOK_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_COLONIZATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COLONIZATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_COMET_SIGHTED_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COMET_SIGHTED_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_COUNTRY_COLLAPSE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COUNTRY_COLLAPSE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_CULTURE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CULTURE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_DEATH_OF_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/DEATH_OF_HEIR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_DEBATE_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/DEBATE_REPUBLICAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_ELECTION_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ELECTION_REPUBLICAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_EXPLORERS_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/EXPLORERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_FAMINE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FAMINE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_FARMING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FARMING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_FEAST_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FEAST_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_HAJJ_eventPicture"
+		texturefile = "gfx/event_pictures/vu_ramadan_hajj_events/HAJJ_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_HARBOUR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/HARBOUR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_HORDE_ON_HORSEBACK_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/HORDE_ON_HORSEBACK_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_KING_SICK_IN_BED_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/KING_SICK_IN_BED_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_NAVAL_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/NAVAL_MILITARY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_NEW_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/NEW_HEIR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_OVEREXTENSION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/OVEREXTENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_PLAGUE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PLAGUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/SHIP_SAILING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_UNIVERSITY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/UNIVERSITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_WESTERNISATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/WESTERNISATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_ACCUSATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ACCUSATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ADVISOR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ANGRY_MOB_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_ARTWORK_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ARTWORK_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ASSASSINATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BAD_WITH_MONARCH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_BANKRUPTCY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BANKRUPTCY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BATTLE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BORDER_TENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CITY_DEVELOPMENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CITY_VIEW_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CIVIL_WAR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_COLONIZATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COLONIZATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_COMET_SIGHTED_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COMET_SIGHTED_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CONQUEST_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CORRUPTION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_COUNTRY_COLLAPSE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COUNTRY_COLLAPSE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_CULTURE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CULTURE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_DEATH_OF_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/DEATH_OF_HEIR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_DEBATE_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/DEBATE_REPUBLICAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/DIPLOMACY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ECONOMY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_ELECTION_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ELECTION_REPUBLICAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_EXPLORERS_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/EXPLORERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_FAMINE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FAMINE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_FARMING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FARMING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_FEAST_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FEAST_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FORT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/GOOD_WITH_MONARCH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/GREAT_BUILDING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_HORDE_ON_HORSEBACK_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/HORDE_ON_HORSEBACK_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_KING_SICK_IN_BED_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/KING_SICK_IN_BED_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/LAND_MILITARY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_LIBERUM_VETO_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/LIBERUM_VETO_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/MERCHANTS_TALKING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/MILITARY_CAMP_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_NAVAL_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/NAVAL_MILITARY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_NEW_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/NEW_HEIR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_OVEREXTENSION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/OVEREXTENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_PAINTER_ARTIST_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PAINTER_ARTIST_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_PLAGUE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PLAGUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PRAYING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/REFORM_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGIOUS_CONVERSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGIOUS_TURMOIL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/REVOLUTION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/SHIP_SAILING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_SIEGE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/SIEGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_SPY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/SPY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_STREET_SPEECH_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/STREET_SPEECH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_WESTERNISATION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/WESTERNISATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "northamericagfx_WOUNDED_SOLDIERS_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/WOUNDED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_UNIVERSITY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/UNIVERSITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ADVISOR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ANGRY_MOB_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BAD_WITH_MONARCH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BATTLE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CIVIL_WAR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ECONOMY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_EXPLORERS_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/EXPLORERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_FAMINE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FAMINE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/GREAT_BUILDING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/LAND_MILITARY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/MERCHANTS_TALKING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/MILITARY_CAMP_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_NEW_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/NEW_HEIR_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_PAINTER_ARTIST_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PAINTER_ARTIST_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_PLAGUE_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PLAGUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/REFORM_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGIOUS_CONVERSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGIOUS_TURMOIL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/REVOLUTION_eventPicture.dds"
+	}
+}

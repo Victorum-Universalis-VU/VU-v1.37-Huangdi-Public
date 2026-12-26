@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "BYZ_ATHENS_eventPicture"
+        texturefile = "gfx/event_pictures/vu_aegean_events/BYZ_ATHENS_eventPicture.dds"
+    }
+    spriteType = {
+        name = "BYZ_HARBOUR_eventPicture"
+        texturefile = "gfx/event_pictures/vu_aegean_events/BYZ_HARBOUR_eventPicture.dds"
+    }
+}

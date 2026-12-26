@@ -1,0 +1,99 @@
+#KOI - Isle of Mann
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+primary_culture = manx
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+capital = 4365 # Mann
+
+#History by DM
+1153.1.1 = { #Feudal submission to Bergen / Formal entry into the Norwegian crown sphere
+    historical_friend = NOR #Kingdom of Norway
+}
+1177.2.1 = { #John de Courcy captures Ulster / Irish Sea maritime trading networks disrupted
+    historical_rival = ENG #Kingdom of England / Anglo-Ireland
+}
+1210.1.1 = { #Galloway galley fleet expansions / Strategic maritime pressure on the Isles
+    historical_rival = SCO #Kingdom of Scotland
+}
+1215.5.3 = {
+    #Ruler: Ragnvald Godredsson (Reginald IV, King of Mann and the Isles)
+    monarch = {
+        name = "Ragnvald"
+        dynasty = "Crovan"
+        birth_date = 1165.1.1
+        adm = 3
+        dip = 4 #Shrewd international player who balanced ties between Norway, England, and Rome
+        mil = 5 #Legendary sea-king and pirate commander who dominated the Irish Sea
+    }
+    #Fynvola of Kintyre (Daughter of the Lord of Kintyre / Clan Donald)
+    queen = {
+        country_of_origin = SCO
+        name = "Fynvola"
+        dynasty = "MacDonald" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1175.1.1
+        death_date = 1226.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+    #Godred Don (Ragnvald's illegitimate but highly aggressive successor)
+    heir = {
+        name = "Godred"
+        monarch_name = "Godred IV"
+        dynasty = "Crovan" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1195.1.1 #We have burger all - Prussia
+        death_date = 1231.1.1
+        claim = 85
+        adm = 2
+        dip = 2
+        mil = 4 #Aggressive galley fleet commander who spearheaded local civil wars
+    }
+}
+1266.7.2 = { #Treaty of Perth / Scottish annexation of the Isles and fall of the Crovan dynasty
+    remove_historical_rival = ENG
+    remove_historical_friend = NOR
+    #The intense border and naval rivalry with SCO remains fully active
+}
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = SCO
+
+    #Thomas Stanley, 1st Baron Stanley (King of Mann under English crown grant)
+    monarch = {
+        name = "Thomas I"
+        dynasty = "Stanley"
+        birth_date = 1405.1.1
+        adm = 4
+        dip = 5 #Masterful political opportunist who positioned the Stanleys for immense power
+        mil = 3
+    }
+    #Joan Goushill (Daughter of Sir Robert Goushill)
+    queen = {
+        country_of_origin = ENG
+        name = "Joan"
+        dynasty = "Goushill" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1409.1.1
+        death_date = 1459.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+    #Thomas Stanley (The future 1st Earl of Derby)
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas II"
+        dynasty = "Stanley" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1435.1.1
+        death_date = 1504.7.29
+        claim = 95
+        adm = 4
+        dip = 5 #Fiercely shrewd political calculator who swung the Battle of Bosworth
+        mil = 4
+    }
+}

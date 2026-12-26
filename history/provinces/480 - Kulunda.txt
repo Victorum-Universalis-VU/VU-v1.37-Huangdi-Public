@@ -1,0 +1,49 @@
+#480 - Kulunda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pegaya Orda"
+
+#Province Culture
+culture = kirgiz
+
+#Province Religion
+religion = tengri_pagan_reformed
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 2
+native_hostileness = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = KYG
+	controller = KYG
+	add_core = KYG
+	add_core = OIR
+	is_city = yes
+	trade_goods = wool
+}

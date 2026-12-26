@@ -1,0 +1,41 @@
+#4491 - Dang
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dang"
+is_city = yes
+
+#Province Culture
+culture = nepali
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = opium
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Khasa Malla kingdom - VU 2026-10-28)
+owner = JML
+controller = JML
+add_core = JML
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 5
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = DNG
+	controller = DNG
+	add_core = DNG
+	remove_core = JML
+}

@@ -1,0 +1,49 @@
+#1027 - Hitachi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ota"
+is_city = yes
+
+#Province Culture
+culture = kanto 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = whaling
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = STK
+controller = STK
+add_core = STK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+#Commerce
+center_of_trade = 2
+
+#Resources
+latent_trade_goods = {
+    coal
+}
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}

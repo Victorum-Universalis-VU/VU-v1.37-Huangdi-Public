@@ -1,0 +1,38 @@
+#3755 - Harran
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Harran"
+is_city = yes
+
+#Province Culture
+culture = al_suryah_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY
+controller = AYY
+add_core = AYY
+
+#Claimants
+add_core = SYR
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2			#Very destroyed after Mongol Invasions
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AKK controller = AKK add_core = AKK }

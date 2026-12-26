@@ -1,0 +1,204 @@
+##########################################################################################
+# The King's Council meeting events - Magna Carta to the Privy Council (1215-1406+). Fired by the vu_kings_council_eng_mechanic buttons; player-only flavour.
+##########################################################################################
+namespace = vu_kings_council_eng
+
+# Audit the Exchequer (Peter des Roches)
+country_event = {
+	id = vu_kings_council_eng.1
+	title = vu_kings_council_eng.1.t
+	desc = vu_kings_council_eng.1.d
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_kings_council_eng.1.a
+		add_treasury = 60
+		add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+	}
+	option = {
+		name = vu_kings_council_eng.1.b
+		add_years_of_income = 0.25
+		add_estate_loyalty = { estate = estate_burghers loyalty = -5 }
+	}
+}
+
+# Seal the King's Letters (Hubert de Burgh)
+country_event = {
+	id = vu_kings_council_eng.2
+	title = vu_kings_council_eng.2.t
+	desc = vu_kings_council_eng.2.d
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_kings_council_eng.2.a
+		add_papal_influence = 15
+		add_prestige = 5
+	}
+	option = {
+		name = vu_kings_council_eng.2.b
+		add_dip_power = 25
+		add_legitimacy = 5
+	}
+}
+
+# Defend the Realm (William Marshal)
+country_event = {
+	id = vu_kings_council_eng.3
+	title = vu_kings_council_eng.3.t
+	desc = vu_kings_council_eng.3.d
+	picture = LAND_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_kings_council_eng.3.a
+		add_army_tradition = 10
+		add_prestige = 5
+	}
+	option = {
+		name = vu_kings_council_eng.3.b
+		add_mil_power = 25
+		add_stability = 1
+	}
+}
+
+##########################################################################################
+# The Cabinet Council meeting events - Great Britain, 1688-1800. Fired by the vu_cabinet_council_gbr_mechanic buttons; player-only flavour.
+##########################################################################################
+namespace = vu_cabinet_council_gbr
+
+# Fund the War (Sidney Godolphin)
+country_event = {
+	id = vu_cabinet_council_gbr.1
+	title = vu_cabinet_council_gbr.1.t
+	desc = vu_cabinet_council_gbr.1.d
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cabinet_council_gbr.1.a
+		add_treasury = 100
+		add_inflation = 1
+	}
+	option = {
+		name = vu_cabinet_council_gbr.1.b
+		add_years_of_income = 0.3
+		add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+	}
+}
+
+# Negotiate the Peace (Viscount Bolingbroke)
+country_event = {
+	id = vu_cabinet_council_gbr.2
+	title = vu_cabinet_council_gbr.2.t
+	desc = vu_cabinet_council_gbr.2.d
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cabinet_council_gbr.2.a
+		add_prestige = 10
+		add_war_exhaustion = -2
+	}
+	option = {
+		name = vu_cabinet_council_gbr.2.b
+		add_dip_power = 25
+		add_legitimacy = 5
+	}
+}
+
+# Command the Allied Army (the Duke of Marlborough)
+country_event = {
+	id = vu_cabinet_council_gbr.3
+	title = vu_cabinet_council_gbr.3.t
+	desc = vu_cabinet_council_gbr.3.d
+	picture = LAND_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cabinet_council_gbr.3.a
+		add_army_tradition = 10
+		add_prestige = 5
+	}
+	option = {
+		name = vu_cabinet_council_gbr.3.b
+		add_mil_power = 25
+		add_stability = 1
+	}
+}
+
+##########################################################################################
+# The Cabinet meeting events - the United Kingdom, from 1721. Fired by the vu_cabinet_unk_mechanic buttons; player-only flavour.
+##########################################################################################
+namespace = vu_cabinet_unk
+
+# Manage the Treasury (Robert Walpole)
+country_event = {
+	id = vu_cabinet_unk.1
+	title = vu_cabinet_unk.1.t
+	desc = vu_cabinet_unk.1.d
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cabinet_unk.1.a
+		add_treasury = 100
+		add_stability = 1
+	}
+	option = {
+		name = vu_cabinet_unk.1.b
+		add_adm_power = 25
+		add_legitimacy = 5
+	}
+}
+
+# Concert of Europe (Viscount Castlereagh)
+country_event = {
+	id = vu_cabinet_unk.2
+	title = vu_cabinet_unk.2.t
+	desc = vu_cabinet_unk.2.d
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cabinet_unk.2.a
+		add_prestige = 10
+		add_dip_power = 25
+	}
+	option = {
+		name = vu_cabinet_unk.2.b
+		add_treasury = 50
+		add_legitimacy = 5
+	}
+}
+
+# Direct the War (Pitt the Elder)
+country_event = {
+	id = vu_cabinet_unk.3
+	title = vu_cabinet_unk.3.t
+	desc = vu_cabinet_unk.3.d
+	picture = NAVAL_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cabinet_unk.3.a
+		add_navy_tradition = 10
+		add_prestige = 5
+	}
+	option = {
+		name = vu_cabinet_unk.3.b
+		add_mil_power = 25
+		add_treasury = -25
+	}
+}
+

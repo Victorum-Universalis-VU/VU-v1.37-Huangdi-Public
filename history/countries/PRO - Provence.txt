@@ -1,0 +1,93 @@
+#PRO - Provence
+government = monarchy
+primary_culture = occitain
+add_accepted_culture = angevin_culture
+add_accepted_culture = angevin_UKS
+add_accepted_culture = lorraine_culture
+religion = catholic
+technology_group = french_tech_group
+unit_type = western
+capital = 7893 #Aix-en-Provence
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent County of Provence.
+    # Level 5 matches your Marquisate/March standard for high-tier independent frontier counties.
+    add_government_reform = vu_unlocked_eue_county_reform
+    government_rank = 5 # March / High County Tier
+    historical_rival = TOU # Toulouse / Overbearing neighbor contesting control of the lower Rhône valley
+    historical_rival = SAV # Savoy / Competitive northern Alpine neighbor pressing border corridors
+    historical_friend = ARA # Aragon / Deep ancestral dynastic crown connection and protective maritime anchor
+    monarch = {
+        name = "Raimond"
+        monarch_name = "Raymond Berenguer IV"
+        dynasty = "Barcelona"
+        birth_date = 1198.1.1
+        adm = 4
+        dip = 4
+        mil = 4
+    }
+    # Heir slot is left blank for the 1215 bookmark to prevent future birth date crash loops.
+    leader = {
+        name = "Rhone Border Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1228.1.1 = {
+    # TIMELINE SEPARATION PASS: Instantiating the birth of the legitimate female heiress.
+    # The engine seamlessly introduces her to the national ledger at this exact date.
+    heir = {
+        name = "Béatrice"
+        monarch_name = "Beatrice I"
+        dynasty = "Barcelona"
+        birth_date = 1228.1.1
+        claim = 100
+        female = yes
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Prestigious subject comtal tier.
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County Tier
+
+    historical_rival = GEN # Genoa / Intense naval and commercial competition over Western Mediterranean shipping paths
+    historical_friend = FRA # Kingdom of France / Core royal Valois crown anchor and direct sovereign protector block
+
+    monarch = {
+        name = "René"
+        monarch_name = "René I"
+        dynasty = "Valois-Anjou"
+        birth_date = 1409.1.16
+        adm = 5
+        dip = 4
+        mil = 3
+    }
+}
+
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Governed under the Second Angevin line by René of Anjou.
+    # It functions as a highly autonomous, prestigious subject comtal tier.
+    # Instantiating line 12 of your master reference matrix:
+    historical_rival = GEN # Genoa / Intense naval and commercial competition over Western Mediterranean shipping paths
+    historical_friend = FRA # Kingdom of France / Core royal Valois crown anchor and direct sovereign protector block
+
+    monarch = {
+        name = "René"
+        monarch_name = "René I" # René of Anjou, "The Good King René", Count of Provence
+        dynasty = "Valois-Anjou"
+        birth_date = 1409.1.16
+        adm = 5 # Masterful domestic administrator who heavily sponsored cultural renaissances and municipal laws
+        dip = 4 # Shrewd high court negotiator navigating complex Neapolitan and French dynastic balancing loops
+        mil = 3
+    }
+}

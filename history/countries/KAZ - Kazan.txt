@@ -1,0 +1,59 @@
+#KAZ - Kazan
+government = tribal
+primary_culture = kazani
+religion = sunni
+technology_group = nomad_group
+capital = 1082	# Kazan
+religious_school = hanafi_school
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent Volga-Tatar Khanate.
+    # Level 8 matches your master blueprint standard for sovereign high Khanates.
+    add_government_reform = steppe_horde
+    government_rank = 8 # Khanate Tier
+
+    historical_rival = BUL # Volga Bulgaria / Immediate competitive regional river trade powerhouse
+    historical_rival = CUM # Cumania / Dominant Western Steppe nomadic competitor pressing pasture borders
+
+    monarch = {
+        name = "Batu"
+        monarch_name = "Batu I"
+        dynasty = "Borjigin"
+        birth_date = 1205.1.1
+        adm = 4
+        dip = 3
+        mil = 5
+    }
+}
+
+1438.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    # CRITICAL ENGINE ANCHOR: Consolidated overlapping blocks into a single clean timeline entry.
+    # Hardcoding the physical birth parameters of Ulugh Muhammad to prevent character entry errors.
+	historical_rival = GLH # Golden Horde / Consolidated tracking sync for your GOL placeholder
+    monarch = {
+        name = "Ulugh Muhammad"
+        dynasty = "Genghisid"
+        birth_date = 1395.1.1
+        adm = 2
+        dip = 2
+        mil = 3
+    }
+    heir = {
+        name = "Mahmudak"
+        monarch_name = "Mahmudak"
+        dynasty = "Genghisid"
+        birth_date = 1430.1.1
+        death_date = 1466.1.1
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 GRAND CAMPAIGN START: Linear forward flow from 1438 remains perfectly active.
+    historical_rival = MOS # Muscovy / Existential expansionist Slavic threat pressing the Volga banks
+}

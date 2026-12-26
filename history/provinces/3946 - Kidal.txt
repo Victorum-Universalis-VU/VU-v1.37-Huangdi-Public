@@ -1,0 +1,33 @@
+#3946 - Kidal
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Kidal"
+
+#Province Culture
+culture = tuareg
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dates
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SON
+controller = SON
+add_core = SON
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

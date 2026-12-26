@@ -1,0 +1,41 @@
+#95 - Breda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Breda"
+
+#Province Culture
+culture = ger_brabantian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = beer			#Major brewing center, including largest brewery in Netherlands, as well as both historically and currently a center of non-staple foods and drinks.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRB
+controller = BRB
+add_core = BRB
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = meuse_estuary_modifier
+	duration = -1
+}

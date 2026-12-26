@@ -1,0 +1,50 @@
+#728 - Tuwan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tuwan"
+is_city = yes
+
+#Province Culture
+culture = dagur
+
+#Province Religion
+religion = tengri_pagan_reformed
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = NHX
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 4
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = DGU
+	controller = DGU
+	add_core = DGU
+	remove_core = KHA
+	remove_core = NHX
+} # VU revert to 1444 - DM

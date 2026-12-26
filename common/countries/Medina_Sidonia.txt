@@ -1,0 +1,40 @@
+#MDS - Medina_Sidonia
+graphical_culture = westerngfx
+
+color = { 40  100  80 }
+
+historical_idea_groups = {
+	administrative_ideas
+	defensive_ideas
+	trade_ideas
+	economic_ideas
+	offensive_ideas
+	quality_ideas
+	expansion_ideas
+	influence_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Placeholder #0" = 100
+}
+
+leader_names = {
+	"de Mendoza" "de Lara" "Ponce de Leon" "de Guzman" "de Toledo" "Fernandez de Cordoba" "Enriquez" "de la Cerda" "de Haro" "Manrique" "de Velasco" "de Zuniga" "Pimentel" "Alvarez"
+}
+
+ship_names = {
+	"Santa Maria" "La Nina" "La Pinta" "San Cristobal" Santiago "La Concepcion" "San Juan" "Nuestra Senora" "La Santisima Trinidad" "El Espiritu Santo" "San Felipe" "La Victoria" "San Martin" "Real Carlos"
+}
+
+army_names = {
+	"Ejército de $PROVINCE$"
+}
+fleet_names = {
+	"Armada de $PROVINCE$"
+}

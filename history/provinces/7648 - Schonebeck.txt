@@ -1,0 +1,33 @@
+#7648 - Schonebeck
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Schonebeck"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SWZ
+controller = SWZ
+add_core = SWZ 
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

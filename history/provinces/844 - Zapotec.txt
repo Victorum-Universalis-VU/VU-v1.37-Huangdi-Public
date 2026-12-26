@@ -1,0 +1,33 @@
+#844 - Zapotec
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zaachila"
+is_city = yes
+
+#Province Culture
+culture = zapotek
+
+#Province Religion
+religion = nahuatl
+
+#Province Trade Goods
+trade_goods = sugar
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZAP
+controller = ZAP
+add_core = ZAP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2

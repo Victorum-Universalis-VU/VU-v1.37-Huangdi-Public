@@ -1,0 +1,42 @@
+#7911 - Beaujolais
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Beaujeu"
+is_city = yes
+
+#Province Culture
+culture = arpitan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FOR
+controller = FOR
+add_core = FOR
+
+#Claimants
+add_core = AUV
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = FRA
+}

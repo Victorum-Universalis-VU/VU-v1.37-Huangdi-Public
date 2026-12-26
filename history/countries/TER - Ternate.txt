@@ -1,0 +1,27 @@
+#TER - Ternate
+government = monarchy
+government_rank = 6 #Sultanate
+primary_culture = moluccan
+religion = sunni
+technology_group = chinese
+capital = 649	# Ternate
+religious_school = shafii_school
+
+#History by DM
+1257.1.1 = {
+	add_government_reform = vu_momole_and_kolano_system_reform
+}
+
+1432.1.1 = {
+	monarch = {
+		name = "Marhum"
+		dynasty = "Gapi"
+		adm = 4
+		dip = 4
+		mil = 3
+	}
+}
+
+1444.1.1 = {
+    add_government_reform = unlocked_islamic_sultanate_reform
+}

@@ -1,0 +1,55 @@
+#662 - Yunnan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kunming"
+is_city = yes
+
+#Province Culture
+culture = yi
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CDL
+controller = CDL
+add_core = CDL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 12
+base_production = 10
+base_manpower = 8
+
+#Commerce
+center_of_trade = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+add_permanent_province_modifier = {
+	name = ming_fiefdom_modifier
+	duration = -1
+} #More than 1 Weisuo
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = CDL
+} # VU revert to 1444 - DM

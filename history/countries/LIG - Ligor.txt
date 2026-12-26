@@ -1,0 +1,27 @@
+#LIG - Ligor
+government = monarchy
+add_government_reform = islamic_sultanate_reform
+government_rank = 6 #Sultanate
+primary_culture = central_thai
+religion = buddhism #VU 2026-10-28: 1215 religion
+technology_group = chinese
+capital = 593	# Nakhon Si Thammarat
+religious_school = shafii_school
+
+#History by DM
+#VU 2026-10-28 (Maritime SE Asia 1215):
+1444.1.1 = { religion = sunni } #VU 2026-10-28: 1444 religion
+
+1399.1.1 = {
+	add_piety = -0.1
+}
+
+1440.1.1 = {
+	monarch = {
+		name = "Sam Agi" # Fictional
+		dynasty = "Ligor"
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}

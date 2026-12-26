@@ -1,0 +1,45 @@
+#CLG - Chalaghwawtah
+government = native
+add_government_reform = native_clan_council_reform
+government_rank = 1 #Lordship
+primary_culture = shawnee
+religion = totemism
+technology_group = north_american
+capital = 2525
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR CHALAHGAWTHA
+#==========================================================
+1215.5.3 = {
+    add_government_reform = chalaghwawtah_sept_native_clan_council_reform #native_clan_council_reform
+
+    historical_friend = KSP # Kispoko
+    historical_friend = HWK # Hathawekela
+    historical_rival = IRO
+
+    monarch = {
+        name = "Chalahgawtha"
+        monarch_name = "Chalahgawtha I"
+        dynasty = "Chalahgawtha"
+        birth_date = 1178.5.20
+        adm = 5
+        dip = 5
+        mil = 2
+    }
+}
+
+1444.1.1 = {
+    historical_friend = KSP
+    historical_friend = HWK
+    historical_rival = IRO
+
+    monarch = {
+        name = "Hokolesqua"
+        monarch_name = "Hokolesqua I" # Cornstalk
+        dynasty = "Chalahgawtha"
+        birth_date = 1408.9.14
+        adm = 4
+        dip = 5
+        mil = 3
+    }
+}

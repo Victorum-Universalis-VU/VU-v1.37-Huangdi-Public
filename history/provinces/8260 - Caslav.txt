@@ -1,0 +1,33 @@
+#8260 - Caslav
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Caslav"
+is_city = yes
+
+#Province Culture
+culture = czech
+
+#Province Religion
+religion = hussite
+
+#Province Trade Goods
+trade_goods = silver #Was fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOH
+controller = BOH
+add_core = BOH
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

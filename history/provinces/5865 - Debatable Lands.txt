@@ -1,0 +1,48 @@
+#5865 - Debatable_Land
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gilnocki" #VU 2026-10-16 (Modus): no is_city - uncolonised until the Debatable Lands form in 1449
+
+#Province Culture
+culture = lowland_scottish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+#VU 2026-10-16 (Modus): UNCOLONISED at 1215 and 1444 - no owner, no cores, no claims. Neither crown held the Debatable Land;
+#it cannot be colonised (can_colonize_province in common/scripted_functions/00_scripted_functions.txt) and is
+#ceded to the Debatable Lands (DBT) by vu_debatable_lands.1 on 1 January 1449.
+#Until then the riding families are "natives" - as hostile and ferocious as the game allows (Modus). vu_debatable_lands.1 clears them.
+native_size = 50
+native_ferocity = 10
+native_hostileness = 10
+add_province_modifier = { #Reiver Country - hostile attrition +3; stays until the Debatable Lands have formed AND someone else takes the province (Modus)
+	name = vu_debatable_land_reivers
+	duration = -1
+}
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = nith_estuary_modifier
+	duration = -1
+}

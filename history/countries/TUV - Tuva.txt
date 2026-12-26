@@ -1,0 +1,20 @@
+#TUV - Tuva
+government = tribal
+add_government_reform = siberian_tribe
+government_rank = 6 #Chiefdom
+primary_culture = tuvan
+religion = tengri_pagan_reformed
+technology_group = chinese
+capital = 716 #Tannu-Tuva
+
+
+1444.11.11 = {
+	capital = 10095		#VU merge: capital moved to an owned province (was 716, held by OIR)
+	monarch = {
+		name = "Native Council"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}

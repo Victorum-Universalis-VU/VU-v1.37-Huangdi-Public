@@ -1,0 +1,33 @@
+#8523 - Wolhusen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wolhusen"
+is_city = yes
+
+#Province Culture
+culture = swiss
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LU3
+controller = LU3
+add_core = LU3
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

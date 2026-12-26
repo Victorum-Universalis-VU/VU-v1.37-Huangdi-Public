@@ -1,0 +1,29 @@
+#NTG - Nottingham
+#VU 2026-10-15 (Darth Modus). Nottinghamshire was a royal shire governed for the Crown by the King's sheriff
+#(the shrievalty of Nottinghamshire and Derbyshire, with the royal forests incl. Sherwood). In 1215 the sheriff
+#was Philip Marc, a Touraine-born captain of King John, sheriff from 1208/9; Magna Carta (cl. 50) named him among
+#the royal agents to be removed from office, yet he held Nottingham Castle for the Crown and stayed sheriff until
+#28 Dec 1217 (replaced by Ralph FitzNicholas). A royalist: defender in the First Barons' War.
+#1444: Nottingham is England's again (province reverts).
+government = monarchy
+add_government_reform = vu_british_sheriffdom_reform
+government_rank = 4 #Sheriffdom (fixed County rank)
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was midlander (accents are province modifiers now)
+capital = 8131 #Nottingham
+fixed_capital = 8131
+
+1215.5.3 = {
+    #Philip Marc, Sheriff of Nottinghamshire and Derbyshire (1208/9 - 1217)
+    monarch = {
+        name = "Philip"
+        monarch_name = "Philip I"
+        dynasty = "Marc"
+        birth_date = 1170.1.1 #not recorded
+        adm = 3
+        dip = 1
+        mil = 4
+    }
+}

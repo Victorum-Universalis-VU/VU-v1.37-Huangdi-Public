@@ -1,0 +1,45 @@
+#10174 - Akiyama (split from 6444, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Akiyama"
+is_city = yes
+
+#Province Culture
+culture = kinki 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = sake
+
+#Default (1215.5.3: Kofuku-ji ruled Yamato - the province had no shugo - VU 2026-10-28)
+owner = KFJ
+controller = KFJ
+add_core = KFJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Triggered Modifiers
+add_province_triggered_modifier = religious_center
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = AKY
+	controller = AKY
+	add_core = AKY
+	remove_core = KFJ
+	remove_core = OTI
+}

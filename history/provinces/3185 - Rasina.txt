@@ -1,0 +1,38 @@
+#3185 - Rasina
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kruševac"
+is_city = yes
+
+#Province Culture
+culture = serbian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = tin #One of the only Tin producers in the Balkans
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SER
+controller = SER
+add_core = SER
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+#fort_15th = yes

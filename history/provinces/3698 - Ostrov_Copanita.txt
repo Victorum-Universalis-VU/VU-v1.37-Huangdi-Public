@@ -1,0 +1,41 @@
+#3698 - Ostrov_Copanita
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ostrov"
+is_city = yes
+
+#Province Culture
+culture = bulgarian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BUL
+controller = BUL
+add_core = BUL
+
+#Claimants
+add_core = WAL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR } # Turkish territorial lands - By San Felipe

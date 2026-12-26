@@ -1,0 +1,41 @@
+#308 - Yaroslavl
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Yaroslavl"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = cloth 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = YAR
+controller = YAR
+add_core = YAR
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8			#destruction by the Golden Horde, a series of fires and plagues seriously weakened the city in the starting period
+base_production = 6
+base_manpower = 4 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

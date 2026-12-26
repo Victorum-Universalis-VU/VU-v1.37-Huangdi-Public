@@ -1,0 +1,46 @@
+#AMI - Amiens
+government = theocracy
+technology_group = french_tech_group
+unit_type = western
+primary_culture = cosmopolitan_french
+religion = catholic
+capital = 89 #Amiens
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent ecclesiastical city-state territory.
+    # Instantiating line 4 of your master sheet (Independent City-State Tier at Rank 3).
+    add_government_reform = church_of_france_bishopric_reform
+    government_rank = 3 # Bishopric Tier
+
+    historical_rival = ATS # County of Artois / Aggressive northern regional neighbor contesting frontier borderlands
+    historical_rival = FLA # County of Flanders / Competitive northern low country trade network rival
+    historical_friend = FRA # Kingdom of France / Traditional protective crown anchor and defensive ally
+
+    monarch = {
+        name = "Evrard"
+        monarch_name = "Evrard I"
+        dynasty = "de Fouilloy" # Historically active Bishop of Amiens in 1215
+        birth_date = 1165.1.1
+        adm = 5 # Masterful administrative builder who famously initiated construction on the great Gothic Amiens Cathedral
+        dip = 4 # Shrewd high-stakes operator who secured stable municipal and trading charters
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    # No redundant reform or rank entries needed as they carry over smoothly from 1215.
+    historical_rival = ATS # County of Artois
+    historical_friend = FRA # Kingdom of France
+
+    # Active historical Bishop of Amiens in November 1444: Jean de Avignon (Jean V)
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean V"
+        dynasty = "de Avignon" # Historically translated to the active 1444 prelate
+        birth_date = 1390.1.1
+        adm = 4 # Astute domestic manager who successfully managed diocesan property during the late Hundred Years' War
+        dip = 4 # Shrewd diplomat deeply active within French royal and regional ecclesiastical councils
+        mil = 2
+    }
+}

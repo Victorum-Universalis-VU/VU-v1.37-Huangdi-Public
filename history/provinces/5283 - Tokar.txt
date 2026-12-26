@@ -1,0 +1,33 @@
+#5283 - Tokar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tokar"
+is_city = yes
+
+#Province Culture
+culture = tigray
+
+#Province Religion
+religion = coptic
+
+#Province Trade Goods
+trade_goods = pearls
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MED
+controller = MED
+add_core = MED
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2 
+base_manpower = 2

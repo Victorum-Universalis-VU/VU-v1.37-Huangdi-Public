@@ -1,0 +1,727 @@
+#VU - South German Confederation (SGC) mission tree. VU-original, built 2026-10-16 for Modus.
+#Inspired by the Bavarian (VU_Bavaria_Missions.txt) and Austrian (WoC/EMP_Austrian_Missions.txt) trees.
+#History: the "Third Germany" south of the Main - Bavaria, Wurttemberg, Baden and Hesse-Darmstadt. The Peace of Prague (1866)
+#allowed them a union of their own; it never formed (Wurttemberg feared Bavarian dominance), and the November Treaties of 1870
+#took them into the German Empire with "reserved rights". SGC forms via events/vu_south_german.txt (1866+, game ends 1903).
+#Icons: placeholders borrowed from the NGC/Prussian, Austrian and Bavarian trees.
+#Layout: one series per column, every arrow drops one row into the same or a neighbouring column.
+
+#################################################################### Column 1 - The Southern Lands
+vu_sgc_missions_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = SGC
+		NOT = { map_setup = map_setup_random }
+	}
+
+	vu_sgc_heart_of_the_south = {
+		icon = duchy_of_bavaria
+		required_missions = { }
+		position = 1
+		provinces_to_highlight = {
+			OR = {
+				province_id = 65
+				province_id = 64
+				province_id = 2957
+				province_id = 2955
+				province_id = 1868
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_core_province = 65		# Munchen
+			owns_core_province = 64		# Landshut
+			owns_core_province = 2957	# Regensburg
+			owns_core_province = 2955	# Ingolstadt
+			owns_core_province = 1868	# Augsburg
+		}
+		effect = {
+			add_prestige = 10
+			franconia_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+
+	vu_sgc_franconia = {
+		icon = conquer_franconia
+		required_missions = { vu_sgc_heart_of_the_south }
+		position = 2
+		provinces_to_highlight = {
+			OR = {
+				province_id = 66
+				province_id = 67
+				province_id = 79
+				province_id = 71
+				province_id = 4717
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_core_province = 66		# Bamberg
+			owns_core_province = 67		# Nurnberg
+			owns_core_province = 79		# Wurzburg
+			owns_core_province = 71		# Ansbach
+			owns_core_province = 4717	# Bayreuth
+		}
+		effect = {
+			67 = { add_base_production = 1 }
+			palatinate_area = {
+				limit = { NOT = { owned_by = ROOT } }
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+
+	vu_sgc_the_rhenish_palatinate = {
+		icon = mission_conquer_50_development
+		required_missions = { vu_sgc_franconia }
+		position = 3
+		provinces_to_highlight = {
+			OR = {
+				province_id = 1761
+				province_id = 8467
+				province_id = 4767
+				province_id = 8471
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_core_province = 1761	# Pfalz
+			owns_core_province = 8467	# Speyer
+			owns_core_province = 4767	# Zweibrucken
+			owns_core_province = 8471	# Kaiserslautern
+		}
+		effect = {
+			1761 = {
+				add_base_tax = 1
+				add_base_production = 1
+			}
+			3207 = {
+				if = {
+					limit = { NOT = { owned_by = ROOT } }
+					add_permanent_claim = ROOT
+				}
+			}
+			78 = {
+				if = {
+					limit = { NOT = { owned_by = ROOT } }
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	vu_sgc_hesse_south_of_the_main = {
+		icon = take_the_bishoprics
+		required_missions = { vu_sgc_the_rhenish_palatinate }
+		position = 4
+		provinces_to_highlight = {
+			OR = {
+				province_id = 3207
+				province_id = 78
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns = 3207		# Darmstadt
+			owns = 78		# Mainz (Rhenish Hesse)
+		}
+		effect = {
+			add_prestige = 15
+			3207 = { add_core = ROOT }
+			78 = { add_core = ROOT }
+			75 = {
+				if = {
+					limit = { NOT = { owned_by = ROOT } }
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	vu_sgc_the_watch_on_the_rhine = {
+		icon = defend_the_city
+		required_missions = { vu_sgc_hesse_south_of_the_main }
+		position = 5
+		provinces_to_highlight = {
+			province_id = 75
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns = 75		# Strassburg
+			75 = { fort_level = 2 }
+		}
+		effect = {
+			75 = { add_core = ROOT }
+			add_country_modifier = {
+				name = vu_sgc_watch_on_the_rhine
+				duration = 7300
+			}
+		}
+	}
+}
+
+#################################################################### Column 2 - The Confederation
+vu_sgc_missions_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = SGC
+		NOT = { map_setup = map_setup_random }
+	}
+
+	vu_sgc_the_southern_diet = {
+		icon = reform_the_state
+		required_missions = { }
+		position = 1
+		trigger = {
+			stability = 1
+			prestige = 25
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_sgc_southern_diet
+				duration = 5475
+			}
+		}
+	}
+
+	vu_sgc_wurttemberg_and_baden = {
+		icon = control_swabia
+		required_missions = { vu_sgc_the_southern_diet vu_sgc_heart_of_the_south }
+		position = 2
+		provinces_to_highlight = {
+			OR = {
+				province_id = 70
+				province_id = 74
+				province_id = 1872
+				province_id = 4714
+				province_id = 7560
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_core_province = 70		# Wurttemberg
+			owns_core_province = 74		# Baden
+			owns_core_province = 1872	# Ulm
+			owns_core_province = 4714	# Durlach
+			owns_core_province = 7560	# Tubingen
+		}
+		effect = {
+			add_prestige = 10
+			add_country_modifier = {
+				name = vu_sgc_swabian_partnership
+				duration = 7300
+			}
+		}
+	}
+
+	vu_sgc_balance_the_estates = {
+		icon = balance_the_estates
+		required_missions = { vu_sgc_wurttemberg_and_baden }
+		position = 3
+		trigger = {
+			crown_land_share = 30
+			if = {
+				limit = { has_estate = estate_nobles }
+				estate_loyalty = {
+					estate = estate_nobles
+					loyalty = 60
+				}
+			}
+			if = {
+				limit = { has_estate = estate_burghers }
+				estate_loyalty = {
+					estate = estate_burghers
+					loyalty = 60
+				}
+			}
+			if = {
+				limit = { has_estate = estate_church }
+				estate_loyalty = {
+					estate = estate_church
+					loyalty = 60
+				}
+			}
+		}
+		effect = {
+			add_stability_or_adm_power = yes
+			add_country_modifier = {
+				name = vu_sgc_balanced_estates
+				duration = 5475
+			}
+		}
+	}
+
+	vu_sgc_reserved_rights = {
+		icon = rein_in_the_nobles
+		required_missions = { vu_sgc_balance_the_estates }
+		position = 4
+		trigger = {
+			is_subject = no
+			stability = 2
+			prestige = 50
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_sgc_reserved_rights
+				duration = -1
+			}
+		}
+	}
+
+	vu_sgc_the_third_germany = {
+		icon = lead_the_empire
+		required_missions = { vu_sgc_reserved_rights }
+		position = 5
+		trigger = {
+			is_subject = no
+			is_great_power = yes
+		}
+		effect = {
+			add_prestige = 50
+			add_power_projection = {
+				type = mission_rewards_power_projection
+				amount = 25
+			}
+			add_country_modifier = {
+				name = vu_sgc_the_third_germany
+				duration = -1
+			}
+		}
+	}
+}
+
+#################################################################### Column 3 - The Army of the South
+vu_sgc_missions_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = SGC
+		NOT = { map_setup = map_setup_random }
+	}
+
+	vu_sgc_the_southern_army = {
+		icon = mission_assemble_an_army
+		required_missions = { }
+		position = 1
+		trigger = {
+			army_size_percentage = 0.9
+		}
+		effect = {
+			add_manpower = 5
+			add_army_tradition = 10
+		}
+	}
+
+	vu_sgc_the_werder_rifle = {
+		icon = army_reforms
+		required_missions = { vu_sgc_the_southern_army }
+		position = 2
+		trigger = {
+			mil_tech = 53
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_sgc_werder_rifle
+				duration = 7300
+			}
+		}
+	}
+
+	vu_sgc_the_federal_fortresses = {
+		icon = mission_fortify_rajputana
+		required_missions = { vu_sgc_the_werder_rifle vu_sgc_wurttemberg_and_baden }
+		position = 3
+		provinces_to_highlight = {
+			OR = {
+				province_id = 1872
+				province_id = 7554
+			}
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { fort_level = 2 }
+			}
+		}
+		trigger = {
+			owns = 1872		# Ulm
+			owns = 7554		# Rastatt
+			1872 = { fort_level = 2 }
+			7554 = { fort_level = 2 }
+		}
+		effect = {
+			1872 = {
+				add_province_modifier = {
+					name = vu_sgc_federal_fortress
+					duration = -1
+				}
+			}
+			7554 = {
+				add_province_modifier = {
+					name = vu_sgc_federal_fortress
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_sgc_schutz_und_trutzbuendnis = {
+		icon = mission_alliances
+		required_missions = { vu_sgc_the_federal_fortresses }
+		position = 4
+		trigger = {
+			OR = {
+				alliance_with = NGC
+				alliance_with = GEM
+				alliance_with = PRU
+				alliance_with = HAB
+				alliance_with = AUH
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_sgc_offensive_and_defensive_alliance
+				duration = 7300
+			}
+		}
+	}
+
+	vu_sgc_the_general_staff = {
+		icon = professional_army
+		required_missions = { vu_sgc_schutz_und_trutzbuendnis }
+		position = 5
+		trigger = {
+			num_of_generals = 2
+			army_tradition = 40
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_sgc_general_staff
+				duration = 7300
+			}
+			73 = {
+				if = {
+					limit = { NOT = { owned_by = ROOT } }
+					add_permanent_claim = ROOT
+				}
+			}
+			7093 = {
+				if = {
+					limit = { NOT = { owned_by = ROOT } }
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	vu_sgc_the_tyrol = {
+		icon = claim_tirol
+		required_missions = { vu_sgc_the_general_staff }
+		position = 6
+		provinces_to_highlight = {
+			OR = {
+				province_id = 73
+				province_id = 7093
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns = 73		# Tirol (Bavarian 1806-1814)
+			owns = 7093		# Brixen
+		}
+		effect = {
+			add_prestige = 15
+			73 = { add_core = ROOT }
+			7093 = { add_core = ROOT }
+		}
+	}
+}
+
+#################################################################### Column 4 - Customs, Canals and Railways
+vu_sgc_missions_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = SGC
+		NOT = { map_setup = map_setup_random }
+	}
+
+	vu_sgc_the_customs_union = {
+		icon = sources_of_trade
+		required_missions = { }
+		position = 1
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 8
+				has_building = marketplace
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_sgc_customs_union
+				duration = 7300
+			}
+		}
+	}
+
+	vu_sgc_the_ludwig_canal = {
+		icon = construct_the_kiel_canal
+		required_missions = { vu_sgc_the_customs_union }
+		position = 2
+		provinces_to_highlight = {
+			OR = {
+				province_id = 8778
+				province_id = 67
+				province_id = 66
+			}
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			owns = 8778		# Kelheim (Danube end)
+			owns = 67		# Nurnberg
+			owns = 66		# Bamberg (Main end)
+			treasury = 500
+		}
+		effect = {
+			add_treasury = -500
+			8778 = {
+				add_province_modifier = {
+					name = vu_sgc_ludwig_canal
+					duration = -1
+				}
+			}
+			67 = {
+				add_province_modifier = {
+					name = vu_sgc_ludwig_canal
+					duration = -1
+				}
+			}
+			66 = {
+				add_province_modifier = {
+					name = vu_sgc_ludwig_canal
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_sgc_the_ludwig_railway = {
+		icon = public_works
+		required_missions = { vu_sgc_the_ludwig_canal }
+		position = 3
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 10
+				has_building = railway_system
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_sgc_southern_railways
+				duration = 7300
+			}
+		}
+	}
+
+	vu_sgc_rhine_chemical_works = {
+		icon = industrialized_rhineland
+		required_missions = { vu_sgc_the_ludwig_railway }
+		position = 4
+		provinces_to_highlight = {
+			OR = {
+				province_id = 77
+				province_id = 8477
+			}
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			owns = 77		# Heidelberg (Mannheim)
+			owns = 8477		# Frankenthal (Ludwigshafen)
+			8477 = { development = 20 }
+		}
+		effect = {
+			8477 = {
+				add_base_production = 2
+				add_province_modifier = {
+					name = vu_sgc_rhine_chemical_works
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_sgc_cradle_of_the_motorcar = {
+		icon = saxon_manufacturing
+		required_missions = { vu_sgc_rhine_chemical_works }
+		position = 5
+		trigger = {
+			adm_tech = 54
+			owns = 77		# Heidelberg (Mannheim - Benz)
+			owns = 70		# Wurttemberg (Stuttgart - Daimler)
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_sgc_cradle_of_the_motorcar
+				duration = -1
+			}
+		}
+	}
+}
+
+#################################################################### Column 5 - Faith, Court and the Balance of Power
+vu_sgc_missions_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = SGC
+		NOT = { map_setup = map_setup_random }
+	}
+
+	vu_sgc_bastion_of_the_faith = {
+		icon = spread_piety
+		required_missions = { }
+		position = 1
+		trigger = {
+			religion = catholic
+			religious_unity = 0.9
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_sgc_bastion_of_the_faith
+				duration = 7300
+			}
+		}
+	}
+
+	vu_sgc_isar_athens = {
+		icon = sponsor_the_arts
+		required_missions = { vu_sgc_bastion_of_the_faith }
+		position = 2
+		provinces_to_highlight = {
+			province_id = 65
+			OR = {
+				NOT = { has_building = university }
+				NOT = { development = 30 }
+			}
+		}
+		trigger = {
+			owns = 65
+			65 = {
+				has_building = university
+				development = 30
+			}
+		}
+		effect = {
+			add_prestige = 15
+			65 = {
+				add_province_modifier = {
+					name = vu_sgc_isar_athens
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_sgc_oktoberfest = {
+		icon = establish_oktoberfest
+		required_missions = { vu_sgc_isar_athens }
+		position = 3
+		trigger = {
+			owns = 65
+			stability = 2
+			treasury = 300
+		}
+		effect = {
+			add_treasury = -300
+			add_country_modifier = {
+				name = vu_sgc_oktoberfest
+				duration = -1
+			}
+		}
+	}
+
+	vu_sgc_the_kings_castles = {
+		icon = vu_mission_bavaria_neuschwanstein
+		required_missions = { vu_sgc_oktoberfest }
+		position = 4
+		provinces_to_highlight = {
+			province_id = 7593
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			owns = 7593		# Schwangau (Neuschwanstein, begun 1869)
+			treasury = 1000
+		}
+		effect = {
+			add_treasury = -1000
+			add_prestige = 25
+			7593 = {
+				add_province_modifier = {
+					name = vu_sgc_neuschwanstein
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_sgc_wittelsbach_and_habsburg = {
+		icon = glory_to_von_habsburg
+		required_missions = { vu_sgc_the_kings_castles }
+		position = 5
+		trigger = {
+			OR = {
+				AND = {
+					exists = HAB
+					marriage_with = HAB
+					HAB = { has_opinion = { who = ROOT value = 100 } }
+				}
+				AND = {
+					exists = AUH
+					marriage_with = AUH
+					AUH = { has_opinion = { who = ROOT value = 100 } }
+				}
+			}
+		}
+		effect = {
+			add_prestige = 15
+			add_country_modifier = {
+				name = vu_sgc_wittelsbach_habsburg_bond
+				duration = 7300
+			}
+		}
+	}
+
+	vu_sgc_the_balance_of_power = {
+		icon = balance_of_power
+		required_missions = { vu_sgc_wittelsbach_and_habsburg }
+		position = 6
+		trigger = {
+			is_subject = no
+			num_of_allies = 2
+			prestige = 75
+		}
+		effect = {
+			add_power_projection = {
+				type = mission_rewards_power_projection
+				amount = 15
+			}
+			add_country_modifier = {
+				name = vu_sgc_balance_of_power
+				duration = -1
+			}
+		}
+	}
+}

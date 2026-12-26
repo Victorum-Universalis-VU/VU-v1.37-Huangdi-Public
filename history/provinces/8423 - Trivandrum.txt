@@ -1,0 +1,40 @@
+#8423 - Trivandrum
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Trivandrum"
+is_city = yes
+
+#Province Culture
+culture = malayalam
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VND
+controller = VND
+add_core = VND
+
+#Claimants
+add_core = THV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 3
+base_manpower = 3
+
+1444.11.11 = {
+	remove_core = THV
+} # VU revert to 1444 (Sphinxy China)

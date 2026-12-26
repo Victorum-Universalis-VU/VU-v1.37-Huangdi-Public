@@ -1,0 +1,210 @@
+# General Subject Policy Events (Dynamic Province Selection for Land Purchase) - Panthera
+namespace = vu_subject_policy_events
+
+# Choose up to 5 provinces (including capital) to buy from subject with dynamic pricing (ping-pong .1 <-> .2) - Panthera
+country_event = {
+	id = vu_subject_policy_events.1
+	title = vu_subject_policy_events.1.t
+	desc = vu_subject_policy_events.1.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_pick_subject_buy_provinces = yes }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.a
+		trigger = {
+			check_variable = { which = vu_buy_land_has_1 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_1
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_1 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_1 price_var = vu_buy_land_price_1 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.b
+		trigger = {
+			check_variable = { which = vu_buy_land_has_2 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_2
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_2 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_2 price_var = vu_buy_land_price_2 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.c
+		trigger = {
+			check_variable = { which = vu_buy_land_has_3 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_3
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_3 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_3 price_var = vu_buy_land_price_3 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.e
+		trigger = {
+			check_variable = { which = vu_buy_land_has_4 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_4
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_4 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_4 price_var = vu_buy_land_price_4 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.f
+		trigger = {
+			check_variable = { which = vu_buy_land_has_5 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_5
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_5 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_5 price_var = vu_buy_land_price_5 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.g
+		trigger = {
+			event_target:vu_buy_land_subject = {
+				any_owned_province = { NOT = { has_province_flag = vu_buy_land_prov_picked } }
+			}
+		}
+		hidden_effect = {
+			country_event = { id = vu_subject_policy_events.2 }
+		}
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.h
+		trigger = {
+			event_target:vu_buy_land_subject = {
+				NOT = { any_owned_province = { NOT = { has_province_flag = vu_buy_land_prov_picked } } }
+			}
+		}
+		hidden_effect = {
+			event_target:vu_buy_land_subject = {
+				every_owned_province = { clr_province_flag = vu_buy_land_prov_picked }
+			}
+		}
+	}
+}
+
+# Ping-pong partner event so "Inspect Other Provinces" opens immediately even while paused - Panthera
+country_event = {
+	id = vu_subject_policy_events.2
+	title = vu_subject_policy_events.1.t
+	desc = vu_subject_policy_events.1.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_pick_subject_buy_provinces = yes }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.a
+		trigger = {
+			check_variable = { which = vu_buy_land_has_1 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_1
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_1 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_1 price_var = vu_buy_land_price_1 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.b
+		trigger = {
+			check_variable = { which = vu_buy_land_has_2 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_2
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_2 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_2 price_var = vu_buy_land_price_2 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.c
+		trigger = {
+			check_variable = { which = vu_buy_land_has_3 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_3
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_3 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_3 price_var = vu_buy_land_price_3 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.e
+		trigger = {
+			check_variable = { which = vu_buy_land_has_4 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_4
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_4 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_4 price_var = vu_buy_land_price_4 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.f
+		trigger = {
+			check_variable = { which = vu_buy_land_has_5 value = 1 }
+			has_saved_event_target = vu_buy_land_prov_5
+			variable_arithmetic_trigger = {
+				export_to_variable = { which = our_treasury value = treasury }
+				check_variable = { which = our_treasury which = vu_buy_land_price_5 }
+			}
+		}
+		vu_execute_buy_subject_province = { prov = vu_buy_land_prov_5 price_var = vu_buy_land_price_5 }
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.g
+		trigger = {
+			event_target:vu_buy_land_subject = {
+				any_owned_province = { NOT = { has_province_flag = vu_buy_land_prov_picked } }
+			}
+		}
+		hidden_effect = {
+			country_event = { id = vu_subject_policy_events.1 }
+		}
+	}
+
+	option = {
+		name = vu_subject_policy_events.1.h
+		trigger = {
+			event_target:vu_buy_land_subject = {
+				NOT = { any_owned_province = { NOT = { has_province_flag = vu_buy_land_prov_picked } } }
+			}
+		}
+		hidden_effect = {
+			event_target:vu_buy_land_subject = {
+				every_owned_province = { clr_province_flag = vu_buy_land_prov_picked }
+			}
+		}
+	}
+}

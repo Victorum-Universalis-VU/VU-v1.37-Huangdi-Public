@@ -1,0 +1,54 @@
+VU_CEL_annexed_brittany_opinion = {
+    opinion = -75
+    yearly_decay = 1
+}
+
+VU_CEL_subject_brittany_opinion = {
+    opinion = -25
+    yearly_decay = 1
+}
+
+VU_CEL_annexed_galicia_opinion = {
+    opinion = -60
+    yearly_decay = 1
+}
+
+VU_CEL_subject_galicia_opinion = {
+    opinion = -20
+    yearly_decay = 1
+}
+
+VU_CEL_annexed_wales_opinion = {
+    opinion = -90
+    yearly_decay = 1
+}
+
+VU_CEL_subject_wales_opinion = {
+    opinion = -30
+    yearly_decay = 1
+}
+
+VU_CEL_annexed_scotland_opinion = {
+    opinion = -100
+    yearly_decay = 1
+}
+
+VU_CEL_subject_scotland_opinion = {
+    opinion = -35
+    yearly_decay = 1
+}
+
+VU_CEL_annexed_cornwall_opinion = {
+    opinion = -50
+    yearly_decay = 1
+}
+
+VU_CEL_subject_cornwall_opinion = {
+    opinion = -15
+    yearly_decay = 1
+}
+
+VU_CEL_subject_grateful_opinion = {
+    opinion = 50
+    yearly_decay = 2
+}

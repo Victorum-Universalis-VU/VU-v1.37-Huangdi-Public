@@ -1,0 +1,49 @@
+﻿l_english:
+
+ # VICTORUM UNIVERSALIS - THE NORTHERN REBELLION, 1215
+
+ # --- TAGS ---
+ MCW: "Clan MacWilliam"
+ MCW_ADJ: "MacWilliam"
+ MHT: "Clan MacHeth"
+ MHT_ADJ: "MacHeth"
+
+ # --- WAR + CASUS BELLI ---
+ VU_NORTHERN_REBELLION_NAME: "The Northern Rebellion"
+ cb_vu_northern_rebellion: "The Claim of the Meic Uilleim"
+ cb_vu_northern_rebellion_desc: "The heirs of William fitz Duncan hold the senior claim to the crown of Scots, and they have not forgotten it. Three generations of risings out of Moray and Ross say they never will."
+ wg_take_capital_vu_northern_rebellion: "Seize the Crown of Scots"
+ wg_take_capital_vu_northern_rebellion_desc: "Take the seat of the House of Dunkeld and make the old claim good."
+
+ # --- EVENT 1: THE RISING ---
+ vu_northern_rebellion.1.t: "The Rising of the Meic Uilleim"
+ vu_northern_rebellion.1.desc: "Our grandfather's grandfather was William fitz Duncan, son of a King of Scots. The crown that Alexander wears is ours by right of blood, and it has been stolen from our house three times over.\n\nWe hold no land in Scotland that the Dunkelds have not taken from us - so we have taken our war elsewhere. In the Gaelic halls of Ulster, and among the Norse-Gaelic lords of the Hebrides, far beyond the reach of any royal writ, we have spent these long years gathering silver, oaths and galleys. Cinaed MacHeth sails with us, heir of Aed of Moray, whose mormaerdom the crown broke and salted eighty years ago. A son of an Irish king rides at our shoulder with his gallowglasses.\n\nThe boy king is barely crowned and already riding south to meddle in England's quarrels. The Highlands are stripped of royal men. We will land in Ross, march east into Moray, and take back what is ours."
+ vu_northern_rebellion.1.a: "The old blood rises. To the galleys!"
+ vu_meic_uilleim_host_tt: "Cinaed MacHeth joins us as a general. Our Gaelic host - 14,000 strong, swollen with Irish gallowglasses - comes ashore in Ross, and the Hebrides rise behind us."
+
+ # --- EVENT 2: ALEXANDER'S CHOICE ---
+ vu_northern_rebellion.2.t: "Two Wars and One Host"
+ vu_northern_rebellion.2.desc: "We are seventeen years old, we have worn the crown for five months, and we are already fighting for our life on two fronts.\n\nIn the north, Domhnall Ban mac Uilleim has landed out of the Hebrides with Cinaed MacHeth and a host of Irish gallowglasses. He claims our crown by the elder line, and Moray and Ross - which have never truly been ours - are rising to him.\n\nIn the south, the barons of England have renounced King John and beg us to come. If we ride, we can take back Northumbria, Cumberland and Westmorland: everything our house has wanted for a hundred years, lying open while England tears itself apart. If we do not ride, the moment passes and never comes again.\n\nWe cannot be in the Highlands and in England at once. But we need not go north ourselves. Ferchar mac in t-Sagairt of Ross is a Gaelic lord of the old kind, and he hates the Meic Uilleim more than we ever could. Let the Gael hunt the Gael - and let us take the road south."
+ vu_northern_rebellion.2.a: "Loose Ferchar on them. We ride south."
+ vu_northern_rebellion.2.b: "No. The crown answers rebellion in person."
+
+ # --- EVENT 3: SCOTLAND WINS ---
+ vu_northern_rebellion.3.t: "The Heads of the Meic Uilleim"
+ vu_northern_rebellion.3.desc: "Ferchar mac in t-Sagairt came to us at court with a sack, and knelt, and opened it.\n\nHe had tracked the pretenders through the passes of Ross with his own clansmen, at his own cost, without a single man of the royal host. He had brought them to battle, broken them, hunted the survivors into the hills, and taken the heads of Domhnall Ban mac Uilleim and Cinaed MacHeth with his own hand. The line of William fitz Duncan is ended. The claim that has haunted our house for four generations died in a Highland glen while we were watching the roads to England.\n\nWe knighted him where he knelt. It is not enough. A man who hands his king the north on a June morning has earned more than a sword on the shoulder - he has earned an earldom, and he shall have Ross."
+ vu_northern_rebellion.3.a: "Rise, Sir Ferchar. Rise, Earl of Ross."
+
+ # --- EVENT 4: SCOTLAND LOSES ---
+ vu_northern_rebellion.4.t: "The Old Blood Restored"
+ vu_northern_rebellion.4.desc: "The north is gone.\n\nMoray and Ross have declared for Domhnall Ban mac Uilleim, and the clans that swore to us have made their peace with him or been broken. He does not style himself a rebel. He styles himself the rightful King of Scots, heir of the elder line, and there are men in the Highlands - and not a few in the Lowlands - who are beginning to say that he is right.\n\nWe have lost more than a province. We have lost the argument. The claim of the Meic Uilleim was a ghost story we told ourselves was finished; now it has an army, a country, and a crown of its own to press."
+ vu_northern_rebellion.4.a: "The reckoning is only postponed."
+
+ # --- MODIFIERS ---
+ vu_north_left_to_the_gaels: "The North Left to the Gaels"
+ desc_vu_north_left_to_the_gaels: "The northern war is being fought by Highland magnates at their own cost, with their own men. It costs the crown silver and obligation rather than soldiers - and it leaves the royal host free for the road south."
+ vu_royal_host_marched_north: "The Royal Host Marched North"
+ desc_vu_royal_host_marched_north: "The King has taken the royal host into the Highlands in person. The rebellion will be answered by the crown itself - but every week spent in the glens is a week England is not being invaded, and our friends in the south have noticed."
+ vu_earl_of_ross: "The Earl of Ross"
+ desc_vu_earl_of_ross: "Ferchar mac in t-Sagairt handed his king the north, and was made an earl for it. The Gaelic west now has a magnate with every reason to stay loyal, and the men of Ross follow him to a man."
+ vu_the_north_is_lost: "The North Is Lost"
+ desc_vu_the_north_is_lost: "Moray and Ross answer to the Meic Uilleim now, and a rival King of Scots sits in the Highlands with the elder claim and an army to back it. Every year the crown does not answer him, the argument grows harder to win."
+

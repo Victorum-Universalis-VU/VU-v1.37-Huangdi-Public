@@ -1,0 +1,38 @@
+#6983 - Bataan
+
+#Bataan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Balanga"
+is_city = yes
+
+#Province Culture
+culture = filipino
+
+#Province Religion
+religion = arao
+
+#Province Trade Goods
+trade_goods = cloves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TDO
+controller = TDO
+add_core = TDO
+
+#Claimants
+add_core = MA1
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

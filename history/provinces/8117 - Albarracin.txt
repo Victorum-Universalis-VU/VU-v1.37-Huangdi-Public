@@ -1,0 +1,36 @@
+#8117 - Albarracin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Albarracín"
+is_city = yes
+
+#Province Culture
+culture = aragonese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ARA
+controller = ARA
+add_core = ARA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 1
+
+1215.5.3 = { owner = AZG controller = AZG add_core = AZG } # Independent lordship of the Azagra family.
+1284.1.1 = { owner = ARA controller = ARA remove_core = AZG } # Year of the Aragonese takeover.

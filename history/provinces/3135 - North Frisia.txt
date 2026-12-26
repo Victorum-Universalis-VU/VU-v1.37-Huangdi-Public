@@ -1,0 +1,45 @@
+#3135 - North Frisia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Husum"
+is_city = yes
+
+#Province Culture
+culture = ger_north_frisian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = seafood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SHL
+controller = SHL
+add_core = SHL
+
+#Claimants
+add_core = SLW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1362.1.1 = {
+	base_tax = 2 
+	base_production = 3 
+	base_manpower = 2 
+}	#Massive flood suddenly erodes the coast and renders the formerly inland Husum coastal. Despite devastation, the newly coastal city take advantage & grows very quickly

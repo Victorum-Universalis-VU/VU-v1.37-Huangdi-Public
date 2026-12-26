@@ -1,0 +1,33 @@
+#4749 - Stargard
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Neubrandenburg"
+is_city = yes
+
+#Province Culture
+culture = pommeranian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = STR
+controller = STR
+add_core = STR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4			#The city flourished as a trade center until the Thirty Years' War (1618-48), when this position was lost. Might add moving CoT later, maybe
+base_manpower = 2 

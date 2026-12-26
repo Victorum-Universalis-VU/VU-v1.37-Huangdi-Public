@@ -1,0 +1,33 @@
+#3361 - Böblingen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Böblingen" #Married a Cheese wench, mother of Eberhard the beard. 
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = herbs
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = URA
+controller = URA
+add_core = URA
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2          #In 18th century town had 3665 protestants, 9 catholics and 7 Jews. xD 

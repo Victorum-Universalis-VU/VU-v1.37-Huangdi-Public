@@ -1,0 +1,51 @@
+namespace = vu_habsburg_mechanics
+
+#======================================================================
+# VICTORUM UNIVERSALIS - HABSBURG IRON FIST EVENTS
+# Initializes variables, flags, and province modifiers for Austria
+#======================================================================
+
+namespace = vu_habsburg_mechanics
+
+# Hidden initialization event that sets up the system
+country_event = {
+    id = vu_habsburg_mechanics.1
+    title = "vu_habsburg_mechanics.1.t"
+    desc = "vu_habsburg_mechanics.1.d"
+    picture = DIPLOMACY_eventPicture
+
+    # Ensures it doesn't randomly fire via MTTH; must be called by code/mission
+    is_triggered_only = yes
+
+    trigger = {
+        OR = {
+            tag = HAB
+            tag = AUT
+        }
+        NOT = {
+            has_country_flag = vu_hab_iron_fist_flag
+        }
+    }
+
+    immediate = {
+        # 1. SET THE FLAG: This satisfyingly turns your CW240 lines green!
+        set_country_flag = vu_hab_iron_fist_flag
+
+        # 2. Reset the tracking variable to 0 deaths
+        set_variable = { which = MEIronFistVar value = 0 }
+
+        # 3. Apply the custom modifier to all their current territories
+        every_owned_province = {
+            add_province_modifier = {
+                name = vu_hab_iron_fist
+                duration = -1 # Stays until cleared by your on_monarch_death module
+            }
+        }
+    }
+
+    option = {
+        name = "vu_habsburg_mechanics.1.a"
+        # Tooltip notifying the player the ruleset is now online
+        custom_tooltip = vu_hab_iron_fist_activated_tooltip
+    }
+}

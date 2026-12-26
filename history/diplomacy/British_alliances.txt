@@ -1,0 +1,1238 @@
+#################################################################
+#################################################################
+##################### BRITISH ISLES (VU) ######################
+#################################################################
+#################################################################
+
+#################################################################
+######################## England (VU) #########################
+#################################################################
+
+##################
+# Archbishoprics #
+##################
+
+dependency = {
+	subject_type = "vu_christian_archbishopric"
+	first = ENG
+	second = ARC
+	start_date = 1215.5.3 #Was 597.1.1 
+	end_date = 1836.6.5
+}
+
+dependency = {
+    subject_type = "vu_christian_archbishopric"
+    first = ENG
+    second = A8Y
+    start_date = 1215.5.3 #Was 597.1.1
+    end_date = 1444.1.1
+}
+
+# [VU] Reparented ENG -> ANI: England reaches Ireland ONLY through the Lordship of
+# Ireland. The crown holds no Irish subject outright.
+dependency = {
+    subject_type = "vu_christian_archbishopric"
+    first = ANI
+    second = A8D
+    start_date = 1215.5.3 #Was 597.1.1
+    end_date = 1444.1.1
+}
+
+# [VU crash-fix] Disabled: subject is cores-only in 1215 (needs its OWN province built - future task). Was a landless 1215 subject -> checksum CTD.
+#dependency = {
+#    subject_type = "vu_christian_archbishopric"
+#    first = ENG
+#    second = ABX
+#    start_date = 1215.5.3 #Was 597.1.1
+#    end_date = 1444.1.1
+#}
+
+dependency = {
+	subject_type = "vu_christian_bishopric"
+	first = ENG
+	second = DUR
+	start_date = 1215.5.3 #Was 1291.1.1 
+	end_date = 1836.6.5
+}
+
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = ENG
+    second = B0B
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+# Royal Burgh / County Corporate of Bristol (under the English Crown; province 239 passes to GLR in 1444)
+dependency = {
+    subject_type = vu_commercial_borough_subject
+    first = ENG
+    second = BCC # Bristol
+    start_date = 1215.5.3
+    end_date = 1444.11.11
+}
+
+# City of London (LDN): opened its gates to the rebel barons in May 1215 and was their base throughout the
+# war -> member of the baronial coalition until the Treaty of Lambeth; then a Self-Governing City under the Crown.
+dependency = {
+    subject_type = vu_baronial_coalition_member
+    first = ENL
+    second = LDN # City of London
+    start_date = 1215.5.3
+    end_date = 1217.9.11
+}
+dependency = {
+    subject_type = vu_self_governing_city_subject #personal-union-style autonomy, but a self-governing republic (Modus)
+    first = ENG
+    second = LDN # City of London
+    start_date = 1217.9.12
+    end_date = 1444.11.11
+}
+
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = ENG
+    second = B0E
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = ENG
+    second = BOE
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = ENG
+    second = B0R
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = ENG
+    second = B0S
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = ENG
+    second = B0N
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = "vu_christian_abbacy" #Abbey of St Albans under the Crown (was vu_christian_bishopric as the Bishopric of London)
+    first = ENG
+    second = B0L
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = ENG
+    second = B03
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = ENG
+    second = BOC
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = ENG
+    second = B0W
+    start_date = 1215.5.3 #Was 1291.1.1
+    end_date = 1444.1.1
+}
+
+#################################################################
+##################### Great Britain (VU) ######################
+#################################################################
+
+###################
+# Royal Marriages #
+###################
+
+# Henry V and Catherine of Valois
+royal_marriage = {
+	first = ENG
+	second = FRA
+	start_date = 1420.6.2
+	end_date = 1422.8.31
+}
+
+#############
+# Alliances #
+#############
+
+# The Anglo-Portuguese alliance
+alliance = {
+	first = ENG
+	second = POR
+	start_date = 1373.1.1
+	end_date = 1701.9.1
+}
+
+################
+# Dependencies #
+################
+
+#Peerages
+#English Duchy of Buckingham
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = BCK
+	start_date = 1444.1.1
+	end_date = 1735.1.1
+}
+
+#English Duchy of Bedford
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = BED
+	start_date = 1435.1.1
+	end_date = 1694.1.1
+}
+
+# England-Braose
+#dependency = {
+#    subject_type = vu_english_lordship
+#    first = ENG
+#    second = BR0
+#    start_date = 1215.5.3 #Was 1067.1.1
+#    end_date = 1444.1.1
+#}
+
+# England-Chester (Earldom of Chester)
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = CST
+    start_date = 1215.5.3 #Was 1067.1.1
+    end_date = 1444.1.1
+}
+
+# England-Huntingdon (Earldom of Huntingdon, held by the House of Dunkeld)
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = DK5
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+
+# Duchy of Cornwall
+dependency = {
+    subject_type = vu_english_earldom #VU 2026-10-15: was vu_english_duchy - Cornwall was an earldom until the 1337 Duchy
+    first = ENG
+    second = CRN
+    start_date = 1215.5.3 #Was 1067.1.1
+    end_date = 1444.1.1
+}
+
+# England-Devon
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = EDV
+    start_date = 1215.5.3 #Was 1067.1.1
+    end_date = 1444.1.1
+}
+
+
+# England-Monmouth
+dependency = {
+    subject_type = vu_english_lordship
+    first = ENG
+    second = M0T
+    start_date = 1215.5.3 #Was 1067.1.1
+    end_date = 1444.1.1
+}
+
+
+# England-Surrey
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = SRY
+    start_date = 1215.5.3 #Was 1067.1.1
+    end_date = 1444.1.1
+}
+
+# England-Derby
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = DR8
+    start_date = 1215.5.3 #Was 1067.1.1
+    end_date = 1444.1.1
+}
+
+# England-Arundel
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = ADL
+    start_date = 1215.5.3 #Was 1067.1.1
+    end_date = 1444.1.1
+}
+
+
+
+# England-Earldom of Warwick (pre-1444 peerage)
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = EWK
+    start_date = 1215.5.3 #Was 1067.1.1
+    end_date = 1444.1.1
+}
+
+#################################################################
+########################## Ireland #############################
+#################################################################
+
+# Leinster (Liberty of Leinster - William Marshal, Lord of Leinster)
+# [VU] Reparented ENG -> ANI: England reaches Ireland ONLY through the Lordship of
+# Ireland. The crown holds no Irish subject outright.
+dependency = {
+    subject_type = vu_english_lordship
+    first = ANI
+    second = LEI
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+# Meath (Liberty of Meath - Walter de Lacy, Lord of Meath)
+# [VU history-fix] REMOVED: ENG -> MTH. Meath had TWO overlords -- this one and
+# ANI -> MTH (vu_county_palatinate). A country can only have one. Walter de Lacy held
+# the Liberty of Meath OF THE LORDSHIP OF IRELAND, and ANI is itself ENG's crown PU,
+# so the real chain is ENG -> ANI -> MTH. The palatinate entry is the correct one.
+#dependency = {
+#    subject_type = vu_english_lordship
+#    first = ENG
+#    second = MTH
+#    start_date = 1215.5.3
+#    end_date = 1444.1.1
+#}
+
+# [VU history-fix] REMOVED: ENG -> TYR. Tir Eogain was NOT an English subject in 1215.
+# Aed Meith O Neill (r. 1196-1230) never submitted to King John. At Carrickfergus in 1210
+# he brought an army but refused to enter John's presence without hostages, withdrew into
+# the mountains, and sent word that if the king wanted his tribute he could come and get
+# it. He feigned fealty, made off with the royal baggage train, and when the emissaries
+# demanded he renew his pledge he answered: "Depart, O foreigners."
+## Tyrone (O'Neill dynasty, nominally subject to English crown)
+#dependency = {
+#    subject_type = vu_english_lordship
+#    first = ENG
+#    second = TYR
+#    start_date = 1215.5.3
+#    end_date = 1444.1.1
+#}
+
+# Connacht (Cathal Crovderg O'Connor, Treaty of Athlone 1215 - Gaelic kingship, nominal English overlordship)
+# [VU] Reparented ENG -> ANI: England reaches Ireland ONLY through the Lordship of
+# Ireland. The crown holds no Irish subject outright.
+dependency = {
+    subject_type = vu_english_lordship
+    first = ANI
+    second = ECO
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+# Munster (O'Brien dynasty, nominally under English suzerainty)
+# [VU crash-fix] Disabled: subject is cores-only in 1215 (needs its OWN province built - future task). Was a landless 1215 subject -> checksum CTD.
+#dependency = {
+#    subject_type = vu_english_lordship
+#    first = ENG
+#    second = MNS
+#    start_date = 1215.5.3
+#    end_date = 1444.1.1
+#}
+
+# Ulster (Earldom of Ulster - vacant 1210-1221, held by English crown directly during this period)
+# [VU] Reparented ENG -> ANI: England reaches Ireland ONLY through the Lordship of
+# Ireland. The crown holds no Irish subject outright.
+dependency = {
+    subject_type = vu_english_earldom
+    first = ANI
+    second = ULS
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+#English Duchy of Exeter
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = EXE
+	start_date = 1443.1.6
+	end_date = 1461.1.1
+}
+
+#English Duchy of Gloucester
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = GLR
+	start_date = 1444.1.1 #Was 1414.5.16
+	end_date = 1726.1.1
+}
+
+#English Duchy of Norfolk
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = NFL
+	start_date = 1444.11.11
+	end_date = 1660.1.1
+}
+
+#English Duchy of Somerset
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = SM1
+	start_date = 1444.1.1
+	end_date = 1552.1.1
+}
+
+#English Duchy of York
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = YRK
+	start_date = 1444.1.1 #Was 1415.1.1
+	end_date = 1903.12.31
+}
+
+#English Duchy of Northumberland
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = NOL
+	start_date = 1444.1.1 #Was 1414.5.11
+	end_date = 2024.2.28
+}
+
+#English Earldom of Warwick
+dependency = {
+	subject_type = vu_english_earldom
+	first = ENG
+	second = WRK
+	start_date = 1444.7.23
+	end_date = 1759.1.1
+}
+
+#English Earldom of Richmond
+dependency = {
+	subject_type = vu_english_earldom
+	first = ENG
+	second = RCH
+	start_date = 1444.11.11
+	end_date = 1487.8.22
+}
+
+#English Earldom of Rutland
+dependency = {
+	subject_type = vu_english_earldom
+	first = ENG
+	second = RT1
+	start_date = 1443.5.17
+	end_date = 1476.1.1
+}
+
+#English Earldom of Lincoln
+dependency = {
+	subject_type = vu_english_earldom
+	first = ENG
+	second = LNN
+	start_date = 1444.1.1 #Was 1415.10.25
+	end_date = 1487.1.1
+}
+
+#English Earldom of Oxford
+dependency = {
+	subject_type = vu_english_earldom
+	first = ENG
+	second = OXF
+	start_date = 1444.1.1 #Was 1429.1.1
+	end_date = 1703.1.1
+}
+
+#English Duchy of Alencon
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = ALE
+	start_date = 1424.8.17
+	end_date = 1449.1.1
+}
+
+#English Dukes of Maine
+dependency = {
+	subject_type = vu_english_duchy
+	first = ENG
+	second = MNE
+	start_date = 1424.8.17
+	end_date = 1449.1.1
+}
+
+#English Peerage of Mann
+dependency = {
+	subject_type = vu_english_earldom
+	first = ENG
+	second = KOI
+	start_date = 1444.1.1
+	end_date = 1707.5.12
+}
+
+# [VU fix] The Welsh Marches. Was a MALFORMED muted block ("#ependency", no closing brace)
+# wiring ENG -> WMC directly -- so WMC owned 8 provinces at the 1444 bookmark with NO
+# overlord at all. England reaches Wales ONLY through the PRINCE OF WALES (ENG -> WLS,
+# crown PU), exactly as it reaches Ireland only through the Lordship. So the March hangs
+# off WLS, not off the crown.
+#
+# NOT wired at 1215, deliberately: there was no English Principality of Wales until 1301
+# (Edward of Caernarfon), and WLS owns no land at the Magna Carta bookmark -- a landless
+# tag in a live dependency is the phantom-tag CTD. The Principality is EARNED by
+# events/vu_wales.txt: Montgomery 1267 -> conquest 1282-83 -> Rhuddlan 1284 -> 1301.
+dependency = {
+	subject_type = vu_welsh_marcher_lordship
+	first = WLS
+	second = WMC
+	start_date = 1444.1.1
+	end_date = 1536.1.1 # Laws in Wales Act -- the marcher lordships are abolished
+}
+
+dependency = {
+	subject_type = vu_english_earldom
+	first = ENG
+	second = JER
+	start_date = 1215.1.1
+	end_date = 1707.1.1 #Reduced to a crown dependency - Prussia
+}
+
+########################
+# British Crown Unions #
+########################
+
+dependency = {
+	subject_type = vu_english_crown_PU
+	first = ENG
+	second = WLS
+	start_date = 1444.1.1
+	end_date = 1444.11.16 #VictorumUniversalis batch edit shortcut second performance start begins
+}
+
+dependency = {
+	subject_type = vu_english_crown_PU
+	first = ENG
+	second = WLS
+	start_date = 1444.11.18 #VictorumUniversalis batch edit shortcut second performance start ends
+	end_date = 1542.1.22
+}
+
+# England-Chester (Earldom of Chester)
+dependency = {
+	subject_type = vu_english_crown_PU
+	first = ENG
+	second = CST
+	start_date = 1444.1.1 #Was 1067.1.1
+	end_date = 1536.1.1
+}
+
+# Duchy of Cornwall
+dependency = {
+	subject_type = vu_english_crown_PU
+	first = ENG
+	second = CRN
+	start_date = 1444.1.1
+	end_date = 1542.1.22
+}
+
+# Lordship of Ireland (granted to English crown 1177, John held it personally from 1199)
+
+#################################################################
+########################## Wales (VU) #########################
+#################################################################
+
+# Powys Fadog was subject to Llywelyn the Great, not the English crown directly.
+#dependency = {
+#    subject_type = vu_welsh_principality
+#    first = GND
+#    second = PWF
+#    start_date = 1215.5.3
+#    end_date = 1283.1.1 #Edward I conquest of Wales
+#}
+
+# Powys Wenwynwyn sided with Llywelyn's coalition by June 1215.
+#dependency = {
+#    subject_type = vu_welsh_principality
+#    first = GND
+#    second = PWY
+#    start_date = 1215.5.3
+#    end_date = 1283.1.1 #Edward I conquest of Wales
+#}
+
+#################################################################
+####################### Scotland (VU) #########################
+#################################################################
+
+###################
+# Royal Marriages #
+###################
+
+royal_marriage = {
+	first = SCO
+	second = BRI
+	start_date = 1442.10.30
+	end_date = 1450.7.19
+}
+
+# Mary I of Scotland and Francis II of France
+royal_marriage = {
+	first = SCO
+	second = FRA
+	start_date = 1558.4.24
+	end_date = 1560.12.5 
+}
+
+###########
+# Vassals #
+###########
+
+#Scotland-Isles
+dependency = {
+	subject_type = vu_highland_clann
+	first = SCO
+	second = MDD
+	start_date = 1444.1.1
+	end_date = 1493.1.1
+}
+
+dependency = {
+	subject_type = vu_highland_clann
+	first = SCO
+	second = MCD
+	start_date = 1444.1.1
+	end_date = 1493.1.1
+}
+
+dependency = {
+	subject_type = vu_highland_clann
+	first = SCO
+	second = MCN
+	start_date = 1444.1.1
+	end_date = 1493.1.1
+}
+
+dependency = {
+	subject_type = vu_highland_clann
+	first = SCO
+	second = CBE
+	start_date = 1444.1.1
+	end_date = 1493.1.1
+}
+
+dependency = {
+	subject_type = vu_highland_clann
+	first = SCO
+	second = CM1 # Clan Cameron (Lochaber) - subject of Scotland from 1215
+	start_date = 1215.5.3
+	end_date = 1821.1.1
+}
+
+dependency = {
+	subject_type = vu_lowland_lairdship
+	first = SCO
+	second = DUG
+	start_date = 1444.1.1
+	end_date = 1493.1.1
+}
+
+dependency = {
+	subject_type = vu_highland_clann
+	first = SCO
+	second = GOR
+	start_date = 1444.1.1
+	end_date = 1493.1.1
+}
+
+dependency = {
+	subject_type = vu_lowland_lairdship
+	first = SCO
+	second = RLL
+	start_date = 1444.1.1
+	end_date = 1493.1.1
+}
+
+dependency = {
+	subject_type = vu_lowland_lairdship
+	first = SCO
+	second = SNC
+	start_date = 1444.1.1
+	end_date = 1493.1.1
+}
+
+################################
+# MAGNA CARTA 1215.5.3
+################################
+# Victorum Universalis - 1215 Magna Carta Bookmark Diplomacy
+# Establishes the royalist coalition dependencies using custom VU Dependency Brackets
+# ENGLAND
+# ==========================================
+# LOYALIST MARCHER EARLDOMS & LORDSHIPS
+# ==========================================
+
+# England-Chester
+# [VU fix] REMOVED: duplicate ENG -> CST. Chester had TWO live earldom dependencies at 1215.
+# Ranulf de Blondeville was one of King John's most loyal magnates and fought for the ROYALISTS
+# at Lincoln in 1217, so his earldom must not auto-break at the end of the Barons' War. The
+# entry running to 1444.1.1 is the correct one.
+#dependency = {
+#    subject_type = vu_english_earldom
+#    first = ENG
+#    second = CST
+#    start_date = 1215.5.3
+#    end_date = 1444.11.11 #VU 2026-10-15: was 1217.9.11 (Lambeth) - copied from the REBEL coalition; this was a ROYALIST, it stayed under the Crown # Automatically breaks post-war
+#}
+
+# England-Pembroke
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = PEM
+    start_date = 1215.5.3
+    end_date = 1444.11.11 #VU 2026-10-15: was 1217.9.11 (Lambeth) - copied from the REBEL coalition; this was a ROYALIST, it stayed under the Crown
+}
+
+# England-Mortimer
+dependency = {
+    subject_type = vu_english_lordship
+    first = ENG
+    second = M0R
+    start_date = 1215.5.3
+    end_date = 1444.11.11 #VU 2026-10-15: was 1217.9.11 (Lambeth) - copied from the REBEL coalition; this was a ROYALIST, it stayed under the Crown
+}
+
+# England-Powys Wenwynwyn (Royalist Welsh Ally)
+dependency = {
+    subject_type = vu_anglo_welsh_principality
+    first = ENG
+    second = PWY
+    start_date = 1216.1.1 #VU 2026-10-15: was 1215.5.3 - Gwenwynwyn was Llywelyn's ally until the winter of 1215-16, then reverted to the English affinity
+    end_date = 1444.11.11 #VU 2026-10-15: was 1217.9.11 (Lambeth) - copied from the REBEL coalition; this was a ROYALIST, it stayed under the Crown
+}
+
+
+# ==========================================
+# ECCLESIASTICAL PRINCE-BISHOPS
+# ==========================================
+# NOTE: B0L and B0W are registered above as vu_christian_bishopric subjects.
+# Their 1215 Magna Carta period is covered by those entries.
+
+
+# ==========================================
+# CONTINENTAL POSSESSIONS
+# ==========================================
+
+# England-Gascony (Gascony)
+dependency = {
+    subject_type = vu_french_duchy
+    first = ENG
+    second = GUY
+    start_date = 1215.5.3
+    end_date = 1453.10.19 # Historical collapse of Gascony
+}
+
+# Gascony-Astarac (Astarac)
+dependency = {
+    subject_type = vu_french_county
+    first = GUY
+    second = A5T
+    start_date = 1215.5.3
+    end_date = 1444.1.1 # Historical collapse of Gascony
+}
+
+# Gascony-Bergerac (Bergerac)
+dependency = {
+    subject_type = vu_french_county
+    first = GUY
+    second = BR6
+    start_date = 1215.5.3
+    end_date = 1444.1.1 # Historical collapse of Gascony
+}
+
+# Gascony-Armagnac (Armagnac)
+dependency = {
+    subject_type = vu_french_county
+    first = GUY
+    second = C0A
+    start_date = 1215.5.3
+    end_date = 1444.1.1 # Historical collapse of Gascony
+}
+
+# Gascony-Bordeaux (Gascony)
+dependency = {
+    subject_type = vu_christian_archbishopric
+    first = GUY
+    second = ABX
+    start_date = 1215.5.3
+    end_date = 1453.10.19 # Historical collapse of Gascony
+}
+
+# ==========================================
+# SCOTTISH CLAN SYSTEM DEPENDENCIES (1215)
+# ==========================================
+
+# Lordship of Galloway (Alan of Galloway - Core military supporter of the campaign)
+dependency = {
+    subject_type = vu_lowland_sheriffdom
+    first = SCO
+    second = GWY # Galloway
+    start_date = 1215.5.3
+    end_date = 1444.11.11
+}
+
+# Clan Douglas (Early Lowland marcher protectors supporting the crown)
+dependency = {
+    subject_type = vu_lowland_lairdship
+    first = SCO
+    second = DUG # Douglas
+    start_date = 1215.5.3
+    end_date = 1444.1.1 # [VU fix] was 1821.1.1 -- Douglas had TWO live lairdships at 1444. The 1215-overlay one ends at the bookmark.
+}
+
+# Clan Gordon (Lowland lords obligated to feudal military hosting)
+dependency = {
+    subject_type = vu_highland_clann
+    first = SCO
+    second = GOR # Gordon
+    start_date = 1215.5.3
+    end_date = 1444.1.1 # [VU fix] was 1821.1.1 -- Gordon had TWO live clann dependencies at 1444.
+}
+
+# Clan Bruce (Lords of Annandale - future royal house)
+dependency = {
+    subject_type = vu_lowland_lairdship
+    first = SCO
+    second = BRC # Bruce
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = vu_lowland_lairdship
+    first = SCO
+    second = SNC
+    start_date = 1215.5.3
+    end_date = 1444.11.11
+}
+
+# Clan Stuart (the High Stewards of Scotland, Renfrewshire)
+dependency = {
+    subject_type = vu_lowland_lairdship
+    first = SCO
+    second = CLT # Stuart
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+# Clan Graham (the Grahams of Kincardine, Lords Graham c.1445 - Earls of Montrose 1504) - VU 2026-10-31: landed only from the 1444 bookmark
+dependency = {
+    subject_type = vu_lowland_lairdship
+    first = SCO
+    second = CGR # Graham
+    start_date = 1444.11.11
+    end_date = 1821.1.1
+}
+
+# Clan Gilbert (Earls/Mormaers of Strathearn - Gilbert, Earl of Strathearn d.1223)
+dependency = {
+    subject_type = vu_highland_mormaerachd_2
+    first = SCO
+    second = GLB # Strathearn
+    start_date = 1215.5.3
+    end_date = 1444.1.1 # VU 2026-10-31: was 1821.1.1 - the native earls ended in 1334; at 1444 Strathearn is the Grahams' (CGR)
+}
+
+# Clan Comyn (Lords of Badenoch & Lochaber)
+dependency = {
+    subject_type = vu_highland_clann
+    first = SCO
+    second = CMW # Comyn
+    start_date = 1215.5.3
+    end_date = 1308.1.1 # Comyn power broken in the Wars of Independence
+}
+
+# Clan Sutherland (Lords of Sutherland)
+dependency = {
+    subject_type = vu_highland_clann
+    first = SCO
+    second = SUT # Sutherland
+    start_date = 1215.5.3
+    end_date = 1230.1.1 # Elevated to Earldom
+}
+
+# Clan MacDuff (Earls of Fife - premier earldom of Scotland)
+dependency = {
+    subject_type = vu_highland_mormaerachd_2
+    first = SCO
+    second = FIF # MacDuff / Fife
+    start_date = 1215.5.3
+    end_date = 1821.1.1
+}
+
+# Earls (Mormaers) of Atholl
+dependency = {
+    subject_type = vu_highland_mormaerachd_2
+    first = SCO
+    second = ATL # Atholl
+    start_date = 1215.5.3
+    end_date = 1821.1.1
+}
+
+# Earls (Mormaers) of Mar
+dependency = {
+    subject_type = vu_highland_mormaerachd_2
+    first = SCO
+    second = MR1 # Mar
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+# Royal Burgh of Linlithgow
+dependency = {
+    subject_type = vu_commercial_borough_subject
+    first = SCO
+    second = LLG # Linlithgow
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+# Royal Burgh of Edinburgh
+dependency = {
+    subject_type = vu_commercial_borough_subject
+    first = SCO
+    second = EDI # Edinburgh
+    start_date = 1215.5.3
+    end_date = 1821.1.1
+}
+
+# Royal Burgh of Stirling
+dependency = {
+    subject_type = vu_commercial_borough_subject
+    first = SCO
+    second = STI # Stirling
+    start_date = 1215.5.3
+    end_date = 1821.1.1
+}
+
+# Royal Burgh of Perth
+dependency = {
+    subject_type = vu_commercial_borough_subject
+    first = SCO
+    second = P3T # Perth
+    start_date = 1215.5.3
+    end_date = 1821.1.1
+}
+
+# Bishopric of Kirkconnell (Church of Scotland) under the Scottish Crown
+dependency = {
+    subject_type = "vu_christian_bishopric"
+    first = SCO
+    second = KKN # Kirkconnell
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+# Clan Campbell (later Earls of Argyll)
+# [VU fix] REMOVED. CAMPBELL WAS NEVER A MORMAERDOM. vu_highland_mormaerachd is used by Strathearn, Fife, Atholl
+# and Mar -- the genuine ancient provincial earldoms of Scotland. The Campbells rose only with
+# Cailean Mor (d. 1296) and were not Earls of Argyll until 1457; Argyll was never one of the old
+# mormaerdoms. They are a CLANN, and CBE already has clann entries. This gave it 3 overlords.
+#dependency = {
+#    subject_type = vu_highland_mormaerachd
+#    first = SCO
+#    second = CBE # Campbell
+#    start_date = 1215.5.3
+#    end_date = 1821.1.1
+#}
+
+# Clan Cameron
+dependency = {
+    subject_type = vu_highland_clann
+    first = SCO
+    second = CBE # Cameron
+    start_date = 1214.1.1
+    end_date = 1444.1.1 # [VU fix] was 1707.5.1 -- Campbell: the 1215-overlay clann ends at the bookmark; the 1444 clann takes over.
+}
+
+# ==========================================
+# NATIVE WELSH REALM DEPENDENCIES (1215)
+# ==========================================
+
+# Gwynedd-Deheubarth (Maelgwn ap Rhys and Rhys Gryg allied under Llywelyn's supremacy)
+dependency = {
+    subject_type = vu_welsh_principality
+    first = GND # Principality of Gwynedd
+    second = DEH # Principality of Deheubarth
+    start_date = 1215.5.3
+    end_date = 1217.9.11 # Dissolves or re-evaluates at the Treaty of Lambeth
+}
+
+# Gwynedd-Powys Fadog (Madog ap Gruffydd Maelor's domain)
+dependency = {
+    subject_type = vu_welsh_principality
+    first = GND # Principality of Gwynedd
+    second = PWF # Powys Fadog
+    start_date = 1215.5.3
+    end_date = 1217.9.11
+}
+
+# Gwynedd-Braose (Giles and Reginald de Braose retaking the March with Llywelyn's help)
+dependency = {
+    subject_type = vu_welsh_marcher_lordship
+    first = GND # Principality of Gwynedd
+    second = BR0 # Marcher Lordship
+    start_date = 1215.5.3
+    end_date = 1217.9.11 # Dissolves or re-evaluates at the Treaty of Lambeth
+}
+
+# ==========================================
+# REBEL BARONS REBELLION NETWORK (1215)
+# ==========================================
+
+# Faction of Kent - REMOVED: EKT (Kent) and GLR (Gloucester) are not alive in 1215.
+# Their capitals are held by ENG at the 1215.5.3 bookmark, so wiring them into
+# 1215-active earldom dependencies left a landless overlord/subject -> checksum CTD.
+# They keep cores on their capitals only (ALM rule) until formed.
+
+
+# ==========================================
+# POST-WAR RE-ANNEXATION BLOCKS (1217)
+# ==========================================
+# On September 12, 1217 - the exact day after the Treaty of Lambeth - the engine fires
+# these lines to return the rebel earldoms and Welsh realms back to English control.
+
+#=====================================================================================
+# THE ARMY OF GOD AND HOLY CHURCH - the baronial coalition, 1215.5.3 to 1217.9.11
+#=====================================================================================
+# The rebels of the First Barons' War bound themselves to an elected war leader (Norfolk).
+# In EU4 terms this HAS to be a subject bond, not an alliance: a war leader may make a
+# SEPARATE PEACE with an enemy's allies but NOT with an enemy's subjects. As mere allies,
+# the barons could be picked off and stripped of land one at a time, which defeats the whole
+# point of the war - England must beat the war leader to win it.
+#
+# Scotland is deliberately NOT bound in. It fights as an ordinary ALLY and therefore CAN be
+# separately peaced - as can anyone who joins after the war has begun. That is the historical
+# distinction and it is exactly the rule we want.
+#
+# The bond dissolves at the Treaty of Lambeth (1217.9.11), one day before England re-subjugates
+# the survivors below. The war outcome events dissolve it early if the war is decided sooner.
+dependency = {
+    subject_type = vu_baronial_coalition_member
+    first = ENL
+    second = WNR # Winchester - Saer de Quincy, Magna Carta surety
+    start_date = 1215.5.3
+    end_date = 1217.9.11
+}
+
+dependency = {
+    subject_type = vu_baronial_coalition_member
+    first = ENL
+    second = CL4 # House of Clare - Marcher rebel
+    start_date = 1215.5.3
+    end_date = 1217.9.11
+}
+
+# [VU fix] REMOVED: BR0 (Braose) had TWO OVERLORDS -- GND (Llywelyn the Great) and ENL (the
+# baronial coalition). A country can only have one, which is why Braose misbehaved in game.
+# It still fights the Barons' War: Llywelyn IS a coalition member, so the chain
+# ENL -> GND -> BR0 carries it in. Llywelyn's lordship is the feudal truth and is kept.
+#dependency = {
+#    subject_type = vu_baronial_coalition_member
+#    first = ENL
+#    second = BR0 # House of Braose - Marcher rebel
+#    start_date = 1215.5.3
+#    end_date = 1217.9.11
+#}
+
+dependency = {
+    subject_type = vu_baronial_coalition_member
+    first = ENL
+    second = HFD # Hereford - Henry de Bohun, Magna Carta surety
+    start_date = 1215.5.3
+    end_date = 1217.9.11
+}
+
+dependency = {
+    subject_type = vu_baronial_coalition_member
+    first = ENL
+    second = MTF # Montfort - Simon de Montfort, rebel Earl of Leicester
+    start_date = 1215.5.3
+    end_date = 1217.9.11
+}
+
+dependency = {
+    subject_type = vu_baronial_coalition_member
+    first = ENL
+    second = GND # Gwynedd - Llywelyn the Great
+    start_date = 1215.5.3
+    end_date = 1217.9.11
+}
+
+# [VU fix] REMOVED: DEH (Deheubarth) had TWO OVERLORDS -- GND (Llywelyn the Great) and ENL (the
+# baronial coalition). A country can only have one, which is why Braose misbehaved in game.
+# It still fights the Barons' War: Llywelyn IS a coalition member, so the chain
+# ENL -> GND -> DEH carries it in. Llywelyn's lordship is the feudal truth and is kept.
+#dependency = {
+#    subject_type = vu_baronial_coalition_member
+#    first = ENL
+#    second = DEH # Deheubarth
+#    start_date = 1215.5.3
+#    end_date = 1217.9.11
+#}
+
+# [VU fix] REMOVED: PWF (Powys Fadog) had TWO OVERLORDS -- GND (Llywelyn the Great) and ENL (the
+# baronial coalition). A country can only have one, which is why Braose misbehaved in game.
+# It still fights the Barons' War: Llywelyn IS a coalition member, so the chain
+# ENL -> GND -> PWF carries it in. Llywelyn's lordship is the feudal truth and is kept.
+#dependency = {
+#    subject_type = vu_baronial_coalition_member
+#    first = ENL
+#    second = PWF # Powys Fadog
+#    start_date = 1215.5.3
+#    end_date = 1217.9.11
+#}
+
+# England re-subjugates the Rebel Earldoms
+# (EKT removed: Kent is cores-only, never a landed subject.)
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = ENL # Norfolk returns to the fold
+    start_date = 1217.9.12
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = WNR # Winchester returns to the fold
+    start_date = 1217.9.12
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = GLR # Gloucester returns to the fold
+    start_date = 1217.9.12
+    end_date = 1444.1.1 # [VU fix] was 1821.1.1, which overlapped the DUCHY of Gloucester below
+}
+
+# England re-subjugates Clare (post-war, 1217)
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = CL4 # Clare returns to the fold
+    start_date = 1217.9.12
+    end_date = 1444.1.1
+}
+
+# England re-subjugates Hereford (post-war, 1217)  -  the de Bohun earldom returns to the Crown
+dependency = {
+    subject_type = vu_english_earldom
+    first = ENG
+    second = HFD # Hereford returns to the fold
+    start_date = 1217.9.12
+    end_date = 1444.1.1
+}
+
+# England re-subjugates the Welsh Realms (Treaty of Worcester framework)
+dependency = {
+    subject_type = vu_anglo_welsh_principality
+    first = ENG
+    second = DEH # Deheubarth forced back under English sphere
+    start_date = 1217.9.12
+    end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = vu_anglo_welsh_principality
+    first = ENG
+    second = PWF # Powys Fadog returns to English sphere
+    start_date = 1217.9.12
+    end_date = 1444.1.1
+}
+
+################################################
+# Ruled by England via the Lordship of Ireland #
+################################################
+
+# Lordship of Ireland (granted to English crown 1177, John held it personally from 1199)
+dependency = {
+    subject_type = vu_english_crown_PU
+    first = ENG
+    second = ANI
+    start_date = 1215.5.3
+    end_date = 1542.1.22
+} 
+#County Palatinate
+dependency = {
+    subject_type = vu_county_palatinate
+    first = ANI
+    second = MTH
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+# Commercial Borough of Northampton (under the English Crown; province 8126 passes to BCK in 1444)
+dependency = {
+    subject_type = vu_commercial_borough_subject
+    first = ENG
+    second = NPT # Northampton
+    start_date = 1215.5.3
+    end_date = 1444.11.11
+}
+
+# Commercial Borough of Ipswich (Gippeswic) under the English Crown; province 3028 passes to LNN in 1444
+dependency = {
+    subject_type = vu_commercial_borough_subject
+    first = ENG
+    second = IPS # Ipswich
+    start_date = 1215.5.3
+    end_date = 1444.11.11
+}
+
+# Nottingham - the King's sheriffdom (Philip Marc, sheriff 1208/9-1217). VU 2026-10-15 (Darth Modus)
+dependency = {
+    subject_type = vu_english_sheriffdom
+    first = ENG
+    second = NTG
+    start_date = 1215.5.3
+    end_date = 1444.11.11
+}

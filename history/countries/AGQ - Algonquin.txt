@@ -1,0 +1,34 @@
+#AGQ - Algonquin
+government = native
+primary_culture = algonquin
+religion = totemism
+technology_group = north_american
+capital = 992
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent Algonquian clan council
+    # structure mapped to your specified Rank 2 tier standard.
+    # Instantiating line 4 of your master reference matrix:
+    add_government_reform = native_clan_council_reform
+    government_rank = 2 # Barony / Clan Council Tier
+
+    historical_rival = IRO # Iroquois / Existential southern Iroquoian confederacy enemy contesting river valleys
+    historical_rival = AGG # Attigneenongnahac / Neighboring competitive Huron clan network competitor
+    historical_friend = WCR # Cree / Shifting northern hunting alliance and kinship network partner
+
+    monarch = {
+        name = "Native Council"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}
+
+1444.11.11 = {
+    # Streamlined: The redundant rank, reform, and monarch strings are entirely omitted.
+    # Since nothing overrides them chronologically, the 1215 council regent configuration
+    # flows forward cleanly and effortlessly into your 1444 start date campaign matrix.
+}
+

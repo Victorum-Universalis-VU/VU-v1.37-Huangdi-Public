@@ -1,0 +1,43 @@
+#8438 - Aumale
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Aumale"
+is_city = yes
+
+#Province Culture
+culture = cosmopolitan_french
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CO4
+controller = CO4
+add_core = CO4
+add_core = CO4
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1214.7.27 = {
+    owner = FRA
+    controller = FRA
+    add_core = FRA
+}

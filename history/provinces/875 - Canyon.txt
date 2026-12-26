@@ -1,0 +1,46 @@
+#875 - Canyon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Awatovi" 		#First settlement of the Hopi visited by Europeans, also one of the largest and most important
+
+#Province Culture
+culture = hopi 
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = bison_hides 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HOP			#Hopi not included yet
+controller = HOP
+add_core = HOP
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = vu_colorado_plateau 
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 2 
+native_hostileness = 1 	#The Friendly/well behaved ones

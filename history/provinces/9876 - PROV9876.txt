@@ -1,0 +1,23 @@
+# 9876 - PROV9876
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4473; reverts to Sphinxy's 1444 data below.
+
+owner = SNE
+controller = SNE
+add_core = SNE
+add_core = TPR
+culture = chin
+religion = hinduism
+capital = ""
+trade_goods = rice
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+
+1444.11.11 = {
+	owner = TPR
+	controller = TPR
+	remove_core = SNE
+	culture = kokborok
+} # VU revert to 1444 (Sphinxy China)

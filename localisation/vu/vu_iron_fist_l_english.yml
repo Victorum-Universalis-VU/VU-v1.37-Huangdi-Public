@@ -1,0 +1,21 @@
+﻿l_english:
+ #======================================================================
+ # VICTORUM UNIVERSALIS - HABSBURG IRON FIST LOCALIZATION
+ #======================================================================
+ vu_habsburg_mechanics.1.t: "The Habsburg Iron Fist"
+ vu_habsburg_mechanics.1.d: "The crown has asserted absolute control over our domain. Local institutions have been bypassed, central authority has been consolidated, and our garrisons stand ready to enforce the Emperor's will across every province. This grip will hold firm, though the strains of dynastic transitions may test its longevity."
+ vu_habsburg_mechanics.1.a: "Enforce absolute order."
+ 
+ #Modifiers
+ vu_no_stab_hit_on_ruler_death: "Habsburg Iron Fist"
+ desc_vu_no_stab_hit_on_ruler_death: "The state is locked down under absolute crown authority. Local autonomy decreases, unrest is suppressed, and defensive garrisons are reinforced."
+
+ vu_barons_war_military_collapse: "Barons' War Military Collapse"
+ desc_vu_barons_war_military_collapse: "The Kingdom is deeply fractured as rebellious barons actively challenge royal authority. With major noble houses refusing to supply their feudal levies to the Crown, our administrative capability to field, organize, and sustain a large standing army has completely disintegrated."
+
+ #Tooltips
+ vu_hab_iron_fist_activated_tooltip: "The §YIron Fist§! mechanic is now active. All current provinces gain the §YIron Fist§! modifier, lowering unrest and centralizing state control. This modifier will automatically clear upon the §Rsecond consecutive monarch death§!."
+
+ #Extra UI Options (If you decide to show text for the toggle flag)
+ vu_startup_disable_subject_colouring: "Disable Subject Map-Coloring"
+

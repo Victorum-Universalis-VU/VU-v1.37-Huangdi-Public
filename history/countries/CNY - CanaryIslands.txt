@@ -1,0 +1,123 @@
+#CNY - CanaryIslands
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+primary_culture = castillian
+add_accepted_culture = portugese
+religion = catholic
+technology_group = spanish_tech_group
+unit_type = western
+capital = 366 # Las Palmas
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Isolation era mapping native Guanche resistance prior to major European expeditions
+    historical_rival = MOR #Sultanate of Morocco / Encroaching continental North African power
+    historical_rival = SOS #Sultanate of Sus / Neighboring regional Berber mainland threat
+    historical_friend = CAS #Kingdom of Castile / Ultimate future programmatic sovereign patron
+
+    #Ruler: Benchomo I (Representing the foundational Guanche Mencey native baseline)
+    monarch = {
+        name = "Benchomo"
+        monarch_name = "Benchomo I"
+        dynasty = "Guanche"
+        birth_date = 1180.1.1
+        adm = 3 #Focused on deep island asset distribution and volcanic agriculture
+        dip = 2 #Extremely isolated from the continental European diplomatic network
+        mil = 4 #Capable warrior lineage expert in difficult, volcanic high-altitude defense
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR NATIVE CLAN FOOTPRINT]
+    queen = {
+        country_of_origin = CNY
+        name = "Guacimara"
+        dynasty = "Guanche"
+        birth_date = 1190.1.1
+        death_date = 1245.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Tinguaro (Groomed vanguard successor trained in complex island tracking)
+    heir = {
+        name = "Tinguaro"
+        monarch_name = "Tinguaro I"
+        dynasty = "Guanche"
+        birth_date = 1202.1.1
+        death_date = 1260.1.1
+        claim = 100
+        adm = 2
+        dip = 2
+        mil = 4 #Capable young combatant expert in handling rugged island bottlenecks
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Benchomo commanding the native high-ground mountain slings and ambush units
+    leader = {
+        name = "Benchomo of the Isles"
+        type = general
+        manuever = 4 #Superb navigation across treacherous volcanic paths and high ridges
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}
+
+1404.1.1 = { government_rank = 8 add_government_reform = vu_eue_kingdom_reform } # Elevated to EUE kingdom tier
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Embroiled in early maritime colonial exploration disputes along the Macaronesian pathways
+    historical_rival = MOR #Sultanate of Morocco / Frontline target against Muslim mainland raids
+    historical_friend = CAS #Kingdom of Castile / Major ancestral protector and fiscal lifepath
+
+    #Ruler: Juan I (Juan de Bethencourt lineage asset, expanding early feudal-colonial law codes)
+    monarch = {
+        name = "Juan"
+        monarch_name = "Juan I"
+        dynasty = "de Bethencourt"
+        birth_date = 1400.1.1
+        adm = 4 #Astute administrator managing early sugar processing and shipping infrastructure
+        dip = 4 #Shrewd court player who successfully balanced Castilian and Norman royal lines
+        mil = 3 #Focused resources heavily on coastal fortifications and naval lookouts
+    }
+
+    #Queen Consort: Doña Maciot (Bringing deep ties from early localized frontier Norman-Spanish families)
+    queen = {
+        country_of_origin = CAS
+        name = "Maciot"
+        dynasty = "de Bethencourt"
+        birth_date = 1412.3.15
+        death_date = 1472.9.22
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Diego (Diego de Herrera, the future dominant historical consolidator of the islands)
+    heir = {
+        name = "Diego"
+        monarch_name = "Diego I"
+        dynasty = "de Herrera"
+        birth_date = 1422.1.1
+        death_date = 1485.6.22
+        claim = 95
+        adm = 4 #Highly disciplined administrator who built up key centralized island laws
+        dip = 4 #Shrewd negotiator who coordinated major agreements with the crown of Castile
+        mil = 4 #Experienced commander veteran of extensive campaigns against native strongholds
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced maritime outpost captain commissioned to handle regional frontier security
+    leader = {
+        name = "Las Palmas Sea Captain"
+        type = general
+        manuever = 4 #Excellent navigation through tricky island sounds, winds, and rocky shoals
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

@@ -1,0 +1,40 @@
+#490 - Barahonas
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Higüey"
+
+#Province Culture
+culture = arawak
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = tobacco 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HGY
+controller = HGY
+add_core = HGY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 50			#Approx. 750k over 12 provinces
+native_ferocity = 1
+native_hostileness = 1

@@ -1,0 +1,37 @@
+#3005 - Oriel
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ard Mhacha"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber #For the shipyards in Belfast (by San Felipe).
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TYR
+controller = TYR
+add_core = TYR
+
+#Claimants
+add_core = ANI
+add_core = ENG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

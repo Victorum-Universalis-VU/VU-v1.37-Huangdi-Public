@@ -1,0 +1,38 @@
+#4301 - Kartli
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gori"
+is_city = yes
+
+#Province Culture
+culture = georgian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 2 
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Gori

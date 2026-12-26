@@ -1,0 +1,33 @@
+#5666 - Mtsensk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mtsensk"
+is_city = yes
+
+#Province Culture
+culture = ryazanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OKA			#appears to actually be a Lithuanian-founded vassal principality, but I've given Lithuania enough vassals for now.
+controller = OKA
+add_core = OKA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 1 
+base_manpower = 2 

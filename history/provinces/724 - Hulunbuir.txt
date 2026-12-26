@@ -1,0 +1,40 @@
+#724 - Hulunbuir
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hulunbuir"
+is_city = yes
+
+#Province Culture
+culture = oroqen
+
+#Province Religion
+religion = tengri_pagan_reformed
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = ORO
+	controller = ORO
+	add_core = ORO
+	remove_core = KHA
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,344 @@
+# VU 2026-12: country modifiers applied by the Chinese estate actions through estate_action_scaling_modifier.
+# Level 1 to 4 follow estate influence (<50, 50-75, 75-100, 100), scaled x1 to x4 like vanilla estate actions.
+
+EXPAND_FISHERIES_level_1 = {
+	global_sailors_modifier = 0.025
+	naval_forcelimit_modifier = 0.025
+}
+EXPAND_FISHERIES_level_2 = {
+	global_sailors_modifier = 0.05
+	naval_forcelimit_modifier = 0.05
+}
+EXPAND_FISHERIES_level_3 = {
+	global_sailors_modifier = 0.075
+	naval_forcelimit_modifier = 0.075
+}
+EXPAND_FISHERIES_level_4 = {
+	global_sailors_modifier = 0.1
+	naval_forcelimit_modifier = 0.1
+}
+
+GROW_CITIES_level_1 = {
+	development_cost = -0.025
+}
+GROW_CITIES_level_2 = {
+	development_cost = -0.05
+}
+GROW_CITIES_level_3 = {
+	development_cost = -0.075
+}
+GROW_CITIES_level_4 = {
+	development_cost = -0.1
+}
+
+PROMOTE_COMMERCE_level_1 = {
+	trade_efficiency = 0.025
+}
+PROMOTE_COMMERCE_level_2 = {
+	trade_efficiency = 0.05
+}
+PROMOTE_COMMERCE_level_3 = {
+	trade_efficiency = 0.075
+}
+PROMOTE_COMMERCE_level_4 = {
+	trade_efficiency = 0.1
+}
+
+EXPAND_MINING_level_1 = {
+	global_trade_goods_size_modifier = 0.025
+}
+EXPAND_MINING_level_2 = {
+	global_trade_goods_size_modifier = 0.05
+}
+EXPAND_MINING_level_3 = {
+	global_trade_goods_size_modifier = 0.075
+}
+EXPAND_MINING_level_4 = {
+	global_trade_goods_size_modifier = 0.1
+}
+
+PROMOTE_URBAN_INDUSTRY_level_1 = {
+	build_cost = -0.025
+}
+PROMOTE_URBAN_INDUSTRY_level_2 = {
+	build_cost = -0.05
+}
+PROMOTE_URBAN_INDUSTRY_level_3 = {
+	build_cost = -0.075
+}
+PROMOTE_URBAN_INDUSTRY_level_4 = {
+	build_cost = -0.1
+}
+
+PROMOTE_RURAL_DEVELOPMENT_level_1 = {
+	global_tax_modifier = 0.025
+}
+PROMOTE_RURAL_DEVELOPMENT_level_2 = {
+	global_tax_modifier = 0.05
+}
+PROMOTE_RURAL_DEVELOPMENT_level_3 = {
+	global_tax_modifier = 0.075
+}
+PROMOTE_RURAL_DEVELOPMENT_level_4 = {
+	global_tax_modifier = 0.1
+}
+
+ARISTOCRATIC_PROPERTY_level_1 = {
+	stability_cost_modifier = -0.025
+}
+ARISTOCRATIC_PROPERTY_level_2 = {
+	stability_cost_modifier = -0.05
+}
+ARISTOCRATIC_PROPERTY_level_3 = {
+	stability_cost_modifier = -0.075
+}
+ARISTOCRATIC_PROPERTY_level_4 = {
+	stability_cost_modifier = -0.1
+}
+
+EXPAND_FIEFDOMS_level_1 = {
+	global_manpower_modifier = 0.025
+	land_forcelimit_modifier = 0.025
+}
+EXPAND_FIEFDOMS_level_2 = {
+	global_manpower_modifier = 0.05
+	land_forcelimit_modifier = 0.05
+}
+EXPAND_FIEFDOMS_level_3 = {
+	global_manpower_modifier = 0.075
+	land_forcelimit_modifier = 0.075
+}
+EXPAND_FIEFDOMS_level_4 = {
+	global_manpower_modifier = 0.1
+	land_forcelimit_modifier = 0.1
+}
+
+ABOLISH_PEERAGE_level_1 = {
+	global_autonomy = -0.025
+}
+ABOLISH_PEERAGE_level_2 = {
+	global_autonomy = -0.05
+}
+ABOLISH_PEERAGE_level_3 = {
+	global_autonomy = -0.075
+}
+ABOLISH_PEERAGE_level_4 = {
+	global_autonomy = -0.1
+}
+
+MILITARY_COLONIES_level_1 = {
+	land_maintenance_modifier = -0.025
+}
+MILITARY_COLONIES_level_2 = {
+	land_maintenance_modifier = -0.05
+}
+MILITARY_COLONIES_level_3 = {
+	land_maintenance_modifier = -0.075
+}
+MILITARY_COLONIES_level_4 = {
+	land_maintenance_modifier = -0.1
+}
+
+MANPOWER_MUSTER_level_1 = {
+	global_manpower_modifier = 0.025
+}
+MANPOWER_MUSTER_level_2 = {
+	global_manpower_modifier = 0.05
+}
+MANPOWER_MUSTER_level_3 = {
+	global_manpower_modifier = 0.075
+}
+MANPOWER_MUSTER_level_4 = {
+	global_manpower_modifier = 0.1
+}
+
+PROMOTE_MONGOL_GENERAL_level_1 = {
+	cavalry_power = 0.025
+}
+PROMOTE_MONGOL_GENERAL_level_2 = {
+	cavalry_power = 0.05
+}
+PROMOTE_MONGOL_GENERAL_level_3 = {
+	cavalry_power = 0.075
+}
+PROMOTE_MONGOL_GENERAL_level_4 = {
+	cavalry_power = 0.1
+}
+
+INSPECT_PROVINCIAL_GARRISON_level_1 = {
+	garrison_size = 0.025
+	fort_maintenance_modifier = -0.025
+}
+INSPECT_PROVINCIAL_GARRISON_level_2 = {
+	garrison_size = 0.05
+	fort_maintenance_modifier = -0.05
+}
+INSPECT_PROVINCIAL_GARRISON_level_3 = {
+	garrison_size = 0.075
+	fort_maintenance_modifier = -0.075
+}
+INSPECT_PROVINCIAL_GARRISON_level_4 = {
+	garrison_size = 0.1
+	fort_maintenance_modifier = -0.1
+}
+
+SILVER_STANDARD_level_1 = {
+	inflation_reduction = 0.025
+}
+SILVER_STANDARD_level_2 = {
+	inflation_reduction = 0.05
+}
+SILVER_STANDARD_level_3 = {
+	inflation_reduction = 0.075
+}
+SILVER_STANDARD_level_4 = {
+	inflation_reduction = 0.1
+}
+
+URBAN_TAX_EXEMPTIONS_level_1 = {
+	production_efficiency = 0.025
+}
+URBAN_TAX_EXEMPTIONS_level_2 = {
+	production_efficiency = 0.05
+}
+URBAN_TAX_EXEMPTIONS_level_3 = {
+	production_efficiency = 0.075
+}
+URBAN_TAX_EXEMPTIONS_level_4 = {
+	production_efficiency = 0.1
+}
+
+RELIGIOUS_DONATION_level_1 = {
+	tolerance_own = 0.25
+}
+RELIGIOUS_DONATION_level_2 = {
+	tolerance_own = 0.5
+}
+RELIGIOUS_DONATION_level_3 = {
+	tolerance_own = 0.75
+}
+RELIGIOUS_DONATION_level_4 = {
+	tolerance_own = 1
+}
+
+GRANT_EUNUCH_ESTATE_level_1 = {
+	advisor_cost = -0.025
+}
+GRANT_EUNUCH_ESTATE_level_2 = {
+	advisor_cost = -0.05
+}
+GRANT_EUNUCH_ESTATE_level_3 = {
+	advisor_cost = -0.075
+}
+GRANT_EUNUCH_ESTATE_level_4 = {
+	advisor_cost = -0.1
+}
+
+DISPATCH_EUNUCH_ENVOYS_level_1 = {
+	improve_relation_modifier = 0.025
+}
+DISPATCH_EUNUCH_ENVOYS_level_2 = {
+	improve_relation_modifier = 0.05
+}
+DISPATCH_EUNUCH_ENVOYS_level_3 = {
+	improve_relation_modifier = 0.075
+}
+DISPATCH_EUNUCH_ENVOYS_level_4 = {
+	improve_relation_modifier = 0.1
+}
+
+PLACATE_EUNUCH_SUBJECTS_level_1 = {
+	global_unrest = -0.25
+}
+PLACATE_EUNUCH_SUBJECTS_level_2 = {
+	global_unrest = -0.5
+}
+PLACATE_EUNUCH_SUBJECTS_level_3 = {
+	global_unrest = -0.75
+}
+PLACATE_EUNUCH_SUBJECTS_level_4 = {
+	global_unrest = -1
+}
+
+INVESTIGATE_EUNUCH_COURT_level_1 = {
+	legitimacy = 0.25
+}
+INVESTIGATE_EUNUCH_COURT_level_2 = {
+	legitimacy = 0.5
+}
+INVESTIGATE_EUNUCH_COURT_level_3 = {
+	legitimacy = 0.75
+}
+INVESTIGATE_EUNUCH_COURT_level_4 = {
+	legitimacy = 1
+}
+
+RECRUIT_EUNUCH_THEOLOGIAN_level_1 = {
+	religious_unity = 0.025
+}
+RECRUIT_EUNUCH_THEOLOGIAN_level_2 = {
+	religious_unity = 0.05
+}
+RECRUIT_EUNUCH_THEOLOGIAN_level_3 = {
+	religious_unity = 0.075
+}
+RECRUIT_EUNUCH_THEOLOGIAN_level_4 = {
+	religious_unity = 0.1
+}
+
+RECRUIT_EUNUCH_STATESMAN_level_1 = {
+	diplomatic_annexation_cost = -0.025
+}
+RECRUIT_EUNUCH_STATESMAN_level_2 = {
+	diplomatic_annexation_cost = -0.05
+}
+RECRUIT_EUNUCH_STATESMAN_level_3 = {
+	diplomatic_annexation_cost = -0.075
+}
+RECRUIT_EUNUCH_STATESMAN_level_4 = {
+	diplomatic_annexation_cost = -0.1
+}
+
+RECRUIT_EUNUCH_ADMINISTRATOR_level_1 = {
+	state_maintenance_modifier = -0.025
+}
+RECRUIT_EUNUCH_ADMINISTRATOR_level_2 = {
+	state_maintenance_modifier = -0.05
+}
+RECRUIT_EUNUCH_ADMINISTRATOR_level_3 = {
+	state_maintenance_modifier = -0.075
+}
+RECRUIT_EUNUCH_ADMINISTRATOR_level_4 = {
+	state_maintenance_modifier = -0.1
+}
+
+EUNUCH_ANTI_CORRUPTION_level_1 = {
+	yearly_corruption = -0.025
+}
+EUNUCH_ANTI_CORRUPTION_level_2 = {
+	yearly_corruption = -0.05
+}
+EUNUCH_ANTI_CORRUPTION_level_3 = {
+	yearly_corruption = -0.075
+}
+EUNUCH_ANTI_CORRUPTION_level_4 = {
+	yearly_corruption = -0.1
+}
+
+PROVINCIAL_INSPECTION_level_1 = {
+	global_tax_modifier = 0.0125
+	global_unrest = -0.125
+}
+PROVINCIAL_INSPECTION_level_2 = {
+	global_tax_modifier = 0.025
+	global_unrest = -0.25
+}
+PROVINCIAL_INSPECTION_level_3 = {
+	global_tax_modifier = 0.0375
+	global_unrest = -0.375
+}
+PROVINCIAL_INSPECTION_level_4 = {
+	global_tax_modifier = 0.05
+	global_unrest = -0.5
+}
+

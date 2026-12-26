@@ -1,0 +1,23 @@
+# 9942 - PROV9942
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4449; reverts to Sphinxy's 1444 data below.
+
+owner = MMU
+controller = MMU
+add_core = MMU # VU 2026-12: MMU holds it in 1215
+culture = kashmiri
+religion = hinduism
+capital = ""
+trade_goods = livestock
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	owner = MMU
+	controller = MMU
+	add_core = MMU
+	remove_core = KSH
+	culture = dogri
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,59 @@
+#8163 - Meath
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Trim"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lead	# Tara mine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ANI
+controller = ANI
+add_core = ANI
+
+#Claimants
+add_core = ENG
+add_core = MTH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+seat_in_parliament = yes # sat in the Parliament of Ireland (Trim)
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = ECO controller = ECO add_core = ECO } # Connacht territory - By San Felipe
+1291.1.1 = {
+	capital = "Trim"
+}
+1444.11.11 = { owner = ANI controller = ANI add_core = ANI add_core = ENG } #Reverted ownership to England on advice of Actually Prussia since Richard of York is no longer leader of WMC. By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ENG
+}

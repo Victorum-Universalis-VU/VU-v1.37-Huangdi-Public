@@ -1,0 +1,55 @@
+#540 - Coromandel 
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kuddaluru"
+is_city = yes
+
+#Province Culture
+culture = tamil
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = carpet		#was cloth, once more provinces are in india, add cloth around
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Chola empire (Kulottunga III) - VU 2026-10-28)
+owner = CLD
+controller = CLD
+add_core = CLD
+
+#Claimants
+add_core = MAD
+add_core = GNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 6
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+#Government Attributes
+add_vaisyas_or_burghers_effect = yes
+add_local_autonomy = 25
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = VIJ
+	controller = VIJ
+	add_core = VIJ
+	remove_core = CLD
+}

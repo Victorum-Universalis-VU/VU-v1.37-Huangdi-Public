@@ -1,0 +1,59 @@
+#223 - Granada
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Huéscar"
+is_city = yes
+
+#Province Culture
+culture = andalusi_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GRA
+controller = GRA
+add_core = GRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 6
+base_manpower = 3
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+marketplace = yes
+city_hall = yes
+barracks = yes
+training_fields = yes
+cathedral = yes
+fort_15th = yes
+regular_cloth_workshop = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD remove_core = AMD } # Alhomad territorial lands - By San Felipe
+1434.1.1 = {
+	owner = CAS
+	controller = CAS
+	add_core = CAS
+	religion = catholic
+}	#Reconquista
+1444.11.11 = { owner = GRA controller = GRA add_core = GRA } # Granadan territorial lands - By San Felipe

@@ -1,0 +1,33 @@
+#4095 - Ishindi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ishindi"
+is_city = yes
+
+#Province Culture
+culture = chokwe
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CKW
+controller = CKW
+add_core = CKW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 

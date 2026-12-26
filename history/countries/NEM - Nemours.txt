@@ -1,0 +1,63 @@
+#NEM - Nemours
+government = monarchy
+technology_group = french_tech_group
+unit_type = western
+primary_culture = cosmopolitan_french
+religion = catholic
+capital = 185 # Nemours
+fixed_capital = 185
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent Lordship of Nemours under the House of Villebéon.
+    # Operating at your basic Lordship standard (Rank 1).
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    #historical_rival = SCC # County of Sancerre / Competitive neighboring Capetian lordship
+    #historical_rival = AXR # County of Auxerre / Local regional territorial competitor
+    historical_friend = FRA # Kingdom of France / Core protective crown anchor and sovereign ally
+
+    monarch = {
+        name = "Philippe"
+        monarch_name = "Philip II" # Historically Philippe II de Villebéon, Lord of Nemours
+        dynasty = "de Villebéon"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable French marcher captain who served under King Philip Augustus
+    }
+
+    # Heir slot left completely empty at the 1215 threshold to guarantee no future birth paradox.
+
+    leader = {
+        name = "Loing Valley Captain"
+        type = general
+        manuever = 4 # Superb operational navigation through regional woodland paths and river wetlands
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1425.1.1 = {
+    # 1425 HISTORICAL CALIBRATION: Elevated to a prestigious Peerage Duchy under the Valois crown.
+    # Instantiating your premium requested Duchy setup matching line 17 of your reference matrix:
+    add_government_reform = vu_eue_duchy_reform
+    set_government_rank = 6 # Duchy Tier
+
+    historical_rival = BUR # Burgundy / Existential frontier threat attempting expansion into the Île-de-France
+    historical_friend = FRA # Kingdom of France / Core royal Valois crown anchor and direct sovereign overlord
+
+    # Splicing your exact historical ruler parameters for the 15th-century milestone date:
+    monarch = {
+        name = "Eléanore"
+        dynasty = "de Bourbon"
+        birth_date = 1407.9.7
+        death_date = 1462.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+}

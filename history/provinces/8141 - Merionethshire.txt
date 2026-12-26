@@ -1,0 +1,42 @@
+#8141 - Merioneth
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dolgelley" #Archaic English Name
+is_city = yes
+
+#Province Culture
+culture = celtic_welsh_culture #Was welsh
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GND
+controller = GND
+add_core = GND
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+    owner = WLS
+    controller = WLS
+    add_core = WLS
+}

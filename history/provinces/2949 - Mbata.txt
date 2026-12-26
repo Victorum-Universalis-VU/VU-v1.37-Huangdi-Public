@@ -1,0 +1,38 @@
+#2949 - Mbata
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mbata"
+is_city = yes
+
+#Province Culture
+culture = kongolese
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KON
+controller = KON 
+add_core = KON
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 2 
+
+# 1215 local representation, not a claim of fixed historical borders.
+1215.5.3 = { owner = X7N controller = X7N add_core = X7N remove_core = KON }
+
+1444.11.11 = { owner = KON controller = KON remove_core = X7N add_core = KON } # Restore the existing 1444 setup.

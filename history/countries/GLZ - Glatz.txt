@@ -1,0 +1,48 @@
+#GLZ - County of Glatz
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+primary_culture = silesian_german
+religion = catholic
+#technology_group = western
+technology_group = bohemian_tech_group
+unit_type = western
+capital = 8252 #Glatz
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR GLZ
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    historical_rival = KZU #Katzau / Competing Sudeten mountain frontier marcher rival
+    historical_friend = BOH #Kingdom of Bohemia / Sovereign liege of the Glatz crown land
+
+    #Ruler: the castellan administering the Glatz basin for the Premyslid crown
+    monarch = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Glatz"
+        birth_date = 1178.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    historical_rival = KZU #Katzau / Continuous friction over the northern mountain passes
+    historical_friend = BOH #Kingdom of Bohemia / Traditional crown liege
+
+    #Ruler: Hynek Krusina of Lichtenburg, Hussite-era pledge-holder of the County of Glatz
+    monarch = {
+        name = "Hynek"
+        monarch_name = "Hynek I"
+        dynasty = "z Lichtenburka"
+        birth_date = 1392.1.1
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+}

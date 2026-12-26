@@ -1,0 +1,50 @@
+#558 - Patna
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Patna"
+is_city = yes
+
+#Province Culture
+culture = magahi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = books #And Silk and Saltpetre
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Khalji rulers of Lakhnauti (Iwaz Khalji) - Bengal and Bihar - VU 2026-10-28)
+owner = BNG
+controller = BNG
+add_core = BNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+#Effects
+add_brahmins_or_church_effect = yes
+
+#Triggered Modifiers
+add_province_triggered_modifier = buddhist_bodh_gaya
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = JNP
+	controller = JNP
+	add_core = JNP
+	remove_core = BNG
+}

@@ -1,0 +1,23 @@
+# 9764 - PROV9764
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4469; reverts to Sphinxy's 1444 data below.
+
+owner = BNG
+controller = BNG
+add_core = BNG
+culture = bihari
+religion = hinduism
+capital = ""
+trade_goods = coffee
+hre = no
+base_tax = 7
+base_production = 7
+base_manpower = 5
+is_city = yes
+
+1444.11.11 = {
+	owner = JNP
+	controller = JNP
+	add_core = JNP
+	remove_core = BNG
+	culture = sadri
+} # VU revert to 1444 (Sphinxy China)

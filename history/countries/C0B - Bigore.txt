@@ -1,0 +1,85 @@
+#C0B - Bigore
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+primary_culture = gascon
+religion = catholic
+capital = 7921 #Bigore
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Subject county under the Crown of Aragon / local dependency
+    # Matches 'vu_eue_county_reform' (Subject County / Rank 4)
+    historical_rival = C0A # County of Armagnac / Competitive neighboring regional Gascon power
+    historical_rival = TOU # County of Toulouse / Dangerous eastern expansionist threat pushing borders
+    historical_friend = ARA # Kingdom of Aragon / Core Pyrenean liege and sovereign dynastic protector
+
+    monarch = {
+        name = "Guy"
+        monarch_name = "Guy I"
+        dynasty = "de Montfort"
+        birth_date = 1185.1.1
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Alix"
+        monarch_name = "Alix I"
+        dynasty = "de Bigorre"
+        birth_date = 1210.1.1
+        death_date = 1255.1.1
+        claim = 100
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+    leader = {
+        name = "Guy de Montfort"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 Alignment: Subject county nested under the Foix-Grailly appanage / French Crown layer
+    historical_rival = AMG # County of Armagnac / Competitive neighboring regional Gascon power
+    historical_rival = ENG # Kingdom of England / Active operational focus to block Gascon incursions
+    historical_friend = FRA # Kingdom of France / Secure appanage alignment with the Valois-Foix crown bloc
+
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "de Grailly"
+        birth_date = 1385.1.1
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Gaston"
+        monarch_name = "Gaston IV"
+        dynasty = "de Foix"
+        birth_date = 1422.2.26
+        death_date = 1472.7.25
+        claim = 95
+        adm = 4
+        dip = 4
+        mil = 4
+    }
+    leader = {
+        name = "Pyrenean March Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

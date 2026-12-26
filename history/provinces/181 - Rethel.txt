@@ -1,0 +1,56 @@
+#181 - Rethel
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rethel"
+is_city = yes
+
+#Province Culture
+culture = wallonian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RET
+controller = RET
+add_core = RET
+
+#Claimants
+add_core = CHP
+add_core = FRA
+add_core = NEV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = FRA
+}

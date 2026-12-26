@@ -1,0 +1,53 @@
+#1071 - Tara
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Qizil Tura"
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KMK
+controller = KMK
+add_core = KMK
+
+#Claimants
+add_core = SIB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+revolt_risk = 15
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = SHY
+	controller = SHY
+	add_core = SHY
+	culture = siberian
+	#Claimants
+	add_core = SIB
+} # VU revert to 1444 - DM

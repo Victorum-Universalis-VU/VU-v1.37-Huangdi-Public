@@ -1,0 +1,33 @@
+#511 - Garhwal
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Devalgarh"
+is_city = yes
+
+#Province Culture
+culture = garhwali
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GHR
+controller = GHR
+add_core = GHR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3

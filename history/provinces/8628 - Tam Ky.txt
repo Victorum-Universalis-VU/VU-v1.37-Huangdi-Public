@@ -1,0 +1,33 @@
+#8628 - Tam Ky
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tam Ky"
+is_city = yes
+
+#Province Culture
+culture = cham
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CHA
+controller = CHA
+add_core = CHA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

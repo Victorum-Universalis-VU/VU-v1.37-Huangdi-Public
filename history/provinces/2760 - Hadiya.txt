@@ -1,0 +1,36 @@
+#2760 - Hadiya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Angacha"
+is_city = yes
+
+#Province Culture
+culture = sidamo 
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HDY
+controller = HDY
+add_core = HDY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 6
+base_production = 6
+
+#Commerce
+center_of_trade = 2

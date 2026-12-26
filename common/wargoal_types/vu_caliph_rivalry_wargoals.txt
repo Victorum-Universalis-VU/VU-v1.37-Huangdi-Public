@@ -1,0 +1,38 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CALIPHAL RIVALRY WAR GOAL
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+# A contest for supremacy over the Ummah: humble the rival
+# claimant and weaken their pretension to the caliphal title.
+#==========================================================
+
+vu_wg_caliphal_supremacy = {
+	type = superiority
+
+	attacker = {
+		badboy_factor = 0.5
+		prestige_factor = 2
+		peace_cost_factor = 0.75
+
+		peace_options = {
+			po_humiliate
+			po_demand_provinces
+			po_gold
+			po_release_vassals
+		}
+	}
+
+	defender = {
+		badboy_factor = 1
+		prestige_factor = 1
+		peace_cost_factor = 1
+
+		peace_options = {
+			po_humiliate
+			po_demand_provinces
+			po_gold
+		}
+	}
+
+	war_name = WAR_NAME_VU_CALIPHAL_SUPREMACY
+}

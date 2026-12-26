@@ -1,0 +1,45 @@
+#7093 - Brixental
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Brixen im Thale"
+is_city = yes
+
+#Province Culture
+culture = austrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = glass			#crystal chandeliers, also elite furniture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRX
+controller = BRX
+add_core = BRX
+
+#Claimants
+add_claim = TIR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1312.1.1 = {
+	add_core = SLZ
+	controller = SLZ
+	owner = SLZ
+}

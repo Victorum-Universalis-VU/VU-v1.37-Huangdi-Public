@@ -1,0 +1,87 @@
+#########################################################################################
+# VU DEBATABLE LANDS  (VU 2026-10-16, Modus)                                            #
+#                                                                                       #
+# NOT alive in 1215 or 1444 - province 5865 is UNCOLONISED and cannot be colonised.    #
+# .1  1 Jan 1449: the empty Debatable Land is ceded to the reivers (hidden); a captain   #
+#     from the riding surnames leads them. .3 tells Scotland and England (one option). #
+# .2  1 Jan 1494: Johnnie Armstrong is installed as its leader.                         #
+# NOT formables - both are scheduled ONCE at game start on the province itself by       #
+# vu_schedule_debatable_lands (common/scripted_effects/vu_debatable_lands_effects.txt). #
+#########################################################################################
+namespace = vu_debatable_lands
+
+province_event = {
+	id = vu_debatable_lands.1
+	title = vu_debatable_lands.1.t
+	desc = vu_debatable_lands.1.d
+	picture = BORDER_TENSION_eventPicture
+	is_triggered_only = yes
+	hidden = yes #the province is empty, so nobody would see it - Scotland and England get vu_debatable_lands.3 instead
+
+	trigger = {
+		NOT = { exists = DBT }
+	}
+
+	option = {
+		name = vu_debatable_lands.1.a
+		set_global_flag = vu_debatable_lands_formed #lets on_province_owner_change remove Reiver Country once someone else takes the land
+		change_native_size = -50 #the riding families stop being "natives" - they ARE the Debatable Lands now
+		change_native_ferocity = -10
+		change_native_hostileness = -10
+		add_core = DBT
+		cede_province = DBT
+		DBT = {
+			change_government = republic
+			add_government_reform = pirate_republic_reform
+			set_government_rank = 1
+			vu_dbt_elect_riding_captain = yes #first captain from the riding surnames (see vu_debatable_lands_effects.txt)
+			add_country_modifier = {
+				name = anarchic_riever_modifier
+				duration = -1
+			}
+		}
+		every_country = {
+			limit = { OR = { tag = SCO tag = ENG } }
+			country_event = { id = vu_debatable_lands.3 }
+		}
+	}
+}
+
+province_event = {
+	id = vu_debatable_lands.2
+	title = vu_debatable_lands.2.t
+	desc = vu_debatable_lands.2.d
+	picture = BORDER_TENSION_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		owned_by = DBT
+	}
+
+	option = {
+		name = vu_debatable_lands.2.a
+		owner = {
+			define_ruler = {
+				name = "Johnnie"
+				dynasty = "Armstrong"
+				age = 24
+				adm = 3
+				dip = 4
+				mil = 6
+			}
+		}
+	}
+}
+
+#The two crowns that claimed the land learn it is lost to them.
+country_event = {
+	id = vu_debatable_lands.3
+	title = vu_debatable_lands.1.t
+	desc = vu_debatable_lands.1.d
+	picture = BORDER_TENSION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_debatable_lands.1.a
+	}
+}

@@ -1,0 +1,20 @@
+#KDR - Kediri
+#VU 2026-10-28: Maritime SE Asia 1215 tag
+government = monarchy
+add_government_reform = mandala_reform
+government_rank = 8
+primary_culture = javanese
+religion = hinduism
+technology_group = chinese
+capital = 2691
+
+#Kertajaya (Srengga, r. 1194-1222), last king of Kediri; quarrelled with the Shaivite clergy and was overthrown by Ken Arok of Tumapel (Singhasari) at Ganter in 1222.
+1194.1.1 = {
+	monarch = {
+		name = "Kertajaya"
+		dynasty = "Isyana"
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}

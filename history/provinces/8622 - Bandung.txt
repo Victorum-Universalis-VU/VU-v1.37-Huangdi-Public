@@ -1,0 +1,41 @@
+#8622 - Bandung
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bandung"
+is_city = yes
+
+#Province Culture
+culture = sundanese
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = tea
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SUN
+controller = SUN
+add_core = SUN
+
+#Claimants
+add_core = PGH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1440.1.1 = { unrest = 10 } #To encourage historical rebellion against Sunda

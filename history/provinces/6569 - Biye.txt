@@ -1,0 +1,33 @@
+#6569 - Biye
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kwito"
+is_city = yes
+
+#Province Culture
+culture = ovimbundu
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VYE
+controller = VYE
+add_core = VYE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

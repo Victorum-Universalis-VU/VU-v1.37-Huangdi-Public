@@ -1,0 +1,36 @@
+#1079 - Viatka
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kotel'nich"
+is_city = yes
+
+#Province Culture
+culture = vu_mari #Changed from russian to uralic as it seemed like the area was settled with both peoples at the time, and this repusents that idea better
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VYA
+controller = VYA
+add_core = VYA
+
+#Claimants
+add_core = UMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 

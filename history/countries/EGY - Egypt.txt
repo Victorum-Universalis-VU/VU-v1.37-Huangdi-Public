@@ -1,0 +1,23 @@
+#EGY - Egypt
+government = monarchy
+add_government_reform = unlocked_islamic_sultanate_reform
+government_rank = 6 #Sultanate
+primary_culture = al_misr_arabic
+religion = sunni
+technology_group = muslim
+capital = 361 # Cairo
+
+#History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Al-Kamil Muhammad"
+		dynasty = "Ayyubid"
+		birth_date = 1180.1.1
+		death_date = 1238.3.9
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+	# Al-Kamil, Ayyubid viceroy of Egypt under his father al-Adil; became Sultan of Egypt in 1218
+	# Later negotiated the surrender of Jerusalem to Frederick II in 1229
+}

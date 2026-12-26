@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "AZTEC_WARRIOR_eventPicture"
+        texturefile = "gfx/event_pictures/vu_mexica_events/AZTEC_WARRIOR_eventPicture.dds"
+    }
+    spriteType = {
+        name = "HUIZTILOPOCHTLI_eventPicture"
+        texturefile = "gfx/event_pictures/vu_mexica_events/HUIZTILOPOCHTLI_eventPicture.dds"
+    }
+}

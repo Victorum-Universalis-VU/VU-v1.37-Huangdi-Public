@@ -1,0 +1,43 @@
+#2300 - Bozok
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zara"				#Making it Zara after Niksar is independent province
+is_city = yes
+
+#Province Culture
+culture = armenian				#area been directly under or a dependant of Turks for over 200 year at this point, but a couple maps I found suggest Armenian settlement was still in the majority, in the rural parts if not in the cities.
+
+#Province Religion
+religion = miaphysite			#Found quote, 'The town was predominantly Muslim in the mid 17th century'. -Darth Modus what about before??? going with Turkish after this, but Armenian before this
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RUM
+controller = RUM
+add_core = RUM
+
+#Claimants
+add_core = TRE
+add_core = CIK
+add_core = ERE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR } # Turkish territorial lands - By San Felipe

@@ -1,0 +1,18 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CALIPHAL RIVALRY OPINION MODIFIERS
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+#==========================================================
+
+# Mutual distrust between rival claimants to the caliphal title.
+vu_rival_caliph_claimant = {
+	opinion = -40
+	yearly_decay = 5
+}
+
+# Deeper resentment toward whoever actually holds the Caliphate,
+# from the rival claimants who covet it.
+vu_resents_the_caliph = {
+	opinion = -50
+	yearly_decay = 5
+}

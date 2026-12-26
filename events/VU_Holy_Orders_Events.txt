@@ -1,0 +1,120 @@
+namespace = vu_Holy_Orders
+
+country_event = {
+	id = vu_Holy_Orders.1
+	title = vu_Holy_Orders.1.t
+	desc = vu_Holy_Orders.1.d
+	picture = ADVISOR_eventPicture
+
+	trigger = {
+		any_hired_mercenary_company = {
+			OR = {
+				template = vu_merc_knights_cyprus
+				template = vu_merc_knights_hospitaller
+				template = vu_merc_knights_of_calatrava
+				template = vu_merc_knights_of_santiago
+				template = vu_merc_brotherhood_of_the_holy_sepulchre
+				template = vu_merc_livonia_order
+				template = vu_merc_hashashin
+			}
+			hired_for_months = 1
+		}
+		NOT = {
+			any_country = {
+				war_with = ROOT
+				NOT = { religion = ROOT }
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = vu_Holy_Orders.1.a
+
+		random_hired_mercenary_company = {
+			limit = {
+				template = vu_merc_knights_cyprus
+			}
+			disband_mercenary_company = THIS
+		}
+		random_hired_mercenary_company = {
+			limit = {
+				template = vu_merc_knights_hospitaller
+			}
+			disband_mercenary_company = THIS
+		}
+		random_hired_mercenary_company = {
+			limit = {
+				template = vu_merc_knights_of_calatrava
+			}
+			disband_mercenary_company = THIS
+		}
+		random_hired_mercenary_company = {
+			limit = {
+				template = vu_merc_knights_of_santiago
+			}
+			disband_mercenary_company = THIS
+		}
+		random_hired_mercenary_company = {
+			limit = {
+				template = vu_merc_brotherhood_of_the_holy_sepulchre
+			}
+			disband_mercenary_company = THIS
+		}
+		random_hired_mercenary_company = {
+			limit = {
+				template = vu_merc_livonia_order
+			}
+			disband_mercenary_company = THIS
+		}
+		random_hired_mercenary_company = {
+			limit = {
+				template = vu_merc_hashashin
+			}
+			disband_mercenary_company = THIS
+		}
+	}
+}
+
+country_event = {
+	id = vu_Holy_Orders.2
+	title = vu_Holy_Orders.2.t
+	desc = vu_Holy_Orders.2.d
+	picture = ADVISOR_eventPicture
+
+	trigger = {
+		any_hired_mercenary_company = {
+			template = vu_merc_teutonic_order
+			hired_for_months = 1
+		}
+		NOT = {
+			any_country = {
+				war_with = ROOT
+				OR = {
+					NOT = { religion = ROOT }
+					tag = POL
+					tag = LIT
+					tag = PLC
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 1
+	}
+
+	option = {
+		name = vu_Holy_Orders.2.a
+
+		random_hired_mercenary_company = {
+			limit = {
+				template = vu_merc_teutonic_order
+			}
+			disband_mercenary_company = THIS
+		}
+	}
+}

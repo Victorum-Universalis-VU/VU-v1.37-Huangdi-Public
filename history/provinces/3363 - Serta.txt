@@ -1,0 +1,38 @@
+#3363 - Serta
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sertã "
+is_city = yes
+
+#Province Culture
+culture = portugese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = silver
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POR
+controller = POR
+add_core = POR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+road_system = yes

@@ -1,0 +1,26 @@
+#P3T - Perth
+government = republic
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = celtic_highland_scottish_culture
+capital = 250 #Perth
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Perth functions as a privileged Royal Burgh on the River Tay,
+    # a leading royal trading hub directly under the Scottish Crown. Borough setup (Rank 4),
+    # modeled on Linlithgow.
+    add_government_reform = vu_rep_borough_reform
+    government_rank = 4 # Borough Tier
+
+    historical_friend = SCO # Kingdom of Scotland / Core crown protector and ancestral sovereign anchor
+
+    monarch = {
+        name = "Burgh Council"
+        adm = 3
+        dip = 3
+        mil = 2
+        regent = yes
+    }
+}

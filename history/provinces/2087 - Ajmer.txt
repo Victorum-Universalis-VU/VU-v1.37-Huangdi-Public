@@ -1,0 +1,50 @@
+#2087 - Ajmer
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ajmer"
+is_city = yes
+
+#Province Culture
+culture = sansi
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = zinc
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Delhi Sultanate of Iltutmish (r. 1211-1236) - VU 2026-10-28)
+owner = DLH
+controller = DLH
+add_core = DLH
+
+#Claimants
+add_core = MAW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+#Effects
+add_brahmins_or_church_effect = yes
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = MER
+	controller = MER
+	add_core = MER
+	remove_core = DLH
+}

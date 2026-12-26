@@ -1,0 +1,698 @@
+#########################################################################################
+# VU ALSATIAN MISSIONS  (VU 2026-10-23, Darth Modus)                                    #
+#                                                                                       #
+# Alsace (ALS - the Prince-Bishopric of Strasbourg and its successors). VU-original:    #
+# replaces the old Missions Expanded Alsace tree and the Swabian group rows it used.    #
+# Alsace gets its OWN tree (Modus): between the Empire and France, on the Rhine and not  #
+# in Swabia proper.                                                                     #
+#                                                                                       #
+# Columns: 1 The Rhine | 2 Bishop & City | 3 Military | 4 Faith & Learning |            #
+#          5 Between Empire and France                                                  #
+# Rows run in period order: 1 the Staufer age, 2 the 13th-14th century (Hausbergen,     #
+# the Decapole), 3 the 15th century (Gutenberg, the Ecorcheurs, Burgundy), 4 the age of #
+# the Reformation, 5 the 17th century. Row 5 of column 5 is a 'what if'.                #
+# Arrows only go straight down or one column across into the next row.                  #
+# Modifiers: common/event_modifiers/vu_alsatian_mission_modifiers.txt                   #
+# Text: localisation/vu/vu_alsatian_missions_l_english.yml                              #
+#########################################################################################
+
+##### 1 - THE RHINE #####
+vu_alsatian_series_1 = {
+
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ALS }
+	vu_als_the_rhine_toll = {
+		icon = sources_of_trade
+		required_missions = { }
+		position = 1
+		provinces_to_highlight = { province_id = 75 }
+		trigger = {
+			owns = 75
+			OR = {
+				75 = { has_trade_building_trigger = yes }
+				trade_income_percentage = 0.15
+			}
+		}
+		effect = {
+			add_mercantilism = 2
+			add_country_modifier = {
+				name = vu_als_rhine_toll
+				duration = 5475
+			}
+		}
+	}
+
+	vu_als_the_merchant_guilds = {
+		icon = purely_for_commerce
+		required_missions = { vu_als_the_rhine_toll }
+		position = 2
+		trigger = {
+			if = {
+				limit = { has_estate = estate_burghers }
+				estate_loyalty = {
+					estate = estate_burghers
+					loyalty = 50
+				}
+			}
+			else = {
+				trade_income_percentage = 0.2
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_als_merchant_guilds
+				duration = 7300
+			}
+		}
+	}
+
+	vu_als_the_wine_of_alsace = {
+		icon = develop_the_po_valley
+		required_missions = { vu_als_the_merchant_guilds }
+		position = 3
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 2
+				OR = {
+					trade_goods = wine
+					has_production_building_trigger = yes
+				}
+			}
+		}
+		effect = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						trade_goods = wine
+						has_production_building_trigger = yes
+					}
+				}
+				add_province_modifier = {
+					name = vu_als_vineyards
+					duration = 9125
+				}
+			}
+		}
+	}
+}
+
+##### 2 - BISHOP & CITY #####
+vu_alsatian_series_2 = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ALS }
+	vu_als_the_bishops_city = {
+		icon = mission_noble_council
+		required_missions = { }
+		position = 1
+		trigger = {
+			stability = 1
+			OR = {
+				has_adm_advisor = yes
+				ADM = 3
+			}
+		}
+		effect = {
+			add_stability_or_adm_power = yes
+			add_country_modifier = {
+				name = vu_als_bishops_city
+				duration = 3650
+			}
+		}
+	}
+
+	vu_als_bishop_and_city = {
+		icon = appease_the_estates
+		required_missions = { vu_als_the_bishops_city }
+		position = 2
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_als_bishop_and_city_tt
+				OR = {
+					AND = {
+						has_estate = estate_church
+						has_estate = estate_burghers
+						estate_loyalty = {
+							estate = estate_church
+							loyalty = 50
+						}
+						estate_loyalty = {
+							estate = estate_burghers
+							loyalty = 50
+						}
+					}
+					AND = {
+						NOT = { has_estate = estate_church }
+						stability = 2
+					}
+					AND = {
+						NOT = { has_estate = estate_burghers }
+						stability = 2
+					}
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_als_bishop_and_city
+				duration = 7300
+			}
+		}
+	}
+}
+
+##### 3 - MILITARY #####
+vu_alsatian_series_3 = {
+
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ALS }
+	vu_als_castles_of_the_vosges = {
+		icon = defend_the_city
+		required_missions = { }
+		position = 1
+		trigger = {
+			army_size_percentage = 0.8
+		}
+		effect = {
+			add_yearly_manpower = 1
+			add_country_modifier = {
+				name = vu_als_castles_of_the_vosges
+				duration = 3650
+			}
+		}
+	}
+
+	vu_als_guard_the_rhine_crossing = {
+		icon = vu_estuary
+		required_missions = { vu_als_castles_of_the_vosges }
+		position = 2
+		provinces_to_highlight = {
+			owned_by = ROOT
+			is_capital = yes
+			NOT = { has_fort_building_trigger = yes }
+		}
+		trigger = {
+			capital_scope = { has_fort_building_trigger = yes }
+		}
+		effect = {
+			add_mil_power = 50
+			capital_scope = {
+				add_province_modifier = {
+					name = vu_als_rhine_crossing
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_als_the_ecorcheurs = {
+		icon = mission_assemble_an_army
+		required_missions = { vu_als_guard_the_rhine_crossing }
+		position = 3
+		trigger = {
+			army_size_percentage = 1
+			OR = {
+				num_of_generals = 1
+				MIL = 3
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_als_ecorcheurs
+				duration = 9125
+			}
+		}
+	}
+}
+
+##### 4 - FAITH & LEARNING #####
+vu_alsatian_series_4 = {
+
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ALS }
+	vu_als_the_cathedral_of_strasbourg = {
+		icon = mission_european_church
+		required_missions = { }
+		position = 1
+		provinces_to_highlight = { province_id = 75 }
+		trigger = {
+			owns = 75
+			75 = { has_tax_building_trigger = yes }
+		}
+		effect = {
+			add_prestige = 10
+			75 = {
+				add_province_modifier = {
+					name = vu_als_cathedral
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_als_the_rhineland_mystics = {
+		icon = mission_hands_praying
+		required_missions = { vu_als_the_cathedral_of_strasbourg }
+		position = 2
+		trigger = {
+			OR = {
+				has_adm_advisor_2 = yes
+				has_dip_advisor_2 = yes
+			}
+			religious_unity = 0.9
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_als_mystics
+				duration = 7300
+			}
+		}
+	}
+
+	vu_als_gutenbergs_press = {
+		icon = mission_early_modern_university
+		required_missions = { vu_als_the_rhineland_mystics }
+		position = 3
+		provinces_to_highlight = { province_id = 75 }
+		trigger = {
+			owns = 75
+			75 = { development = 15 }
+			adm_tech = 8
+		}
+		effect = {
+			75 = {
+				add_province_modifier = {
+					name = vu_als_printing_press
+					duration = -1
+				}
+			}
+			add_country_modifier = {
+				name = vu_als_gutenberg
+				duration = 7300
+			}
+		}
+	}
+
+	vu_als_the_reformation_in_strasbourg = {
+		icon = show_piety
+		required_missions = { vu_als_gutenbergs_press }
+		position = 4
+		trigger = {
+			religious_unity = 0.9
+			stability = 1
+		}
+		effect = {
+			if = {
+				limit = { religion = catholic }
+				add_country_modifier = {
+					name = vu_als_bishops_faith
+					duration = 9125
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = vu_als_bucers_city
+					duration = 9125
+				}
+			}
+			add_stability_or_adm_power = yes
+		}
+	}
+
+	vu_als_the_university_of_strasbourg = {
+		icon = leiden_university
+		required_missions = { vu_als_the_reformation_in_strasbourg }
+		position = 5
+		provinces_to_highlight = { province_id = 75 }
+		trigger = {
+			owns = 75
+			75 = { development = 25 }
+			adm_tech = 14
+		}
+		effect = {
+			add_prestige = 15
+			75 = {
+				add_province_modifier = {
+					name = vu_als_university
+					duration = -1
+				}
+			}
+		}
+	}
+}
+##### 5 - BETWEEN EMPIRE AND FRANCE #####
+
+##### 5 - BETWEEN EMPIRE AND FRANCE #####
+vu_alsatian_series_5 = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ALS }
+	vu_als_the_staufer_heartland = {
+		icon = carolingian_empire
+		required_missions = { }
+		position = 1
+		trigger = {
+			is_subject = no
+			prestige = 10
+		}
+		effect = {
+			add_prestige = 10
+			custom_tooltip = vu_als_the_staufer_heartland_claims_tt
+			hidden_effect = {
+				alsace_area = {
+					limit = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	vu_als_the_decapole = {
+		icon = mission_alliances
+		required_missions = { vu_als_the_staufer_heartland }
+		position = 2
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_als_the_decapole_tt
+				OR = {
+					num_of_owned_provinces_with = {
+						value = 4
+						area = alsace_area
+					}
+					calc_true_if = {
+						amount = 2
+						all_ally = {
+							capital_scope = {
+								OR = {
+									area = alsace_area
+									area = baden_area
+									area = swabia_area
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			add_dip_power = 50
+			add_country_modifier = {
+				name = vu_als_decapole
+				duration = 7300
+			}
+		}
+	}
+}
+
+vu_alsatian_series_2_b = {
+
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ALS }
+	vu_als_the_landvogt = {
+		icon = imperial_capitals
+		required_missions = { vu_als_bishop_and_city }
+		position = 3
+		trigger = {
+			is_free_or_tributary_trigger = yes
+			custom_trigger_tooltip = {
+				tooltip = vu_als_the_landvogt_tt
+				OR = {
+					is_part_of_hre = no
+					is_emperor = yes
+					emperor = {
+						has_opinion = {
+							who = ROOT
+							value = 50
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			add_prestige = 15
+			add_country_modifier = {
+				name = vu_als_landvogt
+				duration = 9125
+			}
+		}
+	}
+
+	vu_als_the_bundschuh = {
+		icon = vu_peasant_leader
+		required_missions = { vu_als_the_landvogt }
+		position = 4
+		trigger = {
+			NOT = { average_unrest = 1 }
+			NOT = { num_of_rebel_armies = 1 }
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_als_bundschuh
+				duration = 9125
+			}
+		}
+	}
+
+	vu_als_a_prince_of_the_empire = {
+		icon = hand-picked_bureaucrats
+		required_missions = { vu_als_the_bundschuh }
+		position = 5
+		trigger = {
+			adm_tech = 14
+			stability = 2
+			NOT = { corruption = 1 }
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_als_prince_of_the_empire
+				duration = -1
+			}
+		}
+	}
+}
+##### 3 - MILITARY #####
+
+vu_alsatian_series_5_b = {
+
+	slot = 7
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ALS }
+	vu_als_the_burgundian_pledge = {
+		icon = feast_of_pheasants
+		required_missions = { vu_als_the_decapole }
+		position = 3
+		provinces_to_highlight = {
+			area = alsace_area
+			OR = {
+				owned_by = BUR
+				owned_by = FRA
+			}
+		}
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_als_the_burgundian_pledge_tt
+				alsace_area = {
+					type = all
+					NOT = { owned_by = BUR }
+					NOT = { owned_by = FRA }
+				}
+			}
+			army_size_percentage = 0.9
+		}
+		effect = {
+			add_prestige = 15
+			add_mil_power = 50
+			add_country_modifier = {
+				name = vu_als_burgundian_pledge
+				duration = 7300
+			}
+		}
+	}
+
+	vu_als_the_lower_union = {
+		icon = expand_the_confederacy
+		required_missions = { vu_als_the_burgundian_pledge }
+		position = 4
+		trigger = {
+			OR = {
+				num_of_allies = 2
+				any_ally = { capital_scope = { region = switzerland_region } }
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_als_lower_union
+				duration = 9125
+			}
+		}
+	}
+
+	vu_als_neither_french_nor_german = { # what if
+		icon = all_bases_covered
+		required_missions = { vu_als_the_lower_union }
+		position = 5
+		provinces_to_highlight = { area = alsace_area }
+		trigger = {
+			is_year = 1648
+			is_subject = no
+			alsace_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			custom_trigger_tooltip = {
+				tooltip = vu_als_neither_french_nor_german_tt
+				OR = {
+					NOT = { exists = FRA }
+					FRA = {
+						has_opinion = {
+							who = ROOT
+							value = 50
+						}
+					}
+				}
+				OR = {
+					is_part_of_hre = no
+					is_emperor = yes
+					emperor = {
+						has_opinion = {
+							who = ROOT
+							value = 50
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			add_prestige = 25
+			add_country_modifier = {
+				name = vu_als_neither_french_nor_german
+				duration = -1
+			}
+		}
+	}
+}
+
+vu_alsatian_series_1_b = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ALS }
+	vu_als_the_upper_rhine_trade = {
+		icon = mission_dominate_home_trade_node
+		required_missions = { vu_als_the_wine_of_alsace }
+		position = 4
+		trigger = {
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 20
+				}
+			}
+		}
+		effect = {
+			add_years_of_income = 0.5
+			add_country_modifier = {
+				name = vu_als_upper_rhine_trade
+				duration = 9125
+			}
+		}
+	}
+
+	vu_als_a_bridge_between_two_worlds = {
+		icon = mission_high_income
+		required_missions = { vu_als_the_upper_rhine_trade }
+		position = 5
+		provinces_to_highlight = { province_id = 75 }
+		trigger = {
+			owns = 75
+			75 = { development = 25 }
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 30
+				}
+			}
+		}
+		effect = {
+			75 = { add_center_of_trade_level = 1 }
+			add_country_modifier = {
+				name = vu_als_bridge_between_two_worlds
+				duration = -1
+			}
+		}
+	}
+}
+##### 2 - BISHOP & CITY #####
+
+vu_alsatian_series_3_b = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = ALS }
+	vu_als_the_strasbourg_bastions = {
+		icon = fortress_switzerland
+		required_missions = { vu_als_the_ecorcheurs }
+		position = 4
+		provinces_to_highlight = { province_id = 75 }
+		trigger = {
+			owns = 75
+			75 = { fort_level = 2 }
+		}
+		effect = {
+			75 = {
+				add_province_modifier = {
+					name = vu_als_strasbourg_bastions
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_als_fortress_of_the_rhine = {
+		icon = establish_a_standing_army
+		required_missions = { vu_als_the_strasbourg_bastions }
+		position = 5
+		trigger = {
+			army_size_percentage = 1
+			mil_tech = 16
+			num_of_owned_provinces_with = {
+				value = 2
+				fort_level = 2
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_als_fortress_of_the_rhine
+				duration = -1
+			}
+		}
+	}
+}
+##### 4 - FAITH & LEARNING #####

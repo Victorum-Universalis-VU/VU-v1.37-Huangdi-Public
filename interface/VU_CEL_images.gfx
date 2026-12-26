@@ -1,0 +1,130 @@
+##############################################
+# VICTORUM UNIVERSALIS — CELTIC GFX (Unified)
+# Mission Icons + Event Pictures
+# Created by Darth Modus for VU v1.37.*
+##############################################
+
+spriteTypes = {
+
+    ##############################################
+    # MISSION ICONS (existing)
+    ##############################################
+
+    ### SIX NATIONS BRANCH ###
+    spriteType = {
+        name = "VU_CEL_ireland"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_ireland.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_highlands"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_highlands.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_lowlands"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_lowlands.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_wales"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_wales.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_cornwall"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_cornwall.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_brittany"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_brittany.dds"
+    }
+
+    ### BREAK THE SAXON YOKE BRANCH ###
+    spriteType = {
+        name = "VU_CEL_break_the_saxon_yoke"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_break_the_saxon_yoke.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_reclaim_the_north"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_reclaim_the_north.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_reclaim_the_midlands"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_reclaim_the_midlands.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_reclaim_the_south"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_reclaim_the_south.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_restore_the_old_border"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_restore_the_old_border.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_subdue_the_kingdoms"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_subdue_the_kingdoms.dds"
+    }
+
+    ### CELTIC NAVAL TRADITION BRANCH ###
+    spriteType = {
+        name = "VU_CEL_rule_the_celtic_sea"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_rule_the_celtic_sea.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_isles_reborn"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_isles_reborn.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_raise_clan_muster"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_raise_clan_muster.dds"
+    }
+
+    spriteType = {
+        name = "VU_CEL_unite_the_clans"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_CEL_unite_the_clans.dds"
+    }
+
+    ##############################################
+    # CELTIC UNIFICATION EVENT PICTURES (new)
+    ##############################################
+
+    spriteType = {
+        name = "GFX_evt_vu_cel_brittany_fate"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/vu_cel_brittany_fate.dds"
+    }
+
+    spriteType = {
+        name = "GFX_evt_vu_cel_galicia_fate"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/vu_cel_galicia_fate.dds"
+    }
+
+    spriteType = {
+        name = "GFX_evt_vu_cel_wales_fate"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/vu_cel_wales_fate.dds"
+    }
+
+    spriteType = {
+        name = "GFX_evt_vu_cel_scotland_fate"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/vu_cel_scotland_fate.dds"
+    }
+
+    spriteType = {
+        name = "GFX_evt_vu_cel_cornwall_fate"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/vu_cel_cornwall_fate.dds"
+    }
+
+    spriteType = {
+        name = "GFX_evt_vu_cel_coronation"
+        texturefile = "gfx/interface/missions/VU_CEL_gfx/vu_cel_coronation.dds"
+    }
+
+}

@@ -1,0 +1,67 @@
+#M1K - Micmac
+
+graphical_culture = northamericagfx
+
+color = { 45 85 120 }
+
+revolutionary_colors = { 8 11 14 }
+
+historical_idea_groups = {
+	religious_ideas
+	defensive_ideas
+	offensive_ideas
+	trade_ideas
+	diplomatic_ideas
+	plutocracy_ideas
+	spy_ideas
+	economic_ideas
+}
+
+historical_units = {
+	native_indian_archer
+	native_indian_tribal_warfare
+	native_indian_horsemen
+	native_indian_mountain_warfare
+	iroquois_rifle_scout
+	sioux_dragoon
+	american_western_franchise_warfare
+}
+
+# Starter set of Mi'kmaq sakamow names - refine as desired
+monarch_names = {
+	"Membertou #0" = 40
+	"Argimault #0" = 20
+	"Messamouet #0" = 20
+	"Panounias #0" = 20
+	"Cacagous #0" = 20
+	"Oagimont #0" = 20
+	"Ulgimoo #0" = 20
+	"Pemousa #0" = 20
+	"Segept #0" = 20
+	"Pennal #0" = 20
+	"Tooktoo #0" = 20
+	"Wenonganet #0" = 20
+	"Aukpaque #0" = 10
+	"Pictou #0" = 10
+	"Mali #0" = -1
+	"Wapke #0" = -1
+	"Sespetekwe #0" = -1
+}
+
+leader_names = {
+	Kespukwitk Sipeknikatik Eskikewakik Unamakik
+	Epekwitk Piktuk Siknikt Kespek Gespeg
+	Keespongwitk Gespegeoag Esgigeoag Epegoitnag
+}
+
+ship_names = {
+	Membertou Unamaki Kespek Sipu Mikmaq
+	Aplikmuj Jakej Plamu Atuomkwe Tiam Muin Lentuk Kitpu
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

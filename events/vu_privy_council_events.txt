@@ -1,0 +1,70 @@
+#####################################################################
+# VU Privy Council meeting events - ENGLAND twin (Darth Modus).
+# Fired by the vu_privy_council_england_mechanic council buttons. Player-only flavour (the mechanic
+# buttons are ai_chance factor 0). Each gives a small extra choice on top of the 10-year council
+# session modifier already added by the interaction. Era focus: the wars with France & Spain.
+#####################################################################
+
+namespace = vu_privy_council_eng
+
+# War Council - the eternal struggle with France & Spain.
+country_event = {
+	id = vu_privy_council_eng.1
+	title = vu_privy_council_eng.1.t
+	desc = vu_privy_council_eng.1.d
+	picture = LAND_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_privy_council_eng.1.a		# press the claim in France
+		add_mil_power = 25
+		add_prestige = 5
+	}
+	option = {
+		name = vu_privy_council_eng.1.b		# set a watch upon Spain
+		add_dip_power = 25
+		add_army_tradition = 5
+	}
+}
+
+# The King's Exchequer - financing the wars.
+country_event = {
+	id = vu_privy_council_eng.2
+	title = vu_privy_council_eng.2.t
+	desc = vu_privy_council_eng.2.d
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_privy_council_eng.2.a		# a war subsidy from Parliament
+		add_treasury = 50
+		add_adm_power = 10
+	}
+	option = {
+		name = vu_privy_council_eng.2.b		# debase the coinage
+		add_treasury = 75
+		add_inflation = 1
+	}
+}
+
+# The Court of Star Chamber - order and justice at home.
+country_event = {
+	id = vu_privy_council_eng.3
+	title = vu_privy_council_eng.3.t
+	desc = vu_privy_council_eng.3.d
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_privy_council_eng.3.a		# crush dissent
+		add_stability = 1
+	}
+	option = {
+		name = vu_privy_council_eng.3.b		# pardon and conciliate
+		add_legitimacy = 5
+		add_prestige = 5
+	}
+}

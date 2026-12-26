@@ -1,0 +1,40 @@
+﻿l_english:
+
+ #################################################################
+ # THE STURLUNG ERA - VU original
+ #################################################################
+
+ # --- 1218: Snorri swears ---
+ vu_iceland.1.t: "The King's Man"
+ vu_iceland.1.d: "The King of Norway has offered Snorri Sturluson a title, and Snorri has taken it.\n\nHe is now a §Ylendmaðr§!, the king's liegeman, sworn to Håkon Håkonsson, who is fourteen years old and knows exactly what he is buying. Snorri is the richest chieftain in Iceland, the finest speaker alive, and the author of the book that will teach Europe the names of the Norse gods. And he has knelt.\n\nIn return he has promised to bring Iceland under the Norwegian crown.\n\nHe does not mean it. He means to go home, keep the title, the honour and the trade, and do nothing about the promise, and for twenty years he gets away with it.\n\nBut a man who swears to a king has told the king that Iceland can be sworn for, and that cannot be taken back. Håkon is patient, he will reign for forty-six years, and he does not forget."
+ vu_iceland.1.a: "Take the title. Promise him the island. Go home and forget it."
+ vu_iceland.1.b: "No man is king in Iceland. That is the entire point of Iceland."
+
+ # --- 1238: Orlygsstadir ---
+ vu_iceland.2.t: "Örlygsstaðir"
+ vu_iceland.2.d: "The largest battle ever fought on this island, and it was fought between cousins.\n\nOn 21 August, at Örlygsstaðir, Snorri's brother §YSighvatur§! and Sighvatur's son §YSturla§!, the man who had driven Snorri out of his own house, met Kolbeinn ungi and §YGissur Þorvaldsson§! in the field. They were outnumbered three to one and Sighvatur was seventy years old. Both of them died there, and with them most of the Sturlungar.\n\nThere is no law here any more. There is a Lawspeaker and a Law Rock, and there are men riding to each other's farms at night with axes, and nobody pretends these are the same thing now.\n\nGissur Þorvaldsson is the strongest man in Iceland. He writes to the King of Norway, and the King writes back."
+ vu_iceland.2.a: "My brother is dead. My nephew is dead. And I am the last Sturlung of any weight."
+
+ # --- 1241: Reykholt ---
+ vu_iceland.3.t: "Eigi skal höggva"
+ vu_iceland.3.d: "They came in the night, seventy of them, led by Gissur Þorvaldsson, and he carried a letter from the King.\n\nThe letter said: send Snorri Sturluson to Norway, or kill him. Håkon had waited twenty-three years after the man knelt to him.\n\nSnorri was at Reykholt, in his own house with the hot spring he had piped into a bathing pool, because he was the richest man in Iceland and liked his comforts. There was no proper guard and they went straight in.\n\nHe hid in the cellar. Five men came down after him with axes, one of them Árni the Bitter, and Símon knútr told Árni to strike.\n\nThe greatest writer of the Norse world, the man who wrote down Odin, Thor and Ragnarök so that we still have them, said his last words:\n\n§Y\"Eigi skal höggva.\"§!\n\n\"Do not strike.\"\n\nThey struck."
+ vu_iceland.3.a: "\"Eigi skal höggva.\" — Do not strike."
+
+ # --- 1262: the Old Covenant ---
+ vu_iceland.4.t: "The Old Covenant"
+ vu_iceland.4.d: "It is called the §YGamli sáttmáli§!, the Old Covenant. It is also called the §YGissurarsáttmáli§!, after the man who brought it, who is the man who killed Snorri Sturluson. King Håkon made him an Earl for it.\n\nThe terms are not even harsh. The Icelanders will pay a tax and swear to the king. In return the king will keep the peace and send six ships a year, every year. That is the clause they actually cared about, because an island that cannot buy timber and grain slowly starves.\n\nThere was no invasion and no battle. There were forty years of chieftains murdering each other, until nobody on the island could keep the peace and a king across the sea could.\n\nThe Althing has met at this rock since 930 and it will go on meeting. It will just no longer be the master of Iceland.\n\nThree hundred and thirty years of the Commonwealth end with a signature and a promise of grain ships."
+ vu_iceland.4.a: "Sign it. There is nobody left to fight for, and nothing left to fight with."
+ vu_iceland.4.b: "Three hundred and thirty years. Not for a king. Not now."
+
+ #################################################################
+ # Modifiers
+ #################################################################
+
+ vu_snorri_the_kings_man: "The King's Man"
+ desc_vu_snorri_the_kings_man: "Snorri Sturluson is Håkon's sworn liegeman, and has promised him Iceland. He does not intend to deliver — but he has told a king that Iceland is a thing that can be given away, and that cannot be un-said."
+
+ vu_the_sturlung_era: "The Sturlung Era"
+ desc_vu_the_sturlung_era: "There is still a Lawspeaker, and still a Law Rock, and men still ride to each other's farms in the night with axes. Nobody is pretending these are the same thing any more."
+
+ vu_the_old_covenant: "The Old Covenant"
+ desc_vu_the_old_covenant: "A tax, an oath, and six ships a year — because an island that cannot buy timber and grain is an island that dies quietly. The Althing goes on sitting. It simply no longer sits for itself."

@@ -1,0 +1,83 @@
+#ABT - Albret
+government = monarchy
+technology_group = french_tech_group
+unit_type = western
+primary_culture = gascon
+add_accepted_culture = cosmopolitan_french
+religion = catholic
+capital = 3083	# Albret
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this threshold, the Lords of Albret operate
+    # as an independent regional barony and marcher lordship within the Gascon network.
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = C0A # County of Armagnac / Aggressive local regional Gascon competitor
+    historical_rival = A5T # County of Astarac / Competitive neighboring regional lordship friction
+    historical_friend = ENG # Kingdom of England / Strategic sovereign overlord and dynastic shield in Aquitaine
+
+    monarch = {
+        name = "Amanieu"
+        monarch_name = "Amanieu V"
+        dynasty = "d'Albret"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 4 # Shrewd diplomat expanding influence across the Landes and anchoring English ties
+        mil = 3
+    }
+    heir = {
+        name = "Amanieu"
+        monarch_name = "Amanieu VI"
+        dynasty = "d'Albret"
+        birth_date = 1202.1.1
+        death_date = 1270.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Landes Marcher Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through tricky Gascon pine forests and marshlands
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, the House of Albret has massively centralized its holdings,
+    # shifting allegiances to the French Crown as major princes of the blood.
+    # Instantiating your precise request matching your premium Canton administrative tier:
+    add_government_reform = vu_canton_administration
+    set_government_rank = 6 # Canton / Duchy Tier
+
+    historical_rival = AMG # County of Armagnac / Aggressive local regional Gascon competitor
+    historical_rival = ENG # Kingdom of England / Hardline focus to expel remaining Anglo-Gascon forces
+    historical_friend = FRA # Kingdom of France / Core strategic integration with the Valois crown orbit
+
+    monarch = {
+        name = "Charles"
+        monarch_name = "Charles II"
+        dynasty = "d'Albret" # Historically the prominent 15th-century Lord of Albret and Count of Dreux
+        birth_date = 1401.12.1
+        adm = 4 # Astute domestic manager who expanded estate jurisdictions and registries
+        dip = 4 # Shrewd court politician deeply embedded in the inner French royal councils
+        mil = 4 # Hardened commander veteran of the closing stages of the Hundred Years' War
+    }
+    heir = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "d'Albret"
+        birth_date = 1425.1.1
+        death_date = 1468.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+}

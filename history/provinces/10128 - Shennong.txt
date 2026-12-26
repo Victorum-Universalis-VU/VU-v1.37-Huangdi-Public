@@ -1,0 +1,48 @@
+#10128 - Shennong (split from 681, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Shennong"
+is_city = yes
+
+#Province Culture
+culture = sichuanese
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Claimants
+add_core = CXI
+add_core = SHU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	culture = xong
+	religion = wuism
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = CXI
+	remove_core = SNG
+} # VU revert to 1444 - DM

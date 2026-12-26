@@ -1,0 +1,6 @@
+#VU 2026-10-29 - Philippines event modifiers
+
+vu_eskaya_highland_community = { #vu_ph_spawn.3 - the Eskaya settlement at Biabas, Bohol (1902)
+	local_autonomy = 0.05
+	local_unrest = -1
+}

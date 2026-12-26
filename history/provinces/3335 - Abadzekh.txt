@@ -1,0 +1,33 @@
+#3335 - Abadzekh
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Krasnodar"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = circassian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CIR
+controller = CIR
+add_core = CIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 4 

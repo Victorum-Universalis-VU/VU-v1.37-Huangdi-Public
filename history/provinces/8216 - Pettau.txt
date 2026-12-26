@@ -1,0 +1,33 @@
+#8216 - Pettau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pettau"
+is_city = yes
+
+#Province Culture
+culture = slovene
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SLZ
+controller = SLZ
+add_core = SLZ
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

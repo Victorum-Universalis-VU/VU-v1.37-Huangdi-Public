@@ -1,0 +1,33 @@
+#4937 - Lau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bau"
+is_city = yes
+
+#Province Culture
+culture = melanesian
+
+#Province Religion
+religion = manaist
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = LAI
+owner = LAI
+controller = LAI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

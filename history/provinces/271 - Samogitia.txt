@@ -1,0 +1,33 @@
+#271 - Samogitia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Raseiniai"
+is_city = yes
+
+#Province Culture
+culture = lithuanian
+
+#Province Religion
+religion = baltic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SMG
+controller = SMG
+add_core = SMG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 2 

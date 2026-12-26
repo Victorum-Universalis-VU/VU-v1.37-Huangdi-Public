@@ -1,0 +1,28 @@
+# 9961 - PROV9961
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2077; reverts to Sphinxy's 1444 data below.
+
+owner = GKH
+controller = GKH
+add_core = GKH # VU 2026-12: GKH holds it in 1215
+add_core = DLH
+add_core = PUN
+culture = panjabi
+religion = hinduism
+capital = ""
+trade_goods = grain
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 4
+is_city = yes
+
+1444.11.11 = {
+	owner = GKH
+	controller = GKH
+	add_core = GKH
+	remove_core = DLH
+	remove_core = MUL
+	remove_core = PUN
+	culture = gojri
+	religion = sunni
+} # VU revert to 1444 (Sphinxy China)

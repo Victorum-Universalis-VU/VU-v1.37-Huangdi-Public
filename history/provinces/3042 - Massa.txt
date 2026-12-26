@@ -1,0 +1,38 @@
+#3042 - Massa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Massa"
+is_city = yes # Estimated
+
+#Province Culture
+culture = romagnan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine #placeholder, famous Apuan Marble, should be Stone
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MSS
+controller = MSS
+add_core = MSS
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 7
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

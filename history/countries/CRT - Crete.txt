@@ -1,0 +1,84 @@
+#CRT - Crete
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = byzantine_tech_group
+unit_type = eastern
+primary_culture = greek
+add_accepted_culture = lombard
+religion = orthodox
+capital = 163 #Heraklion
+
+#History by DM
+1215.1.1 = {
+    # Default high-tier Duchy properties carry over naturally from the top header
+    historical_rival = VEN # Republic of Venice / Venetian Crusaders attempting total maritime annexation of Candia
+    historical_rival = GEN # Republic of Genoa / Competitive maritime trade threat seeking island fortress footholds
+    historical_friend = BYZ # Byzantine Empire / Deep structural ancestral allegiance link
+
+    monarch = {
+        name = "Alexios"
+        monarch_name = "Alexios I"
+        dynasty = "Kallergis"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Georgios"
+        monarch_name = "Georgios I"
+        dynasty = "Kallergis"
+        birth_date = 1205.1.1
+        death_date = 1264.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Alexios Kallergis"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Inherits default Duchy rank and reform seamlessly from the top header
+    historical_rival = TUR # Ottoman Empire / Massive existential Islamic powerhouse threat pressing the Aegean
+    historical_rival = VEN # Republic of Venice / Direct overbearing maritime trade and colonial overlord threat
+    historical_friend = BYZ # Byzantine Empire / Final spiritual and institutional crown anchor block
+
+    monarch = {
+        name = "Ioannes"
+        monarch_name = "Ioannes IV"
+        dynasty = "Kallergis"
+        birth_date = 1400.1.1
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Demetrios"
+        monarch_name = "Demetrios I"
+        dynasty = "Kallergis"
+        birth_date = 1426.1.1
+        death_date = 1490.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Aegean Fleet Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

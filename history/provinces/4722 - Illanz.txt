@@ -1,0 +1,33 @@
+#4722 - Illanz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Illanz"
+is_city = yes
+
+#Province Culture
+culture = romanch_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TTL
+controller = TTL
+add_core = TTL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 4
+base_manpower = 2

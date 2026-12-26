@@ -1,0 +1,45 @@
+namespace = vu_english_parliament
+
+########################################################################################
+# THE ENGLISH PARLIAMENT - "Montfort's Parliament" (advisory)
+#
+# It POST-DATES Magna Carta. In 1215 England has the baronial council (the Great Council,
+# vu_eng_baronial_council_reform) and nothing more -- no commons, no boroughs.
+#
+# The first parliament to seat elected representatives of the shires AND the boroughs was
+# summoned by SIMON DE MONTFORT, 6th Earl of Leicester: writs issued 14 December 1264, met at
+# Westminster 20 January 1265. He is the same Simon born in 1208 who sits in
+# `CRC - Carcassonne.txt` as the heir of Simon V de Montfort, the Albigensian crusader.
+# Edward I's Model Parliament of 1295 made it the template.
+#
+# DON'T RAILROAD (Darth Modus, 2026-10-14): this event only ADVISES. It tells the player that a
+# Parliament can now be summoned and why, and unlocks the decision "Issue the Writs of
+# Summons" (decisions/vu_parliament_decisions.txt). The DECISION sets vu_has_own_parliament and
+# adds vu_eng_parliament_reform (replacing the Baronial Council - same tier 2). The decision
+# is open 1265-1340 only (from 1341 the Commons sat apart); the player may never take it. The AI takes it.
+########################################################################################
+
+country_event = {
+	id = vu_english_parliament.1
+	title = "vu_english_parliament.1.t"
+	desc = "vu_english_parliament.1.d"
+	picture = "vu_montfort_parliament_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = ENG
+		is_year = 1265
+		NOT = { has_country_flag = vu_has_own_parliament }
+		NOT = { has_country_flag = vu_english_parliament_advised }
+	}
+
+	option = {
+		# Noted - the decision is now available.
+		name = "vu_english_parliament.1.a"
+		hidden_effect = {
+			set_country_flag = vu_english_parliament_advised
+		}
+	}
+}

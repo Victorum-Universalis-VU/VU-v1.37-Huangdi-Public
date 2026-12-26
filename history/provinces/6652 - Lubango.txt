@@ -1,0 +1,33 @@
+#6652 - Lubango
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lubango"
+is_city = yes
+
+#Province Culture
+culture = mucubal
+
+#Province Religion
+religion = okuruuo #Fetishism
+
+#Province Trade Goods
+trade_goods = diamonds	#no particular reason
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MUC
+controller = MUC
+add_core = MUC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

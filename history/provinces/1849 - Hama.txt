@@ -1,0 +1,58 @@
+#1849 - Hama
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hims"
+is_city = yes
+
+#Province Culture
+culture = al_suryah_arabic		#Ibn Batuta visited Homs in 1355, writing that it had fine trees, good markets, and a fine Friday Mosque, noting that all of its inhabitants were Arabs.
+
+#Province Religion
+religion = sunni			    #in 1785, Homs was divided almost evenly between Eastern Orthodox Christians and Muslims. Calling it Christian in the early period, though more research is needed if we want to be picky.
+
+#Province Trade Goods
+trade_goods = cotton			#Homs was particularly well known for silk and wool weaving, especially the alaja, which was mottled muslin run through with gold threads and used in feminine apparel
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY                    #Ayyubid Sultanate; Transjordanian fortress under al-Adil's direct control
+controller = AYY
+add_core = AYY
+
+#Claimants
+add_core = D4M
+add_core = SYR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 8
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+	name = vu_potential_archaeological_dig
+	duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MAM controller = MAM add_core = MAM }

@@ -1,0 +1,55 @@
+# VU: Reunify China to claim the Mandate of Heaven (Jin/Song locked-Mandate gate, Option A). - DM
+# VU 2026-11-01 (Modus): the Ming too (created at Nanjing by vu_mongol_successors.32) - only with ALL of China.
+# VU 2026-11-01 (Modus): and the Yuan (YUA) - only with ALL of China (historically 1279, Yamen). They lose it by degrees
+# (vu_mongol_successors.31/.34/.36/.37) and keep the title in exile until the Ming hold all of China and take it here.
+country_decisions = {
+	vu_claim_mandate_of_heaven = {
+		major = yes
+		potential = {
+			has_dlc = "Mandate of Heaven"
+			OR = {
+				AND = {
+					OR = { tag = JIN tag = SNG tag = MNG }
+					has_reform = vu_divided_chinese_empire_reform
+				}
+				tag = YUA
+			}
+			NOT = { is_emperor_of_china = yes }
+			NOT = { has_global_flag = empire_of_china_dismantled }
+		}
+		allow = {
+			is_at_war = no
+			if = {
+				limit = { OR = { tag = MNG tag = YUA } }
+				custom_trigger_tooltip = {
+					tooltip = vu_claim_mandate_reunify_all_tt
+					NOT = { any_province = { OR = { OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region } OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region } OR = { region = sichuan_region region = yunnan_region region = guizhou_region } } is_wasteland = no NOT = { owned_by = ROOT } } }
+				}
+			}
+			else = {
+				custom_trigger_tooltip = {
+					tooltip = vu_claim_mandate_reunify_tt
+					if = {
+						limit = { tag = JIN }
+						NOT = { any_province = { OR = { OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region } OR = { region = sichuan_region region = yunnan_region region = guizhou_region } } is_wasteland = no NOT = { owned_by = ROOT } } }
+					}
+					if = {
+						limit = { tag = SNG }
+						NOT = { any_province = { OR = { OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region } region = manchuria_region } is_wasteland = no NOT = { owned_by = ROOT } } }
+					}
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { government = monarchy } }
+				change_government = monarchy # the Yuan rule as a Chinese dynasty
+			}
+			set_emperor_of_china = ROOT
+			add_government_reform = celestial_empire
+			add_mandate = 60
+			add_prestige = 25
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

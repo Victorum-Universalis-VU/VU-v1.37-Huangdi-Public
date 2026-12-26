@@ -1,0 +1,33 @@
+#5651 - Zvenigorod
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zvenigorod"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOS
+controller = MOS
+add_core = MOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 4 

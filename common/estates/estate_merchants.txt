@@ -1,0 +1,97 @@
+estate_merchants = {
+	icon = 3
+	
+	trigger = {
+		vu_has_chinese_estates = yes	#VU 2026-12: Korea uses its own estates
+	}
+	
+	# These scale with loyalty & power
+	country_modifier_happy = {
+		trade_efficiency = 0.2
+		global_prov_trade_power_modifier = 0.1
+		caravan_power = 0.10		
+		trade_steering = 0.1
+		embargo_efficiency = 0.10
+		yearly_corruption = 0.04
+		global_autonomy = 0.03
+		estate_artisans_loyalty_modifier = -0.10
+	}
+	country_modifier_neutral = {
+		trade_efficiency = 0.1
+		global_prov_trade_power_modifier = 0.05	
+		caravan_power = 0.05	
+		global_autonomy = 0.04
+		yearly_corruption = 0.06		
+	}	
+	country_modifier_angry = {
+		trade_efficiency = -0.20
+		global_prov_trade_power_modifier = -0.20
+		caravan_power = -0.15		
+		trade_steering = -0.10
+		embargo_efficiency = -0.25	
+		global_ship_cost = 0.10
+		yearly_corruption = 0.09
+		global_autonomy = 0.05
+		global_unrest = 2
+	}
+
+	land_ownership_modifier = {
+		merchants_loyalty_modifier = 0.2
+	}
+
+	province_independence_weight = {
+		factor = 1
+	}
+
+	# Influence modifiers
+	base_influence = 10
+
+	influence_modifier = {
+		desc = EST_VAL_OTHER_ESTATE_IN_POWER
+		trigger = {
+			OR = {
+				has_disaster = estate_nobility_disaster
+				has_disaster = estate_church_disaster
+				has_disaster = estate_brahmins_disaster
+				has_disaster = estate_jains_disaster
+			}
+		}	
+		influence = -40
+	}
+	
+	privileges = {
+	    estate_merchants_land_rights
+		estate_merchants_administration_atrophied_naval_power
+		estate_merchants_administration_commerce_inwards_perfection
+		estate_aristocracy_diplomacy_grant_access_chinese_markets
+		estate_merchants_fiscal_prohibition_of_foreign_trade
+		estate_merchants_fiscal_restricted_flow_of_currency
+		estate_merchants_fiscal_silver_standard
+		estate_merchants_diplomacy_state_tribute_emissaries
+		estate_merchants_military_coastal_garrisons
+		estate_merchants_military_anti_piracy_campaign
+		estate_merchants_economic_foster_trading_outposts
+		estate_merchants_economic_control_trade
+		estate_merchants_monopoly_of_incense
+		estate_merchants_monopoly_of_jade
+		estate_merchants_monopoly_of_books
+		estate_merchants_monopoly_of_textiles
+		estate_merchants_monopoly_of_dyes
+		estate_merchants_monopoly_of_glass
+		estate_merchants_monopoly_of_paper
+        estate_merchants_monopoly_of_metals		
+		estate_merchants_monopoly_of_gems
+		estate_merchants_monopoly_of_livestock
+		estate_merchants_monopoly_of_diamonds
+		estate_merchants_monopoly_of_grain
+		estate_merchants_monopoly_of_lumber
+	}
+	
+	agendas = {
+		
+	}
+
+	color = { 109 97 146 }
+	
+	influence_from_dev_modifier = 1.0
+}

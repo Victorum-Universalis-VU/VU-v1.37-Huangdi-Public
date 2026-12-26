@@ -1,0 +1,295 @@
+namespace = vu_swiss
+
+########################################################################################
+# THE OLD SWISS CONFEDERACY
+#
+# There is NO Switzerland at the 1215 bookmark. There is Zahringen in the west, Habsburg
+# advocacy over the forest valleys, a prince-bishop in Basel, an abbot in St Gallen, and
+# a great deal of rock. The Everlasting League is 1 AUGUST 1291 -- seventy-six years away.
+#
+# This chain is how you get from one to the other. Every step of it is a hole in someone's
+# authority that the valleys walked through.
+#
+#   .1  1218.2.18  BERTHOLD V dies childless. The last Zahringen. His duchy dies with him,
+#                  and BERN and ZURICH -- which his house founded and protected -- become
+#                  FREE IMPERIAL CITIES because there is suddenly nobody above them.
+#   .2  1231       URI buys its REICHSFREIHEIT. Henry (VII) needs the Gotthard pass open
+#                  more than he needs a Habsburg bailiff in it.
+#   .3  1240       SCHWYZ gets the same from Frederick II. It will give its name to the
+#                  whole country.
+#   .4  1291.8.1   THE EVERLASTING LEAGUE. Rudolf of Habsburg dies on 15 July. Within three
+#                  weeks Uri, Schwyz and Unterwalden swear to defend each other against any
+#                  lord who comes for them. That is the founding document of Switzerland,
+#                  and it is a mutual-defence pact against ONE FAMILY.
+#   .5  1315.11.15 MORGARTEN. Fifteen hundred men from Schwyz roll rocks onto an Austrian
+#                  army in a defile it should never have entered.
+#   .6  1386.7.9   SEMPACH. Leopold III of Austria dies in the field with six hundred of
+#                  his knights. After Sempach nobody comes back.
+########################################################################################
+
+# ---------------------------------------------------------------- 1218: the last Zahringen
+country_event = {
+	id = vu_swiss.1
+	title = "vu_swiss.1.t"
+	desc = "vu_swiss.1.d"
+	picture = "vu_swiss_zahringen_dies_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		tag = ZAH
+		is_year = 1218
+		NOT = { is_year = 1221 }
+	}
+
+	option = {
+		# There is no heir. There has never been an heir. Let it end.
+		name = "vu_swiss.1.a"
+		hidden_effect = {
+			set_global_flag = vu_zahringen_extinct
+			# Bern and Zurich have nobody above them any more.
+			if = {
+				limit = { exists = ZUR }
+				ZUR = {
+					add_prestige = 15
+					add_country_modifier = {
+						name = vu_free_imperial_city
+						duration = -1
+					}
+				}
+			}
+			if = {
+				limit = { exists = BRN }
+				BRN = {
+					add_prestige = 15
+					add_country_modifier = {
+						name = vu_free_imperial_city
+						duration = -1
+					}
+				}
+			}
+			# The Habsburgs take what they can reach.
+			if = {
+				limit = { exists = HAB }
+				HAB = {
+					add_claim = 165    # Bern
+					add_claim = 4721   # Fribourg
+					add_prestige = 10
+				}
+			}
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1231: Uri
+country_event = {
+	id = vu_swiss.2
+	title = "vu_swiss.2.t"
+	desc = "vu_swiss.2.d"
+	picture = "vu_swiss_reichsfreiheit_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = UR1
+		is_year = 1231
+		NOT = { is_year = 1235 }
+	}
+
+	option = {
+		# The pass is worth more to the King than we are to the Habsburgs.
+		name = "vu_swiss.2.a"
+		add_prestige = 20
+		add_legitimacy = 15
+		add_country_modifier = {
+			name = vu_reichsfreiheit
+			duration = -1
+		}
+		hidden_effect = {
+			set_country_flag = vu_has_reichsfreiheit
+			set_global_flag = vu_uri_is_free
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1240: Schwyz
+country_event = {
+	id = vu_swiss.3
+	title = "vu_swiss.3.t"
+	desc = "vu_swiss.3.d"
+	picture = "vu_swiss_reichsfreiheit_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = SW1
+		is_year = 1240
+		NOT = { is_year = 1245 }
+		has_global_flag = vu_uri_is_free
+	}
+
+	option = {
+		# The same charter, and the same reason, and the same signature.
+		name = "vu_swiss.3.a"
+		add_prestige = 20
+		add_legitimacy = 15
+		add_country_modifier = {
+			name = vu_reichsfreiheit
+			duration = -1
+		}
+		hidden_effect = {
+			set_country_flag = vu_has_reichsfreiheit
+			set_global_flag = vu_schwyz_is_free
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1291: the Everlasting League
+country_event = {
+	id = vu_swiss.4
+	title = "vu_swiss.4.t"
+	desc = "vu_swiss.4.d"
+	picture = "vu_swiss_everlasting_league_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		tag = SW1
+		is_year = 1291
+		NOT = { is_year = 1296 }
+		has_global_flag = vu_schwyz_is_free
+		is_subject = no
+	}
+
+	option = {
+		# Rudolf is dead. Swear it now, before they choose another one.
+		name = "vu_swiss.4.a"
+		add_prestige = 25
+		add_army_tradition = 15
+		add_country_modifier = {
+			name = vu_the_everlasting_league
+			duration = -1
+		}
+		hidden_effect = {
+			set_global_flag = vu_everlasting_league_sworn
+			every_country = {
+				limit = {
+					OR = {
+						tag = UR1
+						tag = OB9
+						tag = N1D
+					}
+					exists = yes
+				}
+				add_country_modifier = {
+					name = vu_the_everlasting_league
+					duration = -1
+				}
+				add_prestige = 20
+			}
+			if = {
+				limit = { exists = HAB }
+				HAB = {
+					add_casus_belli = { target = SW1 type = cb_conquest months = 600 }
+				}
+			}
+		}
+		ai_chance = { factor = 10 }
+	}
+	option = {
+		# Each valley for itself. It has worked so far.
+		name = "vu_swiss.4.b"
+		add_prestige = -10
+		add_adm_power = 100
+		hidden_effect = {
+			set_global_flag = vu_everlasting_league_sworn
+			set_country_flag = vu_refused_the_league
+		}
+		ai_chance = { factor = 0 }
+	}
+}
+
+# ---------------------------------------------------------------- 1315: Morgarten
+country_event = {
+	id = vu_swiss.5
+	title = "vu_swiss.5.t"
+	desc = "vu_swiss.5.d"
+	picture = "vu_swiss_morgarten_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = SW1
+		is_year = 1315
+		NOT = { is_year = 1320 }
+		has_global_flag = vu_everlasting_league_sworn
+		NOT = { has_country_flag = vu_refused_the_league }
+	}
+
+	option = {
+		# Let them come up the lake road. Let them all come up the lake road.
+		name = "vu_swiss.5.a"
+		add_prestige = 25
+		add_army_tradition = 25
+		add_country_modifier = {
+			name = vu_morgarten
+			duration = -1
+		}
+		hidden_effect = {
+			set_global_flag = vu_morgarten_won
+			if = {
+				limit = { exists = HAB }
+				HAB = {
+					add_prestige = -25
+					add_army_tradition = -20
+					add_manpower = -5
+				}
+			}
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1386: Sempach
+country_event = {
+	id = vu_swiss.6
+	title = "vu_swiss.6.t"
+	desc = "vu_swiss.6.d"
+	picture = "vu_swiss_sempach_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = SW1
+		is_year = 1386
+		NOT = { is_year = 1392 }
+		has_global_flag = vu_morgarten_won
+	}
+
+	option = {
+		# A duke of Austria is dead in a hayfield. Let it be understood.
+		name = "vu_swiss.6.a"
+		add_prestige = 30
+		add_army_tradition = 25
+		add_country_modifier = {
+			name = vu_sempach
+			duration = -1
+		}
+		hidden_effect = {
+			set_global_flag = vu_sempach_won
+			if = {
+				limit = { exists = HAB }
+				HAB = {
+					add_prestige = -30
+					add_army_tradition = -25
+					add_stability = -2
+				}
+			}
+		}
+	}
+}

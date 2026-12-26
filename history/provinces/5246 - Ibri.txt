@@ -1,0 +1,33 @@
+#5246 - Ibri
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ibri"
+is_city = yes
+
+#Province Culture
+culture = omani_culture
+
+#Province Religion
+religion = ibadi
+
+#Province Trade Goods
+trade_goods = dates			#Wiki says known for fruit market historically.... where did it grow? going with wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OMA
+controller = OMA
+add_core = OMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 

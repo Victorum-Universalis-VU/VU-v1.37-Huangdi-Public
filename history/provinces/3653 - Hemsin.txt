@@ -1,0 +1,38 @@
+#3653 - Hemsin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hemsin"
+is_city = yes
+
+#Province Culture
+culture = armenian
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRE
+controller = TRE
+add_core = TRE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = HMM controller = HMM add_core = HMM }

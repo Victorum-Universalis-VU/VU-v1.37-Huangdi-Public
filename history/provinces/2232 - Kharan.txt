@@ -1,0 +1,43 @@
+#2232 - Kharan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kharan"
+is_city = yes
+
+#Province Culture
+culture = baluchi		#VU merge: Sphinxy had dehwari, which is not a defined culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = saffron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 75
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = BAL controller = BAL add_core = BAL }

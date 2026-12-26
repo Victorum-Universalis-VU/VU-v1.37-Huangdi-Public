@@ -1,0 +1,31 @@
+#LGD - Logudoro
+government = monarchy
+add_government_reform = giudicati_sardi_reform
+government_rank = 8 #Judicate
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = western
+primary_culture = umbrian
+religion = catholic
+capital = 5091
+fixed_capital = 5091
+
+#historical_friend = XXX
+#historical_rival = XXX
+
+#History by DM
+1215.5.3 = {
+	# COMITA II DE LACON-GUNALE, GIUDICE (JUDGE) OF TORRES / LOGUDORO. He brought the
+	# giudicato to its apex and sent a flotilla against the Almohads. He dies c.1218 and
+	# his son Marianus II inherits in 1220. After Marianus, Genoa moves in on the north.
+	monarch = {
+		name = "Comita"
+		monarch_name = "Comita II"
+		dynasty = "de Lacon-Gunale"
+		birth_date = 1170.1.1
+		death_date = 1218.1.1
+		adm = 4
+		dip = 3
+		mil = 4
+	}
+}

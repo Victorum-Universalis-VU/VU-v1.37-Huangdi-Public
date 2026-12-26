@@ -1,0 +1,33 @@
+#350 - Laghwat
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Laghwat"
+is_city = yes
+
+#Province Culture
+culture = mozabite
+
+#Province Religion
+religion = ibadi
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LGH
+controller = LGH
+add_core = LGH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1 

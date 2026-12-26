@@ -1,0 +1,37 @@
+#CKA - Chanka
+government = monarchy
+add_government_reform = tribal_kingdom
+primary_culture = inca
+religion = inti
+technology_group = andean
+capital = 807
+
+1215.1.1 = {
+	monarch = {
+		name = "Uscovilca"
+		dynasty = "Hanan Chanka"
+		adm = 3
+		dip = 2
+		mil = 4
+	}
+}
+
+1400.1.1 = {
+	monarch = {
+		name = "Astu Huaraca"
+		dynasty = "Hanan Chanka"
+		adm = 2
+		dip = 2
+		mil = 5
+	}
+}
+
+1435.1.1 = {
+	monarch = {
+		name = "Hanco Huallu"
+		dynasty = "Hanan Chanka"
+		adm = 2
+		dip = 2
+		mil = 4
+	}
+}

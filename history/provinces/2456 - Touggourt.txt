@@ -1,0 +1,33 @@
+#2456 - Touggourt
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Touggourt"
+is_city = yes
+
+#Province Culture
+culture = mozabite
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dates
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TGT
+controller = TGT
+add_core = TGT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1 
+base_manpower = 2

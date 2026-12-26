@@ -1,0 +1,38 @@
+#3445 - Noyon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Noyon"
+is_city = yes
+
+#Province Culture
+culture = picard_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOY
+controller = NOY
+add_core = NOY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = PIC controller = PIC add_core = PIC } # Duchy of Artois territorial lands - By San Felipe

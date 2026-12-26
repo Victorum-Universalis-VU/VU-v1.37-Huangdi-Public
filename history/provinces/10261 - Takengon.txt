@@ -1,0 +1,41 @@
+#10261 - Takengon (split from 2685, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Takengon"
+is_city = yes
+
+#Province Culture
+culture = acehnese
+
+#Province Religion
+religion = hinduism #VU 2026-10-28: 1215 religion (1444: sunni)
+
+#Province Trade Goods
+trade_goods = ivory
+
+#Default (1215.5.3: the port kingdom of Lamuri (a Srivijayan dependency) - VU 2026-10-28)
+owner = LMU
+controller = LMU
+add_core = LMU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of maritime South-East Asia in 1215) =====
+1444.11.11 = {
+	religion = sunni #VU 2026-10-28: 1215 revert
+	
+	owner = ATJ
+	controller = ATJ
+	add_core = ATJ
+	remove_core = LMU
+}

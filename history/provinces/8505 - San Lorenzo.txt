@@ -1,0 +1,49 @@
+#8505 - San Lorenzo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "San Lorenzo de El Escorial" 
+is_city = yes # Includes the population of Alcalá  de Henares and Guadalajara, that at times were bigger than Madrid itself 
+
+#Province Culture
+culture = castillian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = gunpowder
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAS
+controller = CAS
+add_core = CAS
+
+#Claimants
+add_core = TLD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4			#In 1444, Madrid was a minor power, with an estimated urban population of less than 3,000. Giving more dev later. Also changed vanilla event to give a dev boost
+base_production = 4
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+hall = yes
+temple = yes
+marketplace = yes
+road_system = yes
+training_fields = yes
+barracks = yes

@@ -1,0 +1,35 @@
+#4039 - Lundu
+
+#Lundu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mbebwe"
+is_city = yes
+
+#Province Culture
+culture = nyasa
+
+#Province Religion
+religion = chiuta #Fetishism
+
+#Province Trade Goods
+trade_goods = cloth #or Cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LDU
+controller = LDU
+add_core = LDU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 8
+base_tax = 6
+base_production = 4

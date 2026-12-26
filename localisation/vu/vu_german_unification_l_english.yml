@@ -1,0 +1,27 @@
+﻿l_english:
+
+ #################################################################
+ # German unification -- formation pop-ups + the Third Germany
+ #################################################################
+
+ # --- NGC formation decision pop-up ---
+ vu_german_formation.1.t: "The North German Confederation"
+ vu_german_formation.1.d: "In the wake of Prussia's triumph over Austria at Königgrätz, twenty-two states north of the river Main have been bound into a single federal union under the Prussian crown. A Reichstag elected by universal male suffrage, a common army under Prussian command, a single market — the North German Confederation is a German nation-state in all but name, and everyone from Paris to Vienna understands what it prefigures. Only the south still stands outside."
+ vu_german_formation.1.a: "Germany takes shape."
+
+ # --- German Empire formation decision pop-up ---
+ vu_german_formation.2.t: "The German Empire"
+ vu_german_formation.2.d: "In the Hall of Mirrors at Versailles, in the palace of a beaten France, the German princes have proclaimed King Wilhelm of Prussia German Emperor. North and south, Protestant and Catholic, are joined in a single Reich. As Bismarck promised, it was made by iron and blood and not by speeches and majority votes, and it will dominate the continent for the next fifty years."
+ vu_german_formation.2.a: "Es lebe der Kaiser!"
+
+ # --- The Question of the South (proposal) ---
+ vu_south_german.1.t: "The Question of the South"
+ vu_south_german.1.d: "Prussia has forged the North German Confederation, and the map of Germany now stops at the river Main. South of it lie Bavaria, Württemberg, Baden and Hesse — proud, Catholic, and deeply suspicious of Protestant Berlin. There is talk of a §YThird Germany§!: a southern confederation of our own, to preserve our independence and stand as a buffer against both Prussian and Austrian hegemony. But the southern courts distrust one another almost as much as they fear Prussia, and both Vienna and Berlin have their partisans among us. Which road shall the south take?"
+ vu_south_german.1.a: "Forge the Southern Confederation — a Third Germany."
+ vu_south_german.1.b: "Our destiny lies with Prussia."
+ vu_south_german.1.c: "The south will stand with Vienna."
+
+ # --- The Southern Confederation Proclaimed (formation) ---
+ vu_south_german.2.t: "The Southern Confederation Proclaimed"
+ vu_south_german.2.d: "It has taken more than fine words. The southern courts, so long jealous of one another, have at last been brought under a single roof — by treaty where possible and by force where not. The Southern Confederation is proclaimed: a Catholic, federal Germany of the south, mistress of the land from the Main to the Alps, beholden to neither Berlin nor Vienna. Whether it can hold that middle ground, or is merely the German Empire awaiting a different capital, only the coming wars will tell."
+ vu_south_german.2.a: "Let the Southern Confederation be proclaimed."

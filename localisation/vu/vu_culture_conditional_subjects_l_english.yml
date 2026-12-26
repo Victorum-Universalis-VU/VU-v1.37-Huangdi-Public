@@ -1,0 +1,35 @@
+﻿l_english:
+
+ # VU - CULTURE-CONDITIONAL SUBJECT LOYALTY
+ # A subject of the overlord's own blood is kin. A subject of alien stock is a conquest that
+ # has not finished happening yet.
+
+ # --- The Caucasus mountain tribes (formerly vu_vu_caucasian_mountain_tribe) ---
+ vu_caucasian_mountain_tribe: "Mountain Tribe"
+ vu_caucasian_mountain_tribe_title: "Mountain Tribe"
+ vu_caucasian_mountain_tribe_title_plural: "Mountain Tribes"
+ vu_caucasian_mountain_tribe_is_our: "$NAME$ is our Mountain Tribe."
+ vu_caucasian_mountain_tribe_desc: "A clan of the high Caucasus - Circassian, Chechen, Dagestani, Svan. Held in nominal subjection by Georgia, Persia, the Porte and eventually Russia, and never actually governed by any of them."
+ vu_caucasian_mountaintribe_same_culture_bonus: "Kin of the Mountains"
+ desc_vu_caucasian_mountaintribe_same_culture_bonus: "They share our blood and our valleys. A tribe that calls us cousin needs no garrison to remind it who we are."
+ vu_caucasian_mountaintribe_alien_culture_malus: "Strangers in the High Valleys"
+ desc_vu_caucasian_mountaintribe_alien_culture_malus: "They are not our people, and the mountains are theirs. They obey the flatlands for exactly as long as the flatlands can climb."
+
+ # --- Iroquois: adoption vs conquest ---
+ vu_iroquois_confederacymember_adopted_bonus: "Adopted into the Longhouse"
+ desc_vu_iroquois_confederacymember_adopted_bonus: "The Confederacy did not merely defeat them - it took them in. The Tuscarora became the Sixth Nation, and a nation adopted is a nation that stays."
+ vu_iroquois_confederacymember_conquered_malus: "Taken by the War-Club"
+ desc_vu_iroquois_confederacymember_conquered_malus: "They were beaten, not adopted. They sit at the fire because they were made to, and they remember the difference."
+
+ # --- Inca: kin curacas vs conquered lords ---
+ vu_inca_lordshipsubject_kin_bonus: "A Curaca of Our Blood"
+ desc_vu_inca_lordshipsubject_kin_bonus: "He is Quechua, he is a cousin of the Sapa Inca, and he rules his valley as one. Tawantinsuyu holds together because of men like him."
+ vu_inca_lordshipsubject_alien_malus: "A Conquered Lord"
+ desc_vu_inca_lordshipsubject_alien_malus: "A Chimu lord kneels to Cusco because Cusco won. That is the whole of his loyalty, and it will last exactly as long as the winning does."
+
+ # --- Chinese tusi: Han magistrate vs hill chieftain ---
+ vu_chinese_pacificationcommission_kin_bonus: "A Chieftain of the Middle Kingdom"
+ desc_vu_chinese_pacificationcommission_kin_bonus: "Han in all but the hereditary title. He is a magistrate whose office happens to pass to his son, and he governs as the Ministry would wish."
+ vu_chinese_pacificationcommission_alien_malus: "A Chieftain of the Southern Hills"
+ desc_vu_chinese_pacificationcommission_alien_malus: "A Miao or Yi lord obeys the Son of Heaven at exactly the distance the Son of Heaven can reach him, and not one li further."
+

@@ -1,0 +1,35 @@
+#7190 - Cembalo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cembalo"
+is_city = yes
+
+#Province Culture
+culture = pontic_greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRE
+controller = TRE
+add_core = TRE #VU 2026-10-23: the south-west coast (Gothia) belonged to Trebizond's Perateia; Gazaria does not exist in 1215
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2
+
+1444.11.11 = { owner = GZR controller = GZR add_core = GZR remove_core = TRE } #VU 2026-10-23: Gazaria (Genoese) at the 1444 start

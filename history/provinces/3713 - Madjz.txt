@@ -1,0 +1,38 @@
+#3713 - Madjz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Madjz"
+is_city = yes
+
+#Province Culture
+culture = yemeni_culture
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = dates
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY
+controller = AYY
+add_core = AYY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1  
+base_production = 1 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = RAS controller = RAS add_core = RAS } # Rassids territorial lands - By San Felipe

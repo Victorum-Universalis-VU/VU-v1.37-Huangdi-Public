@@ -1,0 +1,33 @@
+#3557 - Malaybalay
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Malaybalay"
+is_city = yes
+
+#Province Culture
+culture = cebuano
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BTU
+controller = BTU
+add_core = BTU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

@@ -1,0 +1,27 @@
+#LBG - Limburg
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy - the DUCHY of Limburg. [VU fix] was 8 (Kingdom).
+primary_culture = ger_limburgish
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 1742 # Maastricht and Limburg
+
+#History by DM
+1215.5.3 = {
+	# HENRY III, DUKE OF LIMBURG 1167-1221 -- Limburg is its own duchy in 1215 and stays
+	# so until Worringen in 1288. His son Waleran III married Ermesinde of Luxembourg in
+	# 1214, the year before this bookmark.
+	monarch = {
+		name = "Hendrik"
+		monarch_name = "Henry III"
+		dynasty = "van Limburg"
+		birth_date = 1140.1.1
+		death_date = 1221.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

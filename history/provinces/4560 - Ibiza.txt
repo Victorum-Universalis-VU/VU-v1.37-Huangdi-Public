@@ -1,0 +1,49 @@
+#4560 - Ibiza
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Eivissa"			#Problem, FR wiki says town not founded until 16th century, but couldnt find an earlier settlement -definately inhabited, though.... more info needed
+is_city = yes
+
+#Province Culture
+culture = catalan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AMD
+controller = AMD
+add_core = AMD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1  
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = MJO 
+	controller = MJO 
+	add_core = MJO 
+	add_core = ARA
+    remove_core = AMD
+} # Aragonese territorial lands - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ARA
+}

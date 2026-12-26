@@ -1,0 +1,77 @@
+#TXC - Texcoco
+government = monarchy
+add_government_reform = autocracy_reform
+primary_culture = aztek
+religion = nahuatl
+technology_group = mesoamerican
+capital = 4570
+
+1215.1.1 = {
+	monarch = {
+		name = "Nopaltzin"
+		dynasty = "Xolotl"
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}
+
+1298.1.1 = {
+	monarch = {
+		name = "Quinatzin"
+		dynasty = "Xolotl"
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
+1357.1.1 = {
+	monarch = {
+		name = "Techotlalatzin"
+		dynasty = "Xolotl"
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
+1409.1.1 = {
+	monarch = {
+		name = "Ixtlilxochitl"
+		dynasty = "Xolotl"
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+}
+
+1431.1.1 = {
+	monarch = {
+		name = "Nezahualcoyotl"
+		dynasty = "Xolotl"
+		adm = 5
+		dip = 5
+		mil = 4
+	}
+}
+
+1472.6.4 = {
+	monarch = {
+		name = "Nezahualpilli"
+		dynasty = "Xolotl"
+		adm = 4
+		dip = 4
+		mil = 3
+	}
+}
+
+1516.1.1 = {
+	monarch = {
+		name = "Cacamatzin"
+		dynasty = "Xolotl"
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}

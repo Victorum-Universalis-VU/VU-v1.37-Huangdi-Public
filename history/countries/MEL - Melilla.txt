@@ -1,0 +1,121 @@
+#MEL - Melilla
+government = monarchy
+add_government_reform = vu_rep_city_state_reform
+government_rank = 6 #City
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = castillian
+capital = 335 #Melilla
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling / Alternative Horizon)
+    #Intense maritime friction over Western Mediterranean trade lanes and Gibraltar sound blocks
+    historical_rival = MOR #Sultanate of Morocco / Immediate aggressive mainland Moorish threat
+    historical_rival = GRA #Emirate of Granada / Competitive regional Muslim naval power
+    historical_friend = CAS #Kingdom of Castile / Crucial northern maritime sovereign ally and protector
+
+    #Ruler: Juan I (Frontier military governor anchoring early coastal fortifications)
+    monarch = {
+        name = "Juan"
+        monarch_name = "Juan I"
+        dynasty = "de Estopinán"
+        birth_date = 1172.4.15
+        adm = 3 #Focused on managing strategic outpost supply tracks and harbor custom registries
+        dip = 3 #Maintained close compliance pathways with the Castilian crown to secure grants
+        mil = 4 #Capable march commander veteran in heavy coastal stone keep defense engineering
+    }
+
+    #Queen Consort: Doña Maria (Allied to regional northern Castilian military lineages)
+    queen = {
+        country_of_origin = CAS
+        name = "Maria"
+        dynasty = "de Estopinán"
+        birth_date = 1180.9.12
+        death_date = 1240.11.20
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Pedro (Groomed successor trained extensively in maritime garrison logistics)
+    heir = {
+        name = "Pedro"
+        monarch_name = "Pedro I"
+        dynasty = "de Estopinán"
+        birth_date = 1198.1.1
+        death_date = 1254.5.14
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding early harbor defensive perimeters
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Juan de Estopiñán lineage vanguard personally commanding the outpost shield armies
+    leader = {
+        name = "Juan de Estopinán"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by intense, localized coastal skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #The premium frontline naval bastion of Castilian expansion into North Africa
+    historical_rival = MOR #Sultanate of Morocco / Continuous high friction over continental beachheads
+    historical_friend = CAS #Kingdom of Castile / Ancestral sovereign anchor and main trade lifespan
+
+    #Ruler: Pedro II (Pedro de Estopiñán y Virués, legendary conqueror and Governor of Melilla)
+    monarch = {
+        name = "Pedro"
+        monarch_name = "Pedro II"
+        dynasty = "de Estopinán"
+        birth_date = 1410.3.15
+        adm = 4 #Astute administrator who successfully held the isolated outpost against major sieges
+        dip = 4 #Shrewd court player who bound the city securely to the Castilian royal trade grid
+        mil = 5 #Legendary operational tactical genius who masterfully fortified the coastal walls
+    }
+
+    #Queen Consort: Beatriz de Portugal (Bringing vital high-tier lineage backing to the see)
+    queen = {
+        country_of_origin = CAS
+        name = "Beatriz"
+        dynasty = "de Fonseca"
+        birth_date = 1418.5.10
+        death_date = 1475.10.25
+        female = yes
+        adm = 3
+        dip = 4 #Shrewd political operator maintaining critical crown connection lines
+        mil = 1
+    }
+
+    #Heir: Bartolomé (The rising young lineage successor, future frontier captain)
+    heir = {
+        name = "Bartolome"
+        monarch_name = "Bartolome I"
+        dynasty = "de Estopinán"
+        birth_date = 1435.1.1
+        death_date = 1492.8.18
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 5 #Fierce and unrelenting tactical commander veteran of the African frontier wars
+    }
+
+    #Leader Array: Elite Frontline Command
+    #The legendary Pedro de Estopiñán active in the field as one of the premier generals of the era
+    leader = {
+        name = "Pedro de Estopinán"
+        type = general
+        manuever = 4 #Superb operational movement through coastal terrain and complex beachheads
+        fire = 2
+        shock = 5 #Fearsome shock leader who completely shattered massed assault lines in close quarters
+        siege = 3
+    }
+}

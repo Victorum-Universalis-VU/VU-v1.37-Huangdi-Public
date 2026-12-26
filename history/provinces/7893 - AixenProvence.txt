@@ -1,0 +1,33 @@
+#7893 - AixenProvence
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Aix"
+is_city = yes
+
+#Province Culture
+culture = aquitaine
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRO
+controller = PRO
+add_core = PRO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3

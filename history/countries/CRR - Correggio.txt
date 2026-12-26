@@ -1,0 +1,81 @@
+#CRR - Correggio
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = western
+primary_culture = romagnan
+religion = catholic
+capital = 7068
+
+#History by DM
+1215.1.1 = {
+    historical_rival = MOD # Modena / Immediate expansionist neighbor contesting local territories
+    historical_rival = MAN # Mantua / Competitive northern river valley rival power
+    historical_friend = PAP # Papal States / Strategic sovereign liege and protective anchor
+
+    monarch = {
+        name = "Gherardo"
+        monarch_name = "Gherardo I"
+        dynasty = "da Correggio"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Guido"
+        monarch_name = "Guido I"
+        dynasty = "da Correggio"
+        birth_date = 1200.1.1
+        death_date = 1260.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Gherardo da Correggio"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    historical_rival = MOD # Modena / Continuous high friction over Po valley borders and estate rights
+    historical_rival = FER # Ferrara / Intense competitive pressure from the neighboring Este lords
+    historical_friend = MLO # Milan / Essential Lombard military shield and major trading ally
+
+    monarch = {
+        name = "Gherardo"
+        monarch_name = "Gherardo V"
+        dynasty = "da Correggio"
+        birth_date = 1400.1.1
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    heir = {
+        name = "Giberto"
+        monarch_name = "Giberto VI"
+        dynasty = "da Correggio"
+        birth_date = 1425.1.1
+        death_date = 1518.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Po Valley Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

@@ -1,0 +1,38 @@
+#4063 - Karagwe
+
+#Karagwe
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Karagwe"
+is_city = yes
+
+#Province Culture
+culture = ganda
+
+#Province Religion
+religion = ggulu #Fetishism
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KRW
+controller = KRW
+add_core = KRW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2

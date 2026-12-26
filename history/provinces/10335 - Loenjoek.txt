@@ -1,0 +1,36 @@
+#10335 - Loenjoek (split from 632, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Loenjoek"
+is_city = yes
+
+#Province Culture
+culture = sumbawa
+
+#Province Religion
+religion = marapu
+
+#Province Trade Goods
+trade_goods = seafood
+
+#Default
+owner = SBW
+controller = SBW
+add_core = SBW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+1444.11.11 = {
+	culture = sumbawa
+	religion = marapu
+} # Sphinxy's VU China Alpha

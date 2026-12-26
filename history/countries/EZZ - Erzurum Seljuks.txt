@@ -1,0 +1,12 @@
+government = monarchy
+add_government_reform = beylik_government
+government_rank = 5
+primary_culture = turkish
+religion = sunni
+technology_group = ottoman
+capital = 331
+fixed_capital = 331
+religious_school = hanafi_school
+
+1215.5.3 = { monarch = { name = "Tugrul Shah" dynasty = "Seljuk" adm = 3 dip = 3 mil = 3 } }
+1225.12.31 = { monarch = { name = "Jahan Shah" dynasty = "Seljuk" adm = 3 dip = 3 mil = 3 } } # Accession year; day approximated

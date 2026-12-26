@@ -1,0 +1,39 @@
+#8094 - VilaReal
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vila Real"
+is_city = yes
+
+#Province Culture
+culture = portugese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = marble
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VRL 
+controller = VRL
+add_core = VRL
+
+#Imperial Status
+#NOTHING!
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = POR controller = POR add_core = POR }

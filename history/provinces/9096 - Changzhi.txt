@@ -1,0 +1,24 @@
+# 9096 - Changzhi
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2178; reverts to Sphinxy's 1444 data below.
+
+owner = JIN
+controller = JIN
+add_core = JIN
+culture = jin
+religion = confucianism
+capital = "Changzhi"
+trade_goods = lumber
+hre = no
+base_tax = 6 
+base_production = 6
+base_manpower = 6
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,49 @@
+#B03 - Chichester
+government = theocracy
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was wessexian (accents are province modifiers now)
+capital = 7420 #Salisbury
+
+#Global Diplomatic Defaults
+historical_rival = A8Y # York / Synced to your active database tag
+historical_friend = LCA # Lancaster / Core southern royalist dynastic alignment partner
+
+#History
+1194.1.1 = {
+    # 1194 Threshold Calibration: Initializing the autonomous, high-prestige
+    # See of Chichester under your designated Bishopric standard (Rank 3).
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = church_of_england_bishopric_reform
+    government_rank = 3 # Bishopric Tier
+
+    historical_rival = B0L # London / Resistance against overbearing royal administrative centralization
+    historical_friend = ENG # Kingdom of England / Strategic crown anchor defense layer
+
+    monarch = {
+        name = "Herbert"
+        dynasty = "Poore"
+        birth_date = 1160.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1194.
+    historical_rival = A8Y # York / Continuous northern competitive powerhouse rival block
+    historical_friend = LCA # Lancaster / Strong mid-15th century court alignment with the Lancastrian Crown orbit
+
+    # Active historical Bishop of Chichester in November 1444: Adam Moleyns (Molyneux)
+    monarch = {
+        name = "Adam"
+        monarch_name = "Adam I"
+        dynasty = "Moleyns" # Prominent late-medieval court prelate, diplomat, and Clerk of the Council
+        birth_date = 1405.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 4 # Astute domestic manager who heavily expanded diocesan registries and architectural works
+        dip = 5 # Shrewd high-stakes negotiator deeply active within volatile Lancastrian state councils
+        mil = 2
+    }
+}

@@ -1,0 +1,20 @@
+#PGN - Pagan
+#VU 2026-10-28: Indochina 1215 tag
+government = monarchy
+add_government_reform = mandala_reform
+government_rank = 8
+primary_culture = burmese
+religion = buddhism
+technology_group = chinese
+capital = 2399
+
+#Htilominlo (r. 1211-1235), king of Pagan; builder of the Htilominlo temple. Lower Burma, Tenasserim and Arakan (tributary) under Pagan.
+1211.1.1 = {
+	monarch = {
+		name = "Htilominlo"
+		dynasty = "Pagan"
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+}

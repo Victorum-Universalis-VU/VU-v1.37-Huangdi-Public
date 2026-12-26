@@ -1,0 +1,42 @@
+#10159 - Oita (split from 1014, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oita"
+is_city = yes
+
+#Province Culture
+culture = honichi 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = livestock
+
+#Default
+owner = OTM
+controller = OTM
+add_core = OTM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+1444.11.11 = {
+	owner = ANM
+	controller = ANM
+	add_core = ANM
+	remove_core = OTM
+} # Sphinxy's VU China Alpha

@@ -1,0 +1,38 @@
+#1852 - Tokachi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Tokachi"
+
+#Province Culture
+culture = ainu
+
+#Province Religion
+religion = kamuy
+
+#Province Trade Goods
+trade_goods = whaling
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ANU
+controller = ANU
+add_core = ANU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+#Resources
+latent_trade_goods = {
+	coal
+}

@@ -1,0 +1,39 @@
+#10421 - Mong Mau (split from 2401, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Mau"
+is_city = yes
+
+#Province Culture
+culture = karen
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+#Default
+owner = MPA
+controller = MPA
+add_core = MPA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+1444.11.11 = {
+	owner = MUM
+	controller = MUM
+	add_core = MUM
+	remove_core = MPA
+	religion = nat_kadaw
+} # Sphinxy's VU China Alpha

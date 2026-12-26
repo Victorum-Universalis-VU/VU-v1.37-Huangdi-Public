@@ -1,0 +1,33 @@
+#3193 - Tropolje
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jajce"
+is_city = yes
+
+#Province Culture
+culture = bosnian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOS # Part of the Bosnian kingdom
+controller = BOS
+add_core = BOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 3 
+base_manpower = 2 

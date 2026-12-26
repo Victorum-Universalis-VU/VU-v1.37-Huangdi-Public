@@ -1,0 +1,85 @@
+estate_temple = {
+	icon = 1
+	
+	trigger = {
+		vu_has_chinese_estates = yes	#VU 2026-12: Korea uses its own estates
+	}
+	
+	# These scale with loyalty & power
+	country_modifier_happy = {
+		global_tax_modifier = 0.05
+		stability_cost_modifier = -0.1	
+        embracement_cost = -0.1
+		technology_cost = -0.05
+		global_autonomy = 0.01
+		yearly_corruption = 0.035
+		imperial_mandate = 0.01
+		meritocracy = 0.15
+		tolerance_own = 1
+	}
+	country_modifier_neutral = {
+		global_tax_modifier = 0.025
+		stability_cost_modifier = -0.05	
+        embracement_cost = -0.05	
+		global_autonomy = 0.03
+		meritocracy = 0.075
+		yearly_corruption = 0.075
+	}	
+	country_modifier_angry = {
+		global_tax_modifier = -0.10
+		stability_cost_modifier = 0.20
+		embracement_cost = 0.25
+		technology_cost = 0.10
+		tolerance_own = -1
+		global_autonomy = 0.05
+		yearly_corruption = 0.12
+		imperial_mandate = -0.02
+		meritocracy = -0.15
+		global_unrest = 2		
+	}
+
+	land_ownership_modifier = {
+		
+	}
+
+	province_independence_weight = {
+		factor = 1
+	}
+
+	# Influence modifiers
+	base_influence = 10
+	influence_modifier = {
+		desc = EST_VAL_OTHER_ESTATE_IN_POWER
+		trigger = {
+			OR = {
+				has_disaster = estate_nobility_disaster
+				has_disaster = estate_church_disaster
+				has_disaster = estate_brahmins_disaster
+				has_disaster = estate_jains_disaster
+			}
+		}	
+		influence = -40
+	}
+	
+	privileges = {
+	    estate_temple_land_rights
+	    estate_temple_administration_exemption_taxation
+		estate_temple_administration_public_upkeep_religious_institutions
+		estate_temple_administration_religious_donation
+		estate_temple_culture_veneration_ancestors
+		estate_temple_culture_confucian_repudiate_commerce
+		estate_temple_social_restrictions_of_ceremonial_goods
+		estate_temple_monopoly_of_incense
+		estate_temple_monopoly_of_jade
+		estate_temple_monopoly_of_books
+		estate_temple_monopoly_of_paper
+	}
+	
+	agendas = {
+		
+	}
+
+	color = { 206 108 5 }
+	
+	influence_from_dev_modifier = 1.0
+}

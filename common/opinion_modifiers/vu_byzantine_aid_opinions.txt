@@ -1,0 +1,33 @@
+# Victorum Universalis - Byzantine Financial Aid opinion modifiers
+# Diplomatic reactions to Byzantium's church-union / trade decisions in the 1444-1453 aid chain (events vu_byz_aid.*).
+# Replaces the AI draft's invalid "add_opinion = { who = X value = Y }" (CK3/Stellaris syntax) with proper EU4 opinion modifiers.
+
+vu_op_byz_submitted_to_rome = {
+	opinion = 100
+	yearly_decay = 3
+}
+
+vu_op_byz_friendly_latin = {
+	opinion = 60
+	yearly_decay = 3
+}
+
+vu_op_byz_partial_union = {
+	opinion = 30
+	yearly_decay = 3
+}
+
+vu_op_byz_rejected_rome = {
+	opinion = -100
+	yearly_decay = 3
+}
+
+vu_op_byz_betrayed_union = {
+	opinion = -80
+	yearly_decay = 5
+}
+
+vu_op_byz_trade_grant = {
+	opinion = 20
+	yearly_decay = 2
+}

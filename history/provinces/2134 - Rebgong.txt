@@ -1,0 +1,40 @@
+#2134 - Rebgong
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rebgong"
+is_city = yes
+
+#Province Culture
+culture = amdo
+
+#Province Religion
+religion = tantra
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAM
+controller = KAM
+add_core = KAM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+1444.11.11 = {
+	owner = ZHN
+	controller = ZHN
+	add_core = ZHN
+	remove_core = KAM
+} # VU revert to 1444 (Sphinxy China)

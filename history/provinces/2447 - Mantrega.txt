@@ -1,0 +1,38 @@
+#2447 - Matrega
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Matrega"
+is_city = yes
+
+#Province Culture
+culture = pontic_greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CIR
+controller = CIR
+add_core = CIR #VU 2026-10-23: Zichia/Circassia in 1215; Gazaria does not exist in 1215
+
+#Claimants
+add_core = CIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3
+base_manpower = 1
+
+1444.11.11 = { owner = GZR controller = GZR add_core = GZR remove_core = CIR } #VU 2026-10-23: Gazaria (Genoese) at the 1444 start

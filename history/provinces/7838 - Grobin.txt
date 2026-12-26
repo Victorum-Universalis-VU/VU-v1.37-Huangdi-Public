@@ -1,0 +1,33 @@
+#7838 - Grobin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Grobina"
+is_city = yes
+
+#Province Culture
+culture = curonian #Was latvian but changed by San Felipe on advice of Morsmessor
+
+#Province Religion
+religion = baltic_pagan_reformed	# Semigalian tribes were still pagan
+
+#Province Trade Goods
+trade_goods = amber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIV
+controller = LIV
+add_core = LIV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1			#Once perhaps the greatest center of Livonia, but it appears to have been devastated and not really recovered.
+base_manpower = 2

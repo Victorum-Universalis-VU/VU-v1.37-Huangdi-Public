@@ -1,0 +1,212 @@
+# Subject Policy Diplomatic Actions (evacuated from subject_diplomatic_actions.txt) - Panthera
+# Scoped to FROM = { is_subject_of = ROOT }, works on any subject religion, uses static event_modifiers - Panthera
+
+# Forbids non-tributary subject from converting province cultures and cancels active culture conversions - Panthera
+disallow_subject_to_convert_culture = {
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			NOT = { vu_is_voluntary_tributary_subject = yes }
+			NOT = { has_country_flag = subject_disallowed_to_convert_culture }
+		}
+	}
+	is_allowed = {
+		FROM = { NOT = { liberty_desire = 50 } }
+	}
+	on_accept = {
+		FROM = {
+			vu_policy_forbid_culture = yes
+		}
+	}
+	ai_will_do = { always = no }
+}
+
+# Re-enables province culture conversion for subject - Panthera
+allow_subject_to_convert_culture = {
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			has_country_flag = subject_disallowed_to_convert_culture
+		}
+	}
+	is_allowed = { always = yes }
+	on_accept = {
+		FROM = {
+			vu_policy_allow_culture = yes
+		}
+	}
+	ai_will_do = { always = no }
+}
+
+# Forbids Old-World non-tributary subject from colonizing, abandons unfinished colonies, and seizes finished colonial-region provinces - Panthera
+disallow_subject_to_colonize = {
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			NOT = { has_country_flag = subject_disallowed_to_colonize }
+			is_colonial_nation = no
+			is_former_colonial_nation = no
+			NOT = { vu_is_voluntary_tributary_subject = yes }
+			capital_scope = {
+				NOT = { vu_province_in_colonial_region = yes }
+			}
+		}
+	}
+	is_allowed = {
+		is_at_war = no
+		FROM = {
+			is_at_war = no
+			NOT = { liberty_desire = 50 }
+		}
+	}
+	on_accept = {
+		FROM = {
+			vu_policy_forbid_colonies = yes
+		}
+	}
+	ai_will_do = { always = no }
+}
+
+# Re-enables colonization for subject - Panthera
+allow_subject_to_colonize = {
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			has_country_flag = subject_disallowed_to_colonize
+		}
+	}
+	is_allowed = { always = yes }
+	on_accept = {
+		FROM = {
+			vu_policy_allow_colonies = yes
+		}
+	}
+	ai_will_do = { always = no }
+}
+
+# Forbids Colonial Nations, Tributaries, Beyliks, and other autonomous subjects from declaring independent wars - Panthera
+disallow_subject_to_declare_war = {
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			NOT = { has_country_flag = subject_disallowed_to_declare_war }
+			NOT = { vu_is_war_locked_subject = yes }
+		}
+	}
+	is_allowed = {
+		FROM = {
+			is_at_war = no
+			NOT = { liberty_desire = 50 }
+		}
+	}
+	on_accept = {
+		FROM = {
+			vu_policy_forbid_wars = yes
+		}
+	}
+	ai_will_do = { always = no }
+}
+
+# Restores subject's right to declare independent wars - Panthera
+allow_subject_to_declare_war = {
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			has_country_flag = subject_disallowed_to_declare_war
+		}
+	}
+	is_allowed = { always = yes }
+	on_accept = {
+		FROM = {
+			vu_policy_allow_wars = yes
+		}
+	}
+	ai_will_do = { always = no }
+}
+
+# Permits non-colonial, non-tributary subject to form new nations via decision - Panthera
+allow_subject_to_form_nation = {
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			is_colonial_nation = no
+			NOT = { vu_is_voluntary_tributary_subject = yes }
+			NOT = { has_country_flag = subject_allowed_to_form_nation }
+		}
+	}
+	is_allowed = {
+		FROM = { NOT = { liberty_desire = 50 } }
+	}
+	on_accept = {
+		FROM = {
+			vu_policy_allow_forming = yes
+		}
+	}
+	ai_will_do = { always = no }
+}
+
+# Revokes subject permission to form new nations - Panthera
+disallow_subject_to_form_nation = {
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			has_country_flag = subject_allowed_to_form_nation
+		}
+	}
+	is_allowed = { always = yes }
+	on_accept = {
+		FROM = {
+			vu_policy_forbid_forming = yes
+		}
+	}
+	ai_will_do = { always = no }
+}
+
+# Purchase Subject Province from any non-tributary subject via dynamic province-selection event - Panthera
+vu_buy_subject_land = {
+	category = influence
+	require_acceptance = no
+	is_visible = {
+		ai = no
+		is_subject = no
+		FROM = {
+			is_subject_of = ROOT
+			NOT = { vu_is_voluntary_tributary_subject = yes }
+		}
+	}
+	is_allowed = {
+		is_at_war = no
+		treasury = 1000
+		dip_power = 25
+		FROM = {
+			is_at_war = no
+			num_of_cities = 2
+			NOT = { liberty_desire = 50 }
+			has_opinion = { who = ROOT value = 50 }
+		}
+	}
+	on_accept = {
+		FROM = {
+			save_event_target_as = vu_buy_land_subject
+			every_owned_province = { clr_province_flag = vu_buy_land_prov_picked }
+		}
+		country_event = { id = vu_subject_policy_events.1 }
+	}
+	ai_will_do = { always = no }
+}

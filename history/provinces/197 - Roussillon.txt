@@ -1,0 +1,64 @@
+#197 - Roussillon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Perpignan"
+is_city = yes
+
+#Province Culture
+culture = catalan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MJO
+controller = MJO
+add_core = MJO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = ARA controller = ARA add_core = ARA } # Crown of Aragon; Kingdom of Majorca not created until 1231
+1412.6.29 = {
+	revolt = {
+		type = pretender_rebels
+		size = 1
+		leader = "Jaume d'Urgell"
+	}
+	controller = REB
+}
+# Jaime de Urgell Uprising
+1444.11.11 = {
+	owner = CAT
+	controller = CAT
+	add_core = CAT
+	add_core = ARA
+    remove_core = MJO
+}
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ARA
+}

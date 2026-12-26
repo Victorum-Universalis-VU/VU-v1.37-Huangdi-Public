@@ -1,0 +1,24 @@
+#CIL - Cilicia
+government = monarchy
+add_government_reform = vu_unlocked_eue_kingdom_reform
+government_rank = 8 #Kingdom - Leo I was crowned King of Armenian Cilicia in 1198
+primary_culture = cilician
+religion = catholic					# Close ties with crusaders and relations with the pope
+technology_group = eastern
+capital = 5138						# Provinces encompassing Sis
+
+#History by DM
+1215.5.3= {
+	monarch = {
+		name = "Leon I"
+		#monarch_name = "Leo I the Great"
+		dynasty = "Rupenid"
+		birth_date = 1150.1.1
+		death_date = 1219.5.1
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+	# Leo I the Great (Leon I), King of Armenian Cilicia 1198-1219
+	# Transformed Cilicia into a kingdom; navigated between Crusaders, Byzantines, and Muslims
+}

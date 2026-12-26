@@ -1,0 +1,122 @@
+#MCT - Mortain
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 7985 #Mortain
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Critical Norman border marcher county recently seized by the Capetian crown forces
+    historical_rival = ANG #County of Angoulême / Volatile western Anglo-French marcher rival
+    historical_rival = EVX #County of Évreux / Competitive neighboring northern Norman comtal rival
+    historical_friend = FRA #Kingdom of France / Sovereign Capetian liege and primary backer
+
+    #Ruler: Renaud I (Renaud de Dammartin, Count of Mortain and Boulogne, a highly controversial baron)
+    monarch = {
+        name = "Renaud"
+        monarch_name = "Renaud I"
+        dynasty = "de Dammartin"
+        birth_date = 1165.1.1
+        adm = 3 #Focused on extracting high transit tolls along the rugged Avranchin border tracks
+        dip = 4 #Shrewd high-stakes political schemer who shifted alliances between England and France
+        mil = 4 #Hardened veteran commander who fought aggressively across Flanders and Normandy landscapes
+    }
+
+    #Queen Consort: Ida de Boulogne (Bringing massive northern French territorial wealth and comtal titles)
+    queen = {
+        country_of_origin = FRA
+        name = "Ida"
+        dynasty = "de Lorraine"
+        birth_date = 1160.1.1
+        death_date = 1216.4.21
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Matilda (Matilda of Dammartin, Countess of Mortain and future Queen Consort of Portugal)
+    heir = {
+        name = "Matilda"
+        monarch_name = "Matilda I"
+        dynasty = "de Dammartin"
+        birth_date = 1202.1.1
+        death_date = 1259.1.1
+        claim = 100
+        female = yes
+        adm = 4 #Highly capable administrative manager who expertly ran her sprawling comtal estates
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Renaud de Dammartin personally commanding the frontline western Norman border garrisons
+    leader = {
+        name = "Renaud de Dammartin"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician expert in rapid ambush and frontier border skirmishing
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Deeply embroiled in the endgame of the Hundred Years' War as an essential bastion to lower Normandy
+    historical_rival = ENG #Kingdom of England / Focused entirely on purging English Gascon garrisons
+    historical_friend = FRA #Kingdom of France / Core alignment with the royal Valois-Anjou core lines
+
+    #Ruler: Louis I (Louis of Anjou, Count of Mortain, anchoring the high-prestige royal bloodlines)
+    monarch = {
+        name = "Louis"
+        monarch_name = "Louis I"
+        dynasty = "d'Anjou"
+        birth_date = 1427.10.15
+        adm = 4 #Astute administrator who consolidated war-torn comtal revenues and registries
+        dip = 4 #Highly connected court prince who bound his house securely to the core French council
+        mil = 3 #Experienced soldier who heavily fortified the formidable rocky cliffs of Mortain Castle
+    }
+
+    #Queen Consort: Yolanda of Aragon (Bringing immense wealth and high court diplomatic leverage)
+    queen = {
+        country_of_origin = FRA
+        name = "Yolanda"
+        dynasty = "Trastamara"
+        birth_date = 1420.1.1
+        death_date = 1472.4.3
+        female = yes
+        adm = 4 #Shrewd political strategist who expertly financed major anti-English military campaigns
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: Charles (Charles of Anjou, the future Count of Mortain and Maine, a rising young star)
+    heir = {
+        name = "Charles"
+        monarch_name = "Charles I"
+        dynasty = "d'Anjou"
+        birth_date = 1436.1.1
+        death_date = 1481.12.11
+        claim = 95
+        adm = 3
+        dip = 4 #Respected negotiator trained in high-tier royal court jurisprudential arbitrations
+        mil = 4 #Capable young military commander veteran in leading elite frontline troops
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced local marcher warden commissioned to protect the critical Avranchin hill passes
+    leader = {
+        name = "Mortain Castle Warden"
+        type = general
+        manuever = 4 #Excellent operational navigation through local rugged cliffs, gorges, and dense woods
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

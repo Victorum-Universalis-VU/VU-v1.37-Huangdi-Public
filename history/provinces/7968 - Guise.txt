@@ -1,0 +1,37 @@
+#7968 - Guise
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Guise"
+is_city = yes
+
+#Province Culture
+culture = picard_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRO
+controller = PRO
+add_core = PRO
+
+#Claimants
+add_core = ENG
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2

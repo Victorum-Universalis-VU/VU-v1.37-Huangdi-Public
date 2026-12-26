@@ -1,0 +1,84 @@
+##########################################################################################
+# VU 2026-10-28 - MOLUCCAS 1215: later polities are founded by event (Debatable Lands pattern).
+# .1 = notice to the new polity (visible). .10+ = hidden founding events, scheduled once at a 1215 start
+# by vu_schedule_moluccan_polities. A founding only takes land that is still EMPTY.
+##########################################################################################
+namespace = vu_mol_spawn
+
+country_event = {
+	id = vu_mol_spawn.1
+	title = vu_mol_spawn.1.t
+	desc = { trigger = { tag = TER } desc = vu_mol_spawn.1.d_TER }
+	desc = { trigger = { tag = TID } desc = vu_mol_spawn.1.d_TID }
+	picture = { trigger = { tag = TER } picture = VU_MOL_TER_FOUNDED_eventPicture }
+	picture = { trigger = { tag = TID } picture = VU_MOL_TID_FOUNDED_eventPicture }
+	is_triggered_only = yes
+
+	option = {
+		name = vu_mol_spawn.1.a
+	}
+}
+
+province_event = { #TER founded 1257.1.1
+	id = vu_mol_spawn.10
+	title = vu_mol_spawn.10.t
+	desc = vu_mol_spawn.10.d
+	picture = VU_MOL_TER_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_mol_spawn.1
+
+	trigger = {
+		NOT = { exists = TER }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_mol_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 649 province_id = 8633 province_id = 8635 }
+			}
+			change_native_size = -100
+			add_core = TER
+			cede_province = TER
+		}
+		TER = {
+			change_religion = animism #Islam comes with Zainal Abidin in the 1470s-80s
+			add_government_reform = vu_momole_and_kolano_system_reform
+			country_event = { id = vu_mol_spawn.1 }
+		}
+	}
+}
+
+province_event = { #TID founded 1300.1.1
+	id = vu_mol_spawn.11
+	title = vu_mol_spawn.10.t
+	desc = vu_mol_spawn.10.d
+	picture = VU_MOL_TID_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_mol_spawn.1
+
+	trigger = {
+		NOT = { exists = TID }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_mol_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 650 province_id = 8544 }
+			}
+			change_native_size = -100
+			add_core = TID
+			cede_province = TID
+		}
+		TID = {
+			change_religion = animism
+			country_event = { id = vu_mol_spawn.1 }
+		}
+	}
+}
+

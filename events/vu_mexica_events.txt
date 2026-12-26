@@ -1,0 +1,222 @@
+namespace = vu_mexica
+# The rise of the Mexica, for games that start before the Aztec Empire exists (1215). By VU.
+# 1. Founding of Tenochtitlan (~1325) - 2. Acamapichtli: the Mexica kingdom (~1376) -
+# 3. The Tepanec War (~1428) - 4. The Triple Alliance.
+# Every step stands down if the Aztec Empire already exists (e.g. a player formed it with 'Found the Triple Alliance').
+
+# The Founding of Tenochtitlan
+country_event = {
+	id = vu_mexica.1
+	title = vu_mexica.1.t
+	desc = vu_mexica.1.d
+	picture = VU_MEXICA_FOUNDING_OF_TENOCHTITLAN_eventPicture
+	goto = 852
+
+	trigger = {
+		owns = 852
+		is_year = 1320
+		NOT = { has_global_flag = vu_tenochtitlan_founded }
+		NOT = { exists = AZT }
+	}
+
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = vu_tenochtitlan_founded
+		}
+	}
+
+	option = {
+		name = vu_mexica.1.a #Let them settle on the island
+		ai_chance = { factor = 70 }
+		852 = {
+			add_province_modifier = {
+				name = vu_mexica_settlers
+				duration = -1
+			}
+		}
+	}
+	option = {
+		name = vu_mexica.1.b #Drive them into the marshes
+		ai_chance = { factor = 30 }
+		add_prestige = 5
+		set_global_flag = vu_mexica_spurned
+	}
+}
+
+# Acamapichtli - the Mexica take a king of the Culhua royal line
+country_event = {
+	id = vu_mexica.2
+	title = vu_mexica.2.t
+	desc = vu_mexica.2.d
+	picture = VU_MEXICA_ACAMAPICHTLI_eventPicture
+	goto = 852
+
+	trigger = {
+		owns = 852
+		has_global_flag = vu_tenochtitlan_founded
+		had_global_flag = { flag = vu_tenochtitlan_founded days = 18250 }
+		NOT = { has_global_flag = vu_mexica_kingdom }
+		NOT = { exists = AZT }
+	}
+
+	mean_time_to_happen = {
+		months = 36
+		modifier = {
+			factor = 0.5
+			has_global_flag = vu_mexica_spurned
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = vu_mexica_kingdom
+			852 = {
+				add_core = AZT
+				remove_province_modifier = vu_mexica_settlers
+			}
+		}
+	}
+
+	option = {
+		name = vu_mexica.2.a #Recognise Acamapichtli
+		ai_chance = { factor = 80 }
+		if = {
+			limit = { num_of_cities = 2 }
+			release = AZT
+			custom_tooltip = vu_mexica.2.a.tt_release
+		}
+		else = {
+			custom_tooltip = vu_mexica.2.a.tt_tag
+			change_tag = AZT
+			set_capital = 852
+		}
+		if = {
+			limit = {
+				exists = AZC
+				NOT = { tag = AZC }
+			}
+			AZC = {
+				create_subject = {
+					subject_type = vu_aztec_lordship_subject
+					subject = AZT
+				}
+			}
+		}
+	}
+	option = {
+		name = vu_mexica.2.b #No new kingdom on our lands
+		ai_chance = { factor = 20 }
+		add_prestige = 5
+		852 = {
+			spawn_rebels = {
+				type = nationalist_rebels
+				size = 2
+			}
+		}
+	}
+}
+
+# The Tepanec War - the Mexica and Texcoco rise against their Tepanec overlord
+country_event = {
+	id = vu_mexica.3
+	title = vu_mexica.3.t
+	desc = vu_mexica.3.d
+	picture = VU_MEXICA_TEPANEC_WAR_eventPicture
+
+	trigger = {
+		tag = AZT
+		is_subject = yes
+		is_at_war = no
+		has_global_flag = vu_mexica_kingdom
+		had_global_flag = { flag = vu_mexica_kingdom days = 18250 }
+		NOT = { has_global_flag = vu_triple_alliance }
+		OR = { NOT = { has_country_flag = vu_mexica_bide } had_country_flag = { flag = vu_mexica_bide days = 3650 } }
+	}
+
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	option = {
+		name = vu_mexica.3.a #Rise against Azcapotzalco!
+		ai_chance = { factor = 80 }
+		overlord = {
+			save_event_target_as = vu_mexica_overlord
+		}
+		declare_war_with_cb = {
+			who = event_target:vu_mexica_overlord
+			casus_belli = cb_independence_war
+		}
+		if = {
+			limit = {
+				exists = TXC
+				TXC = {
+					is_subject = no
+					NOT = { war_with = ROOT }
+				}
+			}
+			TXC = {
+				create_alliance = ROOT
+				join_all_offensive_wars_of = ROOT
+			}
+		}
+		if = {
+			limit = {
+				4570 = { owned_by = event_target:vu_mexica_overlord }
+			}
+			4570 = { add_core = TXC }
+		}
+	}
+	option = {
+		name = vu_mexica.3.b #Bide our time
+		ai_chance = { factor = 20 }
+		add_prestige = -10
+		set_country_flag = vu_mexica_bide
+	}
+}
+
+# The Triple Alliance
+country_event = {
+	id = vu_mexica.4
+	title = vu_mexica.4.t
+	desc = vu_mexica.4.d
+	picture = VU_MEXICA_TRIPLE_ALLIANCE_eventPicture
+
+	trigger = {
+		tag = AZT
+		is_subject = no
+		is_at_war = no
+		owns = 852
+		has_global_flag = vu_mexica_kingdom
+		NOT = { has_global_flag = vu_triple_alliance }
+		OR = {
+			owns = 4571
+			NOT = { exists = AZC }
+			AZC = { is_subject_of = ROOT }
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 6
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = vu_triple_alliance
+		}
+	}
+
+	option = {
+		name = vu_mexica.4.a #Tenochtitlan, Texcoco and Tlacopan
+		vu_mexica_make_partners = yes
+		add_prestige = 20
+		if = {
+			limit = { NOT = { government_rank = 6 } }
+			set_government_rank = 6
+		}
+	}
+}

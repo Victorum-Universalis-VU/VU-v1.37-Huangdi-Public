@@ -1,0 +1,51 @@
+#7245 - Dubrovytsia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dubrovytsia"
+is_city = yes
+
+#Province Culture
+culture = polesian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = tar
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIR
+controller = KIR
+add_core = KIR 
+
+#Claimants
+add_core = SLT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 15
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.1.11 = {
+	owner = LIT
+	controller = LIT
+	add_core = LIT
+	remove_core = KIR
+}

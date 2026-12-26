@@ -1,0 +1,121 @@
+#CLT - Clan Stuart
+government = monarchy
+add_government_reform = vu_lowland_clan_reform
+government_rank = 1 #Clan
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = lowland_scottish
+capital = 3438 #Renfrewshire / High Steward Core Base
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce competition over Western Lowland lands and the strategic Clyde estuary
+    historical_rival = GWY #Clan Galloway / Competitive western Celtic lordship friction
+    historical_rival = CGR #Clan Graham / Stirlingshire rival blocking central access
+    historical_friend = SCO #Kingdom of Scotland / Hereditary High Stewards and direct royal defenders
+
+    #Ruler: Walter I (Walter Stewart, 3rd High Steward of Scotland, anchoring the early family power base)
+    monarch = {
+        name = "Walter"
+        monarch_name = "Walter I"
+        dynasty = "Stewart"
+        birth_date = 1180.1.1
+        adm = 4 #Shrewd administrative lord who expanded the clan's vast western estates and legal charters
+        dip = 4 #Shrewd court negotiator who served as Justiciar of Scotia to manage kingdom laws
+        mil = 3 #Capable marsh commander focused on guarding the approaches to the Clyde valley
+    }
+
+    #Queen Consort: Beatrix of Angus (Bringing vital high-tier Gaelic comtal alliances to the line)
+    queen = {
+        country_of_origin = SCO
+        name = "Beatrix"
+        dynasty = "of Angus"
+        birth_date = 1190.4.15
+        death_date = 1248.9.22
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Alexander (The future 4th High Steward of Scotland, brilliant young strategist)
+    heir = {
+        name = "Alexander"
+        monarch_name = "Alexander I"
+        dynasty = "Stewart"
+        birth_date = 1214.1.1
+        death_date = 1283.4.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 4 #Trained extensively to command frontline forces against Norwegian Western Isles raiding fleets
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Walter Stewart personally commanding the western comtal border defense arrays
+    leader = {
+        name = "Walter Stewart"
+        type = general
+        manuever = 4 #Superb mobility through local western wetlands, bogs, and coastal estuaries
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the royal consolidation of the senior branch and cadet remnant holdings
+    historical_rival = ENG #Kingdom of England / Hardline focus to block northern English advances
+    historical_friend = SCO #Kingdom of Scotland
+
+    #Ruler: Robert I (Robert Stewart, Lord of Lorn and Innermeath, navigating late-medieval noble shifts)
+    monarch = {
+        name = "Robert"
+        monarch_name = "Robert I"
+        dynasty = "Stewart"
+        birth_date = 1398.5.20
+        adm = 4 #Astute domestic manager who consolidated fractured family lordships and custom houses
+        dip = 3 #Capable court negotiator who successfully navigated complex royal council internal factions
+        mil = 3 #Relied heavily on fortified stone keeps and traditional western highland border wardens
+    }
+
+    #Queen Consort: Margaret Stewart of Albany (Strategic alliance with the premier royal cadet line)
+    queen = {
+        country_of_origin = SCO
+        name = "Margaret"
+        dynasty = "Stewart"
+        birth_date = 1406.1.1
+        death_date = 1464.12.15
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: John (The future John Stewart, 1st Lord Innermeath, ensuring stable lineage continuity)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "Stewart"
+        birth_date = 1424.2.14
+        death_date = 1489.4.26
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier kingdom legal arbitrations
+        mil = 4 #Trained extensively in leading elite frontline troops and local clan bonds
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced western march captain commissioned to safeguard the critical Clyde path corridors
+    leader = {
+        name = "Renfrew Clan Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Capable vanguard shock tactics officer seasoned by intense local march skirmishing
+        siege = 2
+    }
+}

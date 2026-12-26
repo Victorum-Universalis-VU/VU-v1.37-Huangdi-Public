@@ -1,0 +1,103 @@
+# Flavorful Colonization - Decisions - Panthera
+
+country_decisions = {
+	# War decision to completely eradicate a fragile Colonial Nation when all provinces are occupied with troops - Panthera
+	vu_eradicate_colonial_nation = {
+		major = yes
+		potential = {
+			is_at_war = yes
+			any_country = {
+				war_with = ROOT
+				is_colonial_nation = yes
+				OR = {
+					NOT = { total_development = 61 }
+					NOT = { num_of_cities = 11 }
+				}
+			}
+		}
+
+		allow = {
+			mil_power = 50
+			any_country = {
+				war_with = ROOT
+				is_colonial_nation = yes
+				OR = {
+					NOT = { total_development = 61 }
+					NOT = { num_of_cities = 11 }
+				}
+				NOT = { army_size = 1 }
+				all_owned_province = {
+					controlled_by = ROOT
+					num_of_units_in_province = {
+						who = ROOT
+						amount = 1
+					}
+				}
+			}
+		}
+
+		effect = {
+			add_mil_power = -50
+			add_prestige = 15
+			random_country = {
+				limit = {
+					war_with = ROOT
+					is_colonial_nation = yes
+					OR = {
+						NOT = { total_development = 61 }
+						NOT = { num_of_cities = 11 }
+					}
+					NOT = { army_size = 1 }
+					all_owned_province = {
+						controlled_by = ROOT
+						num_of_units_in_province = {
+							who = ROOT
+							amount = 1
+						}
+					}
+				}
+				overlord = {
+					save_event_target_as = vu_eradicated_cn_overlord
+				}
+				every_owned_province = {
+					add_devastation = 100
+					remove_core = PREV
+					cede_province = ---
+				}
+			}
+			if = {
+				limit = { has_saved_event_target = vu_eradicated_cn_overlord }
+				event_target:vu_eradicated_cn_overlord = {
+					remove_country_modifier = vu_colonial_trauma_1
+					remove_country_modifier = vu_colonial_trauma_2
+					remove_country_modifier = vu_colonial_trauma_3
+					add_country_modifier = {
+						name = vu_colonial_trauma_3
+						duration = 5475
+					}
+					add_opinion = {
+						who = ROOT
+						modifier = vu_op_eradicated_colony
+					}
+					country_event = { id = vu_flavorful_colonization.2 }
+				}
+				every_country = {
+					limit = {
+						is_colonial_nation = no
+						num_of_colonies = 1
+						NOT = { tag = ROOT }
+						NOT = { tag = event_target:vu_eradicated_cn_overlord }
+					}
+					add_opinion = {
+						who = ROOT
+						modifier = vu_op_colonial_outrage
+					}
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

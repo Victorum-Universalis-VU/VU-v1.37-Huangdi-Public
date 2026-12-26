@@ -1,0 +1,34 @@
+#5777 - Mollala
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Molala"			#including the Cacades as well as the Blue mountains... we know Numic peoples only settled this area semi-recently. All this is obviously rampant speculation. In the meantime, prentending the Molala moved here a couple centuries early.
+
+#Province Culture
+culture = plateau_penutian			#After almost a whole day of dedicated searching I could determine only that the Molala (various spellings) likely moved to this area from the SW Columbia Plateau in the 17th or 18th century, but absolutely nothing on who preceeded them. Smart money would be on another 
+
+#Province Religion
+religion = totemism 			#Penutian group, probably Klamath-Modoc, Plateau Penutian group, or possibly Kalapuyan, but impossible to say. Similarities between Cayuse and Molalla could even be explained by the Molalla mixing with Proto-Cayuse relatives, who could have plausibly occupied a range 
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 1 
+native_hostileness = 3 

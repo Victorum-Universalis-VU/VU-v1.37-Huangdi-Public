@@ -1,0 +1,19 @@
+# 9907 - PROV9907
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2069; reverts to Sphinxy's 1444 data below.
+
+owner = KMN
+controller = KMN
+add_core = KMN
+culture = pahari
+religion = hinduism
+capital = ""
+trade_goods = carpet
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 6
+is_city = yes
+
+1444.11.11 = {
+	culture = kumauni
+} # VU revert to 1444 (Sphinxy China)

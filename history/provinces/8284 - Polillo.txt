@@ -1,0 +1,37 @@
+#8284 - Polillo
+
+#Polillo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Polillo"
+is_city = yes
+
+#Province Culture
+culture = filipino
+
+#Province Religion
+religion = arao
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = PUL
+owner = PUL
+controller = PUL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 2 
+
+#Ferdinand Magellan

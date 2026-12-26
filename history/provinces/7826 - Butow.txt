@@ -1,0 +1,58 @@
+#7826 - Bütow
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bütow"
+is_city = yes
+
+#Province Culture
+culture = kashubian_culture # at 1444 was major population of the town and remained center of polish resistance against germanization
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POL
+controller = POL
+add_core = POL
+
+#Claimants
+add_core = POM
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PML controller = PML add_core = PML }
+
+1295.1.1 = {
+	owner = STP
+	controller = STP
+	add_core = STP
+	remove_core = POL
+	remove_core = PML
+}	#Barnim II of Pomerania dies, killed by the husband of a woman he seduced. Pomerania fractures.
+1329.1.1 = {
+	owner = TEU
+	controller = TEU
+	add_core = TEU
+	remove_core = STP
+	remove_core = POM
+	hre = no
+	base_manpower = 2 
+}	#Teutonic Order purchases the region

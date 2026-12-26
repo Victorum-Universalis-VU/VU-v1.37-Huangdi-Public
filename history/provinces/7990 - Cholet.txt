@@ -1,0 +1,46 @@
+#7990 - Cholet
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cholet"
+is_city = yes
+
+#Province Culture
+culture = angevin_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = ENG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = ANJ 
+	controller = ANJ 
+	add_core = ANJ
+	add_core = PRO 
+} # Anjou is appanage of the French Kingdom - By San Felipe

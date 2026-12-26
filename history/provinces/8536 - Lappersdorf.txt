@@ -1,0 +1,49 @@
+#8536 - Lappersdorf
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lappersdorf"
+is_city = yes
+
+#Province Culture
+culture = bavarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PBR
+controller = PBR
+add_core = PBR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Minority Groups
+add_permanent_province_modifier = {
+    name = jewish_population 
+    duration = -1
+}

@@ -1,0 +1,33 @@
+#5681 - Vorotynsk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vorotynsk"
+is_city = yes
+
+#Province Culture
+culture = ryazanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VTN
+controller = VTN
+add_core = VTN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 1 

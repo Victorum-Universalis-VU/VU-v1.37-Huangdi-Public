@@ -1,0 +1,43 @@
+#1158 - Lac
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bol"
+is_city = yes
+
+#Province Culture
+culture = kanuri
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = books #Producer of paper and exporter of Qurans throughout the Islamic world.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = YAO
+controller = YAO
+add_core = YAO
+
+#Claimants
+add_core = KBO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 6 
+base_production = 6
+
+#Commerce
+center_of_trade = 2
+
+# Sayfawa Kanem before the later Bulala takeover.
+1215.5.3 = { owner = KBO controller = KBO add_core = KBO remove_core = YAO }
+1444.11.11 = { owner = YAO controller = YAO add_core = YAO } # Preserve the existing late bookmark

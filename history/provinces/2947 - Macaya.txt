@@ -1,0 +1,36 @@
+#2947 - Macaya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Macaya"
+
+#Province Culture
+culture = aimara
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = maize
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CLA
+controller = CLA
+add_core = CLA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1

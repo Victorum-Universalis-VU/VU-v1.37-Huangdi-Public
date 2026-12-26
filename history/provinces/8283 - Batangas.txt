@@ -1,0 +1,59 @@
+#8283 - Batangas
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Batangas"
+
+#Province Culture
+culture = filipino #VU 2026-10-29: was mangyan - Batangas/Cavite are Tagalog country; the Mangyan live on Mindoro
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = seafood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: uncolonised - no polity is recorded here yet; its later state is founded by event - VU 2026-10-28)
+
+#Claimants
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Natural Wonders
+add_permanent_province_modifier = {
+	name = mt_taal_modifier
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+
+#Native Inhabitants (VU 2026-10-28: 1215 - stateless barangays)
+native_size = 60
+native_ferocity = 2
+native_hostileness = 4
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of the Philippines in 1215) =====
+1444.11.11 = {
+	is_city = yes
+	owner = MNA
+	controller = MNA
+	add_core = MNA
+	add_core = MA1
+}

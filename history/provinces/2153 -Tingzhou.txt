@@ -1,0 +1,49 @@
+#2153 - Tingzhou
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tingzhou"
+is_city = yes
+
+#Province Culture
+culture = she
+
+#Province Religion
+religion = wuism
+
+#Province Trade Goods
+trade_goods = gunpowder
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Claimants
+add_core = MIN
+add_core = NNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = MIN
+	remove_core = NNG
+	remove_core = SNG
+} # VU revert to 1444 - DM

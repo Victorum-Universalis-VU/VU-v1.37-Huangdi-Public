@@ -1,0 +1,39 @@
+#2265 - Liptako
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Dori"
+
+#Province Culture
+culture = mossi
+
+#Province Religion
+religion = maa_ngala #Fetishism
+
+#Province Trade Goods
+trade_goods = elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = YAT
+controller = YAT
+add_core = YAT
+
+#Claimants
+add_core = ZND
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1

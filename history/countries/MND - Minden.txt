@@ -1,0 +1,127 @@
+#MND - Minden
+government = theocracy
+add_government_reform = church_of_germany_bishopric_reform
+government_rank = 4 #Prince-Bishopric
+primary_culture = lower_saxon
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 3202
+fixed_capital = 3202
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR MND
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Severe Westphalian border compression and intense conflicts over Weser river toll stations
+    historical_rival = OSN #Prince-Bishopric of Osnabrück / Core western competitive ecclesiastical rival
+    historical_rival = BRU #Brunswick / Encroaching expansionist Welf dynastic powerhouse block
+    historical_friend = MUN #Prince-Bishopric of Münster / Crucial neighboring Westphalian church ally
+
+    #Ruler: Thietmar I (Thietmar von Minden, Prince-Bishop of Minden, consolidating the see's lands)
+    monarch = {
+        name = "Thietmar"
+        monarch_name = "Thietmar I"
+        dynasty = "von Minden"
+        birth_date = 1170.1.1
+        adm = 4 #Astute administrator who systematically expanded the see's urban properties and libraries
+        dip = 4 #Capable diplomat who successfully defended Minden's imperial immediacy rights
+        mil = 3 #Relied heavily on well-fortified stone river walls to secure the Weser crossing
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE PRINCE-BISHOPRIC SEE]
+    queen = {
+        country_of_origin = MND
+        name = "Gisela"
+        dynasty = "Monastic Guild"
+        birth_date = 1180.1.1
+        death_date = 1240.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Wilhelm (Wilhelm von Diepholz, groomed canonical clerk and future high church successor)
+    heir = {
+        name = "Wilhelm"
+        monarch_name = "Wilhelm I"
+        dynasty = "von Diepholz"
+        birth_date = 1198.3.12
+        death_date = 1242.4.2
+        claim = 100
+        adm = 3
+        dip = 4 #Capable legal manager expanding the see's regional property registries
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #The Episcopal Bailiff commissioned to handle municipal security across the Weser approaches
+    leader = {
+        name = "Minden River Warden"
+        type = general
+        manuever = 4 #Superb tactical knowledge of local swampy riverbanks and sandbar crossings
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned closer to the high-stakes Northwest German regional trade conflicts
+    historical_rival = OSN #Prince-Bishopric of Osnabrück / Continuous high friction over Westphalian borders
+    historical_friend = MUN #Prince-Bishopric of Münster / Traditional high-tier Westphalian defensive anchor
+
+    #Ruler: Albrecht I (Albrecht von Hoya, Prince-Bishop of Minden, ruling during internal civic crises)
+    monarch = {
+        name = "Albrecht"
+        monarch_name = "Albrecht I"
+        dynasty = "von Hoya"
+        birth_date = 1406.3.15
+        adm = 4 #Astute domestic manager who expanded state revenue registries despite urban guild friction
+        dip = 3 #Capable court negotiator who fiercely defended the see's ancestral privileges within the HRE
+        mil = 4 #Experienced marcher marshal veteran who heavily modernized the city's stone bastions
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR THEOCRATIC PRINCE-BISHOPRIC LAYOUT]
+    queen = {
+        country_of_origin = MND
+        name = "Elisabeth"
+        dynasty = "Monastic Guild"
+        birth_date = 1410.1.1
+        death_date = 1470.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Heinrich (Heinrich von Schomburg, rising ecclesiastical clerk and structural successor)
+    heir = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Schomburg"
+        birth_date = 1422.11.1
+        death_date = 1466.1.14
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in regional circle jurisprudence
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced secular field captain contracted to safeguard the critical Weser trade corridors
+    leader = {
+        name = "Weser Frontier Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Capable vanguard officer trained to break enemy river blockades and ambushes
+        siege = 2
+    }
+}
+

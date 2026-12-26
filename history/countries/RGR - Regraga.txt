@@ -1,0 +1,21 @@
+#RGR - Regraga
+government = monarchy
+add_government_reform = unlocked_islamic_emirate_reform
+government_rank = 5 #Emirate
+technology_group = muslim
+primary_culture = shilha
+religion = sunni
+capital = 2470			#Haha
+fixed_capital = 2470
+religious_school = maliki_school
+
+#History by DM
+1441.11.1 = {
+    monarch = {
+        name = "Wattasid Viziers"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}

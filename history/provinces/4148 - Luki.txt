@@ -1,0 +1,38 @@
+#4148 - Velikiye Luki
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Velikiye Luki"
+is_city = yes
+
+#Province Culture
+culture = novgorodian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = cloth			#generic developed trade good. Rich trading area with potential for growth 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOV
+controller = NOV
+add_core = NOV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 3 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50			#Appears to be co-owned between Novgorod and Lithuania from 1406, but was mostly ethnically and culturaly tied to Novgorod. Calling it Novgorod ownership with high autonomy.

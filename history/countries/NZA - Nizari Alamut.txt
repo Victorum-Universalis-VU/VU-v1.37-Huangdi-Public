@@ -1,0 +1,14 @@
+government = monarchy
+add_government_reform = iqta
+government_rank = 5
+primary_culture = mazandarani
+religion = sunni
+technology_group = persian_tech_group
+unit_type = muslim
+capital = 3688
+fixed_capital = 3688
+
+# Hasan III publicly professed Sunni Islam in his reign; province religion is unchanged.
+1215.5.3 = { monarch = { name = "Jalal al-Din Hasan III" dynasty = "Nizari" adm = 3 dip = 3 mil = 3 } }
+1221.12.31 = { religion = shiite monarch = { name = "Ala al-Din Muhammad III" dynasty = "Nizari" adm = 3 dip = 3 mil = 3 } } # Day approximated
+1255.12.31 = { monarch = { name = "Rukn al-Din Khurshah" dynasty = "Nizari" adm = 3 dip = 3 mil = 3 } } # Day approximated

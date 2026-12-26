@@ -1,0 +1,267 @@
+ming_agency_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 8
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		imperial_agency = {
+			show_before_interactions = yes
+			gui = ming_agency_gov_mech
+			max = 100
+			min = 0
+			base_monthly_growth = 0
+			scaled_modifier = {
+				modifier = {
+					administrative_efficiency = 0.05
+					all_power_cost = -0.05
+					governing_capacity_modifier = 0.2
+					bureaucrats_loyalty_modifier = 0.05
+					max_absolutism = 10
+					reduced_liberty_desire = 10
+                    global_unrest = -2
+					yearly_corruption = 0.20
+				}
+			}
+		}
+	}
+	interactions = {
+		agency_first_interaction = {
+			icon = GFX_agency_first_button
+			cost_type = imperial_agency
+			cost = 50
+			trigger = {
+				#VU 2026-12-17: was imperial_cabinet_reform, which does not exist. The cabinet is the Grand Secretariat (Neige, from 1402); the Qing Grand Council for Qing.
+				OR = {
+					has_reform = grand_secretariat_reform
+					has_reform = grand_council_reform
+				}
+			}
+			effect = {
+				custom_tooltip = SEPERATOR_TOOLTIP
+				
+				if = {
+					limit = {
+						OR = { #VU 2026-12: or the matching Chinese estate
+							estate_influence = {
+    							estate = estate_church
+    							influence = 60
+						}
+							estate_influence = {
+    							estate = estate_temple
+    							influence = 60
+						}
+						}
+						NOT = {
+							OR = { #VU 2026-12: or the matching Chinese estate
+								estate_influence = {
+								estate = estate_nobles
+								influence = 60 
+							}
+								estate_influence = {
+								estate = estate_aristocracy
+								influence = 60 
+							}
+							}
+							OR = { #VU 2026-12: or the matching Chinese estate
+								estate_influence = {
+								estate = estate_burghers
+								influence = 60 
+							}
+								estate_influence = {
+								estate = estate_merchants
+								influence = 60 
+							}
+							}
+						}
+					}
+					
+					add_country_modifier = {
+						name = assemble_cabinet_church
+						duration = 5475
+					}
+					
+					
+				}
+				else_if = {
+					limit = {
+						OR = { #VU 2026-12: or the matching Chinese estate
+							estate_influence = {
+    							estate = estate_nobles
+    							influence = 60
+						}
+							estate_influence = {
+    							estate = estate_aristocracy
+    							influence = 60
+						}
+						}
+						NOT = {
+							OR = { #VU 2026-12: or the matching Chinese estate
+								estate_influence = {
+								estate = estate_burghers
+								influence = 60 
+							}
+								estate_influence = {
+								estate = estate_merchants
+								influence = 60 
+							}
+							}
+							OR = { #VU 2026-12: or the matching Chinese estate
+								estate_influence = {
+								estate = estate_church
+								influence = 60 
+							}
+								estate_influence = {
+								estate = estate_temple
+								influence = 60 
+							}
+							}
+						}
+					}
+					
+					add_country_modifier = {
+						name = assemble_cabinet_nobles
+						duration = 5475
+					}
+					
+				}
+				else_if = {
+					limit = {
+						OR = { #VU 2026-12: or the matching Chinese estate
+							estate_influence = {
+    							estate = estate_burghers
+    							influence = 60
+						}
+							estate_influence = {
+    							estate = estate_merchants
+    							influence = 60
+						}
+						}
+						NOT = {
+							OR = { #VU 2026-12: or the matching Chinese estate
+								estate_influence = {
+								estate = estate_nobles 
+								influence = 60 
+							}
+								estate_influence = {
+								estate = estate_aristocracy 
+								influence = 60 
+							}
+							}
+							OR = { #VU 2026-12: or the matching Chinese estate
+								estate_influence = {
+								estate = estate_church
+								influence = 60 
+							}
+								estate_influence = {
+								estate = estate_temple
+								influence = 60 
+							}
+							}
+						}
+					}
+					
+					add_country_modifier = {
+						name = assemble_cabinet_burghers
+						duration = 5475
+					}
+					
+				}
+				else_if = {
+					limit = {
+						estate_influence = {
+    							estate = estate_eunuchs
+    							influence = 60
+						}
+					}
+					
+					add_country_modifier = {
+						name = assemble_cabinet_eunuch
+						duration = 5475
+					}
+					
+					add_adm_power = 25
+					add_dip_power = 25
+					add_mil_power = 25
+				}
+				else_if = {
+					limit = {
+						crown_land_share = 50
+					}
+					
+					add_country_modifier = {
+						name = assemble_cabinet_crown
+						duration = 5475
+					}
+					
+					add_absolutism = 2
+				}
+				else = {
+					add_country_modifier = {
+						name = assemble_cabinet_regular
+						duration = 5475
+					}
+					
+					
+				}
+				
+				custom_tooltip = SEPERATOR_TOOLTIP
+				
+				custom_tooltip = agency_first_interaction_tooltip_desc
+				
+			}
+			ai_chance = {
+				factor = 1	#VU 2026-12: was 0, so the AI never spent Agency
+			}
+		}
+		agency_second_interaction = {
+			icon = GFX_agency_second_button
+			cost_type = imperial_agency
+			cost = 50
+			trigger = {
+				#VU 2026-12-17: was imperial_secret_service_reform, which does not exist. The eunuch network is the Eastern and Western Depots (Dongchang, Xichang).
+				OR = {
+					has_estate_privilege = estate_eunuchs_eastern_bureau_privilege
+					has_estate_privilege = estate_eunuchs_western_bureau_privilege
+				}
+			}
+			effect = {
+				add_dip_power = 25
+				add_country_modifier = {
+					name = agency_utilize_the_network
+					duration = 5475
+				}
+			}
+			ai_chance = {
+				factor = 1	#VU 2026-12: was 0, so the AI never spent Agency
+			}
+		}
+		agency_third_interaction = {
+			icon = GFX_agency_third_button
+			cost_type = imperial_agency
+			cost = 50
+			effect = {
+			add_years_of_owned_provinces_production_income = {
+				years = 10
+				trigger = {
+					OR = {
+						trade_goods = cloth
+						trade_goods = silk
+						trade_goods = chinaware
+						trade_goods = tea
+						}
+					}
+				custom_tooltip = agency_third_interaction_tooltip_desc
+				}
+			add_country_modifier = {
+					name = agency_supervised_production
+					duration = 5475
+					}
+			}
+			ai_chance = {
+				factor = 1	#VU 2026-12: was 0, so the AI never spent Agency
+			}
+		}
+	}
+}

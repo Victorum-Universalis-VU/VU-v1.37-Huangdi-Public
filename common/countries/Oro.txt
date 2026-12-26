@@ -1,0 +1,100 @@
+#ORR - Oro
+
+graphical_culture = africangfx #polynesiangfx
+
+color = { 186  144  113 }
+
+historical_idea_groups = {
+	trade_ideas
+	maritime_ideas
+	defensive_ideas
+	economic_ideas
+	administrative_ideas
+	religious_ideas
+	spy_ideas
+	offensive_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+leader_names = {
+	Adoni 
+	Akama 
+	Allambee 
+	Amaroo 
+	Apari 
+	Araluen 
+	Arunta 
+	Balun 
+	Balunn 
+	Dural 
+	Ganan 
+	Gelar 
+	Girra 
+	Jarra 
+	Jarrah 
+	Jerara 
+	Jirra 
+	Kalti 
+	Maka 
+	Mallee 
+	Mandu 
+	Marron 
+	Matari 
+	Mearann 
+	Minar 
+	Miro 
+	Mogo 
+	Monti 
+	Mowan 
+	Odern 
+	Orad 
+	Parri
+	Pindan 
+	Pindari 
+	Taree 
+	Tewart 
+	Tuart 
+	Uwan 
+	Warra 
+	Warrain
+}
+
+monarch_names = { #VU 2026-10-29: names from VU's papuan culture list (replaces Australian Aboriginal names - Adoni, Allambee, Amaroo...)
+	"Buassi #0" = 30
+	"Gerigl-Gande #0" = 30
+	"Kainaro-Kravia #0" = 30
+	"Kiakoa #0" = 30
+	"Koin #0" = 10
+	"Koritoia-Ope #0" = 10
+	"Kubarl #0" = 10
+	"Lowai #0" = 10
+	"Moropia #0" = 10
+	"Napornga-Mare #0" = 10
+	"Opa #0" = 10
+	"Penapul #0" = 10
+	"Ife #0" = -1
+	"Kompamp-Meta #0" = -1
+	"Nengka-Ampdau #0" = -1
+}
+
+ship_names = {
+	Warrain Moropia Ganan Sallo Karaeng Bambang Kize
+	Mearann Doe Iyo Tena Balun Apa Lakeko Battu Keko
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

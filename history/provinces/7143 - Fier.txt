@@ -1,0 +1,55 @@
+#7143 - Muzaka
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Muzaka"
+is_city = yes
+
+#Province Culture
+culture = albanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fruit #Plums
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = EPI
+controller = EPI
+add_core = EPI
+
+#Claimants
+add_core = ALB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = MZK 
+	controller = MZK 
+	add_core = MZK 
+	#Claimants
+	add_claim = TUR 
+} # Albanian territorial lands - By Quonton

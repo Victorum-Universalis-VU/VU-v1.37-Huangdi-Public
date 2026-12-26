@@ -1,0 +1,52 @@
+#7156 - SlivenKarnobatLozonets
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Karnobat"			#Niki choose Lardeya,  because Sliven was not yet important, but this seems a only tangentially important fort outside of the more important Diampolis, id est, Yambol. I'm going with Karnobat instead for now
+is_city = yes
+
+#Province Culture
+culture = bulgarian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fruit			#Fruit. Famous for peaches
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BUL
+controller = BUL
+add_core = BUL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1	#moderately important in middle ages, but many cities. Still hoping for Aytos and Karnobat to be split off
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1305.1.1 = { owner = BUL controller = BUL}#Aldimir dies, Kran reintegrated into Bulgaria
+1373.1.1 = {
+	owner = TUR
+	controller = TUR
+	add_core = TUR
+	base_tax = 1
+} #falls to Turkey, devastated
+#1402.1.1 = { revolt = { type = pretender_rebels size = 0 } controller = REB } # Interregnum
+1404.1.1 = { revolt = { type = pretender_rebels size = 0 } controller = REB }
+1413.1.1 = { revolt = {} controller = TUR }

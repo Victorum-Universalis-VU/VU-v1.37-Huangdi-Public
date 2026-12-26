@@ -1,0 +1,46 @@
+#DRE - Dreaux
+government = monarchy
+add_government_reform = vu_eue_marquisate_reform
+government_rank = 5 #Marquisate_Reform
+primary_culture = cosmopolitan_french
+religion = catholic
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+capital = 7981 # Dreux
+fixed_capital = 7981 # Cannot move capital away from this province & no power cost to move to it
+
+#History by DM
+1188.1.1 = {
+    monarch = {
+        name = "Robert"
+        dynasty = "de Dreux"
+        birth_date = 1154.1.1
+        death_date = 1218.12.28
+        adm = 2
+        dip = 2
+        mil = 3
+    }
+    queen = {
+        country_of_origin = FRA
+        name = "Yolande"
+        dynasty = "de Coucy"
+        birth_date = 1162.1.1
+        death_date = 1222.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+    heir = {
+        name = "Robert"
+        monarch_name = "Robert III"
+        dynasty = "de Dreux"
+        birth_date = 1185.1.1
+        death_date = 1234.1.1
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+}

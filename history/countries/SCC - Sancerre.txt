@@ -1,0 +1,38 @@
+#SCC - Sancerre (County / vu_eue_county_reform)
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+technology_group = french_tech_group
+unit_type = western
+primary_culture = cosmopolitan_french
+religion = catholic
+capital = 7959 #Sancerre
+
+#History by DM
+1215.5.3 = {
+	# Subject county under the French Crown (cadet branch of the House of Champagne/Blois)
+	historical_friend = FRA #Kingdom of France - Capetian overlord
+	historical_rival = BER #Berry / neighbouring Loire competitor
+
+	monarch = {
+		name = "Louis"
+		monarch_name = "Louis I"
+		dynasty = "de Sancerre"
+		birth_date = 1170.1.1
+		death_date = 1268.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+	heir = {
+		name = "Jean"
+		monarch_name = "Jean I"
+		dynasty = "de Sancerre"
+		birth_date = 1200.1.1
+		death_date = 1268.1.1
+		claim = 100
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}

@@ -1,0 +1,38 @@
+#4117 - Bezhetsk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Uglich"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GLC
+controller = GLC  
+add_core = GLC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes			#Giving a bonus for without historical justification just to screw with Moscovy during the Great Feudal War =D

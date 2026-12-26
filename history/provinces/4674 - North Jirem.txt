@@ -1,0 +1,45 @@
+#4674 - North Jirem
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Korchin"
+is_city = yes
+
+#Province Culture
+culture = chahar
+
+#Province Religion
+religion = vajrayana
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = KRC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = KRC
+	controller = KRC
+	remove_core = KHA
+} # VU revert to 1444 - DM

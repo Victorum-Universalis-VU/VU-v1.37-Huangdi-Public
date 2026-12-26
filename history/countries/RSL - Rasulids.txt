@@ -1,0 +1,46 @@
+#RSL - Rasulids
+government = monarchy
+add_government_reform = unlocked_islamic_sultanate_reform
+government_rank = 6 #Sultanate
+primary_culture = yemeni_culture
+religion = sunni
+technology_group = muslim
+capital = 4280	# Taiz
+religious_school = shafii_school
+historical_rival = ADE
+historical_rival = RAS
+
+#History by DM
+1439.1.1 = {
+	monarch = {
+		name = "Isma'il III"
+		dynasty = "Rasuild"
+		adm = 2
+		dip = 0
+		mil = 0
+	}
+}
+
+1439.1.1 = {
+	heir = {
+		name = "Yusuf"
+		monarch_name = "Yusuf II"
+		dynasty = "Rasulid"
+		birth_date = 1420.1.1
+		death_Date = 1447.1.1
+		claim = 95
+		adm = 1
+		dip = 1
+		mil = 2
+	}
+}
+
+1442.1.1 = {
+	monarch = {
+		name = "Yusuf II"
+		dynasty = "Rasulid"
+		adm = 1
+		dip = 1
+		mil = 2
+	}
+}

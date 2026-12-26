@@ -1,0 +1,77 @@
+#C0A - Compte_dArmagnac
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+primary_culture = gascon
+religion = catholic
+capital = 175 #Bayonne
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Subject county under the Duchy of Gascony / English Crown
+    # Matches 'vu_eue_county_reform' (Subject County / Rank 4)
+    historical_rival = PRE # County of Périgord / Encroaching northern competitor for regional hegemony
+    historical_rival = TOU # County of Toulouse / Deep territorial friction over southern French borders
+    historical_friend = ENG # Kingdom of England / Plantagenet sovereign overlord and protector
+
+    monarch = {
+        name = "Gerald V"
+        dynasty = "de Armagnac"
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    heir = {
+        name = "Pierre-Gerald"
+        birth_date = 1203.1.1
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+    leader = {
+        name = "Gascon March Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 Alignment: Subject county under the French Crown domain appanage layer
+    historical_rival = ENG # Kingdom of England / Hardline focus to block remaining Gascon garrisons
+    historical_friend = FRA # Kingdom of France / Allied tightly with the core Valois crown assets
+
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean IV"
+        dynasty = "de Armagnac"
+        birth_date = 1396.10.15
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Jean"
+        monarch_name = "Jean V"
+        dynasty = "de Armagnac"
+        birth_date = 1420.2.14
+        death_date = 1473.3.5
+        claim = 95
+        adm = 3
+        dip = 2
+        mil = 4
+    }
+    leader = {
+        name = "Jean d Armagnac"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

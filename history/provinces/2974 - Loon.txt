@@ -1,0 +1,36 @@
+#2974 - Loon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Loon"
+
+#Province Culture
+culture = ger_limburgish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LBG
+controller = LBG
+add_core = LBG
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 2
+
+1215.5.3 = { owner = LQO controller = LQO add_core = LQO } # Historic county of Loon under Louis II.
+1444.11.11 = { owner = LBG controller = LBG remove_core = LQO }

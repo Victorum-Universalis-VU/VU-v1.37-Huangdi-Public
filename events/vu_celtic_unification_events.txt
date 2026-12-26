@@ -1,0 +1,318 @@
+namespace = VU_CEL
+
+###############################################
+#  Mission Completion Events (Annex or Subject)
+###############################################
+
+# 1 – Brittany
+country_event = {
+    id = VU_CEL.101
+    is_triggered_only = yes # VU 2026-12: fired by other script; it had no timer
+    title = "VU_CEL_brittany_fate_title"
+    desc = "VU_CEL_brittany_fate_desc"
+    picture = GFX_evt_vu_cel_brittany_fate
+
+    trigger = {
+        tag = CEL
+        has_country_flag = VU_CEL_brittany_united_flag
+        BRI = { exists = yes }
+    }
+
+    option = {
+        name = "VU_CEL_brittany_fate_annex"
+
+        if = {
+            limit = { BRI = { exists = yes is_subject = no } }
+            BRI = {
+                every_owned_province = {
+                    cede_province = ROOT
+                    add_core = ROOT
+                    remove_core = PREV
+                }
+            }
+        }
+
+        if = { limit = { FRA = { exists = yes } } add_opinion = { who = FRA modifier = VU_CEL_annexed_brittany_opinion } }
+        if = { limit = { ENG = { exists = yes } } add_opinion = { who = ENG modifier = VU_CEL_annexed_brittany_opinion } }
+        if = { limit = { CAS = { exists = yes } } add_opinion = { who = CAS modifier = VU_CEL_annexed_brittany_opinion } }
+
+        add_prestige = 10
+    }
+
+    option = {
+        name = "VU_CEL_brittany_fate_subject"
+
+        if = {
+            limit = { BRI = { exists = yes is_subject = no } }
+            create_subject = { subject = BRI subject_type = march }
+            BRI = {
+                if = { limit = { government_rank < 7 } set_government_rank = 7 }
+                add_opinion = { who = ROOT modifier = VU_CEL_subject_grateful_opinion }
+            }
+        }
+
+        if = { limit = { FRA = { exists = yes } } add_opinion = { who = FRA modifier = VU_CEL_subject_brittany_opinion } }
+        if = { limit = { ENG = { exists = yes } } add_opinion = { who = ENG modifier = VU_CEL_subject_brittany_opinion } }
+        if = { limit = { CAS = { exists = yes } } add_opinion = { who = CAS modifier = VU_CEL_subject_brittany_opinion } }
+
+        add_prestige = 5
+    }
+}
+
+# 2 – Galicia
+country_event = {
+    id = VU_CEL.102
+    is_triggered_only = yes # VU 2026-12: fired by other script; it had no timer
+    title = "VU_CEL_galicia_fate_title"
+    desc = "VU_CEL_galicia_fate_desc"
+    picture = GFX_evt_vu_cel_galicia_fate
+
+    trigger = {
+        tag = CEL
+        has_country_flag = VU_CEL_galicia_united_flag
+        GLC = { exists = yes }
+    }
+
+    option = {
+        name = "VU_CEL_galicia_fate_annex"
+
+        if = {
+            limit = { GLC = { exists = yes is_subject = no } }
+            GLC = {
+                every_owned_province = {
+                    cede_province = ROOT
+                    add_core = ROOT
+                    remove_core = PREV
+                }
+            }
+        }
+
+        if = { limit = { CAS = { exists = yes } } add_opinion = { who = CAS modifier = VU_CEL_annexed_galicia_opinion } }
+        if = { limit = { POR = { exists = yes } } add_opinion = { who = POR modifier = VU_CEL_annexed_galicia_opinion } }
+
+        add_prestige = 10
+    }
+
+    option = {
+        name = "VU_CEL_galicia_fate_subject"
+
+        if = {
+            limit = { GLC = { exists = yes is_subject = no } }
+            create_subject = { subject = GLC subject_type = march }
+            GLC = {
+                if = { limit = { government_rank < 7 } set_government_rank = 7 }
+                add_opinion = { who = ROOT modifier = VU_CEL_subject_grateful_opinion }
+            }
+        }
+
+        if = { limit = { CAS = { exists = yes } } add_opinion = { who = CAS modifier = VU_CEL_subject_galicia_opinion } }
+        if = { limit = { POR = { exists = yes } } add_opinion = { who = POR modifier = VU_CEL_subject_galicia_opinion } }
+
+        add_prestige = 5
+    }
+}
+
+# 3 – Wales
+country_event = {
+    id = VU_CEL.103
+    is_triggered_only = yes # VU 2026-12: fired by other script; it had no timer
+    title = "VU_CEL_wales_fate_title"
+    desc = "VU_CEL_wales_fate_desc"
+    picture = GFX_evt_vu_cel_wales_fate
+
+    trigger = {
+        tag = CEL
+        has_country_flag = VU_CEL_wales_united_flag
+        WLS = { exists = yes }
+    }
+
+    option = {
+        name = "VU_CEL_wales_fate_annex"
+
+        if = {
+            limit = { WLS = { exists = yes is_subject = no } }
+            WLS = {
+                every_owned_province = {
+                    cede_province = ROOT
+                    add_core = ROOT
+                    remove_core = PREV
+                }
+            }
+        }
+
+        if = { limit = { ENG = { exists = yes } } add_opinion = { who = ENG modifier = VU_CEL_annexed_wales_opinion } }
+        if = { limit = { FRA = { exists = yes } } add_opinion = { who = FRA modifier = VU_CEL_annexed_wales_opinion } }
+
+        add_prestige = 10
+    }
+
+    option = {
+        name = "VU_CEL_wales_fate_subject"
+
+        if = {
+            limit = { WLS = { exists = yes is_subject = no } }
+            create_subject = { subject = WLS subject_type = march }
+            WLS = {
+                if = { limit = { government_rank < 7 } set_government_rank = 7 }
+                add_opinion = { who = ROOT modifier = VU_CEL_subject_grateful_opinion }
+            }
+        }
+
+        if = { limit = { ENG = { exists = yes } } add_opinion = { who = ENG modifier = VU_CEL_subject_wales_opinion } }
+        if = { limit = { FRA = { exists = yes } } add_opinion = { who = FRA modifier = VU_CEL_subject_wales_opinion } }
+
+        add_prestige = 5
+    }
+}
+
+# 4 – Scotland
+country_event = {
+    id = VU_CEL.104
+    title = "VU_CEL_scotland_fate_title"
+    desc = "VU_CEL_scotland_fate_desc"
+    picture = GFX_evt_vu_cel_scotland_fate
+
+    trigger = {
+        tag = CEL
+        has_country_flag = VU_CEL_scotland_united_flag
+        SCO = { exists = yes }
+    }
+
+    option = {
+        name = "VU_CEL_scotland_fate_annex"
+
+        if = {
+            limit = { SCO = { exists = yes is_subject = no } }
+            SCO = {
+                every_owned_province = {
+                    cede_province = ROOT
+                    add_core = ROOT
+                    remove_core = PREV
+                }
+            }
+        }
+
+        if = { limit = { ENG = { exists = yes } } add_opinion = { who = ENG modifier = VU_CEL_annexed_scotland_opinion } }
+        if = { limit = { FRA = { exists = yes } } add_opinion = { who = FRA modifier = VU_CEL_annexed_scotland_opinion } }
+
+        add_prestige = 15
+    }
+
+    option = {
+        name = "VU_CEL_scotland_fate_subject"
+
+        if = {
+            limit = { SCO = { exists = yes is_subject = no } }
+            create_subject = { subject = SCO subject_type = march }
+            SCO = {
+                if = { limit = { government_rank < 7 } set_government_rank = 7 }
+                add_opinion = { who = ROOT modifier = VU_CEL_subject_grateful_opinion }
+            }
+        }
+
+        if = { limit = { ENG = { exists = yes } } add_opinion = { who = ENG modifier = VU_CEL_subject_scotland_opinion } }
+        if = { limit = { FRA = { exists = yes } } add_opinion = { who = FRA modifier = VU_CEL_subject_scotland_opinion } }
+
+        add_prestige = 8
+    }
+}
+
+# 5 – Cornwall
+country_event = {
+    id = VU_CEL.105
+    is_triggered_only = yes # VU 2026-12: fired by other script; it had no timer
+    title = "VU_CEL_cornwall_fate_title"
+    desc = "VU_CEL_cornwall_fate_desc"
+    picture = GFX_evt_vu_cel_cornwall_fate
+
+    trigger = {
+        tag = CEL
+        has_country_flag = VU_CEL_cornwall_united_flag
+        COR = { exists = yes }
+    }
+
+    option = {
+        name = "VU_CEL_cornwall_fate_annex"
+
+        if = {
+            limit = { COR = { exists = yes is_subject = no } }
+            COR = {
+                every_owned_province = {
+                    cede_province = ROOT
+                    add_core = ROOT
+                    remove_core = PREV
+                }
+            }
+        }
+
+        if = { limit = { ENG = { exists = yes } } add_opinion = { who = ENG modifier = VU_CEL_annexed_cornwall_opinion } }
+
+        add_prestige = 8
+    }
+
+    option = {
+        name = "VU_CEL_cornwall_fate_subject"
+
+        if = {
+            limit = { COR = { exists = yes is_subject = no } }
+            create_subject = { subject = COR subject_type = march }
+            COR = {
+                if = { limit = { government_rank < 7 } set_government_rank = 7 }
+                add_opinion = { who = ROOT modifier = VU_CEL_subject_grateful_opinion }
+            }
+        }
+
+        if = { limit = { ENG = { exists = yes } } add_opinion = { who = ENG modifier = VU_CEL_subject_cornwall_opinion } }
+
+        add_prestige = 5
+    }
+}
+
+###############################################
+#  Final Coronation Event
+###############################################
+
+country_event = {
+    id = VU_CEL.150
+    title = "VU_CEL_coronation_title"
+    desc = "VU_CEL_coronation_desc"
+    picture = GFX_evt_vu_cel_coronation
+
+    trigger = {
+        tag = CEL
+        government_rank = 9
+        has_country_flag = formed_celtic_nation_flag
+
+        has_country_flag = VU_CEL_brittany_united_flag
+        has_country_flag = VU_CEL_galicia_united_flag
+        has_country_flag = VU_CEL_wales_united_flag
+        has_country_flag = VU_CEL_scotland_united_flag
+        has_country_flag = VU_CEL_cornwall_united_flag
+
+        NOT = { exists = SCO }
+        NOT = { exists = WLS }
+        NOT = { exists = COR }
+        NOT = { exists = BRI }
+        NOT = { exists = GLC }
+        NOT = { exists = IRE }
+
+        NOT = {
+            any_subject_country = {
+                primary_culture = celtic_irish_culture
+                has_opinion = { who = ROOT value = 189 }
+            }
+        }
+    }
+
+    mean_time_to_happen = { months = 1 }
+
+    option = {
+        name = "VU_CEL_coronation_option"
+        add_prestige = 25
+        add_legitimacy = 15
+        add_country_modifier = {
+            name = VU_CEL_celtic_unity_modifier
+            duration = -1
+        }
+    }
+}

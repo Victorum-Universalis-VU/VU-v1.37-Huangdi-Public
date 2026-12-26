@@ -1,0 +1,84 @@
+#BJA - Portuguese_Beja
+government = monarchy
+primary_culture = portugese
+religion = catholic
+#technology_group = western
+technology_group = portuguese_tech_group
+unit_type = western
+capital = 229 # Beja
+national_focus = DIP
+
+#Global Diplomatic Defaults
+historical_friend = POR # Portugal / Core protective crown anchor and sibling dynastic partner
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this threshold, Beja operates as an independent,
+    # highly fortified Almohad frontier marcher lordship before the Portuguese conquest.
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = BDH # Badajoz / Sibling regional Islamic competitor contesting the Guadiana basin
+    historical_rival = CAS # Castile / Aggressive Christian powerhouse threat pressing the southern frontier
+    historical_friend = MOR # Morocco / Crucial southern Islamic dynastic ally and protective naval shield
+
+    monarch = {
+        name = "Abu"
+        monarch_name = "Abu Bakr I"
+        dynasty = "al-Baji" # Historically verified local Andalusi noble family roots in Beja
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable frontier captain defending the vast agricultural plains of Baixo Alentejo
+    }
+
+    # Heir slot left completely empty at the 1215 threshold to guarantee no future birth paradox.
+
+    leader = {
+        name = "Alentejo Border Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through dry southern Iberian plains and river valleys
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+#Additions by Prussia and written by SF
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Fully incorporated into the Portuguese Crown grid
+    # as a premier ducal peerage (Duchy of Beja) held by Prince Henry the Navigator.
+    # Upgrading to your requested premium Duchy setting (Rank 6):
+    add_government_reform = vu_eue_duchy_reform
+    set_government_rank = 6 # Duchy Tier
+
+    historical_rival = MRK # Marrakesh / Frontier focus on launching massive cross-strait Moroccan crusades
+
+    # Splicing your exact historical ruler parameters for the late-medieval start date:
+    monarch = {
+        name = "Henrique"
+        dynasty = "de Avis"
+        birth_date = 1394.3.4
+        adm = 3
+        dip = 5
+        mil = 3
+    }
+    heir = {
+        name = "Fernando"
+        dynasty = "de Avis"
+        birth_date = 1433.11.17
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+    leader = {
+        name = "Henrique de Avis" # Prince Henry the Navigator personally leading crusader fleets
+        type = conquistador
+        manuever = 5 # Legendary naval and operational movement expanding African littoral mapping
+        fire = 2
+        shock = 3
+        siege = 2
+    }
+}

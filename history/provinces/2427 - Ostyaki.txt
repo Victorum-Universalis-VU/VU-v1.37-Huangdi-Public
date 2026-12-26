@@ -1,0 +1,51 @@
+#2427 - Ostyaki
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Beloyarskiy"
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = siberian
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KMK
+controller = KMK
+add_core = KMK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+unrest = 15
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = SHY
+	controller = SHY
+	add_core = SHY
+	remove_core = KMK
+	culture = ostyaki
+	#Claimants
+	add_core = SIB
+} # VU revert to 1444 - DM

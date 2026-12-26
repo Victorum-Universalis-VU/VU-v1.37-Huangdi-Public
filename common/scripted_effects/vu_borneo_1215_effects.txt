@@ -1,0 +1,21 @@
+##########################################################################################
+# VU 2026-10-28 - BORNEO SCHEDULER. Called once from on_startup. Only a game that starts in 1215 schedules
+# anything (days counted from 1215.5.3); every later start already has these polities from history.
+##########################################################################################
+vu_schedule_bornean_polities = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = vu_schedule_bornean_polities_scheduled }
+			NOT = { is_year = 1216 }
+		}
+		set_global_flag = vu_schedule_bornean_polities_scheduled
+		8558 = { province_event = { id = vu_bor_spawn.10 days = 27983 } } #LDA, 1292.1.1
+		638 = { province_event = { id = vu_bor_spawn.11 days = 30903 } } #KUT, 1300.1.1
+		8546 = { province_event = { id = vu_bor_spawn.12 days = 34649 } } #SGG, 1310.4.7
+		2710 = { province_event = { id = vu_bor_spawn.13 days = 49153 } } #BEU, 1350.1.1
+		8697 = { province_event = { id = vu_bor_spawn.14 days = 54628 } } #STG, 1365.1.1
+		2706 = { province_event = { id = vu_bor_spawn.15 days = 54628 } } #SKD, 1365.1.1
+		4802 = { province_event = { id = vu_bor_spawn.16 days = 54628 } } #SMB, 1365.1.1
+		639 = { province_event = { id = vu_bor_spawn.17 days = 62658 } } #BNJ, 1387.1.1
+	}
+}

@@ -1,0 +1,47 @@
+#6951 - Hoorn
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hoorn"
+is_city = yes
+
+#Province Culture
+culture = ger_frisian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = pottery #This region next to Amsterdam is known for producing pottery and ceramics (by San Felipe).
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HOL
+controller = HOL
+add_core = HOL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = ijsselmeer_bay_modifier
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}

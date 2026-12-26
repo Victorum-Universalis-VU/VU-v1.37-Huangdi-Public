@@ -1,0 +1,70 @@
+#ZAH - Zahringen
+# The Duchy of Zahringen. Berthold V is the last of the line and dies childless on
+# 18 February 1218; the duchy dies with him, and Bern and Zurich -- which his house founded
+# and protected -- become free imperial cities because there is suddenly nobody above them.
+
+graphical_culture = westerngfx
+
+color = { 138  46  62 }
+
+historical_idea_groups = {
+	aristocracy_ideas
+	defensive_ideas
+	economic_ideas
+	trade_ideas
+	quality_ideas
+	administrative_ideas
+	offensive_ideas
+	innovativeness_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+	swiss_landsknechten
+	austrian_tercio
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+}
+
+monarch_names = {
+	"Berthold #5" = 80
+	"Konrad #1" = 40
+	"Hermann #1" = 30
+	"Rudolf #1" = 30
+	"Adalbert #0" = 20
+	"Heinrich #0" = 20
+	"Bertold #0" = 20
+	"Gebhard #0" = 15
+	"Burkhard #0" = 15
+	"Otto #0" = 15
+	"Ulrich #0" = 10
+	"Werner #0" = 10
+	"Egino #0" = 10
+	"Kuno #0" = 5
+
+	"Agnes #0" = -1
+	"Clementia #0" = -1
+	"Judith #0" = -1
+}
+
+leader_names = {
+	"von Zaehringen" "von Kyburg" "von Urach" "von Freiburg" "von Rheinfelden"
+	"von Neuenburg" "von Buchegg" "von Weissenburg" "von Thun" "von Burgdorf"
+	"von Bubenberg" "von Erlach" "von Diessbach" "von Scharnachtal" "von Wattenwyl"
+}
+
+ship_names = {
+	Bern Freiburg Burgdorf Thun Brienz
+	Zaehringen Rheinfelden Villingen Offenburg Neuenburg
+}
+
+fleet_names = {
+	"Flotte von $PROVINCE$"
+}
+
+army_names = {
+	"Heerbann von $PROVINCE$"
+}

@@ -1,0 +1,50 @@
+#2096 - Damin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Deogarh"
+is_city = yes
+
+#Province Culture
+culture = santali
+
+#Province Religion
+religion = sarnaism
+
+#Province Trade Goods
+trade_goods = elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: held by NGP - VU 2026-10-28)
+owner = NGP
+controller = NGP
+add_core = NGP
+
+#Claimants
+add_core = NGP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_brahmins_or_church_effect = yes
+add_local_autonomy = 50
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = BNG
+	controller = BNG
+	add_core = BNG
+	remove_core = NGP
+}

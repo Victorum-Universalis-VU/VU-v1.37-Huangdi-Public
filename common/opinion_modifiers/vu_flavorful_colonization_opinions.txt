@@ -1,0 +1,19 @@
+# Flavorful Colonization - Opinion Modifiers - Panthera
+
+# Opinion hit for hijacking a nation's colonial supply fleet - Panthera
+vu_op_hijacked_colonial_fleet = {
+	opinion = -50
+	yearly_decay = 2
+}
+
+# Opinion hit for eradicating an entire Colonial Nation - Panthera
+vu_op_eradicated_colony = {
+	opinion = -200
+	yearly_decay = 2
+}
+
+# Diplomatic outrage among other colonial powers after a colonial eradication - Panthera
+vu_op_colonial_outrage = {
+	opinion = -50
+	yearly_decay = 2
+}

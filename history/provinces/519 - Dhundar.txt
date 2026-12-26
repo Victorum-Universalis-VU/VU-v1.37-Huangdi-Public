@@ -1,0 +1,39 @@
+#519 - Dhundar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Amber"
+is_city = yes
+
+#Province Culture
+culture = dhundhari
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DHU
+controller = DHU
+add_core = DHU
+
+#Claimants
+add_core = T0K
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 9
+base_production = 9
+base_manpower = 9
+
+#Commerce
+center_of_trade = 2

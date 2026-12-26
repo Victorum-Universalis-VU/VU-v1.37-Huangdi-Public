@@ -1,0 +1,49 @@
+#WNR - Winchester
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was wessexian (accents are province modifiers now)
+capital = 7424 #Winchester
+
+historical_rival = YRK
+historical_friend = LCA
+
+#History by DM
+1202.1.1 = { #Outbreak of the Anglo-French wars / Treasury assets weaponised against Paris
+    historical_rival = FRA #Kingdom of France
+}
+
+1214.10.1 = { #Post-Bouvines baronial conspiracy / Defending the Crown against radical rebel networks
+    historical_rival = EKT #Earldom of Kent / Rebel Barons
+}
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    #Ruler: Bishop Peter des Roches (Chief Justiciar of England & Prince-Bishop of Winchester)
+    #Ecclesiastical State: Monks/Bishops are celibate, so there is NO QUEEN in 1215
+    monarch = {
+        name = "Saer I"
+        dynasty = "de Quincy"
+        birth_date = 1170.1.1
+        adm = 5
+        dip = 3
+        mil = 5
+    }
+
+    #Heir: Canonical Ecclesiastical Chapter Successor Pointer
+    heir = {
+        name = "Roger"
+        monarch_name = "Roger I"
+        dynasty = "de Quincy"
+        birth_date = 1190.1.1
+        death_date = 1250.9.1
+        claim = 100
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+}

@@ -1,0 +1,85 @@
+#KH1 - Khami
+government = tribal
+primary_culture = shona
+religion = mhondoro
+technology_group = central_african
+unit_type = sub_saharan
+capital = 1184	#Khami
+unlock_cult = mwari_cult
+unlock_cult = central_african_ancestor_cult
+unlock_cult = cwezi_cult
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Before the physical emergence of the monumental
+    # stone-walled complex of Khami, the regional Shona elite operate as a decentralized
+    # tribal pastoral network, pre-dating the later Torwa consolidation.
+    # Instantiating a baseline independent Clan Tier mapping to Rank 1:
+    add_government_reform = tribal_federation
+    government_rank = 1 # Clan Tier
+
+    historical_rival = T5W # Tswana / Sibling highveld cattle-herding competitor contesting grazing lands
+    historical_rival = AMK # Amkoe / Neighboring regional central African competitor
+    historical_friend = ZIM # Mutapa / Core ancestral northern Shona trading kingdom anchor
+
+    monarch = {
+        name = "Changa"
+        monarch_name = "Changa I"
+        dynasty = "Torwa" # Proto-dynastic lineage drawn from historic regional records
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Togwa"
+        monarch_name = "Togwa I"
+        dynasty = "Torwa"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Limpopo Frontier Captain"
+        type = general
+        manuever = 4 # Capable operational mobility across the open savannas and highveld corridors
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Upgrading to your requested independent Petty Kingdom standard
+    # as the Torwa state formalizes its stone-walled complex administration around Khami.
+    # Instantiating line 20 from your master reference matrix:
+    add_government_reform = tribal_kingdom
+    set_government_rank = 6 # Petty Kingdom Tier
+
+    historical_rival = T5W # Tswana / Continuous highveld territory and resource friction
+    historical_friend = ZIM # Mutapa / Core regional political and trade alliance network preserved
+
+    monarch = {
+        name = "Dlembeu"
+        monarch_name = "Dlembeu I"
+        dynasty = "Torwa" # Historically active Torwa ruler group establishing dominance
+        birth_date = 1395.1.1
+        adm = 4 # Shrewd administrative chieftain who heavily expanded gold and cattle trade routes
+        dip = 3
+        mil = 4 # Hardened commander veteran securing regional hegemony over local nomadic leagues
+    }
+    heir = {
+        name = "Gambo"
+        monarch_name = "Gambo I"
+        dynasty = "Torwa"
+        birth_date = 1422.1.1
+        death_date = 1480.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

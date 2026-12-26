@@ -1,0 +1,2294 @@
+##############################
+### Relative Power Classes ###
+##############################
+# 0 = none (vanilla)
+# 1 = only their own (vanilla)
+# 2 = vassals etc. (vanilla)
+# 3 = vu_revolution_subject
+# 4 = vu_persian_satrapy
+# 5 = vu_trade_outpost
+##############################
+
+##############################
+### Diplomacy View Classes ###
+##############################
+# 0 = none (vanilla)
+# 1 = only their own (vanilla)
+##############################
+
+# Forward declaring all subject types so they can refer to each other in triggers etc.
+vu_roman_client_kingdom = { }       #Republic, Monarchical or Oligarchical subjects applied to ROM, BYZ, SNM if they subjugated someone
+vu_peasant_vassal = { }             #Republic subject type for DTT
+vu_pirate_brotherhood_vassal = { }  #Just leave this here since I've no idea what to do with it.
+vu_imperial_tributary_state = { }   #HRE subject type applies to tags that are the main electors. However, these tags are still able to declare war, they can declare independence and they can conduct their own diplomacy to try and undermine the HRE Emperor. They also get passed around, so whoever becomes the new emperor inherits them as subjects. Also, every time the Emperor passes a reform, the emperor gains more control of these subjects. The emperor though cannot annex, integrate or rein them in. They are just subjects in all but name since they have a very high degree of autonomy and can also elect someone else to become the next HRE Emperor. However once the HRE reform is passed where everyone in the HRE is annexed or integrated, then these subjects stop being subjects and are thus integrated with everyone else.
+vu_sister_republic = { }            #We'll need historical examples of these existing.
+vu_mandala_trade_vassal = { }       #I'm pretty sure there is already a vanilla equivalent of this, I might be wrong?
+vu_caucasian_mountain_tribe = { }   #Not very many native american sources. My hunch is that this could be related to the Iroqois or Inca?
+vu_dutch_province_subject = { }     #Republic subject type for the United Seven Provinces
+vu_revolution_subject = { }         #Republic subject type for the French revolutionary gov reforms & tags
+vu_persian_satrapy = { }            #Leave this for now as it's a fantasy thing.
+vu_trade_outpost = { }              #Now this is supposed to be incorporated into one of the colonial subject types. Then it needs to be deleted from here.
+integrated_personal_union = { }     #Monarchical Crown_PU subject type that need to be incorporated into crown_PU subject types for DAN's PU's over NOR & SWE (Kalmar Union), ARA's PU over NAP, BUR's PU's over, BRA, FLA, and HOL, HUN's PU over CRO, POL's PU over LIT, PRO's PU over LOR, SAX's PU over THU, ANS's PU over BYT.
+vu_cadet_branch = { }               #Monarchical Crown_PU subject type that need to be incorporated into crown_PU subject types for the French and English. FRA's PU's over BUR, PRO, ORL, ANG, ALE (1444), ENG's PU over LCA & YRK (1215)
+vu_first_nations_reserve = { }      #Definitely a US subject type where natives are subjugated and put into reservations. Again, this might be a republic colonial subject type?
+vu_administrative_region = { }      #This needs to be progressively incorporated into the vu_commercial subject types.
+vu_viking_settlement = { }          #Republic Colonial subject type meant for the Nordic countries (DAN, NOR, SWE)
+vu_banking_family_subject = { }     #Republic, Monarchical or Oligarchical subjects of LAN, AUG, and GEN
+vu_defensive_march = { }            #Needs to be incorporated into the Marquisate subject type.
+
+# Subjects
+
+vu_roman_client_kingdom = {
+    copy_from = default
+    count = vassal
+
+    # Graphics:
+    sprite = GFX_icon_vu_roman_client_kingdom
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_roman_client_kingdom
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_roman_client_kingdom
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            tag = ROM
+            tag = BYZ
+            AND = {
+                is_playing_custom_nation = yes
+                primary_culture = roman
+            }
+        }
+    }
+
+    # Properties:
+    can_be_annexed = yes
+    takes_diplo_slot = no
+    overlord_enforce_peace_attacking = yes
+    gets_help_with_rebels = yes
+    allows_taking_land_without_independence = no
+    extend_trading_range = yes
+
+    max_government_rank = 8
+
+    base_liberty_desire = -10.0
+    liberty_desire_development_ratio = 0.25
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 2.0
+    forcelimit_to_overlord = 0.11
+    military_focus = 1.0
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    # Subject Interactions:
+    # (continuous)
+    support_loyalists = yes
+    # (immediate)
+    enforce_culture = yes
+    seize_territory = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = roman_client_kingdom_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = roman_client_kingdom_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            any_neighbor_country = {
+                OR = {
+                    is_rival = FROM
+                    is_enemy = FROM
+                }
+            }
+        }
+        modifier = roman_client_kingdom_no_dip_upkeep_cost_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            FROM = {
+                # for some fucking reason checking for anything connected to colonists fucking crashes when loading a save, jesus fuck, PDX
+                custom_trigger_tooltip = {
+                    tooltip = NEVER_HAD_A_COLONIST
+                    NOT = { has_country_flag = once_had_a_colonist }
+                }
+            }
+        }
+        modifier = roman_client_kingdom_extra_range_modifier
+    }
+
+    overlord_opinion_modifier = is_roman_client_kingdom
+    subject_opinion_modifier = is_roman_client_kingdom
+}
+
+
+
+vu_peasant_vassal = {
+    copy_from = default
+    count = vassal
+
+    # Graphics:
+    sprite = GFX_icon_vu_peasant_vassal
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_peasant_vassal
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_peasant_vassal
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        primitives = no
+        has_reform = peasants_republic
+    }
+
+    # Properties:
+    joins_overlords_wars = no
+    can_send_tribute = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    uses_military_focus = no
+    overlord_protects_external = yes
+    overlord_enforce_peace_attacking = yes
+    allows_taking_land_without_independence = yes
+    can_transfer_in_peace = yes
+    can_set_mil_focus = no
+    can_send_missionary_to_subject = yes
+    overlord_can_fabricate_for = no
+    does_overlord_size_count_for_warscore_cost = no
+    can_concentrate_development = no
+    can_have_great_projects_moved_by_overlord = no
+
+    max_government_rank = 6
+
+    base_liberty_desire = 0.0
+    liberty_desire_negative_prestige = 1.0
+    liberty_desire_development_ratio = 0.33
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.0
+    forcelimit_to_overlord = 0.11
+
+    relative_power_class = 2
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = no
+
+    can_fight = {
+        independent_nations = yes
+        other_overlord = all
+        same_overlord = vu_banking_family_subject
+    }
+    can_rival = {
+        independent_nations = yes
+        other_overlord = all
+        same_overlord = vu_banking_family_subject
+    }
+    can_ally = {
+        same_overlord = vu_peasant_vassal
+    }
+    can_marry = {
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    support_loyalists = yes
+    # (immediate)
+    placate_rulers = no
+    enforce_religion = yes
+    replace_governor = yes
+    grant_province = yes
+    enforce_culture = yes
+    siphon_income = yes
+    seize_territory = yes
+    bestow_gifts = yes
+    contribute_to_capital = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = peasant_vassal_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = peasant_vassal_overlord_modifier
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_peasant_vassal
+    subject_opinion_modifier = is_peasant_vassal
+}
+
+vu_pirate_brotherhood_vassal = {
+    copy_from = default
+    count = vassal
+
+    # Graphics:
+    sprite = GFX_icon_vu_pirate_brotherhood_vassal
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_pirate_brotherhood_vassal
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_pirate_brotherhood_vassal
+
+    # Triggers:
+    is_potential_overlord = {
+        has_dlc = "Golden Century"
+        OR = {
+            has_reform = pirate_republic_reform
+            has_reform = pirate_king_reform
+            has_reform = war_against_the_world_doctrine_reform
+        }
+        num_of_ports = 3
+        navy_size = 20
+    }
+
+    # Properties:
+    uses_tariffs = yes
+    overlord_can_attack = no
+    overlord_can_be_subject = yes
+    can_have_subjects_of_other_types = yes
+    can_be_annexed = yes
+    separatists_become_subjects = yes
+    extend_trading_range = yes
+
+    max_government_rank = 0
+    cities_required_for_bonuses = 0 #0
+    trust_on_start = 25
+
+    base_liberty_desire = -20.0
+    liberty_desire_development_ratio = 0.15
+    forcelimit_to_overlord = 0.0667
+    naval_forcelimit_to_overlord = 0.1667
+    military_focus = 1.0
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    can_fight = {
+        same_overlord = vu_pirate_brotherhood_vassal
+        other_overlord = vu_pirate_brotherhood_vassal
+        neighboring_primitives = yes
+        colonial_region_nations = yes
+    }
+    can_rival = {
+        same_overlord = vu_pirate_brotherhood_vassal
+        other_overlord = vu_pirate_brotherhood_vassal
+        neighboring_primitives = yes
+        colonial_region_nations = yes
+    }
+    can_ally = {
+        same_overlord = vu_pirate_brotherhood_vassal
+        other_overlord = vu_pirate_brotherhood_vassal
+    }
+    can_marry = {
+        same_overlord = vu_pirate_brotherhood_vassal
+        other_overlord = vu_pirate_brotherhood_vassal
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    scutage = yes
+    divert_trade = yes
+    # (immediate)
+    enforce_religion = no
+    siphon_income = yes
+    seize_territory = yes
+    increase_tariffs = yes
+    decrease_tariffs = yes
+    takeondebt = no
+    demand_artifacts = yes
+    knowledge_sharing = no
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = pirate_brotherhood_vassal_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            navy_size = FROM
+        }
+        modifier = pirate_brotherhood_vassal_large_navy_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            NOT = { navy_size = FROM }
+            navy_size = 50
+        }
+        modifier = pirate_brotherhood_vassal_small_large_navy_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                has_country_modifier = has_5_pirate_brotherhood_vassals_triggered_modifier
+            }
+        }
+        modifier = pirate_brotherhood_vassal_overlord_has_many_pirate_brotherhood_vassals_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = pirate_brotherhood_vassal_overlord_modifier
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_pirate_brotherhood_vassal
+    subject_opinion_modifier = is_pirate_brotherhood_vassal
+}
+
+vu_imperial_tributary_state = {
+    copy_from = default
+    count = tributary_state
+
+    # Graphics:
+    sprite = GFX_icon_vu_imperial_tributary_state
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_imperial_tributary_state
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_imperial_tributary_state
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            tag = ROM
+            AND = {
+                OR = {
+                    government_rank = 9
+                    AND = {
+                        NOT = { has_dlc = "Common Sense" }
+                        total_development = 1000
+                        is_part_of_hre = no
+                    }
+                }
+                capital_scope = {
+                    continent = europe
+                }
+            }
+        }
+    }
+
+    # Properties:
+    is_voluntary = yes
+    transfer_trade_if_merchant_republic = yes
+    joins_overlords_wars = no #VU 2026-12: was yes, now joins only when near an enemy (vu_subject_war_call_effects.txt)
+    overlord_can_attack = no
+    can_have_subjects_of_other_types = yes
+    takes_diplo_slot = no
+    overlord_protects_external = yes
+    can_use_claims = no
+    allows_taking_land_without_independence = yes
+    can_send_missionary_to_subject = no
+    overlord_can_fabricate_for = no
+    does_overlord_size_count_for_warscore_cost = no
+    can_concentrate_development = no
+    can_have_great_projects_moved_by_overlord = no
+    can_be_annexed = no
+
+    max_government_rank = 8
+
+    liberty_desire_negative_prestige = 0.5
+    liberty_desire_development_ratio = 0.175
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 1
+    forcelimit_to_overlord = 0.0667
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = no
+
+    can_fight = {
+        other_overlord = all
+        same_overlord = vu_imperial_tributary_state
+        independent_nations = yes
+    }
+    can_rival = {
+        other_overlord = all
+        same_overlord = vu_imperial_tributary_state
+        independent_nations = yes
+    }
+    can_ally = {
+        other_overlord = all
+        same_overlord = vu_imperial_tributary_state
+        independent_nations = yes
+    }
+    can_marry = {
+        other_overlord = all
+        same_overlord = vu_imperial_tributary_state
+        independent_nations = yes
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    embargo_rivals = no
+    support_loyalists = yes
+    subsidize_armies = yes
+    send_officers = yes
+    # (immediate)
+    enforce_religion = no
+    seize_territory = yes
+    demand_additional_tribute = yes
+    conscript_general = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = imperial_tributary_state_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = imperial_tributary_state_overlord_modifier
+    }
+
+    overlord_opinion_modifier = is_imperial_tributary_state
+    subject_opinion_modifier = is_imperial_tributary_state
+}
+
+vu_sister_republic = {
+    copy_from = default
+    count = personal_union
+
+    # Graphics:
+    sprite = GFX_icon_vu_sister_republic
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_sister_republic
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_sister_republic
+
+    # Triggers:
+    # THE SISTER REPUBLICS (republiques soeurs), 1795-1799.
+    # France did not annex them - she made them in her own image and called them sisters:
+    # the Batavian (NED, 1795), the Ligurian (GEN, 1797), the Cisalpine (LOM, 1797), the Roman
+    # (PAP, 1798 - Pius VI deposed and carried off to die a prisoner at Valence), the Helvetic
+    # (SWI, 1798) and the Parthenopean (NAP, 1799).
+    # The OVERLORD is revolutionary France. The SUBJECT is never French - a Frenchman under
+    # France is not a sister, he is a citizen. For French-culture satellites, see
+    # vu_revolution_subject.
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            tag = FRA
+            has_reform = revolutionary_republic_reform
+            has_reform = revolutionary_empire_reform
+        }
+    }
+
+    # Properties:
+    has_overlords_ruler = yes
+    can_be_integrated = yes
+    overlord_can_attack = no
+    can_have_subjects_of_other_types = yes
+    takes_diplo_slot = no
+    overlord_protects_external = yes
+    gets_help_with_rebels = yes
+    allows_taking_land_without_independence = yes
+    can_transfer_in_peace = no
+    can_concentrate_development = no
+    can_have_great_projects_moved_by_overlord = no
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    trust_on_start = 60
+
+    base_liberty_desire = -5.0
+    liberty_desire_negative_prestige = 1.5
+    military_focus = 0.66
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = no
+
+    can_fight = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_rival = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_ally = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_marry = {
+        independent_nations = yes
+        other_overlord = all
+    }
+
+    restoration_cb = cb_disloyal_vassal
+
+    # Subject Interactions:
+    # (continuous)
+    support_loyalists = yes
+    send_officers = yes
+    # (immediate)
+    placate_rulers = no
+    enforce_religion = yes
+    enforce_culture = yes
+    siphon_income = yes
+    seize_territory = yes
+    send_additional_troops = yes
+    block_settlement_growth = no
+    allow_settlement_growth = no
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        trigger = {
+            NOT = { liberty_desire = 50 }
+        }
+        modifier = sister_republic_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            NOT = { development_of_overlord_fraction = 0.25 }
+        }
+        modifier = sister_republic_low_dev_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        trigger = {
+            NOT = { liberty_desire = 50 }
+        }
+        modifier = sister_republic_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            marriage_with = FROM
+        }
+        modifier = royal_marriage_no_slot_cost_modifier
+    }
+
+    overlord_opinion_modifier = is_sister_republic
+    subject_opinion_modifier = is_sister_republic
+}
+
+
+
+vu_mandala_trade_vassal = {
+    copy_from = default
+    count = vassal
+
+    # Graphics:
+    sprite = GFX_icon_vu_mandala_trade_vassal
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_mandala_trade_vassal
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_mandala_trade_vassal
+
+    # Triggers:
+    is_potential_overlord = {
+        government = monarchy
+        OR = {
+            AND = {
+                OR = {
+                    is_subject = no
+                    is_subject_of_type = tributary_state
+                }
+                OR = {
+                    culture_group = malay
+                    culture_group = southeastasian_group
+                    culture_group = burman
+                    primary_culture = sinhala
+                    has_reform = mandala_reform
+                    # Victorum Universalis
+                    has_reform = basic_reformed_mandala_reform
+                    has_reform = solar_kingdom_reform
+                }
+            }
+            is_subject_of_type = vu_mandala_trade_vassal
+        }
+        capital_scope = {
+            continent = asia
+        }
+    }
+
+    # Properties:
+    can_send_tribute = yes
+    transfer_trade_power = yes
+    overlord_can_be_subject = yes
+    can_have_subjects_of_other_types = yes
+    uses_military_focus = no
+    overlord_enforce_peace_attacking = yes
+    allows_taking_land_without_independence = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = no
+    can_send_missionary_to_subject = no
+    does_overlord_size_count_for_warscore_cost = no
+    can_concentrate_development = no
+    can_have_great_projects_moved_by_overlord = no
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    cities_required_for_bonuses = 0 #15
+    trust_on_start = 25
+
+    liberty_desire_negative_prestige = 0.5
+    liberty_desire_development_ratio = 0.2
+    military_focus = 0.66
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    can_fight = {
+        neighboring_primitives = yes
+        other_overlord = vu_mandala_trade_vassal
+        other_overlord = tributary_state
+        other_overlord = vu_banking_family_subject
+        same_overlord = vu_mandala_trade_vassal
+        same_overlord = tributary_state
+        same_overlord = vu_banking_family_subject
+    }
+    can_rival = {
+        neighboring_primitives = yes
+        other_overlord = vu_mandala_trade_vassal
+        other_overlord = tributary_state
+        other_overlord = vu_banking_family_subject
+        same_overlord = vu_mandala_trade_vassal
+        same_overlord = tributary_state
+        same_overlord = vu_banking_family_subject
+    }
+    can_ally = {
+        neighboring_primitives = yes
+        other_overlord = vu_mandala_trade_vassal
+        other_overlord = tributary_state
+        other_overlord = vu_banking_family_subject
+        same_overlord = vu_mandala_trade_vassal
+        same_overlord = tributary_state
+        same_overlord = vu_banking_family_subject
+    }
+    can_marry = {
+        neighboring_primitives = yes
+        other_overlord = vu_mandala_trade_vassal
+        other_overlord = tributary_state
+        other_overlord = vu_banking_family_subject
+        same_overlord = vu_mandala_trade_vassal
+        same_overlord = tributary_state
+        same_overlord = vu_banking_family_subject
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    divert_trade = yes
+    # (immediate)
+    enforce_religion = no
+    siphon_income = yes
+    grant_core_claim = no
+    sacrifice_ruler = yes
+    sacrifice_heir = yes
+    takeondebt = no
+    send_additional_troops = yes
+    demand_artifacts = yes
+    demand_additional_tribute = yes
+    conscript_general = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = mandala_trade_vassal_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            army_size = FROM
+        }
+        modifier = mandala_trade_vassal_large_army_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            army_size = 70
+        }
+        modifier = mandala_trade_vassal_large_army_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                any_owned_province = {
+                    is_strongest_trade_power = ROOT
+                }
+            }
+        }
+        modifier = mandala_trade_vassal_is_strongest_trade_power_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            has_subject_of_type = vu_mandala_trade_vassal
+        }
+        modifier = mandala_trade_vassal_has_mandalas_on_its_own_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            prestige = FROM
+        }
+        modifier = mandala_trade_vassal_high_prestige_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            legitimacy_equivalent = FROM
+        }
+        modifier = mandala_trade_vassal_high_legitimacy_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                NOT = { legitimacy_equivalent = 50 }
+            }
+        }
+        modifier = mandala_trade_vassal_overlord_has_low_legitimacy_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            num_of_cities = 25
+        }
+        modifier = mandala_trade_vassal_large_amount_of_cities_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = mandala_trade_vassal_overlord_modifier
+    }
+    modifier_overlord = {
+        modifier = large_colonial_nation
+        trigger = {
+            num_of_cities = 15
+        }
+    }
+
+    overlord_opinion_modifier = is_mandala_trade_vassal
+    subject_opinion_modifier = is_mandala_trade_vassal
+}
+
+vu_caucasian_mountain_tribe = {
+    copy_from = default
+    count = vassal
+
+    # Graphics:
+    sprite = GFX_icon_vu_caucasian_mountain_tribe
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_caucasian_mountain_tribe
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_caucasian_mountain_tribe
+
+    # THE CAUCASUS MOUNTAIN TRIBES.
+    # Formerly (and misleadingly) called vu_caucasian_mountain_tribe - but its own gate has
+    # always been culture_group = caucasian. These are the Circassians, the Chechens, the
+    # Dagestani jamaats and the Svans: clans of the high valleys, held in nominal subjection by
+    # Georgia, Persia, the Ottomans and eventually Russia, and never actually governed by any
+    # of them. A tribe that shares its overlord's blood is a subject. One that does not is a
+    # problem with a postponement on it.
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            government = tribal
+            AND = {
+                culture_group = caucasian
+                capital_scope = {
+                    OR = {
+                        region = caucasia_region
+                        region = south_caucasia_region
+                    }
+                }
+                NOT = { current_age = age_of_reformation }
+                NOT = { current_age = age_of_absolutism }
+                NOT = { current_age = age_of_revolutions }
+                #VU - Hashed this out as it has nothing to do with our mod. By San Felipe
+                #NOT = { has_global_flag = extended_timeline_mod }
+            }
+        }
+    }
+
+    # Properties:
+    can_send_tribute = yes
+    overlord_can_attack = no
+    uses_military_focus = no
+    can_be_annexed = yes
+    has_power_projection = no
+    overlord_protects_external = yes
+    separatists_become_subjects = yes
+    allows_taking_land_without_independence = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = no
+    extend_trading_range = yes
+
+    max_government_rank = 6
+
+    base_liberty_desire = -5.0
+    liberty_desire_development_ratio = 0.25
+    liberty_desire_same_dynasty = -5.0
+    forcelimit_to_overlord = 0.1667
+
+    relative_power_class = 2
+    diplomacy_view_class = 1
+
+    can_fight = {
+        neighboring_primitives = yes
+        other_overlord = vu_caucasian_mountain_tribe
+        # to always trigger call of arms:
+        independent_nations = yes
+        other_overlord = all
+        same_overlord = vu_caucasian_mountain_tribe
+    }
+    can_rival = {
+        neighboring_primitives = yes
+        other_overlord = vu_caucasian_mountain_tribe
+    }
+    can_ally = {
+        neighboring_primitives = yes
+        same_overlord = vu_caucasian_mountain_tribe
+    }
+    can_marry = {
+        neighboring_primitives = yes
+        same_overlord = vu_caucasian_mountain_tribe
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    embargo_rivals = no
+    scutage = yes
+    subsidize_armies = yes
+    # (immediate)
+    placate_rulers = yes
+    grant_province = no
+    grant_core_claim = yes
+    sacrifice_ruler = yes
+    sacrifice_heir = yes
+    takeondebt = yes
+    demand_additional_tribute = yes
+    knowledge_sharing = no
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        trigger = {
+            primary_culture = FROM
+        }
+        modifier = vu_caucasian_mountaintribe_same_culture_bonus
+    }
+    modifier_subject = {
+        trigger = {
+            NOT = { primary_culture = FROM }
+        }
+        modifier = vu_caucasian_mountaintribe_alien_culture_malus
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_vu_caucasian_mountain_tribe
+    subject_opinion_modifier = is_vu_caucasian_mountain_tribe
+}
+
+vu_dutch_province_subject = {
+    copy_from = default
+    count = vassal
+
+    # Graphics:
+    sprite = GFX_icon_vu_dutch_province_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_dutch_province_subject
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_dutch_province_subject
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            primary_culture = dutch
+            primary_culture = flemish
+            primary_culture = frisian
+            primary_culture = wallonian
+        }
+        capital_scope = {
+            region = low_countries_region
+        }
+        NOT = {
+            any_country = {
+                NOT = { tag = PREV }
+                has_subject_of_type = vu_dutch_province_subject
+            }
+        }
+        NOT = {
+            calc_true_if = {
+                all_subject_country = {
+                    is_subject_of_type = vu_dutch_province_subject
+                }
+                amount = 5
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    joins_overlords_wars = no #VU 2026-12: was yes, now joins only when near an enemy (vu_subject_war_call_effects.txt)
+    overlord_can_attack = no
+    can_have_subjects_of_other_types = yes
+    takes_diplo_slot = no
+    overlord_protects_external = yes
+    gets_help_with_rebels = yes
+    allows_taking_land_without_independence = yes
+    can_transfer_in_peace = no
+    does_overlord_size_count_for_warscore_cost = no
+    can_concentrate_development = no
+    can_have_great_projects_moved_by_overlord = no
+    can_be_annexed = no
+
+    base_liberty_desire = -10.0
+    liberty_desire_negative_prestige = 0.25
+    liberty_desire_development_ratio = 0.33
+    pays_overlord = 1.0
+    forcelimit_to_overlord = 0
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = no
+
+    can_fight = {
+        independent_nations = yes
+        other_overlord = all
+        same_overlord = vu_dutch_province_subject
+    }
+    can_rival = {
+        independent_nations = yes
+        other_overlord = all
+        same_overlord = vu_dutch_province_subject
+    }
+    can_ally = {
+        independent_nations = yes
+        other_overlord = all
+        same_overlord = vu_dutch_province_subject
+    }
+    can_marry = {
+        independent_nations = yes
+        other_overlord = all
+        same_overlord = vu_dutch_province_subject
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    divert_trade = yes
+    # (immediate)
+    placate_rulers = no
+    enforce_religion = no
+    enforce_culture = yes
+    siphon_income = yes
+    grant_core_claim = no
+    takeondebt = yes
+    bestow_gifts = yes
+    block_settlement_growth = no
+    allow_settlement_growth = no
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = dutch_province_subject_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = dutch_province_subject_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            has_global_flag = dutch_province_subject_no_leader_election
+            marriage_with = FROM
+        }
+        modifier = royal_marriage_no_slot_cost_modifier
+    }
+
+    overlord_opinion_modifier = is_dutch_province_subject
+    subject_opinion_modifier = is_dutch_province_subject
+}
+
+vu_revolution_subject = {
+    copy_from = default
+    count = vassal
+
+    # Graphics:
+    sprite = GFX_icon_vu_revolution_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_revolution_subject
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_revolution_subject
+
+    # Triggers:
+    # THE FRENCH REVOLUTIONARY SATELLITE - a subject of FRENCH culture.
+    # The mirror of vu_sister_republic: that one is for the peoples France made into sisters
+    # (Dutch, Ligurian, Lombard, Umbrian, Swiss, Neapolitan). This one is for Frenchmen.
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            tag = FRA
+            has_reform = revolutionary_republic_reform
+            has_reform = revolutionary_empire_reform
+        }
+    }
+
+    # Properties:
+    has_overlords_ruler = yes
+    overlord_can_attack = no
+    overlord_can_be_subject = yes
+    can_be_annexed = yes
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    separatists_become_subjects = yes
+    can_transfer_in_peace = no
+    extend_trading_range = yes
+
+    trust_on_start = 10
+
+    base_liberty_desire = -20.0
+    liberty_desire_negative_prestige = 1.0
+    liberty_desire_development_ratio = 0.125
+    liberty_desire_revolution = -10
+    pays_overlord = 1.0
+    forcelimit_to_overlord = 0.1667
+
+    relative_power_class = 3
+    diplomacy_view_class = 1
+
+    can_fight = {
+    }
+    can_rival = {
+        independent_nations = yes
+        same_overlord = vu_revolution_subject
+    }
+    can_ally = {
+        same_overlord = vu_revolution_subject
+    }
+    can_marry = {
+        same_overlord = all
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    support_loyalists = yes
+    subsidize_armies = yes
+    divert_trade = yes
+    # (immediate)
+    placate_rulers = no
+    enforce_culture = yes
+    fortify_march = yes
+    grant_core_claim = no
+    conscript_general = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = revolution_subject_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                is_revolution_target = no
+            }
+        }
+        modifier = revolution_subject_overlord_no_revolution_target_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = revolution_subject_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            FROM = {
+                is_revolution_target = yes
+            }
+            OR = {
+                is_neighbor_of = FROM
+                any_neighbor_country = {
+                    NOT = { tag = ROOT }
+                    is_subject_of = FROM
+                    is_subject_of_type = vu_revolution_subject
+                }
+            }
+            any_neighbor_country = {
+                is_revolution_target = no
+                NOT = { is_subject_of_type = vu_revolution_subject }
+            }
+        }
+        modifier = revolution_subject_overlord_no_diplomatic_relation_slot_modifier
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+
+    overlord_opinion_modifier = is_revolution_subject
+    subject_opinion_modifier = is_revolution_subject
+}
+
+vu_persian_satrapy = {
+    copy_from = default
+    count = vassal
+
+    # Graphics:
+    sprite = GFX_icon_vu_persian_satrapy
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_persian_satrapy
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_persian_satrapy
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        government = monarchy
+        OR = {
+            tag = PER
+            primary_culture = persian
+            AND = {
+                culture_group = iranian
+                dominant_culture = ROOT
+            }
+            AND = {
+                NOT = { culture_group = iranian }
+                OR = {
+                    AND = {
+                        dominant_culture = persian
+                        accepted_culture = persian
+                    }
+                    AND = {
+                        dominant_culture = luri
+                        accepted_culture = luri
+                    }
+                    AND = {
+                        dominant_culture = azerbaijani
+                        accepted_culture = azerbaijani
+                    }
+                    AND = {
+                        dominant_culture = khorasani
+                        accepted_culture = khorasani
+                    }
+                    AND = {
+                        dominant_culture = baluchi
+                        accepted_culture = baluchi
+                    }
+                    AND = {
+                        dominant_culture = afghani
+                        accepted_culture = afghani
+                    }
+                    AND = {
+                        dominant_culture = kurdish
+                        accepted_culture = kurdish
+                    }
+                    AND = {
+                        dominant_culture = mazandarani
+                        accepted_culture = mazandarani
+                    }
+                }
+            }
+            AND = {
+                accepted_culture = persian
+                num_of_owned_provinces_with = {
+                    value = 10
+                    culture = persian
+                }
+            }
+        }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    uses_tariffs = yes
+    dynamically_created_during_history = yes
+    has_power_projection = no
+    overlord_protects_external = yes
+    overlord_enforce_peace_attacking = yes
+    share_rebel_popup = no
+    separatists_become_subjects = yes
+    allows_taking_land_without_independence = yes
+    can_transfer_in_peace = no
+    transfer_subjects_when_made = yes
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    max_government_rank = 6
+
+    base_liberty_desire = -20.0
+    liberty_desire_negative_prestige = 0.05
+    liberty_desire_development_ratio = 0.25
+    liberty_desire_same_dynasty = -10.0
+    forcelimit_to_overlord = 0.0667
+
+    relative_power_class = 4
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_vassal
+
+    can_fight = {
+        other_overlord = vu_persian_satrapy
+        other_overlord = tributary_state
+        other_overlord = vu_caucasian_mountain_tribe
+        other_overlord = vu_imperial_tributary_state
+        other_overlord = vu_mandala_trade_vassal
+        other_overlord = vu_peasant_vassal
+    }
+    can_rival = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_ally = {
+        same_overlord = vu_persian_satrapy
+    }
+    can_marry = {
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    subsidize_armies = yes
+    send_officers = yes
+    divert_trade = yes
+    # (immediate)
+    placate_rulers = yes
+    replace_governor = yes
+    enforce_culture = yes
+    siphon_income = yes
+    grant_core_claim = no
+    increase_tariffs = yes
+    decrease_tariffs = yes
+    contribute_to_capital = yes
+    conscript_general = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = persian_satrapy_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            FROM = {
+                NOT = { legitimacy_equivalent = 50 }
+            }
+        }
+        modifier = persian_satrapy_overlord_has_low_legitimacy_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = persian_satrapy_overlord_modifier
+    }
+    modifier_overlord = {
+        modifier = vu_vassal_subject
+    }
+    modifier_overlord = {
+        trigger = {
+            capital_scope = {
+                OR = {
+                    superregion = persia_superregion
+                    superregion = near_east_superregion
+                    superregion = india_superregion
+                }
+            }
+            FROM = {
+                capital_scope = {
+                    OR = {
+                        superregion = persia_superregion
+                        superregion = near_east_superregion
+                        superregion = india_superregion
+                    }
+                }
+            }
+        }
+        modifier = persian_satrapy_overlord_no_dip_relation_cost_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            has_country_modifier = persian_satrapy_sword_hunt_modifier
+        }
+        modifier = persian_satrapy_overlord_sword_hunt_modifier
+    }
+
+    overlord_opinion_modifier = is_persian_satrapy
+    subject_opinion_modifier = is_persian_satrapy
+}
+
+vu_trade_outpost = {
+    copy_from = default
+
+    # Graphics:
+    sprite = GFX_icon_vu_trade_outpost
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_trade_outpost
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_trade_outpost
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            num_of_colonists = 1
+            has_reform = merchants_reform
+            has_government_attribute = is_merchant_republic
+        }
+        capital_scope = {
+            continent = europe
+        }
+        NOT = {
+            calc_true_if = {
+                all_subject_country = {
+                    is_subject_of_type = vu_trade_outpost
+                }
+                amount = 10
+            }
+        }
+    }
+
+    # Properties:
+    is_voluntary = yes
+    has_colonial_parent = yes
+    transfer_trade_power = yes
+    joins_overlords_wars = no
+    can_release_and_play = yes
+    overlord_can_attack = no
+    takes_diplo_slot = no
+    uses_military_focus = no
+    can_use_claims = no
+    counts_for_borders = no
+    share_rebel_popup = no
+    can_transfer_in_peace = no
+    can_set_mil_focus = no
+    overlord_can_fabricate_for = no
+    does_overlord_size_count_for_warscore_cost = no
+    can_concentrate_development = no
+    can_have_great_projects_moved_by_overlord = no
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    cities_required_for_bonuses = 0 #1
+
+    liberty_desire_development_ratio = 0.5
+    pays_overlord = 2.5
+    military_focus = 0
+
+    relative_power_class = 5
+    diplomacy_view_class = 1
+
+    can_fight = {
+    }
+    can_rival = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_ally = {
+    }
+    can_marry = {
+        independent_nations = yes
+        same_overlord = all
+        other_overlord = all
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    divert_trade = yes
+    # (immediate)
+    grant_province = no
+    enforce_culture = yes
+    siphon_income = yes
+    grant_core_claim = no
+    demand_artifacts = yes
+    press_sailors = yes
+    block_settlement_growth = no
+    allow_settlement_growth = no
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = trade_outpost_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            is_bankrupt = yes
+        }
+        modifier = trade_outpost_bankrupt_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = trade_outpost_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            has_country_modifier = improved_trade_outpost_modifier
+        }
+        modifier = improved_trade_outpost_overlord_modifier
+    }
+
+    overlord_opinion_modifier = is_trade_outpost
+    subject_opinion_modifier = is_trade_outpost
+}
+
+integrated_personal_union = {
+    copy_from = personal_union
+    count = personal_union
+
+    # Graphics:
+    sprite = GFX_icon_integrated_personal_union
+    diplomacy_overlord_sprite = GFX_diplomacy_leadintegrated_personal_union
+    diplomacy_subject_sprite = GFX_diplomacy_amintegrated_personal_union
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        personal_union = 1
+    }
+
+    # Properties:
+    can_be_integrated = no
+
+    liberty_desire_negative_prestige = 1.0
+    liberty_desire_development_ratio = 0.1
+    military_focus = 0.66
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_restore_personal_union
+
+    modifier_subject = {
+        modifier = integrated_personal_union_modifier
+    }
+}
+
+vu_cadet_branch = {
+    copy_from = default
+    count = personal_union
+
+    # Graphics:
+    sprite = GFX_icon_vu_cadet_branch
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_cadet_branch
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_cadet_branch
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        government = monarchy
+        religion_group = christian
+        has_regency = no
+    }
+
+    # Properties:
+    # (on)
+    counts_for_borders = yes
+    overlord_protects_external = yes
+    gets_help_with_rebels = yes
+    allows_taking_land_without_independence = yes
+    extend_trading_range = yes
+    overlord_enforce_peace_attacking = yes
+    joins_overlords_wars = no #VU 2026-12: was yes, now joins only when near an enemy (vu_subject_war_call_effects.txt)
+    # (off)
+    overlord_can_attack = no
+    can_have_subjects_of_other_types = no
+    can_transfer_in_peace = no
+    can_concentrate_development = no
+    can_have_great_projects_moved_by_overlord = no
+    can_be_annexed = no
+
+    max_government_rank = 8
+
+    #liberty_desire_negative_prestige = 0.5
+    forcelimit_to_overlord = 0.0833
+    pays_overlord = 0.5
+
+    military_focus = 0.7
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = yes
+
+    can_fight = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_rival = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_ally = {
+        independent_nations = yes
+        same_overlord = vu_cadet_branch
+    }
+    can_marry = {
+        independent_nations = yes
+        same_overlord = vu_cadet_branch
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    send_officers = yes
+    support_loyalists = yes
+    divert_trade = yes
+    # (immediate)
+    enforce_culture = yes
+    siphon_income = yes
+    grant_core_claim = yes
+    grant_province = yes
+    send_additional_troops = yes
+    seize_court_resources = yes
+    # (disabled)
+    contribute_to_capital = no
+    conscript_general = no
+    block_settlement_growth = no
+    allow_settlement_growth = no
+
+    # Modifiers:
+    # (Subject)
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = cadet_branch_modifier
+    }
+    # (Overlord)
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = cadet_branch_overlord_modifier
+    }
+    # (Opinion)
+    overlord_opinion_modifier = is_cadet_branch
+    subject_opinion_modifier = is_cadet_branch
+}
+
+
+
+vu_first_nations_reserve = {
+    copy_from = default
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            AND = {
+                is_former_colonial_nation = yes
+                capital_scope = {
+                    OR = {
+                        continent = north_america
+                        continent = south_america
+                        continent = africa
+                        continent = oceania
+                    }
+                }
+            }
+            AND = {
+                calc_true_if = {
+                    all_subject_country = {
+                        OR = {
+                            is_subject_of_type = colony
+                            is_subject_of_type = crown_colony
+                            is_subject_of_type = private_enterprise
+                            is_subject_of_type = self_governing_colony
+                        }
+                    }
+                    amount = 1
+                }
+                #NOT = {
+                #    has_global_modifier_value = {
+                #        which = native_uprising_chance
+                #        value = -0.9
+                #    }
+                #}
+            }
+        }
+    }
+
+    # Graphics:
+    sprite = GFX_icon_vu_first_nations_reserve
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_first_nations_reserve
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_first_nations_reserve
+
+    # Properties:
+    transfer_trade_power = yes
+    joins_overlords_wars = no
+    overlord_can_attack = no
+    can_have_subjects_of_other_types = yes
+    takes_diplo_slot = no
+    uses_military_focus = no
+    can_use_claims = no
+    gets_help_with_rebels = yes
+    can_transfer_in_peace = no
+    can_set_mil_focus = no
+    can_send_missionary_to_subject = no
+    overlord_can_fabricate_for = no
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    max_government_rank = 6
+
+    liberty_desire_development_ratio = 0.125
+    military_focus = 0.0
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    can_fight = {
+    }
+    can_rival = {
+        other_overlord = vu_first_nations_reserve
+    }
+    can_ally = {
+        same_overlord = vu_first_nations_reserve
+    }
+    can_marry = {
+        same_overlord = vu_first_nations_reserve
+    }
+
+    # Subject Interactions:
+    # (immediate)
+    placate_rulers = no
+    enforce_religion = no
+    grant_core_claim = no
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_civilized_modifier
+        trigger = {
+            NOT = { government = native }
+            NOT = { government = tribal }
+        }
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_uncivilized_modifier
+        trigger = {
+            OR = {
+                government = native
+                government = tribal
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_behind_in_institutions_modifier
+        trigger = {
+            FROM = {
+                institution_difference = {
+                    who = ROOT
+                    value = 1
+                }
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_ahead_in_institutions_modifier
+        trigger = {
+            institution_difference = {
+                who = FROM
+                value = 1
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_behind_in_adm_tech_modifier
+        trigger = {
+            NOT = { adm_tech = FROM }
+        }
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_ahead_in_adm_tech_modifier
+        trigger = {
+            FROM = {
+                NOT = { adm_tech = ROOT }
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_behind_in_dip_tech_modifier
+        trigger = {
+            NOT = { dip_tech = FROM }
+        }
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_ahead_in_dip_tech_modifier
+        trigger = {
+            FROM = {
+                NOT = { dip_tech = ROOT }
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_behind_in_mil_tech_modifier
+        trigger = {
+            NOT = { mil_tech = FROM }
+        }
+    }
+    modifier_subject = {
+        modifier = first_nations_reserve_ahead_in_mil_tech_modifier
+        trigger = {
+            FROM = {
+                NOT = { mil_tech = ROOT }
+            }
+        }
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = first_nations_reserve_civilized_overlord_modifier
+        trigger = {
+            NOT = { government = native }
+            NOT = { government = tribal }
+        }
+    }
+    modifier_overlord = {
+        modifier = first_nations_reserve_uncivilized_overlord_modifier
+        trigger = {
+            OR = {
+                government = native
+                government = tribal
+            }
+        }
+    }
+
+    overlord_opinion_modifier = is_first_nations_reserve
+    subject_opinion_modifier = is_first_nations_reserve
+}
+
+vu_administrative_region = {
+    copy_from = default
+
+    # Graphics:
+    sprite = GFX_icon_vu_administrative_region
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_administrative_region
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_administrative_region
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        total_development = 100
+        NOT = { has_subject_of_type = vu_administrative_region }
+    }
+
+    # Properties:
+    transfer_trade_if_merchant_republic = yes
+    joins_overlords_wars = no
+    takes_diplo_slot = no
+    has_power_projection = no
+    can_use_claims = no
+    uses_military_focus = no
+    can_set_mil_focus = no
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    max_government_rank = 6
+
+    liberty_desire_development_ratio = 0.125
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.0
+    forcelimit_to_overlord = 0
+    military_focus = 0.5
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    can_fight = {
+    }
+    can_rival = {
+    }
+    can_ally = {
+        same_overlord = vassal
+        same_overlord = march
+        same_overlord = client_vassal
+        same_overlord = client_march
+    }
+    can_marry = {
+        same_overlord = vassal
+        same_overlord = march
+        same_overlord = client_vassal
+        same_overlord = client_march
+    }
+
+    # Subject Interactions:
+    # (immediate)
+    siphon_income = yes
+    contribute_to_capital = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = administrative_region_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = HAS_ADMINISTRATIVE_REGION_ENABLE_ADMINISTRATIVE_HELP
+                has_country_flag = administrative_region_enable_administrative_help
+            }
+        }
+        modifier = administrative_region_modifier_administrative_help
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = administrative_region_overlord_modifier
+    }
+    modifier_overlord = {
+        modifier = administrative_region_overlord_admin_eff_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            num_of_owned_provinces_with = {
+                value = 2
+                development = 20
+            }
+        }
+        modifier = administrative_region_overlord_admin_eff_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            num_of_owned_provinces_with = {
+                value = 3
+                development = 20
+            }
+        }
+        modifier = administrative_region_overlord_admin_eff_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            num_of_owned_provinces_with = {
+                value = 4
+                development = 20
+            }
+        }
+        modifier = administrative_region_overlord_admin_eff_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            num_of_owned_provinces_with = {
+                value = 5
+                development = 20
+            }
+        }
+        modifier = administrative_region_overlord_admin_eff_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = HAS_ADMINISTRATIVE_REGION_ENABLE_ADMINISTRATIVE_HELP
+                has_country_flag = administrative_region_enable_administrative_help
+            }
+            NOT = { liberty_desire = 50 }
+            variable_arithmetic_trigger = {
+                custom_tooltip = ADMINISTRATIVE_REGION_HAS_BEST_RULER_SKILL_ADM
+                export_to_variable = {
+                    which = adm_var
+                    value = ADM
+                }
+                export_to_variable = {
+                    which = dip_var
+                    value = DIP
+                }
+                export_to_variable = {
+                    which = mil_var
+                    value = MIL
+                }
+                check_variable = { which = adm_var which = dip_var }
+                check_variable = { which = adm_var which = mil_var }
+            }
+        }
+        modifier = administrative_region_overlord_modifier_administrative_help_adm
+    }
+    modifier_overlord = {
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = HAS_ADMINISTRATIVE_REGION_ENABLE_ADMINISTRATIVE_HELP
+                has_country_flag = administrative_region_enable_administrative_help
+            }
+            NOT = { liberty_desire = 50 }
+            variable_arithmetic_trigger = {
+                custom_tooltip = ADMINISTRATIVE_REGION_HAS_BEST_RULER_SKILL_DIP
+                export_to_variable = {
+                    which = adm_var
+                    value = ADM
+                }
+                export_to_variable = {
+                    which = dip_var
+                    value = DIP
+                }
+                export_to_variable = {
+                    which = mil_var
+                    value = MIL
+                }
+                NOT = { check_variable = { which = adm_var which = dip_var } }
+                check_variable = { which = dip_var which = mil_var }
+            }
+        }
+        modifier = administrative_region_overlord_modifier_administrative_help_dip
+    }
+    modifier_overlord = {
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = HAS_ADMINISTRATIVE_REGION_ENABLE_ADMINISTRATIVE_HELP
+                has_country_flag = administrative_region_enable_administrative_help
+            }
+            NOT = { liberty_desire = 50 }
+            variable_arithmetic_trigger = {
+                custom_tooltip = ADMINISTRATIVE_REGION_HAS_BEST_RULER_SKILL_MIL
+                export_to_variable = {
+                    which = adm_var
+                    value = ADM
+                }
+                export_to_variable = {
+                    which = dip_var
+                    value = DIP
+                }
+                export_to_variable = {
+                    which = mil_var
+                    value = MIL
+                }
+                NOT = { check_variable = { which = adm_var which = mil_var } }
+                NOT = { check_variable = { which = dip_var which = mil_var } }
+            }
+        }
+        modifier = administrative_region_overlord_modifier_administrative_help_mil
+    }
+    modifier_overlord = {
+        trigger = {
+            marriage_with = FROM
+        }
+        modifier = royal_marriage_no_slot_cost_modifier
+    }
+
+    overlord_opinion_modifier = is_administrative_region
+    subject_opinion_modifier = is_administrative_region
+}
+
+vu_viking_settlement = {
+    copy_from = colony
+    count = colony
+
+    # Graphics:
+    sprite = GFX_icon_vu_viking_settlement
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_viking_settlement
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_viking_settlement
+
+    # Triggers:
+    is_potential_overlord = {
+        religion = norse_pagan_reformed
+    }
+
+    # Properties:
+    uses_tariffs = no
+    can_release_in_peace = yes
+    joins_colonial_wars = yes
+    overlord_can_be_subject = yes
+    can_send_tribute = yes
+    uses_military_focus = no
+    can_set_mil_focus = no
+    change_colonial_type = no
+    upgrade_subject_type = yes
+
+    liberty_desire_development_ratio = 0.075
+
+    max_government_rank = 6
+    cities_required_for_bonuses = 0 #10
+
+    naval_forcelimit_to_overlord = 0.0833
+
+    relative_power_class = 0
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = no
+
+    can_fight = {
+        other_overlord = vu_viking_settlement
+        other_overlord = colony
+        other_overlord = crown_colony
+        other_overlord = private_enterprise
+        other_overlord = self_governing_colony
+        neighboring_primitives = yes
+        colonial_region_nations = yes
+    }
+    can_rival = {
+        other_overlord = vu_viking_settlement
+        other_overlord = colony
+        other_overlord = crown_colony
+        other_overlord = private_enterprise
+        other_overlord = self_governing_colony
+        neighboring_primitives = yes
+        colonial_region_nations = yes
+    }
+    can_ally = {
+        neighboring_primitives = yes
+        same_overlord = vu_viking_settlement
+    }
+    can_marry = {
+        same_overlord = vu_viking_settlement
+    }
+
+    # Subject Interactions:
+    increase_tariffs = no
+    decrease_tariffs = no
+    replace_governor = no
+    support_loyalists = yes
+    press_sailors = yes
+    contribute_to_capital = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = viking_settlement_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = viking_settlement_overlord_modifier
+    }
+    modifier_overlord = {
+        modifier = large_colonial_nation
+        trigger = {
+            num_of_cities = 10
+        }
+    }
+
+    overlord_opinion_modifier = is_viking_settlement
+    subject_opinion_modifier = is_viking_settlement
+}
+
+vu_banking_family_subject = {
+    copy_from = default
+
+    # Graphics:
+    sprite = GFX_icon_vu_banking_family_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_banking_family_subject
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_banking_family_subject
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            AND = {
+                full_idea_group = economic_ideas
+                full_idea_group = trade_ideas
+                OR = {
+                    full_idea_group = influence_ideas
+                    full_idea_group = diplomatic_ideas
+                }
+            }
+            government = republic
+            # Monarchy
+            has_reform = plutocratic_reform
+            has_reform = huangdom_reform
+            has_reform = rahanate_reform
+            has_reform = datunate_reform
+            has_reform = lakanate_reform
+            has_reform = enforce_trader_privileges_reform
+            has_reform = bengali_reform
+            has_reform = meritocratic_focus_reform
+            # Theocracy
+            has_reform = pious_merchants_reform
+            # Custom Rule
+            #has_government_attribute = can_create_banking_family_subject_rule
+        }
+        NOT = { has_subject_of_type = vu_banking_family_subject }
+    }
+
+    # Properties:
+    is_voluntary = yes
+    joins_overlords_wars = no
+    overlord_can_attack = no
+    overlord_can_be_subject = yes
+    can_have_subjects_of_other_types = yes
+    takes_diplo_slot = no
+    uses_military_focus = no
+    overlord_protects_external = yes
+    counts_for_borders = no
+    overlord_enforce_peace_attacking = yes
+    can_use_claims = no
+    can_set_mil_focus = no
+    can_send_missionary_to_subject = no
+    overlord_can_fabricate_for = no
+    does_overlord_size_count_for_warscore_cost = no
+    can_concentrate_development = no
+    can_have_great_projects_moved_by_overlord = no
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    max_government_rank = 6
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+
+    base_liberty_desire = -5.0
+    liberty_desire_development_ratio = 0.25
+    military_focus = 0.5
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = no
+
+    can_fight = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_rival = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_ally = {
+        independent_nations = yes
+        other_overlord = all
+    }
+    can_marry = {
+        independent_nations = yes
+        other_overlord = all
+        same_overlord = all
+    }
+
+    restoration_cb = cb_disloyal_banking_family_subject
+
+    # Subject Interactions:
+    divert_trade = yes
+    enforce_religion = no
+    grant_province = no
+    grant_core_claim = no
+    bestow_gifts = yes
+    block_settlement_growth = no
+    allow_settlement_growth = no
+    siphon_income = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = banking_family_subject_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            num_of_cities = 1
+        }
+        modifier = banking_family_subject_size_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            num_of_cities = 2
+        }
+        modifier = banking_family_subject_size_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            num_of_cities = 3
+        }
+        modifier = banking_family_subject_size_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            num_of_cities = 4
+        }
+        modifier = banking_family_subject_size_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = ENABLED_BANKING_FAMILY_SUBJECT_DEMAND_WAR_CHEST_CONTRIBUTION_TT
+                has_country_flag = banking_family_subject_demand_war_chest_contribution
+            }
+        }
+        modifier = banking_family_subject_demand_war_chest_contribution_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = banking_family_subject_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = ENABLED_BANKING_FAMILY_SUBJECT_DEMAND_WAR_CHEST_CONTRIBUTION_TT
+                has_country_flag = banking_family_subject_demand_war_chest_contribution
+            }
+            NOT = { liberty_desire = 50 }
+        }
+        modifier = banking_family_subject_demand_war_chest_contribution_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            marriage_with = FROM
+        }
+        modifier = royal_marriage_no_slot_cost_modifier
+    }
+
+    overlord_opinion_modifier = is_banking_family_subject
+    subject_opinion_modifier = is_banking_family_subject
+}
+
+vu_defensive_march = {
+    copy_from = march
+    count = march
+
+    # Graphics:
+    sprite = GFX_icon_vu_defensive_march
+    diplomacy_overlord_sprite = GFX_diplomacy_leadvu_defensive_march
+    diplomacy_subject_sprite = GFX_diplomacy_amvu_defensive_march
+
+    # Triggers:
+    is_potential_overlord = {
+        primitives = no
+    }
+
+    # Properties:
+    relative_power_class = 2
+    diplomacy_view_class = 1
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = subject_nation
+    }
+    modifier_subject = {
+        modifier = defensive_march_low_dev_modifier
+        trigger = {
+            NOT = { development_of_overlord_fraction = 0.25 }
+        }
+        expiration_message_overlord = MARCHTOOLARGE
+        expiration_message_subject = MARCHTOOLARGEUS
+    }
+    modifier_subject = {
+        trigger = {
+            has_country_flag = call_defensive_march_to_offensive_war
+        }
+        modifier = defensive_march_offensive_war_modifier
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_march_subject
+    }
+    modifier_overlord = {
+        trigger = {
+            NOT = { development_of_overlord_fraction = 0.25 }
+            NOT = {
+                is_in_war = {
+                    attackers = ROOT
+                }
+            }
+        }
+        modifier = defensive_march_low_dev_overlord_modifier
+    }
+
+    overlord_opinion_modifier = is_defensive_march
+    subject_opinion_modifier = is_defensive_march
+}

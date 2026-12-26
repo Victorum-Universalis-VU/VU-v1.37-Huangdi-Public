@@ -1,0 +1,42 @@
+#6469 - Ghafsai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ghafsai"
+is_city = yes
+
+#Province Culture
+culture = moroccan
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOR
+controller = MOR
+add_core = MOR
+
+#Claimants
+add_core = FEZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD } # Alhomad territorial lands - By San Felipe
+1444.11.11 = { owner = MOR controller = MOR add_core = MOR remove_core = AMD } # Moroccan territorial lands - By San Felipe

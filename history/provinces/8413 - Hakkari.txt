@@ -1,0 +1,33 @@
+#8413 - Hakkari
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hakkari"
+is_city = yes
+
+#Province Culture
+culture = kurdish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool	#Mountainous terrain only good for grazing
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HAK
+controller = HAK
+add_core = HAK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 

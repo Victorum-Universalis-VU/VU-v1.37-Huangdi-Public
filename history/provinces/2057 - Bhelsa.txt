@@ -1,0 +1,48 @@
+#2057 - Bhelsa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bhelsa"
+is_city = yes
+
+#Province Culture
+culture = malvi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MLW
+controller = MLW
+add_core = MLW
+
+#Claimants
+add_core = BHP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes
+
+1444.11.11 = {
+	remove_core = BHP
+} # VU revert to 1444 (Sphinxy China)

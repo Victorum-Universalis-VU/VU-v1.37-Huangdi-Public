@@ -1,0 +1,125 @@
+#COU - Coucy
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 1
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 7961 #Soissons - Coucy lordship (Laonnois/Soissonnais)
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR COU
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Aggressive expansion and boundary friction with neighbouring ecclesiastical lords
+    historical_rival = BEV #Bishopric of Beauvais / Primary southwestern church rival
+    historical_rival = AMI #Bishopric of Amiens / Competitive northwestern neighbor friction
+    historical_friend = FRA #Kingdom of France / Allied Capetian crown interest against English plots
+
+    #Ruler: Enguerrand I (Enguerrand III "The Great", Lord of Coucy, builder of Europe's largest keep)
+    monarch = {
+        name = "Enguerrand"
+        monarch_name = "Enguerrand I"
+        dynasty = "de Coucy"
+        birth_date = 1182.1.1
+        adm = 4 #Ambitious state planner who constructed the colossal, near-impregnable Château de Coucy
+        dip = 3 #Proudly defiant baron who famously coined the slogan: "Roi ne suis... suis le seigneur de Coucy"
+        mil = 5 #Fearsome warlord who commanded the core French vanguard divisions at Bouvines
+    }
+
+    #Queen Consort: Marie de Montmirel (Bringing massive northern French estates and wealth)
+    queen = {
+        country_of_origin = FRA
+        name = "Marie"
+        dynasty = "de Montmirel"
+        birth_date = 1192.4.15
+        death_date = 1273.3.8
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Raoul (Groomed military heir ensuring family martial dominance)
+    heir = {
+        name = "Raoul"
+        monarch_name = "Raoul I"
+        dynasty = "de Coucy"
+        birth_date = 1210.8.20
+        death_date = 1250.2.8
+        claim = 100
+        adm = 2
+        dip = 3
+        mil = 4 #Trained extensively to command the family's elite heavy cavalry retinue
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Enguerrand the Great personally commanding the ultimate shock forces of the Picardy march
+    leader = {
+        name = "Enguerrand de Coucy"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 5 #Unstoppable heavy cavalry commander who routinely breaks enemy formations
+        siege = 3 #Expert in fortified architecture and structural siege tactics
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned as a major defensive bastion during the final stages of the Hundred Years' War
+    historical_rival = ENG #Kingdom of England / Focused entirely on expelling English and Burgundian elements
+    historical_friend = FRA #Kingdom of France / Strong military cooperation with the Valois crown
+
+    #Ruler: Enguerrand II (Enguerrand VII de Coucy, legendary international diplomat and marshal)
+    monarch = {
+        name = "Enguerrand"
+        monarch_name = "Enguerrand II"
+        dynasty = "de Coucy"
+        birth_date = 1340.4.18
+        adm = 4 #Astute administrator who masterfully repaired and modernised his regional fiefs
+        dip = 5 #Elite international negotiator respected by both the English and French royal courts
+        mil = 5 #Renowned knightly commander, veteran of major continental and crusade campaigns
+    }
+
+    #Queen Consort: Isabelle Plantagenet (Daughter of King Edward III of England, a major dynastic bridge)
+    queen = {
+        country_of_origin = ENG
+        name = "Isabelle"
+        dynasty = "Plantagenet"
+        birth_date = 1344.6.16
+        death_date = 1379.4.24
+        female = yes
+        adm = 3
+        dip = 4 #Shrewd political player who helped bridge high-stakes royal rifts
+        mil = 1
+    }
+
+    #Heir: Marie (Marie de Coucy, Countess of Soissons, securing dynastic continuity for the line)
+    heir = {
+        name = "Marie"
+        monarch_name = "Marie I"
+        dynasty = "de Coucy"
+        birth_date = 1366.4.11
+        death_date = 1405.3.3
+        claim = 95
+        female = yes
+        adm = 4 #Highly capable manager who defended the family's extensive land deeds
+        dip = 3
+        mil = 2
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Enguerrand VII de Coucy active in the field as one of Western Europe's premier generals
+    leader = {
+        name = "Enguerrand de Coucy"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 5 #Master of chivalric heavy shock warfare and elite frontline counter-offensives
+        siege = 2
+    }
+}

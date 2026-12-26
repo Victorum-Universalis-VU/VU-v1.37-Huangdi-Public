@@ -1,0 +1,33 @@
+#39 - Kurland
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kuldiga"			#DE Goldingen
+is_city = yes
+
+#Province Culture
+culture = curonian          #Was latvian but changed by San Felipe on advice of Morsmessor
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIV
+controller = LIV
+add_core = LIV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 

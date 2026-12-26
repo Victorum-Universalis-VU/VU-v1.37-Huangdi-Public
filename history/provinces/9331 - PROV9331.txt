@@ -1,0 +1,22 @@
+# 9331 - PROV9331
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 8416; reverts to Sphinxy's 1444 data below.
+
+owner = PLN
+controller = PLN
+add_core = PLN
+culture = tamil
+religion = hinduism
+capital = ""
+trade_goods = seafood
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 4
+is_city = yes
+
+1444.11.11 = {
+	owner = JFN
+	controller = JFN
+	add_core = JFN
+	remove_core = PLN
+} # VU revert to 1444 (Sphinxy China)

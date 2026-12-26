@@ -1,0 +1,40 @@
+#5567 - Maguana
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Maguana"
+
+#Province Culture
+culture = arawak
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = sugar 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MGA
+controller = MGA
+add_core = MGA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 6
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 50			#Approx. 750k over 12 provinces
+native_ferocity = 1
+native_hostileness = 1

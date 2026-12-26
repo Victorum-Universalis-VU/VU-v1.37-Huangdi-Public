@@ -1,0 +1,40 @@
+#5851 - Wailaki
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wailaki"
+
+#Province Culture
+culture = hupa
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Natural Wonders
+add_permanent_province_modifier = {
+    name = vu_redwood_forests 
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 20
+native_ferocity = 1
+native_hostileness = 3

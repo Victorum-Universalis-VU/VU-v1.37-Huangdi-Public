@@ -1,0 +1,33 @@
+#OLB - Olberi (Kipchak Confederation member)
+government = monarchy
+add_government_reform = vu_kipchak_confederation_subject_reform
+government_rank = 4
+technology_group = nomad_group
+primary_culture = cuman
+religion = tengri_pagan_reformed
+capital = 466
+
+#History by DM
+1215.5.3 = {
+	historical_friend = TRB #Terteroba - paramount clan of the Kipchak Confederation
+	historical_rival = KHA #Mongol Khanate
+	monarch = {
+		name = "Alp Qara"
+		dynasty = "Olberli"
+		birth_date = 1175.1.1
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+	heir = {
+		name = "Konchek"
+		monarch_name = "Konchek II"
+		dynasty = "Olberli"
+		birth_date = 1200.1.1
+		death_date = 1255.1.1
+		claim = 90
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+}

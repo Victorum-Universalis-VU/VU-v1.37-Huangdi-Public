@@ -1,0 +1,59 @@
+#5224 - CapeBon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nabeul"
+is_city = yes
+
+#Province Culture
+culture = tunisian
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = olive_oil
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUN
+controller = TUN
+add_core = TUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 4
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+#1291.5.21 = { #VictorumUniversalis batch edit shortcut the first shattering begins
+#	owner = ---
+#	controller = ---
+#	add_core = ---
+#	remove_core = ---
+#} #Fantasy/alt-history tags for gameplay & multiplayer balance in SE. Please also remember to cut any cores from original larger tags then readd below.
+#1291.5.23 = { #VictorumUniversalis batch edit shortcut the first shattering ends
+#	owner = ---
+#	controller = ---
+#	add_core = ---
+#	remove_core = ---
+#} #End of shattered history. Please revert owner to historical and cut any fantasy cores. Also don't forget to readd any cut historical cores
+#1291.5.24 = { #VictorumUniversalis batch edit shortcut first performance start begins
+#	owner = ---
+#	controller = ---
+#	add_core = ---
+#} #Cut all mod added tags, reverting to nearest or most logical vanilla tag owner. I think it is safe to leave cores, though.
+#1291.5.26 = { #VictorumUniversalis batch edit shortcut first performance start ends
+#	owner = ---
+#	controller = ---
+#	remove_core = ---
+#} #Return to proper mod added owners and cuts vanilla core, typically.

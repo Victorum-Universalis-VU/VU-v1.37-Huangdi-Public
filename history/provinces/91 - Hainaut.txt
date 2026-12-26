@@ -1,0 +1,49 @@
+#91 - Hainaut
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mons"
+is_city = yes
+
+#Province Culture
+culture = wallonian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HAI
+controller = HAI
+add_core = HAI
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 3
+
+#Commerce
+center_of_trade = 2
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+	name = vu_potential_archaeological_dig
+	duration = -1
+}

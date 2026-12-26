@@ -1,0 +1,40 @@
+#8554 - Mong Lem
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Lem"
+is_city = yes
+
+#Province Culture
+culture = shan
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HSE
+controller = HSE
+add_core = HSE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+1444.11.11 = {
+	owner = LCH
+	controller = LCH
+	add_core = LCH
+	remove_core = HSE
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,39 @@
+#7030 - Macerata
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Macerata"
+is_city = yes
+
+#Province Culture
+culture = umbrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats #Changed from grain - DM
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MRT
+controller = MRT
+add_core = MRT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe
+1444.11.11 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe

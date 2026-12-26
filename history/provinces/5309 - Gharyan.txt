@@ -1,0 +1,42 @@
+#5309 - Gharyan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gharyan"
+is_city = yes
+
+#Province Culture
+culture = libyan_berber_culture
+
+#Province Religion
+religion = ibadi
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUN
+controller = TUN
+add_core = TUN
+
+#Claimants
+add_core = GDM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = GDM controller = GDM add_core = GDM } # Ghadames territorial lands - By San Felipe
+1444.11.11 = { owner = TUN controller = TUN add_core = TUN } # Tunisian territorial lands - By San Felipe

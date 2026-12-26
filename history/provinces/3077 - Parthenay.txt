@@ -1,0 +1,51 @@
+#3077 - Parthenay
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Thouars"
+is_city = yes
+
+#Province Culture
+culture = poitevin_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Claimants
+add_core = POI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = ANJ 
+	controller = ANJ 
+	add_core = ANJ 
+	add_core = PRO
+} # Anjou is appanage of the French Kingdom - By San Felipe

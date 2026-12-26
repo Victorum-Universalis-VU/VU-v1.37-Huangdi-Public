@@ -1,0 +1,41 @@
+#8418 - Sitawaka
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sitawaka"
+is_city = yes
+
+#Province Culture
+culture = sinhala
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = gems
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the kingdom of Polonnaruwa - VU 2026-10-28)
+owner = PLN
+controller = PLN
+add_core = PLN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = CEY
+	controller = CEY
+	add_core = CEY
+	remove_core = PLN
+}

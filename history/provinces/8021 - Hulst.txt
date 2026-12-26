@@ -1,0 +1,33 @@
+#8021 - Hulst
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hulst"			#Best option would be Sluis, but this town is connected strongly with Bruges in the next province over. Terneuzen would also be an option, but Niki had a tizzy over how unimportant it was in early period, so Hulst it is.
+is_city = yes
+
+#Province Culture
+culture = ger_flemish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = seafood			#Poorest part of Flanders, it appears.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FLA
+controller = FLA
+add_core = FLA
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2

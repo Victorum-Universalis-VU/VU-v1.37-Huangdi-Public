@@ -1,0 +1,67 @@
+#44 - Hamburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hamburg"
+is_city = yes
+
+#Province Culture
+culture = holsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HAM
+controller = HAM
+add_core = HAM
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 11
+base_production = 11
+base_manpower = 8
+
+#Commerce
+center_of_trade = 4 #This is just a false-flag
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = elbe_estuary_modifier
+	duration = -1
+}
+
+#Monuments
+add_permanent_province_modifier = {
+	name = vu_brauhaus_der_hansa
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_4
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Minority Groups
+add_permanent_province_modifier = {
+    name = jewish_population 
+    duration = -1
+}
+
+#Buildings
+fort_15th = yes

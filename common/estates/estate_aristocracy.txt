@@ -1,0 +1,108 @@
+estate_aristocracy = {
+	icon = 2
+	
+	trigger = {
+		vu_has_chinese_estates = yes	#VU 2026-12: Korea uses its own estates
+	}
+	
+	# These scale with loyalty & power
+	country_modifier_happy = {
+		monthly_reform_progress_modifier = 0.1
+		land_maintenance_modifier = -0.10
+		global_autonomy = 0.05
+		yearly_corruption = 0.12
+		global_tax_modifier = 0.10
+		eunuchs_loyalty_modifier = -0.10
+	}
+	country_modifier_neutral = {
+		monthly_reform_progress_modifier = 0.05
+		land_maintenance_modifier = -0.05
+		global_autonomy = 0.08
+		yearly_corruption = 0.15
+		global_tax_modifier = 0.025
+		eunuchs_loyalty_modifier = -0.05
+	}	
+	country_modifier_angry = {
+		monthly_reform_progress_modifier = -0.1
+		land_maintenance_modifier = 0.20
+		yearly_corruption = 0.20
+		global_autonomy = 0.15
+		global_tax_modifier = -0.20
+		imperial_mandate = -0.01
+		global_unrest = 2
+	}
+	land_ownership_modifier = {
+		aristocracy_loyalty_modifier = 0.2
+	}
+
+	# Loyalty modifiers
+	#base_loyalty = -20
+
+	province_independence_weight = {
+		factor = 1
+	}
+
+	# Influence modifiers
+	base_influence = 10
+	influence_modifier = {	
+		desc = EST_HIGH_DEVELOPMENT_PROVINCE
+		trigger = {
+			any_owned_province = {
+				development = 30
+			}
+		}
+		influence = 5
+	}
+	influence_modifier = {
+		desc = EST_VAL_OTHER_ESTATE_IN_POWER
+		trigger = {
+			OR = {
+				has_disaster = estate_nobility_disaster
+				has_disaster = estate_church_disaster
+				has_disaster = estate_brahmins_disaster
+				has_disaster = estate_jains_disaster
+			}
+		}	
+		influence = -40
+	}
+	
+	privileges = {
+    	estate_aristocracy_land_rights
+		estate_aristocracy_supremacy_over_crown
+		estate_aristocracy_diplomacy_realm_centralisation
+		estate_aristocracy_diplomacy_realm_decentralisation
+		estate_aristocracy_diplomacy_kowtow_embassies
+		estate_aristocracy_diplomacy_national_supremacy
+		estate_aristocracy_diplomacy_benevolence_authority
+		estate_aristocracy_holdings_landed_estates
+		estate_aristocracy_holdings_rural_semi_autonomous
+		estate_aristocracy_holdings_noble_levy_partial_exemption
+		estate_aristocracy_holdings_restrict_property
+		estate_aristocracy_holdings_encourage_property
+		estate_aristocracy_holdings_state_funding
+		estate_aristocracy_administrative_aristocratic_adivisors
+		estate_aristocracy_administrative_military_commission
+		estate_aristocracy_organisation_peasantry_free_movement
+		estate_aristocracy_organisation_imperial_clan_court		
+		estate_aristocracy_organisation_expand_fiefdoms
+		estate_aristocracy_organisation_abolish_peerage
+		estate_aristocracy_social_confucian_responsibilities
+		estate_aristocracy_social_prohibition_of_luxuries
+		estate_aristocracy_social_restroration_assistance
+		estate_aristocracy_social_raise_emergency_funds
+		estate_aristocracy_social_confer_titles_nobility_foreigners 
+		estate_aristocracy_monopoly_of_metals
+		estate_aristocracy_monopoly_of_livestock
+		estate_aristocracy_monopoly_of_gems
+		estate_aristocracy_monopoly_of_grain
+		estate_aristocracy_monopoly_of_lumber
+	}
+	
+	agendas = {
+		
+	}
+
+	color = { 255 255 46 }
+	
+	influence_from_dev_modifier = 1.0
+}

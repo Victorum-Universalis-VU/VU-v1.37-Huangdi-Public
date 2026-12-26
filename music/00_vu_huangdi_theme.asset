@@ -1,0 +1,6 @@
+# Huangdi's menu theme (Oaths of Truth). The 00_ and zz_ copies are the same on
+# purpose, so it wins over song mods that define "maintheme" or ship maintheme.ogg.
+music = {
+	name = "maintheme"
+	file = "vu_huangdi_theme.ogg"
+}

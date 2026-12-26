@@ -1,0 +1,41 @@
+#6431 - Hei
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hei"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = books #Known during the Heian period (794–1185) literature, poetry, and art. - SF
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Kamakura shogunate (Minamoto no Sanetomo, Hojo regency); Hojo held the shugo posts here - VU 2026-10-28)
+owner = KMA
+controller = KMA
+add_core = KMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 4
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = KSA
+	controller = KSA
+	add_core = KSA
+	remove_core = KMA
+}

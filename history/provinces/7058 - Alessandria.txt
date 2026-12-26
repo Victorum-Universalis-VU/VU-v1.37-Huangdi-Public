@@ -1,0 +1,47 @@
+#7058 - Alessandria
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alessandria"
+is_city = yes
+
+#Province Culture
+culture = piedmontese #Eastern Piedmontese. It has influence from neighboring Emilian, Lombard, and Ligurian, but is not classified as Lombard despite Darth Modus putting it that way in the history files.
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = gunpowder #was grain, gunpowder introduced from east and brought by genosese traders
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ASD
+controller = ASD
+add_core = ASD
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1396.1.1 = {
+	base_tax = 15 
+	base_production = 15
+	base_manpower = 9
+} # Visconti relationship with the HRE emperor elevates Milan to a duchy, which we'll call a kingdom in HRE game terms. Also calling this good for the city's wealth, though this is probably a bit reversed. Strongly Ghibelline at this point.

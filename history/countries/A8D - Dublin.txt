@@ -1,0 +1,88 @@
+#A8D - Dublin
+government = theocracy
+primary_culture = celtic_irish_culture
+religion = catholic
+technology_group = english_tech_group
+unit_type = western
+capital = 373 # Dublin
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Highly autonomous yet formally subject ecclesiastical lord-ship
+    # operating tightly inside the Anglo-Norman Lordship of Ireland network layer.
+    # Level 5 matches your Marquisate/March level system standard for high ecclesiastical principalities.
+    add_government_reform = church_of_england_archbishopric_reform
+    government_rank = 5 # Prince-Archbishopric Tier
+
+    historical_rival = LEI # Leinster / Local competitive Anglo-Norman marcher lordship
+    historical_rival = CNN # Connacht / Persistent western Celtic expansionist threat pressing borders
+    historical_friend = ENG # Kingdom of England / Direct sovereign crown anchor protecting Anglo-Norman liberties
+
+    monarch = {
+        name = "Henry"
+        monarch_name = "Henry I"
+        dynasty = "de Loundres"
+        birth_date = 1168.1.1
+        adm = 5 # Masterful administrator and Justiciar of Ireland who built Dublin Castle and codified local court laws
+        dip = 4 # Shrewd diplomat who served as a trusted advisor to King John and attended the Magna Carta council
+        mil = 3 # Heavily fortified church lands and garrison approaches surrounding the Liffey river valley
+    }
+    heir = {
+        name = "Luke"
+        monarch_name = "Luke I"
+        dynasty = "of Dublin"
+        birth_date = 1190.1.1
+        death_date = 1255.12.12
+        claim = 100
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+    leader = {
+        name = "Henry de Loundres"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 # Capable field commander seasoned by regional Anglo-Norman marcher border skirmishes
+        siege = 3
+    }
+}
+
+1444.1.1 = {
+    # HISTORICAL SYSTEM VERIFICATION:
+    # No redundant reform or rank change entries are added here. Historically, the territory
+    # maintained its unique ecclesiastical rank and relationship under the English Crown system,
+    # keeping its Rank 5 church matrix fully intact through the 1444 start date.
+    historical_rival = KID # Kildare / Intense friction with the powerful local Fitzgerald family over Pale hegemony
+    historical_rival = LEI # Leinster / Continuous border and custom toll clashes with the Gaelic clans
+    historical_friend = ENG # Kingdom of England / Core royal dynastic and administrative protective shield preserved
+
+    monarch = {
+        name = "Richard"
+        monarch_name = "Richard I"
+        dynasty = "Talbot"
+        birth_date = 1390.1.1
+        adm = 4 # Astute domestic manager and Lord Chancellor of Ireland who successfully stabilized Pale finances
+        dip = 4 # Shrewd political player heavily active in navigating the volatile Anglo-Irish council factions
+        mil = 3 # Relied on localized peasant leveling systems and fortified boundary trenches to hold the Pale line
+    }
+    heir = {
+        name = "Michael"
+        monarch_name = "Michael I"
+        dynasty = "Tregury"
+        birth_date = 1410.3.15
+        death_date = 1471.12.21
+        claim = 95
+        adm = 5 # Highly educated administrative prelate who heavily reformed Dublin's regional registries
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "The Pale Warden"
+        type = general
+        manuever = 4 # Excellent operational navigation through tricky Irish wetlands, peat bogs, and coastal tracks
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

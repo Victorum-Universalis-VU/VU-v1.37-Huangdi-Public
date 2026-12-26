@@ -1,0 +1,41 @@
+#8638 - Sai Yok
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sai Yok"
+is_city = yes
+
+#Province Culture
+culture = mon
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Pagan Empire (Htilominlo) - VU 2026-10-28)
+owner = PGN
+controller = PGN
+add_core = PGN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 #Abandoned ever since the collapse of the Khmer Empire 
+base_manpower = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = AYU
+	controller = AYU
+	add_core = AYU
+	remove_core = PGN
+}

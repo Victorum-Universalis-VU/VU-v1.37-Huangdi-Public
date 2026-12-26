@@ -1,0 +1,122 @@
+#HLZ - Holzhausen
+government = monarchy
+add_government_reform = vu_unlocked_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = hessian
+capital = 7541 #Burgholzhausen / Taunus-Hessian Border Core
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Local knightly feuds and border disputes over Wetterau forest jurisdictions
+    historical_rival = HES #Hessen / Encroaching northern landgraviate powerhouse threat
+    historical_rival = MAI #Archbishopric of Mainz / Aggressive southern ecclesiastical expansionist
+    historical_friend = NSA #County of Nassau / Reliable neighboring regional dynastic protector
+
+    #Ruler: Heinrich I (Sir Heinrich von Holzhausen, anchoring the early family manor lands)
+    monarch = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Holzhausen"
+        birth_date = 1175.1.1
+        adm = 3 #Focused on defending local village clearings, agrarian plots, and tithe records
+        dip = 3 #Maintained close legalistic ties with imperial courts to preserve immediacy
+        mil = 4 #Capable local commander veteran in building fortified stone tower keeps
+    }
+
+    #Queen Consort: Doña Gertrud (Ties to local regional high noble Rhenish lineages)
+    queen = {
+        country_of_origin = HLZ
+        name = "Gertrud"
+        dynasty = "von Holzhausen"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Johann (Groomed successor trained in regional comtal court jurisprudence)
+    heir = {
+        name = "Johann"
+        monarch_name = "Johann I"
+        dynasty = "von Holzhausen"
+        birth_date = 1202.1.1
+        death_date = 1258.8.14
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding family estate charters and registries
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Heinrich von Holzhausen personally commanding the local valley garrison defense unit
+    leader = {
+        name = "Heinrich von Holzhausen"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician expert in rapid ambush along the local forest tracks
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the late-medieval consolidation wave to preserve regional autonomy
+    historical_rival = HES #Hessen / Continuous high friction over territorial core boundaries
+    historical_friend = FRA #Frankfurt / Crucial nearby imperial city trading partner and financial ally
+
+    #Ruler: Gil I (Gil von Holzhausen, leading patrician and imperial court marshal)
+    monarch = {
+        name = "Gil"
+        monarch_name = "Gil I"
+        dynasty = "von Holzhausen"
+        birth_date = 1404.3.12
+        adm = 4 #Astute domestic manager who expanded family estate registries and urban investments
+        dip = 4 #Highly connected court negotiator who served extensively on high-tier imperial boards
+        mil = 3 #Relied heavily on well-defended castle walls and professional mercenary contingents
+    }
+
+    #Queen Consort: Grete von Ingelheim (Strategic dynastic link to powerful regional high noble lines)
+    queen = {
+        country_of_origin = HES
+        name = "Grete"
+        dynasty = "von Ingelheim"
+        birth_date = 1412.7.19
+        death_date = 1471.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Burkard (The future celebrated military captain and lineage successor)
+    heir = {
+        name = "Burkard"
+        monarch_name = "Burkard I"
+        dynasty = "von Holzhausen"
+        birth_date = 1432.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier regional jurisprudence
+        mil = 4 #Capable young military commander veteran in leading elite frontline troops
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced local marcher captain commissioned to safeguard the critical valley checkpoints
+    leader = {
+        name = "Taunus Frontier Captain"
+        type = general
+        manuever = 4 #Excellent operational navigation through local dense woodlands and hills
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+

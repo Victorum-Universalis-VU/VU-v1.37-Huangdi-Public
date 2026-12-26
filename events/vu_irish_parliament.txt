@@ -1,0 +1,45 @@
+namespace = vu_irish_parliament
+
+########################################################################################
+# THE PARLIAMENT OF IRELAND (advisory)
+#
+# The Lordship of Ireland was not governed from Westminster. It had its own Justiciar, its
+# own exchequer and, from 1297, its OWN parliament -- a separate institution, not a branch
+# of the English one. The assembly at CASTLEDERMOT on 18 June 1264 (Justiciar Richard de la Rochelle)
+# is the first on record, but it was probably only a council of bishops, abbots and peers - i.e. the
+# Justiciar's Council (vu_irish_justiciars_council_reform). The first REPRESENTATIVE parliament was
+# WOGAN'S PARLIAMENT, Dublin 1297: the Justiciar Sir John Wogan summoned two elected knights from
+# every shire and liberty (towns from 1299/1300). It sat on at Dublin, Drogheda, Kilkenny and Trim
+# until Poynings' Law subordinated it to the English council in 1494. Same standard as England,
+# whose Parliament dates from the first summons of the commons (Montfort, 1265). Moved 2026-10-15 (Modus).
+#
+# DON'T RAILROAD (Darth Modus, 2026-10-14): this event only ADVISES. It tells the player that a
+# Parliament can now be summoned and why, and unlocks the decision "Summon the Knights of the Shires"
+# (decisions/vu_parliament_decisions.txt). The DECISION sets vu_has_own_parliament and adds
+# vu_irish_parliament_reform. Decision window 1297-1493 (Poynings' Law 1494); the player may never take it. The AI takes it.
+########################################################################################
+
+country_event = {
+	id = vu_irish_parliament.1
+	title = "vu_irish_parliament.1.t"
+	desc = "vu_irish_parliament.1.d"
+	picture = "vu_parliament_of_ireland_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = ANI
+		is_year = 1297
+		NOT = { has_country_flag = vu_has_own_parliament }
+		NOT = { has_country_flag = vu_irish_parliament_advised }
+	}
+
+	option = {
+		# Noted - the decision is now available.
+		name = "vu_irish_parliament.1.a"
+		hidden_effect = {
+			set_country_flag = vu_irish_parliament_advised
+		}
+	}
+}

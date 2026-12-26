@@ -1,0 +1,50 @@
+#HPC - Haripunchai
+#VU 2026-10-28 - Indochina 1215 tag.
+
+graphical_culture = thaigfx
+
+color = { 120 60 110 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = {
+	"Sabbasiddhi #0" = 40
+	"Adittaraja #0" = 40
+	"Yi Ba #0" = 40
+	"Trabaka #0" = 20
+	"Dhammikaraja #0" = 20
+	"Rathaputra #0" = 20
+	"Mahantayasa #0" = 20
+	"Anantayasa #0" = 20
+	"Kamala #0" = 20
+	"Uchita #0" = 20
+}
+
+leader_names = {
+	Haripunchai Lamphun Khelang Lampang Mon Lawa Chamadevi Ramanna Sona Uttara Buddha Dhamma Ananta Sabba Aditta Mahanta Trabaka Uchita Kamala Sudeva
+}
+
+ship_names = {
+	"Naga" "Garuda" "Hamsa" "Erawan" "Mekong" "Irrawaddy" "Salween" "Chao Phraya" "Indra" "Vishnu" "Shiva" "Buddha" "Dhamma" "Sangha" "Lotus" "Kinnari" "Makara" "Yaksha" "Apsara" "Meru"
+}

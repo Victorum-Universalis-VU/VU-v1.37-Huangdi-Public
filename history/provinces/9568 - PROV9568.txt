@@ -1,0 +1,25 @@
+# 9568 - PROV9568
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4465; reverts to Sphinxy's 1444 data below.
+
+owner = RTB
+controller = RTB
+add_core = RTB
+add_core = HAD
+culture = rajput
+religion = hinduism
+capital = ""
+trade_goods = tea 
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+1444.11.11 = {
+	owner = MER
+	controller = MER
+	add_core = MER
+	remove_core = HAD
+	remove_core = RTB
+	culture = braj
+} # VU revert to 1444 (Sphinxy China)

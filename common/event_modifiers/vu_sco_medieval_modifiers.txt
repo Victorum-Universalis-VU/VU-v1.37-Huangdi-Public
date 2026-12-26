@@ -1,0 +1,77 @@
+#VU 2026-10-23: Scotland's medieval mission rewards (vu_sco_medieval_1-5 in missions/RB_Scottish_Missions.txt)
+vu_sco_med_border_settled = {
+	improve_relation_modifier = 0.15
+	global_unrest = -1
+}
+vu_sco_med_golden_age = {
+	stability_cost_modifier = -0.10
+	global_tax_modifier = 0.05
+	prestige = 0.5
+}
+vu_sco_med_arbroath = {
+	legitimacy = 0.5
+	global_unrest = -1
+	diplomatic_reputation = 1
+}
+vu_sco_med_royal_authority = {
+	nobles_influence_modifier = -0.10
+	global_tax_modifier = 0.05
+}
+vu_sco_med_kingdom_of_the_isles = {
+	naval_forcelimit_modifier = 0.10
+	global_sailors_modifier = 0.10
+}
+vu_sco_med_gaelic_cause = {
+	land_morale = 0.05
+	global_manpower_modifier = 0.05
+}
+vu_sco_med_gaelic_bond = {
+	improve_relation_modifier = 0.15
+	diplomatic_reputation = 1
+}
+vu_sco_med_the_rising = {
+	land_morale = 0.10
+	defensiveness = 0.10
+	global_manpower_modifier = 0.10
+}
+vu_sco_med_guardians_of_scotland = {
+	land_morale = 0.05
+	defensiveness = 0.10
+}
+vu_sco_med_king_robert = {
+	legitimacy = 0.5
+	nobles_loyalty_modifier = 0.05
+}
+vu_sco_med_bannockburn = {
+	land_morale = 0.05
+	infantry_power = 0.05
+	prestige = 0.5
+}
+vu_sco_med_highlands = {
+	global_manpower_modifier = 0.10
+	hostile_attrition = 1
+}
+vu_sco_med_norway_friendship = {
+	trade_efficiency = 0.05
+	improve_relation_modifier = 0.10
+}
+vu_sco_med_herring = {
+	global_trade_goods_size_modifier = 0.05
+	global_sailors_modifier = 0.10
+}
+vu_sco_med_royal_burghs = {
+	production_efficiency = 0.05
+	global_tax_modifier = 0.05
+}
+vu_sco_med_wool_and_hides = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+vu_sco_med_franco_scottish_treaty = {
+	diplomatic_reputation = 1
+	land_morale = 0.05
+}
+vu_sco_med_flemish_staple = {
+	trade_efficiency = 0.05
+	global_ship_trade_power = 0.10
+}

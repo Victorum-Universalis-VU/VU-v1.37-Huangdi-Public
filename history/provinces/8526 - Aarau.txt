@@ -1,0 +1,42 @@
+#8526 - Aargau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Aargau"
+is_city = yes
+
+#Province Culture
+culture = swiss
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HAB
+controller = BD9 
+add_core = HAB
+add_core = BD9
+
+#Claimants
+add_core = ARU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = BD9 controller = BD9 add_core = BD9 } # the Aargau -- Habsburg heartland

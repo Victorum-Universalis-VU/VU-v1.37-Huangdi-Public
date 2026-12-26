@@ -1,0 +1,30 @@
+#STG - Sintang
+government = monarchy
+add_government_reform = vu_unified_law_reform
+government_rank = 3 #Raja
+primary_culture = bornean
+religion = kaharingan
+technology_group = chinese
+capital = 8697 #Sintang
+
+#History by DM
+1400.1.1 = {
+	monarch = {
+		name = "Dara Juanti"
+		dynasty = "Sintang"
+		adm = 2
+		dip = 3
+		mil = 3
+        female = yes
+	}
+}
+
+1450.1.1 = {
+	monarch = {
+		name = "Abang Samat"
+		dynasty = "Sintang"
+		adm = 2
+                dip = 2
+		mil = 1
+	}
+}

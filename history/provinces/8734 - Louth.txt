@@ -1,0 +1,50 @@
+#8734 - Louth
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Drogheda"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ANI
+controller = ANI
+add_core = ANI
+
+#Claimants
+add_core = ENG
+add_core = MTH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+seat_in_parliament = yes # sat in the Parliament of Ireland (Louth (Drogheda))
+
+#Buildings
+fort_15th = yes
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ENG
+}

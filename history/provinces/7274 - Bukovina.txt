@@ -1,0 +1,36 @@
+#7274 - Bukovina
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chernivtsi"
+is_city = yes
+
+#Province Culture
+culture = volhynian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = vodka
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOL
+controller = MOL
+add_core = MOL
+
+#Claimants
+add_core = VOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

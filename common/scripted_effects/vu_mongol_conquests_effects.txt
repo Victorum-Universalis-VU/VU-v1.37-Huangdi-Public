@@ -1,0 +1,78 @@
+#VU 2026-10-31 (Modus) - the division of the Mongol Empire, 1260 (events/vu_mongol_conquests.txt .40/.43).
+#Called in the Great Khan's scope. Hands each ulus its lands - cede_province creates the tag if it does not exist yet -
+#then gives the new khanates 1260 rulers, the old faith (Islam came later: Ilkhanate 1295, Golden Horde 1313) and Mongol rule.
+#The Great Khan keeps Mongolia, China, Manchuria and Tibet (Kublai's share, the future Yuan).
+vu_mongol_division_effect = {
+	set_global_flag = vu_mongol_empire_divided
+	#The Ilkhanate - Hulagu: Persia, Khorasan, Iraq, the southern Caucasus, Anatolia
+	every_owned_province = {
+		limit = {
+			is_capital = no
+			OR = {
+				region = persia_region
+				region = khorasan_region
+				region = mashriq_region
+				region = south_caucasia_region
+				region = anatolia_region
+			}
+		}
+		cede_province = ILK
+		add_core = ILK
+		remove_core = ROOT
+	}
+	#The Golden Horde - Berke: the Volga, the Urals, the Pontic steppe, the Rus lands, the northern Caucasus
+	every_owned_province = {
+		limit = {
+			is_capital = no
+			OR = {
+				region = volga_river_region
+				region = ural_region
+				region = crimea_region
+				region = ruthenia_region
+				region = russia_region
+				region = caucasia_region
+				region = west_siberia_region
+			}
+		}
+		cede_province = GLH
+		add_core = GLH
+		remove_core = ROOT
+	}
+	#The Chagatai Khanate - Alghu: Transoxiana and the lands of Central Asia
+	every_owned_province = {
+		limit = {
+			is_capital = no
+			region = central_asia_region
+		}
+		cede_province = CHG
+		add_core = CHG
+		remove_core = ROOT
+	}
+	if = {
+		limit = { exists = ILK }
+		ILK = {
+			change_government = tribal
+			add_government_reform = steppe_horde
+			change_religion = tengri_pagan_reformed
+			change_primary_culture = mongol
+			define_ruler = { name = "Hulagu" dynasty = "Borjigin" age = 43 adm = 4 dip = 3 mil = 6 }
+			create_alliance = ROOT #the Toluid brothers - Hulagu stood with Kublai
+		}
+	}
+	if = {
+		limit = { exists = GLH }
+		GLH = {
+			change_religion = tengri_pagan_reformed
+			change_primary_culture = cuman #the Kipchak steppe under a Mongol khan
+			define_ruler = { name = "Berke" dynasty = "Borjigin" age = 51 adm = 4 dip = 4 mil = 5 }
+		}
+	}
+	if = {
+		limit = { exists = CHG }
+		CHG = {
+			change_religion = tengri_pagan_reformed
+			change_primary_culture = mongol
+			define_ruler = { name = "Alghu" dynasty = "Borjigin" age = 30 adm = 3 dip = 3 mil = 5 }
+		}
+	}
+}

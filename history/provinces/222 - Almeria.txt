@@ -1,0 +1,54 @@
+#222 - Almería
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Almería"
+is_city = yes
+
+#Province Culture
+culture = andalusi_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = copper	#"Almeria imported indigo dye and wool from the Maghreb and linen from Egypt, while it exported copper to Fez and Tlemcen as well as its highly sought textiles." - so could also be dyes or textiles
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GRA		#Mustapha Sa'd King of Granada
+controller = GRA
+add_core = GRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6  
+base_production = 6 
+base_manpower = 4 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+marketplace = yes
+road_system = yes
+dock = yes
+town_hall = yes
+cathedral = yes
+metalworking_workshop = yes
+cinema = yes
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD } # Alhomad territorial lands - By San Felipe
+1444.11.11 = { owner = GRA controller = GRA add_core = GRA remove_core = AMD } # Granadan territorial lands - By San Felipe

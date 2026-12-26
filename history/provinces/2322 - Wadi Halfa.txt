@@ -1,0 +1,44 @@
+#2322 - Wadi Halfa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Para"			#(Faras) Daw was also, theoretically, nearby, but I found no info on it.
+is_city = yes
+
+#Province Culture
+culture = nubian
+
+#Province Religion
+religion = coptic
+
+#Province Trade Goods
+trade_goods = camel
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MAK
+controller = MAK
+add_core = MAK
+
+#Claimants
+add_core = NBA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 4
+base_production = 4
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = vu_nile_river_in_arid_desert_province
+	duration = -1
+}

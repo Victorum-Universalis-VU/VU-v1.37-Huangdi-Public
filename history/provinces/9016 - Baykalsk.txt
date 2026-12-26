@@ -1,0 +1,20 @@
+# 9016 - Baykalsk
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 1060; reverts to Sphinxy's 1444 data below.
+
+culture = buryat
+religion = tengri_pagan_reformed
+capital = "Baykalsk"
+trade_goods = horses
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = OIR
+	controller = OIR
+	add_core = OIR
+} # VU revert to 1444 (Sphinxy China)

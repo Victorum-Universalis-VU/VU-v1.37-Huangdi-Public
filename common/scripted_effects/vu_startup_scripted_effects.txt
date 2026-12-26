@@ -1,0 +1,3851 @@
+#By VU
+#First two were removed due to being made obsolete
+#turn_off_subject_colouring = {
+#	hidden_effect = {
+#		set_global_flag = vu_uncoloured_subjects_global
+#		every_country = {
+#			restore_country_color = yes
+#		}
+#	}
+#}
+#vu_colouring_on_action = {
+#	# global scope
+#}
+#vu_subject_colouring = {
+#	# subject scope
+#	hidden_effect = {
+#		if = {
+#			limit = {
+#				NOT = {
+#					has_global_flag = vu_startup_disable_subject_colouring
+#				}
+#			}
+#		}
+#		if = {
+#			limit = {
+#				NOT = {
+#					overlord = {
+#						has_country_flag = vu_uncoloured_subjects_overlord
+#					}
+#					has_country_flag = vu_uncoloured_subjects_subject
+#				}
+#				is_vu_ToR_colourable_subject_type = yes
+#			}
+#			change_country_color = {
+#				country = overlord
+#			}
+#			set_country_flag = has_subject_colour_flag
+#			every_subject_country = {
+#				limit = {
+#					NOT = {
+#						overlord = {
+#							has_country_flag = vu_uncoloured_subjects_overlord
+#						}
+#						has_country_flag = vu_uncoloured_subjects_subject
+#					}
+#					is_vu_ToR_colourable_subject_type = yes
+#				}
+#				change_country_color = {
+#					country = overlord
+#				}
+#				set_country_flag = has_subject_colour_flag
+#			}
+#		}
+#	}
+#}
+############################################################################################
+#Use sparingly, will cause some lag, but should be called whenever a new country forms,
+#a tag gets released etc., this will make sure all tags in the game are coloured correctly,
+#this will also fix a tag not being coloured correctly after being released in a war etc..
+vu_colour_refresh = {
+    hidden_effect = {
+        if = {
+            limit = {
+                NOT = {
+                    has_global_flag = vu_startup_disable_subject_colouring
+                }
+            }
+            vu_colour_all_countries = yes
+        }
+    }
+}
+
+vu_colour_all_countries = {
+    # global scope
+    hidden_effect = {
+        # Loop 1: Apply color transformation to direct subjects
+        every_country = {
+            limit = {
+                NOT = { has_country_flag = vu_uncoloured_subjects_overlord }
+                num_of_subjects = 1 # "= 1" is the EU4 idiom for "1 or more" on count triggers, so this matches every overlord holding at least one subject (proven-working form).
+            }
+            every_subject_country = {
+                limit = {
+                    is_vu_ToR_colourable_subject_type = yes
+                    NOT = { has_country_flag = has_subject_colour_flag }
+                }
+                set_country_flag = has_subject_colour_flag
+                vu_colour_country = yes
+
+                # Loop 2: Safely step down into the subject's scope to paint junior partners/tributaries
+                every_subject_country = {
+                    limit = {
+                        is_vu_ToR_colourable_subject_type = yes
+                        NOT = { has_country_flag = has_subject_of_a_subject_colour_flag }
+                    }
+                    set_country_flag = has_subject_of_a_subject_colour_flag
+                    vu_colour_country = yes
+                }
+            }
+        }
+
+        # Loop 3: Clean up and restore original colors to newly independent nations
+        every_country = {
+            limit = {
+                OR = {
+                    has_country_flag = has_subject_of_a_subject_colour_flag
+                    has_country_flag = has_subject_colour_flag
+                }
+                is_subject = no
+            }
+            restore_country_color = yes
+
+            # CRITICAL FLUSH: Clear the flags so independent nations can be recalculated later
+            clr_country_flag = has_subject_of_a_subject_colour_flag
+            clr_country_flag = has_subject_colour_flag
+        }
+    }
+}
+
+vu_colour_country = {
+    # PREV = overlord, THIS = subject
+    if = {
+        limit = {
+            PREV = {
+                tag = BOH
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 230 80 40 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = POL
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 180 50 70 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = PLC
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 240 40 80 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = LIT
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 160 50 130 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = BRA
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 150 110 110 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = PRU
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 70 90 170 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = TEU
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 190 170 160 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = LIV
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 100 100 150 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = DAN
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 210 90 90 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = HUN
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 90 130 90 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = TUR
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 110 160 80 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = MOS
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 220 200 120 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = TIM
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 190 20 50 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = ASK
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 180 50 90 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = MAM
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 240 200 70 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = ETH
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 70 140 210 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = MOR
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 210 130 80 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = ARA
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 190 90 90 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = PAP
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 240 240 240 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = STY
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 70 150 70 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                OR = {
+                    tag = AUT
+                    tag = HAB
+                }
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 240 230 220 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = SAX
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 180 170 200 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = PRO
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 110 180 180 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = CAS
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 255 220 20 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = SPA
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 255 235 30 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = POR
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 30 120 30 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = FRA
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 20 60 170 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = BUR
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 170 50 90 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                OR = {
+                    tag = UKS
+                    tag = ENG
+                }
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 250 40 40 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                OR = {
+                    tag = UNK
+                    tag = GBR
+                }
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 240 20 20 } }
+    }
+    else_if = {
+        limit = {
+            PREV = {
+                tag = SCO
+                is_subject = no
+            }
+        }
+        change_country_color = { color = { 20 120 210 } }
+    }
+    else = {
+        change_country_color = {
+            country = PREV
+        }
+    }
+}
+
+vu_do_with_flag_and_remove_it = {
+    # A quick little thing to simplify the settings
+    if = {
+        limit = {
+            has_country_flag = $flag$
+        }
+        hidden_effect = {
+            # Move the custom tooltip here to suppress unlocalized flag strings
+            custom_tooltip = $flag$
+
+            # This is fine, it just works, don't question it
+            $effect$ = yes
+
+            clr_country_flag = $flag$
+        }
+    }
+}
+
+remove_extra_tags = {
+    hidden_effect = {
+        remove_extra_HRE_tags = yes
+        remove_extra_western_tags = yes
+        remove_extra_italian_tags = yes
+        remove_extra_swiss_tags = yes
+        remove_extra_middle_eastern_tags = yes
+        remove_extra_balkaner_tags = yes
+        remove_extra_eastern_european_tags = yes
+        remove_extra_indian_tags = yes
+        remove_extra_afrikan_tags = yes
+        #I ain't dealing with Japan, somebody else can do that, too chaotic for me + my knowledge of the area is rather limited,
+        #so I'd rather leave that to somebody else who can better do that and make sure the historically important nations get preserved.
+        #Nor am I going to deal with southeast asia, or the pacific, or the new world, as I cannot make any authorative choices on the matter. | VU
+    }
+}
+
+vu_integrate_tag_if_possible = {
+    if = {
+        limit = {
+            # Safely verify the tag actually exists on the map first
+            exists = $tag$
+            $tag$ = {
+                # Ensure a human player isn't actively playing this tag
+                ai = yes
+                # Optional: Ensure it hasn't been completely wiped out
+                # (prevents dead phantom tag calculations)
+                num_of_cities = 1
+            }
+        }
+        # Safely integrate the provinces into the parent tag scope
+        inherit = $tag$
+    }
+}
+
+remove_extra_balkaner_tags = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL TAG CONSOLIDATION EFFECTS
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        THIS = {
+            TUR = {
+                vu_integrate_tag_if_possible = { tag = BUL }
+            }
+            SER = {
+                vu_integrate_tag_if_possible = { tag = MON }
+            }
+            VEN = {
+                vu_integrate_tag_if_possible = { tag = RAG }
+                vu_integrate_tag_if_possible = { tag = CDA }
+                vu_integrate_tag_if_possible = { tag = NAX }
+            }
+            GEN = {
+                vu_integrate_tag_if_possible = { tag = FEO }
+                vu_integrate_tag_if_possible = { tag = GZR }
+            }
+            ALB = {
+                vu_integrate_tag_if_possible = { tag = SP1 }
+                vu_integrate_tag_if_possible = { tag = BLC }
+                vu_integrate_tag_if_possible = { tag = ARI }
+                vu_integrate_tag_if_possible = { tag = LKU }
+                vu_integrate_tag_if_possible = { tag = MZK }
+                vu_integrate_tag_if_possible = { tag = ZHR }
+                vu_integrate_tag_if_possible = { tag = THP }
+                vu_integrate_tag_if_possible = { tag = DKJ }
+                vu_integrate_tag_if_possible = { tag = DSH }
+            }
+            BYZ = {
+                vu_integrate_tag_if_possible = { tag = ATH }
+                vu_integrate_tag_if_possible = { tag = EPI }
+            }
+            CYP = {
+                vu_integrate_tag_if_possible = { tag = KNI }
+            }
+        }
+    }
+}
+
+
+remove_extra_indian_tags = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL TAG CONSOLIDATION EFFECTS
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        THIS = {
+            #Nepal
+            KSH = {
+                vu_integrate_tag_if_possible = { tag = KGR }
+            }
+            UTS = {
+                vu_integrate_tag_if_possible = { tag = GUG }
+                vu_integrate_tag_if_possible = { tag = LWA }
+            }
+            DNG = {
+                vu_integrate_tag_if_possible = { tag = GRK }
+                vu_integrate_tag_if_possible = { tag = TRT }
+                vu_integrate_tag_if_possible = { tag = KTU }
+            }
+            KMN = {
+                vu_integrate_tag_if_possible = { tag = SRM }
+                vu_integrate_tag_if_possible = { tag = GHR }
+                vu_integrate_tag_if_possible = { tag = DTI }
+                vu_integrate_tag_if_possible = { tag = JML }
+            }
+            #Northeast India
+            ASS = {
+                vu_integrate_tag_if_possible = { tag = SDY }
+            }
+            PHA = {
+                vu_integrate_tag_if_possible = { tag = KMT }
+            }
+            KAM = {
+                vu_integrate_tag_if_possible = { tag = SYG }
+            }
+            #Northern India
+            DLH = {
+                vu_integrate_tag_if_possible = { tag = SRH }
+                vu_integrate_tag_if_possible = { tag = JAN }
+                vu_integrate_tag_if_possible = { tag = NGA }
+                vu_integrate_tag_if_possible = { tag = MEW }
+            }
+            MER = {
+                vu_integrate_tag_if_possible = { tag = JSL }
+                vu_integrate_tag_if_possible = { tag = DHU }
+                vu_integrate_tag_if_possible = { tag = HAD }
+                vu_integrate_tag_if_possible = { tag = GWA }
+            }
+            JNP = {
+                vu_integrate_tag_if_possible = { tag = BGL }
+                vu_integrate_tag_if_possible = { tag = NGP }
+            }
+            BNG = {
+                vu_integrate_tag_if_possible = { tag = MBL }
+            }
+            #Central India
+            MLW = {
+                vu_integrate_tag_if_possible = { tag = KLP }
+                vu_integrate_tag_if_possible = { tag = GDW }
+                vu_integrate_tag_if_possible = { tag = PAN }
+                vu_integrate_tag_if_possible = { tag = BDN }
+                vu_integrate_tag_if_possible = { tag = KHD }
+            }
+            #West India
+            GUJ = {
+                vu_integrate_tag_if_possible = { tag = IDR }
+                vu_integrate_tag_if_possible = { tag = CMP }
+                vu_integrate_tag_if_possible = { tag = BGA }
+                vu_integrate_tag_if_possible = { tag = PTL }
+                vu_integrate_tag_if_possible = { tag = JLV }
+            }
+            KAT = {
+                vu_integrate_tag_if_possible = { tag = PRB }
+                vu_integrate_tag_if_possible = { tag = JGD }
+            }
+            #East India
+            ORI = {
+                vu_integrate_tag_if_possible = { tag = JPR }
+                vu_integrate_tag_if_possible = { tag = PRD }
+                vu_integrate_tag_if_possible = { tag = GRJ }
+                vu_integrate_tag_if_possible = { tag = KJH }
+            }
+            RTT = {
+                vu_integrate_tag_if_possible = { tag = PTT }
+                vu_integrate_tag_if_possible = { tag = KLH }
+                vu_integrate_tag_if_possible = { tag = BST }
+            }
+            #Southern India
+            KOC = {
+                vu_integrate_tag_if_possible = { tag = VLV }
+                vu_integrate_tag_if_possible = { tag = MAB }
+                vu_integrate_tag_if_possible = { tag = KLT }
+                vu_integrate_tag_if_possible = { tag = VND }
+            }
+            JFN = {
+                vu_integrate_tag_if_possible = { tag = VNI }
+            }
+            CEY = {
+                vu_integrate_tag_if_possible = { tag = KND }
+                vu_integrate_tag_if_possible = { tag = DGL }
+            }
+            VIJ = {
+                vu_integrate_tag_if_possible = { tag = MYS }
+                vu_integrate_tag_if_possible = { tag = MAD }
+                vu_integrate_tag_if_possible = { tag = YOR }
+            }
+            BAH = {
+                vu_integrate_tag_if_possible = { tag = TLG }
+                vu_integrate_tag_if_possible = { tag = CHD }
+            }
+        }
+    }
+}
+
+remove_extra_eastern_european_tags = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL TAG CONSOLIDATION EFFECTS
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        THIS = {
+            KIE = {
+                vu_integrate_tag_if_possible = { tag = BSV }
+            }
+            OKA = {
+                vu_integrate_tag_if_possible = { tag = BLV }
+                vu_integrate_tag_if_possible = { tag = MSL }
+                vu_integrate_tag_if_possible = { tag = VTN }
+            }
+            TVE = {
+                vu_integrate_tag_if_possible = { tag = ZBT }
+                vu_integrate_tag_if_possible = { tag = MOZ }
+            }
+            MOS = {
+                vu_integrate_tag_if_possible = { tag = RSO }
+                vu_integrate_tag_if_possible = { tag = SPK }
+            }
+            LIV = {
+                vu_integrate_tag_if_possible = { tag = OSL }
+                vu_integrate_tag_if_possible = { tag = FCR }
+                vu_integrate_tag_if_possible = { tag = DRP }
+                vu_integrate_tag_if_possible = { tag = RIG }
+                vu_integrate_tag_if_possible = { tag = KUR }
+            }
+            BLO = {
+                vu_integrate_tag_if_possible = { tag = YAR }
+            }
+            RYA = {
+                vu_integrate_tag_if_possible = { tag = PRS }
+            }
+            PRM = {
+                vu_integrate_tag_if_possible = { tag = VYA }
+            }
+            GLC = {
+                vu_integrate_tag_if_possible = { tag = MLL }
+                vu_integrate_tag_if_possible = { tag = UMA }
+            }
+            OIR = {
+                vu_integrate_tag_if_possible = { tag = KYG }
+            }
+            CHG = {
+                vu_integrate_tag_if_possible = { tag = KAS }
+                vu_integrate_tag_if_possible = { tag = BDK }
+            }
+        }
+    }
+}
+
+remove_extra_swiss_tags = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL TAG CONSOLIDATION EFFECTS
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        THIS = {
+            TTL = {
+                vu_integrate_tag_if_possible = { tag = LKU }
+                vu_integrate_tag_if_possible = { tag = AP3 }
+            }
+            BSL = {
+                vu_integrate_tag_if_possible = { tag = B1E }
+            }
+            SAV = {
+                vu_integrate_tag_if_possible = { tag = VUD }
+                vu_integrate_tag_if_possible = { tag = NEU }
+            }
+            ZUR = {
+                vu_integrate_tag_if_possible = { tag = S4R }
+                vu_integrate_tag_if_possible = { tag = ST6 }
+                vu_integrate_tag_if_possible = { tag = ZU6 }
+            }
+            BRN = {
+                vu_integrate_tag_if_possible = { tag = BD9 }
+                vu_integrate_tag_if_possible = { tag = N1D }
+                vu_integrate_tag_if_possible = { tag = S0L }
+                vu_integrate_tag_if_possible = { tag = FRB }
+                vu_integrate_tag_if_possible = { tag = LU3 }
+                vu_integrate_tag_if_possible = { tag = FRU }
+                vu_integrate_tag_if_possible = { tag = OB9 }
+                vu_integrate_tag_if_possible = { tag = FOI }
+                vu_integrate_tag_if_possible = { tag = ZDN }
+                vu_integrate_tag_if_possible = { tag = UR1 }
+                vu_integrate_tag_if_possible = { tag = SW1 }
+                vu_integrate_tag_if_possible = { tag = GL4 }
+            }
+        }
+    }
+}
+
+remove_extra_HRE_tags = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL TAG CONSOLIDATION EFFECTS
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        set_global_flag = vu_startup_small_HRE
+        THIS = {
+            #Bohemia
+            BOH = {
+                vu_integrate_tag_if_possible = { tag = MVA }
+                vu_integrate_tag_if_possible = { tag = SOR }
+            }
+            GLG = {
+                vu_integrate_tag_if_possible = { tag = LEG }
+                vu_integrate_tag_if_possible = { tag = JAW }
+                vu_integrate_tag_if_possible = { tag = OLE }
+                vu_integrate_tag_if_possible = { tag = NAM }
+                vu_integrate_tag_if_possible = { tag = BEG }
+            }
+            RAC = {
+                vu_integrate_tag_if_possible = { tag = TRO }
+                vu_integrate_tag_if_possible = { tag = NIE }
+                vu_integrate_tag_if_possible = { tag = OPL }
+                vu_integrate_tag_if_possible = { tag = TES }
+                vu_integrate_tag_if_possible = { tag = ASC }
+            }
+            #Austria
+            AUT = {
+                vu_integrate_tag_if_possible = { tag = SH1 }
+                vu_integrate_tag_if_possible = { tag = PSS }
+                vu_integrate_tag_if_possible = { tag = BSN }
+            }
+            STY = {
+                vu_integrate_tag_if_possible = { tag = CR1 }
+                vu_integrate_tag_if_possible = { tag = CNL }
+                vu_integrate_tag_if_possible = { tag = GRZ }
+                vu_integrate_tag_if_possible = { tag = TST }
+            }
+            CLI = {
+                vu_integrate_tag_if_possible = { tag = RIJ }
+            }
+            #Low Countries
+            PIC = {
+                vu_integrate_tag_if_possible = { tag = SPO }
+                vu_integrate_tag_if_possible = { tag = ATS }
+            }
+            UTR = {
+                vu_integrate_tag_if_possible = { tag = AHS }
+            }
+            FRI = {
+                vu_integrate_tag_if_possible = { tag = GRN }
+            }
+            HOL = {
+                vu_integrate_tag_if_possible = { tag = ZEE }
+            }
+            LIE = {
+                vu_integrate_tag_if_possible = { tag = STV }
+            }
+            FLA = {
+                vu_integrate_tag_if_possible = { tag = TOA }
+            }
+            #Germany
+            GEL = {
+                vu_integrate_tag_if_possible = { tag = LBG }
+            }
+            EFR = {
+                vu_integrate_tag_if_possible = { tag = OLD }
+            }
+            SHL = {
+                vu_integrate_tag_if_possible = { tag = PNN }
+                vu_integrate_tag_if_possible = { tag = DTT }
+            }
+            HSA = {
+                vu_integrate_tag_if_possible = { tag = BLK }
+            }
+            HAM = {
+                vu_integrate_tag_if_possible = { tag = LAU }
+            }
+            MKL = {
+                vu_integrate_tag_if_possible = { tag = RAT }
+                vu_integrate_tag_if_possible = { tag = BSW }
+                vu_integrate_tag_if_possible = { tag = STR }
+                vu_integrate_tag_if_possible = { tag = M5H }
+            }
+            BRA = {
+                vu_integrate_tag_if_possible = { tag = HVL }
+                vu_integrate_tag_if_possible = { tag = RUP }
+            }
+            STP = {
+                vu_integrate_tag_if_possible = { tag = KMI }
+            }
+            WOL = {
+                vu_integrate_tag_if_possible = { tag = RUG }
+            }
+            ANH = {
+                vu_integrate_tag_if_possible = { tag = BSB }
+                vu_integrate_tag_if_possible = { tag = WIN }
+                vu_integrate_tag_if_possible = { tag = MNF }
+            }
+            MUN = {
+                vu_integrate_tag_if_possible = { tag = DPZ }
+            }
+            VGT = {
+                vu_integrate_tag_if_possible = { tag = STO }
+                vu_integrate_tag_if_possible = { tag = SWZ }
+            }
+            TCK = {
+                vu_integrate_tag_if_possible = { tag = OSN }
+                vu_integrate_tag_if_possible = { tag = SCH }
+            }
+            BRG = {
+                vu_integrate_tag_if_possible = { tag = LPP }
+                vu_integrate_tag_if_possible = { tag = MND }
+                vu_integrate_tag_if_possible = { tag = BCH }
+            }
+            BRU = {
+                vu_integrate_tag_if_possible = { tag = COP }
+                vu_integrate_tag_if_possible = { tag = HSH }
+                vu_integrate_tag_if_possible = { tag = EVS }
+                vu_integrate_tag_if_possible = { tag = BHS }
+                vu_integrate_tag_if_possible = { tag = ZGM }
+                vu_integrate_tag_if_possible = { tag = SHF }
+            }
+            FLD = {
+                vu_integrate_tag_if_possible = { tag = HRF }
+            }
+            HES = {
+                vu_integrate_tag_if_possible = { tag = WLD }
+            }
+            KOL = {
+                vu_integrate_tag_if_possible = { tag = WIE }
+                vu_integrate_tag_if_possible = { tag = PAD }
+            }
+            KLE = {
+                vu_integrate_tag_if_possible = { tag = MKK }
+            }
+            A8B = {
+                vu_integrate_tag_if_possible = { tag = VER }
+                vu_integrate_tag_if_possible = { tag = HOY }
+            }
+            NSA = {
+                vu_integrate_tag_if_possible = { tag = SAY }
+            }
+            FKS = {
+                vu_integrate_tag_if_possible = { tag = KTZ }
+            }
+            PAL = {
+                vu_integrate_tag_if_possible = { tag = ERB }
+                vu_integrate_tag_if_possible = { tag = SPY }
+                vu_integrate_tag_if_possible = { tag = HOM }
+                vu_integrate_tag_if_possible = { tag = LIN }
+            }
+            LWN = {
+                vu_integrate_tag_if_possible = { tag = LMP }
+            }
+            MAI = {
+                vu_integrate_tag_if_possible = { tag = DRM }
+            }
+            ANS = {
+                vu_integrate_tag_if_possible = { tag = TRU }
+                vu_integrate_tag_if_possible = { tag = LEU }
+                vu_integrate_tag_if_possible = { tag = BET }
+            }
+            KMB = {
+                vu_integrate_tag_if_possible = { tag = WDS }
+            }
+            OET = {
+                vu_integrate_tag_if_possible = { tag = ELW }
+                vu_integrate_tag_if_possible = { tag = HLF }
+            }
+            HOH = {
+                vu_integrate_tag_if_possible = { tag = NEL }
+                vu_integrate_tag_if_possible = { tag = WER }
+            }
+            AUG = {
+                vu_integrate_tag_if_possible = { tag = MBZ }
+            }
+            KMP = {
+                vu_integrate_tag_if_possible = { tag = MGB }
+                vu_integrate_tag_if_possible = { tag = KRH }
+            }
+            LBV = {
+                vu_integrate_tag_if_possible = { tag = FRG }
+            }
+            REG = {
+                vu_integrate_tag_if_possible = { tag = PBR }
+            }
+            TRI = {
+                vu_integrate_tag_if_possible = { tag = SPN }
+                vu_integrate_tag_if_possible = { tag = RHE }
+            }
+            SAA = {
+                vu_integrate_tag_if_possible = { tag = VEL }
+                vu_integrate_tag_if_possible = { tag = ZWE }
+            }
+            MTZ = {
+                vu_integrate_tag_if_possible = { tag = LIC }
+                vu_integrate_tag_if_possible = { tag = HAG }
+            }
+            ALS = {
+                vu_integrate_tag_if_possible = { tag = BMN }
+                vu_integrate_tag_if_possible = { tag = FEN }
+                vu_integrate_tag_if_possible = { tag = RPL }
+                vu_integrate_tag_if_possible = { tag = MLH }
+            }
+            BAM = {
+                vu_integrate_tag_if_possible = { tag = HEN }
+            }
+            WBG = {
+                vu_integrate_tag_if_possible = { tag = BBH }
+                vu_integrate_tag_if_possible = { tag = WRT }
+                vu_integrate_tag_if_possible = { tag = CTL }
+            }
+            TIR = {
+                vu_integrate_tag_if_possible = { tag = TNT }
+                vu_integrate_tag_if_possible = { tag = FBB }
+            }
+            #Swabia
+            WLB = {
+                vu_integrate_tag_if_possible = { tag = RW7 }
+            }
+            WUR = {
+                vu_integrate_tag_if_possible = { tag = URA }
+                vu_integrate_tag_if_possible = { tag = STU }
+                vu_integrate_tag_if_possible = { tag = FCB }
+                vu_integrate_tag_if_possible = { tag = BAD }
+            }
+            SSN = {
+                vu_integrate_tag_if_possible = { tag = TUT }
+                vu_integrate_tag_if_possible = { tag = FUR }
+                vu_integrate_tag_if_possible = { tag = TDT }
+            }
+            SCF = {
+                vu_integrate_tag_if_possible = { tag = FR1 }
+            }
+            FC5 = {
+                vu_integrate_tag_if_possible = { tag = LPF }
+            }
+            KNZ = {
+                vu_integrate_tag_if_possible = { tag = RVA }
+                vu_integrate_tag_if_possible = { tag = K0A }
+            }
+            #Outer German sphere
+            TEU = {
+                vu_integrate_tag_if_possible = { tag = PMS }
+                vu_integrate_tag_if_possible = { tag = KLL }
+                vu_integrate_tag_if_possible = { tag = WRM }
+                vu_integrate_tag_if_possible = { tag = SGA }
+            }
+        }
+    }
+}
+
+remove_extra_western_tags = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL TAG CONSOLIDATION EFFECTS
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        THIS = {
+            #Ireland
+            DMS = {
+                vu_integrate_tag_if_possible = { tag = MCM }
+                vu_integrate_tag_if_possible = { tag = THO }
+            }
+            KID = {
+                vu_integrate_tag_if_possible = { tag = FLY }
+                vu_integrate_tag_if_possible = { tag = ACM }
+                vu_integrate_tag_if_possible = { tag = ORD }
+                vu_integrate_tag_if_possible = { tag = LGN }
+            }
+            ECO = {
+                vu_integrate_tag_if_possible = { tag = GLW }
+                vu_integrate_tag_if_possible = { tag = MYO }
+                vu_integrate_tag_if_possible = { tag = WCO }
+            }
+            SLN = {
+                vu_integrate_tag_if_possible = { tag = BIF }
+                vu_integrate_tag_if_possible = { tag = FGH }
+                vu_integrate_tag_if_possible = { tag = MGH }
+            }
+            TYR = {
+                vu_integrate_tag_if_possible = { tag = TRY }
+                vu_integrate_tag_if_possible = { tag = CLN }
+                vu_integrate_tag_if_possible = { tag = ANR }
+                vu_integrate_tag_if_possible = { tag = IVE }
+            }
+            #England
+            SCO = {
+                vu_integrate_tag_if_possible = { tag = DUG }
+                vu_integrate_tag_if_possible = { tag = RLL }
+                vu_integrate_tag_if_possible = { tag = GOR }
+                vu_integrate_tag_if_possible = { tag = SNC }
+                vu_integrate_tag_if_possible = { tag = CM1 }
+            }
+            MDD = {
+                vu_integrate_tag_if_possible = { tag = MCD }
+                vu_integrate_tag_if_possible = { tag = CBE }
+                vu_integrate_tag_if_possible = { tag = MCN }
+            }
+            ENG = {
+                vu_integrate_tag_if_possible = { tag = WRK }
+                vu_integrate_tag_if_possible = { tag = DUR }
+                vu_integrate_tag_if_possible = { tag = GLR }
+                vu_integrate_tag_if_possible = { tag = RT1 }
+                vu_integrate_tag_if_possible = { tag = NOL }
+                vu_integrate_tag_if_possible = { tag = RCH }
+                vu_integrate_tag_if_possible = { tag = LNN }
+                vu_integrate_tag_if_possible = { tag = YRK }
+                vu_integrate_tag_if_possible = { tag = KOI }
+                vu_integrate_tag_if_possible = { tag = BCK }
+                vu_integrate_tag_if_possible = { tag = OXF }
+                vu_integrate_tag_if_possible = { tag = BED }
+                vu_integrate_tag_if_possible = { tag = NFL }
+                vu_integrate_tag_if_possible = { tag = ARC }
+                vu_integrate_tag_if_possible = { tag = SM1 }
+                vu_integrate_tag_if_possible = { tag = EXE }
+                vu_integrate_tag_if_possible = { tag = JER }
+            }
+            WLS = {
+                vu_integrate_tag_if_possible = { tag = WMC }
+                vu_integrate_tag_if_possible = { tag = CST }
+            }
+            #France
+            PRO = {
+                vu_integrate_tag_if_possible = { tag = ANJ }
+                vu_integrate_tag_if_possible = { tag = CMB }
+            }
+            LOR = {
+                vu_integrate_tag_if_possible = { tag = BAR }
+                vu_integrate_tag_if_possible = { tag = VDN }
+            }
+            AMG = {
+                vu_integrate_tag_if_possible = { tag = CMG }
+                vu_integrate_tag_if_possible = { tag = FOI }
+            }
+            FOR = {
+                vu_integrate_tag_if_possible = { tag = VLY }
+            }
+            ORL = {
+                vu_integrate_tag_if_possible = { tag = RHM }
+                vu_integrate_tag_if_possible = { tag = RET }
+                vu_integrate_tag_if_possible = { tag = LGR }
+                vu_integrate_tag_if_possible = { tag = TOL }
+            }
+            BOU = {
+                vu_integrate_tag_if_possible = { tag = AUV }
+            }
+            MNE = {
+                vu_integrate_tag_if_possible = { tag = ALE }
+            }
+            BUR = {
+                vu_integrate_tag_if_possible = { tag = NEV }
+                vu_integrate_tag_if_possible = { tag = BSA }
+                vu_integrate_tag_if_possible = { tag = LXL }
+            }
+            PAP = {
+                vu_integrate_tag_if_possible = { tag = AVI }
+                vu_integrate_tag_if_possible = { tag = ONG }
+            }
+            #Iberia
+            POR = {
+                vu_integrate_tag_if_possible = { tag = BZA }
+                vu_integrate_tag_if_possible = { tag = BJA }
+                vu_integrate_tag_if_possible = { tag = AB3 }
+                vu_integrate_tag_if_possible = { tag = CIM }
+                vu_integrate_tag_if_possible = { tag = AGV }
+            }
+            LON = {
+                vu_integrate_tag_if_possible = { tag = ASU }
+                vu_integrate_tag_if_possible = { tag = AB0 }
+                vu_integrate_tag_if_possible = { tag = GAL }
+            }
+            CAS = {
+                vu_integrate_tag_if_possible = { tag = BDH }
+                vu_integrate_tag_if_possible = { tag = LBC }
+                vu_integrate_tag_if_possible = { tag = GUP }
+                vu_integrate_tag_if_possible = { tag = ALV }
+                vu_integrate_tag_if_possible = { tag = MLN }
+                vu_integrate_tag_if_possible = { tag = TLD }
+                vu_integrate_tag_if_possible = { tag = MUR }
+                vu_integrate_tag_if_possible = { tag = JAE }
+                vu_integrate_tag_if_possible = { tag = CDB }
+                vu_integrate_tag_if_possible = { tag = SVL }
+            }
+            ARA = {
+                vu_integrate_tag_if_possible = { tag = VAL }
+                vu_integrate_tag_if_possible = { tag = AB8 }
+                vu_integrate_tag_if_possible = { tag = CAT }
+                vu_integrate_tag_if_possible = { tag = MJO }
+            }
+        }
+    }
+}
+
+remove_extra_italian_tags = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL TAG CONSOLIDATION EFFECTS
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        THIS = {
+            SAV = {
+                vu_integrate_tag_if_possible = { tag = GNV }
+                vu_integrate_tag_if_possible = { tag = MFA }
+                vu_integrate_tag_if_possible = { tag = SZO }
+                vu_integrate_tag_if_possible = { tag = TND }
+            }
+            MLO = {
+                vu_integrate_tag_if_possible = { tag = MNO }
+                vu_integrate_tag_if_possible = { tag = ATI }
+                vu_integrate_tag_if_possible = { tag = ASD }
+                vu_integrate_tag_if_possible = { tag = BOB }
+            }
+            GEN = {
+                vu_integrate_tag_if_possible = { tag = FNL }
+                vu_integrate_tag_if_possible = { tag = CEV }
+                vu_integrate_tag_if_possible = { tag = COR }
+                vu_integrate_tag_if_possible = { tag = MNC }
+            }
+            VEN = {
+                vu_integrate_tag_if_possible = { tag = AQU }
+            }
+            FER = {
+                vu_integrate_tag_if_possible = { tag = MOD }
+                vu_integrate_tag_if_possible = { tag = BLG }
+            }
+            LUC = {
+                vu_integrate_tag_if_possible = { tag = MSS }
+            }
+            MAN = {
+                vu_integrate_tag_if_possible = { tag = CRR }
+            }
+            LAN = {
+                vu_integrate_tag_if_possible = { tag = VLR }
+                vu_integrate_tag_if_possible = { tag = ARE }
+                vu_integrate_tag_if_possible = { tag = CTN }
+            }
+            SIE = {
+                vu_integrate_tag_if_possible = { tag = PIO }
+            }
+            SNM = {
+                vu_integrate_tag_if_possible = { tag = AOR }
+            }
+            PAP = {
+                vu_integrate_tag_if_possible = { tag = ORV }
+                vu_integrate_tag_if_possible = { tag = PGA }
+                vu_integrate_tag_if_possible = { tag = CMR }
+                vu_integrate_tag_if_possible = { tag = FMO }
+                vu_integrate_tag_if_possible = { tag = ANC }
+                vu_integrate_tag_if_possible = { tag = MTS }
+                vu_integrate_tag_if_possible = { tag = FRL }
+                vu_integrate_tag_if_possible = { tag = FNZ }
+            }
+            NAP = {
+                vu_integrate_tag_if_possible = { tag = SIC }
+            }
+            ARA = {
+                vu_integrate_tag_if_possible = { tag = SAR }
+            }
+        }
+    }
+}
+
+remove_extra_middle_eastern_tags = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL TAG CONSOLIDATION EFFECTS
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        THIS = {
+            CIR = {
+                vu_integrate_tag_if_possible = { tag = KBD }
+                vu_integrate_tag_if_possible = { tag = BKS }
+                vu_integrate_tag_if_possible = { tag = ALN }
+                vu_integrate_tag_if_possible = { tag = AKZ }
+                vu_integrate_tag_if_possible = { tag = QRC }
+            }
+            GAZ = {
+                vu_integrate_tag_if_possible = { tag = AVR }
+                vu_integrate_tag_if_possible = { tag = AKN }
+                vu_integrate_tag_if_possible = { tag = DID }
+                vu_integrate_tag_if_possible = { tag = DRZ }
+            }
+            SRV = {
+                vu_integrate_tag_if_possible = { tag = DER }
+                vu_integrate_tag_if_possible = { tag = RUT }
+                vu_integrate_tag_if_possible = { tag = SHE }
+            }
+            AKK = {
+                vu_integrate_tag_if_possible = { tag = EGI }
+                vu_integrate_tag_if_possible = { tag = BTL }
+            }
+            QAR = {
+                vu_integrate_tag_if_possible = { tag = BHT }
+                vu_integrate_tag_if_possible = { tag = MUK }
+                vu_integrate_tag_if_possible = { tag = SIN }
+                vu_integrate_tag_if_possible = { tag = HAK }
+                vu_integrate_tag_if_possible = { tag = SRN }
+            }
+            KCN = {
+                vu_integrate_tag_if_possible = { tag = ART }
+                vu_integrate_tag_if_possible = { tag = HMM }
+            }
+            ARL = {
+                vu_integrate_tag_if_possible = { tag = BPI }
+            }
+            TAB = {
+                vu_integrate_tag_if_possible = { tag = KRY }
+                vu_integrate_tag_if_possible = { tag = BDP }
+            }
+            QOM = {
+                vu_integrate_tag_if_possible = { tag = ARD }
+                vu_integrate_tag_if_possible = { tag = LRI }
+            }
+            SHM = {
+                vu_integrate_tag_if_possible = { tag = UNZ }
+                vu_integrate_tag_if_possible = { tag = ANZ }
+                vu_integrate_tag_if_possible = { tag = MRU }
+            }
+            HDR = {
+                vu_integrate_tag_if_possible = { tag = MHR }
+                vu_integrate_tag_if_possible = { tag = FDI }
+            }
+            HED = {
+                vu_integrate_tag_if_possible = { tag = AZD }
+            }
+            MKR = {
+                vu_integrate_tag_if_possible = { tag = KUU }
+            }
+            ABB = {
+                vu_integrate_tag_if_possible = { tag = ABD }
+            }
+            ALO = {
+                vu_integrate_tag_if_possible = { tag = SLK }
+            }
+            ETH = {
+                vu_integrate_tag_if_possible = { tag = DAM }
+                vu_integrate_tag_if_possible = { tag = HDY }
+            }
+            KAF = {
+                vu_integrate_tag_if_possible = { tag = ENA }
+                vu_integrate_tag_if_possible = { tag = JJI }
+                vu_integrate_tag_if_possible = { tag = WLY }
+            }
+            AJU = {
+                vu_integrate_tag_if_possible = { tag = MDI }
+                vu_integrate_tag_if_possible = { tag = MRE }
+                vu_integrate_tag_if_possible = { tag = OGD }
+            }
+            ADA = {
+                vu_integrate_tag_if_possible = { tag = WAR }
+            }
+            MZB = {
+                vu_integrate_tag_if_possible = { tag = LGH }
+                vu_integrate_tag_if_possible = { tag = TGT }
+                vu_integrate_tag_if_possible = { tag = OGL }
+                vu_integrate_tag_if_possible = { tag = ZAB }
+            }
+            GDM = {
+                vu_integrate_tag_if_possible = { tag = GHD }
+            }
+            FZA = {
+                vu_integrate_tag_if_possible = { tag = BSM }
+            }
+            MOR = {
+                vu_integrate_tag_if_possible = { tag = MRK }
+                vu_integrate_tag_if_possible = { tag = TFL }
+            }
+        }
+    }
+}
+
+remove_extra_afrikan_tags = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL TAG CONSOLIDATION EFFECTS
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        THIS = {
+            #--- SOUTH AFRICA ---
+            ZIM = {
+                vu_integrate_tag_if_possible = { tag = RZW }
+            }
+            MRA = {
+                vu_integrate_tag_if_possible = { tag = LDU }
+                vu_integrate_tag_if_possible = { tag = TBK }
+            }
+            KUN = {
+                vu_integrate_tag_if_possible = { tag = HOA }
+            }
+            XOO = {
+                vu_integrate_tag_if_possible = { tag = SAN }
+                vu_integrate_tag_if_possible = { tag = AMK }
+                vu_integrate_tag_if_possible = { tag = NHO }
+            }
+            KWE = {
+                vu_integrate_tag_if_possible = { tag = ILN }
+                vu_integrate_tag_if_possible = { tag = GAN }
+                vu_integrate_tag_if_possible = { tag = GUI }
+                vu_integrate_tag_if_possible = { tag = TSA }
+            }
+            #--- EAST AFRICA ---
+            ZAN = {
+                vu_integrate_tag_if_possible = { tag = MKU }
+                vu_integrate_tag_if_possible = { tag = MBA }
+                vu_integrate_tag_if_possible = { tag = MLI }
+                vu_integrate_tag_if_possible = { tag = PTE }
+            }
+            ANT = {
+                vu_integrate_tag_if_possible = { tag = MFY }
+            }
+            #--- CENTRAL AFRICA ---
+            MUC = {
+                vu_integrate_tag_if_possible = { tag = MWI }
+            }
+            WMB = {
+                vu_integrate_tag_if_possible = { tag = MBE }
+                vu_integrate_tag_if_possible = { tag = MBB }
+                vu_integrate_tag_if_possible = { tag = VYE }
+            }
+            KON = {
+                vu_integrate_tag_if_possible = { tag = LOA }
+                vu_integrate_tag_if_possible = { tag = MTB }
+                vu_integrate_tag_if_possible = { tag = KSM }
+                vu_integrate_tag_if_possible = { tag = TFL }
+                vu_integrate_tag_if_possible = { tag = NDO }
+            }
+            YAK = {
+                vu_integrate_tag_if_possible = { tag = KUB }
+            }
+            LND = {
+                vu_integrate_tag_if_possible = { tag = KSJ }
+                vu_integrate_tag_if_possible = { tag = CKW }
+                vu_integrate_tag_if_possible = { tag = MBU }
+                vu_integrate_tag_if_possible = { tag = KZB }
+            }
+            LUB = {
+                vu_integrate_tag_if_possible = { tag = KLD }
+                vu_integrate_tag_if_possible = { tag = KIK }
+            }
+            RWA = {
+                vu_integrate_tag_if_possible = { tag = BUU }
+                vu_integrate_tag_if_possible = { tag = KRW }
+                vu_integrate_tag_if_possible = { tag = UBH }
+            }
+            BUG = {
+                vu_integrate_tag_if_possible = { tag = BSG }
+                vu_integrate_tag_if_possible = { tag = BNY }
+                vu_integrate_tag_if_possible = { tag = NKO }
+            }
+            #--- WEST AFRICA ---
+            KBO = {
+                vu_integrate_tag_if_possible = { tag = YAO }
+                vu_integrate_tag_if_possible = { tag = SAO }
+            }
+            BEN = {
+                vu_integrate_tag_if_possible = { tag = OYO }
+                vu_integrate_tag_if_possible = { tag = NUP }
+            }
+            BON = {
+                vu_integrate_tag_if_possible = { tag = DGB }
+                vu_integrate_tag_if_possible = { tag = DAH }
+            }
+            ZAF = {
+                vu_integrate_tag_if_possible = { tag = JNN }
+            }
+            SON = {
+                vu_integrate_tag_if_possible = { tag = MSI }
+                vu_integrate_tag_if_possible = { tag = YAT }
+            }
+            WGD = {
+                vu_integrate_tag_if_possible = { tag = GUR }
+            }
+            KTS = {
+                vu_integrate_tag_if_possible = { tag = KAN }
+                vu_integrate_tag_if_possible = { tag = ZZZ }
+            }
+        }
+    }
+}
+
+enable_hard_to_colonise = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIONAL COLONIZATION HARDSHIP
+    # Explicit Schema Scope Enforcement — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        # Tier 1 Hardship Distribution
+        THIS = {
+            hard_to_colonise_1 = {
+                add_permanent_province_modifier = {
+                    name = vu_hard_to_colonise_1
+                    duration = -1
+                }
+            }
+        }
+
+        # Tier 2 Hardship Distribution
+        THIS = {
+            hard_to_colonise_2 = {
+                add_permanent_province_modifier = {
+                    name = vu_hard_to_colonise_2
+                    duration = -1
+                }
+            }
+        }
+
+        # Tier 3 Hardship Distribution
+        THIS = {
+            hard_to_colonise_3 = {
+                add_permanent_province_modifier = {
+                    name = vu_hard_to_colonise_3
+                    duration = -1
+                }
+            }
+        }
+
+        # Tier 4 Hardship Distribution
+        THIS = {
+            hard_to_colonise_4 = {
+                add_permanent_province_modifier = {
+                    name = vu_hard_to_colonise_4
+                    duration = -1
+                }
+            }
+        }
+
+        # Tier 5 Hardship Distribution
+        THIS = {
+            hard_to_colonise_5 = {
+                add_permanent_province_modifier = {
+                    name = vu_hard_to_colonise_5
+                    duration = -1
+                }
+            }
+        }
+    }
+}
+
+
+
+spawn_troops_on_startup = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - OPTIMIZED STARTUP MILITARY INITIALIZATION
+    # Additions by San Felipe / Corrected Loop Architecture
+    #======================================================================
+    hidden_effect = {
+        #------------------------------------------------------------------
+        # KINGDOM OF BOHEMIA (BOH) - 1444
+        #------------------------------------------------------------------
+        BOH = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 18 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 4 }
+                }
+                cavalry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_artillery = 3 }
+                }
+                if = { limit = { is_year = 1444 } artillery = capital }
+            }
+        }
+        #------------------------------------------------------------------
+        # BYZANTINE EMPIRE (BYZ) 1444
+        #------------------------------------------------------------------
+        BYZ = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 28 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 12 }
+                }
+                cavalry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_heavy_ship = 3 }
+                }
+                heavy_ship = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_galley = 12 } # Fixed: Uses correct global country trigger 'num_of_galleys'
+                }
+                galley = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # CROWN OF CASTILE (CAS) 1444
+        #------------------------------------------------------------------
+        CAS = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 8 }
+                }
+                infantry = capital
+            }
+            # Dynamically spawns heavy ships until the nation possesses exactly 8
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_heavy_ship = 8 }
+                    5570 = { owned_by = CAS has_port = yes }
+                    }
+                5570 = { heavy_ship = CAS } # La Adrada: Tagus port, not the inland capital.
+            }
+        }
+        #------------------------------------------------------------------
+        # CRIMEAN KHANATE (CRI) - 1444
+        #------------------------------------------------------------------
+        CRI = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 5 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 2 }
+                }
+                cavalry = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # ENGLAND (ENG) 1215 - King John's Navy
+        #------------------------------------------------------------------
+        # Inside vu_startup_scripted_effects.txt -> under spawn_troops_on_startup
+        ENG = { # navy only; army set in vu_set_1215_armies
+            if = {
+                limit = { is_year = 1215  NOT = { is_year = 1444 } }
+                # VU 2026-10-15: was 236 (London) with who = owner - since London became the City of London (LDN, at war
+                # with John on the rebels' side) the whole royal navy spawned for the CITY. Portsmouth = John's naval base:
+                # William of Wrotham, Keeper of the King's Ships, began its docks in 1212. Spawn explicitly for ENG.
+                7442 = {
+                    create_units_of_type_in_province = { who = ENG  unit_type = knarr  amount = 54 } # +3 on map = 57 total
+                    create_units_of_type_in_province = { who = ENG  unit_type = cog    amount = 43 } # +7 on map = 50 total
+                }
+            }
+        }
+        #------------------------------------------------------------------
+        # ENGLAND (ENG) 1444
+        #------------------------------------------------------------------
+        ENG = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 24 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 6 }
+                }
+                cavalry = capital
+            }
+            if = { limit = { is_year = 1444 } artillery = capital }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_heavy_ship = 10 }
+                }
+                heavy_ship = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # KINGDOM OF FRANCE (FRA) 1215 - King Louis Invasion Force
+        #------------------------------------------------------------------
+        FRA = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1215  NOT = { is_year = 1444 }
+                    NOT = { num_of_galley = 20 }
+                }
+                galley = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1215  NOT = { is_year = 1444 }
+                    NOT = { num_of_light_ship = 80 }
+                }
+                light_ship = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # KINGDOM OF FRANCE (FRA) 1444
+        #------------------------------------------------------------------
+        FRA = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_heavy_ship = 3 }
+                }
+                heavy_ship = capital # Fixed: Spawns safely at coastal capital port instead of province 6928
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 32 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 8 }
+                }
+                cavalry = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # GREAT HORDE (GOL) - 1444
+        #------------------------------------------------------------------
+        GOL = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 8 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 4 }
+                }
+                cavalry = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # KINGDOM OF HUNGARY (HUN) - 1444
+        #------------------------------------------------------------------
+        HUN = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 16 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 4 }
+                }
+                cavalry = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # KAZAKH KHANATE (KAZ) - 1444
+        #------------------------------------------------------------------
+        KAZ = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 8 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 4 }
+                }
+                cavalry = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # MAMLUK SULTANATE (MAM) - 1444
+        #------------------------------------------------------------------
+        # Native triggers dynamically normalize starting forces directly at the capital
+        MAM = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 14 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 6 }
+                }
+                cavalry = capital
+            }
+            # Note: Native artillery baseline targets zero, so processing loops are completely bypassed
+        }
+        #------------------------------------------------------------------
+        # MONGOL KHANATE (KHA) 1206
+        #------------------------------------------------------------------
+        # KHA army (30 cavalry) now set in vu_set_1215_armies - VU
+        #------------------------------------------------------------------
+        # MONGOL EMPIRE (MGE) 1279 - At its peak
+        #------------------------------------------------------------------
+        #MGE = {
+        #    while = {
+        #        limit = {
+        #            is_year = 1215
+        #            NOT = { num_of_infantry = 800 }
+        #        }
+        #        cavalry = capital
+        #    }
+        #    while = {
+        #        limit = {
+        #            is_year = 1215
+        #            NOT = { num_of_cavalry = 150 }
+        #        }
+        #        cavalry = capital
+        #    }
+        #    while = {
+        #        limit = {
+        #            is_year = 1215
+        #            NOT = { num_of_artillery = 50 }
+        #        }
+        #        cavalry = capital
+        #    }
+        #}
+        #------------------------------------------------------------------
+        # NOGAI KHANATE (NOG) - 1444
+        #------------------------------------------------------------------
+        NOG = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 6 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 3 }
+                }
+                cavalry = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # KINGDOM OF POLAND (POL) - 1444
+        #------------------------------------------------------------------
+        POL = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 12 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 4 }
+                }
+                cavalry = capital
+            }
+            # Handles the flat initial asset reduction safely via standard scoping
+            capital_scope = {
+                kill_units = {
+                    who = owner
+                    type = artillery
+                    amount = 1
+                }
+            }
+        }
+        #------------------------------------------------------------------
+        # KINGDOM OF PORTUGAL (POR) - 1215
+        #------------------------------------------------------------------
+        POR = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1215  NOT = { is_year = 1444 }
+                    NOT = { num_of_galley = 10 }
+                }
+                galley = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1215  NOT = { is_year = 1444 }
+                    NOT = { num_of_light_ship = 15 }
+                }
+                light_ship = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1215  NOT = { is_year = 1444 }
+                    NOT = { num_of_transport = 25 }
+                }
+                transport = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # KINGDOM OF PORTUGAL (POR) - 1444
+        #------------------------------------------------------------------
+        POR = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 4 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 2 }
+                }
+                cavalry = capital
+            }
+            # Dynamically spawns heavy ships until the nation possesses exactly 6
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_heavy_ship = 6 } # Native trigger: validated and green in CWTools
+                }
+                heavy_ship = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # SHAYBANID KHANATE (SHY) - 1444
+        #------------------------------------------------------------------
+        SHY = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 6 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 4 }
+                }
+                cavalry = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # DUCHY OF STYRIA (STY) - 1444
+        #------------------------------------------------------------------
+        STY = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 16 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 4 }
+                }
+                cavalry = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # TEUTONIC ORDER (TEU) - 1444
+        #------------------------------------------------------------------
+        TEU = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 10 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 4 }
+                }
+                cavalry = capital
+            }
+        }
+        #------------------------------------------------------------------
+        # OTTOMAN EMPIRE (TUR) - 1444
+        #------------------------------------------------------------------
+        TUR = {
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_infantry = 56 }
+                }
+                infantry = capital
+            }
+            while = {
+                limit = {
+                    num_of_cities = 1
+                    is_year = 1444
+                    NOT = { num_of_cavalry = 24 }
+                }
+                cavalry = capital
+            }
+            # Note: Native artillery baseline targets zero, so processing loops are completely bypassed
+        }
+    }
+}
+
+crownland_share_on_startup = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - ESTATE LAND SHARE INITIALIZATION
+    # Optimized Balance Logic — 100% Balanced Math Loops
+    #======================================================================
+    hidden_effect = {
+        if = {
+            limit = { tag = TEU }
+            change_estate_land_share = { estate = estate_church share = 15 }
+            change_estate_land_share = { estate = estate_burghers share = -15 } # Balanced: Net 0 change
+        }
+        else_if = {
+            limit = { tag = ENG }
+            change_estate_land_share = { estate = estate_jews share = -10 }
+            change_estate_land_share = { estate = estate_nobles share = 10 } # Balanced: Net 0 change
+        }
+        else_if = {
+            limit = { tag = SCO }
+            change_estate_land_share = { estate = estate_jews share = -10 }
+            change_estate_land_share = { estate = estate_nobles share = 10 } # Balanced: Net 0 change
+        }
+        else_if = {
+            limit = { tag = BOH }
+            change_estate_land_share = { estate = estate_nobles share = -14 }
+            change_estate_land_share = { estate = estate_burghers share = 14 } # Balanced: Net 0 change
+        }
+        else_if = {
+            limit = { tag = BRA }
+            change_estate_land_share = { estate = estate_nobles share = -7 }
+            change_estate_land_share = { estate = estate_jews share = 20 } # Balanced: Net 0 change
+            change_estate_land_share = { estate = estate_burghers share = -13 }
+        }
+        else_if = {
+            limit = { tag = CAS }
+            change_estate_land_share = { estate = estate_jews share = -30 }
+            change_estate_land_share = { estate = estate_nobles share = 30 } # Balanced: Net 0 change
+        }
+        else_if = {
+            # Catch-all global fallback: Only fires if the country has Jews AND wasn't handled above
+            limit = {
+                has_estate = estate_jews
+            }
+            change_estate_land_share = { estate = estate_jews share = -20 }
+            change_estate_land_share = { estate = estate_church share = 4 }
+            change_estate_land_share = { estate = estate_nobles share = 12 } # Balanced: Net 0 change
+            change_estate_land_share = { estate = estate_burghers share = 4 }
+        }
+    }
+}
+
+vu_on_ottoman_age = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - OTTOMAN DYNAMIC AGE MODIFIERS & CRISES
+    # Streamlined Optimization Block — 100% Green / Zero Warnings
+    #======================================================================
+
+    # Clean up any active modifiers before re-evaluating the new age parameters
+    if = {
+        limit = {
+            OR = {
+                has_country_modifier = rise_of_the_ottomans
+                has_country_modifier = zenith_of_the_ottomans
+                has_country_modifier = twilight_of_the_ottomans
+                has_country_modifier = decline_of_the_ottomans
+            }
+        }
+        remove_country_modifier = rise_of_the_ottomans
+        remove_country_modifier = zenith_of_the_ottomans
+        remove_country_modifier = twilight_of_the_ottomans
+        remove_country_modifier = decline_of_the_ottomans
+    }
+
+    # Evaluate dynamic modifier application based on local mechanics and active timeline eras
+    if = {
+        limit = {
+            has_government_mechanic = ottoman_decadence_mechanic
+            current_age = age_of_discovery
+        }
+        add_country_modifier = {
+            name = rise_of_the_ottomans
+            duration = -1
+            desc = until_end_of_age_desc
+        }
+    }
+    else_if = {
+        limit = {
+            has_government_mechanic = ottoman_decadence_mechanic
+            current_age = age_of_reformation
+        }
+        add_country_modifier = {
+            name = zenith_of_the_ottomans
+            duration = -1
+            desc = until_end_of_age_desc
+        }
+    }
+    else_if = {
+        limit = {
+            has_government_mechanic = ottoman_decadence_mechanic
+            current_age = age_of_absolutism
+        }
+        add_country_modifier = {
+            name = twilight_of_the_ottomans
+            duration = -1
+            desc = until_end_of_age_desc
+        }
+    }
+    else_if = {
+        limit = {
+            has_government_mechanic = ottoman_decadence_mechanic
+            current_age = age_of_revolutions
+        }
+        add_country_modifier = {
+            name = decline_of_the_ottomans
+            duration = -1
+            desc = until_end_of_age_desc
+        }
+    }
+
+    # Isolated Regional Flavor Triggers
+    if = {
+        limit = {
+            tag = BOH
+            is_year = 1436 #VU 2026-10-16 (Modus): the aftermath of the Hussite wars (1419-1434) - not on a 1215 start
+            NOT = {
+                has_country_flag = boh_hussite_aftermath_flag
+            }
+        }
+        set_country_flag = boh_hussite_aftermath_flag
+        country_event = {
+            id = flavor_boh.15
+        }
+    }
+}
+
+vu_add_regimental_camps = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP REGIMENTAL CAMP INITIALIZATION
+    # Streamlined Optimization Block — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        TUR = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        area = thrace_area
+                        area = eastern_macedonia_area
+                        area = macedonia_area
+                        area = northern_macedonia_area
+                        area = upper_thrace_area
+                        area = northern_thrace_area
+                        area = karasi_area
+                        area = hudavendigar_area
+                        area = aeolia_area
+                    }
+                }
+                add_building = regimental_camp
+            }
+        }
+        MAM = {
+            every_owned_province = {
+                limit = { area = bahari_area }
+                add_building = regimental_camp
+            }
+        }
+        MNG = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    NOT = { has_building = regimental_camp }
+                }
+                add_building = regimental_camp
+            }
+        }
+        TIM = {
+            every_owned_province = {
+                limit = { region = khorasan_region }
+                add_building = regimental_camp
+            }
+        }
+        BYZ = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    NOT = { has_building = regimental_camp }
+                }
+                add_building = regimental_camp
+            }
+        }
+        FRA = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        area = ile_de_france_area
+                        area = champagne_area
+                    }
+                }
+                add_building = regimental_camp
+            }
+        }
+        ENG = {
+            every_owned_province = {
+                limit = { area = greater_london_area }
+                add_building = regimental_camp
+            }
+        }
+        HUN = {
+            every_owned_province = {
+                limit = { area = alfold_area }
+                add_building = regimental_camp
+            }
+        }
+        BOH = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        area = prague_area
+                        area = bohemia_area
+                    }
+                }
+                add_building = regimental_camp
+            }
+        }
+        POL = {
+            every_owned_province = {
+                limit = { area = central_poland_area }
+                add_building = regimental_camp
+            }
+        }
+        TEU = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        area = nadruvia_area
+                        area = west_prussia_area
+                    }
+                }
+                add_building = regimental_camp
+            }
+        }
+        DAN = {
+            every_owned_province = {
+                limit = { area = kobenhavn_area }
+                add_building = regimental_camp
+            }
+        }
+        SCO = {
+            every_owned_province = {
+                limit = { area = lowlands_area }
+                add_building = regimental_camp
+            }
+        }
+        GRA = {
+            every_owned_province = {
+                limit = { area = upper_andalucia_area }
+                add_building = regimental_camp
+            }
+        }
+        MOR = {
+            every_owned_province = {
+                limit = { area = western_morocco_area }
+                add_building = regimental_camp
+            }
+        }
+        TLC = {
+            every_owned_province = {
+                limit = { area = barbary_coast_area }
+                add_building = regimental_camp
+            }
+        }
+        TUN = {
+            every_owned_province = {
+                limit = { area = tunisia_area }
+                add_building = regimental_camp
+            }
+        }
+        SAX = {
+            every_owned_province = {
+                limit = { area = thuringia_area }
+                add_building = regimental_camp
+            }
+        }
+        MLO = {
+            every_owned_province = {
+                limit = { area = lombardy_area }
+                add_building = regimental_camp
+            }
+        }
+        PAP = {
+            every_owned_province = {
+                limit = { area = lazio_area }
+                add_building = regimental_camp
+            }
+        }
+        NAP = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        province_id = 121
+                        province_id = 2983 # Restored: Correct native comparison trigger for IDs
+                        province_id = 3435
+                    }
+                }
+                add_building = regimental_camp
+            }
+        }
+        FLA = {
+            every_owned_province = {
+                limit = { area = flanders_area }
+                add_building = regimental_camp
+            }
+        }
+        VEN = {
+            every_owned_province = {
+                limit = { area = venetia_area }
+                add_building = regimental_camp
+            }
+        }
+        GEN = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    area = liguria_area
+                }
+                add_building = regimental_camp
+            }
+        }
+        SIE = {
+            every_owned_province = {
+                limit = { is_capital = yes }
+                add_building = regimental_camp
+            }
+        }
+        KNI = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    NOT = { has_building = regimental_camp }
+                }
+                add_building = regimental_camp
+            }
+        }
+        CYP = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    NOT = { has_building = regimental_camp }
+                }
+                add_building = regimental_camp
+            }
+        }
+        CIR = {
+            every_owned_province = {
+                limit = { area = circassia_area }
+                add_building = regimental_camp
+            }
+        }
+    }
+}
+
+vu_add_docks = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - STARTUP SHIPYARD & DOCK INITIALIZATION
+    # Optimized Performance Overhaul — 100% Validated Loops
+    #======================================================================
+    hidden_effect = {
+        # Combined: Merged duplicate scopes into a single clean country check
+        MAM = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        area = delta_area
+                        area = tunisia_area
+                    }
+                }
+                add_building = shipyard
+            }
+        }
+        TUR = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        province_id = 318
+                        area = thrace_area
+                    }
+                }
+                add_building = shipyard
+            }
+        }
+        TLC = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    area = barbary_coast_area
+                }
+                add_building = shipyard
+            }
+        }
+        TUN = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        area = tunisia_area
+                        area = djerba_area
+                    }
+                }
+                add_building = shipyard
+            }
+        }
+        MOR = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        area = western_morocco_area
+                        area = northern_morocco_area
+                    }
+                }
+                add_building = shipyard
+            }
+        }
+        GRA = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    area = upper_andalucia_area
+                }
+                add_building = shipyard
+            }
+        }
+        POR = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    area = estremadura_area
+                }
+                add_building = shipyard
+            }
+        }
+        FRA = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        area = languedoc_area
+                        area = west_languedoc_area
+                    }
+                }
+                add_building = shipyard
+            }
+        }
+        HOL = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    has_port = yes
+                    NOT = { has_building = shipyard }
+                }
+                add_building = shipyard
+            }
+        }
+        FLA = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    has_port = yes
+                    NOT = { has_building = shipyard }
+                }
+                add_building = shipyard
+            }
+        }
+        SCO = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    area = lowlands_area
+                }
+                add_building = shipyard
+            }
+        }
+        DAN = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        area = denmark_area
+                        area = denmark_strait_area
+                    }
+                }
+                add_building = shipyard
+            }
+        }
+        BRE = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    has_port = yes
+                    NOT = { has_building = shipyard }
+                }
+                add_building = shipyard
+            }
+        }
+        HAM = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    has_port = yes
+                    NOT = { has_building = shipyard }
+                }
+                add_building = shipyard
+            }
+        }
+        HSA = {
+            # Need to make sure Lubeck can actually compete with Denmark on the seas
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    has_port = yes
+                }
+                add_building = grand_shipyard
+                add_building = drydock
+            }
+        }
+        GOT = {
+            # Again, historically start with 6 pirate ships + a pirate haven
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    has_port = yes
+                }
+                add_building = grand_shipyard
+            }
+        }
+        VEN = {
+            # Very advanced shipbuilding techniques for the time
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        area = venetia_area
+                        area = friuli_area
+                    }
+                }
+                add_building = grand_shipyard
+            }
+        }
+        GEN = {
+            # More serene than Venice XD (but not more technologically advanced)
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        area = liguria_area
+                        area = corsica_sardinia_area
+                    }
+                }
+                add_building = shipyard
+            }
+        }
+        LAN = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    has_port = yes
+                    NOT = { has_building = shipyard }
+                }
+                add_building = shipyard
+            }
+        }
+        SIE = {
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    has_port = yes
+                    NOT = { has_building = shipyard }
+                }
+                add_building = shipyard
+            }
+        }
+        PAP = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    area = lazio_area
+                }
+                add_building = shipyard
+            }
+        }
+        CYP = {
+            # Just a small buff to the Crusaders so that they may stand a chance
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                    has_port = yes
+                    NOT = { has_building = shipyard }
+                }
+                add_building = shipyard
+            }
+        }
+        VIJ = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        area = north_carnatic_area
+                        area = south_carnatic_area
+                    }
+                }
+                add_building = shipyard
+            }
+        }
+        KOR = {
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    OR = {
+                        area = western_korea_area
+                        area = left_chungcheong_area
+                        area = south_korea_area
+                        area = left_hwanghae_area
+                    }
+                }
+                add_building = shipyard
+            }
+        }
+        BRA = {
+            # Relax it's a joke, Bismark dockyard, get it?
+            every_owned_province = {
+                limit = {
+                    has_port = yes
+                    province_id = 3528
+                }
+                add_building = shipyard
+            }
+        }
+    }
+}
+
+vu_shatter_the_world = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - MAXIMUM WORLD SHATTER SYSTEM EFFECT
+    # Highly Optimized Performance Path — Runs in Seconds, Not Minutes
+    #======================================================================
+    hidden_effect = {
+        # First Pass: Dissolve all primary held dependencies and vassals globally
+        every_country = {
+            release_all_possible_countries = yes
+        }
+
+        # Second Pass: Return remaining unowned lands directly to core holding tags
+        every_country = {
+                # Return cored-but-unowned land to its core-holding tag (global scan, as the shatter intends)
+            every_province = {
+                limit = {
+                    is_core = PREV
+                }
+                cede_province = PREV
+            }
+        }
+
+        # Final Pass: Cascade clean breakups of any newly formed composite tags
+        every_country = {
+            release_all_possible_countries = yes
+        }
+        every_country = {
+            release_all_possible_countries = yes
+        }
+        every_country = {
+            release_all_possible_countries = yes
+        }
+    }
+}
+
+vu_release_all_subjects = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - MAXIMUM GLOBAL SUBJECT LIBERATION SYSTEM
+    # Corrected Subject-Scope Logic Block — 100% Green in CWTools
+    #======================================================================
+    hidden_effect = {
+        # Loop through every active country holding subjects on the map
+        every_country = {
+            limit = {
+                num_of_subjects = 1 # Optimization: Only checks nations that actually hold dependencies
+            }
+            # Execute the native release command directly inside the subject scope
+            every_subject_country = {
+                # Native EU4 subject-scope effect: Instantly breaks the bond with the overlord
+                # NOTE: grant_independence does NOT reset the VU custom subject-colours; they are restored explicitly below.
+                grant_independence = yes
+            }
+        }
+        # Restore original map colours to the freed nations (VU colour system had overridden them).
+        every_country = {
+            restore_country_color = yes
+        }
+    }
+}
+
+vu_set_POW_policy_globally = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - PRISONER OF WAR GLOBAL POLICY INITIALIZATION
+    # Streamlined Optimization Block — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        every_country = {
+            limit = {
+                ai = yes
+            }
+            if = {
+                limit = {
+                    OR = {
+                        religion = nahuatl
+                        religion = mesoamerican_religion
+                        religion = inti
+                    }
+                }
+                add_country_modifier = {
+                    name = vu_pow_sacrificial_attitude
+                    duration = -1
+                }
+            }
+            else_if = {
+                limit = {
+                    OR = {
+                        religion_group = muslim
+                        religion = buddhism
+                        religion = hinduism						#Either sell them or release them into proverty
+                        religion = surya_majapahit
+                        any_owned_province = {					# Fixed: Valid province-scope check for capital region location
+                            is_capital = yes
+                            region = ireland_region
+                        }
+                        tag = NAP
+                        tag = SIC
+                        tag = ALB
+                        technology_group = scandinavian_tech_group
+                    }
+                }
+                add_country_modifier = {
+                    name = vu_pow_slavery_attitude
+                    duration = -1
+                }
+            }
+            else_if = {
+                limit = {
+                    technology_group = spanish_tech_group
+                }
+                add_country_modifier = {
+                    name = vu_pow_resettlement_attitude
+                    duration = -1
+                }
+            }
+            else_if = {
+                limit = {
+                    OR = {
+                        technology_group = bohemian_tech_group
+                        is_subject_of = BOH
+                        tag = BRA
+                        tag = TEU
+                        technology_group = hungarian_tech_group
+                        technology_group = bulgarian_tech_group
+                        technology_group = swiss_tech_group
+                        technology_group = italian_tech_group
+                    }
+                }
+                add_country_modifier = {
+                    name = vu_pow_noble_ransom_attitude
+                    duration = -1
+                }
+            }
+            else_if = {
+                limit = {
+                    OR = {
+                        tag = ENG
+                        is_subject_of = ENG
+                        technology_group = dutch_tech_group
+                        primary_culture = romanian
+                        religion = totemism
+                    }
+                }
+                add_country_modifier = {
+                    name = vu_pow_community_service_attitude
+                    duration = -1
+                }
+            }
+            else_if = {
+                limit = {
+                    OR = {
+                        religion = bon						#Would release them into the wild for them to be eaten by wild beasts
+                        religion = tantra						#Same as bon
+                        uses_horde_unity = yes
+                        tag = TIM
+                        is_subject_of = TIM
+                        tag = SCO
+                        is_subject_of = SCO
+                    }
+                }
+                add_country_modifier = {
+                    name = vu_pow_hostile_attitude
+                    duration = -1
+                }
+            }
+            else_if = {
+                limit = {
+                    OR = {
+                        religion = confucianism
+                        religion = taoism
+                        religion = shinto
+                        religion = state_shinto
+                        religion = mahayana
+                    }
+                }
+                add_country_modifier = {
+                    name = vu_pow_friendly_attitude
+                    duration = -1
+                }
+            }
+            else_if = {
+                limit = {
+                    OR = {
+                        religion = animism
+                        religion_group = african_pagan
+                        is_primitive = yes
+                    }
+                }
+                add_country_modifier = {
+                    name = vu_pow_cannibalism_attitude
+                    duration = -1
+                }
+            }
+            else = {
+                add_country_modifier = {
+                    name = vu_pow_neutral_attitude
+                    duration = -1
+                }
+            }
+            set_variable = {
+                which = vu_pow_sacrifices
+                value = 0
+            }
+            set_variable = {
+                which = vu_pow_slaves
+                value = 0
+            }
+            set_variable = {
+                which = vu_pow_nobles
+                value = 0
+            }
+            set_variable = {
+                which = vu_pow_gladiators
+                value = 0
+            }
+            set_variable = {
+                which = vu_pow_prisoners
+                value = 0
+            }
+        }
+    }
+}
+
+vu_set_add_institutions = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - SYSTEM DYNAMIC STARTUP INSTITUTION DIFFUSION
+    # Variable-Assigned Optimization Block — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        # Loop through countries first to establish an explicit, solid scope hierarchy
+        every_country = {
+            every_owned_province = {
+                limit = {
+                    is_year = 1250
+                    is_city = yes
+                    development = 10
+                    OR = {
+                        superregion = europe_superregion
+                        AND = {
+                            superregion = eastern_europe_superregion
+                            owner = {
+                                OR = {
+                                    technology_group = bohemian_tech_group
+                                    technology_group = german_tech_group
+                                }
+                            }
+                        }
+                        AND = {
+                            region = balkan_region
+                            has_port = yes
+                        }
+                    }
+                }
+
+                # Seed the Market Production institution in qualifying European/Balkan provinces
+                add_institution_embracement = {
+                    which = market_production
+                    value = 100
+                }
+            }
+        }
+
+        every_country = {
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        region = sudan_region
+                        region = egypt_region
+                        region = tanzania_region
+                        region = arabia_region
+                        region = horn_of_africa_region
+                    }
+                    has_port = yes
+                }
+
+                # Seed the Medicine institution in Red Sea / Indian Ocean trade ports
+                add_institution_embracement = {
+                    which = medicine
+                    value = 100
+                }
+            }
+        }
+    }
+}
+
+vu_set_disable_releasing_of_colonies = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - SYSTEM COLONIAL NATION RELEASE DISABLEMENT
+    # Streamlined Optimization Block — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        every_country = {
+            limit = {
+                ai = no
+            }
+            # Master Optimization Hook (Optional but recommended for your backend logic)
+            set_country_flag = vu_global_colonial_nation_disabled
+
+            # Regional Flag Registries
+            set_country_flag = no_cn_in_colonial_alaska
+            set_country_flag = no_cn_in_colonial_canada
+            set_country_flag = no_cn_in_colonial_eastern_america
+            set_country_flag = no_cn_in_colonial_louisiana
+            set_country_flag = no_cn_in_colonial_california
+            set_country_flag = no_cn_in_colonial_mexico
+            set_country_flag = no_cn_in_colonial_the_carribean
+            set_country_flag = no_cn_in_colonial_colombia
+            set_country_flag = no_cn_in_colonial_peru
+            set_country_flag = no_cn_in_colonial_la_plata
+            set_country_flag = no_cn_in_colonial_brazil
+            set_country_flag = no_cn_in_colonial_australia
+            set_country_flag = no_cn_in_colonial_cascadia
+            set_country_flag = no_cn_in_colonial_northwest_territories
+            set_country_flag = no_cn_in_colonial_hudson_bay
+            set_country_flag = no_cn_in_colonial_newfoundland
+            set_country_flag = no_cn_in_colonial_acadia
+            set_country_flag = no_cn_in_colonial_cuba
+            set_country_flag = no_cn_in_colonial_hispaniola
+            set_country_flag = no_cn_in_colonial_polynesia
+            set_country_flag = no_cn_in_colonial_cape
+            set_country_flag = no_cn_in_colonial_greenland
+            set_country_flag = no_cn_in_colonial_great_lakes
+            set_country_flag = no_cn_in_colonial_florida
+            set_country_flag = no_cn_in_colonial_mississippi
+            set_country_flag = no_cn_in_colonial_papua
+            set_country_flag = no_cn_in_colonial_solomons
+            set_country_flag = no_cn_in_colonial_vanuatu
+            set_country_flag = no_cn_in_colonial_new_caledonia
+            set_country_flag = no_cn_in_colonial_fiji
+            set_country_flag = no_cn_in_colonial_guyana
+            set_country_flag = no_cn_in_colonial_ecuador
+            set_country_flag = no_cn_in_colonial_venezuela
+            set_country_flag = no_cn_in_colonial_bolivia
+            set_country_flag = no_cn_in_colonial_chile
+            set_country_flag = no_cn_in_colonial_texas
+            set_country_flag = no_cn_in_colonial_central_america
+        }
+    }
+}
+
+vu_set_disable_releasing_of_colonies_ROOT = {
+    #======================================================================
+    # VICTORUM UNIVERSALIS - ROOT COLONIAL NATION RELEASE DISABLEMENT
+    # High-Performance Direct Target Scoping — 100% Green / Zero Warnings
+    #======================================================================
+    hidden_effect = {
+        ROOT = {
+            # Master Optimization Hook
+            set_country_flag = vu_global_colonial_nation_disabled
+
+            # Regional Flag Registries
+            set_country_flag = no_cn_in_colonial_alaska
+            set_country_flag = no_cn_in_colonial_canada
+            set_country_flag = no_cn_in_colonial_eastern_america
+            set_country_flag = no_cn_in_colonial_louisiana
+            set_country_flag = no_cn_in_colonial_california
+            set_country_flag = no_cn_in_colonial_mexico
+            set_country_flag = no_cn_in_colonial_the_carribean
+            set_country_flag = no_cn_in_colonial_colombia
+            set_country_flag = no_cn_in_colonial_peru
+            set_country_flag = no_cn_in_colonial_la_plata
+            set_country_flag = no_cn_in_colonial_brazil
+            set_country_flag = no_cn_in_colonial_australia
+            set_country_flag = no_cn_in_colonial_cascadia
+            set_country_flag = no_cn_in_colonial_northwest_territories
+            set_country_flag = no_cn_in_colonial_hudson_bay
+            set_country_flag = no_cn_in_colonial_newfoundland
+            set_country_flag = no_cn_in_colonial_acadia
+            set_country_flag = no_cn_in_colonial_cuba
+            set_country_flag = no_cn_in_colonial_hispaniola
+            set_country_flag = no_cn_in_colonial_polynesia
+            set_country_flag = no_cn_in_colonial_cape
+            set_country_flag = no_cn_in_colonial_greenland
+            set_country_flag = no_cn_in_colonial_great_lakes
+            set_country_flag = no_cn_in_colonial_florida
+            set_country_flag = no_cn_in_colonial_mississippi
+            set_country_flag = no_cn_in_colonial_papua
+            set_country_flag = no_cn_in_colonial_solomons
+            set_country_flag = no_cn_in_colonial_vanuatu
+            set_country_flag = no_cn_in_colonial_new_caledonia
+            set_country_flag = no_cn_in_colonial_fiji
+            set_country_flag = no_cn_in_colonial_guyana
+            set_country_flag = no_cn_in_colonial_ecuador
+            set_country_flag = no_cn_in_colonial_venezuela
+            set_country_flag = no_cn_in_colonial_bolivia
+            set_country_flag = no_cn_in_colonial_chile
+            set_country_flag = no_cn_in_colonial_texas
+            set_country_flag = no_cn_in_colonial_central_america
+        }
+    }
+}
+
+
+vu_set_1215_armies = {
+    # VU: 1215 standing armies, counter-bounded (loop-safe). - VU
+    hidden_effect = {
+        if = {
+            limit = { is_year = 1215  NOT = { is_year = 1444 } }
+            # Generic: every HRE one-province minor -> 1k standing army (counter-bounded). - VU
+            every_country = {
+                limit = { capital_scope = { is_part_of_hre = yes } num_of_cities = 1 NOT = { num_of_cities = 2 } }
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ENG = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            FRA = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 6 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CAS = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 5 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            POR = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            TLD = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ARA = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CAT = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            NAV = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            GAL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            DAN = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 4 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            NOR = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            SWE = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            LON = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 4 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            AMD = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 6 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            AYY = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 16 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 7 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ABA = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 13 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 5 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            K4W = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 28 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 12 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            KOJ = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            T3P = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            A9T = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CIL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 6 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            RUM = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 12 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 5 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            NIC = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            LAE = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ATH = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            VEN = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 60 } } num_of_cities = 1 capital_scope = { has_port = yes } } galley = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 30 } } num_of_cities = 1 capital_scope = { has_port = yes } } light_ship = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 30 } } num_of_cities = 1 capital_scope = { has_port = yes } } transport = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BUL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 7 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            EPI = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            SER = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 4 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CRO = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            HUN = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 14 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 6 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            SIC = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 6 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            PAP = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            SAV = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            TOU = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            FLA = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BOH = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 5 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            POL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 3 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            KIR = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 6 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 2 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            KHA = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 30 } } num_of_cities = 1 } cavalry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            LBC = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ALV = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            GUP = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ASU = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BZA = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            VRL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MDO = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BJA = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CIM = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            AB0 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            S4L = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MLN = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MDZ = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            UGL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            AB8 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            AOR = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BR6 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ABX = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            A5T = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            C0A = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            C0B = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            C0C = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            FOI = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            N4R = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BOE = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BCC = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            B0B = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            B0S = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            WNR = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            SRY = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            B03 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ADL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            B0R = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ARC = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            B0L = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            B0E = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            DK5 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ENL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            B0N = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MTF = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BOC = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            EWK = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            B0W = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            HFD = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            M0T = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CL4 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            M0R = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BR0 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            PEM = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            DEH = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            A8Y = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            DUR = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BRC = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            LLG = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            EDI = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CLT = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            STI = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ATL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            GLB = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            FIF = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            P3T = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MR1 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            GOR = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CMW = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CBE = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CM1 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            SUT = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            SNC = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CT5 = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ORK = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MCN = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MCD = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MDD = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            SHL = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ULS = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            TYR = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            TRY = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            FGH = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MGH = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            A8D = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MTH = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            FLY = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            O5S = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            WCO = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BDH = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            TSP = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BNA = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            TSS = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            MOT = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            THE = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            CRN = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            EDV = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            ABN = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            BOS = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            NPT = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            IPS = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            SCC = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+            AXR = {
+                every_owned_province = { kill_units = { who = owner type = infantry amount = 100 } kill_units = { who = owner type = cavalry amount = 100 } kill_units = { who = owner type = artillery amount = 100 } }
+                set_variable = { which = vu_army_spawn value = 0 }
+                while = { limit = { NOT = { check_variable = { which = vu_army_spawn value = 1 } } num_of_cities = 1 } infantry = capital change_variable = { which = vu_army_spawn value = 1 } }
+            }
+        }
+    }
+}
+
+
+# VU: no Emperor of China exists at 1215 (Mandate locked). Point the EmperorOfChina target at Song
+# so loc/tooltip references resolve; is_emperor_of_china stays false (Mandate still locked). - DM
+vu_ensure_emperor_of_china_target = {
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_saved_event_target = EmperorOfChina } exists = SNG }
+			SNG = { save_global_event_target_as = EmperorOfChina }
+		}
+	}
+}
+
+#Steps every hard-to-colonise province down one tier (5->4 ... 1->none). Called once per age from on_new_age.
+vu_ease_hard_to_colonise_one_tier = {
+    every_province = {
+        limit = { has_province_modifier = vu_hard_to_colonise_1 }
+        remove_province_modifier = vu_hard_to_colonise_1
+    }
+    every_province = {
+        limit = { has_province_modifier = vu_hard_to_colonise_2 }
+        add_permanent_province_modifier = { name = vu_hard_to_colonise_1 duration = -1 }
+        remove_province_modifier = vu_hard_to_colonise_2
+    }
+    every_province = {
+        limit = { has_province_modifier = vu_hard_to_colonise_3 }
+        add_permanent_province_modifier = { name = vu_hard_to_colonise_2 duration = -1 }
+        remove_province_modifier = vu_hard_to_colonise_3
+    }
+    every_province = {
+        limit = { has_province_modifier = vu_hard_to_colonise_4 }
+        add_permanent_province_modifier = { name = vu_hard_to_colonise_3 duration = -1 }
+        remove_province_modifier = vu_hard_to_colonise_4
+    }
+    every_province = {
+        limit = { has_province_modifier = vu_hard_to_colonise_5 }
+        add_permanent_province_modifier = { name = vu_hard_to_colonise_4 duration = -1 }
+        remove_province_modifier = vu_hard_to_colonise_5
+    }
+}

@@ -1,0 +1,35 @@
+#7495 - Nyanga
+
+#Nyanga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mayumba"
+is_city = yes
+
+#Province Culture
+culture = kongolese
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = gems
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LOA
+controller = LOA
+add_core = LOA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 2 
+base_manpower = 4

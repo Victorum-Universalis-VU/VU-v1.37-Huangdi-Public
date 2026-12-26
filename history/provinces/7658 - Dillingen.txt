@@ -1,0 +1,33 @@
+#7658 - Dillingen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dillingen"
+is_city = yes
+
+#Province Culture
+culture = bavarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ROT
+controller = ROT
+add_core = ROT
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4 

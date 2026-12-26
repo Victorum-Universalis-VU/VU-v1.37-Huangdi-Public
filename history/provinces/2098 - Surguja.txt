@@ -1,0 +1,44 @@
+#2098 - Surguja
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Surguja"
+is_city = yes
+
+#Province Culture
+culture = korwa
+
+#Province Religion
+religion = sarnaism
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NGP
+controller = NGP
+add_core = NGP
+
+#Claimants
+add_core = SRG
+add_core = RTT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = SRG
+	controller = SRG
+	add_core = SRG
+	remove_core = NGP
+} # VU revert to 1444 (Sphinxy China)

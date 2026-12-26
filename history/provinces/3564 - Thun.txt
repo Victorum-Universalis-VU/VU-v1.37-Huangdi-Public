@@ -1,0 +1,39 @@
+#3564 - Thun
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Thun"
+is_city = yes
+
+#Province Culture
+culture = swiss
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZAH
+controller = ZAH
+add_core = ZAH
+add_core = BRN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = BRN controller = BRN add_core = BRN } # the Zahringen die out in 1218

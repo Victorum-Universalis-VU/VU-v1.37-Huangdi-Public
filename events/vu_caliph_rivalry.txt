@@ -1,0 +1,57 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CALIPHAL CLAIMANT RIVALRY
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+# Fired yearly (per country) from on_yearly_pulse. Only caliphal
+# claimants run it, and effects are gated on OTHER claimants
+# actually existing, so it self-adapts to each start date
+# (1215.5.3 and 1444.1.1 have different claimants alive).
+# Pairs with cb_vu_caliphal_claim for the competing-claim wars.
+#==========================================================
+
+namespace = vu_caliph_rivalry
+
+country_event = {
+	id = vu_caliph_rivalry.1
+	title = vu_caliph_rivalry.1.t
+	desc = vu_caliph_rivalry.1.d
+	picture = VU_MOSQUE_HAGIA_SOPHIA_eventPicture
+	option = { name = "OK" }
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		religion_group = muslim
+		vu_is_caliphal_claimant = yes
+	}
+
+	immediate = {
+		# Every other coexisting claimant distrusts this pretender
+		every_country = {
+			limit = {
+				religion_group = muslim
+				vu_is_caliphal_claimant = yes
+				NOT = { tag = ROOT }
+				NOT = { is_subject_of = ROOT }
+				NOT = { alliance_with = ROOT }
+			}
+			add_opinion = { who = ROOT modifier = vu_rival_caliph_claimant }
+		}
+
+		# If this power actually holds the Caliphate, the rival
+		# claimants who covet the title resent it all the more.
+		if = {
+			limit = { vu_is_ToR_caliphate = yes }
+			every_country = {
+				limit = {
+					religion_group = muslim
+					vu_is_caliphal_claimant = yes
+					NOT = { tag = ROOT }
+					NOT = { is_subject_of = ROOT }
+					NOT = { vu_is_ToR_caliphate = yes }
+				}
+				add_opinion = { who = ROOT modifier = vu_resents_the_caliph }
+			}
+		}
+	}
+}

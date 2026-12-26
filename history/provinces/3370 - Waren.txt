@@ -1,0 +1,33 @@
+#3370 - Waren
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Waren"
+is_city = yes
+
+#Province Culture
+culture = pommeranian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = M5H
+controller = M5H
+add_core = M5H
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 1 
+base_manpower = 1 

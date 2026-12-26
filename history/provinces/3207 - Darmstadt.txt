@@ -1,0 +1,33 @@
+#3207 - Darmstadt
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Darmstadt"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DRM
+controller = DRM
+add_core = DRM
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 2

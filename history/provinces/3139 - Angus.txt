@@ -1,0 +1,43 @@
+#3139 - Angus
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Forfar" #"Dundee"
+is_city = yes
+
+#Province Culture
+culture = celtic_highland_scottish_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock			#Angus cattle.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SCO
+controller = SCO
+add_core = SCO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 3 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = DUG 
+	controller = DUG 
+	add_core = DUG
+	culture = lowland_scottish
+} # The Isles clan territory - By San Felipe

@@ -1,0 +1,29 @@
+#TVA - Tavastia
+government = monarchy
+add_government_reform = vu_unlocked_eue_county_reform
+government_rank = 4
+primary_culture = finnish # [VU fix] was norwegian
+add_accepted_culture = icelandic
+add_accepted_culture = faroese
+religion = catholic
+#technology_group = western
+technology_group = scandinavian_tech_group
+unit_type = western
+capital = 7804 #Tavastia
+
+#History by DM
+1215.5.3 = {
+	# The Second Swedish Crusade to Tavastia was 1249. Pagan in 1215.
+	# The undated block above is the 1444 truth and is restored below.
+	government = monarchy
+	add_government_reform = vu_unlocked_baltic_pagan_chiefdom_reform
+	government_rank = 1 #Lordship - a pagan tribal chiefdom
+	religion = finnish_pagan_reformed
+}
+
+1444.11.11 = {
+	# Restore the 1444 truth.
+	government = monarchy
+	set_government_rank = 4
+	religion = catholic
+}

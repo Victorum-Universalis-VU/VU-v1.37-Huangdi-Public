@@ -1,0 +1,50 @@
+#3356 - Berat
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Berat"
+is_city = yes
+
+#Province Culture
+culture = albanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ARI
+controller = ARI
+add_core = ARI
+
+#Claimants
+add_core = ALB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = EPI controller = EPI add_core = EPI } # Epirian territorial lands - By San Felipe
+1444.11.11 = { owner = ARI controller = ARI add_core = ARI add_claim = TUR } # Albanian territorial lands - By Quonton

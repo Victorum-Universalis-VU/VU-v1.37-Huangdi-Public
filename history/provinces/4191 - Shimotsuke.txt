@@ -1,0 +1,42 @@
+#4191 - Shimotsuke
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ashikaga"
+is_city = yes
+
+#Province Culture
+culture = kanto 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = paper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Ashikaga estate (Ashikaga Yoshiuji) - VU 2026-10-28)
+owner = ASK
+controller = ASK
+add_core = ASK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	capital = "Utsunomiya"
+	owner = UTN
+	controller = UTN
+	add_core = UTN
+	remove_core = ASK
+}

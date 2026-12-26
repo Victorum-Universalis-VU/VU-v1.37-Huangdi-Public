@@ -1,0 +1,121 @@
+#CRV - Cerva
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = portugese
+capital = 3439 #Cerva
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce Trás-os-Montes highland friction and border disputes over valley pastures
+    historical_rival = ALD #Almeida / Encroaching western frontier march competitor
+    historical_rival = CRG #Ciudad Rodrigo / Neighboring Leonese frontier outpost threat
+    historical_friend = POR #Kingdom of Portugal / Core sovereign liege lord and protector
+
+    #Ruler: Gil I (Gil Vasques de Soverosa, the powerful lord holding massive estates in Cerva)
+    monarch = {
+        name = "Gil"
+        monarch_name = "Gil I"
+        dynasty = "de Soverosa"
+        birth_date = 1175.1.1
+        adm = 3 #Focused on expanding localized comtal agricultural domains and settlements
+        dip = 4 #Shrewd high-tier advisor to King Sancho II with immense courtly influence
+        mil = 4 #Capable warrior veteran in early northern Portuguese fortress skirmishes
+    }
+
+    #Queen Consort: Maria Aires de Fornelos (Bringing high-prestige noble house alignments)
+    queen = {
+        country_of_origin = POR
+        name = "Maria"
+        dynasty = "de Fornelos"
+        birth_date = 1184.4.12
+        death_date = 1245.9.18
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Vasco (Vasco Gil de Soverosa, groomed successor trained in regional jurisprudence)
+    heir = {
+        name = "Vasco"
+        monarch_name = "Vasco I"
+        dynasty = "de Soverosa"
+        birth_date = 1202.10.15
+        death_date = 1258.4.11
+        claim = 100
+        adm = 4 #Strong administrative mind expanding family estate charters and boundaries
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Gil Vasques de Soverosa personally commanding regional mountain defense retinues
+    leader = {
+        name = "Gil de Soverosa"
+        type = general
+        manuever = 4 #Superb operational movement through rugged northern mountain terrain and valley passes
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Deeply integrated into the defensive network of the northern Crown lands
+    historical_rival = GRA #Emirate of Granada / Direct southern Crusade target
+    historical_friend = POR #Kingdom of Portugal / Ancestral sovereign anchor link
+
+    #Ruler: Rui I (Rui Leitão, local comtal administrator managing the Tâmega valley core)
+    monarch = {
+        name = "Rui"
+        monarch_name = "Rui I"
+        dynasty = "Leitao"
+        birth_date = 1402.3.12
+        adm = 4 #Astute financial manager who consolidated the regional agrarian estate revenues
+        dip = 3 #Capable court negotiator who successfully defended local municipal privileges
+        mil = 3 #Relied on traditional town fortifications and professional mountain militias
+    }
+
+    #Queen Consort: Inês Borges (Bringing vital political weight from local high noble lines)
+    queen = {
+        country_of_origin = POR
+        name = "Ines"
+        dynasty = "Borges"
+        birth_date = 1410.7.19
+        death_date = 1468.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Damião (Damião Leitão, rising administrative officer and lineage successor)
+    heir = {
+        name = "Damiao"
+        monarch_name = "Damiao I"
+        dynasty = "Leitao"
+        birth_date = 1428.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in regional comtal jurisprudence
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced mountain warden commissioned to safeguard the critical Tâmega valley checkpoints
+    leader = {
+        name = "Tamega Pass Captain"
+        type = general
+        manuever = 4 #Excellent knowledge of local rugged bottlenecks, ridges, and river passages
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

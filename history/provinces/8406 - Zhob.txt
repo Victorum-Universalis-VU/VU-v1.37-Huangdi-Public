@@ -1,0 +1,46 @@
+#8406 - Zhob
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Appozai"		#Name of the oldest settlement there
+is_city = yes
+
+#Province Culture
+culture = pashtun
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = glass		#Generic, no data on specific production there but town was on the strategic mountain trade route so could be carpet, cloth, silk, dyes, spices, etc.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 75
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = BAL controller = BAL add_core = BAL }

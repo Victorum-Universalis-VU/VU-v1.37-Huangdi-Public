@@ -1,0 +1,40 @@
+#6435 - Iyo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Itajima"
+is_city = yes
+
+#Province Culture
+culture = shikoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KNO
+controller = KNO
+add_core = KNO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 5
+
+1444.11.11 = {
+	owner = SJI
+	controller = SJI
+	add_core = SJI
+	remove_core = KNO
+}

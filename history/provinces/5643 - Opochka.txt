@@ -1,0 +1,33 @@
+#5643 - Opochka
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Opochka"
+is_city = yes
+
+#Province Culture
+culture = novgorodian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PSK
+controller = PSK
+add_core = PSK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3 
+base_manpower = 2 

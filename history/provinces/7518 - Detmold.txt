@@ -1,0 +1,36 @@
+#7518 - Detmold
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Detmold"
+is_city = yes
+
+#Province Culture
+culture = lower_saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = glass
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRG
+controller = BRG
+add_core = BRG
+
+#Claimants
+add_core = LPP
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

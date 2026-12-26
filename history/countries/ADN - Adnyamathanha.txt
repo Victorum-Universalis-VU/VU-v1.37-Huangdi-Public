@@ -1,0 +1,27 @@
+#ADN - Adnyamathanha
+government = native
+primary_culture = yura
+religion = dreamtime
+technology_group = aboriginal_tech
+capital = 6183
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initialising the independent Yura clan council
+    # structure mapped to your specified Lordship (Rank 1) layout standard.
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = native_clan_council_reform
+    government_rank = 1 # Lordship / Clan Council Tier
+
+    historical_rival = KAU # Kaurna / Competitive southern coastal tribal network neighbor
+    historical_rival = WIR # Wiradjuri / Large eastern inland territory competitor
+    historical_friend = DIU # Diyari / Strategic northern desert trading and kinship network link
+
+    monarch = {
+        name = "Native Council"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}

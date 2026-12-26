@@ -1,0 +1,79 @@
+#SSX - Sussex (Earldom of Sussex)
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was wessexian (accents are province modifiers now)
+capital = 7422 #Brighton
+
+#History by DM
+1215.1.1 = {
+    historical_rival = KEN # Kent / Intense Channel shipping and coastal defense trade competition
+    historical_rival = DRS # Marquessate of Dorset / West Country maritime boundary and guild rival
+    historical_friend = ENG # Kingdom of England / Core royal sovereign anchor link
+
+    monarch = {
+        name = "William"
+        monarch_name = "William III"
+        dynasty = "d'Aubigny"
+        birth_date = 1173.1.1
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William IV"
+        dynasty = "d'Aubigny"
+        birth_date = 1200.1.1
+        death_date = 1224.8.7
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "William d Aubigny"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    historical_rival = B0L # The Liberty of London / Intense friction over Thames and Channel merchant monopolies
+    historical_friend = ENG # Kingdom of England / Core royal Lancastrian court alignment status
+
+    monarch = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "FitzAlan"
+        birth_date = 1408.2.14
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "FitzAlan"
+        birth_date = 1417.11.23
+        death_date = 1487.12.21
+        claim = 95
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Arundel Fleet Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

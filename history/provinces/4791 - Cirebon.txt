@@ -1,0 +1,42 @@
+#4791 - Cirebon
+
+# Cirebon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cirebon"
+is_city = yes
+
+#Province Culture
+culture = sundanese
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SUN
+controller = SUN
+add_core = SUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+1444.11.11 = {
+	owner = GLU
+	controller = GLU
+	add_core = GLU
+	remove_core = SUN
+}

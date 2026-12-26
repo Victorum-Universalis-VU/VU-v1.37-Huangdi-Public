@@ -1,0 +1,9 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = shigongism
+primary_culture = zhuang
+capital = 8987
+1444.11.11 = {
+	capital = 664		#VU merge: capital moved to an owned province (was 8987, held by GUH)
+}

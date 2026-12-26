@@ -1,0 +1,80 @@
+﻿l_english: 
+ 
+ #Reforms
+ vu_canton_administration: "Canton Administration"
+ vu_canton_administration_desc: "The Swiss lands are made up of many small Cantons, all of which wish to maintain some measure of independence despite their submissive ties to our court. To play the diplomatic game efficiently and serve our cause, we must expertly utilize our interactive capacity." 
+
+
+ #Tooltips
+ swi_every_subject_gains_tt: "Every §YSwiss Canton§! subject will gain §G1§! Monthly Administrative Power as long as this reform is active"
+ 
+ #Modifiers
+ swi_canton_administration_modifier: "Canton Administration Overlord Reform" 
+ 
+ #Generic Dominions by SF & VU
+ vu_generic_dominion: "Dominion Administration"
+ vu_generic_dominion_desc: "A former colonial nation that has grown to be large enough that it can carry its own weight in war whilst still giving taxes to the overlord."
+
+ # Neapolitan Republic
+ vu_neapolitan_republic_reform: "Parthenopean Republic"
+ vu_neapolitan_republic_reform_desc: "The Parthenopean Republic was born in the revolutionary fires of 1799, a short-lived but passionately held experiment in Jacobin governance. Inspired by the ideals of the French Revolution, the Neapolitan republicans sought to transform the kingdom into a state governed by reason, law, and popular sovereignty. Though crushed within months by Cardinal Ruffo's Sanfedist army, the republic left an indelible mark on Neapolitan political culture, a reminder of what the kingdom might yet become."
+
+ # Reforms added by VU / integrated mods missing loc
+ timurid_governor_upgraded: "Upgraded Timurid Governor"
+
+ tur_organized_pashas_reform: "Organised Pashalik System"
+ tur_organized_pashas_reform_desc: "The empire has formalised and reorganised its Pashalik system, standardising the duties and authority of provincial governors to improve administrative efficiency and reduce corruption."
+
+ tur_custodian_holy_city_reform: "Custodian of the Holy Cities"
+ tur_custodian_holy_city_reform_desc: "As the protector of Mecca and Medina, the Sublime Porte holds a sacred duty to the Muslim world. This mandate lends divine legitimacy to our rule and binds the loyalty of the faithful across the Islamic world."
+
+ vu_order_of_saint_joan_reform: "Order of Saint Joan"
+ vu_order_of_saint_joan_reform_desc: "Inspired by the memory of Joan of Arc, this military and religious order serves as the spiritual vanguard of the French crown, combining crusading fervour with chivalric tradition."
+
+
+
+ vu_declare_pirate_empire_reform: "Pirate Empire"
+ vu_declare_pirate_empire_reform_desc: "Beyond the reach of any king, this realm has embraced the freedom of the open seas. Loyalty is bought with plunder, and the fleet is the foundation upon which all power rests."
+
+ vu_fleet_with_a_state_reform: "Fleet with a State"
+ vu_fleet_with_a_state_reform_desc: "Rather than a state that maintains a fleet, this realm is a fleet that maintains a state. Naval supremacy is not merely an ambition but the very basis upon which all else is built."
+
+ desc_swi_canton_administration_modifier: "Effective administration of the Swiss cantonal system has improved coordination between the Confederation's member states."
+
+ ara_consulate_of_the_sea: "Consulate of the Sea"
+ ara_consulate_of_the_sea_desc: "The Consolat de Mar is Aragon's ancient mercantile court, administering maritime law and commercial disputes. Formalising its authority strengthens trade networks and merchant confidence across our domains."
+
+ ara_consell_de_cent: "Consell de Cent"
+ ara_consell_de_cent_desc: "The Council of One Hundred is Barcelona's civic assembly, representing the city's guilds and patricians. Its elevation as a governing institution brings administrative depth and the loyalty of the merchant class."
+
+ ara_gain_administrator_trait_tt: "Our ruler gains the §YAdministrator§! trait through overseeing the complex governance of our domains."
+
+ mil_secret_council: "Secret Council"
+ mil_secret_council_desc: "An inner council of trusted advisors operates beyond the scrutiny of the court, ensuring that the true instruments of power remain firmly in the ruler's hands."
+
+ mil_sforza_administration: "Sforza Administration"
+ mil_sforza_administration_desc: "The Sforza dynasty brought centralised and pragmatic governance to Milan. Their administrative legacy emphasises strong personal rule, patronage of the arts and sciences, and a professional standing army."
+
+ nov_commercial_law: "Commercial Law"
+ nov_commercial_law_desc: "Novgorod's wealth was built on trade. Codifying and formalising the republic's commercial law brings greater security to merchants and attracts new partners to our bustling markets."
+
+ nov_republican_guard_reform: "Republican Guard"
+ nov_republican_guard_reform_desc: "A dedicated military force answering to the city council, the Republican Guard is sworn to defend Novgorod's republican institutions against any faction that would seize power for itself."
+
+ vu_republican_tsardom_reform: "Republican Tsardom"
+ vu_republican_tsardom_reform_desc: "A Russia forged by Novgorod rather than Moscow. The Tsar rules, but his crown rests on the veche, the great assembly of Lord Novgorod the Great, and on the merchants of the northern trade rather than on the boyars of the Kremlin. In our world Moscow won and Novgorod fell in 1478 - here the republic took the crown."
+ vu_adal_conquering_sultanate_reform: "Sultanate of the Conquest"
+ vu_adal_conquering_sultanate_reform_desc: "Under Imam Ahmad ibn Ibrahim al-Ghazi, Adal broke the Ethiopian host at Shimbra Kure in 1529 and swept over the highlands, raiding Tigray, Begemder and Gojjam. Now the Amhara plateau, Gondar and the shores of Lake Tana answer to Harar, and the Sultanate stands as master of the Horn - for as long as it can hold what it has taken. In our world the conquest ended when the Imam fell at Wayna Daga in 1543."
+
+
+ nor_silver_tax: "Kongsberg Silver Tax"
+ desc_nor_silver_tax: "The rich silver veins discovered at Kongsberg provide a significant opportunity to bolster the state treasury, though we must carefully balance extraction demands against the livelihood of the miners."
+ nor_silver_efficiency: "Kongsberg Excavation Efficiency"
+ desc_nor_silver_efficiency: "Norwegian silver mining operations have been rationalised and expanded, significantly improving yields and profits from our mineral wealth."
+
+ #VU - desc label for Regalist Clerical Supremacy church-influence penalty
+ vu_regalist_clerical_supremacy_ct: "Regalist Clerical Supremacy"
+
+ # Regalist Clerical Supremacy (Spanish)
+ vu_regalist_clerical_supremacy_reform: "Regalist Clerical Supremacy"
+ vu_regalist_clerical_supremacy_reform_desc: "Under the doctrine of regalism, the Crown asserts its supremacy over the Church within our realm. Drawing on the ancient rights of the §YPatronato Real§!, the monarch claims authority to appoint prelates, tax ecclesiastical wealth, and curb the independent power of the clergy. The Church chafes under royal subordination, but a disciplined, state-directed clergy strengthens the efficiency and coffers of the Crown."

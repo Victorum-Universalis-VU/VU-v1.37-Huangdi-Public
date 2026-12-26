@@ -1,0 +1,33 @@
+#7935 - Chinon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chinon"
+is_city = yes
+
+#Province Culture
+culture = angevin_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FRA
+controller = FRA
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2

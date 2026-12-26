@@ -1,0 +1,79 @@
+#ADS - Andrassy
+government = monarchy
+primary_culture = slovak
+add_accepted_culture = hungarian
+religion = catholic
+#technology_group = eastern
+technology_group = hungarian_tech_group
+unit_type = eastern
+capital = 8195 # Gomor
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent seigneurial barony
+    # of Gemer (Gömör), operating under your Barony (Rank 2) layout standard.
+    # Instantiating line 4 of your master reference matrix:
+    add_government_reform = vu_eue_barony_reform
+    government_rank = 2 # Barony Tier
+
+    historical_rival = SPS # Spiš / Neighboring northern Slovak-German Spiš territory competitor
+    historical_rival = TNC # Trencin / Western Slovak mountain stronghold powerhouse rival
+    historical_friend = HUN # Hungary / Core protective crown anchor and sovereign dynastic ally
+
+    monarch = {
+        name = "Miklós"
+        monarch_name = "Miklós I"
+        dynasty = "Andrássy" # Sourced from the ancestral Székely and Upper Hungarian lineages
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 4 # Shrewd high-stakes operator maintaining trade ties across the Carpathian passes
+        mil = 3
+    }
+    heir = {
+        name = "Péter"
+        monarch_name = "Péter I"
+        dynasty = "Andrássy"
+        birth_date = 1202.1.1
+        death_date = 1262.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Gemer Ore Warden"
+        type = general
+        manuever = 4 # Exceptional navigation through local Carpathian hills, valleys, and river basins
+        fire = 1
+        shock = 4 # High shock vanguard combat trained to hold narrow mountain valley bottlenecks
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Barony configuration carries over automatically to the 1444 start date.
+    historical_rival = BOH # Bohemia / Elite focus to counter Hussite raider and mercenary companies
+    historical_friend = HUN # Hungary / Core royal dynastic alignment with the Hungarian crown preserved
+
+    monarch = {
+        name = "Mátyás"
+        monarch_name = "Mátyás I"
+        dynasty = "Andrássy" # Historically active branch of the family expanding control over regional estates
+        birth_date = 1395.1.1
+        adm = 4 # Astute domestic manager who expanded iron mining and mountain estate registries
+        dip = 3
+        mil = 4 # Experienced marcher commander veteran safeguarding critical Upper Hungarian mountain defiles
+    }
+    heir = {
+        name = "István"
+        monarch_name = "István I"
+        dynasty = "Andrássy"
+        birth_date = 1422.1.1
+        death_date = 1481.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

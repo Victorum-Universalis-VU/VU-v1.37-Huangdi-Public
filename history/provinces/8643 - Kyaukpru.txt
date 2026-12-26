@@ -1,0 +1,35 @@
+#8643 - Kyaukpru
+
+#Kyaukpru/Kyaukpyu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kyaukpru"
+is_city = yes
+
+#Province Culture
+culture = arakanese
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ARK
+controller = ARK
+add_core = ARK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6

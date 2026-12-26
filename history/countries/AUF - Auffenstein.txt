@@ -1,0 +1,124 @@
+#AUF - Auffenstein
+government = monarchy
+add_government_reform = vu_unlocked_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = bavarian
+capital = 1868 #Auffenstein / Carinthian Alpine Frontier Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR AUF
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Local feuds over alpine passes and jurisdiction within the Duchy of Carinthia
+    historical_rival = CNL #Carniola / Southern alpine frontier tag friction
+    historical_rival = STY #Styria / Eastern mountain march rivalries
+    historical_friend = CR1 #Carinthia / The immediate regional liege and ducal protector
+
+    #Ruler: Heinrich I (Early ministerial lord establishing the family's stronghold)
+    monarch = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Auffenstein"
+        birth_date = 1178.6.10
+        adm = 3 #Focused on clearing alpine tracks and securing early toll rights
+        dip = 3 #Maintained strict feudal compliance with the Carinthian ducal court
+        mil = 4 #Capable mountain commander veteran in building fortified stone keeps
+    }
+
+    #Queen Consort: Agnes (Ties to local regional Bavarian-Carinthian nobility)
+    queen = {
+        country_of_origin = AUF
+        name = "Agnes"
+        dynasty = "von Auffenstein"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Friedrich (Groomed successor managing local toll houses and valley militias)
+    heir = {
+        name = "Friedrich"
+        monarch_name = "Friedrich I"
+        dynasty = "von Auffenstein"
+        birth_date = 1202.1.1
+        death_date = 1260.4.11
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding mining and forestry rights
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Heinrich von Auffenstein commanding valley garrisons against early pass incursions
+    leader = {
+        name = "Heinrich von Auffenstein"
+        type = general
+        manuever = 4 #Excellent movement through narrow, treacherous mountain passes
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned to deal with local alpine friction points under the Habsburg shadow
+    historical_rival = CLI #County of Cilli / Direct competition over local holdings
+    historical_friend = HAB #House of Habsburg / Austria / Crucial imperial protector
+
+    #Ruler: Konrad I (Last great lord of the line, balancing massive internal regional shifts)
+    monarch = {
+        name = "Konrad"
+        monarch_name = "Konrad I"
+        dynasty = "von Auffenstein"
+        birth_date = 1406.4.12
+        adm = 4 #Astute financial lord managing alpine copper and iron custom houses
+        dip = 3 #Navigated dangerous disputes between local counts and the Austrian dukes
+        mil = 4 #Experienced mountain marshal who modernized the valley pass defences
+    }
+
+    #Queen Consort: Diemut von Sanneck (Strategic alliance with neighboring Styrian nobility)
+    queen = {
+        country_of_origin = AUF
+        name = "Diemut"
+        dynasty = "von Sanneck"
+        birth_date = 1412.8.20
+        death_date = 1468.11.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Heinrich (Young successor ensuring stable continuity over the family estates)
+    heir = {
+        name = "Heinrich"
+        monarch_name = "Heinrich II"
+        dynasty = "von Auffenstein"
+        birth_date = 1432.3.15
+        death_date = 1492.7.19
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in imperial legalistic diplomacy
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Konrad von Auffenstein leading highly specialized alpine vanguard elements
+    leader = {
+        name = "Konrad von Auffenstein"
+        type = general
+        manuever = 5 #Superb operational commander who uses high mountain terrain to outflank foes
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}

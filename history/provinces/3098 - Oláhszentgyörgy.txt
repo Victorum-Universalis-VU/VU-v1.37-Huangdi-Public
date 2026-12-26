@@ -1,0 +1,42 @@
+#3098 - Oláhszentgyörgy
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sankt Georgen"
+is_city = yes
+
+#Province Culture
+culture = transylvanian_saxons
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRA #VU - Changed from SZE by San Felipe on Yani's advice.
+controller = TRA #VU - Changed from SZE by San Felipe on Yani's advice.
+add_core = TRA
+
+#Claimants
+add_core = HUN
+add_core = SZE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = HUN
+}

@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "TRANSYLVANIAN_OTTOMAN_eventPicture"
+        texturefile = "gfx/event_pictures/vu_diplomacy_events/TRANSYLVANIAN_OTTOMAN_eventPicture.dds"
+    }
+    spriteType = {
+        name = "FREDERICK_V_eventPicture"
+        texturefile = "gfx/event_pictures/vu_diplomacy_events/FREDERICK_V_eventPicture.dds"
+    }
+}

@@ -1,0 +1,33 @@
+#632 - Sumbawa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sumbawa Besar"
+is_city = yes
+
+#Province Culture
+culture = sumbawa
+
+#Province Religion
+religion = marapu
+
+#Province Trade Goods
+trade_goods = dyes
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SBW
+controller = SBW
+add_core = SBW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

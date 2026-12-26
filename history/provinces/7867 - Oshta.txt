@@ -1,0 +1,42 @@
+#7867 - Oshta
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oshta"
+is_city = yes
+
+#Province Culture
+culture = vu_vepsian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOV
+controller = NOV
+add_core = NOV
+
+#Claimants
+add_core = KRL
+add_core = VEP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50

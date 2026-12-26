@@ -1,0 +1,60 @@
+#3019 - Strathclyde
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Glasgow" #Glasgow was already an established settlement from this time onwards. So, I don't know what Driocht was smoking when he named this place Lanark? By San Felipe.
+is_city = yes
+
+#Province Culture
+culture = lowland_scottish #Was scottish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = naval_supplies #Glasgow's position as a national leader and later world leader in shipbuilding and naval industries
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SCO
+controller = SCO
+add_core = SCO
+
+#Claimants
+#add_core = CGR #VU 2026-10-31: removed - Glasgow was never Graham land; the Grahams are released in Strathearn (events/vu_graham_lands.txt)
+add_core = STC
+add_core = STI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 3
+base_manpower = 3
+
+#Commerce
+center_of_trade = 1
+
+#Resources
+latent_trade_goods = {
+	coal 
+}
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = clyde_estuary_modifier
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}

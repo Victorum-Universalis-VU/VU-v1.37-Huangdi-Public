@@ -1,0 +1,17 @@
+#VU 2026-12: rewards for the Russian regalia capstones, which used to give only an empty tooltip (Discord report)
+vu_rus_scepter_modifier = {
+    governing_capacity_modifier = 0.1
+    global_tax_modifier = 0.1
+    max_absolutism = 5
+}
+vu_rus_crown_modifier = {
+    legitimacy = 1
+    stability_cost_modifier = -0.1
+    diplomatic_reputation = 1
+}
+vu_rus_derzhava_modifier = {
+    core_creation = -0.15
+    ae_impact = -0.1
+    land_forcelimit_modifier = 0.1
+    global_autonomy = -0.05
+}

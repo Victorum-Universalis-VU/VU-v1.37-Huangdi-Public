@@ -1,0 +1,38 @@
+#7601 - Mittenwald
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mittenwald"
+is_city = yes
+
+#Province Culture
+culture = austrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TIR
+controller = TIR
+add_core = TIR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+#Resources
+latent_trade_goods = {
+    coal
+}

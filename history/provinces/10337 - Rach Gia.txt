@@ -1,0 +1,38 @@
+#10337 - Rach Gia (split from 2377, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rach Gia"
+is_city = yes
+
+#Province Culture
+culture = khmer
+
+#Province Religion
+religion = khmer_loeu
+
+#Province Trade Goods
+trade_goods = rice
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Claimants
+add_core = CCC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	religion = khmer_loeu
+} # Sphinxy's VU China Alpha

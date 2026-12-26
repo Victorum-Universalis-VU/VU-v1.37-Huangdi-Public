@@ -1,0 +1,33 @@
+#2338 - Hafar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hafar al Batin"
+is_city = yes
+
+#Province Culture
+culture = bedouin_arabic
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALH
+controller = ALH
+add_core = ALH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1 

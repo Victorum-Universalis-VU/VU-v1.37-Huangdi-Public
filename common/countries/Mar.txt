@@ -1,0 +1,79 @@
+#MR1 - Earldom (Mormaerdom) of Mar
+
+graphical_culture = westerngfx
+
+color = { 110  84  140 }
+revolutionary_colors = { 7 5 9 }
+
+preferred_religion = reformed
+
+historical_idea_groups = {
+	aristocracy_ideas
+	defensive_ideas
+	offensive_ideas
+	quality_ideas
+	administrative_ideas
+	economic_ideas
+	quantity_ideas
+	religious_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	gaelic_galloglaigh
+	gaelic_mercenary
+	gaelic_free_shooter
+	irish_charge
+	scottish_highlander
+	british_redcoat
+	british_hussar
+	british_square
+}
+
+leader_names = {
+	Duncan 
+	William 
+	Morgrund 
+	Gilchrist 
+	Donald 
+	Thomas
+	"of Mar" 
+	Erskine 
+	"of Garioch" 
+	Donnchadh
+}
+
+monarch_names = {
+	"Duncan #4" = 50
+	"William #2" = 40
+	"Donald #2" = 20
+	"Morgrund #1" = 15
+	"Gilchrist #1" = 15
+	"Thomas #1" = 10
+	"Gartnait #0" = 5
+	"Donnchadh #0" = 0
+	"Domhnall #0" = 0
+	"Isabella #0" = -10
+	"Helen #0" = -1
+}
+
+ship_names = {
+	Mar 
+	Kildrummy 
+	Garioch 
+	Braemar 
+	Alford 
+	Don 
+	Strathdon 
+	Cromar
+	Thomas
+	Donnchadh
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

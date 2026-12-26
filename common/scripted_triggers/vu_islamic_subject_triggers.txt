@@ -1,0 +1,247 @@
+# Islamic Subject & Vassalage System - Scripted Triggers - Panthera
+
+# A1 Wilayah check - Panthera
+vu_is_islamic_a1_subject = {
+	OR = {
+		is_subject_of_type = islamic_wilayah_r1
+		is_subject_of_type = islamic_wilayah_r2
+		is_subject_of_type = islamic_wilayah_r3
+		is_subject_of_type = islamic_wilayah_r4
+		is_subject_of_type = islamic_wilayah_r5
+		is_subject_of_type = islamic_wilayah_r6
+	}
+}
+
+# A2 Iqta check - Panthera
+vu_is_islamic_a2_subject = {
+	OR = {
+		is_subject_of_type = islamic_fief_r1
+		is_subject_of_type = islamic_fief_r2
+		is_subject_of_type = islamic_fief_r3
+		is_subject_of_type = islamic_fief_r4
+		is_subject_of_type = islamic_fief_r5
+		is_subject_of_type = islamic_fief_r6
+		is_subject_of_type = islamic_fief_r7
+	}
+}
+
+# A3 Classical ToR check - Panthera
+vu_is_islamic_a3_subject = {
+	OR = {
+		is_subject_of_type = vu_islamic_imamate
+		is_subject_of_type = vu_islamic_grand_muftate
+		is_subject_of_type = vu_islamic_sheikdom
+		is_subject_of_type = vu_islamic_sharifate
+		is_subject_of_type = vu_islamic_emirate
+		is_subject_of_type = vu_islamic_sultanate
+		is_subject_of_type = vu_islamic_taifa
+		is_subject_of_type = vu_islamic_malikate
+	}
+}
+
+# A4 Mu'ahad check - Panthera
+vu_is_islamic_a4_subject = {
+	OR = {
+		is_subject_of_type = islamic_trib_r1
+		is_subject_of_type = islamic_trib_r2
+		is_subject_of_type = islamic_trib_r3
+		is_subject_of_type = islamic_trib_r4
+		is_subject_of_type = islamic_trib_r5
+		is_subject_of_type = islamic_trib_r6
+		is_subject_of_type = islamic_trib_r7
+		is_subject_of_type = islamic_trib_r8
+	}
+}
+
+# Dhimmi Kharajiyya check - Panthera
+vu_is_islamic_kharajiyya_subject = {
+	OR = {
+		is_subject_of_type = islamic_dhimmi_kharaj_r1
+		is_subject_of_type = islamic_dhimmi_kharaj_r2
+		is_subject_of_type = islamic_dhimmi_kharaj_r3
+		is_subject_of_type = islamic_dhimmi_kharaj_r4
+	}
+}
+
+# All Dhimmi & Treaty tracks check - Panthera
+vu_is_islamic_dhimmi_or_sulh_subject = {
+	OR = {
+		vu_is_islamic_kharajiyya_subject = yes
+		is_subject_of_type = islamic_dhimmi_vassal
+		is_subject_of_type = islamic_sulh_tributary
+		is_subject_of_type = islamic_ahd_tributary
+	}
+}
+
+# Special Islamic subjects check - Panthera
+vu_is_islamic_special_subject = {
+	OR = {
+		is_subject_of_type = islamic_protected_caliphate
+		is_subject_of_type = islamic_dhimmi_papacy
+		is_subject_of_type = islamic_tribal_confederacy
+		is_subject_of_type = islamic_corsair_regency
+	}
+}
+
+# Any Islamic subject in the Grand Design system - Panthera
+vu_is_any_islamic_subject = {
+	OR = {
+		vu_is_islamic_a1_subject = yes
+		vu_is_islamic_a2_subject = yes
+		vu_is_islamic_a3_subject = yes
+		is_subject_of_type = islamic_march
+		vu_is_islamic_a4_subject = yes
+		vu_is_islamic_dhimmi_or_sulh_subject = yes
+		vu_is_islamic_special_subject = yes
+	}
+}
+
+# Localized Nizam reform check (R1-R8) - Panthera
+vu_has_localized_nizam_reform = {
+	OR = {
+		has_reform = islamic_regional_nizam_r1_reform
+		has_reform = islamic_regional_nizam_r2_reform
+		has_reform = islamic_regional_nizam_r3_reform
+		has_reform = islamic_regional_nizam_r4_reform
+		has_reform = islamic_regional_nizam_r5_reform
+		has_reform = islamic_regional_nizam_r6_reform
+		has_reform = islamic_regional_nizam_r7_reform
+		has_reform = islamic_regional_nizam_r8_reform
+	}
+}
+
+# Mission & event compatibility helper (checks if subject is vassal or Islamic subject) - Panthera
+vu_is_islamic_subject_or_vassal = {
+	OR = {
+		is_subject_of_type = vassal
+		is_subject_of_type = march
+		vu_is_islamic_a1_subject = yes
+		vu_is_islamic_a2_subject = yes
+		vu_is_islamic_a3_subject = yes
+		is_subject_of_type = islamic_march
+	}
+}
+
+# Rank promotion eligibility - Panthera
+vu_can_promote_islamic_subject = {
+	OR = {
+		is_subject_of_type = islamic_wilayah_r1
+		is_subject_of_type = islamic_wilayah_r2
+		is_subject_of_type = islamic_wilayah_r3
+		is_subject_of_type = islamic_wilayah_r4
+		is_subject_of_type = islamic_wilayah_r5
+		is_subject_of_type = islamic_fief_r1
+		is_subject_of_type = islamic_fief_r2
+		is_subject_of_type = islamic_fief_r3
+		is_subject_of_type = islamic_fief_r4
+		is_subject_of_type = islamic_fief_r5
+		is_subject_of_type = islamic_fief_r6
+		is_subject_of_type = vu_islamic_imamate
+		is_subject_of_type = vu_islamic_grand_muftate
+		is_subject_of_type = vu_islamic_sheikdom
+		is_subject_of_type = vu_islamic_sharifate
+		is_subject_of_type = vu_islamic_emirate
+		is_subject_of_type = vu_islamic_sultanate
+		is_subject_of_type = vu_islamic_taifa
+		is_subject_of_type = islamic_trib_r1
+		is_subject_of_type = islamic_trib_r2
+		is_subject_of_type = islamic_trib_r3
+		is_subject_of_type = islamic_trib_r4
+		is_subject_of_type = islamic_trib_r5
+		is_subject_of_type = islamic_trib_r6
+		is_subject_of_type = islamic_trib_r7
+		is_subject_of_type = islamic_dhimmi_kharaj_r1
+		is_subject_of_type = islamic_dhimmi_kharaj_r2
+		is_subject_of_type = islamic_dhimmi_kharaj_r3
+		is_subject_of_type = islamic_sulh_tributary
+		AND = {
+			is_subject_of_type = islamic_ahd_tributary
+			NOT = { government_rank = 8 }
+		}
+		AND = {
+			is_subject_of_type = islamic_dhimmi_vassal
+			NOT = { government_rank = 7 }
+		}
+		AND = {
+			is_subject_of_type = islamic_march
+			NOT = { has_country_flag = vu_march_rank_8 }
+		}
+	}
+}
+
+# Rank demotion eligibility - Panthera
+vu_can_demote_islamic_subject = {
+	OR = {
+		is_subject_of_type = islamic_wilayah_r2
+		is_subject_of_type = islamic_wilayah_r3
+		is_subject_of_type = islamic_wilayah_r4
+		is_subject_of_type = islamic_wilayah_r5
+		is_subject_of_type = islamic_wilayah_r6
+		is_subject_of_type = islamic_fief_r2
+		is_subject_of_type = islamic_fief_r3
+		is_subject_of_type = islamic_fief_r4
+		is_subject_of_type = islamic_fief_r5
+		is_subject_of_type = islamic_fief_r6
+		is_subject_of_type = islamic_fief_r7
+		is_subject_of_type = vu_islamic_grand_muftate
+		is_subject_of_type = vu_islamic_sheikdom
+		is_subject_of_type = vu_islamic_sharifate
+		is_subject_of_type = vu_islamic_emirate
+		is_subject_of_type = vu_islamic_sultanate
+		is_subject_of_type = vu_islamic_taifa
+		is_subject_of_type = vu_islamic_malikate
+		is_subject_of_type = islamic_trib_r2
+		is_subject_of_type = islamic_trib_r3
+		is_subject_of_type = islamic_trib_r4
+		is_subject_of_type = islamic_trib_r5
+		is_subject_of_type = islamic_trib_r6
+		is_subject_of_type = islamic_trib_r7
+		is_subject_of_type = islamic_trib_r8
+		is_subject_of_type = islamic_dhimmi_kharaj_r2
+		is_subject_of_type = islamic_dhimmi_kharaj_r3
+		is_subject_of_type = islamic_dhimmi_kharaj_r4
+		is_subject_of_type = islamic_ahd_tributary
+		AND = {
+			is_subject_of_type = islamic_sulh_tributary
+			government_rank = 2
+		}
+		AND = {
+			is_subject_of_type = islamic_dhimmi_vassal
+			government_rank = 2
+		}
+		AND = {
+			is_subject_of_type = islamic_march
+			OR = {
+				has_country_flag = vu_march_rank_2
+				has_country_flag = vu_march_rank_3
+				has_country_flag = vu_march_rank_4
+				has_country_flag = vu_march_rank_5
+				has_country_flag = vu_march_rank_6
+				has_country_flag = vu_march_rank_7
+				has_country_flag = vu_march_rank_8
+			}
+		}
+	}
+}
+
+# Lightweight eligibility check for Islamic CoT or Mosque-tier province (owned by $owner$) - Panthera
+vu_is_eligible_dawah_center_province = {
+	religion_group = muslim
+	OR = {
+		province_has_center_of_trade_of_level = 1
+		has_tax_building_trigger = yes
+	}
+	is_core = $owner$
+	controlled_by = $owner$
+	NOT = { has_province_modifier = vu_dawah_center }
+	NOT = {
+		any_province = {
+			has_province_modifier = vu_dawah_center
+			region = PREV
+			OR = {
+				owned_by = ROOT
+				owner = { is_subject_of = ROOT }
+			}
+		}
+	}
+}

@@ -1,0 +1,36 @@
+#4084 - Malem
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Malem"
+is_city = yes
+
+#Province Culture
+culture = mbangala
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KSJ
+controller = KSJ
+add_core = KSJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1

@@ -1,0 +1,35 @@
+#8230 - Gostynin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gostynin"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vodka	#no particular reason why here, Poland was also a producer of vodka
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MAZ
+controller = MAZ
+add_core = MAZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = { owner = PLK controller = PLK add_core = PLK }

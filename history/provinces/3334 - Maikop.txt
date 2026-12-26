@@ -1,0 +1,33 @@
+#3334 - Maikop
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kurdzhips"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = circassian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CIR
+controller = CIR
+add_core = CIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 3 

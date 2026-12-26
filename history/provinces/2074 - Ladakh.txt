@@ -1,0 +1,33 @@
+#2074 - Ladakh
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Leh"
+is_city = yes
+
+#Province Culture
+culture = kashmiri
+
+#Province Religion
+religion = bon
+
+#Province Trade Goods
+trade_goods = saffron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LDK
+controller = LDK
+add_core = LDK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 5

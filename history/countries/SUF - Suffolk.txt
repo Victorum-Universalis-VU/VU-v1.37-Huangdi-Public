@@ -1,0 +1,124 @@
+#SUF - Duchy of Suffolk
+government = monarchy
+add_government_reform = feudal_monarchy
+government_rank = 1
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 3028 #Suffolk / East Anglian Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR SUF
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Local disputes over coastal trading rights and borders in the East of England
+    historical_rival = B0N #Prince-Bishopric of Norwich / Immediate northern rival
+    historical_rival = B0E #Prince-Mitred Liberty of Ely / Western fenland marsh rival
+    historical_friend = ENG #Kingdom of England / The ultimate sovereign liege lord
+
+    #Ruler: Michael I (Early local magnate anchoring the family's agrarian estates)
+    monarch = {
+        name = "Michael"
+        monarch_name = "Michael I"
+        dynasty = "de la Pole"
+        birth_date = 1170.8.24
+        adm = 4 #Shrewd economic planner focused on expanding coastal wool trade monopolies
+        dip = 3 #Maintained close legal and fiscal ties with the Plantagenet crown
+        mil = 2 #Relied heavily on maritime coastal towers and local shire levies
+    }
+
+    #Queen Consort: Catherine (Ties to regional East Anglian land-owning gentry)
+    queen = {
+        country_of_origin = SUF
+        name = "Catherine"
+        dynasty = "de la Pole"
+        birth_date = 1176.3.15
+        death_date = 1234.9.22
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: William (Groomed successor managing local river tolls and market franchises)
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "de la Pole"
+        birth_date = 1195.1.1
+        death_date = 1248.11.14
+        claim = 100
+        adm = 3
+        dip = 4 #Capable negotiator expanding the family's influence across shipping guilds
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Michael de la Pole personally organizing local regional defense forces
+    leader = {
+        name = "Michael de la Pole"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander expert in rapid, localized flatland maneuvers
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Deeply entrenched in high-stakes court politics leading into the early Wars of the Roses
+    historical_rival = B0L #The Liberty of London / Competitive friction over state treasury dominance
+    historical_friend = ENG #Kingdom of England / Direct core integration and royal favorite status
+
+    #Ruler: William II (William de la Pole, 1st Duke of Suffolk, powerhouse political titan)
+    monarch = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "de la Pole"
+        birth_date = 1396.10.16
+        adm = 5 #Masterful administrative lord who completely dominated the English royal court
+        dip = 5 #Shrewd high-stakes diplomat who brokered the King's marriage to Margaret of Anjou
+        mil = 3 #Experienced veteran of the French campaigns, favoring backroom political deals
+    }
+
+    #Queen Consort: Alice Chaucer (Granddaughter of Geoffrey Chaucer, bringing immense wealth and intellect)
+    queen = {
+        country_of_origin = SUF
+        name = "Alice"
+        dynasty = "Chaucer"
+        birth_date = 1404.1.1
+        death_date = 1475.5.20
+        female = yes
+        adm = 4 #Highly astute administrator who managed the grand comtal estates flawlessly
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: John (The future 2nd Duke of Suffolk, securing stable dynastic continuity)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "de la Pole"
+        birth_date = 1442.9.27
+        death_date = 1492.5.20
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4 #Trained heavily in arms to defend the family's massive territorial reach
+    }
+
+    #Leader Array: Elite Frontline Command
+    #William de la Pole commissioned directly to field premier crown-aligned vanguard retinues
+    leader = {
+        name = "William de la Pole"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4 #Capable military strategist seasoned by extensive continental siege warfare
+        siege = 3
+    }
+}

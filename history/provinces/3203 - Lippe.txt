@@ -1,0 +1,33 @@
+#3203 - Lippe
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Detmold"
+is_city = yes
+
+#Province Culture
+culture = lower_saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = paper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LPP
+controller = LPP
+add_core = LPP
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 2 

@@ -1,0 +1,41 @@
+#6454 - Totomi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kakegawa"
+is_city = yes
+
+#Province Culture
+culture = tokai 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Kamakura shogunate (Minamoto no Sanetomo, Hojo regency); Hojo held the shugo posts here - VU 2026-10-28)
+owner = KMA
+controller = KMA
+add_core = KMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_manpower = 7
+base_production = 7
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = SBA
+	controller = SBA
+	add_core = SBA
+	remove_core = KMA
+}

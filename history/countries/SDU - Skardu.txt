@@ -1,0 +1,22 @@
+#VU merge: Sphinxy's file was a copy of Assam's (assamese culture, Gargaon capital, Ahom rulers).
+#Culture, religion and capital now follow its own 1444 capital province; the copied Ahom rulers are removed.
+government = monarchy
+add_government_reform = autocracy_reform
+primary_culture = balti
+religion = vajrayana
+technology_group = indian
+capital = 9871
+
+# VU 2026-12: SDU holds land at the 1215 start (independent). Ruler: Ibrahim, traditional founder of the Maqpon line (c.1190).
+1210.1.1 = {
+	monarch = {
+		name = "Ibrahim Shah"
+		dynasty = "Maqpon"
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}
+1444.11.11 = { # VU 2026-12: back to the 1444 setup
+	religion = tantra
+}

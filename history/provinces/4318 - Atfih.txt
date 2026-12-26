@@ -1,0 +1,50 @@
+#4318 - Atfih
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Atfih"
+is_city = yes
+
+#Province Culture
+culture = al_misr_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = sugar
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY                 #Ayyubid Sultanate; Transjordanian fortress under al-Adil's direct control
+controller = AYY
+add_core = AYY
+
+#Claimants
+add_core = EGY
+add_core = KEM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 4 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = vu_nile_river_in_arid_desert_province
+	duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MAM controller = MAM add_core = MAM }

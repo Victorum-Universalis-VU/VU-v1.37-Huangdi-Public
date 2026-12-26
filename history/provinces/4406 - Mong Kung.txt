@@ -1,0 +1,40 @@
+#4406 - Mong Kung
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Kung"
+is_city = yes
+
+#Province Culture
+culture = shan
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HSE
+controller = HSE
+add_core = HSE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+1444.11.11 = {
+	owner = MCG
+	controller = MCG
+	add_core = MCG
+	remove_core = HSE
+}

@@ -1,0 +1,1360 @@
+spriteTypes = {
+    spriteType = {
+        name = "BATTLE_OF_SEDAN_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/BATTLE_OF_SEDAN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "BATTLE_OF_SEDAN_GERMAN_eventPicture"
+        texturefile = "gfx/event_pictures/german_event_pictures/BATTLE_OF_SEDAN_GERMAN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "BOURBON_RESTORATION_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/BOURBON_RESTORATION_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "CONSULATE_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/CONSULATE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "DIRECTORY_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/DIRECTORY_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "EMPEROR_NAPOLEON_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/EMPEROR_NAPOLEON_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "EMS_TELEGRAM_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/EMS_TELEGRAM_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "EMS_TELEGRAM_GERMAN_eventPicture"
+        texturefile = "gfx/event_pictures/german_event_pictures/EMS_TELEGRAM_GERMAN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "EXILED_TO_ELBA_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/EXILED_TO_ELBA_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "EXILED_TO_ST_HELENA_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/EXILED_TO_ST_HELENA_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "FRENCH_THIRD_REPUBLIC_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/FRENCH_THIRD_REPUBLIC_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "GERMAN_PROCLAMATION_eventPicture"
+        texturefile = "gfx/event_pictures/german_event_pictures/GERMAN_PROCLAMATION_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "JULY_MONARCHY_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/JULY_MONARCHY_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "JULY_REVOLUTION_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/JULY_REVOLUTION_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "LITTLE_CORPORAL_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/LITTLE_CORPORAL_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "NAPOLEON_DEFEATED_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/NAPOLEON_DEFEATED_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "NAPOLEON_III_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/NAPOLEON_III_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "NAPOLEON_RECROWNED_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/NAPOLEON_RECROWNED_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "NAPOLEON_RETURNS_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/NAPOLEON_RETURNS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "NATIONAL_ASSEMBLY_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/NATIONAL_ASSEMBLY_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "SECOND_REPUBLIC_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/SECOND_REPUBLIC_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "TREATY_OF_FONTAINEBLEAU_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/TREATY_OF_FONTAINEBLEAU_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "WAR_OF_THREE_HENRYS_eventPicture"
+        texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/WAR_OF_THREE_HENRYS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_grand_moff_tarkin_eventPicture"
+        texturefile = "gfx/event_pictures/hre_events/vu_grand_moff_tarkin_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SELAMLIK_eventPicture"
+        texturefile = "gfx/event_pictures/turkish_event_pictures/VU_SELAMLIK_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SWORD_OF_OSMAN_eventPicture"
+        texturefile = "gfx/event_pictures/turkish_event_pictures/VU_SWORD_OF_OSMAN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_MOSQUE_HAGIA_SOPHIA_eventPicture"
+        texturefile = "gfx/event_pictures/turkish_event_pictures/VU_MOSQUE_HAGIA_SOPHIA_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "TEXTILE_INDUSTRY_eventPicture"
+        texturefile = "gfx/event_pictures/miscellaneous_event_pictures/TEXTILE_INDUSTRY_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BIG_CASTLE_eventPicture"
+        texturefile = "gfx/event_pictures/miscellaneous_event_pictures/VU_BIG_CASTLE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_HENRY_OF_SKALITZ_eventPicture"
+        texturefile = "gfx/event_pictures/bohemian_event_pictures/VU_HENRY_OF_SKALITZ_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_brandenburg_gate_eventPicture"
+        texturefile = "gfx/event_pictures/german_event_pictures/VU_BRANDENBURG_GATE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BYZANTINE_DEFENDERS_eventPicture"
+        texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZANTINE_DEFENDERS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_CEREAL_eventPicture"
+        texturefile = "gfx/event_pictures/miscellaneous_event_pictures/VU_CEREAL_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_CONSTANTINOPLE_TO_ISTANBUL_eventPicture"
+        texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_CONSTANTINOPLE_TO_ISTANBUL_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_GEMISTOS_eventPicture"
+        texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_GEMISTOS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_ISLAMIC_LIBRARY_eventPicture"
+        texturefile = "gfx/event_pictures/islamic_event_pictures/VU_ISLAMIC_LIBRARY_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_JIRI_PODEBRAD_eventPicture"
+        texturefile = "gfx/event_pictures/bohemian_event_pictures/VU_JIRI_PODEBRAD_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_MONASTERY_eventPicture"
+        texturefile = "gfx/event_pictures/christian_event_pictures/VU_MONASTERY_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_PORCELAIN_TOWER_eventPicture"
+        texturefile = "gfx/event_pictures/buddhist_event_pictures/VU_PORCELAIN_TOWER_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_PRESTER_JOHN_eventPicture"
+        texturefile = "gfx/event_pictures/ethiopian_event_pictures/VU_PRESTER_JOHN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_REFORMS_eventPicture"
+        texturefile = "gfx/event_pictures/government_event_pictures/VU_REFORMS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SWISS_CANTONS_eventPicture"
+        texturefile = "gfx/event_pictures/swiss_event_pictures/VU_SWISS_CANTONS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SWISS_CHEESE_eventPicture"
+        texturefile = "gfx/event_pictures/swiss_event_pictures/VU_SWISS_CHEESE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_TENNIS_COURT_OATH_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/VU_TENNIS_COURT_OATH_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_THESSALONIKI_eventPicture"
+        texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_THESSALONIKI_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_WANDERING_ARTISTS_eventPicture"
+        texturefile = "gfx/event_pictures/wandering_event_pictures/VU_WANDERING_ARTISTS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_WANDERING_GAMBLERS_eventPicture"
+        texturefile = "gfx/event_pictures/wandering_event_pictures/VU_WANDERING_GAMBLERS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_WANDERING_MUSICIANS_eventPicture"
+        texturefile = "gfx/event_pictures/wandering_event_pictures/VU_WANDERING_MUSICIANS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_WANDERING_WENCHES_eventPicture"
+        texturefile = "gfx/event_pictures/wandering_event_pictures/VU_WANDERING_WENCHES_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BYZ_TECH_EXPERT_eventPicture"
+        texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZ_TECH_EXPERT_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_WILLIAM_TELL_LEGENDS_eventPicture"
+        texturefile = "gfx/event_pictures/local_legends_pictures/VU_WILLIAM_TELL_LEGENDS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_NAPOLEON_COUP_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/VU_NAPOLEON_COUP_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_ANY_GENTLEMAN_eventPicture"
+        texturefile = "gfx/event_pictures/english_event_pictures/VU_ANY_GENTLEMAN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_MAGNA_CARTA_SIGNING_eventPicture"
+        texturefile = "gfx/event_pictures/english_event_pictures/VU_MAGNA_CARTA_SIGNING_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BARONS_WAR_INTRO_eventPicture"
+        texturefile = "gfx/event_pictures/english_event_pictures/VU_BARONS_WAR_INTRO_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_PAPAL_INTERDICT_eventPicture"
+        texturefile = "gfx/event_pictures/english_event_pictures/VU_PAPAL_INTERDICT_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SHERWOOD_OUTLAWS_eventPicture"
+        texturefile = "gfx/event_pictures/english_event_pictures/VU_SHERWOOD_OUTLAWS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_LITTLE_JOHN_ESCAPES_eventPicture"
+        texturefile = "gfx/event_pictures/english_event_pictures/VU_LITTLE_JOHN_ESCAPES_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_ORDER_OF_DOBRZYN_eventPicture"
+        texturefile = "gfx/event_pictures/holy_orders/VU_ORDER_OF_DOBRZYN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_TEUTONIC_ABSORPTION_OF_DOBRZYN_eventPicture"
+        texturefile = "gfx/event_pictures/holy_orders/VU_TEUTONIC_ABSORPTION_OF_DOBRZYN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_ORDER_OF_DOBRZYN_RESURGENCE_eventPicture"
+        texturefile = "gfx/event_pictures/holy_orders/VU_ORDER_OF_DOBRZYN_RESURGENCE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_PETER_OF_SAVOIE_eventPicture"
+        texturefile = "gfx/event_pictures/savoyard_event_pictures/VU_PETER_OF_SAVOIE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+
+	# Byzantine Financial Aid event chain (vu_byz_aid.*)
+	spriteType = {
+		name = "VU_BYZ_COUNCIL_OF_FLORENCE_eventPicture"
+		texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZ_COUNCIL_OF_FLORENCE_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BYZ_ORTHODOX_BACKLASH_eventPicture"
+		texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZ_ORTHODOX_BACKLASH_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BYZ_ORHAN_GAMBIT_eventPicture"
+		texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZ_ORHAN_GAMBIT_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BYZ_SULTANS_WRATH_eventPicture"
+		texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZ_SULTANS_WRATH_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BYZ_IMPERIAL_FIRE_SALE_eventPicture"
+		texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZ_IMPERIAL_FIRE_SALE_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BYZ_ITALIAN_GALLEYS_eventPicture"
+		texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZ_ITALIAN_GALLEYS_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BYZ_HUMANIST_EXODUS_eventPicture"
+		texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZ_HUMANIST_EXODUS_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BYZ_MOREA_LEVY_eventPicture"
+		texturefile = "gfx/event_pictures/byzantine_event_pictures/VU_BYZ_MOREA_LEVY_eventPicture.dds"
+		alwaystransparent = yes
+	}
+
+    # --- restored / added VU event pictures (overwrite the .dds to add art) ---
+    spriteType = {
+        name = "vu_german_empire_formation_eventPicture"
+        texturefile = "gfx/event_pictures/german_event_pictures/vu_german_empire_formation_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_ngc_formation_eventPicture"
+        texturefile = "gfx/event_pictures/german_event_pictures/vu_ngc_formation_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_south_german_confederation_eventPicture"
+        texturefile = "gfx/event_pictures/german_event_pictures/vu_south_german_confederation_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_south_german_question_eventPicture"
+        texturefile = "gfx/event_pictures/german_event_pictures/vu_south_german_question_eventPicture.dds"
+        alwaystransparent = yes
+    }
+
+    # --- restored VU event pictures (overwrite the .dds to add art) ---
+    spriteType = {
+        name = "vu_albigensian_amaury_cedes_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/vu_albigensian_amaury_cedes_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_albigensian_death_of_montfort_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/vu_albigensian_death_of_montfort_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_albigensian_dispossessed_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/vu_albigensian_dispossessed_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_albigensian_inquisition_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/vu_albigensian_inquisition_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_albigensian_lateran_council_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/vu_albigensian_lateran_council_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_albigensian_montsegur_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/vu_albigensian_montsegur_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_albigensian_royal_crusade_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/vu_albigensian_royal_crusade_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_albigensian_treaty_of_paris_eventPicture"
+        texturefile = "gfx/event_pictures/french_event_pictures/vu_albigensian_treaty_of_paris_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_iceland_old_covenant_eventPicture"
+        texturefile = "gfx/event_pictures/icelandic_event_pictures/vu_iceland_old_covenant_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_iceland_orlygsstadir_eventPicture"
+        texturefile = "gfx/event_pictures/icelandic_event_pictures/vu_iceland_orlygsstadir_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_iceland_reykholt_eventPicture"
+        texturefile = "gfx/event_pictures/icelandic_event_pictures/vu_iceland_reykholt_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_iceland_snorri_swears_eventPicture"
+        texturefile = "gfx/event_pictures/icelandic_event_pictures/vu_iceland_snorri_swears_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_montfort_parliament_eventPicture"
+        texturefile = "gfx/event_pictures/english_event_pictures/vu_montfort_parliament_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_norway_end_of_civil_war_eventPicture"
+        texturefile = "gfx/event_pictures/norwegian_event_pictures/vu_norway_end_of_civil_war_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_parliament_of_ireland_eventPicture"
+        texturefile = "gfx/event_pictures/irish_event_pictures/vu_parliament_of_ireland_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_prussia_christburg_eventPicture"
+        texturefile = "gfx/event_pictures/prussian_event_pictures/vu_prussia_christburg_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_prussia_first_uprising_eventPicture"
+        texturefile = "gfx/event_pictures/prussian_event_pictures/vu_prussia_first_uprising_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_prussia_golden_bull_eventPicture"
+        texturefile = "gfx/event_pictures/prussian_event_pictures/vu_prussia_golden_bull_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_prussia_herkus_monte_eventPicture"
+        texturefile = "gfx/event_pictures/prussian_event_pictures/vu_prussia_herkus_monte_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_prussia_hermann_balk_eventPicture"
+        texturefile = "gfx/event_pictures/prussian_event_pictures/vu_prussia_hermann_balk_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_prussia_sudovia_eventPicture"
+        texturefile = "gfx/event_pictures/prussian_event_pictures/vu_prussia_sudovia_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_prussia_swordbrothers_eventPicture"
+        texturefile = "gfx/event_pictures/prussian_event_pictures/vu_prussia_swordbrothers_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_swiss_everlasting_league_eventPicture"
+        texturefile = "gfx/event_pictures/swiss_event_pictures/vu_swiss_everlasting_league_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_swiss_morgarten_eventPicture"
+        texturefile = "gfx/event_pictures/swiss_event_pictures/vu_swiss_morgarten_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_swiss_reichsfreiheit_eventPicture"
+        texturefile = "gfx/event_pictures/swiss_event_pictures/vu_swiss_reichsfreiheit_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_swiss_sempach_eventPicture"
+        texturefile = "gfx/event_pictures/swiss_event_pictures/vu_swiss_sempach_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_swiss_zahringen_dies_eventPicture"
+        texturefile = "gfx/event_pictures/swiss_event_pictures/vu_swiss_zahringen_dies_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_wales_edwardian_conquest_eventPicture"
+        texturefile = "gfx/event_pictures/welsh_event_pictures/vu_wales_edwardian_conquest_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_wales_prince_of_wales_eventPicture"
+        texturefile = "gfx/event_pictures/welsh_event_pictures/vu_wales_prince_of_wales_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_wales_statute_of_rhuddlan_eventPicture"
+        texturefile = "gfx/event_pictures/welsh_event_pictures/vu_wales_statute_of_rhuddlan_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "vu_wales_treaty_of_montgomery_eventPicture"
+        texturefile = "gfx/event_pictures/welsh_event_pictures/vu_wales_treaty_of_montgomery_eventPicture.dds"
+        alwaystransparent = yes
+    }
+
+    # --- VU 2026-10-23: placeholders (copies from event_pictures_EUROPEAN) - overwrite the .dds with the real art ---
+    spriteType = {
+        name = "VU_BD_SIEGE_OF_CAFFA_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_SIEGE_OF_CAFFA_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_PLAGUE_SPREADS_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_PLAGUE_SPREADS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_GREAT_MORTALITY_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_GREAT_MORTALITY_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_PESTILENCE_PASSES_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_PESTILENCE_PASSES_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_FLAGELLANTS_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_FLAGELLANTS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_ACCUSATIONS_AGAINST_THE_JEWS_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_ACCUSATIONS_AGAINST_THE_JEWS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_COMMONS_RISE_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_COMMONS_RISE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_NEW_OUTBREAK_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_NEW_OUTBREAK_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_END_OF_THE_BLACK_DEATH_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_END_OF_THE_BLACK_DEATH_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_PLAGUE_RETURNS_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_PLAGUE_RETURNS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_QUARANTINE_AT_RAGUSA_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_QUARANTINE_AT_RAGUSA_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_FIRST_LAZARETTO_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_FIRST_LAZARETTO_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_BOARDS_OF_HEALTH_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_BOARDS_OF_HEALTH_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_ON_CONTAGION_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_ON_CONTAGION_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_BD_CORDON_SANITAIRE_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_BD_CORDON_SANITAIRE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_INFLUENZA_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_INFLUENZA_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_INFLUENZA_SPREADS_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_INFLUENZA_SPREADS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SWEATING_SICKNESS_eventPicture"
+        texturefile = "gfx/event_pictures/english_event_pictures/VU_SWEATING_SICKNESS_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SMALLPOX_eventPicture"
+        texturefile = "gfx/event_pictures/plague_event_pictures/VU_SMALLPOX_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SERF_BOUND_TO_THE_LAND_eventPicture"
+        texturefile = "gfx/event_pictures/serfdom_event_pictures/VU_SERF_BOUND_TO_THE_LAND_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SERF_SECOND_SERFDOM_eventPicture"
+        texturefile = "gfx/event_pictures/serfdom_event_pictures/VU_SERF_SECOND_SERFDOM_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SERF_DECLINING_SERFDOM_eventPicture"
+        texturefile = "gfx/event_pictures/serfdom_event_pictures/VU_SERF_DECLINING_SERFDOM_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SERF_SERFS_RISE_eventPicture"
+        texturefile = "gfx/event_pictures/serfdom_event_pictures/VU_SERF_SERFS_RISE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SERF_ABOLITION_eventPicture"
+        texturefile = "gfx/event_pictures/serfdom_event_pictures/VU_SERF_ABOLITION_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_SERF_LAST_BONDMEN_eventPicture"
+        texturefile = "gfx/event_pictures/serfdom_event_pictures/VU_SERF_LAST_BONDMEN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_MEXICA_FOUNDING_OF_TENOCHTITLAN_eventPicture"
+        texturefile = "gfx/event_pictures/aztec_event_pictures/VU_MEXICA_FOUNDING_OF_TENOCHTITLAN_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_MEXICA_ACAMAPICHTLI_eventPicture"
+        texturefile = "gfx/event_pictures/aztec_event_pictures/VU_MEXICA_ACAMAPICHTLI_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_MEXICA_TEPANEC_WAR_eventPicture"
+        texturefile = "gfx/event_pictures/aztec_event_pictures/VU_MEXICA_TEPANEC_WAR_eventPicture.dds"
+        alwaystransparent = yes
+    }
+    spriteType = {
+        name = "VU_MEXICA_TRIPLE_ALLIANCE_eventPicture"
+        texturefile = "gfx/event_pictures/aztec_event_pictures/VU_MEXICA_TRIPLE_ALLIANCE_eventPicture.dds"
+        alwaystransparent = yes
+    }
+	spriteType = { #VU 2026-10-23: Gazaria founding (placeholder = Modus's MERCHANTS_TALKING; needs its own art)
+		name = "VU_GAZARIA_CONCESSION_eventPicture"
+		texturefile = "gfx/event_pictures/genoese_event_pictures/VU_GAZARIA_CONCESSION_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = { #VU 2026-10-23: Gazaria refused (placeholder = Modus's BORDER_TENSION; needs its own art)
+		name = "VU_GAZARIA_REFUSED_eventPicture"
+		texturefile = "gfx/event_pictures/genoese_event_pictures/VU_GAZARIA_REFUSED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = { #VU 2026-10-23: The King's Favourite (placeholder = Modus's BAD_WITH_MONARCH; needs its own art)
+		name = "VU_ENG_FAVOURITE_eventPicture"
+		texturefile = "gfx/event_pictures/english_event_pictures/VU_ENG_FAVOURITE_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = { #VU 2026-10-23: The King's Favourite (placeholder = Modus's ANGRY_MOB; needs its own art)
+		name = "VU_ENG_ORDINANCES_eventPicture"
+		texturefile = "gfx/event_pictures/english_event_pictures/VU_ENG_ORDINANCES_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = { #VU 2026-10-23: The King's Favourite (placeholder = Modus's COURT; needs its own art)
+		name = "VU_ENG_NEGLECTED_QUEEN_eventPicture"
+		texturefile = "gfx/event_pictures/english_event_pictures/VU_ENG_NEGLECTED_QUEEN_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = { #VU 2026-10-23: The King's Favourite (placeholder = Modus's COUNTRY_COLLAPSE; needs its own art)
+		name = "VU_ENG_DOWNFALL_eventPicture"
+		texturefile = "gfx/event_pictures/english_event_pictures/VU_ENG_DOWNFALL_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_SUL_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_SUL_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_MAS_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_MAS_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_CAI_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_CAI_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_KSG_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_KSG_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_P4R_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_P4R_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_LAW_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_LAW_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_MR3_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_MR3_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_PRH_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_PRH_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_TAY_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_TAY_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_SUR_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_SUR_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_RMB_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_RMB_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_DPT_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_DPT_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_CEB_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_CEB_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_IBL_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_IBL_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_MNA_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_MNA_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_MGD_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_MGD_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_SULU_SULTANATE_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_SULU_SULTANATE_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BOR_LDA_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/bornean_event_pictures/VU_BOR_LDA_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BOR_KUT_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/bornean_event_pictures/VU_BOR_KUT_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BOR_SGG_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/bornean_event_pictures/VU_BOR_SGG_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BOR_BEU_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/bornean_event_pictures/VU_BOR_BEU_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BOR_STG_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/bornean_event_pictures/VU_BOR_STG_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BOR_SKD_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/bornean_event_pictures/VU_BOR_SKD_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BOR_SMB_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/bornean_event_pictures/VU_BOR_SMB_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_BOR_BNJ_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/bornean_event_pictures/VU_BOR_BNJ_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_CEL_MKS_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/sulawesi_event_pictures/VU_CEL_MKS_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_CEL_LUW_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/sulawesi_event_pictures/VU_CEL_LUW_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_CEL_BNE_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/sulawesi_event_pictures/VU_CEL_BNE_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_CEL_BTN_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/sulawesi_event_pictures/VU_CEL_BTN_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_CEL_SPP_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/sulawesi_event_pictures/VU_CEL_SPP_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_CEL_WJO_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/sulawesi_event_pictures/VU_CEL_WJO_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_MOL_TER_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/moluccan_event_pictures/VU_MOL_TER_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_MOL_TID_FOUNDED_eventPicture"
+		texturefile = "gfx/event_pictures/moluccan_event_pictures/VU_MOL_TID_FOUNDED_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PH_ESKAYA_BIABAS_eventPicture"
+		texturefile = "gfx/event_pictures/filipino_event_pictures/VU_PH_ESKAYA_BIABAS_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PNG_TIME_OF_DARKNESS_eventPicture"
+		texturefile = "gfx/event_pictures/papuan_event_pictures/VU_PNG_TIME_OF_DARKNESS_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_PNG_SWEET_POTATO_eventPicture"
+		texturefile = "gfx/event_pictures/papuan_event_pictures/VU_PNG_SWEET_POTATO_eventPicture.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_parliament_of_scotland_eventPicture"
+		texturefile = "gfx/event_pictures/scottish_event_pictures/vu_parliament_of_scotland_eventPicture.dds" #VU 2026-10-30: Modus's art (Balliol's parliament, Scone 1293)
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_scotland_argyll_expedition_eventPicture"
+		texturefile = "gfx/event_pictures/scottish_event_pictures/vu_scotland_argyll_expedition_eventPicture.dds" #VU 2026-10-31: Modus art
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_scotland_bishop_adam_eventPicture"
+		texturefile = "gfx/event_pictures/scottish_event_pictures/vu_scotland_bishop_adam_eventPicture.dds" #VU 2026-10-31: Modus art
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_scotland_meic_uilleim_eventPicture"
+		texturefile = "gfx/event_pictures/scottish_event_pictures/vu_scotland_meic_uilleim_eventPicture.dds" #VU 2026-10-31: Modus art
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_scotland_forfar_eventPicture"
+		texturefile = "gfx/event_pictures/scottish_event_pictures/vu_scotland_forfar_eventPicture.dds" #VU 2026-10-31: Modus art
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_scotland_galloway_succession_eventPicture"
+		texturefile = "gfx/event_pictures/scottish_event_pictures/vu_scotland_galloway_succession_eventPicture.dds" #VU 2026-10-31: Modus art
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_scotland_lord_graham_eventPicture"
+		texturefile = "gfx/event_pictures/scottish_event_pictures/vu_scotland_lord_graham_eventPicture.dds" #VU 2026-10-31: Modus art
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_jewish_expulsion_eventPicture"
+		texturefile = "gfx/event_pictures/jewish_event_pictures/vu_jewish_expulsion_eventPicture.dds" #VU 2026-10-31: Modus art - jewish_pops.3 Expulsion of the Jews
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_england_provisions_of_oxford_eventPicture"
+		texturefile = "gfx/event_pictures/english_event_pictures/vu_england_provisions_of_oxford_eventPicture.dds" #VU 2026-10-31: Modus art - vu_english_councils.4 The Provisions of Oxford (1258)
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_england_charter_reissued_eventPicture"
+		texturefile = "gfx/event_pictures/english_event_pictures/vu_england_charter_reissued_eventPicture.dds" #VU 2026-10-31: Modus art - vu_magna_carta.4 The Charter Reissued (1216)
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_irghiz_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_irghiz_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_khwarezm_otrar_eventPicture"
+		texturefile = "gfx/event_pictures/islamic_event_pictures/vu_khwarezm_otrar_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_delhi_jalal_ad_din_eventPicture"
+		texturefile = "gfx/event_pictures/indian_event_pictures/vu_delhi_jalal_ad_din_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_rus_kalka_eventPicture"
+		texturefile = "gfx/event_pictures/russian_event_pictures/vu_rus_kalka_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_batu_campaign_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_batu_campaign_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_hungary_koten_asylum_eventPicture"
+		texturefile = "gfx/event_pictures/hungarian_event_pictures/vu_hungary_koten_asylum_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_hungary_batus_letter_eventPicture"
+		texturefile = "gfx/event_pictures/hungarian_event_pictures/vu_hungary_batus_letter_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_invasion_of_europe_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_invasion_of_europe_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_hungary_ugrin_eventPicture"
+		texturefile = "gfx/event_pictures/hungarian_event_pictures/vu_hungary_ugrin_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_hungary_koten_murder_eventPicture"
+		texturefile = "gfx/event_pictures/hungarian_event_pictures/vu_hungary_koten_murder_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_hungary_mohi_eventPicture"
+		texturefile = "gfx/event_pictures/hungarian_event_pictures/vu_hungary_mohi_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_hungary_frederick_eventPicture"
+		texturefile = "gfx/event_pictures/hungarian_event_pictures/vu_hungary_frederick_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_withdrawal_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_withdrawal_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_baghdad_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_baghdad_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_egypt_ain_jalut_eventPicture"
+		texturefile = "gfx/event_pictures/islamic_event_pictures/vu_egypt_ain_jalut_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_xia_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_xia_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_genghis_death_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_genghis_death_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_kurultai_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_kurultai_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_song_alliance_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_song_alliance_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_jin_caizhou_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_jin_caizhou_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_song_three_capitals_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_song_three_capitals_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_xiangyang_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_xiangyang_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_song_linan_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_song_linan_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_dali_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_dali_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_korea_goryeo_invasion_eventPicture"
+		texturefile = "gfx/event_pictures/korean_event_pictures/vu_korea_goryeo_invasion_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_korea_goryeo_submits_eventPicture"
+		texturefile = "gfx/event_pictures/korean_event_pictures/vu_korea_goryeo_submits_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_yuan_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_yuan_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_division_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_division_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_civil_war_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_civil_war_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_georgia_khunan_eventPicture"
+		texturefile = "gfx/event_pictures/georgian_event_pictures/vu_georgia_khunan_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_khwarezm_jalal_end_eventPicture"
+		texturefile = "gfx/event_pictures/islamic_event_pictures/vu_khwarezm_jalal_end_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_georgia_rusudan_eventPicture"
+		texturefile = "gfx/event_pictures/georgian_event_pictures/vu_georgia_rusudan_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_rum_kose_dag_eventPicture"
+		texturefile = "gfx/event_pictures/turkish_event_pictures/vu_rum_kose_dag_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_cilicia_hethum_eventPicture"
+		texturefile = "gfx/event_pictures/armenian_event_pictures/vu_cilicia_hethum_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_alamut_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_alamut_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_syria_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_syria_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_egypt_hulagu_ultimatum_eventPicture"
+		texturefile = "gfx/event_pictures/islamic_event_pictures/vu_egypt_hulagu_ultimatum_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_egypt_homs_eventPicture"
+		texturefile = "gfx/event_pictures/islamic_event_pictures/vu_egypt_homs_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_ilkhanate_ghazan_eventPicture"
+		texturefile = "gfx/event_pictures/islamic_event_pictures/vu_ilkhanate_ghazan_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_ilkhanate_wadi_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_ilkhanate_wadi_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_india_lahore_eventPicture"
+		texturefile = "gfx/event_pictures/indian_event_pictures/vu_india_lahore_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_india_kili_eventPicture"
+		texturefile = "gfx/event_pictures/indian_event_pictures/vu_india_kili_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_daiviet_thang_long_eventPicture"
+		texturefile = "gfx/event_pictures/vietnamese_event_pictures/vu_daiviet_thang_long_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_pagan_fall_eventPicture"
+		texturefile = "gfx/event_pictures/burmese_event_pictures/vu_pagan_fall_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_champa_sogetu_eventPicture"
+		texturefile = "gfx/event_pictures/vietnamese_event_pictures/vu_champa_sogetu_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_daiviet_bach_dang_eventPicture"
+		texturefile = "gfx/event_pictures/vietnamese_event_pictures/vu_daiviet_bach_dang_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_java_majapahit_eventPicture"
+		texturefile = "gfx/event_pictures/malay_event_pictures/vu_java_majapahit_eventPicture.dds" #VU 2026-10-31: Modus art - vu_mongol_conquests
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_burgundy_valois_inheritance_eventPicture"
+		texturefile = "gfx/event_pictures/french_event_pictures/vu_burgundy_valois_inheritance_eventPicture.dds" #VU 2026-10-31: Modus art - vu_burgundy_valois.1
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_rus_yarlyk_eventPicture"
+		texturefile = "gfx/event_pictures/russian_event_pictures/vu_rus_yarlyk_eventPicture.dds" #VU 2026-11-01: placeholder (copy of COURT) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_horde_vassals_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_horde_vassals_eventPicture.dds" #VU 2026-11-01: placeholder (copy of COURT) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_rus_nevryuy_eventPicture"
+		texturefile = "gfx/event_pictures/russian_event_pictures/vu_rus_nevryuy_eventPicture.dds" #VU 2026-11-01: placeholder (copy of HORDE_ON_HORSEBACK) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_rus_census_eventPicture"
+		texturefile = "gfx/event_pictures/russian_event_pictures/vu_rus_census_eventPicture.dds" #VU 2026-11-01: placeholder (copy of BIG_BOOK) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_rus_tver_uprising_eventPicture"
+		texturefile = "gfx/event_pictures/russian_event_pictures/vu_rus_tver_uprising_eventPicture.dds" #VU 2026-11-01: placeholder (copy of ANGRY_MOB) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_rus_kalita_eventPicture"
+		texturefile = "gfx/event_pictures/russian_event_pictures/vu_rus_kalita_eventPicture.dds" #VU 2026-11-01: placeholder (copy of DIPLOMACY) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_horde_great_troubles_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_horde_great_troubles_eventPicture.dds" #VU 2026-11-01: placeholder (copy of CIVIL_WAR) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_rus_kulikovo_eventPicture"
+		texturefile = "gfx/event_pictures/russian_event_pictures/vu_rus_kulikovo_eventPicture.dds" #VU 2026-11-01: placeholder (copy of BATTLE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_rus_moscow_burns_eventPicture"
+		texturefile = "gfx/event_pictures/russian_event_pictures/vu_rus_moscow_burns_eventPicture.dds" #VU 2026-11-01: placeholder (copy of SIEGE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_horde_terek_1395_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_horde_terek_1395_eventPicture.dds" #VU 2026-11-01: placeholder (copy of BATTLE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_lithuania_vorskla_eventPicture"
+		texturefile = "gfx/event_pictures/lithuanian_event_pictures/vu_lithuania_vorskla_eventPicture.dds" #VU 2026-11-01: placeholder (copy of BATTLE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_berke_hulagu_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_berke_hulagu_eventPicture.dds" #VU 2026-11-01: placeholder (copy of HORDE_ON_HORSEBACK) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_poland_sandomierz_eventPicture"
+		texturefile = "gfx/event_pictures/polish_event_pictures/vu_poland_sandomierz_eventPicture.dds" #VU 2026-11-01: placeholder (copy of SIEGE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_hungary_1285_eventPicture"
+		texturefile = "gfx/event_pictures/hungarian_event_pictures/vu_hungary_1285_eventPicture.dds" #VU 2026-11-01: placeholder (copy of LAND_MILITARY) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_poland_krakow_1287_eventPicture"
+		texturefile = "gfx/event_pictures/polish_event_pictures/vu_poland_krakow_1287_eventPicture.dds" #VU 2026-11-01: placeholder (copy of FORT) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_bulgaria_nogai_eventPicture"
+		texturefile = "gfx/event_pictures/bulgarian_event_pictures/vu_bulgaria_nogai_eventPicture.dds" #VU 2026-11-01: placeholder (copy of DIPLOMACY) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_nogai_toqta_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_nogai_toqta_eventPicture.dds" #VU 2026-11-01: placeholder (copy of BATTLE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_kaidu_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_kaidu_eventPicture.dds" #VU 2026-11-01: placeholder (copy of MILITARY_CAMP) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_japan_kublai_letter_eventPicture"
+		texturefile = "gfx/event_pictures/japanese_event_pictures/vu_japan_kublai_letter_eventPicture.dds" #VU 2026-11-01: placeholder (copy of DIPLOMACY) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_japan_bunei_eventPicture"
+		texturefile = "gfx/event_pictures/japanese_event_pictures/vu_japan_bunei_eventPicture.dds" #VU 2026-11-01: placeholder (copy of NAVAL_MILITARY) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_japan_tatsunokuchi_eventPicture"
+		texturefile = "gfx/event_pictures/japanese_event_pictures/vu_japan_tatsunokuchi_eventPicture.dds" #VU 2026-11-01: placeholder (copy of ASSASSINATION) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_japan_koan_eventPicture"
+		texturefile = "gfx/event_pictures/japanese_event_pictures/vu_japan_koan_eventPicture.dds" #VU 2026-11-01: placeholder (copy of NAVAL_MILITARY) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_japan_kamikaze_eventPicture"
+		texturefile = "gfx/event_pictures/japanese_event_pictures/vu_japan_kamikaze_eventPicture.dds" #VU 2026-11-01: placeholder (copy of FLAGSHIP_SUNK) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_ilkhanate_collapse_eventPicture"
+		texturefile = "gfx/event_pictures/islamic_event_pictures/vu_ilkhanate_collapse_eventPicture.dds" #VU 2026-11-01: placeholder (copy of COUNTRY_COLLAPSE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_chagatai_split_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_chagatai_split_eventPicture.dds" #VU 2026-11-01: placeholder (copy of CIVIL_WAR) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_timur_balkh_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_timur_balkh_eventPicture.dds" #VU 2026-11-01: placeholder (copy of HORDE_ON_HORSEBACK) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_china_red_turbans_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_china_red_turbans_eventPicture.dds" #VU 2026-11-01: placeholder (copy of REVOLUTION) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_china_zhu_nanjing_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_china_zhu_nanjing_eventPicture.dds" #VU 2026-11-01: placeholder (copy of CONQUEST) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_china_hongwu_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_china_hongwu_eventPicture.dds" #VU 2026-11-01: placeholder (copy of COURT) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_china_yuan_flees_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_china_yuan_flees_eventPicture.dds" #VU 2026-11-01: placeholder (copy of COUNTRY_COLLAPSE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_mongols_chapar_falls_eventPicture"
+		texturefile = "gfx/event_pictures/mongolian_event_pictures/vu_mongols_chapar_falls_eventPicture.dds" #VU 2026-11-01: placeholder (copy of BATTLE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_china_yellow_river_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_china_yellow_river_eventPicture.dds" #VU 2026-11-01: placeholder (copy of FAMINE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_china_gaoyou_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_china_gaoyou_eventPicture.dds" #VU 2026-11-01: placeholder (copy of SIEGE) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_china_yuan_endures_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_china_yuan_endures_eventPicture.dds" #VU 2026-11-01: placeholder (copy of COURT) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_china_ming_mandate_eventPicture"
+		texturefile = "gfx/event_pictures/chinese_event_pictures/vu_china_ming_mandate_eventPicture.dds" #VU 2026-11-01: placeholder (copy of COURT) - GFX to-do; vu_mongol_successors
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "vu_castile_union_eventPicture"
+		texturefile = "gfx/event_pictures/spanish_event_pictures/vu_castile_union_eventPicture.dds" #VU 2026-11-04: placeholder (copy of COURT) - GFX to-do; vu_castile_union.1
+		alwaystransparent = yes
+	}
+}

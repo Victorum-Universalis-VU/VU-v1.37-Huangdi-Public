@@ -1,0 +1,83 @@
+#YDS - Yedisan
+government = monarchy
+primary_culture = cossack
+religion = orthodox
+technology_group = russian_tech_group
+unit_type = eastern
+capital = 282 #Odessa
+
+#History by Prussia
+1215.1.1 = {
+    # 1215 Historical Calibration: Before the later Cossack and Tatar frontier shifts,
+    # the Wild Fields of Yedisan function as a highly mobile independent nomadic marcher tier.
+    # Instantiating a baseline independent Clan Tier mapping to Rank 1:
+    add_government_reform = tribal_federation
+    government_rank = 1 # Clan Tier
+
+    historical_rival = CUM # Cumania / Dominant Western Steppe nomadic competitor pressing borders
+    historical_rival = BUL # Bulgaria / Southern Balkan competitor across the Danube delta
+    historical_friend = KIE # Kiev / Vital trading anchor up the river networks
+
+    monarch = {
+        name = "Ostap"
+        monarch_name = "Ostap I"
+        dynasty = "of Yedisan"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable commander securing mobile camps along the Dniester-Dnieper corridors
+    }
+    heir = {
+        name = "Bohdan"
+        monarch_name = "Bohdan I"
+        dynasty = "of Yedisan"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Steppe Border Warden"
+        type = general
+        manuever = 5 # Elite operational mobility across the open black sea plains
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Upgrading to your premium independent Principality standard
+    # as the consolidated regional frontier host formalizes its grand state apparatus.
+    # Instantiating line 23 from your master reference matrix:
+    add_government_reform = vu_eue_principality_reform
+    set_government_rank = 7 # Principality Tier
+
+    historical_rival = CRI # Crimea / Existential Sunni Tatar raider threat pressing its southern borders
+    historical_rival = LIT # Lithuania / Powerful northern expansionist neighbor attempting centralization
+    historical_friend = C5S # Cossacks_H / Sibling host network and traditional defensive ally
+
+    monarch = {
+        name = "Danylo"
+        monarch_name = "Danylo I"
+        dynasty = "of Yedisan"
+        birth_date = 1395.1.1
+        adm = 4 # Astute manager who organized river toll registries and fortified local wooden outposts
+        dip = 4 # Shrewd high-stakes negotiator balancing relationships with the surrounding powers
+        mil = 4 # Experienced marcher commander veteran of major frontier defensive actions
+    }
+    heir = {
+        name = "Ivan"
+        monarch_name = "Ivan I"
+        dynasty = "of Yedisan"
+        birth_date = 1422.1.1
+        death_date = 1480.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+

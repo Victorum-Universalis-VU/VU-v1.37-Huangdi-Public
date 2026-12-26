@@ -1,0 +1,33 @@
+#8224 - Jdrzejów
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jedrzejow"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POL
+controller = POL
+add_core = POL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

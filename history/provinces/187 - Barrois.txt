@@ -1,0 +1,46 @@
+#187 - Barrois
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bar-le-Duc"
+is_city = yes
+
+#Province Culture
+culture = lorraine_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRO
+controller = PRO
+add_core = PRO
+
+#Claimants
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = BAR controller = BAR add_core = BAR } # County of Bar; PRO default represents Rene d'Anjou's later combined domains
+1430.6.26 = {
+	owner = BAR
+	controller = BAR
+	add_core = BAR
+}

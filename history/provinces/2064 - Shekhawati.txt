@@ -1,0 +1,38 @@
+#2064 - Shekhawati
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sikar"
+is_city = yes
+
+#Province Culture
+culture = rajput
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = gunpowder
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DHU
+controller = DHU
+add_core = DHU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes

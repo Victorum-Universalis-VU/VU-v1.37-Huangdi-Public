@@ -1,0 +1,41 @@
+#3638 - Sari Pul
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sari Pul"
+is_city = yes
+
+#Province Culture
+culture = uzbehk		#Honestly not sure, region split equally between Uzbekhs, Pashtuns and Hazara
+
+#Province Religion
+religion = sunni		#Let's say that Uzbekhs were here first from the mongol invasions and they were slowly repelled by settled Afghans
+
+#Province Trade Goods
+trade_goods = grain		#Main source of income comes from agriculture and mining (province nearby)
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = AFG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

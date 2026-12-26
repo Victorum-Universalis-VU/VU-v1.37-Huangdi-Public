@@ -1,0 +1,61 @@
+﻿l_english:
+ #Events:
+ vu_Ducal_Prussia_Events.1.t: "The Duchy of Prussia"
+ vu_Ducal_Prussia_Events.1.d: "After the defeat of the Teutonic Order, the people there have been becoming more tolerant towards us and the people of Lithuania. In fact, the nobles there wish to cooperate with us if we give them autonomy by establishing the Duchy of Prussia under the rule of a local noble that swears allegiance to the [Root.Monarch.GetTitle] of [Root.GetName]."
+ vu_Ducal_Prussia_Events.1.a: "Their will shall be fulfilled."
+ vu_Ducal_Prussia_Events.1.b: "This is an inconceivable demand!"
+ vu_Ducal_Prussia_Events.2.t: "Duchy of Courland"
+ vu_Ducal_Prussia_Events.2.d: "The Duchy of Curonia was a political entity, spanning the territories of Courland and Semigalia. Initially a vassal of the Grand Duchy of Lithuania, with 1569 and the Union of Lublin, it became a vassal state of the Commonwealth. A notable part of the Duchy's history were its unique attempts at colonization, which lead the state to establish short-term settlements on Tobago and in Gambia."
+ vu_Ducal_Prussia_Events.2.a: "By all means, establish the duchy!"
+ vu_Ducal_Prussia_Events.2.b: "We prefer direct control."
+ vu_Ducal_Prussia_Events.3.t: "Purchasing Land"
+ vu_Ducal_Prussia_Events.3.d: "Jacob's Fort was a settlement of Curonia on the Kunta Kinleh Island, in Gambia. Unfortunately, the settlement didn't last for long, and it later fell into the control of "
+ vu_Ducal_Prussia_Events.3.a: "Jakobsfort shall be founded!"
+ vu_Ducal_Prussia_Events.3.b: "We shall ask the [Overlord.GetAdjective] for funds."
+ vu_Ducal_Prussia_Events.3.c: "We will get another colony."
+ vu_Ducal_Prussia_Events.4.t: "To Fund the [From.GetName]"
+ vu_Ducal_Prussia_Events.4.d: "The Courish are requesting funds in order to purchase [1114.GetName] from local monarchs.They desire to build a colony there and to start their own colonial ventures from there."
+ vu_Ducal_Prussia_Events.4.a: "We will fund their expeditions beyond!"
+ vu_Ducal_Prussia_Events.4.b: "Colonies have never brought any wealth to anyone."
+ vu_Ducal_Prussia_Events.5.t: "An Offer of Purchase"
+ vu_Ducal_Prussia_Events.5.d: "[From.GetName] wish to acquire trading rights in [1114.GetName]. Should we accept, we will receive minor monetary payment, and of course a chance to interact with a new trading partner. Will we accept, though?"
+ vu_Ducal_Prussia_Events.5.a: "We will, in fact, accept."
+ vu_Ducal_Prussia_Events.5.b: "You don't seem all that great, do you?"
+ #vu_Ducal_Prussia_Events.6.t: "[PRU.Monarch.GetName] Converts to Protestantism"
+ #vu_Ducal_Prussia_Events.6.d: ""
+ #vu_Ducal_Prussia_Events.6.a: "They are subjects of a Catholic Kingdom."
+ #vu_Ducal_Prussia_Events.6.b: "Their duchy, not ours."
+
+ #Missions:
+ Ducal_PRU_appease_the_burghers_title: "Appease the Burghers"
+ Ducal_PRU_appease_the_burghers_desc: "Following the events of the Prussian Confederation, the remaining Prussian administrators and the new hegemons now understand how important are the relations with the Prussian Burghers. Let us appease that class, and never have to worry about rebellions again."
+ Ducal_PRU_printing_workshop_title: "Printing Workshop"
+ Ducal_PRU_printing_workshop_desc: "Konigsberg, and the Duchy of Prussia as a whole was the pioneer of the Printing Press in the east. The books printed in the state were exported outwards and made their way to Poland and Lithuania."
+ Ducal_PRU_refortify_krolewiec_title: "Refortify Konigsberg"
+ Ducal_PRU_refortify_krolewiec_desc: "The fort in Konigsberg is in need of reparations. If the Prussian Duchy is to participate in the wars of its nominal overlord, it needs to have strong protection at home."
+ Ducal_PRU_albertina_university_title: "Albertina University"
+ Ducal_PRU_albertina_university_desc: "University of Konigsberg, the leading educational institution in Konigsberg, was established by the Duke Albert of Prussia. It was the centre for Protestant learning and its importance as an institution rivalled the one of the Cracow University."
+ 
+ #Custom Tooltips:
+ PRU_MARCH_GIVES_FOLLOWING_BONUSES: "As long as @PRU §Y[PRU.GetUsableName]§! is our §Ysubject§!, we will get the following bonuses: \n   Yearly Army Tradition: §G+0.50§! \n"
+ KUR_MARCH_GIVES_FOLLOWING_BONUSES: "As long as @KUR §Y[KUR.GetUsableName]§! is our §Ysubject§!, we will get the following bonuses: \n   Trade Efficiency: §G+10.0%§! \n"
+ PRU_complete_pru_missions: "@PRU §Y[PRU.GetUsableName]§! has its own unique §YMission Tree§!. We can help complete it and benefit ourselves as well as our subject. The mission tree can be viewed through the §YMissions GUI§!."
+ POL_may_complete_eye_to_the_world_mission: "§Y[This.GetName]§! may complete §YWestern Books§! mission."
+ KUR_complete_kur_missions: "@KUR §Y[KUR.GetUsableName]§! has its own unique §YMission Tree§!. We can help complete it and benefit ourselves as well as our subject. The mission tree can be viewed through the §YMissions GUI§!."
+ POL_poland: "§M[This.GetName]§!:"
+ KUR_offer_100_ducats: "Offer §Y200¤§! to §Y[1114.Owner.GetUsableName]§! in return for the province of §Y[1114.GetName]§!."
+ KUR_we_will_ask_for_money: "We will ask for funds from §Y[Overlord.GetUsableName]§! to fund the purchase of the province."
+ 
+ #Modifiers:
+ Ducal_PRU_loyal_burghers: "Loyal Burghers"
+ Ducal_PRU_krolewiec_fort: "The Konigsberg Fortified Complex"
+ desc_Ducal_PRU_krolewiec_fort: "The fortifications of Königsberg have been strengthened, making it one of the most defensible cities in the east."
+ Ducal_PRU_influx_of_thought: "Influx of Thought from Prussia"
+ desc_Ducal_PRU_influx_of_thought: "An influx of new ideas from across Europe has stimulated intellectual and cultural life in Ducal Prussia."
+
+ #Dead Modifiers:
+ #Ducal_PRU_peaceful: "Freedom of Religion Given"
+ #Ducal_PRU_inquisitive: "Inquisitive Zealotry"
+ 
+
+

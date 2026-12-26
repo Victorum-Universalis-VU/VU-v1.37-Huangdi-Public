@@ -1,0 +1,44 @@
+#5698 - Ano
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ano"
+is_city = yes
+
+#Province Culture
+culture = kinki 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Ouchi (Hiraga) Koreyoshi - shugo of Mino, Iga, Ise, Echizen - VU 2026-10-28)
+owner = HRG
+controller = HRG
+add_core = HRG
+
+#Claimants
+add_core = KTB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = ISK
+	controller = ISK
+	add_core = ISK
+	remove_core = HRG
+}

@@ -1,0 +1,33 @@
+#7852 - Oberpahlen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Poltsamaa"			#DE Oberpahlen
+is_city = yes
+
+#Province Culture
+culture = estonian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vodka
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIV
+controller = LIV
+add_core = LIV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2

@@ -1,0 +1,226 @@
+namespace = vu_wales
+
+########################################################################################
+# THE PRINCIPALITY OF WALES
+#
+# WHY THIS CHAIN EXISTS. At the 1215 bookmark there IS no English Principality of Wales,
+# so ENG holds its Welsh marcher lordships DIRECTLY -- which is exactly what a marcher
+# lordship is: a tenant-in-chief holding of the crown with palatine powers, with nothing
+# above him. By the 1444 bookmark ENG -> WLS is a crown PU and the March hangs off it.
+#
+# This chain is what turns the first into the second, instead of the 1444 state simply
+# appearing out of nowhere -- the same reason the Albigensian and Prussian chains exist.
+#
+#   .1  1267  TREATY OF MONTGOMERY -- Henry III recognises Llywelyn ap Gruffudd as PRINCE
+#             OF WALES. The first NATIVE principality, and it is Llywelyn's, not England's.
+#   .2  1282  EDWARD I's CONQUEST -- Llywelyn killed at Irfon Bridge, 11 December 1282.
+#             England gets the claims. The war is FOUGHT, not scripted away.
+#   .3  1284  THE STATUTE OF RHUDDLAN -- Wales annexed to the crown and shired.
+#   .4  1301  EDWARD OF CAERNARFON is created Prince of Wales. THIS is the moment
+#             ENG -> WLS begins, and it is why the 1444 bookmark looks the way it does.
+########################################################################################
+
+# ---------------------------------------------------------------- 1267: Montgomery
+country_event = {
+	id = vu_wales.1
+	title = "vu_wales.1.t"
+	desc = "vu_wales.1.d"
+	picture = "vu_wales_treaty_of_montgomery_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 12 }
+
+	trigger = {
+		tag = GND
+		is_year = 1267
+		NOT = { is_year = 1272 }
+		is_subject = no
+		NOT = { has_global_flag = vu_prince_of_wales_recognised }
+	}
+
+	option = {
+		# Prince of Wales. Let it be written down, and let England sign it.
+		name = "vu_wales.1.a"
+		add_prestige = 25
+		add_legitimacy = 15
+		add_country_modifier = {
+			name = vu_prince_of_wales
+			duration = -1
+		}
+		hidden_effect = {
+			set_global_flag = vu_prince_of_wales_recognised
+			set_country_flag = vu_is_prince_of_wales
+		}
+		ai_chance = { factor = 10 }
+	}
+	option = {
+		# Homage to an English king for what is already mine? No.
+		name = "vu_wales.1.b"
+		add_prestige = 10
+		add_legitimacy = -5
+		add_army_tradition = 10
+		hidden_effect = {
+			set_global_flag = vu_prince_of_wales_recognised
+		}
+		ai_chance = { factor = 0 }
+	}
+}
+
+# ---------------------------------------------------------------- 1282: Edward I's conquest
+#
+# It opens on Palm Sunday 1282, when DAFYDD ap Gruffudd storms Hawarden Castle -- Llywelyn's
+# own brother, who had twice betrayed him to the English and now starts a war Llywelyn does
+# not want and cannot refuse.
+#
+# Edward comes with overwhelming force and takes ANGLESEY first, cutting off the granary that
+# feeds Gwynedd. On 11 DECEMBER 1282 Llywelyn ap Gruffudd is lured from his army and killed at
+# Irfon Bridge near Builth by a lance in the hands of Stephen de Frankton, who does not know
+# who he has killed. The head is sent to London, crowned with ivy, and set on the Tower -- a
+# deliberate mockery of the prophecy that a Welshman would be crowned in London.
+#
+# In 1283 Dafydd is taken, tried at Shrewsbury, and hanged, drawn and quartered -- the first
+# man of rank in recorded history to be killed that way.
+#
+# Nothing here hands Wales over. The event gives ENGLAND THE CLAIMS. The war is fought.
+country_event = {
+	id = vu_wales.2
+	title = "vu_wales.2.t"
+	desc = "vu_wales.2.d"
+	picture = "vu_wales_edwardian_conquest_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ENG
+		is_year = 1282
+		NOT = { is_year = 1290 }
+		exists = GND
+	}
+
+	option = {
+		# Take it. All of it. And build in stone, so that it is never taken back.
+		name = "vu_wales.2.a"
+		add_prestige = 10
+		add_mil_power = 100
+		add_army_tradition = 10
+		add_war_exhaustion = 1
+		242 = { add_claim = ENG }   # Gwynedd
+		3036 = { add_claim = ENG }  # Ceredigion
+		3150 = { add_claim = ENG }  # Aberdyfi
+		3153 = { add_claim = ENG }  # Aberystwyth
+		7434 = { add_claim = ENG }  # Porthmadog
+		8138 = { add_claim = ENG }  # Anglesey -- the granary. Edward took it first.
+		8141 = { add_claim = ENG }  # Merionethshire
+		8143 = { add_claim = ENG }  # Carmarthenshire
+		hidden_effect = {
+			set_global_flag = vu_edwardian_conquest_begun
+			if = {
+				limit = { exists = GND }
+				GND = {
+					add_prestige = -20
+					add_legitimacy = -20
+					add_war_exhaustion = 2
+				}
+			}
+		}
+		ai_chance = { factor = 10 }
+	}
+	option = {
+		# Let the Welsh keep Wales. We have wars enough.
+		name = "vu_wales.2.b"
+		add_prestige = -10
+		add_stability = 1
+		add_adm_power = 100
+		hidden_effect = {
+			set_global_flag = vu_edwardian_conquest_begun
+			set_country_flag = vu_refused_welsh_conquest
+		}
+		ai_chance = { factor = 0 }
+	}
+}
+
+# ---------------------------------------------------------------- 1284: Rhuddlan
+country_event = {
+	id = vu_wales.3
+	title = "vu_wales.3.t"
+	desc = "vu_wales.3.d"
+	picture = "vu_wales_statute_of_rhuddlan_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 12 }
+
+	trigger = {
+		tag = ENG
+		is_year = 1284
+		NOT = { is_year = 1295 }
+		has_global_flag = vu_edwardian_conquest_begun
+		NOT = { has_country_flag = vu_refused_welsh_conquest }
+		# only once the conquest is actually WON
+		owns_core_province = 242
+	}
+
+	option = {
+		# Shire it. Sheriffs, courts, coroners. Govern it like Chester.
+		name = "vu_wales.3.a"
+		add_prestige = 15
+		add_legitimacy = 10
+		add_adm_power = 100
+		every_owned_province = {
+			limit = { culture = celtic_welsh_culture }
+			add_province_modifier = {
+				name = vu_statute_of_rhuddlan
+				duration = -1
+			}
+		}
+		hidden_effect = {
+			set_global_flag = vu_statute_of_rhuddlan_passed
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1301: the Prince
+country_event = {
+	id = vu_wales.4
+	title = "vu_wales.4.t"
+	desc = "vu_wales.4.d"
+	picture = "vu_wales_prince_of_wales_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 12 }
+
+	trigger = {
+		tag = ENG
+		is_year = 1301
+		NOT = { is_year = 1310 }
+		has_global_flag = vu_statute_of_rhuddlan_passed
+		has_heir = yes
+		owns_core_province = 242
+	}
+
+	option = {
+		# Give it to the boy. Let England's heir be Prince of Wales, and let him be born there.
+		name = "vu_wales.4.a"
+		add_prestige = 20
+		add_legitimacy = 10
+		# THIS is the ENG -> WLS crown PU the 1444 bookmark already ships.
+		create_subject = {
+			subject_type = vu_english_crown_PU
+			subject = WLS
+		}
+		hidden_effect = {
+			set_global_flag = vu_principality_of_wales_created
+		}
+		ai_chance = { factor = 10 }
+	}
+	option = {
+		# Wales is the King's, and the King needs no proxy in it.
+		name = "vu_wales.4.b"
+		add_absolutism = 10
+		add_prestige = -5
+		hidden_effect = {
+			set_global_flag = vu_principality_of_wales_created
+		}
+		ai_chance = { factor = 0 }
+	}
+}

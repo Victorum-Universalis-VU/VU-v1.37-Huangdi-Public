@@ -1,0 +1,78 @@
+# VU 2026-12: Korean estate, built out from Sphinxy's placeholder. Sources: vu_dev_notes/estates_sources.md
+estate_korea_cheonmin = {
+	icon = 1
+
+	trigger = {
+		vu_has_korean_estates = yes
+	}
+
+	# These scale with loyalty & power
+	country_modifier_happy = {
+		production_efficiency = 0.05
+		build_cost = -0.05
+		global_manpower_modifier = 0.05
+	}
+	country_modifier_neutral = {
+		build_cost = -0.025
+	}
+	country_modifier_angry = {
+		global_unrest = 3
+		production_efficiency = -0.05
+		global_manpower_modifier = -0.05
+	}
+
+	land_ownership_modifier = {
+	}
+
+	province_independence_weight = {
+		factor = 1
+	}
+
+	# Influence and loyalty
+	base_influence = 5
+	influence_modifier = {
+		desc = EST_VAL_OTHER_ESTATE_IN_POWER
+		trigger = {
+			OR = {
+				has_disaster = estate_nobility_disaster
+				has_disaster = estate_church_disaster
+				has_disaster = estate_burghers_disaster
+			}
+		}
+		influence = -40
+	}
+	influence_modifier = {
+		desc = EST_VAL_KOR_BUDDHIST_STATE
+		trigger = {
+			religion = mahayana
+		}
+		influence = 10
+	}
+	loyalty_modifier = {
+		desc = EST_VAL_KOR_WAR_EXHAUSTION_LOY
+		trigger = {
+			war_exhaustion = 5
+		}
+		loyalty = -5
+	}
+
+	privileges = {
+		estate_korea_cheonmin_public_nobi
+		estate_korea_cheonmin_free_public_nobi
+		estate_korea_cheonmin_hereditary_status
+		estate_korea_cheonmin_slave_review
+		estate_korea_cheonmin_baekjeong
+		estate_korea_cheonmin_shamans
+		estate_korea_cheonmin_gisaeng
+		estate_korea_cheonmin_monk_status
+		estate_korea_cheonmin_monk_soldiers
+		estate_korea_cheonmin_monk_labour
+		estate_korea_cheonmin_slave_soldiers
+	}
+
+	agendas = {
+	}
+
+	color = { 90 90 90 }
+	influence_from_dev_modifier = 1.0
+}

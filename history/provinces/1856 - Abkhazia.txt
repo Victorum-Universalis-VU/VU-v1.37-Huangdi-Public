@@ -1,0 +1,37 @@
+#1856 - Abkhazia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sukhumi"
+is_city = yes
+
+#Province Culture
+culture = abkhaz
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = IME
+add_core = AKZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 2 
+base_manpower = 2 

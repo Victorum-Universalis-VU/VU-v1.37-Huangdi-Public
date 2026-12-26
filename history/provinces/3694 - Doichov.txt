@@ -1,0 +1,43 @@
+#3694 - Doichov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Doichov"
+is_city = yes
+
+#Province Culture
+culture = bulgarian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = herbs
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BUL
+controller = BUL
+add_core = BUL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1388.1.1 = {
+	owner = TUR
+	controller = TUR
+	add_core = TUR
+} #falls to Turkey, devastated
+1413.1.1 = { revolt = {} controller = TUR }

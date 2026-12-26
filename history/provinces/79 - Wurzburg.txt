@@ -1,0 +1,47 @@
+#79 - Würzburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Würzburg"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WBG
+controller = WBG
+add_core = WBG
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 4 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Minority Groups
+add_permanent_province_modifier = {
+    name = jewish_population 
+    duration = -1
+}
+
+#Buildings
+fort_15th = yes # Marienberg Fortress

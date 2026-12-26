@@ -1,0 +1,25 @@
+#VU 2026-10-29 - Papua New Guinea modifiers (icons: gfx/interface/ideas_EU4/<name>.dds, placeholders)
+
+vu_tibito_ashfall = {
+	local_tax_modifier = -0.25
+	local_production_efficiency = -0.25
+	local_manpower_modifier = -0.25
+	picture = "vu_tibito_ashfall"
+}
+
+vu_ipomoean_revolution = {
+	local_manpower_modifier = 0.25
+	local_tax_modifier = 0.1
+	picture = "vu_ipomoean_revolution"
+}
+
+vu_hiri_trade = {
+	province_trade_power_value = 3
+	picture = "vu_hiri_trade"
+}
+
+vu_kula_ring = {
+	province_trade_power_value = 2
+	local_unrest = -1
+	picture = "vu_kula_ring"
+}

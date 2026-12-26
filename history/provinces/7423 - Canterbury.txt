@@ -1,0 +1,51 @@
+#7423 - Canterbury
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Canterbury"
+is_city = yes
+
+#Province Culture
+culture = english #VU 2026-10-29: was estuary_english - accents are province modifiers now
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ARC
+controller = ARC
+add_core = ARC
+
+#Claimants
+add_claim = ENG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+#Province_Modifier
+add_permanent_province_modifier = {
+	name = thames_estuary_modifier
+	duration = -1
+}
+
+#VU 2026-10-29: accent (Kentish)
+add_permanent_province_modifier = {
+	name = vu_accent_estuary_english
+	duration = -1
+}

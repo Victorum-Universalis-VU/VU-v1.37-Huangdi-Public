@@ -1,0 +1,18 @@
+# 9806 - PROV9806
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 1787; reverts to Sphinxy's 1444 data below.
+
+culture = khas
+religion = hinduism
+capital = ""
+trade_goods = grain
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+1444.11.11 = {
+	owner = JML
+	controller = JML
+	add_core = JML
+} # VU revert to 1444 (Sphinxy China)

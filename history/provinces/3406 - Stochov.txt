@@ -1,0 +1,36 @@
+#3406 - Stochov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Stochov"
+is_city = yes
+
+#Province Culture
+culture = czech
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = books
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOH
+controller = BOH
+add_core = BOH
+
+#Claimants
+add_core = L08
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2 
+base_manpower = 1

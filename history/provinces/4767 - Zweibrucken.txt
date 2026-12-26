@@ -1,0 +1,33 @@
+#4767 - Zweibrücken
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zweibrücken"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZWE
+controller = ZWE
+add_core = ZWE
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4

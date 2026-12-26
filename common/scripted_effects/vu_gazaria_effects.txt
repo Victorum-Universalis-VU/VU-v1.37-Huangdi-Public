@@ -1,0 +1,58 @@
+#########################################################################################
+# VU GAZARIA - FOUNDING OF THE GENOESE COLONY AT CAFFA  (VU 2026-10-23, Darth Modus)    #
+#                                                                                       #
+# Gazaria does NOT exist at the 1215 start: Caffa (285) is Cuman land. History: Genoa   #
+# got Black Sea trading rights at Nymphaeum (1261) and the Golden Horde granted it Caffa #
+# in 1266. In VU:                                                                       #
+#   decision vu_gen_a_colony_at_caffa (Genoa, from 1261) -> vu_gazaria.1 for Caffa's     #
+#   owner: grant (Gazaria founded) or refuse (Genoa may ask again after 10 years).       #
+#   FALLBACK: vu_schedule_gazaria_fallback (on_startup) schedules vu_gazaria.4 on        #
+#   province 285 for 1 January 1280 - if Gazaria still does not exist, Genoa exists and  #
+#   is not at war with the owner, the concession happens anyway (vu_gazaria.5 notice).   #
+# Gazaria's later holdings come from its missions (missions/vu_gazarian_missions.txt).  #
+#########################################################################################
+
+# Province scope: 285 (Caffa). Founds Gazaria as Genoa's commercial republic.
+vu_found_gazaria = {
+	set_global_flag = vu_gazaria_founded
+	add_core = GZR
+	owner = { release = GZR }
+	GZR = {
+		change_government = republic
+		add_government_reform = merchants_reform
+		set_government_rank = 4
+		change_primary_culture = ligurian
+		change_religion = catholic
+		add_accepted_culture = pontic_greek
+		change_technology_group = italian_tech_group
+		change_unit_type = western
+		set_capital = 285
+		add_treasury = 50
+	}
+	if = {
+		limit = {
+			exists = GEN
+			GEN = { is_subject = no }
+		}
+		GEN = {
+			create_subject = {
+				subject_type = vu_genoese_commercial_republic
+				subject = GZR
+			}
+		}
+	}
+}
+
+# Called once from on_startup. 1 January 1280 = 23602 days after the 1215.5.3 bookmark
+# (EU4 has no leap years). At the 1444 start Gazaria already exists - nothing to schedule.
+vu_schedule_gazaria_fallback = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = vu_gazaria_fallback_scheduled }
+			NOT = { is_year = 1280 }
+			NOT = { exists = GZR }
+		}
+		set_global_flag = vu_gazaria_fallback_scheduled
+		285 = { province_event = { id = vu_gazaria.4 days = 23602 } }
+	}
+}

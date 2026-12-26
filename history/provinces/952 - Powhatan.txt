@@ -1,0 +1,49 @@
+#952 - Powhatan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Powhatan"
+is_city = yes
+
+#Province Culture
+culture = powhatan
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = tobacco
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POW
+controller = POW
+add_core = POW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = chesapeake_bay_modifier
+	duration = -1
+}
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 6
+native_hostileness = 2

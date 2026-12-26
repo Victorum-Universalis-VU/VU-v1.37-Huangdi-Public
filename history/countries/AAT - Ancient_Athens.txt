@@ -1,0 +1,28 @@
+#AAT - Ancient_Athens
+government = republic
+primary_culture = athenian
+add_accepted_culture = greek
+religion = hellenic
+technology_group = byzantine_tech_group
+unit_type = eastern
+capital = 146 #Athens
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Re-tiering from your template to line 7 of your master sheet
+    # (Independent Kingdom Tier at Rank 8) to model a highly centralized, prestigious restoration.
+    add_government_reform = vu_athenian_democracy_reform
+    government_rank = 8 # Kingdom / Sovereign Archon Tier
+
+    historical_rival = VEN # Republic of Venice / Aggressive maritime trade threat contesting Aegean islands
+    historical_rival = EPI # Despotate of Epirus / Neighboring regional Greek Orthodox power competitor
+    historical_friend = BYZ # Byzantine Empire / Deep ancestral alignment and traditional cultural anchor
+
+    monarch = {
+        name = "Vouli" # The historic Council of Citizens representing collective democratic rule
+        adm = 5
+        dip = 4
+        mil = 3
+        regent = yes
+    }
+}

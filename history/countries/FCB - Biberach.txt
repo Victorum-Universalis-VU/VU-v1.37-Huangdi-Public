@@ -1,0 +1,36 @@
+#FCB - Biberach
+government = republic
+mercantilism = 25
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+primary_culture = swabian
+religion = catholic
+capital = 7562 #Biberach
+fixed_capital = 7562
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Biberach operates as a prominent sovereign
+    # independent Imperial Free City-State within the Swabian network [A5T].
+    add_government_reform = free_city
+    government_rank = 3 # Free City-State Tier
+
+    historical_rival = WUR # Württemberg / Expansionist Swabian secular powerhouse threat contesting borders
+    historical_rival = ULM # Ulm / Aggressive imperial city merchant competitor pressing regional markets
+    historical_friend = HLR # Holy Roman Empire / Core protective imperial legal shield and sovereign liege anchor
+
+    monarch = {
+        name = "Gemeinde Biberach"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform, mercantilism, and rank strings are entirely omitted.
+    # Since nothing overrides them chronologically, the 1215 collective corporate council
+    # configuration flows forward cleanly and effortlessly into your 1444 start date campaign matrix.
+}

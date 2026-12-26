@@ -1,0 +1,37 @@
+#4264 - Tetyushi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kurmysh"
+is_city = yes
+
+#Province Culture
+culture = chuvash
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOS
+controller = MOS
+add_core = MOS
+
+#Claimants
+add_core = NZH
+add_core = CUV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 4 

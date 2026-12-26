@@ -1,0 +1,53 @@
+#440 - Qaraqalpak
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chimbay"
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KGL
+controller = KGL
+add_core = KGL
+
+#Claimants
+add_core = K4W
+add_core = KHI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 3
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = SHY
+	controller = SHY
+	add_core = SHY
+	remove_core = KGL
+	culture = uzbehk
+	#Claimants
+	add_core = TRS
+} # VU revert to 1444 - DM

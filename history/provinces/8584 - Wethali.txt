@@ -1,0 +1,35 @@
+#8584 - Wethali
+
+#Wethali
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wethali"
+is_city = yes
+
+#Province Culture
+culture = arakanese
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = opium
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ARK
+controller = ARK
+add_core = ARK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

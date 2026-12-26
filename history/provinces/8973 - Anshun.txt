@@ -1,0 +1,32 @@
+# 8973 - Anshun
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 674; reverts to Sphinxy's 1444 data below.
+
+owner = SHX
+controller = SHX
+add_core = SHX # VU 2026-12: SHX holds it in 1215
+add_core = CDL
+add_core = CYI
+culture = yi
+religion = animism
+capital = "Anshun"
+trade_goods = gems
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 4
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = SHX
+	controller = SHX
+	add_core = SHX
+	add_core = CMI
+	remove_core = CDL
+	remove_core = CYI
+	remove_core = SNG
+	culture = miao
+	religion = taoism
+} # VU revert to 1444 (Sphinxy China)

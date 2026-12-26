@@ -1,0 +1,41 @@
+#6617 - Az_Zubayr
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Az-Zubayr"
+is_city = yes
+
+#Province Culture
+culture = al_iraqiya_arabic
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ABA
+controller = ABA
+add_core = ABA
+
+#Claimants
+add_core = BSR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MSY controller = MSY add_core = MSY }

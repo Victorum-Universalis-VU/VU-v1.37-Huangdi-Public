@@ -1,0 +1,48 @@
+#KMR - Kamarupa
+#VU 2026-10-28 - India 1215 tag.
+
+graphical_culture = indiangfx
+
+color = { 80 140 60 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	indian_footsoldier
+	indian_archers
+	indian_arquebusier
+	sikh_hit_and_run
+	indian_rifle
+	tipu_sultan_rocket
+}
+
+monarch_names = {
+	"Prithu #0" = 40
+	"Sandhya #0" = 40
+	"Sindhu #0" = 40
+	"Rup #0" = 20
+	"Singhadhvaja #0" = 20
+	"Pratapadhvaja #0" = 20
+	"Vallabhadeva #0" = 20
+	"Vaidyadeva #0" = 20
+	"Rayarideva #0" = 20
+	"Udayakarna #0" = 20
+}
+
+leader_names = {
+	Kamarupa Bhuyan Koch Kalita Barua Bora Saikia Hazarika Bhattacharya Sarma Mahanta Gohain Phukan Rajkhowa Bordoloi Choudhury Medhi Deka Kakati Baruah
+}
+
+ship_names = {
+	"Ganga" "Yamuna" "Narmada" "Godavari" "Krishna" "Kaveri" "Tapti" "Mahanadi" "Lakshmi" "Saraswati" "Durga" "Garuda" "Varuna" "Indra" "Surya" "Chandra" "Vishnu" "Shiva" "Kumari" "Nandi"
+}

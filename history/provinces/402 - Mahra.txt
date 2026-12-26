@@ -1,0 +1,33 @@
+#402 - Mahra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Qishn"			#Al Ghaydah
+is_city = yes
+
+#Province Culture
+culture = mahri_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = incense
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MHR
+controller = MHR
+add_core = MHR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3 

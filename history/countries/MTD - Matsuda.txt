@@ -1,0 +1,20 @@
+#MTD - Matsuda
+# From Sphinxy's VU China Alpha (his tag MSU).
+government = monarchy
+add_government_reform = daimyo
+government_rank = 1 #Daimyo_Lordship
+primary_culture = chugoku 
+religion = shinto
+technology_group = japanese
+capital = 10166
+
+1428.1.1 = { 
+	monarch = {
+		name = "Masanori"
+		dynasty = "Matsuda"
+		birth_date = 1425.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}

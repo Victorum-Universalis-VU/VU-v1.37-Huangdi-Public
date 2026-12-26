@@ -1,0 +1,290 @@
+#VU - The Grahams' lands (Darth Modus, 2026-10-31; Modus: 'Go with your recommendations and fix').
+# In 1215 the Grahams were knights holding manors, not a country: their lands show the display-only province modifier
+# vu_graham_lands: Dalkeith + Abercorn from province history (the 1215 truth); later gains by hidden events
+# (EU4 never runs province history dated after the start) -
+#   248 Lothian (Dalkeith, c.1127)   3441 Linlithgow (Abercorn, c.1127)   8148 Stirlingshire (Dundaff, 1237)
+#   8149 Strathearn (Kincardine, 13th c.)   3139 Angus (Old Montrose, 1325) - .5 .6 .7, only while CGR does not exist
+# and lose it as they lost them (.2 Abercorn after 1337, .3 Dalkeith 1342). Around 1445 (Patrick Graham, Lord Graham)
+# Scotland may grant Kincardine as a lairdship (.4) - the Grahams become a country, as on the 1444 start (CGR owns
+# 8149 there). .1 clears every Graham-lands modifier once CGR exists, however it came to exist.
+# PERFORMANCE: every trigger starts with a tag check, so all other countries stop at one check.
+namespace = vu_graham_lands
+
+#------------------------------------------------------------
+# EVENT 1: CLAN GRAHAM EXISTS - clear the modifiers (hidden)
+#------------------------------------------------------------
+country_event = {
+	id = vu_graham_lands.1
+	title = vu_graham_lands.1.t
+	desc = vu_graham_lands.1.desc
+	picture = vu_parliament_of_scotland_eventPicture
+	hidden = yes
+
+	trigger = {
+		tag = CGR
+		NOT = { has_country_flag = vu_graham_lands_cleared }
+	}
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = "OK"
+		set_country_flag = vu_graham_lands_cleared
+		248 = {
+			if = {
+				limit = { has_province_modifier = vu_graham_lands }
+				remove_province_modifier = vu_graham_lands
+			}
+		}
+		3441 = {
+			if = {
+				limit = { has_province_modifier = vu_graham_lands }
+				remove_province_modifier = vu_graham_lands
+			}
+		}
+		8148 = {
+			if = {
+				limit = { has_province_modifier = vu_graham_lands }
+				remove_province_modifier = vu_graham_lands
+			}
+		}
+		8149 = {
+			if = {
+				limit = { has_province_modifier = vu_graham_lands }
+				remove_province_modifier = vu_graham_lands
+			}
+		}
+		3139 = {
+			if = {
+				limit = { has_province_modifier = vu_graham_lands }
+				remove_province_modifier = vu_graham_lands
+			}
+		}
+	}
+}
+
+#------------------------------------------------------------
+# EVENT 2: ABERCORN PASSES OUT OF THE FAMILY (hidden)
+#------------------------------------------------------------
+#Sir John de Graham, the last Graham of Abercorn, died in 1337; Abercorn went to his sister Sybilla and her husband,
+#Sir Reginald de Mure.
+country_event = {
+	id = vu_graham_lands.2
+	title = vu_graham_lands.2.t
+	desc = vu_graham_lands.2.desc
+	picture = vu_parliament_of_scotland_eventPicture
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = SCO
+		is_year = 1338
+		3441 = { has_province_modifier = vu_graham_lands }
+	}
+	mean_time_to_happen = { months = 1 }
+
+	option = {
+		name = "OK"
+		3441 = {
+			if = {
+				limit = { has_province_modifier = vu_graham_lands }
+				remove_province_modifier = vu_graham_lands
+			}
+		}
+	}
+}
+
+#------------------------------------------------------------
+# EVENT 3: DALKEITH RESIGNED TO THE DOUGLASES (hidden)
+#------------------------------------------------------------
+#Sir John de Graham resigned the barony of Dalkeith to Sir William Douglas in 1341/42.
+country_event = {
+	id = vu_graham_lands.3
+	title = vu_graham_lands.3.t
+	desc = vu_graham_lands.3.desc
+	picture = vu_parliament_of_scotland_eventPicture
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = SCO
+		is_year = 1342
+		248 = { has_province_modifier = vu_graham_lands }
+	}
+	mean_time_to_happen = { months = 1 }
+
+	option = {
+		name = "OK"
+		248 = {
+			if = {
+				limit = { has_province_modifier = vu_graham_lands }
+				remove_province_modifier = vu_graham_lands
+			}
+		}
+	}
+}
+
+#------------------------------------------------------------
+# EVENT 4: LORD GRAHAM (c.1445)
+#------------------------------------------------------------
+#Patrick Graham of Kincardine sat in Parliament as Lord Graham from about 1445. Scotland may grant Kincardine as a
+#lairdship - Strathearn becomes Clan Graham's (CGR), Scotland's vu_lowland_lairdship, as on the 1444 start.
+#Fires only if Scotland holds Strathearn itself, or Clan Gilbert (GLB, a 1215-only tag that does not exist in 1444)
+#holds it as Scotland's subject - never takes land from a tag that exists in 1444.
+country_event = {
+	id = vu_graham_lands.4
+	title = vu_graham_lands.4.t
+	desc = vu_graham_lands.4.desc
+	picture = vu_scotland_lord_graham_eventPicture
+	fire_only_once = yes
+
+	trigger = {
+		tag = SCO
+		is_year = 1445
+		NOT = { exists = CGR }
+		is_at_war = no
+		8149 = {
+			OR = {
+				owned_by = ROOT
+				owner = {
+					tag = GLB
+					is_subject_of = ROOT
+				}
+			}
+		}
+	}
+	mean_time_to_happen = { months = 12 }
+
+	option = {
+		#Make him Lord Graham and grant Kincardine
+		name = vu_graham_lands.4.a
+		ai_chance = { factor = 100 }
+		custom_tooltip = vu_graham_lands.4.a.tt
+		8149 = {
+			add_core = CGR
+			cede_province = CGR
+		}
+		if = {
+			limit = { exists = CGR }
+			create_subject = {
+				subject_type = vu_lowland_lairdship
+				who = CGR
+			}
+			CGR = {
+				define_ruler = {
+					name = "Patrick"
+					dynasty = "Graham"
+					adm = 4
+					dip = 4
+					mil = 3
+				}
+			}
+		}
+		add_prestige = 10
+	}
+	option = {
+		#Keep Strathearn in the Crown's hand
+		name = vu_graham_lands.4.b
+		ai_chance = { factor = 0 }
+		add_legitimacy = 5
+		if = {
+			limit = { has_estate = estate_nobles }
+			add_estate_loyalty = {
+				estate = estate_nobles
+				loyalty = -10
+			}
+		}
+	}
+}
+
+#------------------------------------------------------------
+# EVENT 5: DUNDAFF (hidden)
+#------------------------------------------------------------
+#Sir David de Graham's grant of Dundaff in Strathcarron, confirmed by Alexander II on 23 October 1237.
+country_event = {
+	id = vu_graham_lands.5
+	title = vu_graham_lands.5.t
+	desc = vu_graham_lands.5.desc
+	picture = vu_parliament_of_scotland_eventPicture
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = SCO
+		is_year = 1237
+		NOT = { exists = CGR }
+		NOT = { 8148 = { has_province_modifier = vu_graham_lands } }
+	}
+	mean_time_to_happen = { months = 1 }
+
+	option = {
+		name = "OK"
+		8148 = {
+			add_permanent_province_modifier = {
+				name = vu_graham_lands
+				duration = -1
+			}
+		}
+	}
+}
+
+#------------------------------------------------------------
+# EVENT 6: KINCARDINE (hidden)
+#------------------------------------------------------------
+#Kincardine by Auchterarder, granted to Sir David de Graham by the Earl of Strathearn - 13th century, exact year unrecorded.
+country_event = {
+	id = vu_graham_lands.6
+	title = vu_graham_lands.6.t
+	desc = vu_graham_lands.6.desc
+	picture = vu_parliament_of_scotland_eventPicture
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = SCO
+		is_year = 1250
+		NOT = { exists = CGR }
+		NOT = { 8149 = { has_province_modifier = vu_graham_lands } }
+	}
+	mean_time_to_happen = { months = 1 }
+
+	option = {
+		name = "OK"
+		8149 = {
+			add_permanent_province_modifier = {
+				name = vu_graham_lands
+				duration = -1
+			}
+		}
+	}
+}
+
+#------------------------------------------------------------
+# EVENT 7: OLD MONTROSE (hidden)
+#------------------------------------------------------------
+#Old Montrose, exchanged with Robert I for Cardross in 1325.
+country_event = {
+	id = vu_graham_lands.7
+	title = vu_graham_lands.7.t
+	desc = vu_graham_lands.7.desc
+	picture = vu_parliament_of_scotland_eventPicture
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = SCO
+		is_year = 1325
+		NOT = { exists = CGR }
+		NOT = { 3139 = { has_province_modifier = vu_graham_lands } }
+	}
+	mean_time_to_happen = { months = 1 }
+
+	option = {
+		name = "OK"
+		3139 = {
+			add_permanent_province_modifier = {
+				name = vu_graham_lands
+				duration = -1
+			}
+		}
+	}
+}

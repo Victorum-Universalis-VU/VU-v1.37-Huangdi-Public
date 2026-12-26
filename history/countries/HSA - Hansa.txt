@@ -1,0 +1,73 @@
+#HSA - Lubeck
+government = republic
+add_government_reform = merchants_reform
+government_rank = 6
+mercantilism = 25
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+religion = catholic
+primary_culture = holsatian
+capital = 45 #Lübeck
+historical_friend = BRE #Bremen
+historical_friend = GOT #Gotland
+historical_friend = HAM #Hamburg
+historical_friend = KOL #Cologne
+historical_friend = RIG #Riga
+historical_friend = STD #Stralsund
+
+#History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Stadtrat"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+	create_alliance = BRE
+	create_alliance = GOT
+	create_alliance = HAM
+	create_alliance = KOL
+	create_alliance = STD
+	join_trade_league = BRE
+	join_trade_league = GOT
+	join_trade_league = HAM
+	join_trade_league = KOL
+	join_trade_league = STD
+}
+1444.1.1 = {
+	monarch = {
+		name = "Stadtrat"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+	create_alliance = BRE
+	create_alliance = BRU
+	create_alliance = DNZ
+	create_alliance = DRT
+	create_alliance = FCR
+	create_alliance = GOS
+	create_alliance = GOT
+	create_alliance = HAM
+	create_alliance = KOL
+	create_alliance = MND
+	create_alliance = PAD
+	create_alliance = STD
+	create_alliance = VIS
+	join_trade_league = BRE
+	join_trade_league = BRU
+	join_trade_league = DNZ
+	join_trade_league = DRT
+	join_trade_league = FCR
+	join_trade_league = GOS
+	join_trade_league = GOT
+	join_trade_league = HAM
+	join_trade_league = KOL
+	join_trade_league = MND
+	join_trade_league = PAD
+	join_trade_league = STD
+	join_trade_league = VIS
+}

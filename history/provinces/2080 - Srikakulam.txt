@@ -1,0 +1,33 @@
+#2080 - Srikakulam
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Srikakulam"
+is_city = yes
+
+#Province Culture
+culture = oriya
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = sugar
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ORI
+controller = ORI
+add_core = ORI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 5

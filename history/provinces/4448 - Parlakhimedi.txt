@@ -1,0 +1,41 @@
+#4448 - Parlakhimedi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Parlakhimedi"
+is_city = yes
+
+#Province Culture
+culture = savara
+
+#Province Religion
+religion = sarnaism
+
+#Province Trade Goods
+trade_goods = ebony
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Eastern Ganga dynasty (Anangabhima III) - VU 2026-10-28)
+owner = ORI
+controller = ORI
+add_core = ORI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = PRD
+	controller = PRD
+	add_core = PRD
+	remove_core = ORI
+}

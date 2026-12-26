@@ -1,0 +1,36 @@
+#8507 - Wavre
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Wavre"
+
+#Province Culture
+culture = ger_brabantian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIE
+controller = LIE
+add_core = LIE
+
+#Claimants
+add_core = BUR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 1

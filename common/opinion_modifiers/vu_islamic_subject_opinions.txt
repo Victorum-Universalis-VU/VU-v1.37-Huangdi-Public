@@ -1,0 +1,52 @@
+# Islamic Subject System - Opinion Modifiers - Panthera
+
+islamic_wilayah_ov_opinion = { opinion = 10 }
+islamic_wilayah_subj_opinion = { opinion = -10 }
+islamic_fief_ov_opinion = { opinion = 15 }
+islamic_fief_subj_opinion = { opinion = 10 }
+islamic_march_ov_opinion = { opinion = 25 }
+islamic_march_subj_opinion = { opinion = 25 }
+islamic_trib_ov_opinion = { opinion = 10 }
+islamic_trib_subj_opinion = { opinion = 0 }
+islamic_dhimmi_ov_opinion = { opinion = 0 }
+islamic_dhimmi_subj_opinion = { opinion = -15 }
+islamic_caliphate_ov_opinion = { opinion = 50 }
+islamic_caliphate_subj_opinion = { opinion = 50 }
+islamic_papacy_ov_opinion = { opinion = -50 }
+islamic_papacy_subj_opinion = { opinion = -100 }
+
+# Diplomatic Action Opinion Modifiers - Panthera
+vu_islamic_op_centralize_a4 = { opinion = -15 yearly_decay = 1 }
+vu_islamic_op_centralize_a3 = { opinion = -20 yearly_decay = 1 }
+vu_islamic_op_centralize_a2 = { opinion = -30 yearly_decay = 1.5 }
+vu_islamic_op_centralize_spam = { opinion = -35 yearly_decay = 2 }
+vu_islamic_op_decentralize = { opinion = 25 yearly_decay = 1.5 }
+vu_islamic_op_promote = { opinion = 25 yearly_decay = 1.5 }
+vu_islamic_op_promote_jealousy = { opinion = -10 yearly_decay = 2 }
+vu_islamic_op_demote = { opinion = -25 yearly_decay = 1.5 }
+vu_islamic_op_localize = { opinion = 15 yearly_decay = 1 }
+vu_islamic_op_revert_tor = { opinion = -15 yearly_decay = 1 }
+vu_islamic_op_designate_march = { opinion = 25 yearly_decay = 1.5 }
+vu_islamic_op_revoke_march = { opinion = -20 yearly_decay = 1 }
+vu_islamic_op_thiqah_revoke = { opinion = -40 yearly_decay = 2 }
+vu_islamic_op_muhasaba = { opinion = -20 yearly_decay = 2 }
+vu_islamic_op_jizya_raise = { opinion = -20 yearly_decay = 1.5 }
+vu_islamic_op_aman_confirm = { opinion = 20 yearly_decay = 1.5 }
+vu_islamic_op_ghazi_sponsor = { opinion = 15 yearly_decay = 1 }
+vu_islamic_op_ulama_mediation = { opinion = 20 yearly_decay = 1.5 }
+vu_islamic_op_khilat = { opinion = 15 yearly_decay = 1.5 }
+vu_islamic_op_imdad_relief = { opinion = 30 yearly_decay = 1.5 }
+vu_islamic_op_imdad_withhold = { opinion = -25 yearly_decay = 1.5 }
+
+# Covert Dawah Opinion Modifiers - Panthera
+vu_islamic_op_dawah_tolerate = { opinion = 15 yearly_decay = 1 }
+vu_islamic_op_dawah_expel = { opinion = -15 yearly_decay = 1.5 }
+vu_islamic_op_dawah_crackdown = { opinion = -50 yearly_decay = 2 }
+vu_islamic_op_buy_land = { opinion = -15 yearly_decay = 2 min = -60 }
+vu_islamic_op_caliphate_usurped = { opinion = -50 yearly_decay = 2 min = -200 }
+vu_islamic_op_papacy_subjugated = { opinion = -60 yearly_decay = 2 min = -200 }
+vu_islamic_op_dawah_letter_welcome = { opinion = 40 yearly_decay = 1.5 }
+vu_islamic_op_dawah_letter_torn = { opinion = -50 yearly_decay = 2 }
+vu_islamic_op_muslim_protected = { opinion = 25 yearly_decay = 1 }
+vu_islamic_op_muslim_threatened = { opinion = -25 yearly_decay = 1.5 }
+vu_islamic_op_muslim_refused = { opinion = -50 yearly_decay = 2 }

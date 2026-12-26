@@ -1,0 +1,38 @@
+#7180 - Zamboanga Sibugay
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ipil"
+is_city = yes
+
+#Province Culture
+culture = subanen #VU 2026-10-28: 1215 culture (1444: cebuano)
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SAB
+controller = SAB
+add_core = SAB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 1444 START (VU 2026-10-28: Subanen in 1215) =====
+1444.11.11 = {
+	culture = cebuano
+}

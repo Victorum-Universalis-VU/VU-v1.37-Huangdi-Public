@@ -1,0 +1,48 @@
+#7644 - Chemnitz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chemnitz"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOH
+controller = BOH
+add_core = BOH
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_16th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = WLB
+	controller = WLB
+	add_core = WLB
+	remove_core = BOH
+}

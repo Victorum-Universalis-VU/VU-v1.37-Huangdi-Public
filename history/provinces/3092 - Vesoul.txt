@@ -1,0 +1,42 @@
+#3092 - Vesoul
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vesoul"
+is_city = yes
+
+#Province Culture
+culture = burgundian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FDB
+controller = FDB
+add_core = FDB
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+    owner = BUR
+    controller = BUR
+    add_core = BUR
+}

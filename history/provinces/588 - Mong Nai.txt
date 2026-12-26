@@ -1,0 +1,36 @@
+#588 - Mong Nai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Nai"
+is_city = yes
+
+#Province Culture
+culture = shan
+
+#Province Religion
+religion = satsana_phi
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MNI
+controller = MNI
+add_core = MNI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1
+base_manpower = 1
+
+#Commerce
+center_of_trade = 1

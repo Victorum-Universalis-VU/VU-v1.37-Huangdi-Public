@@ -1,0 +1,35 @@
+#7480 - Woleu-Ntem
+
+#Woleu-Ntem
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oyem"
+is_city = yes
+
+#Province Culture
+culture = kongolese
+
+#Province Religion
+religion = mbuk #Fetishism
+
+#Province Trade Goods
+trade_goods = mercury		#Copper mines in the regions usually come with some mercury too
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TYO
+controller = TYO
+add_core = TYO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 4

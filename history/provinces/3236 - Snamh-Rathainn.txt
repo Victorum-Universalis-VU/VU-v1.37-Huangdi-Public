@@ -1,0 +1,37 @@
+#3236 - Snamh-Rathainn
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Snamh-Rathainn"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ECO
+controller = ECO
+add_core = ECO
+
+#Claimants
+add_core = ANI
+add_core = ENG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

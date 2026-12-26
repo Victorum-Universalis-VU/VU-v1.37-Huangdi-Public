@@ -1,0 +1,66 @@
+#TYE - Tyre
+government = monarchy
+add_government_reform = vu_tyrian_suffete_monarchy
+government_rank = 1 # Valid range: 1 (Duchy/Principality), 2 (Kingdom), 3 (Empire)
+
+technology_group = byzantine_tech_group
+unit_type = eastern
+primary_culture = phoenician
+religion = punic
+capital = 3934 # Tyre
+
+#History by DM
+1215.5.3 = {
+    # Geopolitical friction points in the Levant and Mediterranean theaters
+    historical_rival = MAM # Mamluks
+    historical_rival = BYZ # Byzantium
+    ##VU 2026-10-16: crusader reform REMOVED - TYE is not alive in 1215 (Tyre = Jerusalem royal domain; the Lordship of Tyre only from 1246). Kept releasable via its core (Modus)
+
+    # High Medieval Suffete / Monarch Era
+    monarch = {
+        name = "Hiram"
+        monarch_name = "Hiram III" # Safely isolates the core string name from its dynamic ordinal
+        dynasty = "Ahiram"
+        birth_date = 1175.1.1
+        adm = 5 # Masterful mercantile administrator
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Pygmalion"
+        monarch_name = "Pygmalion II"
+        dynasty = "Ahiram"
+        birth_date = 1198.6.14
+        claim = 100
+        adm = 4
+        dip = 5
+        mil = 3
+    }
+}
+
+#1444.1.1 = {
+#    # Geopolitical friction points verified for the 1444 campaign start
+#    historical_rival = MAM
+#    historical_rival = BYZ
+#
+#    # Renaissance / Campaign Start Era
+#    monarch = {
+#        name = "Eshbaal"
+#        monarch_name = "Eshbaal V"
+#        dynasty = "Ahiram"
+#        birth_date = 1405.3.22
+#        adm = 4
+#        dip = 4
+#        mil = 3
+#    }
+#    heir = {
+#        name = "Azemilcus"
+#        monarch_name = "Azemilcus I"
+#        dynasty = "Ahiram"
+#        birth_date = 1430.11.12
+#        claim = 95
+#        adm = 3
+#        dip = 5 # Skilled maritime diplomat
+#        mil = 3
+#    }
+#}

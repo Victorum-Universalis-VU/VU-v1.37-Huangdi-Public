@@ -1,0 +1,293 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_faction_window_bg"	
+		texturefile = "gfx//interface//vu_china_faction_bg.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_faction_arrow"	
+		texturefile = "gfx//interface//vu_china_faction_arrow.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_faction_circle_bg"	
+		texturefile = "gfx//interface//vu_china_faction_circle_bg.dds"
+		noOfFrames = 2
+	}
+
+	# Pirate factions
+
+	spriteType = {
+		name = "GFX_faction_pr_buccaneers"	
+		texturefile = "gfx//interface//pr_faction_buccaneers.tga"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_pr_buccaneers"	
+		texturefile = "gfx//interface//faction_purple_frame.tga"
+		transparencecheck = yes
+	}	
+	
+	spriteType = {
+		name = "GFX_faction_pr_smugglers"	
+		texturefile = "gfx//interface//pr_faction_smugglers.tga"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_pr_smugglers"	
+		texturefile = "gfx//interface//faction_blue_frame.tga"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_faction_pr_captains"	
+		texturefile = "gfx//interface//pr_faction_captains.tga"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_pr_captains"	
+		texturefile = "gfx//interface//faction_red_frame.tga"
+		transparencecheck = yes
+	}
+	
+
+	# Celestial Empire
+	spriteType = {
+		name = "GFX_faction_bg_temples"	
+		texturefile = "gfx//interface//faction_blue_frame.tga"
+		transparencecheck = yes
+	}	
+	spriteType = {
+		name = "GFX_faction_temples"	
+		texturefile = "gfx//interface//china_temple.tga"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_enuchs"	
+		texturefile = "gfx//interface//faction_purple_frame.tga"
+		transparencecheck = yes
+	}	
+	spriteType = {
+		name = "GFX_faction_enuchs"	
+		texturefile = "gfx//interface//china_eunuch.tga"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_bureaucrats"	
+		texturefile = "gfx//interface//faction_red_frame.tga"
+		transparencecheck = yes
+	}		
+	spriteType = {
+		name = "GFX_faction_bureaucrats"	
+		texturefile = "gfx//interface//china_bureaucrat.tga"
+	}
+	spriteType = {
+		name = "GFX_faction_enuchs"	
+		texturefile = "gfx//interface//china_eunuch.tga"
+	}
+	
+	# Celestial Empire - Sphinxy's Confucian schools
+	spriteType = {
+		name = "GFX_faction_bg_vu_confucian_principlism"
+		texturefile = "gfx//interface//faction_blue_frame.tga"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_faction_vu_confucian_principlism"
+		texturefile = "gfx//interface//factions//vu_sphinx_confucian_principlism.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_vu_confucian_idealism"
+		texturefile = "gfx//interface//faction_purple_frame.tga"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_faction_vu_confucian_idealism"
+		texturefile = "gfx//interface//factions//vu_confucian_idealism.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_vu_confucian_classicism"
+		texturefile = "gfx//interface//faction_red_frame.tga"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_faction_vu_confucian_classicism"
+		texturefile = "gfx//interface//factions//vu_confucian_classicism.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_vu_confucian_cultivationism"
+		texturefile = "gfx//interface//faction_purple_frame.tga"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_faction_vu_confucian_cultivationism"
+		texturefile = "gfx//interface//factions//vu_confucian_cultivationism.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_vu_confucian_realism"
+		texturefile = "gfx//interface//faction_red_frame.tga"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_faction_vu_confucian_realism"
+		texturefile = "gfx//interface//factions//vu_confucian_realism.dds"
+	}
+
+	# Merchant Republics
+	
+	spriteType = {
+		name = "GFX_faction_bg_mr_guilds"	
+		texturefile = "gfx//interface//faction_blue_frame.tga"
+		transparencecheck = yes
+	}	
+	spriteType = {
+		name = "GFX_faction_mr_guilds"	
+		texturefile = "gfx//interface//guilds_icon.tga"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_mr_traders"	
+		texturefile = "gfx//interface//faction_blue_frame.tga"
+		transparencecheck = yes
+	}	
+	spriteType = {
+		name = "GFX_faction_mr_traders"	
+		texturefile = "gfx//interface//traders_icon.tga"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_mr_aristocrats"	
+		texturefile = "gfx//interface//faction_blue_frame.tga"
+		transparencecheck = yes
+	}	
+	spriteType = {
+		name = "GFX_faction_mr_aristocrats"	
+		texturefile = "gfx//interface//aristocrats_icon.tga"
+	}
+	
+	# Revolutionary Republics
+	
+	spriteType = {
+		name = "GFX_faction_bg_rr_jacobins"	
+		texturefile = "gfx//interface//faction_blue_frame.tga"
+		transparencecheck = yes
+	}	
+	spriteType = {
+		name = "GFX_faction_rr_jacobins"	
+		texturefile = "gfx//interface//jacobins_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_rr_royalists"
+		texturefile = "gfx//interface//faction_purple_frame.tga"
+		transparencecheck = yes
+	}	
+	spriteType = {
+		name = "GFX_faction_rr_royalists"	
+		texturefile = "gfx//interface//imperials_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_bg_rr_girondists"	
+		texturefile = "gfx//interface//faction_red_frame.tga"
+		transparencecheck = yes
+	}	
+	spriteType = {
+		name = "GFX_faction_rr_girondists"	
+		texturefile = "gfx//interface//girondists_icon.tga"
+	}	
+
+	#GE
+	
+    spriteType = {
+        name = "GFX_faction_bg_VU_ultraquists"	
+        texturefile = "gfx//interface//faction_red_frame.tga"
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_faction_VU_ultraquists"	
+        texturefile = "gfx//interface//icon_catholic_reform_desire.dds"
+    }
+    spriteType = {
+        name = "GFX_faction_bg_VU_catholics"	
+        texturefile = "gfx//interface//faction_blue_frame.tga"
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_faction_VU_catholics"	
+        texturefile = "gfx//interface//papal_influence.dds"
+    }
+	
+	#USA
+	
+    spriteType = {
+        name = "GFX_faction_bg_VU_federalists"	
+        texturefile = "gfx//interface//faction_red_frame.tga"
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_faction_VU_federalists"	
+        texturefile = "gfx//interface//aristocrats_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_faction_bg_VU_republicans"	
+        texturefile = "gfx//interface//faction_blue_frame.tga"
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_faction_VU_republicans"	
+        texturefile = "gfx//interface//guilds_icon.dds"
+    }
+	
+	#Caucasus
+	
+	spriteType = {
+        name = "GFX_faction_bg_VU_orthodox"	
+        texturefile = "gfx//interface//faction_red_frame.tga"
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_faction_VU_orthodox"	
+        texturefile = "gfx//interface//VU_orthodox_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_faction_bg_VU_coptic"	
+        texturefile = "gfx//interface//faction_blue_frame.tga"
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_faction_VU_coptic"	
+        texturefile = "gfx//interface//VU_coptic_icon.dds"
+    }
+	spriteType = {
+        name = "GFX_faction_bg_VU_sunni"	
+        texturefile = "gfx//interface//faction_purple_frame.tga"
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_faction_VU_sunni"	
+        texturefile = "gfx//interface//VU_muslim_icon.dds"
+    }
+	
+	#Rome
+	
+	spriteType = {
+        name = "GFX_faction_bg_VU_Senate"	
+        texturefile = "gfx//interface//faction_red_frame.tga"
+        transparencecheck = yes
+    }
+	spriteType = {
+        name = "GFX_faction_VU_Senate"	
+        texturefile = "gfx//interface//VU_senate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_faction_bg_VU_Pentarchy"	
+        texturefile = "gfx//interface//faction_blue_frame.tga"
+        transparencecheck = yes
+    }
+	spriteType = {
+        name = "GFX_faction_VU_Pentarchy"	
+        texturefile = "gfx//interface//VU_pentarchy_icon.dds"
+    }
+	spriteType = {
+        name = "GFX_faction_bg_VU_Army"	
+        texturefile = "gfx//interface//faction_purple_frame.tga"
+        transparencecheck = yes
+    }
+	spriteType = {
+        name = "GFX_faction_VU_Army"	
+        texturefile = "gfx//interface//VU_army_icon.dds"
+    }
+}

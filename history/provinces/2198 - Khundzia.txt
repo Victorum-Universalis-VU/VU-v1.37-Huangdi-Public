@@ -1,0 +1,42 @@
+#2198 - Ichkeria
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Khunzakh"
+is_city = yes
+
+#Province Culture
+#culture = dagestani
+culture = avar
+
+#Province Religion
+religion = sunni	
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = DAG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 6
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AVR controller = AVR add_core = AVR add_local_autonomy = 60 }

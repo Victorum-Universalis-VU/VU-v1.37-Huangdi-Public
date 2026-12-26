@@ -1,0 +1,413 @@
+#VU update for Vasco Da Gama v1.37 by DM
+namespace = vu_triggered_modifier_events
+#
+##############################################################
+##############################################################
+####													  ####
+####    Triggered Modifiers performance upgrade    ####
+####													  ####
+##############################################################
+#############################################################################################################################################################################################
+# 1)
+#	It may be somewhat more complicated than used to, but it simplifies the options a lot, meaning less code, meaning smaller mess, it should be more convenient than doing it manually
+#	and it was made this way so that you can translate the triggered modifiers into this format as easily as possible.
+#
+#	Do keep in mind that there's no more 'Potential', and therefore you have to merge it with the 'Trigger'.
+#
+#############################################################################################################################################################################################
+# 2)
+#	Use the vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger scripted trigger for the trigger for the events, it needs a modifier and a trigger, please ignore the "error" of the trigger, it's a false flag.
+#	It should be able to handle most things on it's own meaning that you don't have to do much, but there are situations that require a bit more effort on your part to make work.
+#	add the trigger into "" marks.
+#
+#############################################################################################################################################################################################
+# 3)
+#	If you get an error saying "Quoted string longer than max length (512)", you just need to copy the contents of the vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger into a new scripted trigger, which
+#	may be in turn used inside vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger once more, going around the 512 character limit. This solution should be prefered to 4) in all situation where possible.
+#
+#	As an example and template in this situation use: vu_VDG_TRUST_ME_BRO_triggered_modifier_event_57_trigger
+#
+#############################################################################################################################################################################################
+# 4)
+#	For instances that require "" marks inside the trigger (like dynasty = "von Wittelsbach"), you need to copy the body of vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger into a brand new scripted trigger,
+#	which you should name accordingly (example below) Then you need replace the $trigger$ with your trigger, and $modifier$ with the modifier you desire.
+#
+#	This also may be used when the game's acting up and being pissy about some triggers not validating, causing the 'failed trigger validation' error. (usually caused by institutions)
+#
+#	I'm sorry it's a bit more complicated when this comes about, but PDX isn't the best at making functional programming languages, and therefore  many things that should logically work
+#	(like this and the 512 error), don't.
+#
+#	For example and template use: vu_VDG_TRUST_ME_BRO_triggered_modifier_event_103_trigger
+#
+#############################################################################################################################################################################################
+# 5)
+#	For the option, just re-use the same modifier you used in vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger, and add it into the vu_triggered_modifier_effect scripted effect, it handles the switching
+#	on it's own, no changes or nothing needed. If you come to any issues using it, please don't touch the thing itself, and inform me (VU) posthaste about the issue, so we can solve it.
+#
+#############################################################################################################################################################################################
+# 6)
+#	Notes to specific events:
+#
+#	57, 58, 59, 60, 71 & 110 all use the 3) system, as they were too long to fit within the vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger's 512 character limit
+#	6, 7, 103 & 104 all use the 4) system as the dynasties use "" marks
+#	20 21 & 43 use the 4) system as institutions cause 'failed trigger validation' errors in the error.log if done in the 2) way
+#
+#############################################################################################################################################################################################
+#
+#
+######################################################################################
+# Morocco modifiers, Updated by SF to VU 1.37 ToR, updated for Performance
+######################################################################################
+country_event = {
+    id = vu_triggered_modifier_events.6
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_event_6_trigger = yes
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = MOR_marinids
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = MOR_marinids
+        }
+    }
+}
+
+country_event = {
+    id = vu_triggered_modifier_events.7
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_event_7_trigger = yes
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = MOR_wattasids
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = MOR_wattasids
+        }
+    }
+}
+
+######################################################################################
+# SE subject triggered modifiers
+######################################################################################
+country_event = {
+    id = vu_triggered_modifier_events.24
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger = {
+            modifier = has_5_pirate_brotherhood_vassals_triggered_modifier
+            trigger = "                calc_true_if = {
+                    all_subject_country = {
+                        is_subject_of_type = vu_pirate_brotherhood_vassal
+                    }
+                    amount = 5
+                }"
+        }
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = has_5_pirate_brotherhood_vassals_triggered_modifier
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = has_5_pirate_brotherhood_vassals_triggered_modifier
+        }
+    }
+}
+
+######################################################################################
+# ME PER Modifiers
+######################################################################################
+country_event = {
+    id = vu_triggered_modifier_events.57
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger = {
+            modifier = persia_indian_hegemony_march_triggered_modifier
+            trigger = "vu_VDG_TRUST_ME_BRO_triggered_modifier_event_57_trigger = yes"
+        }
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = persia_indian_hegemony_march_triggered_modifier
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = persia_indian_hegemony_march_triggered_modifier
+        }
+    }
+}
+
+######################################################################################
+# ME MAY Modifier
+######################################################################################
+country_event = {
+    id = vu_triggered_modifier_events.63
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger = {
+            modifier = estate_maya_high_influence
+            trigger = "                religion = mesoamerican_religion
+                estate_influence = {
+                    estate = estate_maya
+                    influence = 100
+                }"
+        }
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = estate_maya_high_influence
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = estate_maya_high_influence
+        }
+    }
+}
+
+######################################################################################
+# ME BAV Modifiers
+######################################################################################
+country_event = {
+    id = vu_triggered_modifier_events.103
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_event_103_trigger = yes
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = bavaria_dynasty_wittelsbach_triggered_modifier
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = bavaria_dynasty_wittelsbach_triggered_modifier
+        }
+    }
+}
+
+country_event = {
+    id = vu_triggered_modifier_events.104
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_event_104_trigger = yes
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = bavaria_dynasty_welf_triggered_modifier
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = bavaria_dynasty_welf_triggered_modifier
+        }
+    }
+}
+
+######################################################################################
+# Hanseatic League Balancing
+######################################################################################
+country_event = {
+    id = vu_triggered_modifier_events.115
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_trigger = {
+            modifier = vu_hanseatic_domination
+            trigger = "                government = republic
+                is_in_trade_league = yes
+                any_core_province = {
+                    has_port = yes
+                }
+                OR = {
+                    tag = HSA
+                    is_in_trade_league_with = HSA
+                }
+                has_government_attribute = is_merchant_republic"
+        }
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = vu_hanseatic_domination
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = vu_hanseatic_domination
+        }
+    }
+}
+
+######################################################################################
+# From 00_triggered_modifiers
+######################################################################################
+#
+###########################################
+# Discovery of the East Indian trade route.
+###########################################
+######################################
+# Catholic control of Rome.
+######################################
+country_event = {
+    id = vu_triggered_modifier_events.159
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_event_159_trigger = yes
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = papal_subjugation
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = papal_subjugation
+        }
+    }
+}
+
+######################################
+# Italian - Submission to Emperor
+######################################
+######################################
+# Counter Revolution
+######################################
+######################################
+# Reaction
+######################################
+######################################
+# Crusader
+######################################
+######################################
+# Excommunication
+######################################
+##################################################
+# The Pentarchy
+##################################################
+##################################################
+# China modifiers
+##################################################
+country_event = {
+    id = vu_triggered_modifier_events.167
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_event_167_trigger = yes
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = waging_war_for_china
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = waging_war_for_china
+        }
+    }
+}
+
+##################################################
+# HRE modifiers
+##################################################
+######################################
+# The Golden Age of Piracy
+######################################
+######################################
+# The Great Peasants' War
+######################################
+######################################
+# Pope is in the empire
+######################################
+######################################
+# The Italian Wars
+######################################
+######################################
+# Defense of the Empire
+######################################
+country_event = {
+    id = vu_triggered_modifier_events.177
+    title = vu_triggered_modifier_events.title
+    desc = vu_triggered_modifier_events.desc
+    picture = CITY_VIEW_eventPicture
+    hidden = yes
+    mean_time_to_happen = { months = 1 }
+    trigger = {
+        vu_VDG_TRUST_ME_BRO_triggered_modifier_event_177_trigger = yes
+    }
+    immediate = {
+        vu_triggered_modifier_effect_desc = {
+            modifier = defense_of_the_empire_modifier
+        }
+    }
+    option = {
+        name = vu_triggered_modifier_events.option
+        vu_triggered_modifier_effect = {
+            modifier = defense_of_the_empire_modifier
+        }
+    }
+}
+
+######################################
+# Judaism Defensive Aspect
+######################################
+######################################
+# Government Reform Specific
+######################################

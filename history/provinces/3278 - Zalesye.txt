@@ -1,0 +1,36 @@
+#3278 - Zalesye
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gorodets"
+is_city = yes
+
+#Province Culture
+culture = muscovite 
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOS
+controller = MOS
+add_core = MOS
+
+#Claimants
+add_core = NZH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 2 

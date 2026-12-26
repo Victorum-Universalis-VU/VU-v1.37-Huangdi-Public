@@ -1,0 +1,33 @@
+#4765 - Mulhouse
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Colmar"
+is_city = yes
+
+#Province Culture
+culture = alsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALS
+controller = ALS
+add_core = ALS
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2

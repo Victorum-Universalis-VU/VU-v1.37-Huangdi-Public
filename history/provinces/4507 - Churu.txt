@@ -1,0 +1,33 @@
+#4507 - Churu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Churu"
+is_city = yes
+
+#Province Culture
+culture = panjabi
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JAN
+controller = JAN
+add_core = JAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

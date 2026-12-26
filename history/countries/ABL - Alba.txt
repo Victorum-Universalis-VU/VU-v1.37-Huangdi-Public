@@ -1,0 +1,81 @@
+#ABL - Alba
+government = monarchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = castillian
+capital = 8117 #Alba
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent seigneurial domain
+    # of Alba de Tormes, operating under your Lordship (Rank 1) layout standard.
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = S4L # Salamanca / Immediate localized municipal and judicial rival across the Tormes river
+    historical_rival = LON # León / Intensely competitive neighboring regional entity contesting boundary estates
+    historical_friend = CAS # Castile / Core protective crown anchor and sovereign dynastic ally
+
+    monarch = {
+        name = "Alfonso"
+        monarch_name = "Alfonso I"
+        dynasty = "de Alba"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable frontier captain securing the strategic fortified crossing over the Tormes river
+    }
+    heir = {
+        name = "Guterre"
+        monarch_name = "Guterre I"
+        dynasty = "de Alba"
+        birth_date = 1205.1.1
+        death_date = 1264.4.19
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Tormes River Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through local river valleys, lowlands, and march gaps
+        fire = 1
+        shock = 4 # High shock vanguard combat cavalry tactics officer seasoned by Leonese border actions
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Alba de Tormes has been elevated into a highly prestigious,
+    # powerful subject comtal peerage under the direct sovereign network of the Castilian Crown, held
+    # by the famous House of Alvarez de Toledo. Upgrading to the Subject County/Earldom layout standard:
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County / Earldom Tier
+
+    historical_rival = LON # Kingdom of León / Continuous localized municipal and jurisdictional competition
+    historical_friend = CAS # Castile / High-tier crown favorite and royal councillor alignment status preserved
+
+    monarch = {
+        name = "Fernan"
+        monarch_name = "Fernando I"
+        dynasty = "Alvarez de Toledo" # Historically the celebrated 1st Count of Alba de Tormes
+        birth_date = 1395.1.1
+        adm = 4 # Astute domestic manager who expanded comtal estate registries and fortified Alba Castle
+        dip = 4 # Shrewd high-stakes negotiator deeply active within volatile Castilian royal court politics
+        mil = 4 # Experienced field marshal commander veteran of major frontier and dynastic actions
+    }
+    heir = {
+        name = "Garcia"
+        monarch_name = "Garcia I"
+        dynasty = "Alvarez de Toledo"
+        birth_date = 1424.1.1
+        death_date = 1488.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

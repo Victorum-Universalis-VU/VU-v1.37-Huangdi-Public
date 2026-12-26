@@ -1,0 +1,49 @@
+#5161 - Corycus
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Corycus"
+is_city = yes
+
+#Province Culture
+culture = cilician
+
+#Province Religion
+religion = catholic			#At this point, the Kingdom of Cyprus had had control of the castle and surrounding area for over 80 years. Former Armenian kingdom merged all three branches of Christianity, and would have readily accepted catholicism. DE wiki says area was catholic, too
+
+#Province Trade Goods
+trade_goods = fish			#No strong evidence of other, other than an ancient mint, long abandoned
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CYP
+controller = CYP			#Kingdom of Cyprus got control in 1361
+add_core = CYP
+
+#Claimants
+add_core = RAM
+add_core = KAR
+add_core = CIL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = CIL controller = CIL add_core = CIL } # Cilicia territorial lands - By San Felipe
+1444.11.11 = { owner = CYP controller = CYP add_core = CYP } # Cyprus territorial lands - By San Felipe

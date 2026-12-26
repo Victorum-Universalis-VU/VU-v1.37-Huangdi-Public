@@ -1,0 +1,14 @@
+spriteTypes = {					
+	spriteType = {
+		name = "GFX_icon_vu_silesian_duke"
+		texturefile = "gfx/interface/subjects/icon_silesian_duke.dds"
+	}
+	spriteType = {
+		name = "GFX_diplomacy_leadvu_silesian_duke"
+		texturefile = "gfx/interface/subjects/icon_diplomacy_leadsilesian_duke.dds"
+	}
+	spriteType = {
+		name = "GFX_diplomacy_amvu_silesian_duke"
+		texturefile = "gfx/interface/subjects/icon_diplomacy_amsilesian_duke.dds"
+	}
+}

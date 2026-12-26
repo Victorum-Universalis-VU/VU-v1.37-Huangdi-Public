@@ -1,0 +1,38 @@
+#740 - Chanderi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chanderi"
+is_city = yes
+
+#Province Culture
+culture = malvi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = cloth #Chintz
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MLW
+controller = MLW
+add_core = MLW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 4
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes

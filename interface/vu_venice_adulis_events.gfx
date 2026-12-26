@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "DOGE_PALACE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_venice_adulis_events/DOGE_PALACE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "COPTIC_CITY_eventPicture"
+        texturefile = "gfx/event_pictures/vu_venice_adulis_events/COPTIC_CITY_eventPicture.dds"
+    }
+}

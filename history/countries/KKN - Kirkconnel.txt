@@ -1,0 +1,25 @@
+#KKN - Bishopric of Kirkconnell
+government = theocracy
+add_government_reform = church_of_scotland_bishopric_reform
+government_rank = 3 #Bishopric
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = lowland_scottish
+capital = 3020 #Kirkconnell (Dumfries / Nithsdale)
+
+#History by DM
+1215.1.1 = {
+    # 1215 Calibration: a diocesan bishopric of the Church of Scotland in Upper Nithsdale,
+    # under the protection and suzerainty of the Scottish Crown.
+    historical_friend = SCO # Kingdom of Scotland / sovereign protector
+
+    monarch = {
+        name = "Gilbert"
+        dynasty = "of Kirkconnell"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 4
+        mil = 1
+    }
+}

@@ -1,0 +1,6 @@
+# Colonization Menace & Native Preservation System - On Actions - Panthera
+# Hooks initial menace sampling when a colony is established - Panthera
+on_colony_established = {
+	vu_save_colony_origin_effect = yes
+	vu_sample_colony_menace_effect = yes
+}

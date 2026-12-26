@@ -1,0 +1,603 @@
+# Culture and religion versions of event pictures, pointing at the repainted 512x222 pictures
+spriteTypes = {
+	spriteType = {
+		name = "confucianism_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MERITOCRACY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IKKO_IKKI_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SUFFERING_CHINESE_VILLAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CHINESE_GENERAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/east_asian_COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_DEATH_OF_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_DEBATE_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/east_asian_COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/east_asian_COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_ELECTION_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CHINESE_GENERAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CHINESE_GENERAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_NEW_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SHOGUNATE_AUTHORITY_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_PLAGUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SUFFERING_CHINESE_VILLAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IKKO_IKKI_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_THEATRE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MERITOCRACY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IKKO_IKKI_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SUFFERING_CHINESE_VILLAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CHINESE_GENERAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_DEATH_OF_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_DEBATE_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/east_asian_COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/east_asian_COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_ELECTION_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CHINESE_GENERAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CHINESE_GENERAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_NEW_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SHOGUNATE_AUTHORITY_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_PLAGUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SUFFERING_CHINESE_VILLAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IKKO_IKKI_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NANBAN_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_THEATRE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MARCHING_PEASANTS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/STRELTSY_MARCHING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRIBUTE_TO_TATARS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ENTERING_MOSCOW_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ENTERING_MOSCOW_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_COLONIZATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PEASANTS_ON_STEPPES_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRINCE_AND_BOYARS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_DEBATE_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRINCE_AND_BOYARS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRINCE_AND_BOYARS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PEASANTS_ON_STEPPES_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_FARMING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PEASANTS_ON_STEPPES_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/STRELTSY_MARCHING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ICONS_IN_CHURCH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ICONS_IN_CHURCH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ORTHODOX_ICON_FLAG_eventPicture.dds"
+	}
+	spriteType = {
+		name = "hussite_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ADULT_BAPTISME_eventPicture.dds"
+	}
+	spriteType = {
+		name = "hussite_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ADULT_BAPTISME_eventPicture.dds"
+	}
+	spriteType = {
+		name = "hussite_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ADULT_BAPTISME_eventPicture.dds"
+	}
+	spriteType = {
+		name = "hussite_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/HUSSITE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "hussite_RELIGIOUS_WARS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/HUSSITE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "indiangfx_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/1_Brahmin_Estate__eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "latin_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BAD_POPE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "latin_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ITALIAN_wars_eventPicture.dds"
+	}
+	spriteType = {
+		name = "latin_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ITALIAN_wars_eventPicture.dds"
+	}
+	spriteType = {
+		name = "latin_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BAD_POPE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_ARTWORK_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_Conquest_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_INVENTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_SIEGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_SPY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_TOURNAMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "protestant_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/LUTHER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IKKO_IKKI_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SUFFERING_CHINESE_VILLAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SHOGUNATE_AUTHORITY_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_DEATH_OF_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_DEBATE_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SHOGUNATE_AUTHORITY_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/east_asian_COURT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_ELECTION_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MERITOCRACY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/URBANISATION_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SHOGUNATE_AUTHORITY_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_SEAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FIREARMS_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_NAVAL_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/WOKOU_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_NEW_HEIR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SHOGUNATE_AUTHORITY_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_PLAGUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SUFFERING_CHINESE_VILLAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IKKO_IKKI_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FIREARMS_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_THEATRE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NEO_CONFUCIANISM_INCIDENT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "south_slavic_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MARCHING_PEASANTS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "south_slavic_COLONIZATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PEASANTS_ON_STEPPES_eventPicture.dds"
+	}
+	spriteType = {
+		name = "south_slavic_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/ICONS_IN_CHURCH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "south_slavic_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MARCHING_PEASANTS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/INCA_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/INCA_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/INCA_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "tartar_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRIBUTE_TO_TATARS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "tengri_pagan_reformed_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CHINESE_GENERAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARIES_IN_FORMATION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_PAINTER_ARTIST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_STREET_SPEECH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "muslimgfx_WOUNDED_SOLDIERS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "latin_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BONFIRE_OF_THE_VANITIES_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_COLONIZATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRIBUTARY_FLEET_eventPicture.dds"
+	}
+	spriteType = {
+		name = "confucianism_NAVAL_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRIBUTARY_FLEET_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_COLONIZATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRIBUTARY_FLEET_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_asian_NAVAL_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRIBUTARY_FLEET_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_COLONIZATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRIBUTARY_FLEET_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SENGOKU_eventPicture.dds"
+	}
+	spriteType = {
+		name = "shinto_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SENGOKU_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NATIVES_HIGH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_DEBATE_REPUBLICAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/NATIVES_HIGH_eventPicture.dds"
+	}
+	spriteType = {
+		name = "southamericagfx_FEAST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUTH_AMERICAN_FESTIVAL_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/KREMLIN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/KREMLIN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MERCHANTS_IN_SIBERIA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_NATIVES_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MERCHANTS_IN_SIBERIA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/OPRICHINA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "east_slavic_ACCUSATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/OPRICHINA_eventPicture.dds"
+	}
+}

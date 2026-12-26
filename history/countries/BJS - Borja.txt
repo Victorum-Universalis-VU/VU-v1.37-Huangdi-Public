@@ -1,0 +1,124 @@
+#BJS - Borja
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = aragonese
+capital = 8109 #Borja
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR BJS
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Local aristocratic power struggles within the Kingdom of Aragon over land tenures
+    historical_rival = UGL #County of Urgell / Immediate regional noble competitor to the east
+    historical_rival = CAT #Catalonia / Coastal mercantile and noble factional friction
+    historical_friend = ARA #Kingdom of Aragon / The primary sovereign liege and protector
+
+    #Ruler: Pedro I (Early foundational lord anchoring the family's regional Aragonese estates)
+    monarch = {
+        name = "Pedro"
+        monarch_name = "Pedro I"
+        dynasty = "de Borja"
+        birth_date = 1174.4.15
+        adm = 3 #Focused on clearing regional trade paths and settling early comtal agricultural domains
+        dip = 3 #Maintained strict compliance pathways with the Crown of Aragon to expand holdings
+        mil = 4 #Capable frontier commander seasoned by localized castle and fortress skirmishes
+    }
+
+    #Queen Consort: Doña Sancha (Bringing crucial local high-nobility Aragonese family ties)
+    queen = {
+        country_of_origin = BJS
+        name = "Sancha"
+        dynasty = "de Borja"
+        birth_date = 1181.8.22
+        death_date = 1242.11.14
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+
+    #Heir: Gil (Groomed successor handling family estate boundaries and local registries)
+    heir = {
+        name = "Gil"
+        monarch_name = "Gil I"
+        dynasty = "de Borja"
+        birth_date = 1200.1.1
+        death_date = 1254.6.18
+        claim = 100
+        adm = 4 #Strong legalistic mind expanding local municipal estate parameters
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Pedro de Borja commanding the local castle vanguard forces
+    leader = {
+        name = "Pedro de Borja"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander specialized in defensive hill terrain actions
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned to deal with the explosive rise of the family's diplomatic and ecclesiastical networks
+    historical_rival = VAL #Kingdom of Valencia / Local administrative friction following regional shifts
+    historical_friend = PAP #The Papal States / Secure dynastic ties to the Roman curia via Alfonso de Borja
+
+    #Ruler: Alfonso I (Alfonso de Borja, the brilliant Cardinal and future Pope Callixtus III)
+    monarch = {
+        name = "Alfonso"
+        monarch_name = "Alfonso I"
+        dynasty = "de Borja"
+        birth_date = 1378.12.31
+        adm = 5 #Masterful jurist and diplomat who organized royal courts and papal compromise treaties
+        dip = 5 #Elite diplomatic operator whose massive clout elevated the house onto the global stage
+        mil = 2 #Favored backroom legal arbitration and grand financial networks over the sword
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH ECCLESIASTICAL ELECTIVE HOUSE DIRECTION]
+    queen = {
+        country_of_origin = BJS
+        name = "Isabel"
+        dynasty = "Noble Guild"
+        birth_date = 1400.1.1
+        death_date = 1460.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Rodrigo (The future legendary Pope Alexander VI, rising political powerhouse and cardinal)
+    heir = {
+        name = "Rodrigo"
+        monarch_name = "Rodrigo I"
+        dynasty = "de Borja"
+        birth_date = 1431.1.1
+        death_date = 1503.8.18
+        claim = 95
+        adm = 5 #Flawless administrator of immense wealth who completely modernized the family's domains
+        dip = 5 #Famed Machiavellian political strategist who rewrote the diplomatic landscapes of Europe
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Elite Condottiere captain contracted to protect the family's central estates
+    leader = {
+        name = "Borja Guard Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4 #Capable tactical officer trained to handle sudden urban and field skirmishes
+        siege = 2
+    }
+}

@@ -1,0 +1,36 @@
+#732 - Hamgyeong
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hamgyeong"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = muism
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = GOG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

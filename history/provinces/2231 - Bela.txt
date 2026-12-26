@@ -1,0 +1,47 @@
+#2231 - Bela
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bela"
+is_city = yes
+
+#Province Culture
+culture = baluchi
+
+#Province Religion
+religion = zoroastrian	#Last regions where strong zoroastrian communities could be found
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = AKA
+	controller = AKA
+	add_core = AKA
+}

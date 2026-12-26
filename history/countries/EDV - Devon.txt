@@ -1,0 +1,84 @@
+#EDV - Devon
+government = monarchy
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was west_country (accents are province modifiers now)
+add_accepted_culture = english
+religion = catholic
+capital = 7416 # Plymouth
+
+#History by DM
+1193.1.1 = {
+    # 1193 Threshold Calibration: Initialising the Earldom of Devon under the de Redvers line.
+    # Level 4 matches your master blueprint standard for comtal/earldom marcher structures.
+    add_government_reform = vu_eng_earldom_reform
+    government_rank = 4 # Earldom Tier
+
+    historical_rival = B0L # London / Local resistance to royal administrative overreach and centralization
+    historical_friend = ENG # Kingdom of England / Strategic southern crown defense layer
+
+    # Ruler: William de Redvers, 5th Earl of Devon (styled "de Vernon")
+    monarch = {
+        name = "William"
+        dynasty = "de Redvers"
+        birth_date = 1155.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+
+    # Heir slot left blank for the 1193 bookmark to prevent future birth date crash loops.
+
+    leader = {
+        name = "West Country Captain"
+        type = general
+        manuever = 4 # Superb operational navigation through rugged southwestern coasts, moors, and wetlands
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1200.1.1 = {
+    # TIMELINE SEPARATION PASS: Instantiating the birth of the legitimate male heir.
+    # The engine seamlessly introduces him to the national ledger at his exact birth timestamp.
+    heir = {
+        name = "Baldwin"
+        monarch_name = "Baldwin I" # Historically Baldwin de Redvers
+        dynasty = "de Redvers"
+        birth_date = 1200.1.1
+        death_date = 1245.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Successfully governed under the prominent Courtenay lineage.
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1193.
+    historical_rival = A8Y # York / Growing partisan factional friction as the Wars of the Roses approach
+    historical_friend = LCA # Lancaster / Core southwestern loyalist dynastic alignment partner
+
+    # Active historical Earl of Devon in November 1444: Thomas Courtenay
+    monarch = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "Courtenay"
+        birth_date = 1414.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 3
+        dip = 3
+        mil = 4 # Hardened marcher commander veteran of late French campaigns and fierce localized peerage feuds
+    }
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas II"
+        dynasty = "Courtenay"
+        birth_date = 1432.1.1
+        claim = 95
+        adm = 2
+        dip = 3
+        mil = 4
+    }
+}

@@ -1,0 +1,126 @@
+#UIB - Ui Briain
+government = monarchy
+add_government_reform = vu_irish_clan_reform
+government_rank = 1 #Clan
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = celtic_irish_culture
+historical_rival = ENG			             #England from suiciding by alliance with 4 Irish OPMs
+capital = 375	# Thomond
+fixed_capital = 375
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR UI BRIAIN (UIB)
+#==========================================================
+
+#---CHRONOLOGICAL RIVALRY LIFESPANS---
+
+1185.4.1 = { #King John lands in Ireland / Royalist fortresses aggressively choke border paths
+    historical_rival = ENG #Kingdom of England / Lordship of Ireland
+}
+
+1201.5.15 = { #Battle of the Shannon pasture boundaries / Cross-river cattle warfare with O'Connor
+    historical_rival = CNN #Kingdom of Connacht
+}
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    #---NOTE: TANISTRY IS CONFIGURED AS THE BASE REFORM AT THE TOP OF THE FILE---
+    government_rank = 8 #Kingdom
+
+    #Ruler: Donnchadh Cairbreach O'Brien, King of Thomond (Ui Briain Dynasty Head)
+    monarch = {
+        name = "Donnchadh I"
+        dynasty = "O'Brien"
+        birth_date = 1175.1.1
+        adm = 4 #Capable ruler who built Clonroad Palace and shrewdly navigated treaties
+        dip = 3
+        mil = 4 #Aggressive field commander who successfully defended the Shannon line
+    }
+
+    #Queen Consort: Sadhbh Ní Cinnéide (Princess of Ormond)
+    queen = {
+        country_of_origin = UIB #---INTEGRATED MECHANICAL ORIGIN TOKEN (Ui Briain)---
+        name = "Sadhbh"
+        dynasty = "O'Kennedy" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1180.1.1
+        death_date = 1240.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Conchobhar Ruadh O'Brien (The future King Conor 'of the Road of Roe')
+    heir = {
+        name = "Conchobhar"
+        monarch_name = "Conchobhar I"
+        dynasty = "O'Brien" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1202.1.1 #We have burger all - Prussia
+        death_date = 1268.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Veteran frontier commander who heavily targeted local Anglo-Norman settlements
+    }
+}
+
+
+#---LATER TIMELINE ADJUSTMENTS---
+
+1361.1.1 = { #Lionel of Antwerp lands in Dublin / Outbreak of total Gaelic Resurgence wars
+    remove_historical_rival = CNN
+    historical_rival = IRE #Anglo-Ireland / The Dublin Pale
+}
+
+1377.1.1 = { #Title compressed to a local independent marcher lordship / Tanistry stays intact
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 7 #Principality
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = IRE
+
+    #Ruler: Toirdhealbhach Bóg O'Brien, King of Munster (Terence 'The Soft')
+    monarch = {
+        name = "Toirdhealbhach I"
+        dynasty = "O'Brien"
+        birth_date = 1395.1.1
+        adm = 3
+        dip = 3
+        mil = 3 #Maintained a highly independent Gaelic state blocking English expansions
+    }
+
+    #Queen Consort: Catherine de Burgh (Daughter of the Lord of Clanricarde)
+    queen = {
+        country_of_origin = CLR #---INTEGRATED MECHANICAL ORIGIN TOKEN (Clanricarde)---
+        name = "Catherine"
+        dynasty = "Burke" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1408.1.1
+        death_date = 1465.1.1
+        female = yes
+        adm = 3
+        dip = 4 #Forged an essential inter-provincial western alliance against the Dublin crown
+        mil = 2
+    }
+
+    #Heir: Tadhg An Chomhaid O'Brien (The aggressive successor who forced the English to pay him black rent)
+    heir = {
+        name = "Tadhg"
+        monarch_name = "Tadhg I"
+        dynasty = "O'Brien" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1420.1.1
+        death_date = 1466.1.1
+        claim = 95
+        adm = 4
+        dip = 3
+        mil = 5 #Brilliant military mastermind who completely subdued the Earl of Desmond
+    }
+}

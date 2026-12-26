@@ -1,0 +1,25 @@
+# 9630 - PROV9630
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2067; reverts to Sphinxy's 1444 data below.
+
+owner = JLR
+controller = JLR
+add_core = JLR
+add_core = GUJ
+culture = rajput
+religion = hinduism
+capital = ""
+trade_goods = grain
+hre = no
+base_tax = 3
+base_production = 5
+base_manpower = 4
+is_city = yes
+
+1444.11.11 = {
+	owner = MER
+	controller = MER
+	add_core = MER
+	remove_core = GUJ
+	remove_core = JLR
+	culture = mewari
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,20 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism
+primary_culture = zhuang
+capital = 10001
+
+# VU 2026-12: SIG holds land at the 1215 start (vassal of SNG). Ruler is generated (no reliable name).
+1210.1.1 = {
+	monarch = {
+		name = "Quan"
+		dynasty = "Huang"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+1444.11.11 = { # VU 2026-12: back to the 1444 setup
+	religion = mahayana
+}

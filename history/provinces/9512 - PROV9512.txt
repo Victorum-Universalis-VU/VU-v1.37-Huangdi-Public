@@ -1,0 +1,24 @@
+# 9512 - PROV9512
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4470; reverts to Sphinxy's 1444 data below.
+
+owner = NGP
+controller = NGP
+add_core = NGP
+culture = jharkhandi
+religion = hinduism
+capital = ""
+trade_goods = copra
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	owner = KRI
+	controller = KRI
+	add_core = KRI
+	remove_core = NGP
+	culture = kharia
+	religion = sarnaism
+} # VU revert to 1444 (Sphinxy China)

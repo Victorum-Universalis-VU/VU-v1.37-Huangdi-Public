@@ -1,0 +1,34 @@
+#3532 - Central_Sugbu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tuanong"
+
+#Province Culture
+culture = cebuano
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = rice
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 50
+native_ferocity = 2
+native_hostileness = 9

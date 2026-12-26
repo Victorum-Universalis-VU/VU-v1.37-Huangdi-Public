@@ -1,0 +1,38 @@
+#AXR - Auxerre (County / vu_eue_county_reform)
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+technology_group = french_tech_group
+unit_type = western
+primary_culture = burgundian
+religion = catholic
+capital = 4392 #Auxerre (Auxerrois)
+
+#History by DM
+1215.5.3 = {
+	# Subject county under the French Crown (held by the House of Courtenay)
+	historical_friend = FRA #Kingdom of France - Capetian overlord
+	historical_rival = NEV #Nevers / neighbouring Nivernais competitor
+
+	monarch = {
+		name = "Pierre"
+		monarch_name = "Pierre II"
+		dynasty = "de Courtenay"
+		birth_date = 1155.1.1
+		death_date = 1219.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+	heir = {
+		name = "Robert"
+		monarch_name = "Robert I"
+		dynasty = "de Courtenay"
+		birth_date = 1195.1.1
+		death_date = 1239.1.1
+		claim = 100
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}

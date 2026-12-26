@@ -1,0 +1,48 @@
+#7820 - Tavas
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tavas"
+is_city = yes
+
+#Province Culture
+culture = turkish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = lumber		#Mountainous region, may be wool or olive oil too
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RUM
+controller = RUM
+add_core = RUM
+
+#Claimants
+add_core = MEN
+add_core = TKK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = TUR 
+	controller = TUR 
+	add_core = TUR
+	#Claimants
+	add_core = BYZ 
+} # Turkish territorial lands - By San Felipe

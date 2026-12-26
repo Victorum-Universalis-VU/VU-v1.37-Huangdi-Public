@@ -1,0 +1,97 @@
+#STC - Strathclyde
+government = monarchy
+primary_culture = lowland_scottish
+add_accepted_culture = celtic_highland_scottish_culture
+add_accepted_culture = gallgaidheil
+add_accepted_culture = celtic_welsh_culture
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+historical_rival = GWY
+historical_friend = SCO
+capital = 3019 # Strathclyde
+national_focus = MIL
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Strathclyde operates as a distinct, semi-autonomous
+    # southwestern Marcher clan lordship under the Scottish crown sphere.
+    # Matches 'vu_lowland_clan_reform' at Rank 1 from your master template definitions.
+    add_government_reform = vu_lowland_clan_reform
+    government_rank = 1 # Clan / Lordship Tier
+
+    historical_rival = CBD # Cumberland / Immediate English border march rival contesting Solway Firth tolls
+    historical_rival = GWY # Clan Galloway / Deep-seated regional blood feuds over western territory
+
+    monarch = {
+        name = "Walter"
+        monarch_name = "Walter I"
+        dynasty = "FitzAlan"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # High military skill reflecting their role as the Crown's southwestern shield
+    }
+    heir = {
+        name = "Alexander"
+        monarch_name = "Alexander I"
+        dynasty = "FitzAlan"
+        birth_date = 1214.1.1
+        death_date = 1283.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Clyde Valley Warden"
+        type = general
+        manuever = 4 # Superb operational movement through marshy lowlands and rugged dale bottlenecks
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CORRECTION: By 1444, Strathclyde is no longer a separate independent entity
+    # but the crown-integrated heartland of the High Stewards of Scotland (House of Stuart).
+    # To model an alternative or highly decentralized timeline scenario where it functions as an autonomous
+    # comtal Marcher entity breaking away from the center, it utilizes the subject comtal matrix layer:
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County / Earldom Tier
+
+    historical_rival = ENG # Kingdom of England / Persistent frontline defense to block northern English advances
+    historical_rival = GWY # Clan Galloway / Longstanding ancestral western marcher rivalry
+
+    monarch = {
+        name = "James"
+        monarch_name = "James I"
+        dynasty = "Stewart"
+        birth_date = 1406.10.16
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "James"
+        monarch_name = "James II"
+        dynasty = "Stewart"
+        birth_date = 1430.10.16
+        death_date = 1460.8.3
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    leader = {
+        name = "Strathclyde Clan Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+

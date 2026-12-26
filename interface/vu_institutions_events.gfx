@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "GLOBAL_TRADE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_institutions_events/GLOBAL_TRADE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "ENLIGHTENMENT_eventPicture"
+        texturefile = "gfx/event_pictures/vu_institutions_events/ENLIGHTENMENT_eventPicture.dds"
+    }
+}

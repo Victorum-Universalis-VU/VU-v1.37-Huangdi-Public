@@ -1,0 +1,42 @@
+#3326 - Qayagentli
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ketsh"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = dagestani
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = DAG
+add_core = LEK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = RUT controller = RUT add_core = RUT add_local_autonomy = 60 }

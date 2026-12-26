@@ -1,0 +1,1071 @@
+# ============================================================
+# VU - REPUBLICAN SUBJECT TYPES
+# Split out of 01_vu_subject_types.txt (forward declarations remain there).
+# Feudal / Merchantlist / Venetian / Genoese Republic + the commercial
+# tiers (Hamlet..Dominion) + the Swiss Cantons. Loads after 01 so these
+# full definitions override the forward-declaration stubs.
+# ============================================================
+
+#FEUDAL REPUBLIC
+vu_feudal_republic = {
+    copy_from = default
+
+    # Graphics:
+    sprite = GFX_icon_vu_feudal_republic
+    diplomacy_overlord_sprite = GFX_diplomacy_feudal_republic_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_feudal_republic_amvassal
+
+    # Properties:
+    takes_diplo_slot = no
+    transfer_trade_if_merchant_republic = yes
+    can_be_annexed = yes
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    forms_trade_companies = no
+    joins_overlords_wars = no
+    can_be_co_belligerented = yes
+    must_accept_cta_from_overlord = yes
+
+    liberty_desire_development_ratio = 0.25
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 1.0
+    forcelimit_to_overlord = 0.0333
+
+    relative_power_class = 1
+    should_quit_wars_on_activation = yes
+
+    restoration_cb = vu_restore_feudal_republic_cb
+
+    # Subject Interactions:
+    scutage = yes
+    place_relative_on_throne = no
+    sacrifice_ruler = no
+    sacrifice_heir = no
+    placate_rulers = yes
+    divert_trade = yes
+    embargo_rivals = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    seize_court_resources = yes
+    request_extra_levies = yes
+
+    # Modifiers:
+    modifier_subject = {
+        modifier = vu_feudalrepublic_subject
+    }
+    modifier_overlord = {
+        modifier = vu_feudalrepublic_overlord
+    }
+    modifier_overlord = {
+        modifier = vu_pirate_subject
+        trigger = {
+            has_government_attribute = is_pirate_republic_reform
+            overlord = {
+                has_government_attribute = pirate_vassal_bonus
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = GER_extra_prov_trade_power
+        trigger = {
+            overlord = {
+                has_estate_privilege = estate_burghers_GER_customs_union
+            }
+        }
+    }
+
+    overlord_opinion_modifier = is_feudal_republic
+    subject_opinion_modifier = is_feudal_republic
+}
+
+#MERCHANTLIST REPUBLIC
+vu_merchantlist_republic = {
+    copy_from = default
+
+    # Graphics:
+    sprite = GFX_icon_vu_merchantlist_republic
+    diplomacy_overlord_sprite = GFX_diplomacy_merchantlist_republic_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_merchantlist_republic_amvassal
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            AND = {
+                culture_group = latin
+                has_government_attribute = is_merchant_republic
+            }
+            # Custom Rule
+            has_government_attribute = can_create_merchantlist_republic_rule
+        }
+    }
+
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    max_government_rank = 6
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+
+    relative_power_class = 6
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = yes
+
+    can_fight = {
+    }
+    can_rival = {
+    }
+    can_ally = {
+        same_overlord = vu_merchantlist_republic
+    }
+    can_marry = {
+        same_overlord = vassal
+        same_overlord = vu_feudal_republic
+        same_overlord = vu_merchantlist_republic
+        same_overlord = vu_venetian_republic
+        same_overlord = vu_genoese_commercial_republic
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = merchantlist_republic_nation
+    }
+    modifier_subject = {
+        modifier = merchantlist_republic_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = MERCHANTLIST_REPUBLIC_IS_MERCHANT_REPUBLIC_TT
+                has_government_attribute = is_merchant_republic
+            }
+        }
+        modifier = merchantlist_republic_merchant_republic_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            capital_scope = {
+                custom_trigger_tooltip = {
+                    tooltip = MERCHANTLIST_REPUBLIC_HOME_NODE_HAS_MERCHANT_FROM_OVERLORD_TT
+                    has_merchant = FROM
+                }
+            }
+        }
+        modifier = merchantlist_republic_overlord_trading_modifier
+    }
+    modifier_subject = {
+        modifier = merchantlist_republic_seized_merchant_fleets_modifier
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = MERCHANTLIST_REPUBLIC_HAS_SEIZE_MERCHANT_FLEETS_TT
+                has_country_flag = merchantlist_republic_seize_merchant_fleets
+            }
+        }
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = merchantlist_republic_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            capital_scope = {
+                OR = {
+                    trade_share = {
+                        country = ROOT
+                        share = 50
+                    }
+                    custom_trigger_tooltip = {
+                        tooltip = MERCHANTLIST_REPUBLIC_HOME_NODE_OVERLORD_HAS_75_TRADE_POWER_TT
+                        trade_share = {
+                            country = FROM
+                            share = 75
+                        }
+                    }
+                }
+            }
+        }
+        modifier = merchantlist_republic_merchant_overlord_modifier
+    }
+    modifier_overlord = {
+        modifier = merchantlist_republic_seized_merchant_fleets_overlord_modifier
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = MERCHANTLIST_REPUBLIC_HAS_SEIZE_MERCHANT_FLEETS_TT
+                has_country_flag = merchantlist_republic_seize_merchant_fleets
+            }
+            NOT = { liberty_desire = 50 }
+        }
+    }
+
+    overlord_opinion_modifier = is_merchantlist_republic
+    subject_opinion_modifier = is_merchantlist_republic
+}
+
+#VENETIAN REPUBLIC
+vu_venetian_republic = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_venetian_republic
+    diplomacy_overlord_sprite = GFX_diplomacy_venetian_republic_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_venetian_republic_amvassal
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            AND = {
+                OR = {
+                    tag = VEN
+                    #culture_group = latin
+                }
+                has_government_attribute = is_merchant_republic
+            }
+            # Custom Rule
+            has_government_attribute = can_impose_venetian_republic_rules
+        }
+    }
+
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    max_government_rank = 6
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+
+    relative_power_class = 6
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = yes
+
+    can_fight = {
+    }
+    can_rival = {
+    }
+    can_ally = {
+        same_overlord = vu_venetian_republic
+    }
+    can_marry = {
+        same_overlord = vassal
+        same_overlord = vu_feudal_republic
+        same_overlord = vu_merchantlist_republic
+        same_overlord = vu_venetian_republic
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = venetian_republic_nation
+    }
+    modifier_subject = {
+        modifier = venetian_republic_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = VENETIAN_REPUBLIC_IS_MERCHANT_REPUBLIC_TT
+                has_government_attribute = is_merchant_republic
+            }
+        }
+        modifier = venetian_republic_merchant_republic_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            capital_scope = {
+                custom_trigger_tooltip = {
+                    tooltip = VENETIAN_REPUBLIC_HOME_NODE_HAS_MERCHANT_FROM_OVERLORD_TT
+                    has_merchant = FROM
+                }
+            }
+        }
+        modifier = venetian_republic_overlord_trading_modifier
+    }
+    modifier_subject = {
+        modifier = venetian_republic_seized_merchant_fleets_modifier
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = VENETIAN_REPUBLIC_HAS_SEIZE_MERCHANT_FLEETS_TT
+                has_country_flag = venetian_republic_seize_merchant_fleets
+            }
+        }
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = venetian_republic_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            capital_scope = {
+                OR = {
+                    trade_share = {
+                        country = ROOT
+                        share = 50
+                    }
+                    custom_trigger_tooltip = {
+                        tooltip = VENETIAN_REPUBLIC_HOME_NODE_OVERLORD_HAS_75_TRADE_POWER_TT
+                        trade_share = {
+                            country = FROM
+                            share = 75
+                        }
+                    }
+                }
+            }
+        }
+        modifier = venetian_republic_merchant_overlord_modifier
+    }
+    modifier_overlord = {
+        modifier = venetian_republic_seized_merchant_fleets_overlord_modifier
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = VENETIAN_REPUBLIC_HAS_SEIZE_MERCHANT_FLEETS_TT
+                has_country_flag = venetian_republic_seize_merchant_fleets
+            }
+            NOT = { liberty_desire = 50 }
+        }
+    }
+
+    overlord_opinion_modifier = is_venetian_republic
+    subject_opinion_modifier = is_venetian_republic
+}
+
+#GENOESE REPUBLIC
+vu_genoese_commercial_republic = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_genoese_commercial_republic
+    diplomacy_overlord_sprite = GFX_diplomacy_genoese_commercial_republic_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_genoese_commercial_republic_amvassal
+
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        OR = {
+            AND = {
+                OR = {
+                    tag = GEN
+                    #culture_group = latin
+                }
+                has_government_attribute = is_merchant_republic
+            }
+            # Custom Rule
+            has_government_attribute = can_impose_genoese_commercial_republic_rules
+        }
+    }
+
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_annexed = no
+
+    max_government_rank = 6
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+
+    relative_power_class = 6
+    diplomacy_view_class = 1
+
+    should_quit_wars_on_activation = yes
+
+    can_fight = {
+    }
+    can_rival = {
+    }
+    can_ally = {
+        same_overlord = vu_genoese_commercial_republic
+    }
+    can_marry = {
+        same_overlord = vassal
+        same_overlord = vu_feudal_republic
+        same_overlord = vu_merchantlist_republic
+        same_overlord = vu_genoese_commercial_republic
+    }
+
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+
+    # Modifiers:
+    modifier_subject = clear
+    modifier_subject = {
+        modifier = genoese_commercial_republic_nation
+    }
+    modifier_subject = {
+        modifier = genoese_commercial_republic_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = GENOESE_COMMERCIAL_REPUBLIC_IS_MERCHANT_REPUBLIC_TT
+                has_government_attribute = is_merchant_republic
+            }
+        }
+        modifier = genoese_commercial_republic_merchant_republic_modifier
+    }
+    modifier_subject = {
+        trigger = {
+            capital_scope = {
+                custom_trigger_tooltip = {
+                    tooltip = GENOESE_COMMERCIAL_REPUBLIC_HOME_NODE_HAS_MERCHANT_FROM_OVERLORD_TT
+                    has_merchant = FROM
+                }
+            }
+        }
+        modifier = genoese_commercial_republic_overlord_trading_modifier
+    }
+    modifier_subject = {
+        modifier = genoese_commercial_republic_seized_merchant_fleets_modifier
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = GENOESE_COMMERCIAL_REPUBLIC_HAS_SEIZE_MERCHANT_FLEETS_TT
+                has_country_flag = genoese_commercial_republic_seize_merchant_fleets
+            }
+        }
+    }
+
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = genoese_commercial_republic_overlord_modifier
+    }
+    modifier_overlord = {
+        trigger = {
+            capital_scope = {
+                OR = {
+                    trade_share = {
+                        country = ROOT
+                        share = 50
+                    }
+                    custom_trigger_tooltip = {
+                        tooltip = GENOESE_COMMERCIAL_REPUBLIC_HOME_NODE_OVERLORD_HAS_75_TRADE_POWER_TT
+                        trade_share = {
+                            country = FROM
+                            share = 75
+                        }
+                    }
+                }
+            }
+        }
+        modifier = genoese_commercial_republic_merchant_overlord_modifier
+    }
+    modifier_overlord = {
+        modifier = genoese_commercial_republic_seized_merchant_fleets_overlord_modifier
+        trigger = {
+            custom_trigger_tooltip = {
+                tooltip = GENOESE_COMMERCIAL_REPUBLIC_HAS_SEIZE_MERCHANT_FLEETS_TT
+                has_country_flag = genoese_commercial_republic_seize_merchant_fleets
+            }
+            NOT = { liberty_desire = 50 }
+        }
+    }
+
+    overlord_opinion_modifier = is_genoese_commercial_republic
+    subject_opinion_modifier = is_genoese_commercial_republic
+}
+
+#REPUBLIC SUBJECTS
+vu_commercial_outpost_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_commercial_outpost_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_commercial_outpost_subject_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_commercial_outpost_subject_amvassal
+
+    # Properties:
+    takes_diplo_slot = no
+    transfer_trade_power = yes
+    can_be_annexed = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+
+    relative_power_class = 6
+    diplomacy_view_class = 1
+
+    restoration_cb = cb_disloyal_commercial_outpost_subject
+
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+
+    # Modifiers:
+    modifier_subject = {
+        modifier = vu_commercial_outpost_subject
+    }
+    modifier_overlord = {
+        modifier = vu_commercial_outpost_subject
+    }
+    modifier_overlord = {
+        modifier = vu_pirate_subject
+        trigger = {
+            has_government_attribute = is_pirate_republic_reform
+            overlord = {
+                has_government_attribute = pirate_vassal_bonus
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = GER_extra_prov_trade_power
+        trigger = {
+            overlord = {
+                has_estate_privilege = estate_burghers_GER_customs_union
+            }
+        }
+    }
+
+    overlord_opinion_modifier = is_commercial_outpost_subject
+    subject_opinion_modifier = is_commercial_outpost_subject
+}
+
+vu_commercial_borough_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_commercial_borough_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_commercial_borough_subject_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_commercial_borough_subject_amvassal
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        has_government_attribute = vu_has_ToR_subjects
+    }
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+    relative_power_class = 6
+    diplomacy_view_class = 1
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+    # Modifiers:
+    modifier_subject = clear
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_commercial_borough_subject_overlord_modifier
+    }
+    overlord_opinion_modifier = is_commercial_borough_subject
+    subject_opinion_modifier = is_commercial_borough_subject
+}
+
+#SELF-GOVERNING CITY (Darth Modus, 2026-10-14) - the City of London (LDN).
+#A PERSONAL UNION in all but the shared ruler: EU4's personal union shares the overlord's monarch, which a
+#self-governing republic (Mayor, aldermen, commune) cannot do - so this copies the personal union's
+#autonomy (overlord cannot attack it, no power projection, extends trade range, union icons, union
+#opinion) and keeps has_overlords_ruler = no. NEVER integrated or annexed (Modus): every subject-converting
+#diplomatic action (115 of them, incl. the ToR rein-in/promote ladder) has
+#NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } } in is_visible.
+#Rank (fixed_rank 4) and reform (vu_rep_borough_reform: lock_level_when_selected, no normal conversion) are locked.
+vu_self_governing_city_subject = {
+    copy_from = default
+    sprite = GFX_court_union
+    diplomacy_overlord_sprite = GFX_diplomacy_leadunions
+    diplomacy_subject_sprite = GFX_diplomacy_inunion
+    is_potential_overlord = {
+        is_subject = no
+        has_government_attribute = vu_has_ToR_subjects
+    }
+    has_overlords_ruler = no
+    can_be_integrated = no #Modus: England can NEVER integrate or annex the City
+    can_be_annexed = no
+    overlord_can_attack = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    liberty_desire_negative_prestige = 1.0
+    military_focus = 0.66
+    relative_power_class = 1
+    should_quit_wars_on_activation = yes
+    overlord_opinion_modifier = in_union
+    subject_opinion_modifier = in_union
+}
+
+vu_commercial_settlement_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_commercial_settlement_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_commercial_settlement_subject_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_commercial_settlement_subject_amvassal
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        has_government_attribute = vu_has_ToR_subjects
+    }
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+    relative_power_class = 6
+    diplomacy_view_class = 1
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+    # Modifiers:
+    modifier_subject = clear
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_commercial_settlement_subject_overlord_modifier
+    }
+    overlord_opinion_modifier = is_commercial_settlement_subject
+    subject_opinion_modifier = is_commercial_settlement_subject
+}
+
+vu_commercial_village_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_commercial_village_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_commercial_village_subject_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_commercial_village_subject_amvassal
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        has_government_attribute = vu_has_ToR_subjects
+    }
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+    relative_power_class = 6
+    diplomacy_view_class = 1
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+    # Modifiers:
+    modifier_subject = clear
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = commercial_village_subject_overlord_modifier
+    }
+    overlord_opinion_modifier = is_commercial_village_subject
+    subject_opinion_modifier = is_commercial_village_subject
+}
+
+vu_commercial_town_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_commercial_town_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_commercial_town_subject_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_commercial_town_subject_amvassal
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        has_government_attribute = vu_has_ToR_subjects
+    }
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+    relative_power_class = 6
+    diplomacy_view_class = 1
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+    # Modifiers:
+    modifier_subject = clear
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = commercial_town_subject_overlord_modifier
+    }
+    overlord_opinion_modifier = is_commercial_town_subject
+    subject_opinion_modifier = is_commercial_town_subject
+}
+
+vu_commercial_city_state_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_commercial_city_state_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_commercial_city_state_subject_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_commercial_city_state_subject_amvassal
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        has_government_attribute = vu_has_ToR_subjects
+    }
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+    relative_power_class = 6
+    diplomacy_view_class = 1
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+    # Modifiers:
+    modifier_subject = clear
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = commercial_city_state_subject_overlord_modifier
+    }
+    overlord_opinion_modifier = is_commercial_city_state_subject
+    subject_opinion_modifier = is_commercial_city_state_subject
+}
+
+vu_commercial_metropolitan_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_commercial_metropolitan_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_commercial_metropolitan_subject_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_commercial_metropolitan_subject_amvassal
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        has_government_attribute = vu_has_ToR_subjects
+    }
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+    relative_power_class = 6
+    diplomacy_view_class = 1
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+    # Modifiers:
+    modifier_subject = clear
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = commercial_metropolitan_subject_overlord_modifier
+    }
+    overlord_opinion_modifier = is_commercial_metropolitan_subject
+    subject_opinion_modifier = is_commercial_metropolitan_subject
+}
+
+vu_commercial_capital_territory_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_commercial_capital_territory_subject
+    diplomacy_overlord_sprite = GFX_diplomacy_commercial_capital_territory_subject_leadvassal
+    diplomacy_subject_sprite = GFX_diplomacy_commercial_capital_territory_subject_amvassal
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        has_government_attribute = vu_has_ToR_subjects
+    }
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+    relative_power_class = 6
+    diplomacy_view_class = 1
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+    # Modifiers:
+    modifier_subject = clear
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = commercial_capital_territory_subject_overlord_modifier
+    }
+    overlord_opinion_modifier = is_commercial_capital_territory_subject
+    subject_opinion_modifier = is_commercial_capital_territory_subject
+}
+
+vu_rep_canton_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_autonomous_canton
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_vu_autonomous_canton
+    diplomacy_subject_sprite = GFX_icon_diplomacy_am_vu_autonomous_canton
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        government = republic
+        OR = {
+            tag = SWI
+            primary_culture = swiss
+        }
+    }
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+    relative_power_class = 6
+    diplomacy_view_class = 1
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+    # Modifiers:
+    modifier_subject = clear
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_rep_canton_subject_overlord_modifier
+    }
+    overlord_opinion_modifier = is_rep_canton_subject
+    subject_opinion_modifier = is_rep_canton_subject
+}
+
+vu_rep_swiss_great_canton_subject = {
+    copy_from = default
+    # Graphics:
+    sprite = GFX_icon_vu_autonomous_canton
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_vu_autonomous_canton
+    diplomacy_subject_sprite = GFX_icon_diplomacy_am_vu_autonomous_canton
+    # Triggers:
+    is_potential_overlord = {
+        is_subject = no
+        government = republic
+        OR = {
+            tag = SWI
+            primary_culture = swiss
+        }
+    }
+    # Properties:
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = no
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+    can_be_integrated = yes
+    can_be_annexed = no
+    cities_required_for_bonuses = 0
+    trust_on_start = 35
+    base_liberty_desire = -10
+    liberty_desire_development_ratio = 0.15
+    liberty_desire_same_dynasty = -5.0
+    liberty_desire_revolution = 0
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0167
+    relative_power_class = 6
+    diplomacy_view_class = 1
+    should_quit_wars_on_activation = yes
+    # Subject Interactions:
+    # (continuous)
+    scutage = yes
+    # (immediate)
+    seize_territory = yes
+    contribute_to_capital = yes
+    # Modifiers:
+    modifier_subject = clear
+    modifier_overlord = clear
+    modifier_overlord = {
+        modifier = vu_rep_swiss_great_canton_subject_overlord_modifier
+    }
+    overlord_opinion_modifier = is_rep_swiss_great_canton_subject
+    subject_opinion_modifier = is_rep_swiss_great_canton_subject
+}

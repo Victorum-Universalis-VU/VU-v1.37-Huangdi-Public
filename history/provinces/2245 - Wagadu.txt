@@ -1,0 +1,45 @@
+#2245 - Wagadu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Dia"
+
+#Province Culture
+culture = soninke 
+
+#Province Religion
+religion = maa_ngala #Fetishism
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZAF
+controller = ZAF
+add_core = ZAF
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 40
+native_ferocity = 4
+native_hostileness = 9
+
+# 1215 local representation, not a claim of fixed historical borders.
+1215.5.3 = { owner = X7T controller = X7T add_core = X7T remove_core = ZAF }
+
+1444.11.11 = { owner = ZAF controller = ZAF remove_core = X7T add_core = ZAF } # Restore the existing 1444 setup.

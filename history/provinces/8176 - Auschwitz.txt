@@ -1,0 +1,47 @@
+#8176 - Auschwitz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Frauenstadt"
+is_city = yes
+
+#Province Culture
+culture = schlesian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OPL
+controller = OPL
+add_core = OPL
+
+#Claimants
+add_core = POL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = ASC
+	controller = ASC
+	remove_core = OPL
+	remove_core = POL
+	add_core = ASC
+}

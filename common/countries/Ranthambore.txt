@@ -1,0 +1,48 @@
+#RTB - Ranthambore
+#VU 2026-10-28 - India 1215 tag.
+
+graphical_culture = indiangfx
+
+color = { 150 90 40 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	indian_footsoldier
+	indian_archers
+	indian_arquebusier
+	sikh_hit_and_run
+	indian_rifle
+	tipu_sultan_rocket
+}
+
+monarch_names = {
+	"Balhana #0" = 40
+	"Prahlada #0" = 40
+	"Viranarayana #0" = 40
+	"Vagbhata #0" = 20
+	"Jaitrasimha #0" = 20
+	"Hammira #0" = 20
+	"Govindaraja #0" = 20
+	"Rana #0" = 20
+	"Vira #0" = 20
+	"Chahada #0" = 20
+}
+
+leader_names = {
+	Chauhan Chahamana Hada Deora Songara Khichi Nirvan Bhadauria Sonigara Rathore Bhati Parihar Tomar Kachhwaha Gaur Panwar Sisodia Jhala Solanki Baghel
+}
+
+ship_names = {
+	"Ganga" "Yamuna" "Narmada" "Godavari" "Krishna" "Kaveri" "Tapti" "Mahanadi" "Lakshmi" "Saraswati" "Durga" "Garuda" "Varuna" "Indra" "Surya" "Chandra" "Vishnu" "Shiva" "Kumari" "Nandi"
+}

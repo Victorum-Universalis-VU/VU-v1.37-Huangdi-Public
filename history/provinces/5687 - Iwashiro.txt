@@ -1,0 +1,33 @@
+#5687 - Iwashino
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Iwashiro"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ASN
+controller = ASN
+add_core = ASN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1

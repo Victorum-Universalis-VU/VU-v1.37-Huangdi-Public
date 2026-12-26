@@ -1,0 +1,105 @@
+namespace = vu_atlantic
+
+# Rediscovery of the Atlantic islands for 1215 starts (in a 1444 start they are already known, so these never fire).
+# Timed by diplomatic technology, not by date: Canaries ~dip tech 10 (1310), Madeira ~18 (1414), Azores ~19 (1427).
+
+# The Canary Islands (Lancelotto Malocello c.1312, Portuguese voyages 1336, Castilian conquest from 1402)
+country_event = {
+	id = vu_atlantic.1
+	title = vu_atlantic.1.t
+	desc = vu_atlantic.1.d
+	picture = EXPLORERS_eventPicture
+
+	trigger = {
+		dip_tech = 10
+		OR = {
+			technology_group = portuguese_tech_group
+			technology_group = spanish_tech_group
+			technology_group = italian_tech_group
+		}
+		any_owned_province = {
+			has_port = yes
+			OR = {
+				region = iberia_region
+				region = italy_region
+			}
+		}
+		NOT = { 366 = { has_discovered = ROOT } }
+	}
+
+	mean_time_to_happen = {
+		months = 240
+		modifier = { factor = 0.5 OR = { tag = GEN tag = POR } }
+		modifier = { factor = 0.75 tag = CAS }
+		modifier = { factor = 0.75 dip_tech = 14 }
+	}
+
+	option = {
+		name = vu_atlantic.1.a
+		canary_islands = { discover_country = ROOT }
+	}
+}
+
+# Madeira (Joao Goncalves Zarco and Tristao Vaz Teixeira, 1418-1420)
+country_event = {
+	id = vu_atlantic.2
+	title = vu_atlantic.2.t
+	desc = vu_atlantic.2.d
+	picture = EXPLORERS_eventPicture
+
+	trigger = {
+		dip_tech = 18
+		OR = {
+			technology_group = portuguese_tech_group
+			technology_group = spanish_tech_group
+		}
+		any_owned_province = {
+			has_port = yes
+			region = iberia_region
+		}
+		366 = { has_discovered = ROOT }
+		NOT = { 368 = { has_discovered = ROOT } }
+	}
+
+	mean_time_to_happen = {
+		months = 120
+		modifier = { factor = 0.5 tag = POR }
+	}
+
+	option = {
+		name = vu_atlantic.2.a
+		madeira_islands = { discover_country = ROOT }
+	}
+}
+
+# The Azores (Diogo de Silves, 1427)
+country_event = {
+	id = vu_atlantic.3
+	title = vu_atlantic.3.t
+	desc = vu_atlantic.3.d
+	picture = EXPLORERS_eventPicture
+
+	trigger = {
+		dip_tech = 19
+		OR = {
+			technology_group = portuguese_tech_group
+			technology_group = spanish_tech_group
+		}
+		any_owned_province = {
+			has_port = yes
+			region = iberia_region
+		}
+		368 = { has_discovered = ROOT }
+		NOT = { 367 = { has_discovered = ROOT } }
+	}
+
+	mean_time_to_happen = {
+		months = 120
+		modifier = { factor = 0.5 tag = POR }
+	}
+
+	option = {
+		name = vu_atlantic.3.a
+		azores_islands = { discover_country = ROOT }
+	}
+}

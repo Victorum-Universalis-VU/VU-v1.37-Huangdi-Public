@@ -1,0 +1,15 @@
+#PGE - Prague
+government = theocracy
+add_government_reform = church_of_bohemia_bishopric_reform
+government_rank = 3 # Bishopric
+primary_culture = czech
+religion = catholic
+capital = 3405 # Hradcanske
+#technology_group = eastern
+technology_group = bohemian_tech_group
+unit_type = western
+
+# Ondrej was elected in 1214 and consecrated in November 1215.
+1215.5.3 = {
+    monarch = { name = "Ondrej" adm = 3 dip = 3 mil = 2 }
+}

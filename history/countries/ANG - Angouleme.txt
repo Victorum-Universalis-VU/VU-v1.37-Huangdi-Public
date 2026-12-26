@@ -1,0 +1,124 @@
+#ANG - Angouleme 
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 4387 #Angouleme / Aquitaine-Poitou Border Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR ANG
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Highly volatile front lines between Capetian expansion and Plantagenet holdings
+    historical_rival = LMG #Vicomté de Limoges / Competing border marcher friction
+    historical_rival = PRE #Comté de Périgord / Regional neighbor and strategic rival
+    historical_friend = ENG #Kingdom of England / Crucial sovereign alliance via Isabella of Angoulême
+
+    #Ruler: Aymer I (Count of Angoulême, a pivotal political figure in Anglo-French warfare)
+    monarch = {
+        name = "Aymer"
+        monarch_name = "Aymer I"
+        dynasty = "Taillefer"
+        birth_date = 1160.1.1
+        adm = 3 #Balanced administrator managing a highly militarised frontier lordship
+        dip = 4 #Shrewd dynastic marriage broker who wed his daughter to King John of England
+        mil = 3 #Relied heavily on formidable valley fortifications and defensive pacts
+    }
+
+    #Queen Consort: Alix de Courtenay (Capetian royal lineage grounding the house's prestige)
+    queen = {
+        country_of_origin = FRA
+        name = "Alix"
+        dynasty = "de Courtenay"
+        birth_date = 1165.4.12
+        death_date = 1218.2.12
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Isabella (Queen Consort of England, keeping Angoulême securely in the spotlight)
+    heir = {
+        name = "Isabella"
+        monarch_name = "Isabella I"
+        dynasty = "Taillefer"
+        birth_date = 1188.5.15
+        death_date = 1246.6.4
+        claim = 100
+        adm = 3
+        dip = 5 #Masterful high-stakes diplomat who aggressively protected her hereditary lands
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Aymer Taillefer commanding local border defensive garrisons against Capetian incursions
+    leader = {
+        name = "Aymer Taillefer"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician well-versed in sudden, localized march skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned closer to the French royal crown system during the late Hundred Years' War
+    historical_rival = ENG #Kingdom of England / Direct combat focus to expel Plantagenet forces
+    historical_friend = FRA #Kingdom of France / Strong alignment with the Valois liege lord
+
+    #Ruler: Jean I (Jean d'Orléans, Count of Angoulême, "The Good," recently freed from long captivity)
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "Valois-Orléans"
+        birth_date = 1399.6.26
+        adm = 4 #Astute financial planner focused on rebuilding his heavily war-torn domains
+        dip = 4 #Respected, cultured prince who maintained vital networks across Valois courts
+        mil = 3 #Experienced soldier who fought alongside Joan of Arc's military campaigns
+    }
+
+    #Queen Consort: Marguerite de Rohan (Bringing vital support from Breton high-nobility lines)
+    queen = {
+        country_of_origin = FRA
+        name = "Marguerite"
+        dynasty = "de Rohan"
+        birth_date = 1420.1.1
+        death_date = 1496.5.20
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Charles (The future count and father of King Francis I of France, a vital young link)
+    heir = {
+        name = "Charles"
+        monarch_name = "Charles I"
+        dynasty = "Valois-Orléans"
+        birth_date = 1435.10.15
+        death_date = 1496.1.1
+        claim = 95
+        adm = 4 #Cultured Renaissance manager who turned Angoulême into a thriving literary court
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Jean d'Orléans commissioned personally to field elite heavy cavalry forces for the crown
+    leader = {
+        name = "Jean d'Angouleme"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander experienced in hard-fought French theater skirmishing
+        siege = 2
+    }
+}

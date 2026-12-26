@@ -1,0 +1,954 @@
+# Mass State Building Menu & Confirmation Events
+namespace = vu_mass_building
+
+# Main Category Menu
+country_event = {
+	id = vu_mass_building.1
+	title = vu_mass_building.1.t
+	desc = vu_mass_building.1.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			vu_mass_build_clear_selection = yes
+			clr_country_flag = vu_mb_cat_infra
+			clr_country_flag = vu_mb_cat_gov
+			clr_country_flag = vu_mb_cat_econ
+			clr_country_flag = vu_mb_cat_relig
+			clr_country_flag = vu_mb_cat_health
+			clr_country_flag = vu_mb_cat_mil
+			clr_country_flag = vu_mb_cat_nav
+			clr_country_flag = vu_mb_cat_manu
+			clr_country_flag = vu_mb_demolish_frontier
+			clr_country_flag = vu_mb_demolish_conquered
+			clr_country_flag = vu_mb_demolish_stated
+			vu_mb_scan_categories = yes
+		}
+	}
+
+	# 1. Infrastructure & Water
+	option = {
+		name = vu_mass_building.1.opt_infra
+		trigger = { has_country_flag = vu_mb_open_infra }
+		hidden_effect = {
+			set_country_flag = vu_mb_cat_infra
+			country_event = { id = vu_mass_building.2 }
+		}
+	}
+
+	# 2. Government & Communications
+	option = {
+		name = vu_mass_building.1.opt_gov
+		trigger = { has_country_flag = vu_mb_open_gov }
+		hidden_effect = {
+			set_country_flag = vu_mb_cat_gov
+			country_event = { id = vu_mass_building.3 }
+		}
+	}
+
+	# 3. Economy, Trade & Education
+	option = {
+		name = vu_mass_building.1.opt_econ
+		trigger = { has_country_flag = vu_mb_open_econ }
+		hidden_effect = {
+			set_country_flag = vu_mb_cat_econ
+			country_event = { id = vu_mass_building.4 }
+		}
+	}
+
+	# 4. Religion & Culture
+	option = {
+		name = vu_mass_building.1.opt_relig
+		trigger = { has_country_flag = vu_mb_open_relig }
+		hidden_effect = {
+			set_country_flag = vu_mb_cat_relig
+			country_event = { id = vu_mass_building.5 }
+		}
+	}
+
+	# 5. Health & Sanitation
+	option = {
+		name = vu_mass_building.1.opt_health
+		trigger = { has_country_flag = vu_mb_open_health }
+		hidden_effect = {
+			set_country_flag = vu_mb_cat_health
+			country_event = { id = vu_mass_building.6 }
+		}
+	}
+
+	# 6. Military
+	option = {
+		name = vu_mass_building.1.opt_mil
+		trigger = { has_country_flag = vu_mb_open_mil }
+		hidden_effect = {
+			set_country_flag = vu_mb_cat_mil
+			country_event = { id = vu_mass_building.7 }
+		}
+	}
+
+	# 7. Naval
+	option = {
+		name = vu_mass_building.1.opt_nav
+		trigger = { has_country_flag = vu_mb_open_nav }
+		hidden_effect = {
+			set_country_flag = vu_mb_cat_nav
+			country_event = { id = vu_mass_building.8 }
+		}
+	}
+
+	# 8. Manufactories & Special Buildings
+	option = {
+		name = vu_mb_target_cat_manu
+		trigger = { has_country_flag = vu_mb_open_manu }
+		hidden_effect = {
+			set_country_flag = vu_mb_cat_manu
+			country_event = { id = vu_mass_building.18 }
+		}
+	}
+
+	# 8. Demolition Tools (own provinces only)
+	option = {
+		name = vu_mass_building.1.opt_demolish
+		trigger = {
+			NOT = { has_country_flag = vu_mb_mode_single_subject }
+			NOT = { has_country_flag = vu_mb_mode_all_subjects }
+			any_owned_province = {
+				vu_has_any_removable_building = yes
+			}
+		}
+		hidden_effect = {
+			country_event = { id = vu_mass_building.9 }
+		}
+	}
+
+	# 9. Build in Subject Provinces (opens paginated subject selector)
+	option = {
+		name = vu_mass_building.1.opt_subjects
+		trigger = {
+			num_of_subjects = 1
+		}
+		hidden_effect = {
+			set_variable = { which = vu_mb_subj_page_start value = 0 }
+			country_event = { id = vu_mass_building.20 }
+		}
+	}
+
+	# 10. Switch back to Your Own Provinces (when in subject mode)
+	option = {
+		name = vu_mass_building.1.opt_self
+		trigger = {
+			OR = {
+				has_country_flag = vu_mb_mode_single_subject
+				has_country_flag = vu_mb_mode_all_subjects
+			}
+		}
+		hidden_effect = {
+			clr_country_flag = vu_mb_mode_single_subject
+			clr_country_flag = vu_mb_mode_all_subjects
+			country_event = { id = vu_mass_building.1 }
+		}
+	}
+
+	# Close
+	option = {
+		name = vu_mass_building.close
+		vu_mass_build_clear_all = yes
+	}
+}
+
+# Category 1: Infrastructure & Water
+country_event = {
+	id = vu_mass_building.2
+	title = vu_mass_building.2.t
+	desc = vu_mass_building.cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_mb_scan_infra = yes }
+	}
+
+	option = { name = auto_builds_park_title trigger = { has_country_flag = vu_mb_can_park } hidden_effect = { set_country_flag = vu_mb_sel_park country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_road_system_title trigger = { has_country_flag = vu_mb_can_road_system } hidden_effect = { set_country_flag = vu_mb_sel_road_system country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_canal_system_title trigger = { has_country_flag = vu_mb_can_canal_system } hidden_effect = { set_country_flag = vu_mb_sel_canal_system country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_railway_system_title trigger = { has_country_flag = vu_mb_can_railway_system } hidden_effect = { set_country_flag = vu_mb_sel_railway_system country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_well_title trigger = { has_country_flag = vu_mb_can_well } hidden_effect = { set_country_flag = vu_mb_sel_well country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_aqueduct_title trigger = { has_country_flag = vu_mb_can_aqueduct } hidden_effect = { set_country_flag = vu_mb_sel_aqueduct country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_distillery_title trigger = { has_country_flag = vu_mb_can_distillery } hidden_effect = { set_country_flag = vu_mb_sel_distillery country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_pump_house_title trigger = { has_country_flag = vu_mb_can_pump_house } hidden_effect = { set_country_flag = vu_mb_sel_pump_house country_event = { id = vu_mass_building.100 } } }
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Category 2: Government & Communications
+country_event = {
+	id = vu_mass_building.3
+	title = vu_mass_building.3.t
+	desc = vu_mass_building.cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_mb_scan_gov = yes }
+	}
+
+	option = { name = auto_builds_hall_title trigger = { has_country_flag = vu_mb_can_hall } hidden_effect = { set_country_flag = vu_mb_sel_hall country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_town_hall_title trigger = { has_country_flag = vu_mb_can_town_hall } hidden_effect = { set_country_flag = vu_mb_sel_town_hall country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_city_hall_title trigger = { has_country_flag = vu_mb_can_city_hall } hidden_effect = { set_country_flag = vu_mb_sel_city_hall country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_courthouse_title trigger = { has_country_flag = vu_mb_can_courthouse } hidden_effect = { set_country_flag = vu_mb_sel_courthouse country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_pigeon_shed_title trigger = { has_country_flag = vu_mb_can_pigeon_shed } hidden_effect = { set_country_flag = vu_mb_sel_pigeon_shed country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_relay_stations_title trigger = { has_country_flag = vu_mb_can_relay_stations } hidden_effect = { set_country_flag = vu_mb_sel_relay_stations country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_telephone_exchange_title trigger = { has_country_flag = vu_mb_can_telephone_exchange } hidden_effect = { set_country_flag = vu_mb_sel_telephone_exchange country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_fire_office_title trigger = { has_country_flag = vu_mb_can_fire_office } hidden_effect = { set_country_flag = vu_mb_sel_fire_office country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_guard_house_title trigger = { has_country_flag = vu_mb_can_guard_house } hidden_effect = { set_country_flag = vu_mb_sel_guard_house country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_custom_house_title trigger = { has_country_flag = vu_mb_can_custom_house } hidden_effect = { set_country_flag = vu_mb_sel_custom_house country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_stamp_office_title trigger = { has_country_flag = vu_mb_can_stamp_office } hidden_effect = { set_country_flag = vu_mb_sel_stamp_office country_event = { id = vu_mass_building.100 } } }
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Category 3: Economy, Trade & Education
+country_event = {
+	id = vu_mass_building.4
+	title = vu_mass_building.4.t
+	desc = vu_mass_building.cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_mb_scan_econ = yes }
+	}
+
+	option = { name = auto_builds_workshop_title trigger = { has_country_flag = vu_mb_can_workshop } hidden_effect = { set_country_flag = vu_mb_sel_workshop country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_counting_house_title trigger = { has_country_flag = vu_mb_can_counting_house } hidden_effect = { set_country_flag = vu_mb_sel_counting_house country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_factory_title trigger = { has_country_flag = vu_mb_can_factory } hidden_effect = { set_country_flag = vu_mb_sel_factory country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_marketplace_title trigger = { has_country_flag = vu_mb_can_marketplace } hidden_effect = { set_country_flag = vu_mb_sel_marketplace country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_trade_depot_title trigger = { has_country_flag = vu_mb_can_trade_depot } hidden_effect = { set_country_flag = vu_mb_sel_trade_depot country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_corporative_headquarters_title trigger = { has_country_flag = vu_mb_can_corporative_headquarters } hidden_effect = { set_country_flag = vu_mb_sel_corporative_headquarters country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_library_title trigger = { has_country_flag = vu_mb_can_library } hidden_effect = { set_country_flag = vu_mb_sel_library country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_school_title trigger = { has_country_flag = vu_mb_can_school } hidden_effect = { set_country_flag = vu_mb_sel_school country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_university_title trigger = { has_country_flag = vu_mb_can_university } hidden_effect = { set_country_flag = vu_mb_sel_university country_event = { id = vu_mass_building.100 } } }
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Category 4: Religion & Culture
+country_event = {
+	id = vu_mass_building.5
+	title = vu_mass_building.5.t
+	desc = vu_mass_building.cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_mb_scan_relig = yes }
+	}
+
+	option = { name = auto_builds_temple_title trigger = { has_country_flag = vu_mb_can_temple } hidden_effect = { set_country_flag = vu_mb_sel_temple country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_cathedral_title trigger = { has_country_flag = vu_mb_can_cathedral } hidden_effect = { set_country_flag = vu_mb_sel_cathedral country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_grand_cathedral_title trigger = { has_country_flag = vu_mb_can_grand_cathedral } hidden_effect = { set_country_flag = vu_mb_sel_grand_cathedral country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_wrestling_title trigger = { has_country_flag = vu_mb_can_wrestling } hidden_effect = { set_country_flag = vu_mb_sel_wrestling country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_theatrics_title trigger = { has_country_flag = vu_mb_can_theatrics } hidden_effect = { set_country_flag = vu_mb_sel_theatrics country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_operatics_title trigger = { has_country_flag = vu_mb_can_operatics } hidden_effect = { set_country_flag = vu_mb_sel_operatics country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_cinema_title trigger = { has_country_flag = vu_mb_can_cinema } hidden_effect = { set_country_flag = vu_mb_sel_cinema country_event = { id = vu_mass_building.100 } } }
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Category 5: Health & Sanitation
+country_event = {
+	id = vu_mass_building.6
+	title = vu_mass_building.6.t
+	desc = vu_mass_building.cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_mb_scan_health = yes }
+	}
+
+	option = { name = auto_builds_apothecary_title trigger = { has_country_flag = vu_mb_can_apothecary } hidden_effect = { set_country_flag = vu_mb_sel_apothecary country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_barber_title trigger = { has_country_flag = vu_mb_can_barber } hidden_effect = { set_country_flag = vu_mb_sel_barber country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_cesspit_title trigger = { has_country_flag = vu_mb_can_cesspit } hidden_effect = { set_country_flag = vu_mb_sel_cesspit country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_bath_house_title trigger = { has_country_flag = vu_mb_can_bath_house } hidden_effect = { set_country_flag = vu_mb_sel_bath_house country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_sewer_system_title trigger = { has_country_flag = vu_mb_can_sewer_system } hidden_effect = { set_country_flag = vu_mb_sel_sewer_system country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_latrines_title trigger = { has_country_flag = vu_mb_can_latrines } hidden_effect = { set_country_flag = vu_mb_sel_latrines country_event = { id = vu_mass_building.100 } } }
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Category 6: Military
+country_event = {
+	id = vu_mass_building.7
+	title = vu_mass_building.7.t
+	desc = vu_mass_building.cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_mb_scan_mil = yes }
+	}
+
+	option = { name = auto_builds_barracks_title trigger = { has_country_flag = vu_mb_can_barracks } hidden_effect = { set_country_flag = vu_mb_sel_barracks country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_training_fields_title trigger = { has_country_flag = vu_mb_can_training_fields } hidden_effect = { set_country_flag = vu_mb_sel_training_fields country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_regimental_camp_title trigger = { has_country_flag = vu_mb_can_regimental_camp } hidden_effect = { set_country_flag = vu_mb_sel_regimental_camp country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_conscription_center_title trigger = { has_country_flag = vu_mb_can_conscription_center } hidden_effect = { set_country_flag = vu_mb_sel_conscription_center country_event = { id = vu_mass_building.100 } } }
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Category 7: Naval
+country_event = {
+	id = vu_mass_building.8
+	title = vu_mass_building.8.t
+	desc = vu_mass_building.cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_mb_scan_nav = yes }
+	}
+
+	option = { name = auto_builds_dock_title trigger = { has_country_flag = vu_mb_can_dock } hidden_effect = { set_country_flag = vu_mb_sel_dock country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_drydock_title trigger = { has_country_flag = vu_mb_can_drydock } hidden_effect = { set_country_flag = vu_mb_sel_drydock country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_shipyard_title trigger = { has_country_flag = vu_mb_can_shipyard } hidden_effect = { set_country_flag = vu_mb_sel_shipyard country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_grand_shipyard_title trigger = { has_country_flag = vu_mb_can_grand_shipyard } hidden_effect = { set_country_flag = vu_mb_sel_grand_shipyard country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_naval_base_title trigger = { has_country_flag = vu_mb_can_naval_base } hidden_effect = { set_country_flag = vu_mb_sel_naval_base country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_naval_arsenal_title trigger = { has_country_flag = vu_mb_can_naval_arsenal } hidden_effect = { set_country_flag = vu_mb_sel_naval_arsenal country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_coastal_artillery_title trigger = { has_country_flag = vu_mb_can_coastal_artillery } hidden_effect = { set_country_flag = vu_mb_sel_coastal_artillery country_event = { id = vu_mass_building.100 } } }
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Category 8: Demolition Scope Selection
+country_event = {
+	id = vu_mass_building.9
+	title = vu_mass_building.9.t
+	desc = vu_mass_building.9.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			vu_mass_build_clear_selection = yes
+			clr_country_flag = vu_mb_demolish_frontier
+			clr_country_flag = vu_mb_demolish_conquered
+			clr_country_flag = vu_mb_demolish_stated
+		}
+	}
+
+	option = {
+		name = destroy_frontier_buildings_title
+		trigger = {
+			any_owned_province = {
+				is_territory = yes
+				is_territorial_core = ROOT
+				is_owned_by_trade_company = no
+				vu_has_any_removable_building = yes
+			}
+		}
+		hidden_effect = {
+			set_country_flag = vu_mb_demolish_frontier
+			country_event = { id = vu_mass_building.10 }
+		}
+	}
+
+	option = {
+		name = destroy_conquered_buildings_title
+		trigger = {
+			any_owned_province = {
+				NOT = { is_core = ROOT }
+				vu_has_any_removable_building = yes
+			}
+		}
+		hidden_effect = {
+			set_country_flag = vu_mb_demolish_conquered
+			country_event = { id = vu_mass_building.10 }
+		}
+	}
+
+	option = {
+		name = destroy_stated_buildings_title
+		trigger = {
+			any_owned_province = {
+				is_state = yes
+				is_core = ROOT
+				vu_has_any_removable_building = yes
+			}
+		}
+		hidden_effect = {
+			set_country_flag = vu_mb_demolish_stated
+			country_event = { id = vu_mass_building.10 }
+		}
+	}
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Demolition Target Menu (All vs Category vs Specific Building)
+country_event = {
+	id = vu_mass_building.10
+	title = vu_mass_building.10.t
+	desc = vu_mass_building.10.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			vu_mass_build_clear_selection = yes
+		}
+	}
+
+	option = {
+		name = vu_mass_building.10.opt_all
+		hidden_effect = {
+			set_country_flag = vu_mb_demolish_all
+			country_event = { id = vu_mass_building.101 }
+		}
+	}
+
+	option = {
+		name = vu_mass_building.1.opt_infra
+		trigger = {
+			OR = {
+				vu_can_mass_demolish_building = { building = park }
+				vu_can_mass_demolish_building = { building = road_system }
+				vu_can_mass_demolish_building = { building = canal_system }
+				vu_can_mass_demolish_building = { building = railway_system }
+				vu_can_mass_demolish_building = { building = well }
+				vu_can_mass_demolish_building = { building = aqueduct }
+				vu_can_mass_demolish_building = { building = distillery }
+				vu_can_mass_demolish_building = { building = pump_house }
+			}
+		}
+		hidden_effect = { country_event = { id = vu_mass_building.11 } }
+	}
+
+	option = {
+		name = vu_mass_building.1.opt_gov
+		trigger = {
+			OR = {
+				vu_can_mass_demolish_building = { building = hall }
+				vu_can_mass_demolish_building = { building = town_hall }
+				vu_can_mass_demolish_building = { building = city_hall }
+				vu_can_mass_demolish_building = { building = courthouse }
+				vu_can_mass_demolish_building = { building = pigeon_shed }
+				vu_can_mass_demolish_building = { building = relay_stations }
+				vu_can_mass_demolish_building = { building = telephone_exchange }
+				vu_can_mass_demolish_building = { building = fire_office }
+				vu_can_mass_demolish_building = { building = guard_house }
+				vu_can_mass_demolish_building = { building = custom_house }
+				vu_can_mass_demolish_building = { building = stamp_office }
+			}
+		}
+		hidden_effect = { country_event = { id = vu_mass_building.12 } }
+	}
+
+	option = {
+		name = vu_mass_building.1.opt_econ
+		trigger = {
+			OR = {
+				vu_can_mass_demolish_building = { building = workshop }
+				vu_can_mass_demolish_building = { building = counting_house }
+				vu_can_mass_demolish_building = { building = factory }
+				vu_can_mass_demolish_building = { building = marketplace }
+				vu_can_mass_demolish_building = { building = trade_depot }
+				vu_can_mass_demolish_building = { building = corporative_headquarters }
+				vu_can_mass_demolish_building = { building = library }
+				vu_can_mass_demolish_building = { building = school }
+				vu_can_mass_demolish_building = { building = university }
+			}
+		}
+		hidden_effect = { country_event = { id = vu_mass_building.13 } }
+	}
+
+	option = {
+		name = vu_mass_building.1.opt_relig
+		trigger = {
+			OR = {
+				vu_can_mass_demolish_building = { building = temple }
+				vu_can_mass_demolish_building = { building = cathedral }
+				vu_can_mass_demolish_building = { building = grand_cathedral }
+				vu_can_mass_demolish_building = { building = wrestling }
+				vu_can_mass_demolish_building = { building = theatrics }
+				vu_can_mass_demolish_building = { building = operatics }
+				vu_can_mass_demolish_building = { building = cinema }
+			}
+		}
+		hidden_effect = { country_event = { id = vu_mass_building.14 } }
+	}
+
+	option = {
+		name = vu_mass_building.1.opt_health
+		trigger = {
+			OR = {
+				vu_can_mass_demolish_building = { building = apothecary }
+				vu_can_mass_demolish_building = { building = barber }
+				vu_can_mass_demolish_building = { building = cesspit }
+				vu_can_mass_demolish_building = { building = bath_house }
+				vu_can_mass_demolish_building = { building = sewer_system }
+				vu_can_mass_demolish_building = { building = latrines }
+			}
+		}
+		hidden_effect = { country_event = { id = vu_mass_building.15 } }
+	}
+
+	option = {
+		name = vu_mass_building.1.opt_mil
+		trigger = {
+			OR = {
+				vu_can_mass_demolish_building = { building = barracks }
+				vu_can_mass_demolish_building = { building = training_fields }
+				vu_can_mass_demolish_building = { building = regimental_camp }
+				vu_can_mass_demolish_building = { building = conscription_center }
+			}
+		}
+		hidden_effect = { country_event = { id = vu_mass_building.16 } }
+	}
+
+	option = {
+		name = vu_mass_building.1.opt_nav
+		trigger = {
+			OR = {
+				vu_can_mass_demolish_building = { building = dock }
+				vu_can_mass_demolish_building = { building = drydock }
+				vu_can_mass_demolish_building = { building = shipyard }
+				vu_can_mass_demolish_building = { building = grand_shipyard }
+				vu_can_mass_demolish_building = { building = naval_base }
+				vu_can_mass_demolish_building = { building = naval_arsenal }
+				vu_can_mass_demolish_building = { building = coastal_artillery }
+			}
+		}
+		hidden_effect = { country_event = { id = vu_mass_building.17 } }
+	}
+
+	option = {
+		name = vu_mb_target_cat_manu
+		trigger = {
+			OR = {
+				vu_can_mass_demolish_building = { building = wharf }
+				vu_can_mass_demolish_building = { building = weapons }
+				vu_can_mass_demolish_building = { building = textile }
+				vu_can_mass_demolish_building = { building = plantations }
+				vu_can_mass_demolish_building = { building = tradecompany }
+				vu_can_mass_demolish_building = { building = farm_estate }
+				vu_can_mass_demolish_building = { building = mills }
+				vu_can_mass_demolish_building = { building = furnace }
+				vu_can_mass_demolish_building = { building = soldier_households }
+				vu_can_mass_demolish_building = { building = ramparts }
+				vu_can_mass_demolish_building = { building = impressment_offices }
+				vu_can_mass_demolish_building = { building = state_house }
+			}
+		}
+		hidden_effect = {
+			country_event = { id = vu_mass_building.19 }
+		}
+	}
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.9 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Selective Demolition: Infrastructure & Water
+country_event = {
+	id = vu_mass_building.11
+	title = vu_mass_building.11.t
+	desc = vu_mass_building.demolish_cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+
+	option = { name = vu_mass_building.demolish_cat_all hidden_effect = { set_country_flag = vu_mb_demolish_cat_infra country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_park trigger = { vu_can_mass_demolish_building = { building = park } } hidden_effect = { set_country_flag = vu_mb_sel_park country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_road_system trigger = { vu_can_mass_demolish_building = { building = road_system } } hidden_effect = { set_country_flag = vu_mb_sel_road_system country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_canal_system trigger = { vu_can_mass_demolish_building = { building = canal_system } } hidden_effect = { set_country_flag = vu_mb_sel_canal_system country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_railway_system trigger = { vu_can_mass_demolish_building = { building = railway_system } } hidden_effect = { set_country_flag = vu_mb_sel_railway_system country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_well trigger = { vu_can_mass_demolish_building = { building = well } } hidden_effect = { set_country_flag = vu_mb_sel_well country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_aqueduct trigger = { vu_can_mass_demolish_building = { building = aqueduct } } hidden_effect = { set_country_flag = vu_mb_sel_aqueduct country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_distillery trigger = { vu_can_mass_demolish_building = { building = distillery } } hidden_effect = { set_country_flag = vu_mb_sel_distillery country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_pump_house trigger = { vu_can_mass_demolish_building = { building = pump_house } } hidden_effect = { set_country_flag = vu_mb_sel_pump_house country_event = { id = vu_mass_building.101 } } }
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.10 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Selective Demolition: Government & Communications
+country_event = {
+	id = vu_mass_building.12
+	title = vu_mass_building.12.t
+	desc = vu_mass_building.demolish_cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+
+	option = { name = vu_mass_building.demolish_cat_all hidden_effect = { set_country_flag = vu_mb_demolish_cat_gov country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_hall trigger = { vu_can_mass_demolish_building = { building = hall } } hidden_effect = { set_country_flag = vu_mb_sel_hall country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_town_hall trigger = { vu_can_mass_demolish_building = { building = town_hall } } hidden_effect = { set_country_flag = vu_mb_sel_town_hall country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_city_hall trigger = { vu_can_mass_demolish_building = { building = city_hall } } hidden_effect = { set_country_flag = vu_mb_sel_city_hall country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_courthouse trigger = { vu_can_mass_demolish_building = { building = courthouse } } hidden_effect = { set_country_flag = vu_mb_sel_courthouse country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_pigeon_shed trigger = { vu_can_mass_demolish_building = { building = pigeon_shed } } hidden_effect = { set_country_flag = vu_mb_sel_pigeon_shed country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_relay_stations trigger = { vu_can_mass_demolish_building = { building = relay_stations } } hidden_effect = { set_country_flag = vu_mb_sel_relay_stations country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_telephone_exchange trigger = { vu_can_mass_demolish_building = { building = telephone_exchange } } hidden_effect = { set_country_flag = vu_mb_sel_telephone_exchange country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_fire_office trigger = { vu_can_mass_demolish_building = { building = fire_office } } hidden_effect = { set_country_flag = vu_mb_sel_fire_office country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_guard_house trigger = { vu_can_mass_demolish_building = { building = guard_house } } hidden_effect = { set_country_flag = vu_mb_sel_guard_house country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_custom_house trigger = { vu_can_mass_demolish_building = { building = custom_house } } hidden_effect = { set_country_flag = vu_mb_sel_custom_house country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_stamp_office trigger = { vu_can_mass_demolish_building = { building = stamp_office } } hidden_effect = { set_country_flag = vu_mb_sel_stamp_office country_event = { id = vu_mass_building.101 } } }
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.10 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Selective Demolition: Economy, Trade & Education
+country_event = {
+	id = vu_mass_building.13
+	title = vu_mass_building.13.t
+	desc = vu_mass_building.demolish_cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+
+	option = { name = vu_mass_building.demolish_cat_all hidden_effect = { set_country_flag = vu_mb_demolish_cat_econ country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_workshop trigger = { vu_can_mass_demolish_building = { building = workshop } } hidden_effect = { set_country_flag = vu_mb_sel_workshop country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_counting_house trigger = { vu_can_mass_demolish_building = { building = counting_house } } hidden_effect = { set_country_flag = vu_mb_sel_counting_house country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_factory trigger = { vu_can_mass_demolish_building = { building = factory } } hidden_effect = { set_country_flag = vu_mb_sel_factory country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_marketplace trigger = { vu_can_mass_demolish_building = { building = marketplace } } hidden_effect = { set_country_flag = vu_mb_sel_marketplace country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_trade_depot trigger = { vu_can_mass_demolish_building = { building = trade_depot } } hidden_effect = { set_country_flag = vu_mb_sel_trade_depot country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_corporative_headquarters trigger = { vu_can_mass_demolish_building = { building = corporative_headquarters } } hidden_effect = { set_country_flag = vu_mb_sel_corporative_headquarters country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_library trigger = { vu_can_mass_demolish_building = { building = library } } hidden_effect = { set_country_flag = vu_mb_sel_library country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_school trigger = { vu_can_mass_demolish_building = { building = school } } hidden_effect = { set_country_flag = vu_mb_sel_school country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_university trigger = { vu_can_mass_demolish_building = { building = university } } hidden_effect = { set_country_flag = vu_mb_sel_university country_event = { id = vu_mass_building.101 } } }
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.10 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Selective Demolition: Religion & Culture
+country_event = {
+	id = vu_mass_building.14
+	title = vu_mass_building.14.t
+	desc = vu_mass_building.demolish_cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+
+	option = { name = vu_mass_building.demolish_cat_all hidden_effect = { set_country_flag = vu_mb_demolish_cat_relig country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_temple trigger = { vu_can_mass_demolish_building = { building = temple } } hidden_effect = { set_country_flag = vu_mb_sel_temple country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_cathedral trigger = { vu_can_mass_demolish_building = { building = cathedral } } hidden_effect = { set_country_flag = vu_mb_sel_cathedral country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_grand_cathedral trigger = { vu_can_mass_demolish_building = { building = grand_cathedral } } hidden_effect = { set_country_flag = vu_mb_sel_grand_cathedral country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_wrestling trigger = { vu_can_mass_demolish_building = { building = wrestling } } hidden_effect = { set_country_flag = vu_mb_sel_wrestling country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_theatrics trigger = { vu_can_mass_demolish_building = { building = theatrics } } hidden_effect = { set_country_flag = vu_mb_sel_theatrics country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_operatics trigger = { vu_can_mass_demolish_building = { building = operatics } } hidden_effect = { set_country_flag = vu_mb_sel_operatics country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_cinema trigger = { vu_can_mass_demolish_building = { building = cinema } } hidden_effect = { set_country_flag = vu_mb_sel_cinema country_event = { id = vu_mass_building.101 } } }
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.10 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Selective Demolition: Health & Sanitation
+country_event = {
+	id = vu_mass_building.15
+	title = vu_mass_building.15.t
+	desc = vu_mass_building.demolish_cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+
+	option = { name = vu_mass_building.demolish_cat_all hidden_effect = { set_country_flag = vu_mb_demolish_cat_health country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_apothecary trigger = { vu_can_mass_demolish_building = { building = apothecary } } hidden_effect = { set_country_flag = vu_mb_sel_apothecary country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_barber trigger = { vu_can_mass_demolish_building = { building = barber } } hidden_effect = { set_country_flag = vu_mb_sel_barber country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_cesspit trigger = { vu_can_mass_demolish_building = { building = cesspit } } hidden_effect = { set_country_flag = vu_mb_sel_cesspit country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_bath_house trigger = { vu_can_mass_demolish_building = { building = bath_house } } hidden_effect = { set_country_flag = vu_mb_sel_bath_house country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_sewer_system trigger = { vu_can_mass_demolish_building = { building = sewer_system } } hidden_effect = { set_country_flag = vu_mb_sel_sewer_system country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_latrines trigger = { vu_can_mass_demolish_building = { building = latrines } } hidden_effect = { set_country_flag = vu_mb_sel_latrines country_event = { id = vu_mass_building.101 } } }
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.10 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Selective Demolition: Military
+country_event = {
+	id = vu_mass_building.16
+	title = vu_mass_building.16.t
+	desc = vu_mass_building.demolish_cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+
+	option = { name = vu_mass_building.demolish_cat_all hidden_effect = { set_country_flag = vu_mb_demolish_cat_mil country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_barracks trigger = { vu_can_mass_demolish_building = { building = barracks } } hidden_effect = { set_country_flag = vu_mb_sel_barracks country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_training_fields trigger = { vu_can_mass_demolish_building = { building = training_fields } } hidden_effect = { set_country_flag = vu_mb_sel_training_fields country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_regimental_camp trigger = { vu_can_mass_demolish_building = { building = regimental_camp } } hidden_effect = { set_country_flag = vu_mb_sel_regimental_camp country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_conscription_center trigger = { vu_can_mass_demolish_building = { building = conscription_center } } hidden_effect = { set_country_flag = vu_mb_sel_conscription_center country_event = { id = vu_mass_building.101 } } }
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.10 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Selective Demolition: Naval
+country_event = {
+	id = vu_mass_building.17
+	title = vu_mass_building.17.t
+	desc = vu_mass_building.demolish_cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+
+	option = { name = vu_mass_building.demolish_cat_all hidden_effect = { set_country_flag = vu_mb_demolish_cat_nav country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_dock trigger = { vu_can_mass_demolish_building = { building = dock } } hidden_effect = { set_country_flag = vu_mb_sel_dock country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_drydock trigger = { vu_can_mass_demolish_building = { building = drydock } } hidden_effect = { set_country_flag = vu_mb_sel_drydock country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_shipyard trigger = { vu_can_mass_demolish_building = { building = shipyard } } hidden_effect = { set_country_flag = vu_mb_sel_shipyard country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_grand_shipyard trigger = { vu_can_mass_demolish_building = { building = grand_shipyard } } hidden_effect = { set_country_flag = vu_mb_sel_grand_shipyard country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_naval_base trigger = { vu_can_mass_demolish_building = { building = naval_base } } hidden_effect = { set_country_flag = vu_mb_sel_naval_base country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_naval_arsenal trigger = { vu_can_mass_demolish_building = { building = naval_arsenal } } hidden_effect = { set_country_flag = vu_mb_sel_naval_arsenal country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_coastal_artillery trigger = { vu_can_mass_demolish_building = { building = coastal_artillery } } hidden_effect = { set_country_flag = vu_mb_sel_coastal_artillery country_event = { id = vu_mass_building.101 } } }
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.10 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Confirmation Event: Mass Build (shows exact eligible province count, total estimated cost, and budget option)
+country_event = {
+	id = vu_mass_building.100
+	title = vu_mass_building.100.t
+	desc = vu_mass_building.100.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		vu_mass_build_preview_selected = yes
+	}
+
+	# Option 1: Build in all eligible provinces & close (only if the treasury covers it)
+	option = {
+		name = vu_mass_building.100.opt_all
+		trigger = {
+			check_variable = { which = vu_mb_eligible_count value = 1 }
+			check_variable = { which = vu_mb_treasury which = vu_mb_total_cost }
+		}
+		custom_tooltip = vu_mass_building.100.opt_all_tt
+		vu_mass_build_execute_budget_selected = yes
+		vu_mass_build_clear_all = yes
+		ai_chance = { factor = 0 }
+	}
+
+	# Option 2: Build in all eligible provinces & return to main menu
+	option = {
+		name = vu_mass_building.100.opt_all_cont
+		trigger = {
+			check_variable = { which = vu_mb_eligible_count value = 1 }
+			check_variable = { which = vu_mb_treasury which = vu_mb_total_cost }
+		}
+		custom_tooltip = vu_mass_building.100.opt_all_tt
+		vu_mass_build_execute_budget_selected = yes
+		hidden_effect = {
+			vu_mass_build_clear_selection = yes
+			country_event = { id = vu_mass_building.1 }
+		}
+		ai_chance = { factor = 0 }
+	}
+
+	# Option 1: Build only what the treasury can afford & close
+	option = {
+		name = vu_mass_building.100.opt_budget
+		trigger = {
+			check_variable = { which = vu_mb_affordable_count value = 1 }
+			NOT = { check_variable = { which = vu_mb_treasury which = vu_mb_total_cost } }
+		}
+		custom_tooltip = vu_mass_building.100.opt_budget_tt
+		vu_mass_build_execute_budget_selected = yes
+		vu_mass_build_clear_all = yes
+		ai_chance = { factor = 0 }
+	}
+
+	# Option 2: Build only what the treasury can afford & return to main menu
+	option = {
+		name = vu_mass_building.100.opt_budget_cont
+		trigger = {
+			check_variable = { which = vu_mb_affordable_count value = 1 }
+			NOT = { check_variable = { which = vu_mb_treasury which = vu_mb_total_cost } }
+		}
+		custom_tooltip = vu_mass_building.100.opt_budget_tt
+		vu_mass_build_execute_budget_selected = yes
+		hidden_effect = {
+			vu_mass_build_clear_selection = yes
+			country_event = { id = vu_mass_building.1 }
+		}
+		ai_chance = { factor = 0 }
+	}
+
+	# Option 3: Back to category menu
+	option = {
+		name = vu_mass_building.back
+		hidden_effect = {
+			vu_mass_build_clear_selection = yes
+			if = { limit = { has_country_flag = vu_mb_cat_infra } country_event = { id = vu_mass_building.2 } }
+			else_if = { limit = { has_country_flag = vu_mb_cat_gov } country_event = { id = vu_mass_building.3 } }
+			else_if = { limit = { has_country_flag = vu_mb_cat_econ } country_event = { id = vu_mass_building.4 } }
+			else_if = { limit = { has_country_flag = vu_mb_cat_relig } country_event = { id = vu_mass_building.5 } }
+			else_if = { limit = { has_country_flag = vu_mb_cat_health } country_event = { id = vu_mass_building.6 } }
+			else_if = { limit = { has_country_flag = vu_mb_cat_mil } country_event = { id = vu_mass_building.7 } }
+			else_if = { limit = { has_country_flag = vu_mb_cat_nav } country_event = { id = vu_mass_building.8 } }
+			else_if = { limit = { has_country_flag = vu_mb_cat_manu } country_event = { id = vu_mass_building.18 } }
+			else = { country_event = { id = vu_mass_building.1 } }
+		}
+	}
+
+	# Option 4: Cancel & Close
+	option = {
+		name = vu_mass_building.close
+		vu_mass_build_clear_all = yes
+	}
+}
+
+# Confirmation Event: Mass Demolition (shows exact affected province count)
+country_event = {
+	id = vu_mass_building.101
+	title = vu_mass_building.101.t
+	desc = vu_mass_building.101.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		vu_mass_demolish_preview_selected = yes
+	}
+
+	option = {
+		name = vu_mass_building.101.opt_confirm
+		custom_tooltip = vu_mass_building.101.opt_confirm_tt
+		hidden_effect = {
+			vu_mass_demolish_execute_selected = yes
+			vu_mass_build_clear_all = yes
+		}
+		ai_chance = { factor = 0 }
+	}
+
+	option = {
+		name = vu_mass_building.back
+		hidden_effect = {
+			vu_mass_build_clear_selection = yes
+			country_event = { id = vu_mass_building.10 }
+		}
+	}
+
+	option = {
+		name = vu_mass_building.close
+		vu_mass_build_clear_all = yes
+	}
+}
+
+# Paginated Subject Selector (handles any number of subjects, 8 per page)
+# Cancel/Close and Next/Prev pagination are placed at the top so you can always cancel immediately without scrolling.
+country_event = {
+	id = vu_mass_building.20
+	title = vu_mass_building.20.t
+	desc = vu_mass_building.20.d
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		vu_mass_build_populate_subject_page = yes
+	}
+
+	option = {
+		name = vu_mass_building.20.opt_all
+		trigger = { any_subject_country = { NOT = { vu_mb_is_tributary_subject = yes } } }
+		hidden_effect = {
+			set_country_flag = vu_mb_mode_all_subjects
+			clr_country_flag = vu_mb_mode_single_subject
+			country_event = { id = vu_mass_building.1 }
+		}
+	}
+
+	option = {
+		name = vu_mass_building.20.next
+		trigger = { has_country_flag = vu_mb_subj_has_next }
+		hidden_effect = {
+			change_variable = { which = vu_mb_subj_page_start value = 8 }
+			country_event = { id = vu_mass_building.20 }
+		}
+	}
+
+	option = {
+		name = vu_mass_building.20.prev
+		trigger = { check_variable = { which = vu_mb_subj_page_start value = 8 } }
+		hidden_effect = {
+			subtract_variable = { which = vu_mb_subj_page_start value = 8 }
+			country_event = { id = vu_mass_building.20 }
+		}
+	}
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+
+	option = { name = vu_mass_building.20.subj_1 trigger = { has_country_flag = vu_mb_has_subj_1 } hidden_effect = { event_target:vu_mb_subj_1 = { save_event_target_as = vu_mb_target_subject } set_country_flag = vu_mb_mode_single_subject clr_country_flag = vu_mb_mode_all_subjects country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.20.subj_2 trigger = { has_country_flag = vu_mb_has_subj_2 } hidden_effect = { event_target:vu_mb_subj_2 = { save_event_target_as = vu_mb_target_subject } set_country_flag = vu_mb_mode_single_subject clr_country_flag = vu_mb_mode_all_subjects country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.20.subj_3 trigger = { has_country_flag = vu_mb_has_subj_3 } hidden_effect = { event_target:vu_mb_subj_3 = { save_event_target_as = vu_mb_target_subject } set_country_flag = vu_mb_mode_single_subject clr_country_flag = vu_mb_mode_all_subjects country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.20.subj_4 trigger = { has_country_flag = vu_mb_has_subj_4 } hidden_effect = { event_target:vu_mb_subj_4 = { save_event_target_as = vu_mb_target_subject } set_country_flag = vu_mb_mode_single_subject clr_country_flag = vu_mb_mode_all_subjects country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.20.subj_5 trigger = { has_country_flag = vu_mb_has_subj_5 } hidden_effect = { event_target:vu_mb_subj_5 = { save_event_target_as = vu_mb_target_subject } set_country_flag = vu_mb_mode_single_subject clr_country_flag = vu_mb_mode_all_subjects country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.20.subj_6 trigger = { has_country_flag = vu_mb_has_subj_6 } hidden_effect = { event_target:vu_mb_subj_6 = { save_event_target_as = vu_mb_target_subject } set_country_flag = vu_mb_mode_single_subject clr_country_flag = vu_mb_mode_all_subjects country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.20.subj_7 trigger = { has_country_flag = vu_mb_has_subj_7 } hidden_effect = { event_target:vu_mb_subj_7 = { save_event_target_as = vu_mb_target_subject } set_country_flag = vu_mb_mode_single_subject clr_country_flag = vu_mb_mode_all_subjects country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.20.subj_8 trigger = { has_country_flag = vu_mb_has_subj_8 } hidden_effect = { event_target:vu_mb_subj_8 = { save_event_target_as = vu_mb_target_subject } set_country_flag = vu_mb_mode_single_subject clr_country_flag = vu_mb_mode_all_subjects country_event = { id = vu_mass_building.1 } } }
+}
+
+# Category 8: Manufactories & Special Buildings (Mass Build)
+country_event = {
+	id = vu_mass_building.18
+	title = vu_mass_building.18.t
+	desc = vu_mass_building.cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = { vu_mb_scan_manu = yes }
+	}
+
+	option = { name = auto_builds_wharf_title trigger = { has_country_flag = vu_mb_can_wharf } hidden_effect = { set_country_flag = vu_mb_sel_wharf country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_weapons_title trigger = { has_country_flag = vu_mb_can_weapons } hidden_effect = { set_country_flag = vu_mb_sel_weapons country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_textile_title trigger = { has_country_flag = vu_mb_can_textile } hidden_effect = { set_country_flag = vu_mb_sel_textile country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_plantations_title trigger = { has_country_flag = vu_mb_can_plantations } hidden_effect = { set_country_flag = vu_mb_sel_plantations country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_tradecompany_title trigger = { has_country_flag = vu_mb_can_tradecompany } hidden_effect = { set_country_flag = vu_mb_sel_tradecompany country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_farm_estate_title trigger = { has_country_flag = vu_mb_can_farm_estate } hidden_effect = { set_country_flag = vu_mb_sel_farm_estate country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_mills_title trigger = { has_country_flag = vu_mb_can_mills } hidden_effect = { set_country_flag = vu_mb_sel_mills country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_furnace_title trigger = { has_country_flag = vu_mb_can_furnace } hidden_effect = { set_country_flag = vu_mb_sel_furnace country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_soldier_households_title trigger = { has_country_flag = vu_mb_can_soldier_households } hidden_effect = { set_country_flag = vu_mb_sel_soldier_households country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_ramparts_title trigger = { has_country_flag = vu_mb_can_ramparts } hidden_effect = { set_country_flag = vu_mb_sel_ramparts country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_impressment_offices_title trigger = { has_country_flag = vu_mb_can_impressment_offices } hidden_effect = { set_country_flag = vu_mb_sel_impressment_offices country_event = { id = vu_mass_building.100 } } }
+	option = { name = auto_builds_state_house_title trigger = { has_country_flag = vu_mb_can_state_house } hidden_effect = { set_country_flag = vu_mb_sel_state_house country_event = { id = vu_mass_building.100 } } }
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.1 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}
+
+# Selective Demolition: Manufactories & Special Buildings
+country_event = {
+	id = vu_mass_building.19
+	title = vu_mass_building.19.t
+	desc = vu_mass_building.demolish_cat.d
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+
+	option = { name = vu_mass_building.demolish_cat_all hidden_effect = { set_country_flag = vu_mb_demolish_cat_manu country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_wharf trigger = { vu_can_mass_demolish_building = { building = wharf } } hidden_effect = { set_country_flag = vu_mb_sel_wharf country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_weapons trigger = { vu_can_mass_demolish_building = { building = weapons } } hidden_effect = { set_country_flag = vu_mb_sel_weapons country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_textile trigger = { vu_can_mass_demolish_building = { building = textile } } hidden_effect = { set_country_flag = vu_mb_sel_textile country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_plantations trigger = { vu_can_mass_demolish_building = { building = plantations } } hidden_effect = { set_country_flag = vu_mb_sel_plantations country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_tradecompany trigger = { vu_can_mass_demolish_building = { building = tradecompany } } hidden_effect = { set_country_flag = vu_mb_sel_tradecompany country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_farm_estate trigger = { vu_can_mass_demolish_building = { building = farm_estate } } hidden_effect = { set_country_flag = vu_mb_sel_farm_estate country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_mills trigger = { vu_can_mass_demolish_building = { building = mills } } hidden_effect = { set_country_flag = vu_mb_sel_mills country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_furnace trigger = { vu_can_mass_demolish_building = { building = furnace } } hidden_effect = { set_country_flag = vu_mb_sel_furnace country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_soldier_households trigger = { vu_can_mass_demolish_building = { building = soldier_households } } hidden_effect = { set_country_flag = vu_mb_sel_soldier_households country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_ramparts trigger = { vu_can_mass_demolish_building = { building = ramparts } } hidden_effect = { set_country_flag = vu_mb_sel_ramparts country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_impressment_offices trigger = { vu_can_mass_demolish_building = { building = impressment_offices } } hidden_effect = { set_country_flag = vu_mb_sel_impressment_offices country_event = { id = vu_mass_building.101 } } }
+	option = { name = building_state_house trigger = { vu_can_mass_demolish_building = { building = state_house } } hidden_effect = { set_country_flag = vu_mb_sel_state_house country_event = { id = vu_mass_building.101 } } }
+
+	option = { name = vu_mass_building.back hidden_effect = { country_event = { id = vu_mass_building.10 } } }
+	option = { name = vu_mass_building.close vu_mass_build_clear_all = yes }
+}

@@ -1,0 +1,38 @@
+#3652 - Sakarcage
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Satlyk"
+is_city = yes
+
+#Province Culture
+culture = khorasani
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock		#Not much of anything than poor farms. Large natural gas fields but that isn't usable in this time period
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1409.5.13 = { owner = TRS controller = TRS add_core = TRS }

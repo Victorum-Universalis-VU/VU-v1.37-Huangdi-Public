@@ -1,0 +1,34 @@
+#AAC - Aachen
+government = republic
+mercantilism = 25
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+religion = catholic
+primary_culture = hessian
+capital = 1878	# Aachen
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Aachen functions as a highly privileged Free Imperial City.
+    # Instantiating line 4 of your master sheet (Independent City-State Tier at Rank 3).
+    add_government_reform = free_city
+    government_rank = 3 # City-State Tier
+
+    historical_rival = KOL # Cologne / Core Rhenish ecclesiastical rival
+    historical_rival = JUL # Duchy of Jülich / Secular territorial powerhouse neighbor
+    historical_friend = HLR # Holy Roman Empire / Core imperial legal anchor and protective shield
+
+    monarch = {
+        name = "Stadtrat"
+        adm = 3
+        dip = 3
+        mil = 2
+        regent = yes
+    }
+}
+
+1399.1.1 = {
+    # Streamlined: The Stadtrat monarch block flows naturally from 1215.
+    set_estate_privilege = estate_jews_foster_jews
+}

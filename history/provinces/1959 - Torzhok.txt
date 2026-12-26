@@ -1,0 +1,41 @@
+#1959 - Torzhok
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Torzhok"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = grain			#Well known as the only route by which grain was imported into the north, to the extent that famines in Novgorod often followed its conquest or raiding.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOV
+controller = NOV
+add_core = NOV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 5 
+
+#Commerce
+center_of_trade = 1         #A key trade route between Moscow and Novgorod and an important (if often destroyed and rebuilt) town in its own right.
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25	    #The important trade town so far from Novgorod had a small amount of autonomy 

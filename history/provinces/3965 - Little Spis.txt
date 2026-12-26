@@ -1,0 +1,46 @@
+#3965 - Little Spis - Starostwo Spiskie
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Stara Lubovna"
+is_city = yes
+
+#Province Culture
+culture = slovak	#60% slovak and polish, 35% german, 5% rusyn and other
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool	#Literally few mountainous villages
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN  
+add_core = HUN
+
+#Claimants
+add_core = UHU
+add_core = SLO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1412.11.8 = {
+	owner = POL
+	controller = POL
+	add_core = POL
+} #Pact of Zagreb - province becomes part of Poland as part of loan agreement

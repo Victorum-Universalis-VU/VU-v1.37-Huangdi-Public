@@ -1,0 +1,443 @@
+namespace = vu_mongol_khanates
+
+########################################################################################
+# VU - THE SUCCESSOR KHANATES (Darth Modus, 2026-10-31) - Modus: "Successor khanate rulers"
+# After the 1260 division (vu_mongol_division_effect) the Golden Horde (GLH), Ilkhanate (ILK) and Chagatai (CHG)
+# get their historical khans in the historical year - ONLY if the previous khan of the chain still rules (has_ruler),
+# so a game that has gone its own way is not overwritten. Dates: en.wikipedia lists (Golden Horde, Ilkhanate,
+# Chagatai Khanate), major khans only. Uzbeg (1313) and Tarmashirin (1330) offer the conversion to Islam.
+########################################################################################
+
+country_event = {
+	id = vu_mongol_khanates.1
+	title = vu_mongol_khanates.1.t
+	desc = vu_mongol_khanates.1.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = GLH
+		is_year = 1266
+		NOT = { is_year = 1281 }
+		has_ruler = "Berke"
+	}
+
+	option = {
+		name = vu_mongol_khanates.1.a
+		define_ruler = { name = "Möngke Temür" dynasty = "Borjigin" age = 20 adm = 3 dip = 4 mil = 4 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.2
+	title = vu_mongol_khanates.2.t
+	desc = vu_mongol_khanates.2.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = GLH
+		is_year = 1280
+		NOT = { is_year = 1295 }
+		has_ruler = "Möngke Temür"
+	}
+
+	option = {
+		name = vu_mongol_khanates.2.a
+		define_ruler = { name = "Töde Möngke" dynasty = "Borjigin" age = 30 adm = 2 dip = 3 mil = 2 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.3
+	title = vu_mongol_khanates.3.t
+	desc = vu_mongol_khanates.3.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = GLH
+		is_year = 1287
+		NOT = { is_year = 1302 }
+		has_ruler = "Töde Möngke"
+	}
+
+	option = {
+		name = vu_mongol_khanates.3.a
+		define_ruler = { name = "Töle Buqa" dynasty = "Borjigin" age = 25 adm = 3 dip = 2 mil = 4 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.4
+	title = vu_mongol_khanates.4.t
+	desc = vu_mongol_khanates.4.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = GLH
+		is_year = 1291
+		NOT = { is_year = 1306 }
+		has_ruler = "Töle Buqa"
+	}
+
+	option = {
+		name = vu_mongol_khanates.4.a
+		define_ruler = { name = "Toqta" dynasty = "Borjigin" age = 20 adm = 4 dip = 4 mil = 5 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.5
+	title = vu_mongol_khanates.5.t
+	desc = vu_mongol_khanates.5.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = GLH
+		is_year = 1313
+		NOT = { is_year = 1328 }
+		has_ruler = "Toqta"
+	}
+
+	option = { # Make Islam the faith of the realm (historical)
+		name = vu_mongol_khanates.5.a
+		ai_chance = { factor = 90 }
+		define_ruler = { name = "Uzbeg" dynasty = "Borjigin" age = 31 adm = 5 dip = 5 mil = 4 }
+		change_religion = sunni
+	}
+	option = { # Keep the faith of the steppe
+		name = vu_mongol_khanates.5.b
+		ai_chance = { factor = 10 }
+		define_ruler = { name = "Uzbeg" dynasty = "Borjigin" age = 31 adm = 5 dip = 5 mil = 4 }
+		add_prestige = 5
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.6
+	title = vu_mongol_khanates.6.t
+	desc = vu_mongol_khanates.6.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = GLH
+		is_year = 1342
+		NOT = { is_year = 1357 }
+		has_ruler = "Uzbeg"
+	}
+
+	option = {
+		name = vu_mongol_khanates.6.a
+		define_ruler = { name = "Jani Beg" dynasty = "Borjigin" age = 30 adm = 4 dip = 4 mil = 4 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.7
+	title = vu_mongol_khanates.7.t
+	desc = vu_mongol_khanates.7.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ILK
+		is_year = 1265
+		NOT = { is_year = 1280 }
+		has_ruler = "Hulagu"
+	}
+
+	option = {
+		name = vu_mongol_khanates.7.a
+		define_ruler = { name = "Abaqa" dynasty = "Borjigin" age = 31 adm = 4 dip = 4 mil = 5 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.8
+	title = vu_mongol_khanates.8.t
+	desc = vu_mongol_khanates.8.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ILK
+		is_year = 1282
+		NOT = { is_year = 1297 }
+		has_ruler = "Abaqa"
+	}
+
+	option = {
+		name = vu_mongol_khanates.8.a
+		define_ruler = { name = "Tekuder" dynasty = "Borjigin" age = 35 adm = 2 dip = 3 mil = 2 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.9
+	title = vu_mongol_khanates.9.t
+	desc = vu_mongol_khanates.9.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ILK
+		is_year = 1284
+		NOT = { is_year = 1299 }
+		has_ruler = "Tekuder"
+	}
+
+	option = {
+		name = vu_mongol_khanates.9.a
+		define_ruler = { name = "Arghun" dynasty = "Borjigin" age = 26 adm = 4 dip = 4 mil = 4 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.10
+	title = vu_mongol_khanates.10.t
+	desc = vu_mongol_khanates.10.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ILK
+		is_year = 1291
+		NOT = { is_year = 1306 }
+		has_ruler = "Arghun"
+	}
+
+	option = {
+		name = vu_mongol_khanates.10.a
+		define_ruler = { name = "Gaykhatu" dynasty = "Borjigin" age = 20 adm = 2 dip = 2 mil = 2 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.11
+	title = vu_mongol_khanates.11.t
+	desc = vu_mongol_khanates.11.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ILK
+		is_year = 1295
+		NOT = { is_year = 1310 }
+		has_ruler = "Gaykhatu"
+	}
+
+	option = {
+		name = vu_mongol_khanates.11.a
+		define_ruler = { name = "Ghazan" dynasty = "Borjigin" age = 24 adm = 6 dip = 5 mil = 5 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.12
+	title = vu_mongol_khanates.12.t
+	desc = vu_mongol_khanates.12.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ILK
+		is_year = 1304
+		NOT = { is_year = 1319 }
+		has_ruler = "Ghazan"
+	}
+
+	option = {
+		name = vu_mongol_khanates.12.a
+		define_ruler = { name = "Öljaitü" dynasty = "Borjigin" age = 24 adm = 4 dip = 4 mil = 3 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.13
+	title = vu_mongol_khanates.13.t
+	desc = vu_mongol_khanates.13.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = ILK
+		is_year = 1316
+		NOT = { is_year = 1331 }
+		has_ruler = "Öljaitü"
+	}
+
+	option = {
+		name = vu_mongol_khanates.13.a
+		define_ruler = { name = "Abu Said" dynasty = "Borjigin" age = 16 adm = 3 dip = 4 mil = 3 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.14
+	title = vu_mongol_khanates.14.t
+	desc = vu_mongol_khanates.14.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = CHG
+		is_year = 1266
+		NOT = { is_year = 1281 }
+		has_ruler = "Alghu"
+	}
+
+	option = {
+		name = vu_mongol_khanates.14.a
+		define_ruler = { name = "Baraq" dynasty = "Borjigin" age = 30 adm = 3 dip = 3 mil = 5 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.15
+	title = vu_mongol_khanates.15.t
+	desc = vu_mongol_khanates.15.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = CHG
+		is_year = 1272
+		NOT = { is_year = 1287 }
+		has_ruler = "Baraq"
+	}
+
+	option = {
+		name = vu_mongol_khanates.15.a
+		define_ruler = { name = "Buqa Temür" dynasty = "Borjigin" age = 30 adm = 2 dip = 2 mil = 3 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.16
+	title = vu_mongol_khanates.16.t
+	desc = vu_mongol_khanates.16.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = CHG
+		is_year = 1282
+		NOT = { is_year = 1297 }
+		has_ruler = "Buqa Temür"
+	}
+
+	option = {
+		name = vu_mongol_khanates.16.a
+		define_ruler = { name = "Du'a" dynasty = "Borjigin" age = 22 adm = 5 dip = 4 mil = 5 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.17
+	title = vu_mongol_khanates.17.t
+	desc = vu_mongol_khanates.17.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = CHG
+		is_year = 1310
+		NOT = { is_year = 1325 }
+		has_ruler = "Du'a"
+	}
+
+	option = {
+		name = vu_mongol_khanates.17.a
+		define_ruler = { name = "Esen Buqa" dynasty = "Borjigin" age = 30 adm = 3 dip = 3 mil = 4 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.18
+	title = vu_mongol_khanates.18.t
+	desc = vu_mongol_khanates.18.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = CHG
+		is_year = 1318
+		NOT = { is_year = 1333 }
+		has_ruler = "Esen Buqa"
+	}
+
+	option = {
+		name = vu_mongol_khanates.18.a
+		define_ruler = { name = "Kebek" dynasty = "Borjigin" age = 30 adm = 5 dip = 4 mil = 4 }
+	}
+}
+
+country_event = {
+	id = vu_mongol_khanates.19
+	title = vu_mongol_khanates.19.t
+	desc = vu_mongol_khanates.19.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = CHG
+		is_year = 1330
+		NOT = { is_year = 1345 }
+		has_ruler = "Kebek"
+	}
+
+	option = { # Make Islam the faith of the realm (historical)
+		name = vu_mongol_khanates.19.a
+		ai_chance = { factor = 90 }
+		define_ruler = { name = "Tarmashirin" dynasty = "Borjigin" age = 30 adm = 4 dip = 4 mil = 4 }
+		change_religion = sunni
+	}
+	option = { # Keep the faith of the steppe
+		name = vu_mongol_khanates.19.b
+		ai_chance = { factor = 10 }
+		define_ruler = { name = "Tarmashirin" dynasty = "Borjigin" age = 30 adm = 4 dip = 4 mil = 4 }
+		add_prestige = 5
+	}
+}

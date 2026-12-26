@@ -1,0 +1,38 @@
+#7906 - Gevaudan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mende"
+is_city = yes
+
+#Province Culture
+culture = occitain
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TOU
+controller = TOU
+add_core = TOU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = FRA controller = FRA add_core = FRA } # Part of the Royal French Domain - By San Felipe

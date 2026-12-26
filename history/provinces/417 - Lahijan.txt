@@ -1,0 +1,43 @@
+#417 - Lahijan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lahijan"
+is_city = yes
+
+#Province Culture
+culture = mazandarani
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = silk
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 4
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = KRY controller = KRY add_core = KRY }

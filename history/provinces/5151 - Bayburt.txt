@@ -1,0 +1,41 @@
+#5151 - Bayburt
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bayburt"
+is_city = yes
+
+#Province Culture
+culture = armenian
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = iron			#was a mint here, and the silver mines later grew prominent (I think? iffy wiki source), so gold might be a good call, going with iron because it is unobtrusive
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = ERE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AKK controller = AKK add_core = AKK } # Aq Qoyunlu territorial lands - By San Felipe

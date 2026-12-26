@@ -1,0 +1,91 @@
+#ACM - An_Calbhach_Mor (Clan O'More / Ó Mórdha Dynasty)
+government = monarchy
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_irish_culture
+add_accepted_culture = gallgaidheil
+add_accepted_culture = anglo_irish
+religion = catholic
+capital = 4379	# Laois
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initialising the independent Gaelic chieftainship
+    # of Loígis (Laois) operating under your basic Lordship (Rank 1) layout standard.
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = LEI # Leinster / Encroaching Anglo-Norman marcher lordship pressing boundaries
+    historical_rival = O5S # Ossory / Traditional competitive neighboring Gaelic kingdom rival
+    historical_friend = CNN # Connacht / Strategic western Gaelic ancestral ally network link
+
+    monarch = {
+        name = "Fachtna"
+        monarch_name = "Fachtna I"
+        dynasty = "Ó Mórdha" # Clan O'More ancestral line
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable commander defending the rugged woodland passes of Laois
+    }
+    heir = {
+        name = "Cearbhall"
+        monarch_name = "Cearbhall I"
+        dynasty = "Ó Mórdha"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Laois Wood Warden"
+        type = general
+        manuever = 5 # Elite operational navigation through dense Irish forests, bogs, and glen bottlenecks
+        fire = 1
+        shock = 4 # High light infantry shock modifier tracking sudden Gaelic ambush tactics
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, the O'Mores have heavily consolidated, operating as
+    # an independent, highly resilient Irish Petty Kingdom under the legendary 'An Calbhach Mór'.
+    # Instantiating your precise requested layout parameters from line 20 of your reference matrix:
+    add_government_reform = vu_irish_petty_kingdom_reform
+    set_government_rank = 6 # Petty Kingdom / Duchy Tier
+
+    historical_rival = KID # Kildare / Powerful competitive Anglo-Irish Fitzgerald Earls flanking the Pale
+    historical_rival = LEI # Leinster / Intermittent border disputes over territory margins
+    historical_friend = ORD # Ormonde / Strategic anti-Fitzgerald alignment hook with the Butler faction
+
+    monarch = {
+        name = "An Calbhach Mór"
+        dynasty = "Ó Mórdha" # The celebrated 15th-century historical King of Loígis
+        birth_date = 1395.1.1
+        adm = 4 # Astute domestic lord who codified brehon land registries and secured tribal borders
+        dip = 4 # Shrewd high-stakes negotiator who masterfully extracted 'Black Rent' protections from the Pale
+        mil = 5 # Legendary frontline general who heavily modernized local gallowglass and raider tactics
+    }
+    heir = {
+        name = "Conall"
+        monarch_name = "Conall I"
+        dynasty = "Ó Mórdha"
+        birth_date = 1422.1.1
+        death_date = 1485.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "An Calbhach Mor"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 5 # Elite shock combat tracking devastating cattle-raiding charges
+        siege = 2
+    }
+}

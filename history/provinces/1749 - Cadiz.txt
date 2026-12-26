@@ -1,0 +1,97 @@
+#1749 - Cadiz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cadiz" 
+is_city = yes
+
+#Province Culture
+culture = andalusi_arabic #VU 2026-10-29: 1215 = Almohad al-Andalus, Arabic-speaking (Castilian settlers came after the 1230s-1260s conquests)
+
+#Province Religion
+religion = sunni #VU 2026-10-29: Almohad in 1215
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AMD		#Enrique III of Castile
+controller = AMD
+add_core = AMD
+
+#Claimants
+add_core = SVL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 3
+
+#Commerce
+center_of_trade = 3
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = guadalquivir_estuary_modifier
+    duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+add_permanent_province_modifier = {
+    name = vu_potential_archaeological_dig
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Minority Groups
+add_permanent_province_modifier = {
+    name = jewish_population
+    duration = -1
+}
+
+#Buildings
+marketplace = yes
+road_system = yes
+cathedral = yes
+drydock = yes
+shipyard = yes
+wood_workshop = yes
+town_hall = yes
+cinema = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1350.1.1 = {
+    add_core = CAS
+}
+1444.11.11 = {
+	culture = castillian #VU 2026-10-29: the Reconquista repopulation
+	religion = catholic
+	add_permanent_province_modifier = { name = vu_accent_andalucian duration = -1 } #Andalusian-Spanish
+    owner = SVL
+    controller = SVL
+    add_core = SVL
+    #Remove Claimants
+    remove_core = AMD
+} # Castilian territorial lands - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = CAS
+}

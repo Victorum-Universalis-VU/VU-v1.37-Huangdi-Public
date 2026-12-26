@@ -1,0 +1,33 @@
+#2825 - Pisqupampa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pisqupampa"
+is_city = yes
+
+#Province Culture
+culture = inca
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = potato
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HJA
+controller = HJA
+add_core = HJA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 

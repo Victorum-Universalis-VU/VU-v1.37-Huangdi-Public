@@ -1,0 +1,47 @@
+#2121 - Kuqa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kuqa"
+is_city = yes
+
+#Province Culture
+culture = uyghur
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = QKH
+controller = QKH
+add_core = QKH
+
+#Claimants
+add_core = KAS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 6
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = CHG
+	controller = CHG
+	add_core = CHG
+	remove_core = KAS
+	remove_core = QKH
+} # VU revert to 1444 - DM

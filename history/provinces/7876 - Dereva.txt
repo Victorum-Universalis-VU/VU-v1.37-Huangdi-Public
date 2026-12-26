@@ -1,0 +1,33 @@
+#7876 - Dereva
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dereva"
+is_city = yes
+
+#Province Culture
+culture = novgorodian
+
+#Province Religion
+religion = slavic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOV
+controller = NOV
+add_core = NOV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

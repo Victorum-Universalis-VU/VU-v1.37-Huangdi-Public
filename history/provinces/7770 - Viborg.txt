@@ -1,0 +1,41 @@
+#7770 - Viborg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Viborg"
+is_city = yes
+
+#Province Culture
+culture = danish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DAN
+controller = DAN
+add_core = DAN
+
+#Claimants
+add_core = JUT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 3 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

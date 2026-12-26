@@ -1,0 +1,15 @@
+# VU peerage notification - Victorum Universalis (Darth Modus).
+# Called at the end of every vu_ToR promotion on_accept (vu_ToR_diplomatic_actions.txt, right after
+# vu_colour_refresh). Self-gating: fires the player-only flavour event "Any Gentleman with an Estate"
+# ONLY when FROM has actually become a subject of ROOT (so it skips grants of independence / releases
+# and never fires for the AI). ROOT = overlord/actor, FROM = the (newly-elevated) subject.
+vu_notify_peerage_elevation = {
+	if = {
+		limit = {
+			ai = no
+			FROM = { is_subject_of = ROOT }
+		}
+		FROM = { save_event_target_as = vu_new_peer }
+		country_event = { id = vu_peerage.1 days = 1 }
+	}
+}

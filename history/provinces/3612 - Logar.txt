@@ -1,0 +1,46 @@
+#3612 - Logar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pol-e Alam"
+is_city = yes
+
+#Province Culture
+culture = pashtun		#Pashtun nowadays but was strong seat of Ormuri in the past
+
+#Province Religion
+religion = zoroastrian	#Ormuri 'probably' followed zoroastrianism in most parts, also there's ancient zoroastrian temple in Mes Aynak, so works for me
+
+#Province Trade Goods
+trade_goods = copper	#Copper ore mined since antiquity in Mes Aynak
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = TIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 4
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AFG controller = AFG add_core = AFG }

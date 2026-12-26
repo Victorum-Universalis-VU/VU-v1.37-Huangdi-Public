@@ -1,0 +1,121 @@
+#B0N - Norwich
+government = theocracy
+add_government_reform = church_of_england_bishopric_reform
+government_rank = 3 #Bishopric
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was east_anglian (accents are province modifiers now)
+add_accepted_culture = english
+religion = catholic
+capital = 7436	# Norwich
+fixed_capital = 7436
+
+#History by DM
+1201.1.1 = { #Intense maritime trade disputes over North Sea fishing and wool export monopolies
+    historical_rival = IPS #Merchant City of Ipswich
+}
+
+1212.5.15 = { #Border and canonical jurisdiction friction over the East Anglian frontier
+    historical_rival = B0E #Prince-Bishopric of Ely
+}
+
+1215.5.3 = {
+    #---NOTE: THEOCRATIC ELECTIVE IS CONFIGURED AS THE BASE REFORM AT THE TOP OF THE FILE---
+    government_rank = 6 #Bishopric / Autonomous Prince-Mitred Liberty
+
+    #Ruler: Gray de Gray, Bishop of Norwich (John de Gray)
+    monarch = {
+        name = "John I"
+        dynasty = "de Gray"
+        birth_date = 1160.1.1
+        adm = 4 #Astute financial administrator who heavily backed royal tax collections
+        dip = 4 #Trusted royal advisor to King John; nearly became Archbishop of Canterbury
+        mil = 3 #Ruthless enforcer who led royal troops to occupy and secure parts of Ireland
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR THEOCRATIC BLOCK]
+    #Maintained for engine schema compliance to prevent breaking country validation loops
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (East Anglia)---
+        name = "Margaret"
+        dynasty = "Cathedral Chapter" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1178.1.1
+        death_date = 1228.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Pandulf Verraccio (Papal legate, close adviser, and future Bishop of Norwich)
+    heir = {
+        name = "Pandulf"
+        monarch_name = "Pandulf I"
+        dynasty = "Verraccio" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1188.1.1 #We have burger all - Prussia
+        death_date = 1226.9.16
+        claim = 100
+        adm = 5 #Masterful Italian diplomat who successfully negotiated England's peace with the Papacy
+        dip = 4
+        mil = 2
+    }
+}
+
+
+#---LATER TIMELINE ADJUSTMENTS---
+
+1380.1.1 = { #Post-Despenser Crusade reforms / Strategic realignment toward cross-channel projection
+    remove_historical_rival = IPS
+    historical_rival = FRA #Kingdom of France
+}
+
+1392.1.1 = { #Secular liberties expanded via royal charter into a powerful independent city-county
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 6 #Remains Prince-Bishopric / Free City March
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = FRA
+
+    #Ruler: Thomas Brown, Bishop of Norwich (Thomas Brouns / Highly active administrative reformer)
+    monarch = {
+        name = "Thomas I"
+        dynasty = "Brown"
+        birth_date = 1392.1.1
+        adm = 4 #Aggressive defender of episcopal privileges against local city burgher rebellions
+        dip = 4 #Experienced church diplomat who represented English interests at the Council of Basel
+        mil = 2 #Relied on legal blockades and hired mercenary retainers to enforce order
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR THEOCRATIC BLOCK]
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (England)---
+        name = "Katherine"
+        dynasty = "Norfolk Clan" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1410.1.1
+        death_date = 1465.1.1
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Walter Lyhart (Rising diplomat, royal confessor, and brilliant future Bishop)
+    heir = {
+        name = "Walter"
+        monarch_name = "Walter I"
+        dynasty = "Lyhart" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1415.1.1
+        death_date = 1472.5.24
+        claim = 95
+        adm = 5 #Famed humanist patron who heavily funded the magnificent stone vaulting of Norwich Cathedral
+        dip = 4 #Shrewd political diplomat who served as the personal counselor to Queen Margaret of Anjou
+        mil = 1
+    }
+}
+

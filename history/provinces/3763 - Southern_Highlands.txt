@@ -1,0 +1,33 @@
+#3763 - Southern_Highlands
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tari" #VU 2026-10-29: the Huli centre (Tari basin, Hela); Mendi belongs to the Mendi/Angal people
+is_city = yes
+
+#Province Culture
+culture = papuan
+
+#Province Religion
+religion = imunu
+
+#Province Trade Goods
+trade_goods = exotic_animals
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (VU 2026-10-29: HUL - the Huli homeland is the Tari basin in Hela, part of the Southern Highlands; HLO and HUL swapped)
+owner = HUL
+controller = HUL
+add_core = HUL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

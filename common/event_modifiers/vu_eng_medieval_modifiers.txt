@@ -1,0 +1,95 @@
+#########################################################################################
+# VU ENGLAND MEDIEVAL MISSION MODIFIERS  (VU 2026-10-23)                                #
+# Rewards of the medieval rows (vu_eng_medieval_1-5) in                                 #
+# missions/DOM_Britain_Missions.txt (top of the file).                                  #
+# Text: localisation/vu/vu_eng_medieval_missions_l_english.yml                          #
+#########################################################################################
+
+##### Continent #####
+vu_eng_med_duchy_of_aquitaine = {
+	global_tax_modifier = 0.05
+	trade_efficiency = 0.05
+}
+vu_eng_med_peace_with_france = {
+	stability_cost_modifier = -0.10
+	diplomatic_reputation = 1
+}
+vu_eng_med_guyenne_garrisons = {
+	local_defensiveness = 0.20
+	local_unrest = -1
+}
+vu_eng_med_claim_to_france = {
+	land_morale = 0.05
+	prestige = 0.5
+}
+
+##### Crown & Wales #####
+vu_eng_med_magna_carta = {
+	global_unrest = -1
+	nobles_loyalty_modifier = 0.05
+}
+vu_eng_med_edwardian_castles = {
+	local_defensiveness = 0.33
+	local_unrest = -2
+}
+vu_eng_med_prince_of_wales = {
+	legitimacy = 0.5
+	heir_chance = 0.25
+}
+vu_eng_med_master_of_the_channel = {
+	naval_morale = 0.10
+	blockade_efficiency = 0.15
+}
+
+##### Scotland #####
+vu_eng_med_northern_peace = {
+	improve_relation_modifier = 0.15
+	global_unrest = -1
+}
+vu_eng_med_hammer_of_the_scots = {
+	land_morale = 0.05
+	siege_ability = 0.05
+}
+vu_eng_med_overlord_of_scotland = {
+	global_tax_modifier = 0.05
+	manpower_recovery_speed = 0.10
+	prestige = 0.5
+}
+vu_eng_med_march_of_berwick = {
+	local_defensiveness = 0.25
+	local_garrison_size = 0.25
+}
+
+##### Ireland #####
+vu_eng_med_lord_of_ireland = {
+	reduced_liberty_desire = 5
+}
+vu_eng_med_the_pale = {
+	local_unrest = -1
+	local_tax_modifier = 0.10
+}
+vu_eng_med_irish_levies = {
+	global_manpower_modifier = 0.05
+}
+vu_eng_med_statute_of_kilkenny = {
+	reduced_liberty_desire = 5
+	global_unrest = -1
+}
+
+##### Parliament & wool #####
+vu_eng_med_charter_of_the_forest = {
+	global_unrest = -1
+	global_tax_modifier = 0.05
+}
+vu_eng_med_shires_and_boroughs = {
+	global_tax_modifier = 0.05
+	burghers_loyalty_modifier = 0.05
+}
+vu_eng_med_model_parliament = {
+	global_tax_modifier = 0.05
+	stability_cost_modifier = -0.10
+}
+vu_eng_med_wool_staple = {
+	trade_efficiency = 0.05
+	global_trade_goods_size_modifier = 0.05
+}

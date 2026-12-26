@@ -1,0 +1,33 @@
+#6665 - High_Zambeze
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kazombo"
+is_city = yes
+
+#Province Culture
+culture = chokwe
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CKW
+controller = CKW
+add_core = CKW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

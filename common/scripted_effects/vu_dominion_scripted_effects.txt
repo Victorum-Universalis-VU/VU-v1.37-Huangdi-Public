@@ -1,0 +1,42 @@
+# VU dominion helpers (VU / Darth Modus)
+# Copy the overlord technology group onto this subject scope, so a dominion founded via
+# vu_dominions_decisions.txt inherits its founder tech group instead of the DI* hardcoded default.
+vu_subject_copy_overlord_tech_group = {
+	if = { limit = { overlord = { technology_group = western } } change_technology_group = western }
+	else_if = { limit = { overlord = { technology_group = english_tech_group } } change_technology_group = english_tech_group }
+	else_if = { limit = { overlord = { technology_group = german_tech_group } } change_technology_group = german_tech_group }
+	else_if = { limit = { overlord = { technology_group = eastern } } change_technology_group = eastern }
+	else_if = { limit = { overlord = { technology_group = chinese } } change_technology_group = chinese }
+	else_if = { limit = { overlord = { technology_group = north_american } } change_technology_group = north_american }
+	else_if = { limit = { overlord = { technology_group = italian_tech_group } } change_technology_group = italian_tech_group }
+	else_if = { limit = { overlord = { technology_group = indian } } change_technology_group = indian }
+	else_if = { limit = { overlord = { technology_group = muslim } } change_technology_group = muslim }
+	else_if = { limit = { overlord = { technology_group = french_tech_group } } change_technology_group = french_tech_group }
+	else_if = { limit = { overlord = { technology_group = scandinavian_tech_group } } change_technology_group = scandinavian_tech_group }
+	else_if = { limit = { overlord = { technology_group = spanish_tech_group } } change_technology_group = spanish_tech_group }
+	else_if = { limit = { overlord = { technology_group = mesoamerican } } change_technology_group = mesoamerican }
+	else_if = { limit = { overlord = { technology_group = dutch_tech_group } } change_technology_group = dutch_tech_group }
+	else_if = { limit = { overlord = { technology_group = swiss_tech_group } } change_technology_group = swiss_tech_group }
+	else_if = { limit = { overlord = { technology_group = south_american } } change_technology_group = south_american }
+	else_if = { limit = { overlord = { technology_group = central_african } } change_technology_group = central_african }
+	else_if = { limit = { overlord = { technology_group = east_african } } change_technology_group = east_african }
+	else_if = { limit = { overlord = { technology_group = russian_tech_group } } change_technology_group = russian_tech_group }
+	else_if = { limit = { overlord = { technology_group = polish_tech_group } } change_technology_group = polish_tech_group }
+	else_if = { limit = { overlord = { technology_group = andean } } change_technology_group = andean }
+	else_if = { limit = { overlord = { technology_group = nomad_group } } change_technology_group = nomad_group }
+	else_if = { limit = { overlord = { technology_group = portuguese_tech_group } } change_technology_group = portuguese_tech_group }
+	else_if = { limit = { overlord = { technology_group = sub_saharan } } change_technology_group = sub_saharan }
+	else_if = { limit = { overlord = { technology_group = polynesian_tech } } change_technology_group = polynesian_tech }
+	else_if = { limit = { overlord = { technology_group = aboriginal_tech } } change_technology_group = aboriginal_tech }
+	else_if = { limit = { overlord = { technology_group = roman_tech_group } } change_technology_group = roman_tech_group }
+	else_if = { limit = { overlord = { technology_group = hungarian_tech_group } } change_technology_group = hungarian_tech_group }
+	else_if = { limit = { overlord = { technology_group = persian_tech_group } } change_technology_group = persian_tech_group }
+	else_if = { limit = { overlord = { technology_group = high_american } } change_technology_group = high_american }
+	else_if = { limit = { overlord = { technology_group = byzantine_tech_group } } change_technology_group = byzantine_tech_group }
+	else_if = { limit = { overlord = { technology_group = japanese } } change_technology_group = japanese }
+	else_if = { limit = { overlord = { technology_group = bulgarian_tech_group } } change_technology_group = bulgarian_tech_group }
+	else_if = { limit = { overlord = { technology_group = bohemian_tech_group } } change_technology_group = bohemian_tech_group }
+	else_if = { limit = { overlord = { technology_group = ottoman } } change_technology_group = ottoman }
+	else_if = { limit = { overlord = { technology_group = papuan_tech_group } } change_technology_group = papuan_tech_group }
+	else_if = { limit = { overlord = { technology_group = rapanuan_tech_group } } change_technology_group = rapanuan_tech_group }
+}

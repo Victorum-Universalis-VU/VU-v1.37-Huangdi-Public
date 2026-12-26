@@ -1,0 +1,48 @@
+#10171 - Rokkaku (split from 6467, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rokkaku"
+is_city = yes
+
+#Province Culture
+culture = kinki 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = rice
+
+#Default (1215.5.3: Enryaku-ji (Mount Hiei) and its Sakamoto estates - VU 2026-10-28)
+owner = ERJ
+controller = ERJ
+add_core = ERJ
+
+#Claimants
+add_core = HJO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	capital = "Sekigahara"
+	owner = RKK
+	controller = RKK
+	add_core = RKK
+	remove_core = ERJ
+	remove_core = KYO
+}

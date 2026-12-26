@@ -1,0 +1,36 @@
+#4391 - Vivarais
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Le Puy"
+is_city = yes
+
+#Province Culture
+culture = occitain
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables			#lentils
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VLY
+controller = VLY
+add_core = VLY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1

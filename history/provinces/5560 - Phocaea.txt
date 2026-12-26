@@ -1,0 +1,43 @@
+#5560 - Phocaea
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Phocaea"
+is_city = yes
+
+#Province Culture
+culture = greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = citrus			#City was valuable for its allum mines... but we don't have that. Going for citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEN
+controller = GEN
+add_core = GEN
+
+#Claimants
+add_core = SRU
+add_core = TUR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = NIC controller = NIC add_core = NIC } # Nicean territorial lands - By San Felipe
+1444.11.11 = { owner = GEN controller = GEN add_core = GEN add_core = BYZ } # Genoan territorial lands - By San Felipe

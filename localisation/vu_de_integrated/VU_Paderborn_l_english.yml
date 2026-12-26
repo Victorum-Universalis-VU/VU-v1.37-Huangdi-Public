@@ -1,0 +1,37 @@
+﻿l_english:
+ # Country:
+ PAD: "Paderborn"
+ PAD_ADJ: "Paderbornian"
+ SOE: "Soest"
+ SOE_ADJ: "Soestian"
+ 
+ # Ideas:
+ PAD_ideas: "Paderbornian Ideas"
+ PAD_ideas_start: "Paderbornian Traditions"
+ PAD_ideas_bonus: "Paderbornian Ambitions"
+ PAD_founded_by_charlemagne: "Charlemagne's Legacy"
+ desc_PAD_founded_by_charlemagne: "The legacy of Charlemagne's foundation of Paderborn infuses our city-state with historical prestige and a sense of divine mission."
+ PAD_founded_by_charlemagne_desc: "The legacy of Charlemagne's foundation of Paderborn infuses our city-state with historical prestige and a sense of divine mission."
+ PAD_trade_route: "Hellweg"
+ desc_PAD_trade_route: "The ancient Hellweg trade road passes through our territory, making Paderborn a natural waypoint for merchants travelling east to west across the Empire."
+ PAD_trade_route_desc: "The ancient Hellweg trade road passes through our territory, making Paderborn a natural waypoint for merchants travelling east to west across the Empire."
+ PAD_city_ward: "City Ward"
+ desc_PAD_city_ward: "A well-organised system of city wards ensures that Paderborn's streets are governed efficiently and defended by reliable local militia."
+ PAD_city_ward_desc: "A well-organised system of city wards ensures that Paderborn's streets are governed efficiently and defended by reliable local militia."
+ PAD_converting_efforts: "Religious Conversion"
+ desc_PAD_converting_efforts: "Our tireless efforts to convert the heathen peoples of the north have established Paderborn as a bastion of the faith on the frontier of Christendom."
+ PAD_converting_efforts_desc: "Our tireless efforts to convert the heathen peoples of the north have established Paderborn as a bastion of the faith on the frontier of Christendom."
+ PAD_war_endurance: "War Endurance"
+ desc_PAD_war_endurance: "Centuries of frontier conflict have hardened our soldiers and administrators, enabling Paderborn to withstand sieges and setbacks that would break a lesser state."
+ PAD_war_endurance_desc: "Centuries of frontier conflict have hardened our soldiers and administrators, enabling Paderborn to withstand sieges and setbacks that would break a lesser state."
+ PAD_rebuilding: "Rebuilding Abilities"
+ desc_PAD_rebuilding: "Our mastery of rebuilding after war and hardship has allowed Paderborn to recover from calamities that leave other states permanently weakened."
+ PAD_rebuilding_desc: "Our mastery of rebuilding after war and hardship has allowed Paderborn to recover from calamities that leave other states permanently weakened."
+ PAD_rich_diocese: "A Wealthy Diocese"
+ desc_PAD_rich_diocese: "The wealth accumulated by Paderborn's ancient diocese sustains our realm, funding both spiritual works and the practical business of governance."
+ PAD_rich_diocese_desc: "The wealth accumulated by Paderborn's ancient diocese sustains our realm, funding both spiritual works and the practical business of governance."
+ 
+ # Decisions:
+ form_paderborn_nation_title: "Form the Prince-Bishopric of Paderborn"
+ form_paderborn_nation_desc: "The Prince-Bishopric of Paderborn was an ecclesiastical principality of the Holy Roman Empire from 1281 to 1802. The Diocese of Paderborn was founded in 799 by Pope Leo III. In the early years it was subordinated to the bishop of Würzburg. Since 855 the clergy had the right to elect the bishop. The diocese included the larger part of Lippe, Waldeck, and nearly half of the County of Ravensberg. \n\nWe, as the owner of §Y[2972.GetName]§!, have to honor this legacy and recreate the @PAD §YPrince-Bishopric of Paderborn§!."
+ 

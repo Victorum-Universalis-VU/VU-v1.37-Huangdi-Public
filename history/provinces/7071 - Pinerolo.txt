@@ -1,0 +1,51 @@
+#7071 - Pinerolo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pinerolo"
+is_city = yes
+
+#Province Culture
+culture = piedmontese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = paper		#cloth of livestock could also work
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SAV
+controller = SAV
+add_core = SAV
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5			#Capital of Savoy-Achaia branch of Savoy from 1295, and apparently quite a flourishing city in the early period
+base_production = 5
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 35
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1418.12.6 = {
+	add_local_autonomy = -35
+	base_tax = 3
+	base_production = 3
+	base_manpower = 2
+}	#Extinction of Savoy-Achaia, the autonomous principality merges with Savoy, and the city loses some importance.

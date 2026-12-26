@@ -1,0 +1,41 @@
+#5274 - Ajdabiya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ajdabiya"
+is_city = yes
+
+#Province Culture
+culture = tripolitanian
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = camel
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BSM
+controller = BSM
+add_core = BSM
+
+#Claimants
+add_core = TRP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

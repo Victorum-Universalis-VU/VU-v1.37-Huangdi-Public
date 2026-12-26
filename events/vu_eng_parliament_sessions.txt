@@ -1,0 +1,72 @@
+#####################################################################
+# VU Parliament of England session events (Darth Modus, 2026-10-28).
+# Fired by the vu_english_parliament_mechanic buttons. Player-only flavour (ai_chance factor 0). Each gives a
+# small choice on top of the 10-year session modifier the button already adds. Era: Montfort's Parliament
+# (1265) onwards. Placeholder picture: Montfort's Parliament (GFX to-do).
+#####################################################################
+
+namespace = vu_eng_parliament_session
+
+# Ask for a Subsidy
+country_event = {
+	id = vu_eng_parliament_session.1
+	title = vu_eng_parliament_session.1.t
+	desc = vu_eng_parliament_session.1.d
+	picture = vu_montfort_parliament_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_eng_parliament_session.1.a		# a tenth and fifteenth on movable goods
+		add_treasury = 60
+		add_estate_loyalty = { estate = estate_burghers loyalty = -5 }
+	}
+	option = {
+		name = vu_eng_parliament_session.1.b		# a subsidy on the export of wool
+		add_treasury = 45
+		add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+	}
+}
+
+# Hear the Petitions
+country_event = {
+	id = vu_eng_parliament_session.2
+	title = vu_eng_parliament_session.2.t
+	desc = vu_eng_parliament_session.2.d
+	picture = vu_montfort_parliament_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_eng_parliament_session.2.a		# the king wills it
+		add_stability = 1
+		add_estate_loyalty = { estate = estate_burghers loyalty = 5 }
+	}
+	option = {
+		name = vu_eng_parliament_session.2.b		# the king will consider it
+		add_adm_power = 25
+		add_estate_loyalty = { estate = estate_burghers loyalty = -5 }
+	}
+}
+
+# Supply for the War
+country_event = {
+	id = vu_eng_parliament_session.3
+	title = vu_eng_parliament_session.3.t
+	desc = vu_eng_parliament_session.3.d
+	picture = vu_montfort_parliament_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_eng_parliament_session.3.a		# commissions of array in every shire
+		add_manpower = 1
+		add_army_tradition = 5
+	}
+	option = {
+		name = vu_eng_parliament_session.3.b		# pay retinues raised by indenture
+		add_mil_power = 20
+		add_army_tradition = 5
+		add_treasury = -20
+	}
+}

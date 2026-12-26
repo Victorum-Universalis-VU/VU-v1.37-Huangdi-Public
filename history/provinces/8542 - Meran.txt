@@ -1,0 +1,36 @@
+#8542 - Meran
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Meran"
+is_city = yes
+
+#Province Culture
+culture = austrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TIR
+controller = TIR
+add_core = TIR
+
+#Claimants
+add_core = FRG
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 3
+base_manpower = 2

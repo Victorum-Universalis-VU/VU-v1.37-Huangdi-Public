@@ -1,0 +1,47 @@
+#3567 - Tierzo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Molina"
+is_city = yes
+
+#Province Culture
+culture = castillian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = saffron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAS
+controller = CAS
+add_core = CAS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = TLD 
+	controller = TLD 
+	add_core = TLD 
+} # Castilian territorial lands - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = CAS
+}

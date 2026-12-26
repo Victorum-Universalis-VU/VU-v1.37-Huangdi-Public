@@ -1,0 +1,43 @@
+#8081 - Antequera
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Antequera"
+is_city = yes
+
+#Province Culture
+culture = andalusi_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AMD
+controller = AMD
+add_core = AMD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+    owner = GRA
+    controller = GRA
+    add_core = GRA
+    remove_core = AMD
+} # Granadan territorial lands - By San Felipe

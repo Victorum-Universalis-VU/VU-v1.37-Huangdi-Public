@@ -1,0 +1,140 @@
+#HES - Hessen 
+government = monarchy
+add_government_reform = hessian_militarized_monarchy_reform
+government_rank = 6 #Duchy
+primary_culture = hessian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 81 #Hesse
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR HES
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Border friction over the Rhenish frontier and neighboring Thuringian land expansions
+    historical_rival = THU #Landgraviate of Thuringia / Primary territorial and dynastic claimant
+    historical_rival = MAI #Archbishopric of Mainz / Competitive southern ecclesiastical rival
+    historical_friend = FRA #Kingdom of France / Strong Capetian diplomatic partner balancing the HRE
+
+    #Ruler: Heinrich I (Foundational dynamic landgrave anchoring early Hessian territorial autonomy)
+    monarch = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Hessen"
+        birth_date = 1175.1.1
+        adm = 4 #Shrewd administrator who consolidated regional land bailiwicks and customs houses
+        dip = 3 #Adept at navigating the dangerous imperial crosswinds of the Staufen courts
+        mil = 4 #Hardened frontier commander veteran in building fortified stone valley keeps
+    }
+
+    #Queen Consort: Doña Adelheid (Ties to prominent regional high-tier Saxon noble lines)
+    queen = {
+        country_of_origin = HES
+        name = "Adelheid"
+        dynasty = "von Hessen"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Otto (Groomed successor trained in regional comtal court and frontier logistics)
+    heir = {
+        name = "Otto"
+        monarch_name = "Otto I"
+        dynasty = "von Hessen"
+        birth_date = 1202.1.1
+        death_date = 1258.8.14
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Capable young soldier trained extensively in Rhenish bottleneck pass defense
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Heinrich von Hessen personally commanding the local march shield armies
+    leader = {
+        name = "Heinrich von Hessen"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by intense, localized valley skirmishes
+        siege = 2
+    }
+}
+
+#---DOCKING RECONSTRUCTED TIMELINE SCRIPT (HISTORY BY DM)---
+
+1376.1.1 = {
+    monarch = {
+        name = "Hermann II"
+        dynasty = "von Hessen"
+        birth_date = 1341.1.1
+        adm = 1
+        dip = 2
+        mil = 2
+    }
+}
+
+1402.2.6 = {
+    heir = {
+        name = "Ludwig"
+        monarch_name = "Ludwig I"
+        dynasty = "von Hessen"
+        birth_date = 1402.2.6
+        death_date = 1458.1.17
+        claim = 95
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+}
+
+1413.1.1 = {
+    monarch = {
+        name = "Ludwig I"
+        dynasty = "von Hessen"
+        birth_date = 1402.2.6
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+    clear_scripted_personalities = yes
+    add_ruler_personality = entrepreneur_personality
+    add_ruler_personality = midas_touched_personality
+    add_ruler_personality = lawgiver_personality
+}
+
+1433.9.8 = {
+    queen = {
+        country_of_origin = SAX
+        name = "Anna"
+        dynasty = "von Wettin"
+        birth_date = 1420.6.5
+        death_date = 1462.9.17
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+}
+
+1438.9.7 = {
+    heir = {
+        name = "Ludwig"
+        monarch_name = "Ludwig II"
+        dynasty = "von Hessen"
+        birth_date = 1438.9.7
+        death_date = 1471.11.8
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 0
+    }
+}

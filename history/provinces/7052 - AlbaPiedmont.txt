@@ -1,0 +1,36 @@
+#7052 - AlbaPiedmont
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alba"	#and Bra
+is_city = yes
+
+#Province Culture
+culture = piedmontese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MFA
+controller = MFA
+add_core = MFA
+
+#Claimants
+add_core = ALP
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3

@@ -1,0 +1,30 @@
+#SKY - Sakya
+#VU 2026-10-28: Tibet 1215 tag
+government = theocracy
+add_government_reform = leading_clergy_reform
+primary_culture = tibetan
+religion = vajrayana
+technology_group = chinese
+capital = 4514
+
+#Drakpa Gyaltsen (1147-1216), third of the Five Sakya Patriarchs; his nephew Sakya Pandita (1182-1251) succeeded in 1216 and later went to the Mongol prince Koden (1244-47).
+1172.1.1 = {
+	monarch = {
+		name = "Drakpa Gyaltsen"
+		dynasty = "Khon"
+		birth_date = 1147.1.1
+		adm = 3
+		dip = 3
+		mil = 1
+	}
+	heir = {
+		name = "Kunga Gyaltsen"
+		monarch_name = "Kunga Gyaltsen"
+		dynasty = "Khon"
+		birth_date = 1182.1.1
+		claim = 90
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

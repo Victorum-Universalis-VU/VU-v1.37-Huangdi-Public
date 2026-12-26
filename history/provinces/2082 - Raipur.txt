@@ -1,0 +1,45 @@
+#2082 - Raipur
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Raipur"
+is_city = yes
+
+#Province Culture
+culture = chhattisgarhi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = rice
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RTT
+controller = RTT
+add_core = RTT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes
+
+1444.11.11 = {
+	owner = RAI
+	controller = RAI
+	add_core = RAI
+	remove_core = RTT
+} # VU revert to 1444 (Sphinxy China)

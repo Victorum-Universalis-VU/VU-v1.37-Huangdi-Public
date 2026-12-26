@@ -1,0 +1,65 @@
+#2099 - Kandy
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gampala"
+is_city = yes
+
+#Province Culture
+culture = sinhala
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the kingdom of Polonnaruwa - VU 2026-10-28)
+owner = PLN
+controller = PLN
+add_core = PLN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 5
+
+#Commerce
+center_of_trade = 2
+
+#Resources
+latent_trade_goods = {
+	rubber
+}
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+	name = vu_potential_archaeological_dig
+	duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Triggered Modifiers
+add_province_triggered_modifier = religious_center
+add_province_triggered_modifier = theravada_kotte
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	add_core = KND
+	remove_core = PLN
+	owner = CEY
+	controller = CEY
+	add_core = CEY
+	remove_core = KND	# VU 2026-12: 1444 owner fix (Kotte ruled the hill country until c.1469)
+}

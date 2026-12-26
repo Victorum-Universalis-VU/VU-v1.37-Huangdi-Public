@@ -1,0 +1,55 @@
+#10409 - Hanthawaddy (split from 586, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hanthawaddy"
+is_city = yes
+
+#Province Culture
+culture = mon
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = cotton
+
+#Default (1215.5.3: the Pagan Empire (Htilominlo) - VU 2026-10-28)
+owner = PGN
+controller = PGN
+add_core = PGN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = PEG
+	controller = PEG
+	add_core = PEG
+	remove_core = PGN
+}

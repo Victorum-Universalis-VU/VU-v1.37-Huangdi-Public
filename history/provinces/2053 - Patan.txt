@@ -1,0 +1,47 @@
+#2053 - Patan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Anahilapataka"
+is_city = yes
+
+#Province Culture
+culture = gujarati
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Chaulukya (Solanki) of Gujarat, Bhima II - VU 2026-10-28)
+owner = GUJ
+controller = GUJ
+add_core = GUJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_jains_or_burghers_effect = yes
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	add_core = MAW
+	capital = "Patan"
+	owner = GUJ
+	controller = GUJ
+	remove_core = MAW	# VU 2026-12: 1444 owner fix (Mewar held Marwar 1438-1453)
+}

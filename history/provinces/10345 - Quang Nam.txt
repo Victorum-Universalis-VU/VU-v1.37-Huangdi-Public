@@ -1,0 +1,54 @@
+#10345 - Quang Nam (split from 1022, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Quang Nam"
+is_city = yes
+
+#Province Culture
+culture = cham
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = seafood
+
+#Default (1215.5.3: Champa - annexed by the Khmer 1203-1220 and ruled through a Cham prince - VU 2026-10-28)
+owner = CHA
+controller = CHA
+add_core = CHA
+
+#Claimants
+add_core = ANN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+    #Province Modifiers
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = CHA
+	controller = CHA
+	add_core = CHA
+	add_core = ANN
+	remove_core = DAI
+	owner = DAI
+	controller = DAI
+	add_core = CHA
+	add_core = DAI
+}

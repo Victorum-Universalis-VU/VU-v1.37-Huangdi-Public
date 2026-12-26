@@ -1,0 +1,47 @@
+#AB0 - Oviedo
+government = theocracy
+primary_culture = asturian
+religion = catholic
+#technology_group = western
+technology_group = spanish_tech_group
+unit_type = western
+capital = 207 #Oviedo
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Sovereign independent ecclesiastical territory.
+    # Prince-Archbishoprics are strictly assigned to Marquisate/March level (Rank 5).
+    add_government_reform = church_of_spain_bishopric_reform
+    government_rank = 3 # Bishopric tier - Oviedo was an exempt bishopric (directly under Rome) until raised to an archdiocese in 1954 - VU
+
+    historical_rival = LON # Kingdom of Leon / Synced to your active database tag
+    historical_rival = NAV # Kingdom of Navarre / Competitive northern Iberian power block
+    historical_friend = CAS # Castile / Core protective crown anchor and defensive ally
+
+    monarch = {
+        name = "Juan"
+        monarch_name = "Juan I"
+        dynasty = "de Oviedo"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    # No redundant reform or rank entries needed as they carry over from 1215.
+    historical_rival = NAV # Kingdom of Navarre
+    historical_friend = CAS # Castile
+
+    # Active historical Bishop of Oviedo in November 1444: Diego Rapado
+    monarch = {
+        name = "Diego"
+        monarch_name = "Diego I"
+        dynasty = "Rapado"
+        birth_date = 1392.1.1
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+}

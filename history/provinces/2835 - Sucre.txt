@@ -1,0 +1,33 @@
+#2835 - Sucre
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sucre"
+is_city = yes
+
+#Province Culture
+culture = aimara
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CRA
+controller = CRA
+add_core = CRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8 
+base_production = 8
+base_manpower = 2 

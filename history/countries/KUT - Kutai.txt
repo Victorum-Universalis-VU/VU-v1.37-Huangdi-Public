@@ -1,0 +1,19 @@
+#KUT - Kutai 
+government = monarchy
+add_government_reform = vu_divine_monarchy_reform
+government_rank = 4 #Great Raja
+primary_culture = kutainese
+technology_group = chinese
+religion = hinduism
+capital = 638	# Kutai
+
+#History by DM
+1429.1.1 = {
+	monarch = {
+		name = "Kertabumi" # fictional
+		dynasty = "Kartanegara"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

@@ -1,0 +1,91 @@
+﻿l_english:
+ # ==========================================
+ # MISSION TOOLTIPS & DESCRIPTIONS
+ # ==========================================
+ azt_some_north_title: "Perilous Northern Frontiers"
+ azt_some_north_desc: "The arid expanses to our north are teeming with fierce, untamed tribes. Though numerous and courageous, their fearsome spirits will only make their beating hearts a more magnificent offering upon the blood-stained altars of our gods."
+ azt_more_north_title: "The Tepic Defiance"
+ azt_more_north_desc: "The proud people of Tepic foolishly mistake our patience for weakness, clinging fiercely to their fragile sovereignty. We shall march north to shatter their delusions of security and force them under our imperial yoke."
+ azt_techwoke_title: "Subjugate the Northern Wastes"
+ azt_techwoke_desc: "The time has come to systematically crush the remaining northern chieftains. Their resistance will be broken, and their captured warriors will provide the precious vital essence required to fuel our sacred sacrificial rites."
+ azt_cities_title: "The Legacy of the Triple Alliance"
+ azt_cities_desc: "The foundations of Aztec hegemony rest upon the legendary Triple Alliance of Texcoco, Tlacopan, and Tenochtitlan. Though historically fractious, we must solidify the absolute supremacy of Tenochtitlan before external forces can exploit internal rivalries."
+ azt_flower_wars_title: "The Sacred Flower Wars"
+ azt_flower_wars_desc: "To avert cosmic doom, the Nahuatl nations engage in ritualized warfare. These conflicts are fought not for territorial conquest, but to secure a perpetual harvest of high-born captives destined for the altars of the divine."
+ azt_blood_for_the_blood_gods_title: "Blood for the Blood Gods"
+ azt_blood_for_the_blood_gods_desc: "The sun demands constant nourishment, and the cosmic order must be maintained. We shall unleash a torrent of blood across the battlefield—skulls for the skull throne!"
+ azt_reformed_religion_title: "Codify the Nahuatl Faith"
+ azt_reformed_religion_desc: "For too long, our sacred traditions have been scattered across Mesoamerica without centralized leadership or unified dogma. We will forge a highly structured, unyielding head of religion to guide our people out of spiritual isolation."
+ azt_vu_Aztecs_Events_title: "The Sunset Horizon"
+ azt_vu_Aztecs_Events_desc: "The lands of our own continent have been fully exploited, and our supply of captives runs thin. Yet across the great Western ocean lies a wealthy, densely populated Old World—the ultimate hunting ground to appease our ravenous deities."
+ azt_tlaxcala_totonac_title: "The Annihilation of Tlaxcala"
+ azt_tlaxcala_totonac_desc: "Tlaxcala remains a persistent thorn in our side, defying our hegemony through sheer stubbornness. Their centuries of independence end today; we shall completely erase their state from the annals of history."
+ azt_yokotan_title: "Breaching the Mayan Frontier"
+ azt_yokotan_desc: "The Mayans shroud themselves in the legacy of their grand history and towering, heavenly architecture. However, ancient monuments offer no protection against the unyielding fury of our modern imperial armies."
+ 
+ # ==========================================
+ # ENHANCED EVENT STRINGS
+ # ==========================================
+ vu_Aztecs_Events.1.t: "Strangers from Beyond the Endless Sea"
+ vu_Aztecs_Events.1.d: "A fleet of strange ships has anchored off our eastern shore. The pale men who came ashore carry goods we have never seen: dark glass beads, polished pearls and brightly dyed cloth. Our interpreters cannot understand a word they say, but their gestures make one thing clear. They want land in exchange for these trinkets."
+ vu_Aztecs_Events.1.a: "A deep, ominous shadow falls over our shores..."
+ 
+ vu_Aztecs_Events.2.t: "The Desolation of Rome"
+ vu_Aztecs_Events.2.d: "Our vanguard has successfully stormed the gates of Rome, breaching the inner sanctuaries of the Vatican. The ensuing sack turned the Tiber red, leaving the heart of the Christian world utterly shattered. Christendom watches in absolute horror as their holy city falls to the unyielding standard-bearers of the Sun."
+ vu_Aztecs_Events.2.a: "The gods demand a global harvest!"
+ 
+ vu_Aztecs_Events.3.t: "The Eclipse of Constantinople"
+ vu_Aztecs_Events.3.d: "The legendary Queen of Cities, Constantinople, has succumbed to our relentless siege lines. Its grand basilicas and formidable fortifications are ours, leaving the surviving clergy, aristocracy, and commoners entirely at the mercy of our sacrificial daggers."
+ vu_Aztecs_Events.3.a: "Leave nothing but ashes and offerings!"
+  
+ vu_Aztecs_Events.4.t: "The Evolution of the State"
+ vu_Aztecs_Events.4.d: "The radical re-codification of our faith has sent shockwaves through our traditional power structures. Scholars and generals alike now demand a total restructuring of the state apparatus to better govern our sprawling global territories. Which path shall the empire tread?"
+ vu_Aztecs_Events.4.a: "Centralize all power under a single, absolute Sovereign."
+ vu_Aztecs_Events.4.b: "Dissolve the monarchy. The state belongs to the citizens!"
+ vu_Aztecs_Events.4.c: "Let the high priesthood steer the empire by divine decree."
+ vu_Aztecs_Events.4.e: "The spirits of the endless plains beckon us back to tribal dominance..."
+ 
+ # ==========================================
+ # GAME TOOLTIPS & ENGINE DESCRIPTIONS
+ # ==========================================
+ sunset.tooltip: "§RThe Old World shall burn to ash under our advance.§!"
+ sunset_invasion: "The Sunset Invasion"
+ sunset_invasion_constantinople.tooltip: "§RThe historic city of Constantinople is utterly devastated, permanently granting us immense religious and military prestige.§!"
+ vu_rome_has_fallen_desc: "The eternal capital of the old world has fallen to the high standard bearers of the Sun Empire, permanently shattering European prestige."
+ MEromehasfallen.tooltip: "Rome has fallen to the Aztec Empire! All nations with their capital situated in the Italian region will suffer catastrophic, permanent diplomatic penalties."
+ vu_blood_modifier_desc: "The grand altars of our newly conquered European domains run red with continuous sacrifices, ensuring the eternal supremacy of our expanding empire."
+ sunset_invasion_europe_tooltip: "The High Emperor has declared a sacred, unyielding campaign against the kingdoms of Europe. The terminal twilight of the old world begins."
+
+ # ==========================================
+ # NATIONAL MODIFIERS
+ # ==========================================
+ azt_flower_warsME: "The Flower Wars"
+ desc_azt_flower_warsME: "The Flower Wars continue to provide a steady supply of captives for the sacred rituals that sustain our empire."
+ azt_north: "Subjugation of the Northern Tribes"
+ desc_azt_north: "Expansion northward has brought new tributaries under Aztec dominion, extending the reach of the empire."
+ azt_techwoke1: "A Unified Realm"
+ desc_azt_techwoke1: "Awareness of foreign technologies has begun to filter into Aztec society, sparking interest in new methods."
+ alliance_city: "The Triple Alliance Consolidated"
+ desc_alliance_city: "A city built around an alliance pact serves as a symbol of unity and shared purpose among our confederated peoples."
+ azt_blood_for_the_blood_gods1: "Blood for the Blood Gods!"
+ desc_azt_blood_for_the_blood_gods1: "The blood sacrifice has been made, appeasing the gods and ensuring their continued favour for our people."
+ azt_prepare_vu_Aztecs_Events: "Imperial Mobilization for the Sunset Horizon"
+ desc_azt_prepare_vu_Aztecs_Events: "Preparations are underway for the great ceremonial events that will define the next chapter of our empire."
+ vu_azt_vu_Aztecs_Events: "The Sunset Invasion"
+ desc_vu_azt_vu_Aztecs_Events: "The great events of the Aztec mission cycle have been set in motion, determining the destiny of our empire."
+ MEromehasfallen: "The Fall of Rome"
+ desc_MEromehasfallen: "The fall of Rome has sent shockwaves through the Christian world, reshaping the political landscape of Italy."
+ MEblood: "The Sacking of Constantinople"
+ desc_MEblood: "Blood has been spilled in pursuit of power, leaving a legacy that will shape our realm for years to come."
+
+ # ==========================================
+ # CASUS BELLI TYPES & WAR GOALS
+ # ==========================================
+ cb_sunset_invasion: "Sunset Invasion"
+ cb_sunset_invasion_desc: "The High Emperor has declared a total, apocalyptic campaign against the kingdoms of Europe. The Old World shall burn to nourish the Sun!"
+ 
+ sunset_invasion_on_europe: "Establish Imperial Foothold"
+ sunset_invasion_on_europe_desc: "The core objective of this vanguard operation is to secure absolute territorial control over the targeted province."
+ 
+ OLD_WORLD_BURN: "Conquer all provinces within §YEurope§!."
+ SUNSET_INVASION: "$ORDER$ Sunset Invasion against $SECOND_NAME$"

@@ -1,0 +1,57 @@
+#2177 - Ningwu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ningwu"
+is_city = yes
+
+#Province Culture
+culture = jin
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = JIN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 6
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Monuments
+
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+#fort_15th = yes #the Nine Garrisons
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = JIN
+	remove_core = KHA
+} # VU revert to 1444 - DM

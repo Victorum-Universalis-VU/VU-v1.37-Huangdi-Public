@@ -1,0 +1,33 @@
+#7690 - Bockenem
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bockenem"
+is_city = yes
+
+#Province Culture
+culture = eastphalian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRU
+controller = BRU
+add_core = BRU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

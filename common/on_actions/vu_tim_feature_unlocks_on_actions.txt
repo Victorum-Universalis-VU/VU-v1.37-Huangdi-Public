@@ -1,0 +1,45 @@
+# Timurid feature-unlock wiring - VU / Darth Modus
+# Grants the Timurid feature-unlock flags at game start and to any tag that becomes Timurid-identity
+# later (next ruler change). Sentinel-guarded inside vu_tim_grant_feature_unlocks (one-shot/country).
+# ROOT = country
+
+on_startup = {
+	if = {
+		limit = {
+			OR = {
+				tag = TIM
+				tag = MUG
+				dynasty = "Timurid"
+			}
+		}
+		vu_tim_grant_feature_unlocks = yes
+	}
+}
+
+on_new_monarch = {
+	if = {
+		limit = {
+			OR = {
+				tag = TIM
+				tag = MUG
+				dynasty = "Timurid"
+			}
+		}
+		vu_tim_grant_feature_unlocks = yes
+	}
+}
+
+# War-elephant modernisation: once a Timurid power reaches mil-tech 18 its elephants are upgraded -
+# swap the base war-elephant unlock for the "modified" one, which enables the upgraded merc company
+# (vu_tim_war_elephants_upgraded needs modified AND NOT unlocked). Only fires for tags that hold the
+# base unlock, so it is self-limited to the Timurid sphere and runs once (the flag swap stops re-entry).
+on_bi_yearly_pulse = {
+	if = {
+		limit = {
+			has_country_flag = vu_tim_unlocked_war_elephants
+			mil_tech = 18
+		}
+		clr_country_flag = vu_tim_unlocked_war_elephants
+		set_country_flag = vu_tim_modified_war_elephants
+	}
+}

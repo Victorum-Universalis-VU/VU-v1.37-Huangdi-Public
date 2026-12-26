@@ -1,0 +1,15 @@
+#VU 2026-10-23: schedules 'The King's Favourite' (events/vu_eng_favourite.txt) once at game start.
+#1 June 1306 = 33243 days after the 1215.5.3 bookmark (EU4 has no leap years). Nothing at the 1444 start.
+vu_schedule_eng_favourite = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = vu_eng_favourite_scheduled }
+			NOT = { is_year = 1306 }
+		}
+		set_global_flag = vu_eng_favourite_scheduled
+		if = {
+			limit = { exists = ENG }
+			ENG = { country_event = { id = vu_eng_favourite.1 days = 33243 } }
+		}
+	}
+}

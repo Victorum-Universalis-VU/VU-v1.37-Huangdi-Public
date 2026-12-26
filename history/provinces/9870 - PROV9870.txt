@@ -1,0 +1,19 @@
+# 9870 - PROV9870
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4210; reverts to Sphinxy's 1444 data below.
+
+culture = uyghur
+religion = sunni
+capital = "Aksai Chin"
+trade_goods = wool
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+native_size = 100
+native_ferocity = 10
+native_hostileness = 10
+
+1444.11.11 = {
+	culture = ladakhi
+	religion = bon
+} # VU revert to 1444 (Sphinxy China)

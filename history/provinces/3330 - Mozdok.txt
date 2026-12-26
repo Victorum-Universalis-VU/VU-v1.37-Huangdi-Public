@@ -1,0 +1,49 @@
+#3330 - Mozdok
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gerben"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRB
+controller = TRB
+add_core = TRB
+
+#Claimants
+add_core = DAG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 3 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = GOL
+	controller = GOL
+	add_core = GOL
+	remove_core = TRB
+	culture = astrakhani
+	#Claimants
+	add_core = AST
+} # VU revert to 1444 - DM

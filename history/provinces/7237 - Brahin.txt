@@ -1,0 +1,47 @@
+#7237 - Brahin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Brahin"
+is_city = yes
+
+#Province Culture
+culture = polesian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIR
+controller = KIR
+add_core = KIR
+
+#Claimants
+add_core = CHR
+add_core = KJW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = KIE
+	controller = KIE
+	add_core = KIE
+	remove_core = KIR
+}

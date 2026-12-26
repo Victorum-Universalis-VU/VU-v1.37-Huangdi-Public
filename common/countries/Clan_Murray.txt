@@ -1,0 +1,40 @@
+#CMY - Clan_Murray
+graphical_culture = westerngfx
+
+color = { 0  0  180 }
+
+historical_idea_groups = {
+	administrative_ideas
+	defensive_ideas
+	trade_ideas
+	economic_ideas
+	offensive_ideas
+	quality_ideas
+	expansion_ideas
+	influence_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Placeholder #0" = 100
+}
+
+leader_names = {
+	Stewart Douglas Campbell Bruce Wallace Murray Graham Lindsay Hamilton Gordon Kennedy Sinclair Lennox Crawford Erskine Maxwell
+}
+
+ship_names = {
+	"Great Michael" "Yellow Carvel" Lion Margaret "Saint Andrew" Unicorn James Thistle Robert Falcon "Mary Willoughby" Eagle Blackadder "Flower of Scotland"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

@@ -1,0 +1,39 @@
+#8610 - Edremit
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Edremit"
+is_city = yes
+
+#Province Culture
+culture = greek				#Greeks were still dominating the coast around that time
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = olive_oil 		#Edremit's economy largely relies on olives
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUR
+controller = TUR
+add_core = TUR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = LAE controller = LAE add_core = LAE } # Latin territorial lands - By San Felipe
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR add_core = BYZ } # Turkish territorial lands - By San Felipe

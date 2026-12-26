@@ -1,0 +1,43 @@
+#3643 - Gulistan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gulistan"
+is_city = yes
+
+#Province Culture
+culture = afghani		#general Dari
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = SIS
+add_core = AFG
+add_core = KHO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

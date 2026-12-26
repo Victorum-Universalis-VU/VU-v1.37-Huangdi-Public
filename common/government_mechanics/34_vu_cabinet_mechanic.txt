@@ -1,0 +1,89 @@
+#VU - The Cabinet (Darth Modus, 2026-10-30). Modelled on the Baronial Council (29_vu_baronial_council_mechanic.txt).
+# Granted by vu_unk_cabinet_reform (vu_english_council_reforms.txt) - England's King's Council line, the United Kingdom, from 1721.
+# The power accrues monthly; each button spends 50 for a 10-year session modifier and a meeting event. AI never uses it.
+
+vu_cabinet_unk_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 29 #VU 2026-10-30: own frame (Modus's art: Number 10 - Cabinet) - was 22 = Bohemian Council of Nobles
+
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		vu_cabinet_confidence = {
+			max = 100
+			base_monthly_growth = 0.25
+			scaled_modifier = {
+				modifier = {
+					administrative_efficiency = 0.05
+					diplomatic_reputation = 1
+					naval_morale = 0.05
+				}
+			}
+		}
+	}
+
+	interactions = {
+		vu_cabinet_unk_treasury_interaction = {
+			icon = GFX_vu_cabinet_unk_adm_button #own sprite - Modus's art (Robert Walpole)
+			cost_type = vu_cabinet_confidence
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_cabinet_unk_treasury_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_cabinet_unk_treasury_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_cabinet_unk.1
+					tooltip = vu_cabinet_unk_treasury_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_cabinet_unk_concert_interaction = {
+			icon = GFX_vu_cabinet_unk_dip_button #own sprite - Modus's art (Viscount Castlereagh)
+			cost_type = vu_cabinet_confidence
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_cabinet_unk_concert_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_cabinet_unk_concert_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_cabinet_unk.2
+					tooltip = vu_cabinet_unk_concert_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_cabinet_unk_direct_war_interaction = {
+			icon = GFX_vu_cabinet_unk_mil_button #own sprite - Modus's art (Pitt the Elder)
+			cost_type = vu_cabinet_confidence
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_cabinet_unk_direct_war_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_cabinet_unk_direct_war_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_cabinet_unk.3
+					tooltip = vu_cabinet_unk_direct_war_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+	}
+}

@@ -1,0 +1,152 @@
+# VU 2026-12: estate modifier keys for the Korean estates (the State Council's are in VU_china_modifiers.txt)
+estate_korea_yangban = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_korea_yangban_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_yangban
+		}
+	}
+	modifier_definition = {
+		type = loyalty
+		key = korea_yangban_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_yangban
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = estate_korea_yangban_influence_modifier
+		trigger = {
+			has_estate = estate_korea_yangban
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = korea_yangban_influence_modifier
+		trigger = {
+			has_estate = estate_korea_yangban
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = korea_yangban_privilege_slots
+		trigger = {
+			has_estate = estate_korea_yangban
+		}
+	}
+}
+
+estate_korea_jungin = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_korea_jungin_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_jungin
+		}
+	}
+	modifier_definition = {
+		type = loyalty
+		key = korea_jungin_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_jungin
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = estate_korea_jungin_influence_modifier
+		trigger = {
+			has_estate = estate_korea_jungin
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = korea_jungin_influence_modifier
+		trigger = {
+			has_estate = estate_korea_jungin
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = korea_jungin_privilege_slots
+		trigger = {
+			has_estate = estate_korea_jungin
+		}
+	}
+}
+
+estate_korea_sangmin = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_korea_sangmin_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_sangmin
+		}
+	}
+	modifier_definition = {
+		type = loyalty
+		key = korea_sangmin_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_sangmin
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = estate_korea_sangmin_influence_modifier
+		trigger = {
+			has_estate = estate_korea_sangmin
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = korea_sangmin_influence_modifier
+		trigger = {
+			has_estate = estate_korea_sangmin
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = korea_sangmin_privilege_slots
+		trigger = {
+			has_estate = estate_korea_sangmin
+		}
+	}
+}
+
+estate_korea_cheonmin = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_korea_cheonmin_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_cheonmin
+		}
+	}
+	modifier_definition = {
+		type = loyalty
+		key = korea_cheonmin_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_cheonmin
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = estate_korea_cheonmin_influence_modifier
+		trigger = {
+			has_estate = estate_korea_cheonmin
+		}
+	}
+	modifier_definition = {
+		type = influence
+		key = korea_cheonmin_influence_modifier
+		trigger = {
+			has_estate = estate_korea_cheonmin
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = korea_cheonmin_privilege_slots
+		trigger = {
+			has_estate = estate_korea_cheonmin
+		}
+	}
+}

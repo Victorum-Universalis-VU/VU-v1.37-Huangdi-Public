@@ -1,0 +1,23 @@
+# 9964 - PROV9964
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4449; reverts to Sphinxy's 1444 data below.
+
+owner = KSH
+controller = KSH
+add_core = KSH
+culture = kashmiri
+religion = hinduism
+capital = ""
+trade_goods = lead
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+
+1444.11.11 = {
+	owner = TIA
+	controller = TIA
+	add_core = TIA
+	remove_core = KSH
+	culture = dogri
+} # VU revert to 1444 (Sphinxy China)

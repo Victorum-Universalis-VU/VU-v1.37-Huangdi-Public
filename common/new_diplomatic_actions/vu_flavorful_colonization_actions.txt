@@ -1,0 +1,209 @@
+# Flavorful Colonization - Covert Diplomatic Actions - Panthera
+
+# Hijack Colonial Supply Fleet: disrupts colonial growth, drains settlers, and escalates Colonial Trauma - Panthera
+vu_hijack_colonial_fleet = {
+	category = covert
+	require_acceptance = no
+
+	is_visible = {
+		num_of_ports = 1
+		FROM = {
+			OR = {
+				any_owned_province = { is_colony = yes }
+				any_subject_country = {
+					is_colonial_nation = yes
+					any_owned_province = { is_colony = yes }
+				}
+			}
+		}
+	}
+
+	is_allowed = {
+		sailors = 500
+		if = {
+			limit = {
+				OR = {
+					religion_group = muslim
+					culture_group = berber_group
+					primary_culture = moroccan
+					primary_culture = algerian
+					primary_culture = tunisian
+					has_reform = pirate_republic_reform
+					has_idea_group = maritime_ideas
+					has_idea_group = spy_ideas
+				}
+			}
+			has_spy_network_in = {
+				who = FROM
+				value = 35
+			}
+		}
+		else = {
+			has_spy_network_in = {
+				who = FROM
+				value = 50
+			}
+		}
+		NOT = {
+			FROM = { has_country_modifier = vu_colonial_raid_cooldown }
+		}
+	}
+
+	on_accept = {
+		if = {
+			limit = {
+				OR = {
+					religion_group = muslim
+					culture_group = berber_group
+					primary_culture = moroccan
+					primary_culture = algerian
+					primary_culture = tunisian
+					has_reform = pirate_republic_reform
+					has_idea_group = maritime_ideas
+					has_idea_group = spy_ideas
+				}
+			}
+			add_spy_network_in = {
+				who = FROM
+				value = -35
+			}
+		}
+		else = {
+			add_spy_network_in = {
+				who = FROM
+				value = -50
+			}
+		}
+		add_sailors = -250
+		add_treasury = 50
+		add_navy_tradition = 2
+
+		FROM = {
+			add_country_modifier = {
+				name = vu_colonial_raid_cooldown
+				duration = 1095
+				hidden = yes
+			}
+			add_opinion = {
+				who = ROOT
+				modifier = vu_op_hijacked_colonial_fleet
+			}
+
+			if = {
+				limit = { has_country_modifier = vu_colonial_trauma_3 }
+				remove_country_modifier = vu_colonial_trauma_3
+				add_country_modifier = {
+					name = vu_colonial_trauma_3
+					duration = 5475
+				}
+				if = {
+					limit = { any_owned_province = { is_colony = yes } }
+					random_owned_province = {
+						limit = { is_colony = yes }
+						add_colonysize = -600
+					}
+				}
+				else = {
+					random_subject_country = {
+						limit = {
+							is_colonial_nation = yes
+							any_owned_province = { is_colony = yes }
+						}
+						random_owned_province = {
+							limit = { is_colony = yes }
+							add_colonysize = -600
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = { has_country_modifier = vu_colonial_trauma_2 }
+				remove_country_modifier = vu_colonial_trauma_2
+				add_country_modifier = {
+					name = vu_colonial_trauma_3
+					duration = 5475
+				}
+				if = {
+					limit = { any_owned_province = { is_colony = yes } }
+					random_owned_province = {
+						limit = { is_colony = yes }
+						add_colonysize = -600
+					}
+				}
+				else = {
+					random_subject_country = {
+						limit = {
+							is_colonial_nation = yes
+							any_owned_province = { is_colony = yes }
+						}
+						random_owned_province = {
+							limit = { is_colony = yes }
+							add_colonysize = -600
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = { has_country_modifier = vu_colonial_trauma_1 }
+				remove_country_modifier = vu_colonial_trauma_1
+				add_country_modifier = {
+					name = vu_colonial_trauma_2
+					duration = 3650
+				}
+				if = {
+					limit = { any_owned_province = { is_colony = yes } }
+					random_owned_province = {
+						limit = { is_colony = yes }
+						add_colonysize = -400
+					}
+				}
+				else = {
+					random_subject_country = {
+						limit = {
+							is_colonial_nation = yes
+							any_owned_province = { is_colony = yes }
+						}
+						random_owned_province = {
+							limit = { is_colony = yes }
+							add_colonysize = -400
+						}
+					}
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = vu_colonial_trauma_1
+					duration = 1825
+				}
+				if = {
+					limit = { any_owned_province = { is_colony = yes } }
+					random_owned_province = {
+						limit = { is_colony = yes }
+						add_colonysize = -200
+					}
+				}
+				else = {
+					random_subject_country = {
+						limit = {
+							is_colonial_nation = yes
+							any_owned_province = { is_colony = yes }
+						}
+						random_owned_province = {
+							limit = { is_colony = yes }
+							add_colonysize = -200
+						}
+					}
+				}
+			}
+
+			country_event = { id = vu_flavorful_colonization.1 }
+		}
+	}
+
+	ai_will_do = {
+		OR = {
+			is_rival = FROM
+			war_with = FROM
+		}
+	}
+}

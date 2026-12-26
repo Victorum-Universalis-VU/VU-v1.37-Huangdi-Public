@@ -1,0 +1,43 @@
+#3437 - Annandale
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Annandale"
+is_city = yes
+
+#Province Culture
+culture = lowland_scottish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRC
+controller = BRC
+add_core = BRC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = SCO controller = SCO add_core = SCO }

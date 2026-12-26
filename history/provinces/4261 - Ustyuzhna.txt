@@ -1,0 +1,36 @@
+#4261 - Ustyuzhna
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ustyuzhna"
+is_city = yes
+
+#Province Culture
+culture = novgorodian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = iron			#One of the most important centers for iron in early modern Russia.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BLO
+controller = BLO
+add_core = BLO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1

@@ -1,0 +1,44 @@
+#4307 - Aksaray
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Aksaray"
+is_city = yes
+
+#Province Culture
+culture = turkish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = vegetables			#This is a rich agricultural region producing grains, meat and dairy and many kinds of fruit and vegetables. 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAR
+controller = KAR
+add_core = KAR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes			#purely strategic, though not a horrible choice
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = RUM controller = RUM add_core = RUM }  # Sultanate of Rum territorial lands - By San Felipe
+1444.11.11 = { owner = KAR controller = KAR add_core = KAR } # Karaman territorial lands - By San Felipe

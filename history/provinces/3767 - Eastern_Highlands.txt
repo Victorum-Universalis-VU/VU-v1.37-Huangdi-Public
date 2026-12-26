@@ -1,0 +1,33 @@
+#3767 - Eastern_Highlands
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Goroka"
+is_city = yes
+
+#Province Culture
+culture = papuan
+
+#Province Religion
+religion = imunu
+
+#Province Trade Goods
+trade_goods = exotic_animals
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (VU 2026-10-29: HLO - the Huli homeland is the Tari basin in Hela, part of the Southern Highlands; HLO and HUL swapped)
+add_core = HLO
+owner = HLO
+controller = HLO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

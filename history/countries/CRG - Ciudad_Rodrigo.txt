@@ -1,0 +1,121 @@
+#CRG - Ciudad Rodrigo
+government = monarchy
+add_government_reform = vu_rep_town_reform
+government_rank = 5 #Outpost
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = leonese
+capital = 8050 #Ciudad Rodrigo / Águeda Frontier Outpost Core
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Aggressive border garrison friction along the Leonese-Portuguese frontier networks
+    historical_rival = ALD #Almeida / Direct competitive Portuguese fortress rival across the border
+    historical_rival = BNV #Benavente / Local competitive marcher rival over royal grants
+    historical_friend = LON #Kingdom of León / Direct sovereign liege lord and protector
+
+    #Ruler: Fernando I (Early fortress alcaide tasked with securing the Águeda frontier lines)
+    monarch = {
+        name = "Fernando"
+        monarch_name = "Fernando I"
+        dynasty = "de Castillejo"
+        birth_date = 1175.1.1
+        adm = 3 #Focused on regional defensive repopulation and military settlement charters
+        dip = 2 #Relied on direct crown treaties to secure vulnerable border rights
+        mil = 4 #Aggressive marcher commander veteran in frontier stockade and castle engineering
+    }
+
+    #Queen Consort: Doña Sancha (Ties to prominent local regional Leonese high noble lines)
+    queen = {
+        country_of_origin = CRG
+        name = "Sancha"
+        dynasty = "de Castillejo"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Gonzalo (Groomed successor trained specifically in garrison defense logistics)
+    heir = {
+        name = "Gonzalo"
+        monarch_name = "Gonzalo I"
+        dynasty = "de Castillejo"
+        birth_date = 1202.1.1
+        death_date = 1258.8.14
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Capable soldier dedicated to preserving the strategic Águeda river lines
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Fernando de Castillejo commanding frontier garrison defense forces against border raids
+    leader = {
+        name = "Fernando de Castillejo"
+        type = general
+        manuever = 4 #Master of rapid response movement along rough mountain passes and river valleys
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the late-medieval consolidation under the dominant Castilian-Leonese Crown
+    historical_rival = ALD #Almeida / Continuous high friction over the Riba-Coa border sectors
+    historical_friend = CAS #Kingdom of Castile / Major ancestral protector and sovereign anchor
+
+    #Ruler: Rodrigo I (Rodrigo de Chaves, stabilizing the frontier town administration codes)
+    monarch = {
+        name = "Rodrigo"
+        monarch_name = "Rodrigo I"
+        dynasty = "de Chaves"
+        birth_date = 1405.3.12
+        adm = 4 #Astute administrator who expanded local market charters and defensive town rings
+        dip = 3 #Capable negotiator navigating complex regional legal boards and royal court networks
+        mil = 3 #Relied heavily on well-defended curtain walls and professional urban militias
+    }
+
+    #Queen Consort: Mayor de Garci-López (Bringing vital regional land-owning family alliances to the see)
+    queen = {
+        country_of_origin = CAS
+        name = "Mayor"
+        dynasty = "Garci-Lopez"
+        birth_date = 1412.7.19
+        death_date = 1468.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Garci (The rising young lineage successor, future frontier captain)
+    heir = {
+        name = "Garci"
+        monarch_name = "Garci I"
+        dynasty = "de Chaves"
+        birth_date = 1431.11.1
+        death_date = 1492.4.18
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier regional comtal jurisprudence
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced local marcher warden commissioned to protect the critical frontier checkpoints
+    leader = {
+        name = "Agueda Frontier Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander specialized in narrow bottleneck valley defenses
+        siege = 2
+    }
+}

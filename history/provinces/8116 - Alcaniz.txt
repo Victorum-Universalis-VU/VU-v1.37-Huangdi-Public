@@ -1,0 +1,33 @@
+#8116 - Alcaniz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alcañiz"
+is_city = yes
+
+#Province Culture
+culture = aragonese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ARA
+controller = ARA
+add_core = ARA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

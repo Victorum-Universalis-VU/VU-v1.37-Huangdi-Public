@@ -1,0 +1,124 @@
+#LDS - Leeds
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 7430 #Leeds
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR LDS
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Authentic West Riding industrial/agrarian boundary disputes and manor friction
+    historical_rival = YRK #York / Encroaching northern regional capital and church hegemony
+    historical_rival = LCA #Lancaster / Competitive western trans-Pennine lordship rival
+    historical_friend = ENG #Kingdom of England / Core sovereign crown anchor link
+
+    #Ruler: Maurice I (Maurice de Gant, the foundational lord who granted Leeds its historic 1207 borough charter)
+    monarch = {
+        name = "Maurice"
+        monarch_name = "Maurice I"
+        dynasty = "de Gant"
+        birth_date = 1170.1.1
+        adm = 4 #Shrewd legal mind who established the borough's original burgage plots and market laws
+        dip = 3 #Maintained close legal channels to secure the commercial rights of the Aire valley
+        mil = 3 #Capable regional lord who fortified local manor bases against border raids
+    }
+
+    #Queen Consort: Margaret de Beaumont (Bringing vital political backing from high Midland lines)
+    queen = {
+        country_of_origin = ENG
+        name = "Margaret"
+        dynasty = "de Beaumont"
+        birth_date = 1182.4.15
+        death_date = 1244.9.18
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Gilbert (Groomed successor trained in regional manor court and estate laws)
+    heir = {
+        name = "Gilbert"
+        monarch_name = "Gilbert I"
+        dynasty = "de Gant"
+        birth_date = 1198.8.20
+        death_date = 1251.4.11
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding market town charters and wool collection systems
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Maurice de Gant personally commanding the local West Riding vanguard defense forces
+    leader = {
+        name = "Maurice de Gant"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander specialised in rapid, localized hill and river actions
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned closer to the high-stakes northern Neville and Percy rivalries prior to the Roses
+    historical_rival = B0L #The Liberty of London / Competitive friction over national wool trade dominance
+    historical_friend = ENG #Kingdom of England / High-tier crown favorite alignment status
+
+    #Ruler: Thomas I (Thomas Danby branch legacy, managing the expanding Aire valley wool core)
+    monarch = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "Danby"
+        birth_date = 1402.3.12
+        adm = 5 #Masterful financial manager who heavily expanded the regional fulling mills and cloth exports
+        dip = 3 #Capable court player who successfully defended the town's special wool custom rights
+        mil = 2 #Favored architectural expansion, trade tolls, and defensive town watch networks
+    }
+
+    #Queen Consort: Joan Scrope (Bringing vital political weight from powerful northern high noble lines)
+    queen = {
+        country_of_origin = ENG
+        name = "Joan"
+        dynasty = "Scrope"
+        birth_date = 1412.7.19
+        death_date = 1469.12.5
+        female = yes
+        adm = 3
+        dip = 4 #Shrewd political operator maintaining crucial high-nobility alliances
+        mil = 1
+    }
+
+    #Heir: Christopher (The rising young lineage successor, future comtal captain)
+    heir = {
+        name = "Christopher"
+        monarch_name = "Christopher I"
+        dynasty = "Danby"
+        birth_date = 1432.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in northern comtal jurisprudence
+        dip = 3
+        mil = 4 #Trained extensively in leading elite frontline troops and local manor bonds
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced West Riding captain commissioned to safeguard the critical Aire valley trade corridors
+    leader = {
+        name = "Leeds Militia Captain"
+        type = general
+        manuever = 4 #Excellent operational navigation through local rugged Pennine hills and river valleys
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

@@ -1,0 +1,43 @@
+﻿l_english:
+ # Missions:
+ GAZ_betrayal_title: "Final Betrayal"
+ GAZ_betrayal_desc: "When the Golden Horde collapsed, it was decided we were not vital. We now sit in the sights of its disgruntled children, in the path of conquest. We cannot allow this premature horde, feigning wisdom yet exhibiting youth, to defeat us. We must seek those who also face our plight to ensure mutual defense."
+ GAZ_giant_title: "Giant Falling"
+ GAZ_giant_desc: "The Giant of the North staggers. Pressure from Russia and Lithuania alike push upon the wall of steeds. They shan't expect an attack from our supposedly weak military."
+ GAZ_heir_title: "Heir to Dagestan"
+ GAZ_heir_desc: "The Sultanate remains a minor power of the scattered peoples of Dagestan. Indeed, we are naught but weak. Despite our abhorrent position, with our old allies all but gone, we can rise once more as the Gazikumukh Shamkhalate, Heir to Dagestan."
+ GAZ_worth_title: "Homely Worth"
+ GAZ_worth_desc: "Fearless we soar; speeding arrows ricochet. We have proven our worth as protector of the Avar people. The centerpiece of our soon-to-be empire lays in the dreadful hands of the Azerbaijanis, denying us our rights out of spite while overextending them. This insult cannot stand. Our demands for the city have been met with naught but laugher, thus one course of action remains."
+ GAZ_whole_title: "Dagestan is Whole"
+ GAZ_whole_desc: "Our ambitions are realized. Dagestan is one nation, as it should be. We, the Gazukumukhs, have shown the world that has beaten us down that, despite with weighted shoulders, we can stand taller than a mountain."
+ GAZ_benign_title: "Benign Protector"
+ GAZ_benign_desc: "The Avars, our subordinates, came to us for protection. Such is only natural, for we are the greatest of the Dagestani. Despite our differences, they have recognized our obvious superiority as the Heir to Dagestan, and thus we must honor our agreement to defend them. In the meantime, we should ensure the Avar peoples are treated well."
+ GAZ_unity_title: "Dagestani Unity"
+ GAZ_unity_desc: "The land of Dagestan cannot be splintered among the many tribes inhabitating it. Though we have taken steps towards regional unity, we must ensure we are not just a nation, but a people to stand against our foes."
+
+ #Modifiers:
+ gazikumukh_renewal: "Renewal of Gazikumukh"
+ desc_gazikumukh_renewal: "A period of renewal is transforming Gazikumukh, as old wounds heal and our people recover their strength and confidence."
+ gazikumukh_tame: "Tamed the Horse"
+ desc_gazikumukh_tame: "Rival tribal leaders have been tamed, bringing them under the authority of the Shamkhal and ending costly internecine strife."
+ gazikumukh_heir_to_dagestan: "Heir to Dagestan"
+ desc_gazikumukh_heir_to_dagestan: "Gazikumukh has asserted its claim as the rightful heir to the leadership of Dagestan, uniting the highland peoples."
+ gazikumukh_shamkhalate: "The Shamkhalate"
+ desc_gazikumukh_shamkhalate: "The Shamkhalate of Gazikumukh is consolidating its power, extending authority over the mountain clans of the eastern Caucasus."
+ gazikumukh_dagestan: "Gazikumkh Dagestan"
+ desc_gazikumukh_dagestan: "All of Dagestan now acknowledges the authority of our Shamkhal, ending the fragmentation that left us vulnerable to powerful neighbours."
+ gazikumukh_dawn: "Dawn of Dagestan"
+ desc_gazikumukh_dawn: "A new dawn has come for the Lak people of Gazikumukh, with our nation entering a period of expansion and growing renown."
+ gazikumukh_ethnic: "Multi-Ethnic Dagestan"
+ desc_gazikumukh_ethnic: "The deep ethnic traditions of Gazikumukh form the bedrock of our collective identity and social cohesion."
+ gazikumukh_quell: "Quelling the Avars"
+ desc_gazikumukh_quell: "Unrest among our highland subjects has been decisively quelled, restoring order to our mountain territories."
+ gazikumukh_overlord: "Rule over the Avars"
+ desc_gazikumukh_overlord: "Gazikumukh has established itself as the dominant overlord of the Caucasian highlands, extracting tribute and loyalty from subordinate peoples."
+
+ # Events:
+ vu_Gazikumukh_Events.1.t: "Avar Question"
+ vu_Gazikumukh_Events.1.d: "The Avars may be part of our patrimony, but they cling to their own identity and keep apart from our rule. Either we listen to their grievances or we silence them."
+ vu_Gazikumukh_Events.1.a: "Adhere to the Avars."
+ vu_Gazikumukh_Events.1.b: "They must kneel!"
+ 

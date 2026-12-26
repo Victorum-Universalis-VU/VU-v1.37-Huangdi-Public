@@ -1,0 +1,42 @@
+#LDN - City of London
+graphical_culture = westerngfx
+
+color = { 215  205  190 }
+
+historical_idea_groups = {
+	trade_ideas
+	economic_ideas
+	administrative_ideas
+	maritime_ideas
+	influence_ideas
+	defensive_ideas
+	expansion_ideas
+	innovativeness_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"William #0" = 60 "John #0" = 50 "Henry #0" = 40 "Thomas #0" = 40 "Richard #0" = 30
+	"Robert #0" = 30 "Roger #0" = 20 "Andrew #0" = 20 "Walter #0" = 10 "Geoffrey #0" = 10
+	"Serlo #0" = 10 "Ralph #0" = 10 "Stephen #0" = 10 "Alice #0" = -1 "Joan #0" = -1
+}
+
+leader_names = {
+	Hardel Fitz-Ailwin Bukerel Basing Renger Blund Aswy Viel Haverill Walbrook Farringdon Mercer
+}
+
+ship_names = {
+	"Saint Paul" "Saint Thomas" "Saint Erkenwald" "Saint Mildred" "Saint Lawrence" Thames Cheapside Billingsgate Queenhithe Guildhall "Saint Dunstan" "Saint Mary-le-Bow"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

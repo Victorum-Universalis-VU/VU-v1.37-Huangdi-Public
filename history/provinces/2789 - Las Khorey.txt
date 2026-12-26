@@ -1,0 +1,33 @@
+#2789 - Las Khorey
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Las Khorey"
+is_city = yes
+
+#Province Culture
+culture = somali
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = incense
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WAR
+controller = WAR
+add_core = WAR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 2 

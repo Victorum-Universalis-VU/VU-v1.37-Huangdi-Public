@@ -1,0 +1,124 @@
+# Victorum Universalis - Scottish crown effects
+# Wired from on_create_vassal (see common/on_actions/00_on_actions.txt).
+
+# vu_england_absorbs_scottish_subjects: called in ENGLAND's scope, once Scotland has become
+# England's subject by any route (peace deal, diplomatic vassalisation, personal union).
+#
+# When the King of Scots bends the knee, his own vassals do not go on answering to Edinburgh -
+# a subject of a subject is a subject twice removed, and the English crown will not tolerate a
+# Scottish middleman standing between it and the clans. Every vassal of the Scottish crown is
+# therefore pulled up one rung and swears directly to England, keeping the rank it held before.
+#
+# Done in two passes on purpose: freeing a subject inside every_subject_country would mutate the
+# list we are iterating over. So pass one only flags them; pass two does the work.
+vu_england_absorbs_scottish_subjects = {
+    hidden_effect = {
+        SCO = {
+            every_subject_country = {
+                limit = {
+                    NOT = { tag = ENG }
+                }
+                set_country_flag = vu_scots_crown_subject
+            }
+        }
+        every_country = {
+            limit = {
+                has_country_flag = vu_scots_crown_subject
+                is_subject_of = SCO
+            }
+            clr_country_flag = vu_scots_crown_subject
+
+            if = {
+                limit = { is_subject_of_type = vu_highland_clann }
+                grant_independence = yes
+                ENG = {
+                    create_subject = {
+                        subject = PREV
+                        subject_type = vu_highland_clann
+                        keep_liberty_desire = yes
+                    }
+                }
+            }
+            else_if = { #VU 2026-10-15: Mormaerachd split by rank (_1 Viscounty, _2 Earldom) - each keeps its own rung under England
+                limit = { is_subject_of_type = vu_highland_mormaerachd_1 }
+                grant_independence = yes
+                ENG = {
+                    create_subject = {
+                        subject = PREV
+                        subject_type = vu_highland_mormaerachd_1
+                        keep_liberty_desire = yes
+                    }
+                }
+            }
+            else_if = {
+                limit = { is_subject_of_type = vu_highland_mormaerachd_2 }
+                grant_independence = yes
+                ENG = {
+                    create_subject = {
+                        subject = PREV
+                        subject_type = vu_highland_mormaerachd_2
+                        keep_liberty_desire = yes
+                    }
+                }
+            }
+            else_if = {
+                limit = { is_subject_of_type = vu_lowland_lairdship }
+                grant_independence = yes
+                ENG = {
+                    create_subject = {
+                        subject = PREV
+                        subject_type = vu_lowland_lairdship
+                        keep_liberty_desire = yes
+                    }
+                }
+            }
+            else_if = {
+                limit = { is_subject_of_type = vu_lowland_sheriffdom }
+                grant_independence = yes
+                ENG = {
+                    create_subject = {
+                        subject = PREV
+                        subject_type = vu_lowland_sheriffdom
+                        keep_liberty_desire = yes
+                    }
+                }
+            }
+            else_if = {
+                limit = { is_subject_of_type = vu_commercial_borough_subject }
+                grant_independence = yes
+                ENG = {
+                    create_subject = {
+                        subject = PREV
+                        subject_type = vu_commercial_borough_subject
+                        keep_liberty_desire = yes
+                    }
+                }
+            }
+            else_if = {
+                limit = { is_subject_of_type = vu_christian_bishopric }
+                grant_independence = yes
+                ENG = {
+                    create_subject = {
+                        subject = PREV
+                        subject_type = vu_christian_bishopric
+                        keep_liberty_desire = yes
+                    }
+                }
+            }
+            else = {
+                # Any other rank the Scottish crown may have handed out over a long campaign.
+                grant_independence = yes
+                ENG = {
+                    create_subject = {
+                        subject = PREV
+                        subject_type = vu_english_earldom
+                        keep_liberty_desire = yes
+                    }
+                }
+            }
+
+            # Swearing to a foreign crown over the head of your own king is a bitter thing.
+            add_liberty_desire = 15
+        }
+    }
+}

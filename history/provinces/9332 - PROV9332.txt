@@ -1,0 +1,24 @@
+# 9332 - PROV9332
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2099; reverts to Sphinxy's 1444 data below.
+
+owner = PLN
+controller = PLN
+add_core = PLN
+culture = sinhala
+religion = buddhism
+capital = ""
+trade_goods = tea
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+
+1444.11.11 = {
+	add_core = KND
+	remove_core = PLN
+	owner = CEY
+	controller = CEY
+	add_core = CEY
+	remove_core = KND	# VU 2026-12: 1444 owner fix (Kotte ruled the hill country until c.1469)
+} # VU revert to 1444 (Sphinxy China)

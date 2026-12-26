@@ -1,0 +1,57 @@
+#584 - Ava
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ava"
+is_city = yes
+
+#Province Culture
+culture = burmese
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = gems #Burmese Emerald/Myanmar Jade
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Pagan Empire (Htilominlo) - VU 2026-10-28)
+owner = PGN
+controller = PGN
+add_core = PGN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 8
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = AVA
+	controller = AVA
+	add_core = AVA
+	remove_core = PGN
+}

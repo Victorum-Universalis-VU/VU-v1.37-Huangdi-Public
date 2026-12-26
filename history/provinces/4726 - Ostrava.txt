@@ -1,0 +1,49 @@
+#4726 - Prerov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Prerov"
+is_city = yes
+
+#Province Culture
+culture = moravian
+
+#Province Religion
+religion = hussite
+
+#Province Trade Goods
+trade_goods = beer #Because ofc it does! SF
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MVA
+controller = MVA
+add_core = MVA
+
+#Claimants
+add_core = Z3R
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+#Resources
+latent_trade_goods = {
+    coal
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { #Moravia was integrated into the Crown of Bohemia in 1431
+	owner = BOH
+	add_core = BOH
+}

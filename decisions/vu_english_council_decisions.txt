@@ -1,0 +1,141 @@
+#VU - England's COUNCIL decisions (Darth Modus, 2026-10-30; ONE CHAIN since 2026-10-31)
+# Modus 2026-10-31: one council (three buttons) at a time, all in tier 2. Each decision REPLACES the council
+# before it (see common/government_reforms/vu_english_council_reforms.txt):
+#   King's Council (1215) -> Council of 15 -> Parliament (vu_parliament_decisions.txt) -> Privy Council -> Cabinet Council -> Cabinet
+# Unlocked by the advisory events vu_english_councils.4 (Provisions of Oxford 1258) and .1-.3. The player chooses
+# whether and when, but ONLY WITHIN THE HISTORICAL WINDOW (Modus, 2026-10-14):
+#   Council of 15   1258-1340 (Provisions of Oxford; stays open until Parliament's window closes so the chain can't dead-end)
+#   Privy Council   1406-1540 (1406: the Commons name the councillors; 1540: Cromwell's reorganised Privy Council)
+#   Cabinet Council 1688-1800 (William III and Anne; the Union of 1801 makes the United Kingdom)
+#   Cabinet         1721-1900 (Walpole at the Treasury from 1721)
+# Each removes the old council first (no 'reform abolished' popup) and adds the new one in the same tier.
+
+country_decisions = {
+
+	vu_english_form_council_of_15 = {
+		color = { 110 0 140 } #same purple as the Parliament decisions
+		major = yes
+		potential = {
+			OR = { tag = ENG was_tag = ENG }
+			has_country_flag = vu_eng_council_of_15_advised
+			NOT = { is_year = 1341 }
+			NOT = { has_country_flag = vu_eng_council_of_15_formed }
+			NOT = { has_country_flag = vu_has_own_parliament }
+		}
+		allow = {
+			has_reform = vu_eng_kings_council_reform
+		}
+		effect = {
+			add_legitimacy = -10
+			add_estate_loyalty = { estate = estate_nobles loyalty = 10 }
+			set_country_flag = vu_eng_council_of_15_formed
+			if = {
+				limit = { has_country_modifier = vu_council_of_25 }
+				remove_country_modifier = vu_council_of_25
+			}
+			remove_government_reform = vu_eng_kings_council_reform
+			add_government_reform = vu_eng_baronial_council_reform
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	vu_english_swear_privy_council = {
+		color = { 110 0 140 } #same purple as the Parliament decisions
+		major = yes
+		potential = {
+			has_country_flag = vu_eng_privy_council_advised
+			NOT = { is_year = 1541 }
+			NOT = { has_country_flag = vu_eng_privy_council_sworn }
+		}
+		allow = {
+			has_reform = vu_eng_parliament_reform
+		}
+		effect = {
+			add_legitimacy = 10
+			add_adm_power = 50
+			set_country_flag = vu_eng_privy_council_sworn
+			remove_government_reform = vu_eng_parliament_reform #the Parliament's seats carry on in the Privy Council reform
+			add_government_reform = vu_privy_council_england_reform
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	vu_gbr_form_cabinet_council = {
+		color = { 110 0 140 }
+		major = yes
+		potential = {
+			has_country_flag = vu_gbr_cabinet_council_advised
+			NOT = { is_year = 1801 }
+			NOT = { has_country_flag = vu_gbr_cabinet_council_formed }
+		}
+		allow = {
+			OR = {
+				has_reform = vu_eng_parliament_reform
+				has_reform = vu_privy_council_england_reform
+			}
+		}
+		effect = {
+			add_prestige = 10
+			add_dip_power = 50
+			set_country_flag = vu_gbr_cabinet_council_formed
+			set_country_flag = vu_eng_privy_council_sworn
+			if = {
+				limit = { has_reform = vu_eng_parliament_reform }
+				remove_government_reform = vu_eng_parliament_reform
+			}
+			if = {
+				limit = { has_reform = vu_privy_council_england_reform }
+				remove_government_reform = vu_privy_council_england_reform
+			}
+			add_government_reform = vu_gbr_cabinet_council_reform
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	vu_unk_form_cabinet = {
+		color = { 110 0 140 }
+		major = yes
+		potential = {
+			has_country_flag = vu_unk_cabinet_advised
+			NOT = { is_year = 1901 }
+			NOT = { has_country_flag = vu_unk_cabinet_formed }
+		}
+		allow = {
+			OR = {
+				has_reform = vu_eng_parliament_reform
+				has_reform = vu_privy_council_england_reform
+				has_reform = vu_gbr_cabinet_council_reform
+			}
+		}
+		effect = {
+			add_stability = 1
+			add_adm_power = 50
+			set_country_flag = vu_unk_cabinet_formed
+			set_country_flag = vu_cabinet_established #VU 2026-10-31: unlocks Parliamentarism (06_government_reforms_common.txt parliamentary_reform gate)
+			set_country_flag = vu_gbr_cabinet_council_formed
+			set_country_flag = vu_eng_privy_council_sworn
+			if = {
+				limit = { has_reform = vu_eng_parliament_reform }
+				remove_government_reform = vu_eng_parliament_reform
+			}
+			if = {
+				limit = { has_reform = vu_privy_council_england_reform }
+				remove_government_reform = vu_privy_council_england_reform
+			}
+			if = {
+				limit = { has_reform = vu_gbr_cabinet_council_reform }
+				remove_government_reform = vu_gbr_cabinet_council_reform
+			}
+			add_government_reform = vu_unk_cabinet_reform
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

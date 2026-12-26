@@ -1,0 +1,36 @@
+#526 - Mandu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mandu"
+is_city = yes
+
+#Province Culture
+culture = nimadi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = dyes
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MLW
+controller = MLW
+add_core = MLW
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2

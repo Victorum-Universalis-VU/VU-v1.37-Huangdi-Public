@@ -1,0 +1,78 @@
+#UNG - Ung
+government = monarchy
+#technology_group = eastern
+technology_group = hungarian_tech_group
+unit_type = eastern
+religion = catholic
+primary_culture = hungarian
+capital = 3146 #Ung
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent marcher lordship
+    # of Užhorod (Ungvár) under your standard feudal Baronial tier.
+    # Instantiating line 4 of your master reference matrix:
+    add_government_reform = feudalism_reform
+    government_rank = 2 # Barony Tier
+
+    historical_rival = AGM # Agmand / Sibling Upper Hungarian regional estate competitor
+    historical_rival = GAL # Galicia-Volhynia / Existential northern Rus principality threat pressing the Carpathians
+    historical_friend = HUN # Hungary / Core protective crown anchor and sovereign dynastic ally
+
+    monarch = {
+        name = "Kaplon"
+        monarch_name = "Kaplon I"
+        dynasty = "Kaplon" # Ancient historical kindred (genus Kaplon) active in the Ung region
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable commander securing the critical Carpathian mountain pass approaches
+    }
+    heir = {
+        name = "János"
+        monarch_name = "János I"
+        dynasty = "Kaplon"
+        birth_date = 1202.1.1
+        death_date = 1262.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Uzh Pass Warden"
+        type = general
+        manuever = 4 # Exceptional navigation through local river valleys and steep mountain tracks
+        fire = 1
+        shock = 4 # High shock vanguard combat trained to hold narrow highland bottlenecks
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Barony configuration carries over automatically to the 1444 start date.
+    historical_rival = BOH # Bohemia / Elite focus to counter Hussite raider and mercenary companies
+    historical_friend = HUN # Hungary / Core royal dynastic alignment with the Hungarian crown preserved
+
+    monarch = {
+        name = "Péter"
+        monarch_name = "Péter I"
+        dynasty = "Drugeth" # Sourced from the historical Drugeth of Homonna line holding the castle of Ung
+        birth_date = 1395.1.1
+        adm = 4 # Astute domestic manager who expanded estate registries and fortified town walls
+        dip = 4 # Shrewd high court diplomat closely aligned with the inner Hungarian royal council
+        mil = 3
+    }
+    heir = {
+        name = "László"
+        monarch_name = "László II"
+        dynasty = "Drugeth"
+        birth_date = 1422.1.1
+        death_date = 1484.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

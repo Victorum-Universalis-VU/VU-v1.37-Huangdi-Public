@@ -1,0 +1,38 @@
+#1827 - Raska
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zica"
+is_city = yes
+
+#Province Culture
+culture = serbian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fruit #Fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SER
+controller = SER
+add_core = SER
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 1 
+base_manpower = 1  
+
+#Resources
+latent_trade_goods = {
+	coal
+}

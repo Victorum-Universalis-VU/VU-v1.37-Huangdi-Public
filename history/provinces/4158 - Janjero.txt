@@ -1,0 +1,33 @@
+#4158 - Janjero
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Fofa"
+is_city = yes
+
+#Province Culture
+culture = sidamo
+
+#Province Religion
+religion = waaqeffanna
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JJI
+controller = JJI
+add_core = JJI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 2 
+base_production = 4

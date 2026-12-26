@@ -1,0 +1,33 @@
+#7998 - Poher
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Carhaix"
+is_city = yes
+
+#Province Culture
+culture = celtic_breton_culture #Was breton
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = silver
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRI
+controller = BRI
+add_core = BRI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

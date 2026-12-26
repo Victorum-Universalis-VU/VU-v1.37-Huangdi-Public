@@ -1,0 +1,564 @@
+# Subject buttons (Policies, Call to War, Raise Levies, Demand Tribute, Reward Subjects, Build)
+# ROOT = the overlord throughout. Manpower is counted in thousands: 0.1 = 100 men.
+#
+# BALANCE: the numbers to change are in vu_sb_set_amount (sizes) and vu_sb_apply_to_subject (liberty desire).
+
+vu_sb_clear_action = {
+	clr_country_flag = vu_sb_act_forbid_culture
+	clr_country_flag = vu_sb_act_allow_culture
+	clr_country_flag = vu_sb_act_forbid_colonies
+	clr_country_flag = vu_sb_act_allow_colonies
+	clr_country_flag = vu_sb_act_forbid_wars
+	clr_country_flag = vu_sb_act_allow_wars
+	clr_country_flag = vu_sb_act_allow_forming
+	clr_country_flag = vu_sb_act_forbid_forming
+	clr_country_flag = vu_sb_act_levies
+	clr_country_flag = vu_sb_act_tribute
+	clr_country_flag = vu_sb_act_artifacts
+	clr_country_flag = vu_sb_act_court
+	clr_country_flag = vu_sb_act_gifts
+	clr_country_flag = vu_sb_act_troops
+	clr_country_flag = vu_sb_act_placate
+}
+
+vu_sb_clear_group = {
+	clr_country_flag = vu_sb_group_all
+	clr_country_flag = vu_sb_group_tusi
+	clr_country_flag = vu_sb_group_noble
+	clr_country_flag = vu_sb_group_tributary
+	clr_country_flag = vu_sb_group_other
+}
+
+vu_sb_clear_all = {
+	hidden_effect = {
+		vu_sb_clear_action = yes
+		vu_sb_clear_group = yes
+		every_subject_country = {
+			clr_country_flag = vu_sb_near_war
+			clr_country_flag = vu_sb_done
+		}
+	}
+}
+
+# Pick an action, then open the menu that asks which subjects it is for
+vu_sb_choose_action = {
+	hidden_effect = {
+		vu_sb_clear_action = yes
+		set_country_flag = vu_sb_act_$action$
+		country_event = { id = vu_subject_buttons.10 }
+	}
+}
+
+# Marks Tusi within 75 of any country the overlord is fighting, the same distance vu_subject_join_near_war uses.
+# Scope: the overlord.
+vu_sb_mark_near_war = {
+	every_subject_country = { clr_country_flag = vu_sb_near_war }
+	if = {
+		limit = {
+			has_country_flag = vu_sb_act_levies
+			is_at_war = yes
+		}
+		every_country = {
+			limit = { war_with = ROOT }
+			save_event_target_as = vu_sb_enemy
+			ROOT = {
+				every_subject_country = {
+					limit = {
+						is_subject_of_type = tusi_chiefdom
+						NOT = { has_country_flag = vu_sb_near_war }
+					}
+					set_variable = { which = vu_sb_distance value = 100000 }
+					export_to_variable = {
+						which = vu_sb_distance
+						value = border_distance
+						who = event_target:vu_sb_enemy
+					}
+					if = {
+						limit = {
+							check_variable = { which = vu_sb_distance value = 0 }
+							NOT = { check_variable = { which = vu_sb_distance value = 75 } }
+						}
+						set_country_flag = vu_sb_near_war
+					}
+				}
+			}
+		}
+	}
+}
+
+# How much one subject gives or gets, in vu_sb_amount. Scope: the subject.
+vu_sb_set_amount = {
+	set_variable = { which = vu_sb_amount value = 0 }
+	if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_levies } }
+		if = {
+			# Tusi: 100 men for each point of base manpower. Their land only, not the flat manpower every country gets.
+			limit = { is_subject_of_type = tusi_chiefdom }
+			every_owned_province = {
+				export_to_variable = {
+					which = vu_sb_province_manpower
+					value = trigger_value:base_manpower
+				}
+				PREV = {
+					set_variable = { which = vu_sb_province_manpower which = PREV }
+					change_variable = { which = vu_sb_amount which = vu_sb_province_manpower }
+				}
+			}
+			multiply_variable = { which = vu_sb_amount value = 0.1 }
+		}
+		else = {
+			# Everyone else: 12 months of manpower. The full pool takes 10 years to fill.
+			export_to_variable = { which = vu_sb_amount value = max_manpower }
+			multiply_variable = { which = vu_sb_amount value = 0.1 }
+		}
+	}
+	else_if = {
+		# A quarter of the subject's yearly income
+		limit = { ROOT = { has_country_flag = vu_sb_act_tribute } }
+		export_to_variable = { which = vu_sb_amount value = monthly_income }
+		multiply_variable = { which = vu_sb_amount value = 3 }
+	}
+	else_if = {
+		# Half of the subject's yearly income
+		limit = { ROOT = { has_country_flag = vu_sb_act_gifts } }
+		export_to_variable = { which = vu_sb_amount value = monthly_income }
+		multiply_variable = { which = vu_sb_amount value = 6 }
+	}
+	else_if = {
+		# Two years of the subject's manpower
+		limit = { ROOT = { has_country_flag = vu_sb_act_troops } }
+		export_to_variable = { which = vu_sb_amount value = max_manpower }
+		multiply_variable = { which = vu_sb_amount value = 0.2 }
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_artifacts } }
+		set_variable = { which = vu_sb_amount value = 5 }
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_placate } }
+		set_variable = { which = vu_sb_amount value = 20 }
+	}
+}
+
+# Counts who qualifies, in each group, and adds up the amounts for the menu text. Scope: the overlord.
+vu_sb_preview = {
+	hidden_effect = {
+		vu_sb_clear_group = yes
+		vu_sb_mark_near_war = yes
+		set_variable = { which = vu_sb_count_all value = 0 }
+		set_variable = { which = vu_sb_count_tusi value = 0 }
+		set_variable = { which = vu_sb_count_noble value = 0 }
+		set_variable = { which = vu_sb_count_tributary value = 0 }
+		set_variable = { which = vu_sb_count_other value = 0 }
+		set_variable = { which = vu_sb_total value = 0 }
+		every_subject_country = {
+			limit = { vu_sb_qualifies = yes }
+			vu_sb_set_amount = yes
+			ROOT = {
+				set_variable = { which = vu_sb_amount which = PREV }
+				change_variable = { which = vu_sb_total which = vu_sb_amount }
+				change_variable = { which = vu_sb_count_all value = 1 }
+			}
+			if = {
+				limit = { is_subject_of_type = tusi_chiefdom }
+				ROOT = { change_variable = { which = vu_sb_count_tusi value = 1 } }
+			}
+			else_if = {
+				limit = { vu_sb_is_chinese_noble = yes }
+				ROOT = { change_variable = { which = vu_sb_count_noble value = 1 } }
+			}
+			else_if = {
+				limit = { vu_mb_is_tributary_subject = yes }
+				ROOT = { change_variable = { which = vu_sb_count_tributary value = 1 } }
+			}
+			else = {
+				ROOT = { change_variable = { which = vu_sb_count_other value = 1 } }
+			}
+		}
+		# Artifacts: no more than 20 prestige each time
+		if = {
+			limit = {
+				has_country_flag = vu_sb_act_artifacts
+				check_variable = { which = vu_sb_total value = 20 }
+			}
+			set_variable = { which = vu_sb_total value = 20 }
+		}
+		# Shown as men, not thousands of men
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = vu_sb_act_levies
+					has_country_flag = vu_sb_act_troops
+				}
+			}
+			multiply_variable = { which = vu_sb_total value = 1000 }
+		}
+	}
+}
+
+# Carries out the chosen action for the chosen group. Scope: the overlord.
+vu_sb_carry_out = {
+	hidden_effect = {
+		vu_sb_clear_group = yes
+		set_country_flag = vu_sb_group_$group$
+		vu_sb_mark_near_war = yes
+		every_subject_country = { clr_country_flag = vu_sb_done }
+		set_variable = { which = vu_sb_total value = 0 }
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = vu_sb_act_gifts
+					has_country_flag = vu_sb_act_troops
+					has_country_flag = vu_sb_act_placate
+				}
+			}
+			# Rewards go to the least loyal first and stop when we cannot pay for the next one
+			set_variable = { which = vu_sb_budget value = 0 }
+			if = {
+				limit = { has_country_flag = vu_sb_act_gifts }
+				export_to_variable = { which = vu_sb_budget value = treasury }
+			}
+			else_if = {
+				limit = { has_country_flag = vu_sb_act_troops }
+				export_to_variable = { which = vu_sb_budget value = manpower }
+			}
+			vu_sb_reward_from = { liberty_desire = 75 }
+			vu_sb_reward_from = { liberty_desire = 50 }
+			vu_sb_reward_from = { liberty_desire = 40 }
+			vu_sb_reward_from = { liberty_desire = 30 }
+			vu_sb_reward_from = { liberty_desire = 25 }
+			if = {
+				limit = { has_country_flag = vu_sb_act_gifts }
+				vu_sb_lose_total_money = yes
+			}
+			else_if = {
+				limit = { has_country_flag = vu_sb_act_troops }
+				vu_sb_lose_total_manpower = yes
+			}
+		}
+		else = {
+			every_subject_country = {
+				limit = {
+					vu_sb_in_group = yes
+					vu_sb_qualifies = yes
+				}
+				vu_sb_apply_to_subject = yes
+			}
+			if = {
+				limit = { has_country_flag = vu_sb_act_levies }
+				vu_sb_gain_total_manpower = yes
+			}
+			else_if = {
+				limit = { has_country_flag = vu_sb_act_tribute }
+				vu_sb_gain_total_money = yes
+			}
+			else_if = {
+				limit = { has_country_flag = vu_sb_act_artifacts }
+				clr_country_flag = vu_sb_artifacts_demanded
+				set_country_flag = vu_sb_artifacts_demanded
+			}
+		}
+	}
+	vu_sb_clear_all = yes
+}
+
+# One pass over the subjects at or above this liberty desire. Scope: the overlord.
+vu_sb_reward_from = {
+	every_subject_country = {
+		limit = {
+			liberty_desire = $liberty_desire$
+			NOT = { has_country_flag = vu_sb_done }
+			vu_sb_in_group = yes
+			vu_sb_qualifies = yes
+		}
+		set_country_flag = vu_sb_done
+		if = {
+			limit = { ROOT = { has_country_flag = vu_sb_act_placate } }
+			if = {
+				limit = { ROOT = { prestige = 20 } }
+				ROOT = { add_prestige = -20 }
+				add_liberty_desire = -10
+				clr_country_flag = vu_sb_rewarded_placate
+				set_country_flag = vu_sb_rewarded_placate
+			}
+		}
+		else = {
+			vu_sb_set_amount = yes
+			ROOT = { set_variable = { which = vu_sb_amount which = PREV } }
+			if = {
+				limit = {
+					check_variable = { which = vu_sb_amount value = 0.05 }
+					ROOT = { check_variable = { which = vu_sb_budget which = vu_sb_amount } }
+				}
+				ROOT = {
+					subtract_variable = { which = vu_sb_budget which = vu_sb_amount }
+					change_variable = { which = vu_sb_total which = vu_sb_amount }
+				}
+				if = {
+					limit = { ROOT = { has_country_flag = vu_sb_act_gifts } }
+					vu_sb_gain_amount_money = yes
+					add_liberty_desire = -15
+					clr_country_flag = vu_sb_rewarded_gift
+					set_country_flag = vu_sb_rewarded_gift
+				}
+				else = {
+					vu_sb_gain_amount_manpower = yes
+					add_liberty_desire = -10
+					clr_country_flag = vu_sb_rewarded_troops
+					set_country_flag = vu_sb_rewarded_troops
+				}
+			}
+		}
+	}
+}
+
+# Everything except rewards. Scope: the subject.
+vu_sb_apply_to_subject = {
+	if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_levies } }
+		vu_sb_set_amount = yes
+		ROOT = {
+			set_variable = { which = vu_sb_amount which = PREV }
+			change_variable = { which = vu_sb_total which = vu_sb_amount }
+		}
+		multiply_variable = { which = vu_sb_amount value = 0.5 } # as in the game's own action, the subject loses half
+		vu_sb_lose_amount_manpower = yes
+		add_liberty_desire = 25
+		clr_country_flag = vu_sb_levies_raised
+		set_country_flag = vu_sb_levies_raised
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_tribute } }
+		vu_sb_set_amount = yes
+		ROOT = {
+			set_variable = { which = vu_sb_amount which = PREV }
+			change_variable = { which = vu_sb_total which = vu_sb_amount }
+		}
+		vu_sb_lose_amount_money = yes
+		add_liberty_desire = 25
+		clr_country_flag = vu_sb_tribute_demanded
+		set_country_flag = vu_sb_tribute_demanded
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_artifacts } }
+		if = {
+			# At most four subjects each time (20 prestige), so many tributaries cannot fill our prestige at once
+			limit = {
+				ROOT = {
+					NOT = { prestige = 100 }
+					NOT = { check_variable = { which = vu_sb_total value = 20 } }
+				}
+			}
+			ROOT = {
+				add_prestige = 5
+				change_variable = { which = vu_sb_total value = 5 }
+			}
+			add_prestige = -5
+			add_liberty_desire = 25
+		}
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_court } }
+		vu_sb_take_court_resources = yes
+		add_liberty_desire = 25
+		clr_country_flag = vu_sb_court_resources_taken
+		set_country_flag = vu_sb_court_resources_taken
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_forbid_culture } }
+		vu_policy_forbid_culture = yes
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_allow_culture } }
+		vu_policy_allow_culture = yes
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_forbid_colonies } }
+		vu_policy_forbid_colonies = yes
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_allow_colonies } }
+		vu_policy_allow_colonies = yes
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_forbid_wars } }
+		vu_policy_forbid_wars = yes
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_allow_wars } }
+		vu_policy_allow_wars = yes
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_allow_forming } }
+		vu_policy_allow_forming = yes
+	}
+	else_if = {
+		limit = { ROOT = { has_country_flag = vu_sb_act_forbid_forming } }
+		vu_policy_forbid_forming = yes
+	}
+}
+
+# 12 months of each kind of monarch power, up to 100 of each and never more than the subject has. Scope: the subject.
+vu_sb_take_court_resources = {
+	vu_sb_take_power = { power = adm }
+	vu_sb_take_power = { power = dip }
+	vu_sb_take_power = { power = mil }
+}
+
+vu_sb_take_power = {
+	export_to_variable = { which = vu_sb_amount value = trigger_value:monthly_$power$ }
+	multiply_variable = { which = vu_sb_amount value = 12 }
+	if = {
+		limit = { check_variable = { which = vu_sb_amount value = 100 } }
+		set_variable = { which = vu_sb_amount value = 100 }
+	}
+	set_variable = { which = vu_sb_rest which = vu_sb_amount }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 64 } $power$_power = 64 } add_$power$_power = -64 ROOT = { add_$power$_power = 64 } subtract_variable = { which = vu_sb_rest value = 64 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 32 } $power$_power = 32 } add_$power$_power = -32 ROOT = { add_$power$_power = 32 } subtract_variable = { which = vu_sb_rest value = 32 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 16 } $power$_power = 16 } add_$power$_power = -16 ROOT = { add_$power$_power = 16 } subtract_variable = { which = vu_sb_rest value = 16 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 8 } $power$_power = 8 } add_$power$_power = -8 ROOT = { add_$power$_power = 8 } subtract_variable = { which = vu_sb_rest value = 8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 4 } $power$_power = 4 } add_$power$_power = -4 ROOT = { add_$power$_power = 4 } subtract_variable = { which = vu_sb_rest value = 4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 2 } $power$_power = 2 } add_$power$_power = -2 ROOT = { add_$power$_power = 2 } subtract_variable = { which = vu_sb_rest value = 2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1 } $power$_power = 1 } add_$power$_power = -1 ROOT = { add_$power$_power = 1 } subtract_variable = { which = vu_sb_rest value = 1 } }
+}
+
+# add_treasury and add_manpower only take fixed numbers, so the amounts below are paid in halving steps
+# Scope: the overlord
+vu_sb_gain_total_money = {
+	set_variable = { which = vu_sb_rest which = vu_sb_total }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 8192 } } add_treasury = 8192 subtract_variable = { which = vu_sb_rest value = 8192 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 4096 } } add_treasury = 4096 subtract_variable = { which = vu_sb_rest value = 4096 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 2048 } } add_treasury = 2048 subtract_variable = { which = vu_sb_rest value = 2048 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1024 } } add_treasury = 1024 subtract_variable = { which = vu_sb_rest value = 1024 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 512 } } add_treasury = 512 subtract_variable = { which = vu_sb_rest value = 512 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 256 } } add_treasury = 256 subtract_variable = { which = vu_sb_rest value = 256 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 128 } } add_treasury = 128 subtract_variable = { which = vu_sb_rest value = 128 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 64 } } add_treasury = 64 subtract_variable = { which = vu_sb_rest value = 64 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 32 } } add_treasury = 32 subtract_variable = { which = vu_sb_rest value = 32 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 16 } } add_treasury = 16 subtract_variable = { which = vu_sb_rest value = 16 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 8 } } add_treasury = 8 subtract_variable = { which = vu_sb_rest value = 8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 4 } } add_treasury = 4 subtract_variable = { which = vu_sb_rest value = 4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 2 } } add_treasury = 2 subtract_variable = { which = vu_sb_rest value = 2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1 } } add_treasury = 1 subtract_variable = { which = vu_sb_rest value = 1 } }
+}
+
+# Scope: the overlord
+vu_sb_lose_total_money = {
+	set_variable = { which = vu_sb_rest which = vu_sb_total }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 8192 } } add_treasury = -8192 subtract_variable = { which = vu_sb_rest value = 8192 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 4096 } } add_treasury = -4096 subtract_variable = { which = vu_sb_rest value = 4096 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 2048 } } add_treasury = -2048 subtract_variable = { which = vu_sb_rest value = 2048 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1024 } } add_treasury = -1024 subtract_variable = { which = vu_sb_rest value = 1024 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 512 } } add_treasury = -512 subtract_variable = { which = vu_sb_rest value = 512 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 256 } } add_treasury = -256 subtract_variable = { which = vu_sb_rest value = 256 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 128 } } add_treasury = -128 subtract_variable = { which = vu_sb_rest value = 128 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 64 } } add_treasury = -64 subtract_variable = { which = vu_sb_rest value = 64 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 32 } } add_treasury = -32 subtract_variable = { which = vu_sb_rest value = 32 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 16 } } add_treasury = -16 subtract_variable = { which = vu_sb_rest value = 16 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 8 } } add_treasury = -8 subtract_variable = { which = vu_sb_rest value = 8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 4 } } add_treasury = -4 subtract_variable = { which = vu_sb_rest value = 4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 2 } } add_treasury = -2 subtract_variable = { which = vu_sb_rest value = 2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1 } } add_treasury = -1 subtract_variable = { which = vu_sb_rest value = 1 } }
+}
+
+# Scope: the overlord
+vu_sb_gain_total_manpower = {
+	set_variable = { which = vu_sb_rest which = vu_sb_total }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 409.6 } } add_manpower = 409.6 subtract_variable = { which = vu_sb_rest value = 409.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 204.8 } } add_manpower = 204.8 subtract_variable = { which = vu_sb_rest value = 204.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 102.4 } } add_manpower = 102.4 subtract_variable = { which = vu_sb_rest value = 102.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 51.2 } } add_manpower = 51.2 subtract_variable = { which = vu_sb_rest value = 51.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 25.6 } } add_manpower = 25.6 subtract_variable = { which = vu_sb_rest value = 25.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 12.8 } } add_manpower = 12.8 subtract_variable = { which = vu_sb_rest value = 12.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 6.4 } } add_manpower = 6.4 subtract_variable = { which = vu_sb_rest value = 6.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 3.2 } } add_manpower = 3.2 subtract_variable = { which = vu_sb_rest value = 3.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1.6 } } add_manpower = 1.6 subtract_variable = { which = vu_sb_rest value = 1.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.8 } } add_manpower = 0.8 subtract_variable = { which = vu_sb_rest value = 0.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.4 } } add_manpower = 0.4 subtract_variable = { which = vu_sb_rest value = 0.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.2 } } add_manpower = 0.2 subtract_variable = { which = vu_sb_rest value = 0.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.1 } } add_manpower = 0.1 subtract_variable = { which = vu_sb_rest value = 0.1 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.05 } } add_manpower = 0.05 subtract_variable = { which = vu_sb_rest value = 0.05 } }
+}
+
+# Scope: the overlord
+vu_sb_lose_total_manpower = {
+	set_variable = { which = vu_sb_rest which = vu_sb_total }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 409.6 } } add_manpower = -409.6 subtract_variable = { which = vu_sb_rest value = 409.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 204.8 } } add_manpower = -204.8 subtract_variable = { which = vu_sb_rest value = 204.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 102.4 } } add_manpower = -102.4 subtract_variable = { which = vu_sb_rest value = 102.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 51.2 } } add_manpower = -51.2 subtract_variable = { which = vu_sb_rest value = 51.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 25.6 } } add_manpower = -25.6 subtract_variable = { which = vu_sb_rest value = 25.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 12.8 } } add_manpower = -12.8 subtract_variable = { which = vu_sb_rest value = 12.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 6.4 } } add_manpower = -6.4 subtract_variable = { which = vu_sb_rest value = 6.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 3.2 } } add_manpower = -3.2 subtract_variable = { which = vu_sb_rest value = 3.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1.6 } } add_manpower = -1.6 subtract_variable = { which = vu_sb_rest value = 1.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.8 } } add_manpower = -0.8 subtract_variable = { which = vu_sb_rest value = 0.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.4 } } add_manpower = -0.4 subtract_variable = { which = vu_sb_rest value = 0.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.2 } } add_manpower = -0.2 subtract_variable = { which = vu_sb_rest value = 0.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.1 } } add_manpower = -0.1 subtract_variable = { which = vu_sb_rest value = 0.1 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.05 } } add_manpower = -0.05 subtract_variable = { which = vu_sb_rest value = 0.05 } }
+}
+
+# Scope: the subject
+vu_sb_gain_amount_money = {
+	set_variable = { which = vu_sb_rest which = vu_sb_amount }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 2048 } } add_treasury = 2048 subtract_variable = { which = vu_sb_rest value = 2048 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1024 } } add_treasury = 1024 subtract_variable = { which = vu_sb_rest value = 1024 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 512 } } add_treasury = 512 subtract_variable = { which = vu_sb_rest value = 512 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 256 } } add_treasury = 256 subtract_variable = { which = vu_sb_rest value = 256 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 128 } } add_treasury = 128 subtract_variable = { which = vu_sb_rest value = 128 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 64 } } add_treasury = 64 subtract_variable = { which = vu_sb_rest value = 64 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 32 } } add_treasury = 32 subtract_variable = { which = vu_sb_rest value = 32 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 16 } } add_treasury = 16 subtract_variable = { which = vu_sb_rest value = 16 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 8 } } add_treasury = 8 subtract_variable = { which = vu_sb_rest value = 8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 4 } } add_treasury = 4 subtract_variable = { which = vu_sb_rest value = 4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 2 } } add_treasury = 2 subtract_variable = { which = vu_sb_rest value = 2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1 } } add_treasury = 1 subtract_variable = { which = vu_sb_rest value = 1 } }
+}
+
+# Scope: the subject
+vu_sb_lose_amount_money = {
+	set_variable = { which = vu_sb_rest which = vu_sb_amount }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 2048 } } add_treasury = -2048 subtract_variable = { which = vu_sb_rest value = 2048 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1024 } } add_treasury = -1024 subtract_variable = { which = vu_sb_rest value = 1024 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 512 } } add_treasury = -512 subtract_variable = { which = vu_sb_rest value = 512 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 256 } } add_treasury = -256 subtract_variable = { which = vu_sb_rest value = 256 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 128 } } add_treasury = -128 subtract_variable = { which = vu_sb_rest value = 128 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 64 } } add_treasury = -64 subtract_variable = { which = vu_sb_rest value = 64 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 32 } } add_treasury = -32 subtract_variable = { which = vu_sb_rest value = 32 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 16 } } add_treasury = -16 subtract_variable = { which = vu_sb_rest value = 16 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 8 } } add_treasury = -8 subtract_variable = { which = vu_sb_rest value = 8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 4 } } add_treasury = -4 subtract_variable = { which = vu_sb_rest value = 4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 2 } } add_treasury = -2 subtract_variable = { which = vu_sb_rest value = 2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1 } } add_treasury = -1 subtract_variable = { which = vu_sb_rest value = 1 } }
+}
+
+# Scope: the subject
+vu_sb_gain_amount_manpower = {
+	set_variable = { which = vu_sb_rest which = vu_sb_amount }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 25.6 } } add_manpower = 25.6 subtract_variable = { which = vu_sb_rest value = 25.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 12.8 } } add_manpower = 12.8 subtract_variable = { which = vu_sb_rest value = 12.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 6.4 } } add_manpower = 6.4 subtract_variable = { which = vu_sb_rest value = 6.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 3.2 } } add_manpower = 3.2 subtract_variable = { which = vu_sb_rest value = 3.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1.6 } } add_manpower = 1.6 subtract_variable = { which = vu_sb_rest value = 1.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.8 } } add_manpower = 0.8 subtract_variable = { which = vu_sb_rest value = 0.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.4 } } add_manpower = 0.4 subtract_variable = { which = vu_sb_rest value = 0.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.2 } } add_manpower = 0.2 subtract_variable = { which = vu_sb_rest value = 0.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.1 } } add_manpower = 0.1 subtract_variable = { which = vu_sb_rest value = 0.1 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.05 } } add_manpower = 0.05 subtract_variable = { which = vu_sb_rest value = 0.05 } }
+}
+
+# Scope: the subject
+vu_sb_lose_amount_manpower = {
+	set_variable = { which = vu_sb_rest which = vu_sb_amount }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 25.6 } } add_manpower = -25.6 subtract_variable = { which = vu_sb_rest value = 25.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 12.8 } } add_manpower = -12.8 subtract_variable = { which = vu_sb_rest value = 12.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 6.4 } } add_manpower = -6.4 subtract_variable = { which = vu_sb_rest value = 6.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 3.2 } } add_manpower = -3.2 subtract_variable = { which = vu_sb_rest value = 3.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 1.6 } } add_manpower = -1.6 subtract_variable = { which = vu_sb_rest value = 1.6 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.8 } } add_manpower = -0.8 subtract_variable = { which = vu_sb_rest value = 0.8 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.4 } } add_manpower = -0.4 subtract_variable = { which = vu_sb_rest value = 0.4 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.2 } } add_manpower = -0.2 subtract_variable = { which = vu_sb_rest value = 0.2 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.1 } } add_manpower = -0.1 subtract_variable = { which = vu_sb_rest value = 0.1 } }
+	if = { limit = { check_variable = { which = vu_sb_rest value = 0.05 } } add_manpower = -0.05 subtract_variable = { which = vu_sb_rest value = 0.05 } }
+}

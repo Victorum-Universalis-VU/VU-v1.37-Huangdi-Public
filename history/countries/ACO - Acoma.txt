@@ -1,0 +1,34 @@
+#ACO - Acoma
+government = native
+primary_culture = pueblo
+religion = totemism
+technology_group = north_american
+capital = 2495
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent Puebloan clan council
+    # structure mapped to your specified Rank 2 tier standard.
+    add_government_reform = native_clan_council_reform
+    add_government_reform = native_land_tradition_reform
+    add_government_reform = native_settle_down_reform
+    government_rank = 2 # Barony / Clan Council Tier
+
+    historical_rival = NAH # Navajo / Synced to your active database tag
+    historical_rival = APA # Apache / Competitive neighboring nomadic tribal frontier threat
+    historical_friend = ZNI # Zuni / Synced to your active database tag
+
+    monarch = {
+        name = "Native Council"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}
+
+1444.11.11 = {
+    # Streamlined: The redundant rank, reform, and monarch strings are entirely omitted.
+    # Since nothing overrides them chronologically, the 1215 council regent configuration
+    # flows forward cleanly and effortlessly into your 1444 start date campaign matrix.
+}

@@ -1,0 +1,114 @@
+#PWY - Powys_Wenwynwyn
+government = monarchy
+add_government_reform = vu_unlocked_welsh_principality_reform #independent in 1215 (allied with Llywelyn); subject Anglo-Welsh principality from 1216.1.1
+government_rank = 1 #Lordship
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_welsh_culture #Was welsh
+#add_accepted_culture = english	#Welsh hate the English
+religion = catholic
+capital = 8142	#Y Trallwng - Welshpool
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR POWYS WENWYNWYN
+#==========================================================
+1160.1.1 = { #Dynastic partition of Powys / Permanent fraternal blood feud with the northern branch
+    historical_rival = PWF #Powys Fadog
+}
+1194.1.1 = { #Llywelyn the Great takes Gwynedd / Northern Welsh hegemon expansion threat
+    historical_rival = GND #Principality of Gwynedd
+}
+1212.1.1 = { #VU 2026-10-15 corrected: in 1212 Gwenwynwyn JOINED Llywelyn's rising against John (allied to the winter of 1215-16)
+    historical_rival = DEH #Principality of Deheubarth
+    remove_historical_rival = GND
+    historical_friend = GND #Llywelyn's ally 1212-1216
+}
+1216.1.1 = { #Alarmed by Gwynedd's dominance, Gwenwynwyn reverts to the English affinity (winter 1215-16)
+    remove_historical_friend = GND
+    historical_rival = GND
+    historical_friend = ENG #Kingdom of England
+    add_government_reform = vu_anglo_welsh_principality_reform #now an English subject (ENG dependency from 1216.1.1)
+}
+1215.5.3 = {
+	government_rank = 7 #Welsh Principality
+    #Gwenwynwyn ab Owain, Prince of Powys Wenwynwyn (allied with Llywelyn until the winter of 1215-16)
+    monarch = {
+        name = "Gwenwynwyn"
+        dynasty = "Mathrafal"
+        birth_date = 1165.1.1
+        adm = 3
+        dip = 4 #Shrewd political calculator who dynamically swapped sides to preserve autonomy
+        mil = 4 #Capable field commander who launched heavy border counter-raids
+    }
+    #Margaret Corbet (Daughter of the Marcher Lord Robert Corbet of Caus)
+    queen = {
+        country_of_origin = ENG
+        name = "Margaret"
+        dynasty = "Corbet" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1175.1.1
+        death_date = 1242.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+    #Gruffydd ap Gwenwynwyn (Gwenwynwyn's eldest son and ultimate successor)
+    heir = {
+        name = "Gruffydd"
+        monarch_name = "Gruffydd I"
+        dynasty = "Mathrafal" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1215.1.1 #We have burger all - Prussia
+        death_date = 1286.1.1
+        claim = 100
+        adm = 4
+        dip = 4 #Shrewdly navigated the Edwardian Conquest to secure English peerage status
+        mil = 4 #Fierce military field commander who spent years in English exile fighting Gwynedd
+    }
+}
+1283.1.1 = { #Edwardian Conquest / Formal transformation into the English Marcher Lordship of Powys
+    remove_historical_rival = PWF
+    remove_historical_rival = GND
+    remove_historical_rival = DEH
+    remove_historical_friend = ENG
+}
+1337.5.24 = { #Outbreak of the Hundred Years' War / Welsh military components levied across the Channel
+    historical_rival = FRA #Kingdom of France
+}
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = FRA
+    #Sir Edward Cherleton, Lord Powys (Administering the Marcher Lordship)
+    monarch = {
+        name = "Edward I"
+        dynasty = "Cherleton"
+        birth_date = 1370.1.1
+        adm = 4
+        dip = 3
+        mil = 4 #Capable marcher lord who fiercely suppressed the Glynd?r Rising
+    }
+    #Eleanor Holland (Daughter of the Earl of Kent)
+    queen = {
+        country_of_origin = ENG
+        name = "Eleanor"
+        dynasty = "Holland" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1370.10.13
+        death_date = 1405.10.23
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+    #Joan Cherleton (Hereditary co-heiress who passed the lordship to the Grey family)
+    heir = {
+        name = "Joan"
+        monarch_name = "Joan I"
+        dynasty = "Cherleton" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1400.1.1
+        death_date = 1443.9.17
+        claim = 90
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+}

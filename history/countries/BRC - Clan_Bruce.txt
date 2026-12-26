@@ -1,0 +1,121 @@
+#BRC - Clan Bruce
+government = monarchy
+add_government_reform = vu_lowland_clan_reform
+government_rank = 1 #Clan
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = lowland_scottish
+capital = 3437 #Annandale
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Intense Anglo-Scottish border friction and regional competition within the Lowlands
+    historical_rival = CBD #Cumberland / Aggressive English frontier march to the south
+    historical_rival = GWY #Clan Galloway / Competitive neighboring western Celtic-Gaelic lordship
+    historical_friend = SCO #Kingdom of Scotland / Direct royal dynastic alignment and sovereign liege
+
+    #Ruler: Robert I (Robert de Brus, 4th Lord of Annandale, solidifying the house's massive foundations)
+    monarch = {
+        name = "Robert"
+        monarch_name = "Robert I"
+        dynasty = "de Brus"
+        birth_date = 1185.1.1
+        adm = 4 #Shrewd lord who heavily expanded the family's agrarian estates and legal tenures
+        dip = 4 #Masterful dynastic player who married into the Scottish royal House of Dunkeld
+        mil = 3 #Capable march guardian focused on maintaining the defensive lines of Annandale
+    }
+
+    #Queen Consort: Isobel of Huntingdon (Scottish royal princess bringing direct crown legitimacy to the line)
+    queen = {
+        country_of_origin = SCO
+        name = "Isobel"
+        dynasty = "Dunkeld"
+        birth_date = 1199.3.15
+        death_date = 1251.5.10
+        female = yes
+        adm = 3
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: Robert (The future Competitor for the Scottish Crown, a rising political powerhouse)
+    heir = {
+        name = "Robert"
+        monarch_name = "Robert II"
+        dynasty = "de Brus"
+        birth_date = 1210.5.10
+        death_date = 1295.4.1
+        claim = 100
+        adm = 4 #Brilliant legalistic mind trained extensively in high Anglo-Scottish court arbitrations
+        dip = 4
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Robert de Brus personally commanding the frontline border defensive garrisons
+    leader = {
+        name = "Robert de Brus"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Experienced lowland shock officer expert in rapid border response and defensive standpoints
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned following the legendary royal ascension of the senior line and later cadet branches
+    historical_rival = ENG #Kingdom of England / Hardline focus to block northern English advances
+    historical_friend = SCO #Kingdom of Scotland
+
+    #Ruler: Robert III (Robert Bruce of Clackmannan, navigating the complex late-medieval noble feuds)
+    monarch = {
+        name = "Robert"
+        monarch_name = "Robert III"
+        dynasty = "Bruce"
+        birth_date = 1395.4.12
+        adm = 4 #Astute financial lord who masterfully managed his consolidated comtal estates
+        dip = 3 #Capable negotiator who successfully maintained regional stability within the Lowlands
+        mil = 3 #Relied on traditional tower houses and local border warden networks
+    }
+
+    #Queen Consort: Janet Scrymgeour (Bringing vital alliances from prominent local noble families)
+    queen = {
+        country_of_origin = SCO
+        name = "Janet"
+        dynasty = "Scrymgeour"
+        birth_date = 1405.8.20
+        death_date = 1466.11.4
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: David (The future lord of the estate, ensuring stable administrative continuity)
+    heir = {
+        name = "David"
+        monarch_name = "David I"
+        dynasty = "Bruce"
+        birth_date = 1420.2.14
+        death_date = 1490.7.19
+        claim = 95
+        adm = 3
+        dip = 4 #Respected negotiator trained in high-tier kingdom legal arbitrations
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #State-appointed march warden commissioned to protect the critical Solway Firth approaches
+    leader = {
+        name = "Annandale March Captain"
+        type = general
+        manuever = 4 #Excellent knowledge of local border bogs, hills, and river bottlenecks
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

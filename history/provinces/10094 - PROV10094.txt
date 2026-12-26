@@ -1,0 +1,18 @@
+# 10094 - PROV10094
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 1060; reverts to Sphinxy's 1444 data below.
+
+culture = buryat
+religion = tengri_pagan_reformed
+capital = "Sayany"
+trade_goods = fur
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+
+1444.11.11 = {
+	owner = OIR
+	controller = OIR
+	add_core = OIR
+} # VU revert to 1444 (Sphinxy China)

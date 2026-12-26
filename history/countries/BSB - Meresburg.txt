@@ -1,0 +1,59 @@
+#BSB - Meresburg
+government = theocracy
+technology_group = german_tech_group
+unit_type = western
+primary_culture = saxon
+religion = catholic
+capital = 7635 #Meresburg
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent Prince-Bishopric (Hochstift) of Merseburg.
+    # Operating at your requested independent City-State / Bishopric standard (Rank 3).
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = church_of_germany_bishopric_reform
+    government_rank = 3 # Bishopric Tier
+
+    historical_rival = MEI # Meissen / Aggressive neighboring Wettin secular march power contesting borders
+    historical_rival = MAG # Magdeburg / Competitive neighboring regional archbishopric giant
+    historical_friend = HLR # Holy Roman Empire / Core protective imperial legal shield and liege anchor
+
+    monarch = {
+        name = "Ekkehard"
+        monarch_name = "Ekkehard I"
+        dynasty = "von Merseburg" # Historically Prince-Bishop Ekkehard of Merseburg
+        birth_date = 1170.1.1
+        adm = 4 # Capable administrator who expanded early diocesan land registries and city rights
+        dip = 3
+        mil = 4 # Hardened prelate fortifying the Saale river crossing fortress networks
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = MEI # Meissen
+    historical_friend = HLR # Holy Roman Empire
+
+    # Active historical Prince-Bishop of Merseburg in November 1444: Johannes II von Bose
+    monarch = {
+        name = "Johannes"
+        monarch_name = "Johannes II"
+        dynasty = "von Bose"
+        birth_date = 1390.1.1 # Explicit baseline birth anchor to protect compilation logs
+        adm = 4 # Astute domestic manager who organized diocesan financial records
+        dip = 4 # Shrewd high-stakes court negotiator active within Saxon circles
+        mil = 2
+    }
+}
+
+#1458.1.1 = {
+#    # Splicing your exact historical ruler transition parameter:
+#    monarch = {
+#        name = "Buchard"
+#        dynasty = "von Warberg"
+#        birth_date = 1437.1.1
+#        adm = 2
+#        dip = 2
+#        mil = 2
+#    }
+#}

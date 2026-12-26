@@ -1,0 +1,46 @@
+#479 - Kerey
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kerey"
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KGL
+controller = KGL
+add_core = KGL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = SHY
+	controller = SHY
+	add_core = SHY
+	remove_core = KGL
+	culture = khazak
+	#Claimants
+	add_core = KZH
+} # VU revert to 1444 - DM

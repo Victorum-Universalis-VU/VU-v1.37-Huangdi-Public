@@ -1,0 +1,37 @@
+#VU Gazaria - Genoa asks for a colony at Caffa (VU 2026-10-23, Darth Modus)
+#See common/scripted_effects/vu_gazaria_effects.txt for the whole founding chain.
+country_decisions = {
+
+	vu_gen_a_colony_at_caffa = {
+		major = yes
+		color = { 255 215 0 }
+		potential = {
+			tag = GEN
+			is_year = 1261
+			NOT = { exists = GZR }
+			NOT = { has_global_flag = vu_gazaria_founded }
+			NOT = { 285 = { owned_by = ROOT } }
+			OR = {
+				NOT = { has_country_flag = vu_gen_asked_for_caffa }
+				had_country_flag = { flag = vu_gen_asked_for_caffa days = 3650 }
+			}
+		}
+		allow = {
+			treasury = 100
+			custom_trigger_tooltip = {
+				tooltip = vu_gen_a_colony_at_caffa_not_at_war_tt
+				285 = { owner = { NOT = { war_with = ROOT } } }
+			}
+		}
+		effect = {
+			add_treasury = -100
+			clr_country_flag = vu_gen_asked_for_caffa
+			set_country_flag = vu_gen_asked_for_caffa
+			custom_tooltip = vu_gen_a_colony_at_caffa_tt
+			285 = { owner = { country_event = { id = vu_gazaria.1 } } }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

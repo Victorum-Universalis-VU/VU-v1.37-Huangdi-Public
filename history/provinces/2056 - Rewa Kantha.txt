@@ -1,0 +1,46 @@
+#2056 - Rewa Kantha
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Champaner"
+is_city = yes
+
+#Province Culture
+culture = bhili
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Chaulukya (Solanki) of Gujarat, Bhima II - VU 2026-10-28)
+owner = GUJ
+controller = GUJ
+add_core = GUJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Champaner Fort
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = CMP
+	controller = CMP
+	add_core = CMP
+	remove_core = GUJ
+}

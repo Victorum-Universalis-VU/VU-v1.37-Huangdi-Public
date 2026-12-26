@@ -1,0 +1,293 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - THE NORTHERN REBELLION, 1215
+#==========================================================
+#The Meic Uilleim rising. Alexander II faced it in the same season that the English barons
+#rose against King John - and he did not fight it himself. He outsourced the north to a loyal
+#Gaelic magnate, Ferchar mac in t-Sagairt of Ross, and rode south into England with his royal
+#host. Ferchar hunted the rebels down, beheaded their leaders and brought the heads to the
+#king in June 1215. That choice is the heart of this chain.
+namespace = vu_northern_rebellion
+
+#------------------------------------------------------------
+# EVENT 1: THE RISING - fires for Clan MacWilliam on day one
+#------------------------------------------------------------
+#The MacWilliams and MacHeths held no land inside Scotland worth the name. They launched the
+#rising from foreign sanctuaries - Gaelic Ulster and the Norse-Gaelic Hebrides - crossed the
+#sea, and came ashore in Ross before marching east into their ancestral Moray.
+country_event = {
+    id = vu_northern_rebellion.1
+    title = vu_northern_rebellion.1.t
+    desc = vu_northern_rebellion.1.desc
+    picture = COURT_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = MCW
+        is_year = 1215
+        NOT = { is_year = 1217 }
+    }
+
+    option = {
+        name = vu_northern_rebellion.1.a
+        ai_chance = { factor = 100 }
+
+        add_prestige = 10
+        add_army_tradition = 10
+
+        custom_tooltip = vu_meic_uilleim_host_tt
+        hidden_effect = {
+            #Cinaed MacHeth sails with us - the heir of Aed, come to take back Moray.
+            define_general = {
+                name = "Cinaed MacHeth"
+                shock = 4
+                fire = 1
+                manuever = 3
+                siege = 1
+            }
+
+            #The Gaelic host comes ashore in Ross, the beachhead, swollen with gallowglasses
+            #out of Ulster - the "son of an Irish king" the chronicles record riding with us.
+            3137 = { #Ross
+                create_units_of_type_in_province = {
+                    amount = 12
+                    unit_type = infantry
+                    who = ROOT
+                }
+                create_units_of_type_in_province = {
+                    amount = 2
+                    unit_type = cavalry
+                    who = ROOT
+                }
+            }
+
+            #And the Hebrides rise behind us. The Isles are Norse-Gaelic ground and no friend
+            #of the House of Dunkeld; the clans that hold them for the king will have their own
+            #war to fight before ever a galley sails east.
+            253 = { #Western Isles
+                spawn_rebels = {
+                    type = pretender_rebels
+                    size = 3
+                    friend = ROOT
+                }
+            }
+            3296 = { #Uist
+                spawn_rebels = {
+                    type = pretender_rebels
+                    size = 2
+                    friend = ROOT
+                }
+            }
+            3286 = { #Skye
+                spawn_rebels = {
+                    type = pretender_rebels
+                    size = 2
+                    friend = ROOT
+                }
+            }
+            3283 = { #Islay
+                spawn_rebels = {
+                    type = pretender_rebels
+                    size = 2
+                    friend = ROOT
+                }
+            }
+        }
+    }
+}
+
+#------------------------------------------------------------
+# EVENT 2: ALEXANDER'S CHOICE - fires for Scotland on day one
+#------------------------------------------------------------
+#The genuine strategic dilemma of 1215: two wars, one royal host.
+country_event = {
+    id = vu_northern_rebellion.2
+    title = vu_northern_rebellion.2.t
+    desc = vu_northern_rebellion.2.desc
+    picture = COURT_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = SCO
+        is_year = 1215
+        NOT = { is_year = 1217 }
+    }
+
+    #THE HISTORICAL CHOICE: let the Gael hunt the Gael, and ride south yourself.
+    option = {
+        name = vu_northern_rebellion.2.a
+        ai_chance = { factor = 80 }
+
+        set_country_flag = vu_north_outsourced_to_ferchar
+
+        #Ferchar's own clansmen take the field. It costs the crown coin and favour, not men.
+        add_treasury = -50
+        add_prestige = -5
+
+        add_country_modifier = {
+            name = vu_north_left_to_the_gaels
+            duration = 730
+        }
+
+        hidden_effect = {
+            if = {
+                limit = { exists = RS5 }
+                RS5 = {
+                    add_army_tradition = 15
+                    3137 = { #Ross - Ferchar raises his own men, at his own cost
+                        create_units_of_type_in_province = {
+                            amount = 10
+                            unit_type = infantry
+                            who = RS5
+                        }
+                        create_units_of_type_in_province = {
+                            amount = 2
+                            unit_type = cavalry
+                            who = RS5
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    #THE OTHER ROAD: march north with the royal host, and let England wait.
+    option = {
+        name = vu_northern_rebellion.2.b
+        ai_chance = { factor = 20 }
+
+        set_country_flag = vu_king_rode_north
+
+        add_country_modifier = {
+            name = vu_royal_host_marched_north
+            duration = 730
+        }
+
+        hidden_effect = {
+            252 = { #Inverness - the royal host musters on the edge of Moray
+                create_units_of_type_in_province = {
+                    amount = 12
+                    unit_type = infantry
+                    who = ROOT
+                }
+                create_units_of_type_in_province = {
+                    amount = 3
+                    unit_type = cavalry
+                    who = ROOT
+                }
+            }
+        }
+    }
+}
+
+#------------------------------------------------------------
+# EVENT 3: THE HEADS OF THE MEIC UILLEIM - Scotland wins
+#------------------------------------------------------------
+#Fired from on_war_won when SCO defeats MCW.
+country_event = {
+    id = vu_northern_rebellion.3
+    title = vu_northern_rebellion.3.t
+    desc = vu_northern_rebellion.3.desc
+    picture = COURT_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = SCO
+    }
+
+    option = {
+        name = vu_northern_rebellion.3.a
+        ai_chance = { factor = 100 }
+
+        add_prestige = 20
+        add_legitimacy = 15
+        add_stability = 1
+
+        #The pretender's line is ended and Moray comes back to the crown.
+        if = {
+            limit = { exists = MCW }
+            inherit = MCW
+        }
+
+        #FERCHAR'S REWARD. He was knighted in June 1215 for handling the whole northern threat
+        #with his own clansmen, and in time was created Earl of Ross. He earns it here.
+        if = {
+            limit = {
+                exists = RS5
+                RS5 = { is_subject = no }
+            }
+            create_subject = {
+                subject_type = vu_highland_mormaerachd_2
+                subject = RS5
+                keep_liberty_desire = yes
+            }
+            RS5 = {
+                add_government_reform = vu_eue_county_reform
+                set_government_rank = 4
+                add_prestige = 25
+                add_army_tradition = 10
+                add_country_modifier = {
+                    name = vu_earl_of_ross
+                    duration = -1
+                }
+            }
+        }
+    }
+}
+
+#------------------------------------------------------------
+# EVENT 4: THE OLD LINE RESTORED - Scotland loses
+#------------------------------------------------------------
+#Fired from on_war_lost when SCO loses to MCW.
+country_event = {
+    id = vu_northern_rebellion.4
+    title = vu_northern_rebellion.4.t
+    desc = vu_northern_rebellion.4.desc
+    picture = COURT_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = SCO
+    }
+
+    option = {
+        name = vu_northern_rebellion.4.a
+        ai_chance = { factor = 100 }
+
+        add_prestige = -25
+        add_legitimacy = -25
+        add_stability = -2
+
+        add_country_modifier = {
+            name = vu_the_north_is_lost
+            duration = 3650
+        }
+
+        #The pretender's line is vindicated. The Meic Uilleim hold the north, the old Moray is
+        #theirs again, and the senior claim to the crown of Scots is no longer a dead letter.
+        #(MacHeth is NOT released here: Moray is MacWilliam's only province, and releasing his
+        #ally out of it would destroy the very tag that just won the war.)
+        hidden_effect = {
+            if = {
+                limit = { exists = MCW }
+                MCW = {
+                    add_prestige = 30
+                    add_legitimacy = 25
+                    add_army_tradition = 10
+                }
+                add_casus_belli = {
+                    target = MCW
+                    type = cb_vu_northern_rebellion
+                    months = 300
+                }
+            }
+        }
+    }
+}

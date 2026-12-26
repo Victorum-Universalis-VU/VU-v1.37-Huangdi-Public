@@ -1,0 +1,69 @@
+country_decisions = {
+	CAS_Colonization_Bureau = {
+		potential = {
+			tag = CAS
+			NOT = { has_country_modifier = VU_Colonization_Bureau }
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			add_country_modifier = {
+				name = VU_Colonization_Bureau
+				duration = -1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	CAS_Colonization_Bureau_Revert = {
+		potential = {
+			has_country_modifier = VU_Colonization_Bureau
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			remove_country_modifier = VU_Colonization_Bureau
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	CAS_Exploration_Bureau = {
+		potential = {
+			tag = CAS
+			NOT = { has_country_modifier = VU_Exploration_Bureau }
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			add_country_modifier = {
+				name = VU_Exploration_Bureau
+				duration = -1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	CAS_Exploration_Bureau_Revert = {
+		potential = {
+			has_country_modifier = VU_Exploration_Bureau
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			remove_country_modifier = VU_Exploration_Bureau
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

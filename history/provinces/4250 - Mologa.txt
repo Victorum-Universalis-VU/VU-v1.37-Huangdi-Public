@@ -1,0 +1,33 @@
+#4250 - Rybnaya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rybnaya"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = cloth			#locally important trading center between Volga and Baltics, choosing cloth as a generic well developed trade good
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MLL
+controller = MLL
+add_core = MLL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 4

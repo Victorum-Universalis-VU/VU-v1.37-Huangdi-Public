@@ -1,0 +1,33 @@
+#7499 - Leer
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Leer"
+is_city = yes
+
+#Province Culture
+culture = ger_east_frisian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MUN
+controller = MUN
+add_core = MUN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

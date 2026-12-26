@@ -1,0 +1,36 @@
+#7681 - Sea
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sena"
+is_city = yes
+
+#Province Culture
+culture = hungarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vodka	#no particular reason, Hungary and Carpathia also produced vodka, was wine before
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN 
+add_core = HUN
+
+#Claimants
+add_core = UHU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

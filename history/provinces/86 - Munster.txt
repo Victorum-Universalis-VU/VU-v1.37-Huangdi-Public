@@ -1,0 +1,36 @@
+#86 - Munster
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Münster"
+is_city = yes
+
+#Province Culture
+culture = hannoverian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = horses #Annual horse shows and competitions, also racing
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MUN
+controller = MUN
+add_core = MUN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 12
+base_production = 12
+base_manpower = 6
+
+#Commerce
+center_of_trade = 3

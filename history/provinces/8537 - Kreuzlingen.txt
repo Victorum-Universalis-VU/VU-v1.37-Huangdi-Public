@@ -1,0 +1,36 @@
+#8537 - Thurgau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Thurgau" #Was Kreuzlingen
+is_city = yes
+
+#Province Culture
+culture = swiss
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TIR
+controller = TIR
+add_core = TIR
+
+#Claimants
+add_core = TGA
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

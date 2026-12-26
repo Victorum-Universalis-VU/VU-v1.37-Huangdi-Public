@@ -1,0 +1,63 @@
+#10169 - Fukuyama (split from 1825, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Fukuyama"
+is_city = yes
+
+#Province Culture
+culture = chugoku 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = chinaware
+
+#Default (1215.5.3: Retired Emperor Go-Toba's court (insei) - court governors and estates; Go-Toba himself was shugo of Izumi and Kii - VU 2026-10-28)
+owner = IMC
+controller = IMC
+add_core = IMC
+
+#Claimants
+add_core = MRI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_manpower = 2
+base_production = 3
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+
+#Special Modifiers
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = YMN
+	controller = YMN
+	add_core = YMN
+	remove_core = HSK
+	owner = HSK
+	controller = HSK
+	add_core = HSK
+	add_core = OUC
+	remove_core = IMC
+}

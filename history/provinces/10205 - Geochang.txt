@@ -1,0 +1,35 @@
+#10205 - Geochang (split from 4227, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Geochang"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = vegetables
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = GAY
+add_core = SLL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2

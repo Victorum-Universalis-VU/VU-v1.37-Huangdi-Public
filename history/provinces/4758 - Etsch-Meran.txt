@@ -1,0 +1,46 @@
+#4758 - Etsch-Meran
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Meran"
+is_city = yes
+
+#Province Culture
+culture = austrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine	#modern beer, as well. Also apparently a bookbinding center after the 15th century.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TIR
+controller = TIR
+add_core = TIR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1420.1.1 = {
+	#court moved to Innsbruck, Meran loses importance
+	base_tax = 3
+	base_production = 2
+	base_manpower = 3
+}

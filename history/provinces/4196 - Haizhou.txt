@@ -1,0 +1,47 @@
+#4196 - Haizhou
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Haizhou"
+is_city = yes
+
+#Province Culture
+culture = xu_huai
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JIN
+controller = JIN
+add_core = JIN
+
+#Claimants
+add_core = YAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 8
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	add_core = ZHA
+	remove_core = JIN
+} # VU revert to 1444 - DM

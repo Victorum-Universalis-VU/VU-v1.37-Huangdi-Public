@@ -1,0 +1,33 @@
+#4034 - Makua
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Makua"
+is_city = yes
+
+#Province Culture
+culture = makua
+
+#Province Religion
+religion = muluku #Fetishism
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MKU
+controller = MKU
+add_core = MKU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 2 
+base_production = 4

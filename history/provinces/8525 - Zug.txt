@@ -1,0 +1,33 @@
+#8525 - Zug
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zug"
+is_city = yes
+
+#Province Culture
+culture = swiss
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZU6
+controller = ZU6
+add_core = ZU6
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 

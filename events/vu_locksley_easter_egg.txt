@@ -1,0 +1,135 @@
+#Victorum Universalis: Locksley Easter Egg created by Darth Modus for VU v1.37.*
+namespace = vu_locksley_legend
+
+#The Outlaws of Sherwood - Initial Spawning
+country_event = {
+    id = vu_locksley_legend.1
+    title = vu_locksley_legend.1.t
+    desc = vu_locksley_legend.1.d
+    picture = VU_SHERWOOD_OUTLAWS_eventPicture
+
+    is_triggered_only = yes
+
+    trigger = {
+        tag = ENG
+        has_country_modifier = vu_papal_interdict_active
+    }
+
+    #Option A: Send the guards to secure the highways!
+    option = {
+        name = vu_locksley_legend.1.a
+        add_stability = -1
+
+        # Shift to the province scope completely
+        243 = {
+            spawn_rebels = {
+                type = particularist_rebels
+                size = 1
+                leader = "Little John"
+            }
+            add_province_modifier = {
+                name = vu_sherwood_tax_siphon
+                duration = -1
+            }
+        }
+    }
+}
+
+#Robin Hood's Legacy: Little John attempts to evade the King's forces
+country_event = {
+    id = vu_locksley_legend.3
+    title = vu_locksley_legend.3.t
+    desc = vu_locksley_legend.3.d
+    picture = VU_LITTLE_JOHN_ESCAPES_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    trigger = {
+        tag = ENG
+        243 = {
+            has_province_modifier = vu_sherwood_tax_siphon
+            units_in_province = ENG
+            NOT = {
+                units_in_province = 6
+            }
+        }
+    }
+
+    immediate = {
+        random_list = {
+            50 = {
+                #SUCCESSFUL ESCAPE PATH
+                243 = {
+                    remove_province_modifier = vu_sherwood_tax_siphon
+                    add_province_modifier = {
+                        name = vu_outlaws_shattered
+                        duration = 1
+                    }
+                }
+                241 = {
+                    add_province_modifier = {
+                        name = vu_sherwood_tax_siphon
+                        duration = -1
+                    }
+                    spawn_rebels = {
+                        type = particularist_rebels
+                        size = 1
+                        leader = "Little John"
+                    }
+                }
+                ENG = { country_event = { id = vu_locksley_legend.4 } }
+            }
+            50 = {
+                #AMBUSHED PATH - Stands his ground and locks into combat normally
+                243 = {
+                    #The game will naturally process normal combat under Little John's leadership
+                }
+            }
+        }
+    }
+
+    option = {
+        name = "OK"
+    }
+}
+
+#The Player Notification Alert Panel
+country_event = {
+    id = vu_locksley_legend.4
+    title = vu_locksley_legend.4.t
+    desc = vu_locksley_legend.4.d
+    picture = VU_SHERWOOD_OUTLAWS_eventPicture
+    is_triggered_only = yes
+
+    option = {
+        name = vu_locksley_legend.4.a
+        add_war_exhaustion = 0.5
+    }
+}
+
+#Hidden Event: Safely clears the Sherwood Tax Siphon via the monthly pulse check if rebels die
+country_event = {
+    id = vu_locksley_legend.2
+    title = vu_locksley_legend.2.t
+    desc = vu_locksley_legend.2.d
+	picture = VU_SHERWOOD_OUTLAWS_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    trigger = {
+        tag = ENG
+        OR = {
+            243 = { has_province_modifier = vu_sherwood_tax_siphon NOT = { has_rebel_faction = particularist_rebels } }
+            241 = { has_province_modifier = vu_sherwood_tax_siphon NOT = { has_rebel_faction = particularist_rebels } }
+        }
+    }
+
+    immediate = {
+        if = { limit = { 243 = { has_province_modifier = vu_sherwood_tax_siphon } } 243 = { remove_province_modifier = vu_sherwood_tax_siphon } }
+        if = { limit = { 241 = { has_province_modifier = vu_sherwood_tax_siphon } } 241 = { remove_province_modifier = vu_sherwood_tax_siphon } }
+    }
+
+    option = {
+        name = "OK"
+    }
+}

@@ -1,0 +1,357 @@
+#Sphinx Additions
+estate_action_EXPAND_FISHERIES = {
+	#estate_action_years_of_income = {
+	#	estate = estate_bureaucrats
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_bureaucrats
+		name = EXPAND_FISHERIES
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_bureaucrats
+		loyalty = -10
+	}
+}
+estate_action_GROW_CITIES = {
+	#estate_action_years_of_income = {
+	#	estate = estate_bureaucrats
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_bureaucrats
+		name = GROW_CITIES
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_bureaucrats
+		loyalty = -10
+	}
+}
+estate_action_PROMOTE_COMMERCE = {
+	#estate_action_years_of_income = {
+	#	estate = estate_bureaucrats
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_bureaucrats
+		name = PROMOTE_COMMERCE
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_bureaucrats
+		loyalty = -10
+	}
+}
+estate_action_EXPAND_MINING = {
+	#estate_action_years_of_income = {
+	#	estate = estate_bureaucrats
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_bureaucrats
+		name = EXPAND_MINING
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_bureaucrats
+		loyalty = -10
+	}
+}
+estate_action_PROMOTE_URBAN_INDUSTRY = {
+	#estate_action_years_of_income = {
+	#	estate = estate_bureaucrats
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_bureaucrats
+		name = PROMOTE_URBAN_INDUSTRY
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_bureaucrats
+		loyalty = -10
+	}
+}
+estate_action_PROMOTE_RURAL_DEVELOPMENT = {
+	#estate_action_years_of_income = {
+	#	estate = estate_bureaucrats
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_bureaucrats
+		name = PROMOTE_RURAL_DEVELOPMENT
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_bureaucrats
+		loyalty = -10
+	}
+}
+estate_action_ARISTOCRATIC_PROPERTY = {
+	#estate_action_years_of_income = {
+	#	estate = estate_aristocracy
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_aristocracy
+		name = ARISTOCRATIC_PROPERTY
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_aristocracy
+		loyalty = -10
+	}
+}
+estate_action_EXPAND_FIEFDOMS = {
+	#estate_action_years_of_income = {
+	#	estate = estate_aristocracy
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_aristocracy
+		name = EXPAND_FIEFDOMS
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_aristocracy
+		loyalty = -10
+	}
+}
+estate_action_ABOLISH_PEERAGE = {
+	#estate_action_years_of_income = {
+	#	estate = estate_aristocracy
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_aristocracy
+		name = ABOLISH_PEERAGE
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_aristocracy
+		loyalty = -10
+	}
+}
+estate_action_MILITARY_COLONIES = {
+	#estate_action_years_of_income = {
+	#	estate = estate_army_officers
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_army_officers
+		name = MILITARY_COLONIES #VU 2026-12: was ABOLISH_PEERAGE (copy-paste)
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_army_officers
+		loyalty = -10
+	}
+}
+estate_action_MANPOWER_MUSTER = {
+	#estate_action_years_of_income = {
+	#	estate = estate_army_officers
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_army_officers
+		name = MANPOWER_MUSTER
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_army_officers
+		loyalty = -10
+	}
+}
+estate_action_PROMOTE_MONGOL_GENERAL = {
+	#estate_action_years_of_income = {
+	#	estate = estate_army_officers
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_army_officers
+		name = PROMOTE_MONGOL_GENERAL
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_army_officers
+		loyalty = -10
+	}
+}
+estate_action_SILVER_STANDARD = {
+	#estate_action_years_of_income = {
+	#	estate = estate_merchants
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_merchants
+		name = SILVER_STANDARD
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_merchants
+		loyalty = -10
+	}
+}
+estate_action_URBAN_TAX_EXEMPTIONS = {
+	#estate_action_years_of_income = {
+	#	estate = estate_artisans
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_artisans
+		name = URBAN_TAX_EXEMPTIONS
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_artisans
+		loyalty = -10
+	}
+}
+estate_action_RELIGIOUS_DONATION = {
+	#estate_action_years_of_income = {
+	#	estate = estate_temple
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_temple
+		name = RELIGIOUS_DONATION
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_temple
+		loyalty = -10
+	}
+}
+
+estate_action_GRANT_EUNUCH_ESTATE = {
+	#estate_action_years_of_income = {
+	#	estate = estate_eunuch
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_eunuchs
+		name = GRANT_EUNUCH_ESTATE
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_eunuchs
+		loyalty = -10
+	}
+}
+
+estate_action_DISPATCH_EUNUCH_ENVOYS = {
+	#estate_action_years_of_income = {
+	#	estate = estate_eunuch
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_eunuchs
+		name = DISPATCH_EUNUCH_ENVOYS
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_eunuchs
+		loyalty = -10
+	}
+}
+
+estate_action_PLACATE_EUNUCH_SUBJECTS = {
+	#estate_action_years_of_income = {
+	#	estate = estate_eunuch
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_eunuchs
+		name = PLACATE_EUNUCH_SUBJECTS
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_eunuchs
+		loyalty = -10
+	}
+}
+
+estate_action_INVESTIGATE_EUNUCH_COURT = {
+	#estate_action_years_of_income = {
+	#	estate = estate_eunuch
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_eunuchs
+		name = INVESTIGATE_EUNUCH_COURT
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_eunuchs
+		loyalty = -10
+	}
+}
+
+estate_action_RECRUIT_EUNUCH_THEOLOGIAN = {
+	#estate_action_years_of_income = {
+	#	estate = estate_eunuch
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_eunuchs
+		name = RECRUIT_EUNUCH_THEOLOGIAN
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_eunuchs
+		loyalty = -10
+	}
+}
+
+estate_action_RECRUIT_EUNUCH_STATESMAN = {
+	#estate_action_years_of_income = {
+	#	estate = estate_eunuch
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_eunuchs
+		name = RECRUIT_EUNUCH_STATESMAN
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_eunuchs
+		loyalty = -10
+	}
+}
+
+estate_action_RECRUIT_EUNUCH_ADMINISTRATOR = {
+	#estate_action_years_of_income = {
+	#	estate = estate_eunuch
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_eunuchs
+		name = RECRUIT_EUNUCH_ADMINISTRATOR
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_eunuchs
+		loyalty = -10
+	}
+}
+
+estate_action_EUNUCH_ANTI_CORRUPTION = {
+	#estate_action_years_of_income = {
+	#	estate = estate_eunuch
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_eunuchs
+		name = EUNUCH_ANTI_CORRUPTION
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_eunuchs
+		loyalty = -10
+	}
+}
+
+estate_action_PROVINCIAL_INSPECTION = {
+	#estate_action_years_of_income = {
+	#	estate = estate_eunuch
+	#}
+	estate_action_scaling_modifier = {
+		estate = estate_eunuchs
+		name = PROVINCIAL_INSPECTION
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_eunuchs
+		loyalty = -10
+	}
+}
+estate_action_INSPECT_PROVINCIAL_GARRISON = { #VU 2026-12: was missing; used by the army officers privilege and decision
+	estate_action_scaling_modifier = {
+		estate = estate_army_officers
+		name = INSPECT_PROVINCIAL_GARRISON
+		duration = 3650
+	}
+	add_estate_loyalty = {
+		estate = estate_army_officers
+		loyalty = -10
+	}
+}

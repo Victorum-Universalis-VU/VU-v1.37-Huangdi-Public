@@ -1,0 +1,36 @@
+#7270 - Sambir
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sambir"
+is_city = yes
+
+#Province Culture
+culture = volhynian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POL
+controller = POL
+add_core = POL
+
+#Claimants
+add_core = VOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

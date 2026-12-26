@@ -1,0 +1,47 @@
+#1134 - Jenne
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Jenne"
+
+#Province Culture
+culture = bozo
+
+#Province Religion
+religion = maa_ngala #Fetishism
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JNN #In effect independant in the wake of Mali's weakening
+controller = JNN
+add_core = JNN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 6
+base_tax = 12 
+base_production = 12
+
+#Commerce
+center_of_trade = 3
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_ferocity = 4
+native_hostileness = 7
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

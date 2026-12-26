@@ -1,0 +1,39 @@
+#ICE - Iceland
+government = republic
+add_government_reform = vu_althing_elite_reform
+government_rank = 6
+primary_culture = icelandic
+religion = catholic
+#technology_group = western
+technology_group = scandinavian_tech_group
+unit_type = western
+capital = 370 #Rejkyavik
+
+#History by DM
+1215.5.3 = {
+	# SNORRI STURLUSON -- poet, chieftain, historian; author of the Prose Edda and
+	# Heimskringla. Elected LAWSPEAKER of the Althing in 1215, and again 1222-1231.
+	# The Commonwealth has no king; it has a lawspeaker at the Logberg, and in the
+	# summer of 1215 that is him. Murdered at Reykholt in 1241 on the orders of the
+	# King of Norway. This file previously had NO ruler at all.
+	monarch = {
+		name = "Snorri"
+		monarch_name = "Snorri Sturluson"
+		dynasty = "Sturlungar"
+		birth_date = 1179.1.1
+		death_date = 1241.9.23
+		adm = 5
+		dip = 6
+		mil = 1
+	}
+}
+
+1444.10.1 = {
+    monarch = {
+        name = "Althing" #Norwegian parliamentary system.
+        dip = 3
+        adm = 3
+        mil = 3
+		regent = yes
+    }
+}

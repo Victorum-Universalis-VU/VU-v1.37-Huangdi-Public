@@ -1,0 +1,45 @@
+#3373 - Otterndorf
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Otterndorf"
+is_city = yes
+
+#Province Culture
+culture = lower_saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRE
+controller = BRE
+add_core = BRE
+
+#Claimants
+add_core = VER
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = HAM 
+	controller = HAM 
+	add_core = HAM 
+}

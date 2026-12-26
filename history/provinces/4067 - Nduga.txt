@@ -1,0 +1,38 @@
+#4067 - Nduga
+
+#Rwanda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nduga"
+is_city = yes
+
+#Province Culture
+culture = rwandan
+
+#Province Religion
+religion = ggulu #Fetishism
+
+#Province Trade Goods
+trade_goods = zinc
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RWA
+controller = RWA
+add_core = RWA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2

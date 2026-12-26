@@ -1,0 +1,16 @@
+#======================================================================
+# VICTORUM UNIVERSALIS - HABSBURG IRON FIST MODIFIER DEFINITIONS
+# Satisfies CW Tools Schema & Clears the CW240 Workspace Warning
+#======================================================================
+
+vu_no_stab_hit_on_ruler_death = {
+    # This acts as a database status flag for your on_monarch_death loop.
+    # Because it is a province-level modifier, we add thematic local stats:
+
+    local_unrest = -2                       # Suppresses local revolts through military control
+    local_autonomy = -0.05                  # Centralizes power back toward the crown
+	garrison_growth = 0.10                  # Speeds up local garrison replenishment
+
+    # Optional visual icon configuration
+    picture = "vassal_interaction"
+}

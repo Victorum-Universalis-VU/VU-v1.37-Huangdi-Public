@@ -1,0 +1,23 @@
+# 9551 - PROV9551
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4467; reverts to Sphinxy's 1444 data below.
+
+owner = BND
+controller = BND
+add_core = BND
+culture = vindhyan
+religion = hinduism
+capital = ""
+trade_goods = opium
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 4
+is_city = yes
+
+1444.11.11 = {
+	owner = PAN
+	controller = PAN
+	add_core = PAN
+	remove_core = BND
+	culture = braj
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,20 @@
+#PLN - Polonnaruwa
+#VU 2026-10-28: India 1215 tag
+government = monarchy
+add_government_reform = vu_buddhist_principality_reform
+government_rank = 7
+primary_culture = sinhala
+religion = buddhism
+technology_group = indian
+capital = 4409
+
+#Parakrama Pandu (r. 1212-1215), a Pandyan prince on the throne of Polonnaruwa; in 1215 Kalinga Magha landed with 24,000 men, took Polonnaruwa and killed him (Culavamsa).
+1212.1.1 = {
+	monarch = {
+		name = "Parakrama"
+		dynasty = "Pandu"
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+}

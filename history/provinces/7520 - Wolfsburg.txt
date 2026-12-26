@@ -1,0 +1,33 @@
+#7520 - Wolfsburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wolfsburg"
+is_city = yes
+
+#Province Culture
+culture = eastphalian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HSH
+controller = HSH
+add_core = HSH
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2 

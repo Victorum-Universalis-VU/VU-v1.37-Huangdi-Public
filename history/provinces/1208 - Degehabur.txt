@@ -1,0 +1,33 @@
+#1208 - Degehabur
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Degehabur"
+is_city = yes
+
+#Province Culture
+culture = somali
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ADA
+controller = ADA
+add_core = ADA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 2  
+base_production = 2  

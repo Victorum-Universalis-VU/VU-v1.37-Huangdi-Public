@@ -1,0 +1,24 @@
+# 9584 - PROV9584
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2092; reverts to Sphinxy's 1444 data below.
+
+owner = GDW
+controller = GDW
+add_core = GDW
+culture = gondi
+religion = hinduism
+capital = ""
+trade_goods = vegetables
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	owner = SPU
+	controller = SPU
+	add_core = SPU
+	add_core = MLW
+	remove_core = GDW
+	culture = meena
+} # VU revert to 1444 (Sphinxy China)

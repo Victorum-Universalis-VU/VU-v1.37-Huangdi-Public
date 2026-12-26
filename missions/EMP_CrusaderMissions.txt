@@ -1,0 +1,2179 @@
+#####################################################################################################
+# DISCLAIMER (VU 2026-10-15, Darth Modus's decision): this is Paradox's EMP_CrusaderMissions.txt
+# (Emperor DLC) as already adapted for VU by San Felipe (1.36: Tripoli-area fixes, KNI/NAX pop-up gate).
+# VU changes 2026-10-15: Emperor DLC gate removed; Cyprus taken out of the use_paradox_missions gate
+# (always gets this merged tree); Cyprus-only reaction events added to
+# EMP_crusader_jerusalem; the VU Cyprus missions are merged in at the end (marked VU MISSIONS).
+# Everything above the VU MISSIONS marker is otherwise Paradox's original.
+#####################################################################################################
+#VU - Updated by San Felipe for 1.36.*
+EMP_crusader_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	potential_on_load = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+	}
+	potential = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+		OR = {
+			tag = CYP #VU 2026-10-15 (Modus): Cyprus always gets the MERGED tree (no VU-or-Paradox choice)
+			AND = { OR = { tag = KNI tag = NAX } vu_shows_paradox_missions = yes } #KNI/NAX unchanged until their own trees are merged
+			tag = ATH
+			tag = KOJ
+			tag = EPI
+		}
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+
+	EMP_crusader_antioch = {
+		icon = restore_the_hospitallers
+		required_missions = { EMP_crusader_navy }
+		position = 2
+		provinces_to_highlight = {
+			province_id = 2313
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			owns = 2313
+		}
+		effect = {
+			if = {
+				limit = {
+					religion = catholic
+				}
+				country_event = { id = knights_missions.1 }
+			}
+			syria_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			tripoli_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Natural conquest
+		}
+	}
+	EMP_crusader_convert_the_holy_land = {
+		icon = convert_the_holy_lands
+		required_missions = { EMP_crusader_syria }
+		position = 4
+		provinces_to_highlight = {
+			OR = {
+				area = syria_area
+				area = palestine_area
+				area = trans_jordan_area
+				area = aleppo_area
+				area = tripoli_area
+			}
+			NOT = { religion = ROOT }
+		}
+		trigger = {
+			syria_area = {
+				type = all
+				religion = ROOT
+			}
+			palestine_area = {
+				type = all
+				religion = ROOT
+			}
+			trans_jordan_area = {
+				type = all
+				religion = ROOT
+			}
+			aleppo_area = {
+				type = all
+				religion = ROOT
+			}
+			tripoli_area = {
+				type = all
+				religion = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "kni_converted_the_holy_land"
+				duration = -1
+			}
+		}
+		ai_weight = {
+			factor = 500	#Natural conquest
+		}
+	}
+}
+
+EMP_crusader_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	potential_on_load = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+	}
+	potential = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+		OR = {
+			tag = CYP #VU 2026-10-15 (Modus): Cyprus always gets the MERGED tree (no VU-or-Paradox choice)
+			AND = { OR = { tag = KNI tag = NAX } vu_shows_paradox_missions = yes } #KNI/NAX unchanged until their own trees are merged
+			tag = ATH
+			tag = KOJ
+			tag = EPI
+		}
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	EMP_crusader_navy = {
+		icon = crusader_fleet
+		required_missions = { }
+		provinces_to_highlight = {
+		}
+		trigger = {
+			OR = {
+				is_subject = no
+				overlord = { religion = catholic }
+			}
+			navy_size_percentage = 1
+			num_of_admirals = 1
+		}
+		effect = {
+			if = {
+				limit = {
+					religion = catholic
+				}
+				add_country_modifier = {
+					name = "kni_new_crusade"
+					duration = 7300
+				}
+			}
+			aleppo_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			palestine_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	
+	EMP_crusader_jerusalem = {
+		icon = jerusalem
+		required_missions = { EMP_crusader_navy }
+		position = 2
+		provinces_to_highlight = {
+			province_id = 379
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			owns = 379
+		}
+		effect = {
+			custom_tooltip = crusader_can_always_reform_jerusalem
+			if = { #VU 2026-10-15: Cyprus only - the Near East reacts to a Christian Jerusalem (vu_cyprus.16 / .17)
+				limit = { tag = CYP }
+				every_country = {
+					limit = {
+						religion_group = muslim
+						capital_scope = { OR = { region = mashriq_region region = anatolia_region region = egypt_region region = arabia_region region = mesopotamia_region } }
+					}
+					country_event = { id = vu_cyprus.16 }
+				}
+				every_country = {
+					limit = {
+						NOT = { religion_group = muslim }
+						NOT = { religion_group = christian }
+						capital_scope = { OR = { region = mashriq_region region = anatolia_region region = egypt_region region = arabia_region region = mesopotamia_region } }
+					}
+					country_event = { id = vu_cyprus.17 }
+				}
+			}
+			set_country_flag = can_form_jerusalem_later_too
+			if = {
+				limit = {
+					religion = catholic
+				}
+				country_event = { id = knights_missions.2 }
+			}
+			trans_jordan_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Natural conquest
+		}
+	}
+	EMP_crusader_syria = {
+		icon = kingdom_of_heaven
+		required_missions = { EMP_crusader_jerusalem EMP_crusader_antioch }
+		provinces_to_highlight = {
+			OR = {
+				area = syria_area
+				area = tripoli_area
+				area = trans_jordan_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			syria_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			tripoli_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			trans_jordan_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					religion = catholic
+				}
+				add_country_modifier = {
+					name = "kni_kingdom_of_heaven"
+					duration = 7300
+				}
+			}
+			delta_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			bahari_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			vostani_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			#gulf_of_arabia_area = {
+			#	limit = {
+			#		NOT = { is_permanent_claim = ROOT	}
+			#		NOT = { is_core = ROOT	}
+			#	}
+			#	add_permanent_claim = ROOT
+			#}
+			said_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			syrian_desert_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			red_sea_coast_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+					NOT = { is_empty = yes }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Natural conquest
+		}
+	}
+	EMP_crusader_egypt = {
+		icon = the_land_of_moses
+		required_missions = { EMP_crusader_syria }
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					OR = { 
+						region = egypt_region
+						area = syrian_desert_area
+						area = cyrenaica_area
+					}
+					NOT = {
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+				}
+				AND = {
+					province_id = 358
+					OR = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+				}
+			}
+		}
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = crusader_egypt_tt
+				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+					value = 27
+					OR = { 
+						region = egypt_region
+						area = syrian_desert_area
+						area = cyrenaica_area
+					}
+				}
+			}
+			owns_core_province = 358
+		}
+		effect = {
+			if = {
+				limit = {
+					religion = catholic
+				}
+				358 = {
+					add_province_modifier = {
+						name = "kni_alexandrian_archbishopric"
+						duration = -1
+					}
+				}
+			}
+			tigray_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			egypt_region = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+					NOT = { is_empty = yes }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Natural conquest
+		}
+	}
+	EMP_crusader_ark_of_the_covenant = {
+		icon = ark_of_the_covenant
+		required_missions = { EMP_crusader_egypt }
+		provinces_to_highlight = {
+			province_id = 1227
+			NOT = { controlled_by = ROOT }
+		}
+		trigger = {
+			1227 = { controlled_by = ROOT }
+		}
+		effect = {
+			country_event = { id = knights_missions.4 }
+		}
+		ai_weight = {
+			factor = 500	#Natural conquest
+		}
+	}	
+}
+
+EMP_crusader_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	potential_on_load = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+	}
+	potential = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+		OR = {
+			tag = CYP #VU 2026-10-15 (Modus): Cyprus always gets the MERGED tree (no VU-or-Paradox choice)
+			AND = { OR = { tag = KNI tag = NAX } vu_shows_paradox_missions = yes } #KNI/NAX unchanged until their own trees are merged
+			tag = ATH
+			tag = KOJ
+			tag = EPI
+		}
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	EMP_crusader_pope = {
+		icon = sway_the_pope
+		required_missions = { }
+		provinces_to_highlight = {
+		}
+		trigger = {
+			OR = {
+				is_subject = no
+				overlord = { religion = catholic }
+			}
+			if = {
+				limit = {
+					exists = PAP
+					religion = catholic
+				}
+				PAP = {
+					has_opinion = {
+						who = ROOT
+						value = 150
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					religion = catholic
+				}
+				papal_influence = 50
+			}
+			else = {
+				grown_by_development = 10
+			}
+		}
+		effect = {
+			morea_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+					NOT = { owned_by = PAP }
+				}
+				add_permanent_claim = ROOT
+			}
+			aegean_archipelago_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+					NOT = { owned_by = PAP }
+				}
+				add_permanent_claim = ROOT
+			}
+			western_aegean_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+					NOT = { owned_by = PAP }
+				}
+				add_permanent_claim = ROOT
+			}
+			eastern_mediterrenean_islands_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+					NOT = { owned_by = PAP }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	EMP_crusader_greece = {
+		icon = foothold_in_greece
+		required_missions = { EMP_crusader_pope }
+		provinces_to_highlight = {
+			OR = {
+				area = morea_area
+				area = aegean_archipelago_area
+				area = western_aegean_area
+				area = eastern_mediterrenean_islands_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			OR = {
+				custom_trigger_tooltip = {
+					tooltip = crusader_greece_tt
+					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+						value = 12
+						OR = {
+							area = morea_area
+							area = western_aegean_area
+							area = aegean_archipelago_area
+							area = eastern_mediterrenean_islands_area
+						}
+					}
+				}
+				AND = {
+					custom_trigger_tooltip = {
+						tooltip = crusader_greece_tt
+						num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+							value = 6
+							OR = {
+								area = morea_area
+								area = western_aegean_area
+								area = aegean_archipelago_area
+								area = eastern_mediterrenean_islands_area
+							}
+						}
+					}
+					NOT = { exists = BYZ }
+				}
+			}
+		}
+		effect = {
+			northern_greece_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			macedonia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			thrace_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			hudavendigar_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			aetolia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			thessaly_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			northern_epirus_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			eastern_macedonia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			karasi_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Natural conquest
+		}
+	}
+	EMP_crusader_latin_empire = {
+		icon = the_latin_empire
+		required_missions = { EMP_crusader_greece }
+		provinces_to_highlight = {
+			OR = {
+				area = northern_greece_area
+				area = macedonia_area
+				area = thrace_area
+				area = hudavendigar_area
+				area = aetolia_area
+				area = thessaly_area
+				area = northern_epirus_area
+				area = eastern_macedonia_area
+				area = karasi_area
+			}
+			OR = {
+				AND = {
+					NOT = { country_or_non_sovereign_subject_holds = ROOT }
+					NOT = { province_id = 151 }
+				}
+				AND = {
+					province_id = 151
+					OR = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+				}
+			}
+		}
+		trigger = {
+			owns_core_province = 151
+			northern_greece_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			macedonia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			thrace_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			hudavendigar_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			aetolia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			thessaly_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			northern_epirus_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			eastern_macedonia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			karasi_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					religion = catholic 
+				}
+				country_event = { id = knights_missions.3 }
+			}
+			anatolia_region = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			balkan_region = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		ai_weight = {
+			factor = 500	#Natural conquest
+		}
+	}
+	EMP_crusader_catholic = {
+		icon = shield_of_christendom
+		required_missions = { EMP_crusader_latin_empire }
+		provinces_to_highlight = {
+		}
+		trigger = {
+			if = {
+				limit = {
+					religion = catholic
+				}
+				curia_treasury_contribution = 5
+			}
+			else = {
+				religious_unity = 1
+			}
+			custom_trigger_tooltip = {
+				tooltip = obj_force_converted_tooltip
+				has_country_flag = force_converted
+			}
+			custom_trigger_tooltip = {
+				tooltip = obj_convert_30_provinces_tooltip
+				check_variable = { which = num_converted_religion value = 30 }
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					religion = catholic
+				}
+				add_papal_influence = 50
+			}
+			add_adm_power = 50
+			add_dip_power = 50
+			add_mil_power = 50
+		}
+	}	
+}
+
+EMP_crusader_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	potential_on_load = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+	}
+	potential = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+		OR = {
+			tag = CYP #VU 2026-10-15 (Modus): Cyprus always gets the MERGED tree (no VU-or-Paradox choice)
+			AND = { OR = { tag = KNI tag = NAX } vu_shows_paradox_missions = yes } #KNI/NAX unchanged until their own trees are merged
+			tag = ATH
+			tag = KOJ
+			tag = EPI
+		}
+		NOT = { map_setup = map_setup_random }
+	}
+	has_country_shield = yes
+	
+	EMP_crusader_spain = {
+		icon = mission_imperial_spain
+		required_missions = { }
+		provinces_to_highlight = {
+			province_id = 126
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			OR = {
+				is_subject = no
+				overlord = { religion = catholic }
+			}
+			if = {
+				limit = {
+					NOT = { has_global_flag = knights_malta_event_flag }
+					126 = {
+						owner = {
+							is_subject = no
+						}
+					}
+				}
+				OR = {
+					126 = { country_or_non_sovereign_subject_holds = ROOT }
+					126 = {
+						owner = {
+							alliance_with = ROOT
+							has_opinion = {
+								who = ROOT
+								value = 150
+							}
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { has_global_flag = knights_malta_event_flag }
+				}
+				OR = {
+					126 = { country_or_non_sovereign_subject_holds = ROOT }
+					126 = {
+						owner = {
+							overlord = {
+								alliance_with = ROOT
+								has_opinion = {
+									who = ROOT
+									value = 150
+								}
+							}
+						}
+					}
+				}
+			}
+			else = {
+				126 = { country_or_non_sovereign_subject_holds = ROOT }
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					NOT = {
+						126 = { country_or_non_sovereign_subject_holds = ROOT }
+					}
+					126 = {
+						owner = { is_subject = no }
+					}
+					NOT = { has_global_flag = knights_malta_event_flag }
+				}
+				126 = {
+					owner = {
+						set_country_flag = kni_malta_mision_flag
+						country_event = { id = flavor_kni.100 }
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						126 = { country_or_non_sovereign_subject_holds = ROOT }
+					}
+					126 = {
+						owner = { is_subject = yes }
+					}
+					NOT = { has_global_flag = knights_malta_event_flag }
+				}
+				126 = {
+					owner = {
+						overlord = {
+							set_country_flag = kni_malta_mision_flag
+							country_event = { id = flavor_kni.100 }
+						}
+					}
+				}
+			}
+			else = {
+				add_dip_power = 100
+			}
+		}
+	}
+	EMP_crusader_malta = {
+		icon = fortify_malta
+		required_missions = { EMP_crusader_spain }
+		provinces_to_highlight = {
+			province_id = 126
+		}
+		trigger = {
+			owns_core_province = 126
+			126 = {
+				OR = {
+					fort_level = 3
+					has_building = shipyard
+					has_building = grand_shipyard
+				}
+			}
+		}
+		effect = {
+			126 = {
+				add_province_modifier = {
+					name = "malta_fort"
+					duration = -1
+				}
+			}
+			354 = {
+				if = {
+					limit = {
+						NOT = {
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			2954 = {
+				if = {
+					limit = {
+						NOT = {
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			2453 = {
+				if = {
+					limit = {
+						NOT = {
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			341 = {
+				if = {
+					limit = {
+						NOT = {
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+	EMP_crusader_africa = {
+		icon = mission_control_the_barbary_coast
+		required_missions = { EMP_crusader_malta }
+		provinces_to_highlight = {
+			OR = {
+				province_id = 2453
+				province_id = 354
+				province_id = 2954
+				province_id = 341
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			OR = {
+				2453 = { country_or_non_sovereign_subject_holds = ROOT }
+				354 = { country_or_non_sovereign_subject_holds = ROOT }
+				2954 = { country_or_non_sovereign_subject_holds = ROOT }
+				341 = { country_or_non_sovereign_subject_holds = ROOT }
+			}
+		}
+		effect = {
+			tripolitania_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			djerba_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			tunisia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			kabylia_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			barbary_coast_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT	}
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	EMP_crusader_piracy = {
+		icon = mission_construct_a_corsair_fleet
+		required_missions = { EMP_crusader_africa }
+		provinces_to_highlight = {
+			region = maghreb_region
+			has_port = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = cruader_piracy_tt
+				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+					value = 15
+					region = maghreb_region
+					has_port = yes
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "kni_crusade_against_piracy"
+				duration = -1
+			}
+		}
+	}
+}
+
+# VU MISSION SERIES - Victorum Universalis, not Paradox (Darth Modus, 2026-10-15): the Cyprus 1215 missions.
+# Placed BEFORE EMP_crusader_5 on purpose - the game stacks same-slot series in file order, so this keeps
+# "The Lifeline of Outremer" / "The Fifth Crusade" at the top of column 5 (they were pushed to row 5).
+vu_cyp_1215 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = CYP
+	}
+
+	vu_cyp_lifeline_of_outremer = {
+		icon = vu_mission_cyprus_cyprus
+		required_missions = { }
+		position = 1
+		trigger = {
+			if = {
+				limit = { exists = KOJ }
+				OR = {
+					alliance_with = KOJ
+					KOJ = { is_subject_of = ROOT }
+					KOJ = { has_opinion = { who = ROOT value = 100 } }
+				}
+			}
+			else = {
+				num_of_ports = 2
+				navy_size_percentage = 0.5
+			}
+		}
+		effect = {
+			if = { #VU 2026-10-16: no 1215 reward when auto-completed at a 1444 start (vu_complete_pre_1444_missions)
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_country_modifier = { name = vu_cyp_outremer_lifeline duration = 5475 }
+				add_prestige = 10
+			}
+		}
+	}
+	vu_cyp_fifth_crusade = {
+		icon = vu_mission_crusade_crusaders_praying
+		required_missions = { vu_cyp_lifeline_of_outremer }
+		position = 2
+		trigger = {
+			army_size = 10
+			OR = {
+				AND = {
+					exists = AYY
+					war_with = AYY
+				}
+				army_tradition = 25
+			}
+		}
+		effect = {
+			if = { #VU 2026-10-16: no 1215 reward when auto-completed at a 1444 start (vu_complete_pre_1444_missions)
+				limit = { NOT = { has_country_flag = vu_pre_1444_missions_completed } }
+				add_country_modifier = { name = vu_cyp_fifth_crusade duration = 3650 }
+				add_army_tradition = 10
+				if = {
+					limit = { religion = catholic }
+					add_papal_influence = 15
+				}
+			}
+		}
+	}
+}
+
+EMP_crusader_5 = {
+	slot = 5
+	generic = no
+	ai = no
+	potential_on_load = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+	}
+	potential = {
+		#VU 2026-10-15 (Modus): Emperor DLC gate removed so every player gets the merged tree
+		OR = {
+			tag = CYP #VU 2026-10-15 (Modus): Cyprus always gets the MERGED tree (no VU-or-Paradox choice)
+			AND = { OR = { tag = KNI tag = NAX } vu_shows_paradox_missions = yes } #KNI/NAX unchanged until their own trees are merged
+			tag = ATH
+			tag = KOJ
+			tag = EPI
+		}
+		NOT = { map_setup = map_setup_random }
+		is_random_new_world = no
+	}
+	has_country_shield = yes
+	
+	EMP_crusader_knights_of_the_new_world = {
+		icon = knights_of_the_new_world
+		required_missions = { EMP_crusader_malta }
+		position = 3
+		provinces_to_highlight = {
+			OR = {
+				continent = north_america
+				continent = south_america
+				continent = new_world
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			has_discovered = ROOT
+			is_sea = no
+		}
+		trigger = {
+			if = {
+				limit = {
+					is_random_new_world = no
+				}
+				OR = {
+					north_america = {
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+					south_america = {
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+				}
+			}
+			else = {
+				new_world = {
+					owned_by = ROOT
+				}
+			}
+		}
+		effect = {
+			create_conquistador = {
+				tradition = 100
+				culture = lowland_scottish
+			}
+		}
+	}
+	EMP_crusader_fountain_of_youth = {
+		icon = the_fountain_of_youth
+		required_missions = { EMP_crusader_knights_of_the_new_world }
+		provinces_to_highlight = {
+			has_province_modifier = sce_life_water
+		}
+		trigger = {
+			if = {
+				limit = {
+					has_dlc = "El Dorado"
+					OR = {
+						NOT = {
+							south_america = {
+								type = all
+								has_discovered = ROOT
+							}
+						}
+						AND = {
+							south_america = {
+								type = all
+								has_discovered = ROOT
+							}
+							any_province = {
+								has_province_modifier = sce_life_water
+							}
+						}
+					}
+				}
+				any_province = {
+					has_province_modifier = sce_life_water
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+			}
+			else = {
+				amazon_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "guardians_of_the_fountain"
+				duration = -1
+			}
+		}
+	}
+}
+
+#####################################################################################################
+# VU MISSIONS - Victorum Universalis, not Paradox (Darth Modus's decision, 2026-10-15)
+# The old VU Cyprus tree (missions/VU_Cyprus_Missions.txt) is MERGED here so Cyprus players get ONE tree -
+# no "VU or Paradox missions?" choice. VU series are Cyprus-only and sit in rows Paradox does not use.
+# Dropped as duplicates of Paradox missions: Antioch, Kingdom of Jerusalem, Retaking Jerusalem,
+# Roman Delegation (= EMP_crusader_pope), Wooden Wall (= EMP_crusader_navy).
+#####################################################################################################
+vu_cyp_aegean = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = CYP
+	}
+
+	vu_cyp_aegean_trade = {
+		icon = mission_disrupt_portuguese_trade
+		required_missions = { }
+		position = 5
+		provinces_to_highlight = {
+			province_id = 320
+			OR = {
+				NOT = { owned_by = ROOT }
+				AND = {
+					NOT = { has_building = marketplace }
+					NOT = { has_building = trade_depot }
+					NOT = { has_building = stock_exchange }
+				}
+			}
+		}
+		trigger = {
+			mission_completed = EMP_crusader_navy #VU 2026-10-16: still required - moved out of required_missions: a 4-row arrow is drawn from whatever sits just above (looked like The Land of Moses)
+			320 = {
+				owned_by = ROOT
+				OR = {
+					has_building = marketplace
+					has_building = trade_depot
+					has_building = stock_exchange
+				}
+			}
+			151 = {
+				trade_share = {
+					country = ROOT
+					share = 10
+				}
+			}
+		}
+		effect = {
+			320 = {
+				add_base_tax = 2
+				add_base_production = 1
+				add_base_manpower = 1
+				if = {
+					limit = {
+						NOT = { province_has_center_of_trade_of_level = 1 }
+					}
+					center_of_trade = 2
+				}
+				else_if = {
+					limit = {
+						NOT = { province_has_center_of_trade_of_level = 2 }
+					}
+					add_center_of_trade_level = 2
+				}
+				else_if = {
+					limit = {
+						NOT = { province_has_center_of_trade_of_level = 5 }
+					}
+					add_center_of_trade_level = 1
+				}
+				else = { add_base_production = 2 }
+			}
+		}
+	}
+	vu_cyp_trade_rivalry = {
+		icon = mission_dominate_home_trade_node
+		required_missions = { vu_cyp_aegean_trade }
+		position = 6
+		provinces_to_highlight = {
+			OR = {
+				province_id = 320
+				province_id = 321
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			if = {
+				limit = {
+					exists = VEN
+				}
+				OR = {
+					AND = {
+						num_of_galley = VEN
+						NOT = {
+							has_opinion = {
+								who = VEN
+								value = -50
+							}
+						}
+					}
+					AND = {
+						total_development = VEN
+						variable_arithmetic_trigger = {
+							custom_tooltip = CYP_HAS_100_MORE_TOTAL_DEVELOPMENT_THAN_VEN
+							export_to_variable = {
+								which = our_total_development
+								value = trigger_value:total_development
+							}
+							export_to_variable = {
+								which = their_total_development
+								value = trigger_value:total_development
+								who = VEN
+							}
+							change_variable = {
+								which = their_total_development
+								value = 100
+							}
+							check_variable = {
+								which = our_total_development
+								which = their_total_development
+							}
+						}
+					}
+				}
+			}
+			321 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			320 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_treasury = 300
+			320 = {
+				add_province_modifier = {
+					name = vu_cyp_victory_cyprus
+					duration = -1
+				}
+			}
+			321 = {
+				add_province_modifier = {
+					name = vu_cyp_victory_cyprus
+					duration = -1
+				}
+			}
+		}
+	}
+	vu_cyp_aegean_bases = {
+		icon = vu_mission_venice_ship_in_port
+		required_missions = { vu_cyp_trade_rivalry }
+		position = 7
+		provinces_to_highlight = {
+			OR = {
+				province_id = 320
+				province_id = 321
+				province_id = 2348
+			}
+			OR = {
+				NOT = { country_or_non_sovereign_subject_holds = ROOT }
+				NOT = { development = 10 }
+			}
+		}
+		trigger = {
+			if = { 
+				limit = {
+					exists = VEN
+				}
+				is_rival = VEN
+			}
+			164 = {
+				country_or_non_sovereign_subject_holds = ROOT
+				development = 10
+			}
+			320 = {
+				country_or_non_sovereign_subject_holds = ROOT
+				development = 10
+			}
+			2348 = {
+				country_or_non_sovereign_subject_holds = ROOT
+				development = 10
+			}
+		}
+		effect = {
+			164 = {
+				add_province_modifier = {
+					name = vu_cyp_trade_naval_bases
+					duration = -1
+				}
+			}
+			320 = {
+				add_province_modifier = {
+					name = vu_cyp_trade_naval_bases
+					duration = -1
+				}
+			}
+			2348 = {
+				add_province_modifier = {
+					name = vu_cyp_trade_naval_bases
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+vu_cyp_trade = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = CYP
+	}
+
+	vu_cyp_trade_constantinople = {
+		icon = vu_mission_venice_city_and_port
+		required_missions = { vu_cyp_trade_rivalry } #VU 2026-10-16: dropped vu_cyp_aegean_trade - redundant (the Venetian Rivalry already requires it) and drew a stray 2-row arrow
+		position = 7
+		provinces_to_highlight = {
+			area = aegean_archipelago_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { development = 15 }
+			}
+			NOT = {
+				aegean_archipelago_area = {
+					owned_by = ROOT
+					development = 15
+				}
+			}
+		}
+		trigger = {
+			num_of_light_ship = 25
+			aegean_archipelago_area = {
+				owned_by = ROOT
+				development = 15
+			}
+			151 = {
+				trade_share = {
+					country = ROOT
+					share = 10
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_cyp_aegean_merchant_flag
+				duration = 7300
+			}
+			random_owned_province = {
+				limit = {
+					area = aegean_archipelago_area
+					development = 15
+					province_has_center_of_trade_of_level = 1
+					NOT = { province_has_center_of_trade_of_level = 5 }
+				}
+				add_center_of_trade_level = 1
+			}
+			151 = {
+				add_trade_modifier = {
+					who = ROOT
+					duration = 7300
+					power = 20
+					key = vu_cyp_mercantile_fleet
+				}
+			}
+		}
+	}
+}
+
+vu_cyp_kingdom = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = CYP
+	}
+
+	vu_cyp_kingdom_cyprus = {
+		icon = vu_mission_cyprus_cyprus
+		required_missions = {  }
+		position = 5
+		trigger = {
+			OR = {
+				army_size_percentage = 1
+				navy_size_percentage = 1
+				reverse_has_opinion = {
+					who = PAP
+					value = 100
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						army_size_percentage = 1
+						navy_size_percentage = 1
+					}
+				}
+				add_country_modifier = {
+					name = vu_cyp_reinstated_crusading_army
+					duration = 7300
+				}
+				2302 = {
+					if = {
+						limit = {
+							NOT = { owned_by = ROOT }
+							NOT = { is_core = ROOT }
+						}
+						add_permanent_claim = ROOT
+					}
+				}
+				327 = {
+					if = {
+						limit = {
+							NOT = { owned_by = ROOT }
+							NOT = { is_core = ROOT }
+						}
+						add_permanent_claim = ROOT
+					}
+				}
+				
+			}
+			else = {
+				PAP = {
+					country_event = { id = vu_cyprus.2 }
+				}
+				320 = {
+					if = {
+						limit = {
+							NOT = { owned_by = ROOT }
+							NOT = { is_core = ROOT }
+						}
+						add_permanent_claim = ROOT
+					}
+				}
+			}
+		}
+	}
+	vu_cyp_landing_anatolia = {
+		icon = vu_mission_crusade_crusaders_praying
+		required_missions = { vu_cyp_kingdom_cyprus }
+		position = 6
+		provinces_to_highlight = {
+			OR = {
+				province_id = 2302
+				province_id = 327
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			2302 = {
+				NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			}
+			327 = {
+				NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			}
+		}
+		trigger = {
+			OR = {
+				2302 = {
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				327 = {
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					religion = catholic
+				}
+				add_papal_influence = 10
+			}
+			else_if = {
+				limit = {
+					religion = orthodox
+				}
+				add_patriarch_authority = 0.05
+			}
+			add_country_modifier = {
+				name = vu_cyp_heathen_persecution
+				duration = 3650
+			}
+			2302 = {
+				if = {
+					limit = {
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+					change_culture = ROOT
+				}
+			}
+			327 = {
+				if = {
+					limit = {
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+					change_culture = ROOT
+				}
+			}
+		}
+	}
+	vu_cyp_mercenaries = {
+		icon = vu_mission_crusade_ospitaller_crusader
+		required_missions = { vu_cyp_landing_anatolia }
+		position = 7
+		trigger = {
+			num_of_mercenaries = 5
+			mil_power = 100
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_cyp_integrated_mercenaries
+				duration = 18250
+			}
+		}
+	}
+	vu_cyp_crusade_anatolia = {
+		icon = vu_mission_crusade_crusader_knight
+		required_missions = { vu_cyp_mercenaries vu_cyp_modernize_knights }
+		position = 8
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 7
+				region = anatolia_region
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_cyp_victory_turks
+				duration = 10950
+			}
+		}
+	}
+}
+
+vu_cyp_knights = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = CYP
+	}
+
+	vu_cyp_knights_hospitallier = {
+		icon = vu_mission_crusade_ospitaller_knight
+		required_missions = { vu_cyp_kingdom_cyprus }
+		position = 6 #VU 2026-10-16: one row below Kingdom of Cyprus (was 5 - same-row arrow could not be drawn)
+		provinces_to_highlight = {
+			province_id = 320
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			ROOT = {
+				NOT = {	alliance_with = KNI	}
+				NOT = {
+					reverse_has_opinion = {
+						who = KNI
+						value = 100
+					}
+				}
+				NOT = {	total_development = KNI	}
+				NOT = {
+					KNI = {
+						is_at_war = no
+						is_subject = no
+					}
+				}
+			}
+		}
+		trigger = {
+			OR = {
+				AND = {
+					alliance_with = KNI
+					reverse_has_opinion = {
+						who = KNI
+						value = 100
+					}
+					total_development = KNI
+					KNI = {
+						is_at_war = no
+						is_subject = no
+					}
+				}
+				320 = {
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					alliance_with = KNI
+					reverse_has_opinion = {
+						who = KNI
+						value = 100
+					}
+					total_development = KNI
+					KNI = {
+						is_at_war = no
+						is_subject = no
+					}
+				}
+				KNI = {
+					country_event = { id = vu_cyprus.4 }
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = vu_cyp_subdued_knights
+					duration = -1
+				}
+			}
+		}
+	}
+	vu_cyp_modernize_knights = {
+		icon = vu_mission_crusade_crusader_knight_banner
+		required_missions = { vu_cyp_knights_hospitallier }
+		position = 7 #VU 2026-10-16: follows Knights Hospitaller down one row
+		trigger = {
+			army_size = 15
+			if = {
+				limit = {
+					has_dlc = "Cradle of Civilization"
+				}
+				army_professionalism = 0.10
+			}
+			else = {
+				army_tradition = 35
+			}
+		}
+		effect = {
+			add_army_tradition = 20
+			if = {
+				limit = {
+					has_dlc = "Cradle of Civilization"
+				}
+				add_country_modifier = {
+					name = vu_cyp_reformed_crusader_knights_CoC
+					duration = 10950
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = vu_cyp_reformed_crusader_knights_moral
+					duration = 10950
+				}
+			}
+		}
+	}
+}
+
+vu_cyp_catholic = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = CYP
+		has_country_flag = vu_cyp_is_catholic
+	}
+
+	vu_cyp_deus_vult = {
+		icon = vu_mission_crusade_cross
+		required_missions = { }
+		position = 5
+		trigger = {
+			mission_completed = EMP_crusader_pope #VU 2026-10-16: still required, but moved out of required_missions: an arrow cannot skip a column
+			advisor = theologian
+			if = {
+				limit = {
+					exists = PAP
+				}
+				reverse_has_opinion = {
+					who = PAP
+					value = 150
+				}
+			}
+			else = {
+				OR = {
+					is_defender_of_faith = yes
+					any_country = {
+						religion = ROOT
+						is_defender_of_faith = yes
+						has_opinion = {
+							who = ROOT
+							value = 150
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_cyp_deus_vult_modifier
+				duration = 5475
+			}
+			palestine_area = {
+				limit = {
+					NOT = { owned_by = ROOT }
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			syria_area = {
+				limit = {
+					NOT = { owned_by = ROOT }
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			379 = {
+				if = {
+					limit = {
+						NOT = { is_core = ROOT }
+					}
+					add_core = ROOT
+				}
+			}
+		}
+	}
+	vu_cyp_county_tripoli = {
+		icon = vu_mission_crusade_crusaders_flag
+		required_missions = { vu_cyp_deus_vult }
+		position = 6
+		provinces_to_highlight = {
+			OR = {
+				province_id = 378
+				AND = {
+					OR = {
+						province_id = 4297
+						province_id = 1855
+						province_id = 382
+					}
+					4297 = { #VU 2026-10-15: was 4279 (Zabid, Yemen) - typo for 4297 Homs/Beqaa
+						NOT = { country_or_non_sovereign_subject_holds = ROOT }
+					}
+					1855 = {
+						NOT = { country_or_non_sovereign_subject_holds = ROOT }
+					}
+					382 = {
+						NOT = { country_or_non_sovereign_subject_holds = ROOT }
+					}
+				}
+			}
+			country_or_non_sovereign_subject_holds = ROOT
+		}
+		trigger = {
+			378 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			OR = {
+				4297 = { #VU 2026-10-15: was 4279 (Zabid, Yemen) - typo for 4297 Homs/Beqaa
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				1855 = {
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				382 = {
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+			}
+		}
+		effect = {
+			378 = {
+				change_religion = catholic
+				change_province_name = "Tarabulus"
+				rename_capital = "Tripoli"
+				if = {
+					limit = {
+						has_building = fort_15th
+					}
+					remove_building = fort_15th
+					add_building_construction = {
+						building = fort_16th
+						speed = 0.5
+						cost = 0
+					}
+				}
+				else_if = {
+					limit = {
+						has_building = fort_16th
+					}
+					remove_building = fort_16th
+					add_building_construction = {
+						building = fort_17th
+						speed = 0.5
+						cost = 0
+					}
+				}
+				else_if = {
+					limit = {
+						has_building = fort_17th
+					}
+					remove_building = fort_17th
+					add_building_construction = {
+						building = fort_18th
+						speed = 0.5
+						cost = 0
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = { has_building = fort_15th }
+						NOT = { has_building = fort_16th }
+						NOT = { has_building = fort_17th }
+						NOT = { has_building = fort_18th }
+					}
+					add_building_construction = {
+						building = fort_15th
+						speed = 0.5
+						cost = 0
+					}
+				}
+				add_province_modifier = {
+					name = vu_cyp_mount_lebanon
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+vu_cyp_orthodox_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = CYP
+		has_country_flag = vu_cyp_is_orthodox
+	}
+
+	vu_cyp_hellenic_navy = {
+		icon = vu_mission_venice_small_ship_in_port
+		required_missions = {  }
+		position = 8
+		trigger = {
+			navy_size_percentage = 0.75
+			galley_fraction = 0.33
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_cyp_hellenic_naval_marines
+				duration = -1
+			}
+			random_owned_province = {
+				limit = {
+					has_port = yes
+				}
+				add_unit_construction = {
+					type = galley
+					amount = 5
+					speed = 0.5
+					cost = 0
+				}
+			}
+		}
+	}
+	vu_cyp_labyrinth = {
+		icon = vu_mission_greece_corfu
+		required_missions = { vu_cyp_hellenic_navy }
+		position = 9
+		provinces_to_highlight = {
+			province_id = 163
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { is_core = ROOT }
+			}
+		}
+		trigger = {
+			owns_core_province = 163
+		}
+		effect = {
+			add_treasury = 75
+			country_event = { id = vu_cyprus.5 days = 60 tooltip = vu_cyprus.5.tt }
+			add_country_modifier = {
+				name = vu_cyp_cretian_trade
+				duration = 3650
+			}
+		}
+	}
+	vu_cyp_island_unification = {
+		icon = mission_arabian_sea_trade
+		required_missions = { vu_cyp_labyrinth vu_cyp_step_forward }
+		position = 10
+		provinces_to_highlight = {
+			area = aegean_archipelago_area
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			aegean_archipelago_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			country_event = { id = vu_cyprus.9 days = 1200 tooltip = vu_cyprus.9.tt }
+			3003 = {
+				add_base_tax = 2
+				add_base_production = 2
+				add_base_manpower = 2
+				add_province_modifier = {
+					name = vu_cyp_forward_naval_base
+					duration = 	-1
+				}
+			}
+		}
+	}
+}
+
+vu_cyp_orthodox_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = CYP
+		has_country_flag = vu_cyp_is_orthodox
+	}
+
+	vu_cyp_step_forward = {
+		icon = mission_invade_island
+		required_missions = { vu_cyp_hellenic_navy }
+		position = 9
+		provinces_to_highlight = {
+			OR = {
+				province_id = 164
+				province_id = 2348
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			164 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			2348 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			164 = {
+				add_base_tax = 2
+				add_base_production = 2
+				add_base_manpower = 2
+				add_province_modifier = {
+					name = vu_cyp_forward_naval_base
+					duration = -1
+				}
+			}
+			2348 = {
+				if = {
+					limit = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			3003 = {
+				if = {
+					limit = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			164 = {
+				if = {
+					limit = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+			320 = {
+				if = {
+					limit = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+	vu_cyp_filike_eteria = {
+		icon = vu_mission_greece_ottoman_war
+		required_missions = { vu_cyp_labyrinth vu_cyp_step_forward }
+		position = 10
+		trigger = {
+			NOT = {
+				has_opinion = {
+					who = TUR
+					value = -100
+				}
+			}
+			NOT = {
+				reverse_has_opinion = {
+					who = TUR
+					value = -100
+				}
+			}
+		}
+		effect = {
+			country_event = { id = vu_cyprus.10 }
+			add_country_modifier = {
+				name = vu_cyp_filiki_eteria_modifier
+				duration = 3650
+			}
+		}
+	}
+	vu_cyp_greek_war_independence = {
+		icon = vu_mission_greece_war_independence
+		required_missions = { vu_cyp_island_unification vu_cyp_true_reform vu_cyp_filike_eteria }
+		position = 11
+		trigger = {
+			if = {
+				limit = {
+					exists = TUR
+				}
+				TUR = {
+					war_with = ROOT
+				}
+			}
+			else = {
+				any_country = {
+					war_with = ROOT
+					capital_scope = {
+						area = northern_greece_area
+					}
+				}
+			}
+		}
+		effect = {
+			country_event = { id = vu_cyprus.6 days = 90 } #VU: the Morea fort chain
+			add_country_modifier = {
+				name = vu_cyp_greek_revolutionaries
+				duration = 3650
+			}
+		}
+	}
+	vu_cyp_greek_independence = {
+		icon = vu_mission_greece_flags
+		required_missions = { vu_cyp_greek_war_independence }
+		position = 12
+		provinces_to_highlight = {
+			OR = {
+				area = northern_greece_area
+				area = morea_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			is_at_war = no
+			northern_greece_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_cyp_greeece_united
+				duration = -1
+			}
+		}
+	}
+}
+
+vu_cyp_orthodox_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		tag = CYP
+		has_country_flag = vu_cyp_is_orthodox
+	}
+
+	vu_cyp_true_reform = {
+		icon = vu_mission_greece_flag_people
+		required_missions = { vu_cyp_step_forward }
+		position = 10
+		trigger = {
+			mission_completed = vu_cyp_labyrinth #VU 2026-10-16: still required, but moved out of required_missions: an arrow cannot skip a column
+			advisor = statesman
+			primary_culture = greek
+			adm_power = 50
+			dip_power = 50
+		}
+		effect = {
+			country_event = { id = vu_cyprus.24 }
+		}
+	}
+}

@@ -1,0 +1,36 @@
+#3023 - Corozal
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Corozal"
+is_city = yes
+
+#Province Culture
+culture = putun
+
+#Province Religion
+religion = mesoamerican_religion
+
+#Province Trade Goods
+trade_goods = cocoa
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CTM
+controller = CTM
+add_core = CTM
+
+#Claimants
+add_core = LDS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

@@ -1,0 +1,50 @@
+#7915 - StFlour
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "St. Flour"
+is_city = yes
+
+#Province Culture
+culture = auvergnat_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AUV
+controller = AUV
+add_core = AUV
+
+#Claimants
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = BOU 
+	controller = BOU 
+	add_core = BOU
+}
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = FRA
+}

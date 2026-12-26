@@ -1,0 +1,45 @@
+#3190 - Požega
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Virovitica"
+is_city = yes
+
+#Province Culture
+culture = croatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CRO
+controller = CRO
+add_core = CRO
+
+#Claimants
+add_core = SLA
+add_core = BBR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}

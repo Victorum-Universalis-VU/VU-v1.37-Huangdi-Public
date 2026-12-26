@@ -1,0 +1,35 @@
+#SAB - Subanen
+government = monarchy
+add_government_reform = datunate_reform #VU 2026-10-28: 1215 reform (the Subanen as tribal datus)
+government_rank = 3 #VU 2026-10-28: 1215 rank
+technology_group = chinese
+primary_culture = subanen #VU 2026-10-28: was zamboangueno (the later Chavacano creole)
+capital = 4354 #Zamboanga
+religion = animism #VU 2026-10-28: 1215 religion
+religious_school = maliki_school
+
+#VU 2026-10-28 (Philippines 1215):
+1444.1.1 = { religion = sunni } #VU 2026-10-28: 1444 religion
+1444.1.1 = { add_government_reform = unlocked_islamic_sultanate_reform government_rank = 6 } #VU 2026-10-28: the Subanen as a 1444 sultanate (VU design)
+
+#History by DM
+1444.1.1 = {
+	monarch = {
+		name = "Maraja"
+		dynasty = "Zamboanga"
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+	heir = {
+		name = "Sakandal" #VU 2026-10-29: was Tabunaway, a Maguindanao legend name
+		monarch_name = "Sakandal"
+		dynasty = "Zamboanga"
+		birth_date = 1444.1.1
+		death_Date = 1530.1.1
+		claim = 95
+		adm = 3
+		dip = 4
+		mil = 2
+	}
+}

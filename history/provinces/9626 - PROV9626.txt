@@ -1,0 +1,15 @@
+# 9626 - PROV9626
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4512; reverts to Sphinxy's 1444 data below.
+
+owner = GUJ
+controller = GUJ
+add_core = GUJ
+culture = gujarati
+religion = hinduism
+capital = ""
+trade_goods = rice
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+is_city = yes

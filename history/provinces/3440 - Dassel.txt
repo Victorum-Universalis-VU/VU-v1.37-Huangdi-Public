@@ -1,0 +1,46 @@
+#3440 - Dassel
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dassel"
+is_city = yes
+
+#Province Culture
+culture = hessian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = pottery #Known for producing pottery and ceramics (by San Felipe).
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DAS
+controller = DAS
+add_core = DAS
+
+#Claimants
+add_claim = KOL #Koln sucessfully invaded Hesse in 1449 as an on-top double whammy with Paderborn - Don
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+#courthouse = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = HES controller = HES add_core = HES }

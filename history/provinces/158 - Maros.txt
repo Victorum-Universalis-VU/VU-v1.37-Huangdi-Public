@@ -1,0 +1,42 @@
+#158 - Maros
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Targu Mures"
+is_city = yes
+
+#Province Culture
+culture = szekely
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRA
+controller = TRA
+add_core = TRA
+
+#Claimants
+add_core = HUN
+add_core = SZE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = HUN
+}

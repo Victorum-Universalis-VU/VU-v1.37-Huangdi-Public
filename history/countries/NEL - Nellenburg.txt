@@ -1,0 +1,21 @@
+#NEL - Nellenburg
+government = monarchy
+add_government_reform = vu_unlocked_eue_marquisate_reform
+government_rank = 5 #Marquisate
+primary_culture = swabian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 7577 #Nellenburg
+
+#History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Landgraviate"
+		adm = 1
+		dip = 1
+		mil = 1
+		regent = yes
+	}
+}

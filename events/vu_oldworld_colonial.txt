@@ -1,0 +1,656 @@
+namespace = vu_oldworld_col
+
+########################################################################################
+# COLONIAL CULTURAL DIVERGENCE -- OLD WORLD & TRADE REGIONS (the Katsila pattern)
+#
+# VU_COL_Events.03 handles the NEW WORLD colonial regions. This handles everywhere that is
+# a TRADE region rather than a colonial region -- India, the East Indies, Indochina, China,
+# Africa, the Philippines -- plus two Nordic New-World gaps. When a colonising power takes
+# root, its culture diverges into the local colonial culture. Keyed on culture_group x
+# region, so nations in a group share their colonial cultures (Spanish and Portuguese =
+# Iberian; German and Austrian = Germanic; Danish and Swedish = Nordic).
+########################################################################################
+
+country_event = {
+	id = vu_oldworld_col.1
+	title = "vu_oldworld_col.1.t"
+	desc = "vu_oldworld_col.1.d"
+	picture = CULTURE_eventPicture
+
+	hidden = yes
+
+	trigger = {
+		any_owned_province = {
+			is_colony = no
+			NOT = {
+				OR = {
+					culture = burgher
+					culture = iberian_indian
+					culture = british_indian
+					culture = french_indian
+					culture = german_indian
+					culture = dutch_indian
+					culture = nordic_indian
+					culture = british_east_indian
+					culture = french_east_indian
+					culture = german_east_indian
+					culture = dutch_east_indies
+					culture = iberian_east_indian
+					culture = turkish_east_indian
+					culture = french_indochinese
+					culture = iberian_chinese
+					culture = british_east_asian
+					culture = french_east_asian
+					culture = german_east_asian
+					culture = dutch_formosa
+					culture = iberian_africano
+					culture = british_east_african
+					culture = french_east_african
+					culture = german_east_african
+					culture = italian_east_african
+					culture = british_west_african
+					culture = french_west_african
+					culture = german_west_african
+					culture = nordic_gold_coast
+					culture = french_central_african
+					culture = belgian_congolese
+					culture = german_southwest_african
+					culture = italian_north_african
+					culture = french_north_african
+					culture = iberian_islamic
+					culture = katsila
+					culture = american_filipino
+					culture = nordic_west_indian
+					culture = new_scandinavia
+				}
+			}
+			OR = {
+				culture_group = iberian
+				culture_group = british
+				culture_group = french
+				culture_group = germanic
+				culture_group = low_franconian
+				culture_group = scandinavian
+				culture_group = turkish_g
+				culture_group = latin
+			}
+			OR = {
+				colonial_region = colonial_the_carribean
+				colonial_region = colonial_eastern_america
+				region = hindusthan_region
+				region = bengal_region
+				region = west_india_region
+				region = deccan_region
+				region = coromandel_region
+				region = indonesia_region
+				region = malaya_region
+				region = indo_china_region
+				region = coast_of_indochina_region
+				OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region }
+				OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region }
+				region = east_africa_region
+				region = horn_of_africa_region
+				region = guinea_region
+				region = lower_guinea_region
+				region = central_africa_region
+				region = kongo_region
+				region = congo_river_region
+				region = angola_region
+				region = namibia_region
+				region = libya_region
+				region = maghreb_region
+				region = egypt_region
+				region = philippines_region
+				area = lanka_area
+				area = south_lanka_area
+			}
+		}
+	}
+
+	mean_time_to_happen = { months = 6 }
+
+	option = {
+		name = "vu_oldworld_col.1.a"
+		hidden_effect = {
+			# Ceylon -> Burgher (Portuguese/Dutch/British; runs before the India blocks)
+			every_owned_province = {
+				limit = {
+					OR = {
+						culture_group = iberian
+						culture_group = british
+						culture_group = french
+						culture_group = germanic
+						culture_group = low_franconian
+						culture_group = scandinavian
+					}
+					is_colony = no
+					OR = {
+						area = lanka_area
+						area = south_lanka_area
+					}
+					NOT = { culture = burgher }
+				}
+				change_culture = burgher
+			}
+			# India - Iberian -> iberian_indian
+			every_owned_province = {
+				limit = {
+					culture_group = iberian
+					is_colony = no
+					OR = {
+						region = hindusthan_region
+						region = bengal_region
+						region = west_india_region
+						region = deccan_region
+						region = coromandel_region
+					}
+					NOT = { culture = iberian_indian }
+				}
+				change_culture = iberian_indian
+			}
+			# India - British -> british_indian
+			every_owned_province = {
+				limit = {
+					culture_group = british
+					is_colony = no
+					OR = {
+						region = hindusthan_region
+						region = bengal_region
+						region = west_india_region
+						region = deccan_region
+						region = coromandel_region
+					}
+					NOT = { culture = british_indian }
+				}
+				change_culture = british_indian
+			}
+			# India - French -> french_indian
+			every_owned_province = {
+				limit = {
+					culture_group = french
+					is_colony = no
+					OR = {
+						region = hindusthan_region
+						region = bengal_region
+						region = west_india_region
+						region = deccan_region
+						region = coromandel_region
+					}
+					NOT = { culture = french_indian }
+				}
+				change_culture = french_indian
+			}
+			# India - German/Austrian -> german_indian
+			every_owned_province = {
+				limit = {
+					culture_group = germanic
+					is_colony = no
+					OR = {
+						region = hindusthan_region
+						region = bengal_region
+						region = west_india_region
+						region = deccan_region
+						region = coromandel_region
+					}
+					NOT = { culture = german_indian }
+				}
+				change_culture = german_indian
+			}
+			# India - Dutch -> dutch_indian
+			every_owned_province = {
+				limit = {
+					culture_group = low_franconian
+					is_colony = no
+					OR = {
+						region = hindusthan_region
+						region = bengal_region
+						region = west_india_region
+						region = deccan_region
+						region = coromandel_region
+					}
+					NOT = { culture = dutch_indian }
+				}
+				change_culture = dutch_indian
+			}
+			# India - Nordic (Danish) -> nordic_indian
+			every_owned_province = {
+				limit = {
+					culture_group = scandinavian
+					is_colony = no
+					OR = {
+						region = hindusthan_region
+						region = bengal_region
+						region = west_india_region
+						region = deccan_region
+						region = coromandel_region
+					}
+					NOT = { culture = nordic_indian }
+				}
+				change_culture = nordic_indian
+			}
+			# East Indies - British -> british_east_indian
+			every_owned_province = {
+				limit = {
+					culture_group = british
+					is_colony = no
+					OR = {
+						region = indonesia_region
+						region = malaya_region
+					}
+					NOT = { culture = british_east_indian }
+				}
+				change_culture = british_east_indian
+			}
+			# East Indies - French -> french_east_indian
+			every_owned_province = {
+				limit = {
+					culture_group = french
+					is_colony = no
+					OR = {
+						region = indonesia_region
+						region = malaya_region
+					}
+					NOT = { culture = french_east_indian }
+				}
+				change_culture = french_east_indian
+			}
+			# East Indies - German -> german_east_indian
+			every_owned_province = {
+				limit = {
+					culture_group = germanic
+					is_colony = no
+					OR = {
+						region = indonesia_region
+						region = malaya_region
+					}
+					NOT = { culture = german_east_indian }
+				}
+				change_culture = german_east_indian
+			}
+			# East Indies - Dutch -> dutch_east_indies
+			every_owned_province = {
+				limit = {
+					culture_group = low_franconian
+					is_colony = no
+					OR = {
+						region = indonesia_region
+						region = malaya_region
+					}
+					NOT = { culture = dutch_east_indies }
+				}
+				change_culture = dutch_east_indies
+			}
+			# East Indies - Iberian (Portuguese) -> iberian_east_indian
+			every_owned_province = {
+				limit = {
+					culture_group = iberian
+					is_colony = no
+					OR = {
+						region = indonesia_region
+						region = malaya_region
+					}
+					NOT = { culture = iberian_east_indian }
+				}
+				change_culture = iberian_east_indian
+			}
+			# East Indies - Ottoman -> turkish_east_indian
+			every_owned_province = {
+				limit = {
+					culture_group = turkish_g
+					is_colony = no
+					OR = {
+						region = indonesia_region
+						region = malaya_region
+					}
+					NOT = { culture = turkish_east_indian }
+				}
+				change_culture = turkish_east_indian
+			}
+			# Indochina - French -> french_indochinese
+			every_owned_province = {
+				limit = {
+					culture_group = french
+					is_colony = no
+					OR = {
+						region = indo_china_region
+						region = coast_of_indochina_region
+					}
+					NOT = { culture = french_indochinese }
+				}
+				change_culture = french_indochinese
+			}
+			# China - Iberian -> iberian_chinese
+			every_owned_province = {
+				limit = {
+					culture_group = iberian
+					is_colony = no
+					OR = {
+						OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region }
+						OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region }
+					}
+					NOT = { culture = iberian_chinese }
+				}
+				change_culture = iberian_chinese
+			}
+			# China - British -> british_east_asian
+			every_owned_province = {
+				limit = {
+					culture_group = british
+					is_colony = no
+					OR = {
+						OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region }
+						OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region }
+					}
+					NOT = { culture = british_east_asian }
+				}
+				change_culture = british_east_asian
+			}
+			# China - French -> french_east_asian
+			every_owned_province = {
+				limit = {
+					culture_group = french
+					is_colony = no
+					OR = {
+						OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region }
+						OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region }
+					}
+					NOT = { culture = french_east_asian }
+				}
+				change_culture = french_east_asian
+			}
+			# China - German -> german_east_asian
+			every_owned_province = {
+				limit = {
+					culture_group = germanic
+					is_colony = no
+					OR = {
+						OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region }
+						OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region }
+					}
+					NOT = { culture = german_east_asian }
+				}
+				change_culture = german_east_asian
+			}
+			# Formosa - Dutch -> dutch_formosa
+			every_owned_province = {
+				limit = {
+					culture_group = low_franconian
+					is_colony = no
+					OR = {
+						OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region }
+						OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region }
+					}
+					NOT = { culture = dutch_formosa }
+				}
+				change_culture = dutch_formosa
+			}
+			# East Africa - Iberian -> iberian_africano
+			every_owned_province = {
+				limit = {
+					culture_group = iberian
+					is_colony = no
+					OR = {
+						region = east_africa_region
+						region = horn_of_africa_region
+					}
+					NOT = { culture = iberian_africano }
+				}
+				change_culture = iberian_africano
+			}
+			# East Africa - British -> british_east_african
+			every_owned_province = {
+				limit = {
+					culture_group = british
+					is_colony = no
+					OR = {
+						region = east_africa_region
+						region = horn_of_africa_region
+					}
+					NOT = { culture = british_east_african }
+				}
+				change_culture = british_east_african
+			}
+			# East Africa - French -> french_east_african
+			every_owned_province = {
+				limit = {
+					culture_group = french
+					is_colony = no
+					OR = {
+						region = east_africa_region
+						region = horn_of_africa_region
+					}
+					NOT = { culture = french_east_african }
+				}
+				change_culture = french_east_african
+			}
+			# East Africa - German -> german_east_african
+			every_owned_province = {
+				limit = {
+					culture_group = germanic
+					is_colony = no
+					OR = {
+						region = east_africa_region
+						region = horn_of_africa_region
+					}
+					NOT = { culture = german_east_african }
+				}
+				change_culture = german_east_african
+			}
+			# East Africa - Italian -> italian_east_african
+			every_owned_province = {
+				limit = {
+					culture_group = latin
+					is_colony = no
+					OR = {
+						region = east_africa_region
+						region = horn_of_africa_region
+					}
+					NOT = { culture = italian_east_african }
+				}
+				change_culture = italian_east_african
+			}
+			# West Africa - Iberian -> iberian_africano
+			every_owned_province = {
+				limit = {
+					culture_group = iberian
+					is_colony = no
+					OR = {
+						region = guinea_region
+						region = lower_guinea_region
+					}
+					NOT = { culture = iberian_africano }
+				}
+				change_culture = iberian_africano
+			}
+			# West Africa - British -> british_west_african
+			every_owned_province = {
+				limit = {
+					culture_group = british
+					is_colony = no
+					OR = {
+						region = guinea_region
+						region = lower_guinea_region
+					}
+					NOT = { culture = british_west_african }
+				}
+				change_culture = british_west_african
+			}
+			# West Africa - French -> french_west_african
+			every_owned_province = {
+				limit = {
+					culture_group = french
+					is_colony = no
+					OR = {
+						region = guinea_region
+						region = lower_guinea_region
+					}
+					NOT = { culture = french_west_african }
+				}
+				change_culture = french_west_african
+			}
+			# West Africa - German -> german_west_african
+			every_owned_province = {
+				limit = {
+					culture_group = germanic
+					is_colony = no
+					OR = {
+						region = guinea_region
+						region = lower_guinea_region
+					}
+					NOT = { culture = german_west_african }
+				}
+				change_culture = german_west_african
+			}
+			# West Africa - Nordic -> nordic_gold_coast
+			every_owned_province = {
+				limit = {
+					culture_group = scandinavian
+					is_colony = no
+					OR = {
+						region = guinea_region
+						region = lower_guinea_region
+					}
+					NOT = { culture = nordic_gold_coast }
+				}
+				change_culture = nordic_gold_coast
+			}
+			# Central Africa - Iberian -> iberian_africano
+			every_owned_province = {
+				limit = {
+					culture_group = iberian
+					is_colony = no
+					OR = {
+						region = central_africa_region
+						region = kongo_region
+						region = congo_river_region
+						region = angola_region
+					}
+					NOT = { culture = iberian_africano }
+				}
+				change_culture = iberian_africano
+			}
+			# Central Africa - French -> french_central_african
+			every_owned_province = {
+				limit = {
+					culture_group = french
+					is_colony = no
+					OR = {
+						region = central_africa_region
+						region = kongo_region
+						region = congo_river_region
+						region = angola_region
+					}
+					NOT = { culture = french_central_african }
+				}
+				change_culture = french_central_african
+			}
+			# Congo - Belgian (Dutch group) -> belgian_congolese
+			every_owned_province = {
+				limit = {
+					culture_group = low_franconian
+					is_colony = no
+					OR = {
+						region = central_africa_region
+						region = kongo_region
+						region = congo_river_region
+						region = angola_region
+					}
+					NOT = { culture = belgian_congolese }
+				}
+				change_culture = belgian_congolese
+			}
+			# Namibia - German -> german_southwest_african
+			every_owned_province = {
+				limit = {
+					culture_group = germanic
+					is_colony = no
+					region = namibia_region
+					NOT = { culture = german_southwest_african }
+				}
+				change_culture = german_southwest_african
+			}
+			# North Africa - Italian -> italian_north_african
+			every_owned_province = {
+				limit = {
+					culture_group = latin
+					is_colony = no
+					OR = {
+						region = libya_region
+						region = maghreb_region
+						region = egypt_region
+					}
+					NOT = { culture = italian_north_african }
+				}
+				change_culture = italian_north_african
+			}
+			# North Africa - French -> french_north_african
+			every_owned_province = {
+				limit = {
+					culture_group = french
+					is_colony = no
+					OR = {
+						region = libya_region
+						region = maghreb_region
+						region = egypt_region
+					}
+					NOT = { culture = french_north_african }
+				}
+				change_culture = french_north_african
+			}
+			# North Africa - Iberian -> iberian_islamic
+			every_owned_province = {
+				limit = {
+					culture_group = iberian
+					is_colony = no
+					OR = {
+						region = libya_region
+						region = maghreb_region
+						region = egypt_region
+					}
+					NOT = { culture = iberian_islamic }
+				}
+				change_culture = iberian_islamic
+			}
+			# Philippines - Iberian -> katsila
+			every_owned_province = {
+				limit = {
+					culture_group = iberian
+					is_colony = no
+					region = philippines_region
+					NOT = { culture = katsila }
+				}
+				change_culture = katsila
+			}
+			# Philippines - American/British -> american_filipino
+			every_owned_province = {
+				limit = {
+					culture_group = british
+					is_colony = no
+					region = philippines_region
+					NOT = { culture = american_filipino }
+				}
+				change_culture = american_filipino
+			}
+			# Caribbean - Nordic -> nordic_west_indian
+			every_owned_province = {
+				limit = {
+					culture_group = scandinavian
+					is_colony = no
+					colonial_region = colonial_the_carribean
+					NOT = { culture = nordic_west_indian }
+				}
+				change_culture = nordic_west_indian
+			}
+			# Eastern America - Nordic -> new_scandinavia
+			every_owned_province = {
+				limit = {
+					culture_group = scandinavian
+					is_colony = no
+					colonial_region = colonial_eastern_america
+					NOT = { culture = new_scandinavia }
+				}
+				change_culture = new_scandinavia
+			}
+		}
+	}
+}

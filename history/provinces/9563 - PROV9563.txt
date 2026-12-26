@@ -1,0 +1,19 @@
+# 9563 - PROV9563
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 525; reverts to Sphinxy's 1444 data below.
+
+owner = GWA
+controller = GWA
+add_core = GWA
+culture = vindhyan
+religion = hinduism
+capital = ""
+trade_goods = vegetables
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+1444.11.11 = {
+	culture = braj
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,42 @@
+#1877 - Charolais
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Charolles"
+is_city = yes
+
+#Province Culture
+culture = burgundian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BUR
+controller = BUR
+add_core = BUR
+
+#Claimants
+add_core = FDB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = BOU controller = BOU add_core = BOU } # Duchy of Bourbonnais - By San Felipe
+1444.11.11 = { owner = BUR controller = BUR add_core = BUR } # Duchy of Burgundy - By San Felipe

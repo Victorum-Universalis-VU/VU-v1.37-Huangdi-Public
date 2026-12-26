@@ -1,0 +1,36 @@
+#8503 - Charleroi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Charleroi"
+is_city = yes
+
+#Province Culture
+culture = wallonian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HAI
+controller = HAI
+add_core = HAI
+
+#Claimants
+add_core = BUR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2

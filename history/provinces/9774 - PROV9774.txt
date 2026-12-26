@@ -1,0 +1,24 @@
+# 9774 - PROV9774
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4471; reverts to Sphinxy's 1444 data below.
+
+owner = MBL
+controller = MBL
+add_core = MBL
+culture = bengali
+religion = hinduism
+capital = ""
+trade_goods = coffee
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	owner = SKR
+	controller = SKR
+	add_core = SKR
+	remove_core = MBL
+	culture = santali
+	religion = sarnaism
+} # VU revert to 1444 (Sphinxy China)

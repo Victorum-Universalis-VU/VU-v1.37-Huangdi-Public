@@ -1,0 +1,31 @@
+# Flavorful Colonization - Events - Panthera
+
+namespace = vu_flavorful_colonization
+
+# Notification to victim when their colonial supply fleet is hijacked - Panthera
+country_event = {
+	id = vu_flavorful_colonization.1
+	title = "vu_flavorful_colonization.1.t"
+	desc = "vu_flavorful_colonization.1.d"
+	picture = NAVAL_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = "vu_flavorful_colonization.1.a"
+	}
+}
+
+# Notification to overlord when their Colonial Nation is completely eradicated - Panthera
+country_event = {
+	id = vu_flavorful_colonization.2
+	title = "vu_flavorful_colonization.2.t"
+	desc = "vu_flavorful_colonization.2.d"
+	picture = COUNTRY_COLLAPSE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = "vu_flavorful_colonization.2.a"
+	}
+}

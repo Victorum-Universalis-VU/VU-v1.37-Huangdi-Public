@@ -1,0 +1,7 @@
+#VU 2026-10-16 (Modus): the Debatable Land (province 5865) - the riding families harry any army that marches through.
+#+3 matches vanilla frontier strongholds (korean_frontier, fin_viipurin_linna_modifier). Stays while the land is empty and while the
+#Debatable Lands hold it; removed for good once they have formed and anyone else takes it (on_province_owner_change in
+#common/on_actions/vu_debatable_lands_on_actions.txt).
+vu_debatable_land_reivers = {
+	local_hostile_attrition = 3
+}

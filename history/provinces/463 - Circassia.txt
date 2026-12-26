@@ -1,0 +1,39 @@
+#463 - Circassia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Adyghe"
+is_city = yes
+
+#Province Culture
+culture = kabardian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CIR
+controller = CIR
+add_core = CIR
+
+#Claimants
+add_core = KBD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 4 
+
+#Commerce
+center_of_trade = 1

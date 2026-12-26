@@ -1,0 +1,52 @@
+#3729 - Bukan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bukan"
+is_city = yes
+
+#Province Culture
+culture = kurdish		#Mukri Kurds
+
+#Province Religion
+religion = sunni		#Kurds followed sunni branch
+
+#Province Trade Goods
+trade_goods = olive_oil	#Mostly fertile valley of river that flows into Urmia.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = ILK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 80	#Mukriyan tribes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+	add_local_autonomy = -80
+	owner = MUK
+	controller = MUK
+	add_core = MUK
+} #Mukriyan Principality
+1444.11.11 = { owner = MUK controller = MUK add_core = MUK add_core = QAR } # Mukriyan (Kurdish principality, late 14thC onward) held as a Qara Koyunlu vassal -- QAR -> MUK needs its subject to actually own land

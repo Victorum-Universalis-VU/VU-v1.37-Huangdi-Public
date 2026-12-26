@@ -1,0 +1,15 @@
+# 9817 - PROV9817
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2040; reverts to Sphinxy's 1444 data below.
+
+owner = SDY
+controller = SDY
+add_core = SDY
+culture = assamese
+religion = hinduism
+capital = ""
+trade_goods = rice
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 4
+is_city = yes

@@ -1,0 +1,46 @@
+#4571 - Tlacopan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tlacopan" 
+is_city = yes
+
+#Province Culture
+culture = aztek 
+
+#Province Religion
+religion = nahuatl
+
+#Province Trade Goods
+trade_goods = paper			#Amate paper was used most extensively during the Triple Alliance Empire.[11] This paper was manufactured in over 40 villages in territory controlled by the Aztecs and then handed over as tribute by the conquered peoples. This amounted to about 480,000 sheets annually. Most of the production was concentrated in the modern state of Morelos, where Ficus trees are abundant because of the climate.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AZC
+controller = AZC
+add_core = AZC
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 4 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by VU
+1428.6.1 = {
+    owner = TLP
+    controller = TLP
+    add_core = TLP
+    remove_core = AZC
+} # Azcapotzalco falls to the Mexica and Texcoco; Tlacopan becomes the Tepanec partner of the Triple Alliance

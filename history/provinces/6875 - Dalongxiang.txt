@@ -1,0 +1,43 @@
+#6875 - Dalongxiang
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dalongxiang"
+is_city = yes
+
+#Province Culture
+culture = huizhou
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 5
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = SNG
+} # VU revert to 1444 - DM

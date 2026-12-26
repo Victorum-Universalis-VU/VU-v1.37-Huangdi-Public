@@ -1,0 +1,46 @@
+#2422 - Veda-Suvar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Veda-Suvar"
+is_city = yes
+
+#Province Culture
+culture = chuvash
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOG
+controller = BOG
+add_core = BOG
+
+#Claimants
+add_core = CUV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 3
+base_manpower = 4 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = KAZ
+	controller = KAZ
+	add_core = KAZ
+	remove_core = BOG
+} # VU revert to 1444 - DM

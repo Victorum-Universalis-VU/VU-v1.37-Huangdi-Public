@@ -1,0 +1,134 @@
+#PRE - Perigord 
+government = monarchy
+add_government_reform = feudal_monarchy
+government_rank = 1
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 194 #Perigord
+
+#PRE - Perigord
+government = monarchy
+add_government_reform = feudal_monarchy
+government_rank = 1
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 194 #Perigord / Aquitaine Border March Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR PRE
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Deeply embroiled in the shifting borders of Aquitaine between Plantagenet and Capetian loyalties
+    historical_rival = ANG #County of Angoulême / Strategic northern rival and English outpost
+    historical_rival = LMG #Vicomté de Limoges / Persistent northeastern border friction
+    historical_friend = FRA #Kingdom of France / Strong financial backer to counter English pressure
+
+    #Ruler: Archambaud I (Archambaud VIII, Count of Périgord, navigating the intense frontline wars)
+    monarch = {
+        name = "Archambaud"
+        monarch_name = "Archambaud I"
+        dynasty = "de Talleyrand"
+        birth_date = 1180.1.1
+        adm = 3 #Focused on securing frontier trade toll rights along the Isle river
+        dip = 3 #Balanced volatile local alignments to secure autonomy for his house
+        mil = 4 #Aggressive battlefield commander veteran in siege defence warfare
+    }
+
+    #Queen Consort: Alix de Montfort (Bringing high-prestige military ties from the north)
+    queen = {
+        country_of_origin = FRA
+        name = "Alix"
+        dynasty = "de Montfort"
+        birth_date = 1188.5.12
+        death_date = 1245.9.18
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+
+    #Heir: Hélie (Groomed successor managing key defensive valley fortifications)
+    heir = {
+        name = "Helie"
+        monarch_name = "Helie I"
+        dynasty = "de Talleyrand"
+        birth_date = 1205.3.15
+        death_date = 1251.12.24
+        claim = 100
+        adm = 4 #Capable regional manager extending municipal legal codes
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Archambaud de Talleyrand personally leading march defense arrays against English incursions
+    leader = {
+        name = "Archambaud de Talleyrand"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Skilled local shock commander expert in rapid ambush and ridge fighting
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the final phases of the Hundred Years' War to secure territorial survival
+    historical_rival = ENG #Kingdom of England / Focused directly on expelling English gascon bastions
+    historical_friend = FRA #Kingdom of France / Deep integration with the Valois royal core
+
+    #Ruler: Jean I (Jean de Châtillon, Count of Périgord and Penthièvre, an influential royal loyalist)
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "de Chatillon"
+        birth_date = 1393.5.20
+        adm = 4 #Astute financial administrator who consolidated war-torn valley holdings
+        dip = 4 #Highly connected court player across the upper tiers of French nobility
+        mil = 3 #Relied heavily on well-defended fort lines and professional men-at-arms
+    }
+
+    #Queen Consort: Marguerite de Clisson (Bringing critical political weight from Breton lines)
+    queen = {
+        country_of_origin = FRA
+        name = "Marguerite"
+        dynasty = "de Clisson"
+        birth_date = 1400.1.1
+        death_date = 1458.4.15
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Guillaume (The future count, ensuring stable administrative continuity for the core)
+    heir = {
+        name = "Guillaume"
+        monarch_name = "Guillaume I"
+        dynasty = "de Chatillon"
+        birth_date = 1416.11.2
+        death_date = 1456.4.9
+        claim = 95
+        adm = 3
+        dip = 4 #Respected negotiator who managed local high-court arbitrations smoothly
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Jean de Châtillon commissioned directly to secure the critical southwestern border corridors
+    leader = {
+        name = "Jean de Perigord"
+        type = general
+        manuever = 4 #Excellent operational maneuver capability across rough Aquitaine woodlands
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

@@ -1,0 +1,36 @@
+#7929 - Laguardia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Laguardia"
+is_city = yes
+
+#Province Culture
+culture = basque
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MDZ			# House of Mendoza seat - MDZ is ALV's (Alava's) lordship sub-subject in 1215
+controller = MDZ
+add_core = MDZ
+
+#Claimants
+add_core = NAV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

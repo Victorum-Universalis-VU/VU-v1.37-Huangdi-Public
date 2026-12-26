@@ -1,0 +1,64 @@
+#IMC - Imperial Court
+#VU 2026-10-28 (Modus: "Do Japan of 1215 first") - 1215 Japan tag.
+
+graphical_culture = asiangfx
+
+color = { 186 150 40 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	japanese_archer
+	eastern_bow
+	japanese_footsoldier
+	japanese_samurai
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = {
+	"Juntoku #0" = 40
+	"Chukyo #0" = 40
+	"Go-Horikawa #0" = 40
+	"Shijo #0" = 20
+	"Go-Saga #0" = 20
+	"Go-Fukakusa #0" = 20
+	"Kameyama #0" = 20
+	"Go-Uda #0" = 20
+	"Fushimi #0" = 20
+	"Go-Fushimi #0" = 20
+	"Go-Nijo #0" = 20
+	"Hanazono #0" = 20
+	"Go-Daigo #0" = 20
+	"Go-Toba #0" = 20
+}
+
+leader_names = {
+	Fujiwara Fujiwara Kujo Konoe Saionji Sanjo Nakanoin Minamoto Taira Fujiwara Bomon Ichijo Takakura Hino Yoshida Kanroji Ogimachi Hamuro Tokudaiji Kazan-in Oe Nakahara Miura Sasaki Kono Goto
+}
+
+ship_names = {
+	"Mutsu Maru" "Dewa Maru" "Hitachi Maru" "Kazusa Maru" "Shimousa Maru" "Musashi Maru" "Kozuke Maru" "Izu Maru" "Echigo Maru" "Kaga Maru" "Noto Maru" "Suruga Maru" "Totomi Maru" "Mikawa Maru" "Kai Maru" "Owari Maru" "Mino Maru" "Echizen Maru" "Ise Maru" "Omi Maru" "Yamashiro Maru" "Wakasa Maru" "Tanba Maru" "Yamato Maru" "Kii Maru" "Awa Maru" "Sanuki Maru" "Tosa Maru" "Iyo Maru" "Harima Maru" "Bizen Maru" "Bingo Maru" "Aki Maru" "Izumo Maru" "Nagato Maru" "Bungo Maru" "Chikuzen Maru" "Hizen Maru" "Higo Maru" "Satsuma Maru"
+}
+
+army_names = {
+	"Imperial Court Gun" "$PROVINCE$ Gun" "$PROVINCE$ Zei"
+}
+
+fleet_names = {
+	"Imperial Court Suigun" "$PROVINCE$ Suigun"
+}

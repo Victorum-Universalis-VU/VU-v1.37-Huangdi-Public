@@ -1,0 +1,57 @@
+#5076 - Qaaktugvik
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Qaaktugvik"			#Barter Island, actuall a rather major trading center for being so far north, not giving it a CoT, however, because it is so remote, cold, and small.
+
+#Province Culture
+culture = inuit
+
+#Province Religion
+religion = totemism 
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = YYF			#Western Inuit, Inyupik
+controller = YYF
+add_core = YYF
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+#Resources
+latent_trade_goods = {
+    oil
+}
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = vu_arctic_very_bad
+    duration = -1
+}
+
+#Natural Wonders
+add_permanent_province_modifier = {
+    name = aurora_borealis
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 1 
+native_ferocity = 1 
+native_hostileness = 3

@@ -1,0 +1,74 @@
+#ARC - Canterbury
+government = theocracy
+add_government_reform = church_of_england_archbishopric_reform
+government_rank = 5 #Archbishopric
+primary_culture = english #VU 2026-10-29: was estuary_english (accents are province modifiers now)
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+capital = 7423 # Canterbury
+fixed_capital = 7423
+
+#History of DM
+1202.1.1 = { #Outbreak of the Anglo-French wars / Defense of insular church independence
+    historical_rival = FRA #Kingdom of France
+}
+1207.6.17 = { #The Canterbury Election Crisis / King John's tyranny drives Langton into exile
+    historical_rival = ENG #Kingdom of England
+}
+1215.5.3 = {
+    #Archbishop Stephen Langton (Primate of All England & Magna Carta Architect)
+    #Ecclesiastical State: Monks/Bishops are celibate, so there is NO QUEEN in 1215
+    monarch = {
+        name = "Stephen I"
+        dynasty = "Langton"
+        birth_date = 1150.1.1
+        adm = 5 #Brilliant theologian, legal mastermind, and author of the Magna Carta clauses
+        dip = 5
+        mil = 2
+    }
+    #Canonical Ecclesiastical Chapter Successor Pointer
+    heir = {
+        name = "Richard"
+        monarch_name = "Richard I"
+        dynasty = "le Grant" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1180.1.1 #We have burger all - Prussia
+        death_date = 1231.8.3
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 2
+    }
+}
+1216.10.28 = { #Death of King John / Coronation of Henry III reconciles Canterbury with the Crown
+    remove_historical_rival = ENG
+}
+1420.5.21 = { #Treaty of Troyes / Kentish wool monopolies spark trade wars with Burgundy
+    remove_historical_rival = FRA
+    historical_rival = BUR #Duchy of Burgundy
+}
+1444.1.1 = {
+    #Archbishop John Stafford (Prince-Archbishop of Canterbury & Lord Chancellor)
+    #Theocracy: Bishops remain celibate, so there is NO QUEEN in 1444
+    monarch = {
+        name = "John I" #Tracks continuous regional archbishop sequences
+        dynasty = "Stafford"
+        birth_date = 1390.1.1
+        adm = 4 #Highly capable administrator and long-serving English Lord Chancellor
+        dip = 4
+        mil = 2
+    }
+    #John Kemp (The senior Cardinal-Archbishop designated to succeed the see)
+    heir = {
+        name = "John"
+        monarch_name = "John II"
+        dynasty = "Kemp" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1380.1.1
+        death_date = 1454.3.22
+        claim = 100
+        adm = 4
+        dip = 5 #Brilliant international diplomat who negotiated the peace blocks with France
+        mil = 2
+    }
+}

@@ -1,0 +1,55 @@
+#739 - Kashgar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kashgar"
+is_city = yes
+
+#Province Culture
+culture = uyghur
+
+#Province Religion
+religion = nestorian	#Nestorian churches and communities were result of eraly christian missions along silk road. Maps show concentration of nestorian believers here that we still present until 1600's
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = QKH
+controller = QKH
+add_core = QKH
+
+#Claimants
+add_core = NHX
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	remove_core = QKH
+	owner = KAS
+	controller = KAS
+	add_core = KAS
+	remove_core = NHX	# VU 2026-12: 1444 owner fix (Moghulistan)
+} # VU revert to 1444 - DM

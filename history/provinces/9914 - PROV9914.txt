@@ -1,0 +1,24 @@
+# 9914 - PROV9914
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4488; reverts to Sphinxy's 1444 data below.
+
+owner = TRT
+controller = TRT
+add_core = TRT
+culture = bihari
+religion = hinduism
+capital = ""
+trade_goods = cotton
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+is_city = yes
+
+add_permanent_province_modifier = {
+	name = gangetic_plains_modifier
+	duration = -1
+}
+
+1444.11.11 = {
+	culture = maithili
+} # VU revert to 1444 (Sphinxy China)

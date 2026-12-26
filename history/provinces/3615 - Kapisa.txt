@@ -1,0 +1,41 @@
+#3615 - Kapisa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nijrab"
+is_city = yes
+
+#Province Culture
+culture = afghani		#Dari is main language
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = saffron	#Some sources also mention copper, but overall it's all cotton, sesame, confection, honey, karakul skin, and sugar sweets, with saffron being most valuable
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = TIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 3
+base_manpower = 5
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AFG controller = AFG add_core = AFG }

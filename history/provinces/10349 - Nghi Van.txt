@@ -1,0 +1,46 @@
+#10349 - Nghi Van (split from 4821, Sphinxy's VU China Alpha)
+
+#Do Luong
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nghi Van"
+is_city = yes
+
+#Province Culture
+culture = vietnamese
+
+#Province Religion
+religion = dao_luong
+
+#Province Trade Goods
+trade_goods = fruit
+
+#Default (1215.5.3: Dai Viet under the Ly dynasty - VU 2026-10-28)
+owner = DAI
+controller = DAI
+add_core = DAI
+
+#Claimants
+add_core = ANN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Resources
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+}

@@ -1,0 +1,33 @@
+#4811 - Barus
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Barus"
+is_city = yes
+
+#Province Culture
+culture = sumatran
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRS
+controller = BRS
+add_core = BRS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

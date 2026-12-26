@@ -1,0 +1,42 @@
+#2468 - Tadla
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Khenifra"
+is_city = yes
+
+#Province Culture
+culture = zayane
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOR
+controller = MOR
+add_core = MOR
+
+#Claimants
+add_core = TFL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD } # Alhomad territorial lands - By San Felipe
+1444.11.11 = { owner = MOR controller = MOR add_core = MOR remove_core = AMD } # Moroccan territorial lands - By San Felipe

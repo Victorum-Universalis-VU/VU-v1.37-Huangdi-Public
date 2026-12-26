@@ -1,0 +1,36 @@
+#7106 - Rettimo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rethymno"			#Venetian Rettimo
+is_city = yes
+
+#Province Culture
+culture = greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fruit			#Olives, agriculture, also wine.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CDA
+controller = CDA
+add_core = CDA
+
+#Claimants
+add_core = CRT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 1

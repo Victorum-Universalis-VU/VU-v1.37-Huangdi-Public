@@ -1,0 +1,23 @@
+#RUM - Rum
+government = monarchy
+add_government_reform = sultanate_of_rum_reform
+government_rank = 6 #Sultanate
+primary_culture = turkish
+religion = sunni
+technology_group = ottoman
+capital = 329	# Sivas
+
+#History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Kay Ka'us I"
+		dynasty = "Seljuk"
+		birth_date = 1185.1.1
+		death_date = 1220.1.1
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+	# Kay Ka'us I, Sultan of Rum 1211-1220
+	# Consolidated Rum Seljuk power in central Anatolia after defeating Trebizond and others
+}

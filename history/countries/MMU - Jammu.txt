@@ -1,0 +1,19 @@
+#VU merge: Sphinxy's file was a copy of Assam's (assamese culture, Gargaon capital, Ahom rulers).
+#Culture, religion and capital now follow its own 1444 capital province; the copied Ahom rulers are removed.
+government = monarchy
+add_government_reform = autocracy_reform
+primary_culture = dogri
+religion = hinduism
+technology_group = indian
+capital = 4449
+
+# VU 2026-12: MMU holds land at the 1215 start (independent). Ruler is generated (no reliable name).
+1210.1.1 = {
+	monarch = {
+		name = "Jog Dev"
+		dynasty = "Jamwal"
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}

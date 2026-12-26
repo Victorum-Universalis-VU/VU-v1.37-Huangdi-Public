@@ -1,0 +1,126 @@
+#OSN - Osnabruck
+government = theocracy
+add_government_reform = church_of_germany_bishopric_reform
+government_rank = 4 #Prince-Bishopric
+primary_culture = hannoverian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 56	# Osnabruck
+fixed_capital = 56 # Cannot move capital away from this province & no power cost to move to it
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR OSN
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Westphalian-Saxon boundary compression and severe advocacy struggles
+    historical_rival = MND #Bishopric of Minden / Immediate eastern competitive ecclesiastical rival
+    historical_rival = BRU #Brunswick / Encroaching Welf dynastic powerhouse block
+    historical_friend = MUN #Bishopric of Münster / Strategic neighboring Westphalian church ally
+
+    #Ruler: Adolf I (Adolf von Tecklenburg, Prince-Bishop of Osnabrück, anchoring territorial rights)
+    monarch = {
+        name = "Adolf"
+        monarch_name = "Adolf I"
+        dynasty = "von Tecklenburg"
+        birth_date = 1175.1.1
+        adm = 4 #Shrewd developer who expanded local monastic estates, farming rents, and town markets
+        dip = 4 #Adept at navigating the dangerous crosswinds of Welf-Staufen imperial diplomacy
+        mil = 3 #Capable military manager who heavily fortified the city's early stone walls
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE PRINCE-BISHOPRIC SEE]
+    queen = {
+        country_of_origin = OSN
+        name = "Gisela"
+        dynasty = "Monastic Guild"
+        birth_date = 1185.1.1
+        death_date = 1245.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Engelbert (Engelbert von Isenberg, canonical successor and future Prince-Bishop)
+    heir = {
+        name = "Engelbert"
+        monarch_name = "Engelbert I"
+        dynasty = "von Isenberg"
+        birth_date = 1198.3.12
+        death_date = 1250.10.4
+        claim = 100
+        adm = 3
+        dip = 4 #Capable legal manager expanding the see's regional property registries
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #The Episcopal Bailiff commissioned to handle municipal security across the Hase approaches
+    leader = {
+        name = "Osnabruck City Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3 #Trained to defend tight urban causeways and fortified bridge networks
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the volatile late-medieval landscape to resist aggressive regional counts
+    historical_rival = MIN #Bishopric of Minden / Continuous high friction over Westphalian custom borders
+    historical_friend = MUN #Bishopric of Münster / Core regional defensive church alliance
+
+    #Ruler: Heinrich I (Heinrich von Moers, Prince-Bishop of Osnabrück and Münster, massive powerhouse)
+    monarch = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Moers"
+        birth_date = 1392.1.1
+        adm = 4 #Astute financial lord who masterfully managed multiple high-tier Westphalian dioceses
+        dip = 5 #Masterful international strategist who heavily influenced northwestern imperial loops
+        mil = 4 #Experienced marcher marshal veteran who modernized the city's curtain wall defense
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR THEOCRATIC PRINCE-BISHOPRIC LAYOUT]
+    queen = {
+        country_of_origin = OSN
+        name = "Elisabeth"
+        dynasty = "Monastic Guild"
+        birth_date = 1410.1.1
+        death_date = 1470.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Albert (Albert von Hoya, rising ecclesiastical clerk and structural successor)
+    heir = {
+        name = "Albert"
+        monarch_name = "Albert I"
+        dynasty = "von Hoya"
+        birth_date = 1416.7.20
+        death_date = 1473.3.8
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in Westphalian circle jurisprudence
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced secular field captain contracted to safeguard the critical Hase valley corridors
+    leader = {
+        name = "Hase Frontier Captain"
+        type = general
+        manuever = 4 #Excellent operational navigation through local dense woodlands and checkpoints
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

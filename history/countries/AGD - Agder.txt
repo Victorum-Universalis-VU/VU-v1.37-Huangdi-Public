@@ -1,0 +1,82 @@
+#AGD - Agder
+government = monarchy
+primary_culture = norwegian
+add_accepted_culture = icelandic
+add_accepted_culture = faroese
+religion = catholic
+#technology_group = western
+technology_group = scandinavian_tech_group
+unit_type = western
+capital = 4145 #Kristiansand
+
+#Global Diplomatic Defaults
+historical_friend = NOR # Norway / Core protective crown anchor and ancestral sovereign ally
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the highly autonomous comtal marcher
+    # tier of southern Norway, matching your unlocked County standard (Rank 4).
+    # Instantiating line 15 of your master reference matrix:
+    add_government_reform = vu_unlocked_eue_county_reform
+    government_rank = 4 # County Tier
+
+    historical_rival = SWE # Sweden / Aggressive eastern regional Scandinavian competitor pressing borders
+    historical_rival = DAN # Denmark / Naval powerhouse contesting control of the Skagerrak trade routes
+
+    monarch = {
+        name = "Harald"
+        monarch_name = "Harald I"
+        dynasty = "af Agder" # Sourced from regional high noble lines of the southern fjords
+        birth_date = 1178.1.1
+        adm = 3
+        dip = 4 # Shrewd high-stakes negotiator maintaining vital maritime trade lines across the North Sea
+        mil = 3
+    }
+    heir = {
+        name = "Sigurd"
+        monarch_name = "Sigurd I"
+        dynasty = "af Agder"
+        birth_date = 1202.1.1
+        death_date = 1262.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Skagerrak Fleet Warden"
+        type = admiral
+        manuever = 4 # Superb operational navigation through tricky fjord coastlines and freezing winter waters
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Operates cleanly as a highly resilient, autonomous
+    # imperial subject county under the broader Scandinavian dynastic union matrices.
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = SWE # Sweden / Continuous regional spacing and boundary friction
+
+    monarch = {
+        name = "Erlend"
+        monarch_name = "Erlend I"
+        dynasty = "Losna" # Historically active high noble family branch expanding influence in southern registries
+        birth_date = 1395.1.1
+        adm = 4 # Astute domestic manager who organized extensive coastal defense and timber trade registries
+        dip = 3
+        mil = 4 # Experienced marcher captain commissioned to safeguard critical fjord corridors
+    }
+    heir = {
+        name = "Alv"
+        monarch_name = "Alv I"
+        dynasty = "Losna"
+        birth_date = 1422.1.1
+        death_date = 1483.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

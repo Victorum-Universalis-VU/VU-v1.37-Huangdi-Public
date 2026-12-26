@@ -1,0 +1,45 @@
+#2088 - Umarkot
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Umarkot"
+is_city = yes
+
+#Province Culture
+culture = dhatki
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SND
+controller = SND
+add_core = SND
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes
+
+1444.11.11 = {
+	owner = RKT
+	controller = RKT
+	add_core = RKT
+	remove_core = SND
+} # VU revert to 1444 (Sphinxy China)

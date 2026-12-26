@@ -1,0 +1,33 @@
+#6528 - Ndulu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ndulu"
+is_city = yes
+
+#Province Culture
+culture = ovimbundu
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MBB
+controller = MBB
+add_core = MBB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

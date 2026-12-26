@@ -1,0 +1,36 @@
+#1935 - Semigallia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jelgava"			#DE Mitau
+is_city = yes # Estimated
+
+#Province Culture
+culture = zemgalian #Was latvian but changed by San Felipe on advice of Morsmessor
+
+#Province Religion
+religion = baltic_pagan_reformed	# Semigalian tribes were still present
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIV
+controller = LIV
+add_core = LIV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 2 
+base_manpower = 1 
+
+#Commerce
+center_of_trade = 1

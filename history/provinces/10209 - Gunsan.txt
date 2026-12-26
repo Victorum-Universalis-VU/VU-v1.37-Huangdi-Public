@@ -1,0 +1,34 @@
+#10209 - Gunsan (split from 6490, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gunsan"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = pearls
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = BKJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

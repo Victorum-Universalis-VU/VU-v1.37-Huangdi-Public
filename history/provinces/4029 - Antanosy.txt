@@ -1,0 +1,32 @@
+#4029 - Antanosy
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Antanosy"
+
+#Province Culture
+culture = madagasque
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = sea_turtle
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ANT
+controller = ANT
+add_core = ANT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 

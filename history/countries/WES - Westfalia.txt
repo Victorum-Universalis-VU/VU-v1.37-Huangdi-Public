@@ -1,0 +1,69 @@
+#WES - Westfalia
+government = monarchy
+add_government_reform = vu_unlocked_eue_kingdom_reform
+government_rank = 8 #Kingdom
+primary_culture = hannoverian
+religion = protestant
+technology_group = german_tech_group
+unit_type = western
+capital = 1762 #Kassel
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR WES
+#==========================================================
+
+#1807.11.15 = {
+#    #Active 1807 Napoleonic Confederation of the Rhine Scenario
+#    #Created via the Treaty of Tilsit as a revolutionary model French client state
+#    historical_rival = PRU #Kingdom of Prussia / Major territorial source and existential rival
+#    historical_rival = GBR #Great Britain / House of Hanover dynastic opponent in exile
+#    historical_friend = FRA #First French Empire / Sovereign creator, protector, and military overlord
+#
+#    #Ruler: Jérôme I (Jérôme Bonaparte, King of Westphalia, Napoleon's youngest brother)
+#    monarch = {
+#        name = "Jerome"
+#        monarch_name = "Jerome I"
+#        dynasty = "Bonaparte"
+#        birth_date = 1784.11.15
+#        adm = 3 #Introduced the Napoleonic Code and modern civic reforms, but spent lavishly on his court
+#        dip = 4 #Adept at navigating the grand imperial family dynamics of the Confederation of the Rhine
+#        mil = 2 #Relied heavily on French marshals and advisors for state military execution
+#    }
+#
+#    #Queen Consort: Catharina von Württemberg (Binding the Bonaparte dynasty to ancient German lines)
+#    queen = {
+#        country_of_origin = WUR
+#        name = "Catharina"
+#        dynasty = "von Wurttemberg"
+#        birth_date = 1783.2.21
+#        death_date = 1835.11.29
+#        female = yes
+#        adm = 3
+#        dip = 3
+#        mil = 1
+#    }
+#
+#    #Heir: Council (Programmatic system holder representing the Napoleonic State Council)
+#    heir = {
+#        name = "Council"
+#        monarch_name = "Jerome"
+#        dynasty = "Bonaparte"
+#        birth_date = 1785.1.1
+#        death_date = 1845.1.1
+#        claim = 100
+#        adm = 4 #Highly streamlined ministerial system executing code administration
+#        dip = 3
+#        mil = 3 #Trained extensively in managing mass-conscription army logistics
+#    }
+#
+#    #Leader Array: Elite Frontline Command
+#    #General Jean-Baptiste Eblé commissioned to command and modernize the Westphalian artillery/vanguard
+#    leader = {
+#        name = "Jean-Baptiste Eble"
+#        type = general
+#        manuever = 4
+#        fire = 4 #Elite artillery and pontonier commander of the Napoleonic theatre
+#        shock = 3
+#        siege = 3
+#    }
+#}

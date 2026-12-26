@@ -1,0 +1,42 @@
+#425 - Dagestan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Quba"
+is_city = yes
+
+#Province Culture
+culture = tati
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = LEK
+add_core = TAT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5 
+base_production = 5 
+base_manpower = 3 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = SRV controller = SRV add_core = SRV add_local_autonomy = 60 }

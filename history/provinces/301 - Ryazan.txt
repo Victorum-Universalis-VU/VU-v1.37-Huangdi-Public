@@ -1,0 +1,41 @@
+#301 - Ryazan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ryazan"				#Old Pereyaslavl-Ryazansky is actually correct, but the capital moved to 'new' Ryazan in 1237, so I think just Ryazan is fine
+is_city = yes
+
+#Province Culture
+culture = ryazanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RYA
+controller = RYA 
+add_core = RYA  
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 7
+base_manpower = 5
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

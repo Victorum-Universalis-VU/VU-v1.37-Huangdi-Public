@@ -1,0 +1,36 @@
+#1149 - Katsina
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Katsina"
+
+#Province Culture
+culture = hausa
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KTS
+controller = KTS
+add_core = KTS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 12 
+base_production = 12
+base_manpower = 6
+
+#Commerce
+center_of_trade = 3

@@ -1,0 +1,33 @@
+#513 - Jaisalmer
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jaisalmer"
+is_city = yes
+
+#Province Culture
+culture = rajput
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = opium
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JSL
+controller = JSL
+add_core = JSL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 

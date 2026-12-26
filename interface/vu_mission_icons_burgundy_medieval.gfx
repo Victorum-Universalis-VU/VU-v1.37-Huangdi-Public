@@ -1,0 +1,145 @@
+#VU 2026-11-01 (Modus: "Any missions we add will need their own mission icons") - own icons of the Burgundy 1215-1444 missions
+#(missions/vu_fdb_medieval_missions.txt + the vu_bur_med_ rows of EMP_Burgundian_Missions.txt). PLACEHOLDERS: copies of the old stand-ins
+#- overwrite each .dds with Modus art (GFX to-do).
+spriteTypes = {
+	spriteType = {
+		name = "vu_mission_fdb_med_the_duchy"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_the_duchy.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_a_royal_bride"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_a_royal_bride.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_citeaux"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_citeaux.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_cluny"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_cluny.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_grand_chamberlain"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_grand_chamberlain.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_the_two_burgundies"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_the_two_burgundies.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_barons_crusade"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_barons_crusade.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_with_saint_louis"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_with_saint_louis.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_thessalonica"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_thessalonica.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_the_regency"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_the_regency.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_crecy"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_crecy.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_clos_de_vougeot"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_clos_de_vougeot.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_guillon"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_guillon.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_defy_edward"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_defy_edward.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_flemish_match"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_flemish_match.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fdb_med_capetians_endure"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_fdb_med_capetians_endure.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_margaret"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_margaret.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_flanders_1384"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_flanders_1384.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_first_peer"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_first_peer.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_regent_of_france"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_regent_of_france.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_othee"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_othee.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_delft_1428"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_delft_1428.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_champmol"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_champmol.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_nicopolis"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_nicopolis.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_van_eyck"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_van_eyck.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_golden_fleece"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_golden_fleece.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_roosebeke"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_roosebeke.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_ghent_submits"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_ghent_submits.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_nicopolis_avenged"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_nicopolis_avenged.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_troyes_1420"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_troyes_1420.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_arras_1435"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_arras_1435.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_namur_1421"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_namur_1421.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_brabant_1430"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_brabant_1430.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_montereau_foiled"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_montereau_foiled.dds"
+	}
+	spriteType = {
+		name = "vu_mission_bur_med_luxembourg"
+		texturefile = "gfx/interface/missions/vu_missions/burgundy_medieval/vu_mission_bur_med_luxembourg.dds"
+	}
+}

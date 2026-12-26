@@ -1,0 +1,99 @@
+#MNG - Ming
+government = monarchy
+add_government_reform = celestial_empire
+government_rank = 9 #Empire
+technology_group = chinese
+religion = confucianism
+add_harmonized_religion = mahayana
+add_harmonized_religion = taoism
+primary_culture = jianghuai
+capital = 1821	# Nanjing
+
+if = {
+	limit = {
+		OR = {
+			has_dlc = "Dharma"
+			has_dlc = "Emperor"
+		}
+	}
+	change_estate_land_share = {
+		estate = estate_merchants	#VU 2026-12: Chinese estate (was estate_burghers)
+		share = 10
+	}
+	change_estate_land_share = {
+		estate = estate_temple	#VU 2026-12: Chinese estate (was estate_church)
+		share = 10
+	}
+	change_estate_land_share = {
+		estate = estate_aristocracy	#VU 2026-12: Chinese estate (was estate_nobles)
+		share = -20
+	}
+}
+
+add_prestige = 45
+
+if = { 
+	limit = { has_dlc = "Domination" }
+	every_owned_province = { 
+		limit = { OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region } } 
+		add_local_autonomy = 25 
+	}
+
+	every_owned_province = { 
+		limit = { OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region } } 
+		add_local_autonomy = 10
+	}
+
+	every_owned_province = { 
+		limit = { OR = { region = sichuan_region region = yunnan_region region = guizhou_region } } 
+		add_local_autonomy = 50
+	}
+}
+
+if = { 
+	limit = { has_dlc = "Domination" }
+	set_estate_privilege = estate_eunuchs_delegate_subject_diplomacy_privilege
+}
+
+#History by DM
+1435.1.31 = {
+	monarch = {
+		name = "Qizhen" #Zhengtong Emperor
+		dynasty = "Zhu"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+	clear_scripted_personalities = yes
+	add_ruler_personality = craven_personality
+	add_ruler_personality = naive_personality
+	heir = {
+        name = "Qiyu" #Jingtai Emperor
+        monarch_name = "Qiyu"
+        dynasty = "Zhu"
+        birth_date = 1428.9.21
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+
+1444.11.10 = {
+	change_estate_land_share = {
+		estate = all
+		share = 25
+	}
+	change_estate_land_share = {
+		estate = estate_eunuchs
+		share = -10
+	}
+	change_estate_land_share = {
+		estate = estate_eunuchs
+		share = -10
+	}
+	change_estate_land_share = {
+		estate = all
+		share = 5
+	}
+}

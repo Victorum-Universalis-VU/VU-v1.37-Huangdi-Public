@@ -1,0 +1,13 @@
+#VU 2026-10-30 (Modus): undo the Dhimmi Quarters privilege (vu_estate_dhimmi_dhimmi_quarters, VU_privileges.txt)
+#in one province - run from its on_revoked_province and on_invalid_province. Province scope.
+vu_remove_dhimmi_quarters_province = {
+	if = {
+		limit = { has_province_modifier = vu_dhimmi_quarter }
+		add_base_tax = -1
+		remove_province_modifier = vu_dhimmi_quarter
+	}
+	if = {
+		limit = { has_province_modifier = vu_al_abeed }
+		remove_province_modifier = vu_al_abeed
+	}
+}

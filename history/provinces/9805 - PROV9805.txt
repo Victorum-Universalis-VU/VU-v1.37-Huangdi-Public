@@ -1,0 +1,26 @@
+# 9805 - PROV9805
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 568; reverts to Sphinxy's 1444 data below.
+
+owner = SNE
+controller = SNE
+add_core = SNE
+add_core = ARK
+culture = bengali
+religion = hinduism
+capital = ""
+trade_goods = zinc
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+1444.11.11 = {
+	owner = MIZ
+	controller = MIZ
+	add_core = MIZ
+	remove_core = ARK
+	remove_core = SNE
+	culture = mizo
+	religion = buddhism
+} # VU revert to 1444 (Sphinxy China)

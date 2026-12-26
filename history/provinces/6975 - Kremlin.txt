@@ -1,0 +1,55 @@
+#6975 - Kremlin
+
+#Kremlin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kremlin"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = cloth 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOS 
+controller = MOS 
+add_core = MOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1293.1.1 = { base_tax = 4  base_production = 4  base_manpower = 2  } # In 1293, Moscow was devastated by the Tatars.
+1300.1.1 = { base_tax = 8 base_production = 8 base_manpower = 6 } # Despite setbacks, Moscow's position as a center of Tartar tribute collection secures its growing wealth and prosperity
+1325.1.1 = { base_tax = 12 base_production = 12 base_manpower = 8 } # A prosperous city which would eventually eclipse its parent principality of Vladimir by the 1320s
+1339.1.1 = { fort_15th = yes } #Kremlin rebuilt after its destruction in 1237
+1340.1.1 = { base_tax = 14 base_production = 14 base_manpower = 12 } # City continues to grow massively as a center of Orthodoxy and Tartar tribute collection
+1382.1.1 = { base_tax = 10 base_production = 10 base_manpower = 8 } # In 1382 Khan Tokhtamysh deceived the city, looted it and burned it
+1420.1.1 = { base_tax = 14 base_production = 14 base_manpower = 12 } # City recovers slowly
+1439.1.1 = { base_tax = 6 base_production = 6 base_manpower = 6 } # In 1439, the Moscow villages were burned by the Tatars of Ulu-Muhammad

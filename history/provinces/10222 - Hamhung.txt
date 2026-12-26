@@ -1,0 +1,38 @@
+#10222 - Hamhung (split from 732, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hamhung"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = muism
+
+#Province Trade Goods
+trade_goods = iron
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = GOG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+1444.11.11 = {
+	religion = confucianism
+} # Sphinxy's VU China Alpha

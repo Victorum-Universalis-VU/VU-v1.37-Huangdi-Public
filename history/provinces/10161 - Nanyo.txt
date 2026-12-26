@@ -1,0 +1,46 @@
+#10161 - Nanyo (split from 4186, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nanyo"
+is_city = yes
+
+#Province Culture
+culture = shikoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = salt
+
+#Default
+owner = KNO
+controller = KNO
+add_core = KNO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+
+#Special Modifiers
+
+1444.11.11 = {
+	owner = UTN
+	controller = UTN
+	add_core = UTN
+	remove_core = KNO
+} # Sphinxy's VU China Alpha

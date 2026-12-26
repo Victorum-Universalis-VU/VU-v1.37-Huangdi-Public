@@ -1,0 +1,49 @@
+#MAS - Madyas
+government = monarchy
+add_government_reform = rahanate_reform
+technology_group = chinese
+primary_culture = illongo
+capital = 3542 #Iloilo
+#VU 2026-10-29: removed the 1365 ruler Kalantiaw - the Code of Kalantiaw is a 1913 hoax (J. E. Marco; exposed by W. H. Scott, 1968)
+religion = hinduism
+
+
+1437.1.1 = {
+	monarch = {
+		name = "Manduyog"
+		dynasty = "Batkcan"
+		adm = 2
+		dip = 4
+		mil = 2
+	}
+}
+
+1490.1.1 = {
+	monarch = {
+		name = "Padojinog"
+		dynasty = "Irong-Irong"
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
+1520.1.1 = {
+	monarch = {
+		name = "Kabnayag"
+		dynasty = "Kalibo"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1565.1.1 = {
+	monarch = {
+		name = "Lubay"
+		dynasty = "Kalibo"
+		adm = 2
+		dip = 2
+		mil = 1
+	}
+}

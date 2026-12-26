@@ -1,0 +1,38 @@
+#6449 - Amakusa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Amakusa"
+is_city = yes
+
+#Province Culture
+culture = kyushuan
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = pottery
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OMR
+controller = OMR
+add_core = OMR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6
+
+#Resources
+latent_trade_goods = {
+	coal
+}

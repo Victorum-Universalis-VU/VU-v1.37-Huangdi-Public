@@ -1,0 +1,42 @@
+#5324 - Djelfa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Djelfa"
+is_city = yes
+
+#Province Culture
+culture = algerian
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TLC
+controller = TLC
+add_core = TLC
+
+#Claimants
+add_core = WNS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1 
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD } # Alhomad territorial lands - By San Felipe
+1444.11.11 = { owner = TLC controller = TLC add_core = TLC remove_core = AMD } # Tlemcen territorial lands - By San Felipe

@@ -1,0 +1,70 @@
+#B0L - St Albans
+#Abbey of St Albans (Benedictine, exempt). Was the "Bishopric of London" until 2026-10-14 (Darth Modus):
+#St Albans Abbey was never the Bishop of London's - it had its own abbot. The bishops' own seat outside
+#the City was Bishop's Stortford (Waytemore Castle), Hertfordshire.
+government = theocracy
+add_government_reform = church_of_england_abbacy_reform
+government_rank = 1 #Abbacy
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was west_country (accents are province modifiers now)
+add_accepted_culture = english
+religion = catholic
+capital = 3393	# St Albans
+fixed_capital = 3393
+
+#History by DM
+1214.10.1 = { #The rebel barons rise / the abbey's lands lie on the road between London and the Midlands
+    historical_rival = EKT #Earldom of Kent / Rebel Barons
+}
+1215.5.3 = {
+    #Abbot William of Trumpington (abbot 1214-1235)
+    #Ecclesiastical State: monks are celibate, so there is NO QUEEN in 1215
+    monarch = {
+        name = "William I"
+        dynasty = "of Trumpington"
+        birth_date = 1170.1.1 #not recorded
+        adm = 4
+        dip = 3
+        mil = 1
+    }
+    #John of Hertford, the next abbot (1235-1263; some lists end his abbacy in 1260)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "of Hertford"
+        birth_date = 1190.1.1 #not recorded
+        death_date = 1263.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 1
+    }
+}
+1337.5.24 = {
+    remove_historical_rival = EKT
+}
+1444.1.1 = {
+    #Abbot John Stoke (abbot 1440-1451)
+    #Theocracy: monks remain celibate, so there is NO QUEEN in 1444
+    monarch = {
+        name = "John II"
+        dynasty = "Stoke"
+        birth_date = 1390.1.1 #not recorded
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+    #John Whethamstede - abbot 1420-1440, returned on Stoke's death in 1451, died 20 January 1465
+    heir = {
+        name = "John"
+        monarch_name = "John III"
+        dynasty = "Whethamstede"
+        birth_date = 1392.1.1 #c.1392
+        death_date = 1465.1.20
+        claim = 100
+        adm = 5 #scholar-abbot, chronicler of the abbey
+        dip = 4
+        mil = 1
+    }
+}

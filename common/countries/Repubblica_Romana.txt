@@ -1,0 +1,94 @@
+#RMR - Repubblica Romana
+# The Roman Republic of 1798-99: a French sister republic proclaimed on 15 February 1798 after
+# General Berthier occupied Rome, deposed Pope Pius VI as temporal ruler and carried him off to
+# France, where he died a prisoner at Valence on 29 August 1799. Governed by consuls, a tribunate
+# and a senate, in conscious imitation of the ancient republic. Destroyed by Neapolitan and
+# Austrian arms in the autumn of 1799.
+
+graphical_culture = latingfx
+
+color = { 132  22  28 }
+revolutionary_colors = { 3 0 0 }
+
+preferred_religion = catholic
+
+historical_idea_groups = {
+	quantity_ideas
+	offensive_ideas
+	economic_ideas
+	administrative_ideas
+	innovativeness_ideas
+	defensive_ideas
+	diplomatic_ideas
+	trade_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+	italian_condotta
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+	napoleonic_lancers
+}
+
+leader_names = {
+	Angeloni Bassi Bonelli Borghese Bracci
+	Calisti Cervoni Colonna Corona
+	Duphot
+	Ennio
+	Franceschi
+	Gnaccarini
+	Liborio
+	Mangoni Matthei Micheli Moscati
+	Orsini
+	Panazzi Pierantoni
+	Reppi Riganti Rossi
+	Sabatini Salvi Serafini Stampa
+	Tomassini Trentanove
+	Vaccari Visconti Zaccaleoni
+}
+
+monarch_names = {
+	"Angelo #0" = 40
+	"Liborio #0" = 30
+	"Francesco #0" = 20
+	"Giacomo #0" = 20
+	"Duca #0" = 10
+	"Antonio #0" = 10
+	"Gioacchino #0" = 10
+	"Carlo #0" = 5
+	"Domenico #0" = 5
+	"Ennio #0" = 5
+	"Bartolomeo #0" = 1
+	"Camillo #0" = 1
+	"Giuseppe #0" = 1
+	"Luigi #0" = 1
+	"Pietro #0" = 1
+	"Vincenzo #0" = 1
+	"Maria #0" = -1
+	"Costanza #0" = -1
+}
+
+ship_names = {
+	"Aurora" "Bruto" "Campidoglio"
+	"Cassio" "Catone" "Cicerone"
+	"Concordia" "Console"
+	"Fortuna" "Gracco"
+	"Liberta" "Lupa" "Marforio"
+	"Marte" "Minerva" "Ostia"
+	"Palatino" "Pasquino" "Quirino"
+	"Repubblicana" "Roma" "Rubicone"
+	"Senatore" "Tarpea" "Tevere"
+	"Tribuno" "Trionfo" "Uguaglianza"
+	"Vesta" "Virtu"
+}
+
+army_names = {
+	"Armata di $PROVINCE$"
+}
+fleet_names = {
+	"Flotta di $PROVINCE$"
+}

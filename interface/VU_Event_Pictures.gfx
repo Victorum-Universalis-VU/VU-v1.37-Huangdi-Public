@@ -1,0 +1,22 @@
+spriteTypes = {
+	spriteType = {
+		name = "VU_PORTUGUESE_MERCHANTS_eventPicture"
+		texturefile = "gfx/event_pictures/portuguese_event_pictures/VU_PORTUGUESE_MERCHANTS_eventPicture.dds"
+		allwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_EL_ESCORIAL_eventPicture"
+		texturefile = "gfx/event_pictures/spanish_event_pictures/VU_EL_ESCORIAL_eventPicture.dds"
+		allwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_GERMAN_KAISERREICH_eventPicture"
+		texturefile = "gfx/event_pictures/german_event_pictures/VU_GERMAN_KAISERREICH_eventPicture.dds"
+		allwaystransparent = yes
+	}
+	spriteType = {
+		name = "VU_CAROLINGIAN_EMPIRE_eventPicture"
+		texturefile = "gfx/event_pictures/french_event_pictures/VU_CAROLINGIAN_EMPIRE_eventPicture.dds"
+		allwaystransparent = yes
+	}
+}

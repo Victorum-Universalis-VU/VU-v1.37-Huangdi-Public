@@ -1,0 +1,30 @@
+# Habsburg feature-unlock wiring - VU / Darth Modus
+# Grants the Habsburg feature-unlock flags at game start and to any tag that becomes
+# Habsburg-dynasty / Austrian later (next ruler change). Sentinel-guarded inside
+# vu_hab_grant_feature_unlocks so it only ever fires once per country.
+# Gate matches the established VU vu_sty_emperor pattern (dynasty Habsburg OR Austrian culture).
+# ROOT = country
+
+on_startup = {
+	if = {
+		limit = {
+			OR = {
+				dynasty = "Habsburg"
+				primary_culture = austrian
+			}
+		}
+		vu_hab_grant_feature_unlocks = yes
+	}
+}
+
+on_new_monarch = {
+	if = {
+		limit = {
+			OR = {
+				dynasty = "Habsburg"
+				primary_culture = austrian
+			}
+		}
+		vu_hab_grant_feature_unlocks = yes
+	}
+}

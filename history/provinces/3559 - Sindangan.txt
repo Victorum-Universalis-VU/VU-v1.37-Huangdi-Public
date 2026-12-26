@@ -1,0 +1,38 @@
+#3559 - Sindangan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sindangan"
+is_city = yes
+
+#Province Culture
+culture = subanen #VU 2026-10-28: 1215 culture (1444: visayan)
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = copra
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SAB
+controller = SAB
+add_core = SAB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 1444 START (VU 2026-10-28: Subanen in 1215) =====
+1444.11.11 = {
+	culture = visayan
+}

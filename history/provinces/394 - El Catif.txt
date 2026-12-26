@@ -1,0 +1,58 @@
+#394 - El Catif
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Al-Qatif"
+is_city = yes
+
+#Province Culture
+culture = gulf_arabic
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALH
+controller = ALH
+add_core = ALH
+
+#Claimants
+add_core = ORM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = gulf_of_persia_estuary_modifier
+    duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

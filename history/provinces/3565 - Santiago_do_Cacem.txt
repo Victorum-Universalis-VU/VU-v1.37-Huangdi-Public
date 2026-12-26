@@ -1,0 +1,38 @@
+#3565 - Santiago_do_Cacem
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Santiago do Cacem"
+is_city = yes
+
+#Province Culture
+culture = portugese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = marble			#Changed to marble as this place was a major producer of it (by San Felipe).
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AMD
+controller = AMD
+add_core = AMD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AGV controller = AGV add_core = AGV } # Portuguese territorial lands - By San Felipe

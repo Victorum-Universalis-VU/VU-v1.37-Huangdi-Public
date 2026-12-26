@@ -1,0 +1,1319 @@
+# VU 2026-12: privileges of the Korean estates. Sources: vu_dev_notes/estates_sources.md
+
+estate_korea_yangban_land_rights = {
+	icon = privilege_land_rights
+	land_share = 10
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_manpower_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_military_service_exemption = {
+	icon = privilege_military
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_manpower_modifier = -0.1
+	}
+	benefits = {
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_seowon = {
+	icon = privilege_ideas
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.1
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_tax_modifier = -0.05
+	}
+	benefits = {
+		idea_cost = -0.05
+		prestige = 0.5
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_hyangyak = {
+	icon = privilege_better_integration
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_unrest = -1
+		global_autonomy = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_munban_supremacy = {
+	icon = privilege_admin_power
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_yangban_muban_honours }
+	}
+	on_granted = {
+	}
+	penalties = {
+		land_morale = -0.05
+	}
+	benefits = {
+		adm_advisor_cost = -0.1
+		advisor_pool = 1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_muban_honours = {
+	icon = privilege_army_tradition
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_yangban_munban_supremacy }
+	}
+	on_granted = {
+	}
+	penalties = {
+		adm_advisor_cost = 0.05
+	}
+	benefits = {
+		army_tradition = 0.5
+		leader_land_shock = 1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_eumseo = {
+	icon = privilege_recruit_minister
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.15
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		yearly_corruption = 0.1
+	}
+	benefits = {
+		advisor_pool = 1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_royal_in_laws = {
+	icon = privilege_royal_marriage
+	max_absolutism = -10
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
+	loyalty = 0.15
+	influence = 0.15
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		yearly_corruption = 0.15
+	}
+	benefits = {
+		legitimacy = 1
+		heir_chance = 0.25
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_factions = {
+	icon = privilege_coup_detat
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.1
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		stability_cost_modifier = 0.1
+	}
+	benefits = {
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_private_nobi = {
+	icon = privilege_serf
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_unrest = 1
+	}
+	benefits = {
+		production_efficiency = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_ancestral_rites = {
+	icon = privilege_legitimacy
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_unrest = -1
+		prestige = 0.5
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_yangban_local_gentry = {
+	icon = privilege_permit_self_governance
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_autonomy = 0.05
+	}
+	benefits = {
+		global_tax_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_land_rights = {
+	icon = privilege_land_rights
+	land_share = 10
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		state_maintenance_modifier = -0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_inwards_perfection = {
+	icon = privilege_one_faith_one_culture
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_trade_power = -0.1
+	}
+	benefits = {
+		stability_cost_modifier = -0.1
+		global_unrest = -1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_six_ministries = {
+	icon = privilege_government
+	land_share = 5
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		governing_capacity_modifier = 0.1
+		build_cost = -0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_three_offices = {
+	icon = privilege_investigate_corruption
+	max_absolutism = -10
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
+	loyalty = 0.15
+	influence = 0.1
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		yearly_corruption = -0.15
+		global_autonomy = -0.025
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_gwageo = {
+	icon = privilege_technology
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		advisor_cost = -0.05
+		adm_tech_cost_modifier = -0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_gyeongguk_daejeon = {
+	icon = privilege_states
+	max_absolutism = 5
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_unrest = -1
+		state_maintenance_modifier = -0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_council_deliberation = {
+	icon = privilege_decentralized
+	max_absolutism = -10
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
+	loyalty = 0.15
+	influence = 0.1
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_jeongbu_direct_report }
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		stability_cost_modifier = -0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_direct_report = {
+	icon = privilege_centralized
+	max_absolutism = 10
+	loyalty = -0.1
+	influence = -0.05
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_jeongbu_council_deliberation }
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		max_absolutism = 5
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_jeongbu_royal_secretariat = {
+	icon = privilege_recruit_minister
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		diplomatic_upkeep = 1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_bibyeonsa = {
+	icon = privilege_fort
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.1
+	can_select = {
+		is_year = 1517
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		defensiveness = 0.1
+		fort_maintenance_modifier = -0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_daedongbeop = {
+	icon = privilege_ducats
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+		is_year = 1608
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_tax_modifier = 0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_hopae = {
+	icon = privilege_peasant
+	max_absolutism = 5
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_unrest = 0.5
+	}
+	benefits = {
+		global_manpower_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_sadae = {
+	icon = privilege_religious_diplomats
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		improve_relation_modifier = 0.15
+		prestige = 0.5
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_gyorin = {
+	icon = privilege_diplomat
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		diplomatic_reputation = 1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_hall_of_worthies = {
+	icon = privilege_aged_paper
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		technology_cost = -0.05
+		idea_cost = -0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_buddhist_restrictions = {
+	icon = privilege_tolerance_own
+	max_absolutism = 5
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_jeongbu_buddhist_patronage }
+	}
+	on_granted = {
+	}
+	penalties = {
+		tolerance_heathen = -1
+	}
+	benefits = {
+		global_tax_modifier = 0.05
+		tolerance_own = 1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jeongbu_buddhist_patronage = {
+	icon = privilege_make_generous_donation
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = -0.05
+	influence = 0
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_jeongbu_buddhist_restrictions }
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_tax_modifier = -0.05
+	}
+	benefits = {
+		tolerance_heathen = 1
+		prestige = 0.5
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_jungin_land_rights = {
+	icon = privilege_land_rights
+	land_share = 5
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_tax_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_japgwa = {
+	icon = privilege_technology
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		technology_cost = -0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_sayeogwon = {
+	icon = privilege_diplomat
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		trade_efficiency = 0.05
+		envoy_travel_time = -0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_tribute_trade = {
+	icon = privilege_caravans
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.1
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_tax_modifier = -0.025
+	}
+	benefits = {
+		global_trade_power = 0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_hyangni_taxes = {
+	icon = privilege_corruption
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.15
+	influence = 0.1
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		yearly_corruption = 0.15
+	}
+	benefits = {
+		global_tax_modifier = 0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_hereditary_clerks = {
+	icon = privilege_estate_janissaries_hereditary
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_autonomy = -0.025
+		state_maintenance_modifier = -0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_physicians = {
+	icon = privilege_peasant
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_manpower_modifier = 0.05
+		monarch_lifespan = 0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_gwansanggam = {
+	icon = privilege_ideas
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		dip_tech_cost_modifier = -0.05
+		development_cost = -0.025
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_dohwaseo = {
+	icon = privilege_prestige
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		prestige = 1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_seoeol_rights = {
+	icon = privilege_better_integration
+	max_absolutism = 0
+	loyalty = 0.15
+	influence = 0.05
+	can_select = {
+		is_year = 1777
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		advisor_pool = 1
+		advisor_cost = -0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_accountants = {
+	icon = privilege_loan_interaction
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		inflation_reduction = 0.05
+		interest = -0.5
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_jungin_legal_clerks = {
+	icon = privilege_states
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_unrest = -0.5
+		yearly_corruption = -0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_sangmin_gunpo = {
+	icon = privilege_ducats
+	max_absolutism = 5
+	loyalty = -0.1
+	influence = -0.05
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_sangmin_gyunyeokbeop }
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_manpower_modifier = -0.1
+	}
+	benefits = {
+		global_tax_modifier = 0.1
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_sangmin_gyunyeokbeop = {
+	icon = privilege_peasant
+	max_absolutism = 0
+	loyalty = 0.15
+	influence = 0.05
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_sangmin_gunpo }
+		is_year = 1750
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_tax_modifier = -0.05
+	}
+	benefits = {
+		global_unrest = -1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_sangmin_licensed_shops = {
+	icon = privilege_monopoly
+	max_absolutism = 0
+	loyalty = -0.05
+	influence = 0.05
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_sangmin_free_commerce }
+	}
+	on_granted = {
+	}
+	penalties = {
+		trade_efficiency = -0.05
+	}
+	benefits = {
+		global_tax_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_sangmin_free_commerce = {
+	icon = privilege_caravans
+	max_absolutism = 0
+	loyalty = 0.15
+	influence = 0.1
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_sangmin_licensed_shops }
+		is_year = 1791
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		trade_efficiency = 0.1
+		production_efficiency = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_sangmin_periodic_markets = {
+	icon = privilege_goods_produced
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		trade_efficiency = 0.05
+		global_trade_goods_size_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_sangmin_gaeseong_merchants = {
+	icon = privilege_loan_interaction
+	max_absolutism = -5
+	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
+	loyalty = 0.1
+	influence = 0.1
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_trade_power = 0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_sangmin_ginseng = {
+	icon = privilege_monopoly_of_goods_livestock
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_trade_goods_size_modifier = 0.05
+		trade_efficiency = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_sangmin_corvee = {
+	icon = privilege_supply_arms
+	max_absolutism = 5
+	loyalty = -0.1
+	influence = -0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_unrest = 1
+	}
+	benefits = {
+		build_cost = -0.1
+		development_cost = -0.05
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_sangmin_relief_granaries = {
+	icon = privilege_give_money
+	max_absolutism = 0
+	loyalty = 0.15
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		state_maintenance_modifier = 0.05
+	}
+	benefits = {
+		global_unrest = -1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_sangmin_sinmungo = {
+	icon = privilege_royal_authority
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		legitimacy = 0.5
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_sangmin_dure = {
+	icon = privilege_multiple_professions
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_autonomy = 0.025
+	}
+	benefits = {
+		production_efficiency = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_sangmin_artisan_registers = {
+	icon = privilege_aztec_artisans
+	max_absolutism = 0
+	loyalty = -0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		build_cost = -0.05
+		global_regiment_cost = -0.05
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_cheonmin_public_nobi = {
+	icon = privilege_serf
+	max_absolutism = 5
+	loyalty = -0.1
+	influence = 0
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_cheonmin_free_public_nobi }
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_unrest = 1
+	}
+	benefits = {
+		global_tax_modifier = 0.05
+		build_cost = -0.05
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_cheonmin_free_public_nobi = {
+	icon = privilege_peasant
+	max_absolutism = 0
+	loyalty = 0.2
+	influence = 0.05
+	can_select = {
+		NOT = { has_estate_privilege = estate_korea_cheonmin_public_nobi }
+		is_year = 1780
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_tax_modifier = -0.05
+	}
+	benefits = {
+		global_unrest = -1
+		global_manpower_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_cheonmin_hereditary_status = {
+	icon = privilege_broken_crown
+	max_absolutism = 5
+	loyalty = -0.15
+	influence = -0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_unrest = 1
+	}
+	benefits = {
+		production_efficiency = 0.05
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_cheonmin_slave_review = {
+	icon = privilege_investigate_corruption
+	max_absolutism = 5
+	loyalty = 0.15
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_unrest = -1
+		global_manpower_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_cheonmin_baekjeong = {
+	icon = privilege_monopoly_of_goods_livestock
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_trade_goods_size_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_cheonmin_shamans = {
+	icon = privilege_religious
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		global_tax_modifier = 0.025
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_cheonmin_gisaeng = {
+	icon = privilege_prestige
+	max_absolutism = 0
+	loyalty = 0.05
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		prestige = 0.5
+		diplomatic_reputation = 0.5
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_cheonmin_monk_status = {
+	icon = privilege_tolerance_heretics
+	max_absolutism = 5
+	loyalty = -0.1
+	influence = -0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		tolerance_heathen = -1
+	}
+	benefits = {
+		tolerance_own = 0.5
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_cheonmin_monk_soldiers = {
+	icon = privilege_manpower_of_true_faith
+	max_absolutism = 0
+	loyalty = 0.15
+	influence = 0.1
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		land_morale = 0.05
+		global_manpower_modifier = 0.05
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+estate_korea_cheonmin_monk_labour = {
+	icon = privilege_supply_arms
+	max_absolutism = 5
+	loyalty = -0.05
+	influence = 0
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+	}
+	benefits = {
+		fort_maintenance_modifier = -0.1
+		build_cost = -0.05
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+estate_korea_cheonmin_slave_soldiers = {
+	icon = privilege_demand_more_troops
+	max_absolutism = 0
+	loyalty = 0.1
+	influence = 0.05
+	can_select = {
+	}
+	on_granted = {
+	}
+	penalties = {
+		global_unrest = 0.5
+	}
+	benefits = {
+		global_manpower_modifier = 0.1
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}

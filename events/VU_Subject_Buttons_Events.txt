@@ -1,0 +1,260 @@
+# Menus for the six buttons in the subjects window. ROOT = the overlord.
+namespace = vu_subject_buttons
+
+# Policies
+country_event = {
+	id = vu_subject_buttons.1
+	title = vu_subject_buttons.1.t
+	desc = vu_subject_buttons.1.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_subject_buttons.do_forbid_culture
+		trigger = { any_subject_country = { vu_sb_can_forbid_culture = yes } }
+		custom_tooltip = vu_subject_buttons.do_forbid_culture_tt
+		vu_sb_choose_action = { action = forbid_culture }
+	}
+	option = {
+		name = vu_subject_buttons.do_allow_culture
+		trigger = { any_subject_country = { vu_sb_can_allow_culture = yes } }
+		custom_tooltip = vu_subject_buttons.do_allow_culture_tt
+		vu_sb_choose_action = { action = allow_culture }
+	}
+	option = {
+		name = vu_subject_buttons.do_forbid_colonies
+		trigger = { any_subject_country = { vu_sb_can_forbid_colonies = yes } }
+		custom_tooltip = vu_subject_buttons.do_forbid_colonies_tt
+		vu_sb_choose_action = { action = forbid_colonies }
+	}
+	option = {
+		name = vu_subject_buttons.do_allow_colonies
+		trigger = { any_subject_country = { vu_sb_can_allow_colonies = yes } }
+		custom_tooltip = vu_subject_buttons.do_allow_colonies_tt
+		vu_sb_choose_action = { action = allow_colonies }
+	}
+	option = {
+		name = vu_subject_buttons.do_forbid_wars
+		trigger = { any_subject_country = { vu_sb_can_forbid_wars = yes } }
+		custom_tooltip = vu_subject_buttons.do_forbid_wars_tt
+		vu_sb_choose_action = { action = forbid_wars }
+	}
+	option = {
+		name = vu_subject_buttons.do_allow_wars
+		trigger = { any_subject_country = { vu_sb_can_allow_wars = yes } }
+		custom_tooltip = vu_subject_buttons.do_allow_wars_tt
+		vu_sb_choose_action = { action = allow_wars }
+	}
+	option = {
+		name = vu_subject_buttons.do_allow_forming
+		trigger = { any_subject_country = { vu_sb_can_allow_forming = yes } }
+		custom_tooltip = vu_subject_buttons.do_allow_forming_tt
+		vu_sb_choose_action = { action = allow_forming }
+	}
+	option = {
+		name = vu_subject_buttons.do_forbid_forming
+		trigger = { any_subject_country = { vu_sb_can_forbid_forming = yes } }
+		custom_tooltip = vu_subject_buttons.do_forbid_forming_tt
+		vu_sb_choose_action = { action = forbid_forming }
+	}
+	option = {
+		name = vu_subject_buttons.close
+		vu_sb_clear_all = yes
+	}
+}
+
+# Call to War: the same wave of up to ten as the "Call Relevant Subjects" decision
+country_event = {
+	id = vu_subject_buttons.2
+	title = vu_subject_buttons.2.t
+	desc = vu_subject_buttons.2.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_subject_buttons.2.a
+		trigger = { is_at_war = yes vu_call_subject_wave_ready = yes any_subject_country = { vu_call_subject_is_relevant = yes } }
+		custom_tooltip = vu_call_relevant_subjects_effect_tt
+		hidden_effect = { country_event = { id = vu_call_subjects.2 } }
+	}
+	option = {
+		name = vu_subject_buttons.close
+		vu_sb_clear_all = yes
+	}
+}
+
+# Demand Tribute
+country_event = {
+	id = vu_subject_buttons.3
+	title = vu_subject_buttons.3.t
+	desc = vu_subject_buttons.3.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_subject_buttons.do_tribute
+		trigger = { any_subject_country = { vu_sb_can_give_tribute = yes } }
+		custom_tooltip = vu_subject_buttons.do_tribute_tt
+		vu_sb_choose_action = { action = tribute }
+	}
+	option = {
+		name = vu_subject_buttons.do_artifacts
+		trigger = { any_subject_country = { vu_sb_can_give_artifacts = yes } }
+		custom_tooltip = vu_subject_buttons.do_artifacts_tt
+		vu_sb_choose_action = { action = artifacts }
+	}
+	option = {
+		name = vu_subject_buttons.do_court
+		trigger = { any_subject_country = { vu_sb_can_give_court_resources = yes } }
+		custom_tooltip = vu_subject_buttons.do_court_tt
+		vu_sb_choose_action = { action = court }
+	}
+	option = {
+		name = vu_subject_buttons.close
+		vu_sb_clear_all = yes
+	}
+}
+
+# Reward Subjects
+country_event = {
+	id = vu_subject_buttons.4
+	title = vu_subject_buttons.4.t
+	desc = vu_subject_buttons.4.d
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_subject_buttons.do_gifts
+		trigger = { any_subject_country = { vu_sb_can_get_gift = yes } }
+		custom_tooltip = vu_subject_buttons.do_gifts_tt
+		vu_sb_choose_action = { action = gifts }
+	}
+	option = {
+		name = vu_subject_buttons.do_troops
+		trigger = { any_subject_country = { vu_sb_can_get_troops = yes } }
+		custom_tooltip = vu_subject_buttons.do_troops_tt
+		vu_sb_choose_action = { action = troops }
+	}
+	option = {
+		name = vu_subject_buttons.do_placate
+		trigger = { any_subject_country = { vu_sb_can_be_placated = yes } }
+		custom_tooltip = vu_subject_buttons.do_placate_tt
+		vu_sb_choose_action = { action = placate }
+	}
+	option = {
+		name = vu_subject_buttons.close
+		vu_sb_clear_all = yes
+	}
+}
+
+# Which subjects? Shows who qualifies and what it does. Picking a group carries it out.
+country_event = {
+	id = vu_subject_buttons.10
+	title = vu_subject_buttons.10.t
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_forbid_culture }
+		desc = vu_subject_buttons.10.forbid_culture
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_allow_culture }
+		desc = vu_subject_buttons.10.allow_culture
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_forbid_colonies }
+		desc = vu_subject_buttons.10.forbid_colonies
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_allow_colonies }
+		desc = vu_subject_buttons.10.allow_colonies
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_forbid_wars }
+		desc = vu_subject_buttons.10.forbid_wars
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_allow_wars }
+		desc = vu_subject_buttons.10.allow_wars
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_allow_forming }
+		desc = vu_subject_buttons.10.allow_forming
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_forbid_forming }
+		desc = vu_subject_buttons.10.forbid_forming
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_levies }
+		desc = vu_subject_buttons.10.levies
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_tribute }
+		desc = vu_subject_buttons.10.tribute
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_artifacts }
+		desc = vu_subject_buttons.10.artifacts
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_court }
+		desc = vu_subject_buttons.10.court
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_gifts }
+		desc = vu_subject_buttons.10.gifts
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_troops }
+		desc = vu_subject_buttons.10.troops
+	}
+	desc = {
+		trigger = { has_country_flag = vu_sb_act_placate }
+		desc = vu_subject_buttons.10.placate
+	}
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		vu_sb_preview = yes
+	}
+
+	option = {
+		name = vu_subject_buttons.10.all_subjects
+		trigger = { check_variable = { which = vu_sb_count_all value = 1 } }
+		custom_tooltip = vu_subject_buttons.10.confirm_tt
+		vu_sb_carry_out = { group = all }
+	}
+	option = {
+		name = vu_subject_buttons.10.tusi_subjects
+		trigger = { check_variable = { which = vu_sb_count_tusi value = 1 } NOT = { check_variable = { which = vu_sb_count_tusi which = vu_sb_count_all } } }
+		custom_tooltip = vu_subject_buttons.10.confirm_tt
+		vu_sb_carry_out = { group = tusi }
+	}
+	option = {
+		name = vu_subject_buttons.10.noble_subjects
+		trigger = { check_variable = { which = vu_sb_count_noble value = 1 } NOT = { check_variable = { which = vu_sb_count_noble which = vu_sb_count_all } } }
+		custom_tooltip = vu_subject_buttons.10.confirm_tt
+		vu_sb_carry_out = { group = noble }
+	}
+	option = {
+		name = vu_subject_buttons.10.tributary_subjects
+		trigger = { check_variable = { which = vu_sb_count_tributary value = 1 } NOT = { check_variable = { which = vu_sb_count_tributary which = vu_sb_count_all } } }
+		custom_tooltip = vu_subject_buttons.10.confirm_tt
+		vu_sb_carry_out = { group = tributary }
+	}
+	option = {
+		name = vu_subject_buttons.10.other_subjects
+		trigger = { check_variable = { which = vu_sb_count_other value = 1 } NOT = { check_variable = { which = vu_sb_count_other which = vu_sb_count_all } } }
+		custom_tooltip = vu_subject_buttons.10.confirm_tt
+		vu_sb_carry_out = { group = other }
+	}
+	option = {
+		name = vu_subject_buttons.close
+		vu_sb_clear_all = yes
+	}
+}

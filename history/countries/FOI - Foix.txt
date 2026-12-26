@@ -1,0 +1,48 @@
+#FOI - Foix
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+religion = catholic
+primary_culture = gascon
+capital = 176	# Pau
+fixed_capital = 176 # Cannot move capital away from this province & no power cost to move to it
+
+#History by DM
+1188.1.1 = {
+    monarch = {
+        name = "Raymond-Roger I"
+        dynasty = "de Foix"
+        birth_date = 1152.1.1
+        death_date = 1223.3.27
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    add_ruler_personality = bold_fighter_personality #Fought against Simon de Montfort during the Albigensian Crusade
+    # Spouse not reliably documented
+    heir = {
+        name = "Roger-Bernard"
+        monarch_name = "Roger-Bernard II"
+        dynasty = "de Foix"
+        birth_date = 1188.1.1
+        death_date = 1241.3.26
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 3
+    }
+}
+
+1436.1.1 = {
+	monarch = {
+		name = "Gaston IV"
+		dynasty = "de Foix"
+		birth_date = 1423.2.26
+		dip = 4
+		adm = 4
+		mil = 3
+	}
+}

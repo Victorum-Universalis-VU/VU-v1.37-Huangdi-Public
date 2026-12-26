@@ -1,0 +1,41 @@
+#7917 - Montluçon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Montluçon"
+is_city = yes
+
+#Province Culture
+culture = auvergnat_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOU
+controller = BOU
+add_core = BOU
+
+#Claimants
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = FRA
+}

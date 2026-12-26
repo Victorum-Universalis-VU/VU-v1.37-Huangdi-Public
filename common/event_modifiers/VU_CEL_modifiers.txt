@@ -1,0 +1,199 @@
+############################################
+# VICTORUM UNIVERSALIS - CELTIC MODIFIERS
+# Created by Darth Modus for VU v1.37.*
+############################################
+
+### SIX NATIONS BRANCH ###
+
+VU_CEL_mod_irish_unity = {
+    land_morale = 0.05
+    global_manpower_modifier = 0.10
+}
+
+VU_CEL_mod_highland_fervor = {
+    manpower_recovery_speed = 0.15
+    hostile_attrition = 1
+}
+
+VU_CEL_mod_lowland_industry = {
+    production_efficiency = 0.10
+    global_trade_goods_size_modifier = 0.05
+}
+
+VU_CEL_mod_welsh_diplomacy = {
+    diplomatic_reputation = 1
+    improve_relation_modifier = 0.15
+}
+
+VU_CEL_mod_cornish_trade = {
+    trade_efficiency = 0.10
+    global_trade_power = 0.10
+}
+
+VU_CEL_mod_breton_heritage = {
+    prestige = 1
+    legitimacy = 1
+}
+
+VU_CEL_mod_galician_faith = {
+    global_missionary_strength = 0.01
+    tolerance_own = 1
+}
+
+VU_CEL_mod_six_nations = {
+    core_creation = -0.10
+    stability_cost_modifier = -0.10
+    global_unrest = -1
+}
+
+### BREAK THE SAXON YOKE ###
+
+VU_CEL_mod_frontier_forts = {
+    defensiveness = 0.20
+    fort_maintenance_modifier = -0.10
+}
+
+VU_CEL_mod_midlands_supply = {
+    land_forcelimit_modifier = 0.10
+    reinforce_speed = 0.10
+}
+
+VU_CEL_mod_thames_trade = {
+    trade_steering = 0.15
+    global_trade_goods_size_modifier = 0.05
+}
+
+VU_CEL_mod_saxon_subjugation = {
+    land_morale = 0.10
+    infantry_power = 0.05
+}
+
+VU_CEL_mod_sea_morale = {
+    naval_morale = 0.20
+    sailor_maintenance_modifer = -0.10
+}
+
+VU_CEL_mod_high_kingship = {
+    legitimacy = 1
+    diplomatic_reputation = 1
+    prestige = 1
+}
+
+### CELTIC MILITARY TRADITION ###
+
+VU_CEL_mod_clan_muster = {
+    manpower_recovery_speed = 0.20
+    global_manpower_modifier = 0.10
+}
+
+VU_CEL_mod_highland_charge = {
+    shock_damage = 0.05
+    shock_damage_received = -0.05
+}
+
+VU_CEL_mod_isles_warriors = {
+    galley_power = 0.15
+    naval_morale = 0.10
+}
+
+VU_CEL_mod_celtic_host = {
+    discipline = 0.03
+    land_forcelimit_modifier = 0.10
+}
+
+VU_CEL_mod_great_fleet = {
+    heavy_ship_power = 0.10
+    naval_forcelimit_modifier = 0.15
+}
+
+VU_CEL_mod_sword_and_harp = {
+    prestige = 1
+    army_tradition = 0.5
+    navy_tradition = 0.5
+}
+
+### CELTIC RENAISSANCE BRANCH
+
+VU_CEL_mod_monastic_learning = {
+    technology_cost = -0.05
+    adm_tech_cost_modifier = -0.05
+}
+
+VU_CEL_mod_bardic_prestige = {
+    prestige = 1
+    legitimacy = 0.5
+}
+
+VU_CEL_mod_advisor_cost = {
+    advisor_cost = -0.10
+    adm_advisor_cost = -0.10
+}
+
+VU_CEL_mod_culture_cost = {
+    culture_conversion_cost = -0.15
+    num_accepted_cultures = 2
+}
+
+VU_CEL_mod_golden_age = {
+    prestige = 1
+    innovativeness_gain = 0.05
+    stability_cost_modifier = -0.10
+}
+
+### CELTIC EMPIRE BRANCH
+
+VU_CEL_mod_colonist_boost = {
+    colonists = 1
+    colonist_placement_chance = 0.05
+}
+
+VU_CEL_mod_settler_growth = {
+    global_colonial_growth = 10
+    native_assimilation = 0.10
+}
+
+VU_CEL_mod_trade_power = {
+    global_prov_trade_power_modifier = 0.10
+    trade_efficiency = 0.05
+}
+
+VU_CEL_mod_trade_efficiency = {
+    trade_efficiency = 0.10
+    trade_steering = 0.10
+}
+
+VU_CEL_mod_empire = {
+    prestige = 1
+    legitimacy = 1
+    global_manpower_modifier = 0.15
+    discipline = 0.03
+}
+
+### PERMANENT MODIFIERS
+
+VU_CEL_celtic_unity_modifier = {
+    stability_cost_modifier = -0.15
+    global_unrest = -2
+    diplomatic_reputation = 1
+    prestige = 1
+}
+
+VU_CEL_high_kingship_restored = {
+    legitimacy = 1
+    global_manpower_modifier = 0.10
+    land_morale = 0.05
+}
+
+celtic_unity = {
+    core_creation = -0.10
+    stability_cost_modifier = -0.10
+    global_unrest = -2
+    diplomatic_reputation = 1
+}
+
+celtic_high_kingship = {
+    legitimacy = 1
+    prestige = 1
+    global_manpower_modifier = 0.10
+    governing_capacity = 50
+}

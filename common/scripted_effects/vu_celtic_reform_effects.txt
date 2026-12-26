@@ -1,0 +1,233 @@
+# Victorum Universalis - Celtic government-reform auto-assignment
+# vu_set_celtic_government_reform: run in the COUNTRY scope of a Welsh/Irish/Scottish/English tag (Scottish: VU 2026-10-29)
+# (called as FROM = { vu_set_celtic_government_reform = yes } from on_dependency_gained / on_dependency_lost).
+#
+# Keeps every Welsh and Irish tag in the correct one of its three reform states:
+#   (1) independent                       -> unlocked_<culture>_<nativeTier>_reform
+#   (2) subjugated by the SAME culture     -> <culture>_<nativeTier>_reform
+#   (3) subjugated by England / British grp -> anglo_<culture>_<EnglishFeudalTier>_reform
+#
+# Gating: only fires for INDEPENDENT tags or FEUDAL-type subjects. Personal unions, integrated
+# unions, tributaries and colonial nations are skipped (they are not feudal subjugation and keep
+# their own government). government_rank = N is a ">= N" check, so tiers are tested highest-first.
+vu_set_celtic_government_reform = {
+
+	# ======================= CLERGY (VU 2026-10-29, Modus rule 7) =======================
+	# Scottish / Irish / Welsh theocracies: an ENGLISH top crown -> Church of England reforms; otherwise their own church
+	# (Scots: Church of Scotland, Irish: Church of Ireland, Welsh: no Welsh church -> the generic one).
+	if = {
+		limit = { government = theocracy OR = { vu_crown_scottish = yes vu_crown_irish = yes vu_crown_welsh = yes } }
+		if = {
+			limit = { is_subject = yes vu_top_crown_english = yes }
+			if = { limit = { OR = { has_reform = church_of_scotland_abbacy_reform has_reform = church_of_ireland_abbacy_reform has_reform = church_of_generic_abbacy_reform } } add_government_reform = church_of_england_abbacy_reform }
+			if = { limit = { OR = { has_reform = church_of_scotland_bishopric_reform has_reform = church_of_ireland_bishopric_reform has_reform = church_of_generic_bishopric_reform } } add_government_reform = church_of_england_bishopric_reform }
+			if = { limit = { OR = { has_reform = church_of_scotland_archbishopric_reform has_reform = church_of_ireland_archbishopric_reform has_reform = church_of_generic_archbishopric_reform } } add_government_reform = church_of_england_archbishopric_reform }
+		}
+		else = {
+			if = { limit = { has_reform = church_of_england_abbacy_reform } if = { limit = { vu_crown_scottish = yes } add_government_reform = church_of_scotland_abbacy_reform } else_if = { limit = { vu_crown_irish = yes } add_government_reform = church_of_ireland_abbacy_reform } else = { add_government_reform = church_of_generic_abbacy_reform } }
+			if = { limit = { has_reform = church_of_england_bishopric_reform } if = { limit = { vu_crown_scottish = yes } add_government_reform = church_of_scotland_bishopric_reform } else_if = { limit = { vu_crown_irish = yes } add_government_reform = church_of_ireland_bishopric_reform } else = { add_government_reform = church_of_generic_bishopric_reform } }
+			if = { limit = { has_reform = church_of_england_archbishopric_reform } if = { limit = { vu_crown_scottish = yes } add_government_reform = church_of_scotland_archbishopric_reform } else_if = { limit = { vu_crown_irish = yes } add_government_reform = church_of_ireland_archbishopric_reform } else = { add_government_reform = church_of_generic_archbishopric_reform } }
+		}
+	}
+
+	# ======================= WELSH =======================
+	if = {
+		limit = {
+			primary_culture = celtic_welsh_culture
+			government = monarchy #VU 2026-10-29: clergy are handled by the church block above
+			OR = {
+				is_subject = no
+				AND = {
+					is_subject = yes
+					NOT = { is_subject_of_type = personal_union }
+					NOT = { is_subject_of_type = integrated_personal_union }
+					NOT = { is_subject_of_type = tributary_state }
+					is_colonial_nation = no
+				}
+			}
+		}
+		if = {
+			# --- independent Welsh realm -> unlocked native tier ---
+			limit = { is_subject = no }
+			if = { limit = { government_rank = 9 } add_government_reform = vu_unlocked_welsh_kingdom_reform }
+			else_if = { limit = { government_rank = 6 } add_government_reform = vu_unlocked_welsh_principality_reform }
+			else = { add_government_reform = vu_unlocked_welsh_lordship_reform }
+		}
+		else_if = {
+			# --- subjugated by England / British culture group -> anglo_welsh English tier ---
+			limit = { vu_top_crown_english = yes } #VU 2026-10-29: the TOP crown decides - a Scotland under England passes on English rule
+			if = { limit = { government_rank = 9 } add_government_reform = vu_anglo_welsh_empire_reform }
+			else_if = { limit = { government_rank = 8 } add_government_reform = vu_anglo_welsh_kingdom_reform }
+			else_if = { limit = { government_rank = 7 } add_government_reform = vu_anglo_welsh_principality_reform }
+			else_if = { limit = { government_rank = 6 } add_government_reform = vu_anglo_welsh_duchy_reform }
+			else_if = { limit = { government_rank = 5 } add_government_reform = vu_anglo_welsh_marquessate_reform }
+			else_if = { limit = { government_rank = 4 } add_government_reform = vu_anglo_welsh_earldom_reform }
+			else_if = { limit = { government_rank = 3 } add_government_reform = vu_anglo_welsh_viscounty_reform }
+			else_if = { limit = { government_rank = 2 } add_government_reform = vu_anglo_welsh_barony_reform }
+			else = { add_government_reform = vu_anglo_welsh_lordship_reform }
+		}
+		else_if = {
+			# --- subjugated by another Welsh tag -> welsh native tier ---
+			# (no subjugated vu_welsh_kingdom: a subjugated Welsh realm caps at principality - vu_welsh_principality_reform
+			#  covers ranks 6-8; only an independent, exceptional Welsh realm reaches kingdom (unlocked_welsh_kingdom, rank 9).)
+			limit = { OR = { overlord = { primary_culture = celtic_welsh_culture } vu_top_crown_celtic = yes } } #VU 2026-10-29: an independent Scotland's vassals keep their Celtic titles
+			if = { limit = { government_rank = 6 } add_government_reform = vu_welsh_principality_reform }
+			else = { add_government_reform = vu_welsh_lordship_reform }
+		}
+		# else: subject of some other (non-British, non-Welsh) overlord -> leave the reform unchanged
+	}
+
+	# ======================= IRISH =======================
+	else_if = {
+		limit = {
+			primary_culture = celtic_irish_culture
+			government = monarchy #VU 2026-10-29: clergy are handled by the church block above
+			OR = {
+				is_subject = no
+				AND = {
+					is_subject = yes
+					NOT = { is_subject_of_type = personal_union }
+					NOT = { is_subject_of_type = integrated_personal_union }
+					NOT = { is_subject_of_type = tributary_state }
+					is_colonial_nation = no
+				}
+			}
+		}
+		if = {
+			# --- independent Irish realm -> unlocked native (clan) tier ---
+			limit = { is_subject = no }
+			if = { limit = { government_rank = 9 } add_government_reform = vu_unlocked_irish_high_kingdom_reform }
+			else_if = { limit = { government_rank = 8 } add_government_reform = vu_unlocked_irish_kingdom_reform }
+			else_if = { limit = { government_rank = 6 } add_government_reform = vu_unlocked_irish_petty_kingdom_reform }
+			else_if = { limit = { government_rank = 4 } add_government_reform = vu_unlocked_irish_high_clan_reform }
+			else = { add_government_reform = vu_unlocked_irish_clan_reform }
+		}
+		else_if = {
+			# --- subjugated by England / British culture group -> anglo_irish English tier ---
+			limit = { vu_top_crown_english = yes } #VU 2026-10-29: the TOP crown decides - a Scotland under England passes on English rule
+			if = { limit = { government_rank = 9 } add_government_reform = vu_anglo_irish_empire_reform }
+			else_if = { limit = { government_rank = 8 } add_government_reform = vu_anglo_irish_kingdom_reform }
+			else_if = { limit = { government_rank = 7 } add_government_reform = vu_anglo_irish_principality_reform }
+			else_if = { limit = { government_rank = 6 } add_government_reform = vu_anglo_irish_duchy_reform }
+			else_if = { limit = { government_rank = 5 } add_government_reform = vu_anglo_irish_marquessate_reform }
+			else_if = { limit = { government_rank = 5 } add_government_reform = vu_eue_county_palatinate_reform }
+			else_if = { limit = { government_rank = 4 } add_government_reform = vu_anglo_irish_earldom_reform }
+			else_if = { limit = { government_rank = 3 } add_government_reform = vu_anglo_irish_viscounty_reform }
+			else_if = { limit = { government_rank = 2 } add_government_reform = vu_anglo_irish_barony_reform }
+			else = { add_government_reform = vu_anglo_irish_lordship_reform }
+		}
+		else_if = {
+			# --- subjugated by another Irish tag -> irish native (clan) tier ---
+			limit = { OR = { overlord = { primary_culture = celtic_irish_culture } vu_top_crown_celtic = yes } } #VU 2026-10-29: an independent Scotland's vassals keep their Celtic titles
+			if = { limit = { government_rank = 9 } add_government_reform = vu_irish_high_kingdom_reform }
+			else_if = { limit = { government_rank = 8 } add_government_reform = vu_irish_kingdom_reform }
+			else_if = { limit = { government_rank = 6 } add_government_reform = vu_irish_petty_kingdom_reform }
+			else_if = { limit = { government_rank = 4 } add_government_reform = vu_irish_high_clan_reform }
+			else = { add_government_reform = vu_irish_clan_reform }
+		}
+		# else: subject of some other (non-British, non-Irish) overlord -> leave the reform unchanged
+	}
+	# ======================= SCOTTISH (VU 2026-10-29, Modus) =======================
+	# Lowland / Highland / Gall-Gaidheil realms: an ENGLISH top crown -> Anglo-Scottish rung (Scottish titles kept);
+	# leaving English rule -> back to Scottish reforms. Sheriffdoms keep the shared British sheriffdom reform.
+	else_if = {
+		limit = {
+			OR = { primary_culture = lowland_scottish primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil }
+			NOT = { has_reform = vu_british_sheriffdom_reform }
+			government = monarchy
+			OR = {
+				is_subject = no
+				AND = {
+					is_subject = yes
+					NOT = { is_subject_of_type = personal_union }
+					NOT = { is_subject_of_type = integrated_personal_union }
+					NOT = { is_subject_of_type = tributary_state }
+					is_colonial_nation = no
+				}
+			}
+		}
+		if = {
+			limit = { is_subject = yes vu_top_crown_english = yes }
+			if = { limit = { government_rank = 9 } add_government_reform = vu_anglo_scottish_empire_reform }
+			else_if = { limit = { government_rank = 8 } add_government_reform = vu_anglo_scottish_kingdom_reform }
+			else_if = { limit = { government_rank = 7 } add_government_reform = vu_anglo_scottish_principality_reform }
+			else_if = { limit = { government_rank = 6 } add_government_reform = vu_anglo_scottish_duchy_reform }
+			else_if = { limit = { government_rank = 5 } add_government_reform = vu_anglo_scottish_marquessate_reform }
+			else_if = { limit = { government_rank = 4 } add_government_reform = vu_anglo_scottish_earldom_reform }
+			else_if = { limit = { government_rank = 3 } add_government_reform = vu_anglo_scottish_viscounty_reform }
+			else_if = { limit = { government_rank = 2 } add_government_reform = vu_anglo_scottish_barony_reform }
+			else = { add_government_reform = vu_anglo_scottish_lordship_reform }
+		}
+		else_if = {
+			# --- no longer under England: drop the Anglo-Scottish rung for a Scottish one ---
+			limit = { OR = { has_reform = vu_anglo_scottish_lordship_reform has_reform = vu_anglo_scottish_barony_reform has_reform = vu_anglo_scottish_viscounty_reform has_reform = vu_anglo_scottish_earldom_reform has_reform = vu_anglo_scottish_marquessate_reform has_reform = vu_anglo_scottish_duchy_reform has_reform = vu_anglo_scottish_principality_reform has_reform = vu_anglo_scottish_kingdom_reform has_reform = vu_anglo_scottish_empire_reform } }
+			if = { limit = { OR = { tag = SCO government_rank = 8 } } add_government_reform = scottish_monarchy } # the Crown of Scotland
+			else_if = { limit = { government_rank = 4 is_subject = yes overlord = { OR = { tag = SCO has_reform = scottish_monarchy } } } add_government_reform = vu_sco_earldom_reform }
+			else_if = { limit = { government_rank = 4 is_subject = yes } add_government_reform = vu_celtic_earldom_reform }
+			else_if = { limit = { government_rank = 4 } add_government_reform = vu_unlocked_celtic_earldom_reform }
+			else_if = { limit = { is_subject = no primary_culture = lowland_scottish } add_government_reform = vu_unlocked_lowland_clan_reform }
+			else_if = { limit = { is_subject = no } add_government_reform = vu_unlocked_highland_clan_reform }
+			else_if = { limit = { primary_culture = lowland_scottish } add_government_reform = vu_lowland_clan_reform }
+			else = { add_government_reform = vu_highland_clan_reform }
+		}
+	}
+# ======================= ENGLISH (VU 2026-10-29, Modus) =======================
+	# An English realm whose top crown is Celtic -> Celtic-English rung; leaving Celtic rule -> its English reform back.
+	else_if = {
+		limit = {
+			vu_crown_english = yes
+			government = monarchy
+			NOT = { has_reform = vu_british_sheriffdom_reform }
+			OR = {
+				is_subject = no
+				AND = {
+					is_subject = yes
+					NOT = { is_subject_of_type = personal_union }
+					NOT = { is_subject_of_type = integrated_personal_union }
+					NOT = { is_subject_of_type = tributary_state }
+					is_colonial_nation = no
+				}
+			}
+		}
+		if = {
+			limit = { is_subject = yes vu_top_crown_celtic = yes }
+			if = { limit = { government_rank = 9 } add_government_reform = vu_celtic_english_empire_reform }
+			else_if = { limit = { government_rank = 8 } add_government_reform = vu_celtic_english_kingdom_reform }
+			else_if = { limit = { government_rank = 7 } add_government_reform = vu_celtic_english_principality_reform }
+			else_if = { limit = { government_rank = 6 } add_government_reform = vu_celtic_english_duchy_reform }
+			else_if = { limit = { government_rank = 5 } add_government_reform = vu_celtic_english_marquessate_reform }
+			else_if = { limit = { government_rank = 4 } add_government_reform = vu_celtic_english_earldom_reform }
+			else_if = { limit = { government_rank = 3 } add_government_reform = vu_celtic_english_viscounty_reform }
+			else_if = { limit = { government_rank = 2 } add_government_reform = vu_celtic_english_barony_reform }
+			else = { add_government_reform = vu_celtic_english_lordship_reform }
+		}
+		else_if = {
+			# --- no longer under a Celtic crown ---
+			limit = { OR = { has_reform = vu_celtic_english_lordship_reform has_reform = vu_celtic_english_barony_reform has_reform = vu_celtic_english_viscounty_reform has_reform = vu_celtic_english_earldom_reform has_reform = vu_celtic_english_marquessate_reform has_reform = vu_celtic_english_duchy_reform has_reform = vu_celtic_english_principality_reform has_reform = vu_celtic_english_kingdom_reform has_reform = vu_celtic_english_empire_reform } }
+			if = {
+				limit = { is_subject = no }
+				if = { limit = { OR = { tag = ENG tag = GBR } government_rank = 8 } add_government_reform = english_monarchy }
+				else_if = { limit = { government_rank = 9 } add_government_reform = vu_unlocked_eue_empire_reform }
+				else_if = { limit = { government_rank = 8 } add_government_reform = vu_unlocked_eue_kingdom_reform }
+				else_if = { limit = { government_rank = 7 } add_government_reform = vu_unlocked_eue_principality_reform }
+				else_if = { limit = { government_rank = 6 } add_government_reform = vu_unlocked_eue_duchy_reform }
+				else_if = { limit = { government_rank = 5 } add_government_reform = vu_unlocked_eue_marquisate_reform }
+				else_if = { limit = { government_rank = 4 } add_government_reform = vu_unlocked_eng_earldom_reform }
+				else_if = { limit = { government_rank = 3 } add_government_reform = vu_unlocked_eue_viscounty_reform }
+				else_if = { limit = { government_rank = 2 } add_government_reform = vu_unlocked_eue_barony_reform }
+				else = { add_government_reform = vu_unlocked_eue_lordship_reform }
+			}
+			else = {
+				if = { limit = { government_rank = 8 } add_government_reform = vu_eue_kingdom_reform }
+				else_if = { limit = { government_rank = 7 } add_government_reform = vu_eue_principality_reform }
+				else_if = { limit = { government_rank = 6 } add_government_reform = vu_eue_duchy_reform }
+				else_if = { limit = { government_rank = 5 } add_government_reform = vu_eue_marquisate_reform }
+				else_if = { limit = { government_rank = 4 vu_top_crown_english = yes } add_government_reform = vu_eng_earldom_reform }
+				else_if = { limit = { government_rank = 4 } add_government_reform = vu_eue_county_reform }
+				else_if = { limit = { government_rank = 3 } add_government_reform = vu_eue_viscounty_reform }
+				else_if = { limit = { government_rank = 2 } add_government_reform = vu_eue_barony_reform }
+				else = { add_government_reform = vu_eue_lordship_reform }
+			}
+		}
+	}
+}

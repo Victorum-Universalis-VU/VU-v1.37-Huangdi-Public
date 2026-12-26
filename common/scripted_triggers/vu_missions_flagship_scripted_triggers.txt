@@ -1,0 +1,8 @@
+vu_create_flagship_can_have = {
+	hidden_trigger = {
+		OR = {
+			has_country_flag = vu_flagship_$which$_flag
+			NOT = { has_country_flag = vu_flagship_effect }
+		}
+	}
+}

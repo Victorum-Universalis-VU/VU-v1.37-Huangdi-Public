@@ -1,0 +1,78 @@
+#Victorum Universalis: The Northern Rebellion (the Meic Uilleim rising) for VU v1.37.*
+#Within months of Alexander II's coronation, Domhnall Ban mac Uilleim crossed from the
+#Hebrides with Cinaed MacHeth and the son of an Irish king, and raised Moray and Ross against
+#the young king. Alexander did NOT march north - he was riding south to join the English
+#barons. He outsourced the whole northern war to a loyal Gaelic magnate, Ferchar mac in
+#t-Sagairt of Ross, who hunted the rebels down, beheaded their leaders and carried the heads
+#to the king in June 1215. Ferchar was knighted for it, and later made Earl of Ross.
+#
+#NOTE: Clan MacHeth (MHT) is deliberately NOT listed as a belligerent. MHT holds no province
+#in 1215 - a landless tag wired into a dated war is the phantom-tag crash. The MacHeths ride
+#in the rising as MacWilliam's general and as the rebel host that rises in the Hebrides;
+#see events/vu_northern_rebellion.txt.
+name = "The Northern Rebellion"
+war_goal = {
+    type = take_capital_vu_northern_rebellion
+    casus_belli = cb_vu_northern_rebellion
+    tag = SCO #VU: name the target - a take_capital war goal without a tag looks up a null capital (the 15 Scope.GetProvince errors)
+}
+
+#1215.5.3: The rising. Domhnall Ban lands from the Isles and raises the old Moray.
+1215.5.3 = {
+    #Attackers: the Meic Uilleim and their Gaelic host
+    add_attacker = MCW #Clan MacWilliam (War Leader - Domhnall Ban mac Uilleim, claimant to the throne)
+
+    #Defenders: Alexander II and the clans that stayed loyal to the House of Dunkeld
+    add_defender = SCO #Kingdom of Scotland (War Leader - Alexander II)
+    add_defender = RS5 #Ross - Ferchar mac in t-Sagairt, the king's Gaelic hound
+    add_defender = CMW #Comyn - Lords of Badenoch, the crown's enforcers in the north
+    add_defender = CM1 #Cameron of Lochaber
+    add_defender = GOR #Gordon
+    add_defender = SUT #Sutherland
+    add_defender = CT5 #Caithness
+    add_defender = MR1 #Mar
+    add_defender = FIF #MacDuff of Fife
+    add_defender = ATL #Atholl
+    add_defender = GLB #Gilbert
+    add_defender = CBE #Campbell
+}
+
+#1215.6.15: Ferchar mac in t-Sagairt destroys the rebel host and carries the heads of its
+#leaders to the king. He is knighted that same month.
+1215.6.15 = {
+    battle = {
+        name = "The Hunting of the Meic Uilleim"
+        location = 3453 #Moray
+        attacker = {
+            commander = "Domhnall Ban mac Uilleim"
+            infantry = 6
+            losses = 90
+            country = MCW
+        }
+        defender = {
+            commander = "Ferchar mac in t-Sagairt"
+            infantry = 4
+            losses = 15
+            country = RS5
+        }
+        result = no
+    }
+}
+
+#1216.6.15: The rising is spent. The window is left long enough to be playable - the historical
+#crushing in June 1215 is delivered by vu_northern_rebellion.3 if the war is still running.
+1216.6.15 = {
+    rem_attacker = MCW
+    rem_defender = SCO
+    rem_defender = RS5
+    rem_defender = CMW
+    rem_defender = CM1
+    rem_defender = GOR
+    rem_defender = SUT
+    rem_defender = CT5
+    rem_defender = MR1
+    rem_defender = FIF
+    rem_defender = ATL
+    rem_defender = GLB
+    rem_defender = CBE
+}

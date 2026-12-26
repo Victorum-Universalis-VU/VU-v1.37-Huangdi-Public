@@ -1,0 +1,78 @@
+#ABB - Dongola
+government = tribal
+primary_culture = nubian
+religion = coptic
+technology_group = east_african
+unit_type = sub_saharan
+capital = 1228	# Dongola
+religious_school = ismaili_school
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this date, Dongola represents the powerful core of the
+    # Christian Nubian Kingdom of Makuria. Operating as an independent regional power block.
+    # Instantiating line 4 of your master sheet (Independent Great Tribe Tier at Rank 2):
+    add_government_reform = matrilineal_system
+    government_rank = 2 # Great Tribe Tier
+
+    historical_rival = EGY # Ayyubid Egypt / Existential Islamic powerhouse threat pressing from the north
+    historical_rival = ALO # Alodia / Neighboring southern Christian Nubian rival kingdom
+    historical_friend = ETH # Ethiopia / Strategic Coptic ally anchoring the East African Christian network
+
+    monarch = {
+        name = "Moses"
+        monarch_name = "Moses I"
+        dynasty = "of Makuria" # Sourced from the historical Coptic Nubian royal lines
+        birth_date = 1175.1.1
+        adm = 4 # Shrewd administrative developer who heavily protected monastic trade and Nile registries
+        dip = 3
+        mil = 4 # Hardened desert commander who heavily reinforced the stone walls of the citadel of Dongola
+    }
+    heir = {
+        name = "Murtashkar"
+        monarch_name = "Murtashkar I"
+        dynasty = "of Makuria"
+        birth_date = 1201.1.1
+        death_date = 1262.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Nile Cataract Warden"
+        type = general
+        manuever = 4 # Exceptional navigation through dangerous Nile cataracts and harsh desert tracks
+        fire = 1
+        shock = 4 # High shock combat tracking the elite Nubian shock archers and auxiliary cavalry charges
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 matrilineal tribal setup carries over automatically into the 1444 start date.
+    historical_rival = MAM # Mamluks / Continuous intense border skirmishes and tribute disputes along the northern border
+    historical_friend = ETH # Ethiopia / Traditional Coptic alignment status preserved
+
+    monarch = {
+        name = "Joel"
+        monarch_name = "Joel I"
+        dynasty = "of Makuria" # Sourced from the late-historical recorded Christian rulers of Dongola
+        birth_date = 1402.1.1
+        adm = 4 # Astute domestic manager who preserved Christian legal charters in the face of regional isolation
+        dip = 3 # Shrewd diplomat navigating complex relationships with the surrounding nomadic tribes
+        mil = 3 # Relied on heavily fortified defensive checkpoints to shield the capital
+    }
+    heir = {
+        name = "Georgios"
+        monarch_name = "Georgios VII"
+        dynasty = "of Makuria"
+        birth_date = 1428.1.1
+        death_date = 1485.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

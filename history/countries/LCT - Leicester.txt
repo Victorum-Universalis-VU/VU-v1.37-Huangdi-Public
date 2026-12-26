@@ -1,0 +1,117 @@
+#LCT - Earldom of Leicester
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 4376 #Leicester
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    historical_rival = SUF #Duchy of Suffolk / East Anglian power bloc clash
+    historical_rival = LNN #Earldom of Lincoln / Bitter regional Midland rival
+    historical_friend = ENG #Kingdom of England / Core sovereign crown anchor link
+
+    #Ruler: Simon I (Simon de Montfort, 5th Earl of Leicester)
+    monarch = {
+        name = "Simon"
+        monarch_name = "Simon I"
+        dynasty = "de Montfort"
+        birth_date = 1173.1.1
+        adm = 3
+        dip = 4
+        mil = 5
+    }
+
+    #Queen Consort: Alix de Montmorency (Bringing massive political weight from high French lines)
+    queen = {
+        country_of_origin = FRA
+        name = "Alix"
+        dynasty = "de Montmorency"
+        birth_date = 1178.4.15
+        death_date = 1221.2.25
+        female = yes
+        adm = 4
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Simon (The future 6th Earl of Leicester, pioneer of parliamentary councils)
+    heir = {
+        name = "Simon"
+        monarch_name = "Simon II"
+        dynasty = "de Montfort"
+        birth_date = 1208.5.23
+        death_date = 1265.8.4
+        claim = 100
+        adm = 4
+        dip = 4
+        mil = 5
+    }
+
+    #Leader Array: Active Vanguard Armies
+    leader = {
+        name = "Simon de Montfort"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 5
+        siege = 3
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    historical_rival = WRK #Earldom of Warwick / Bitter regional territorial rivals over the West Midlands
+    historical_friend = ENG #Kingdom of England / High-tier crown favorite alignment status
+
+    #Ruler: Robert I (Robert Beaumont cadet branch legacy, preserving the comtal footprint)
+    monarch = {
+        name = "Robert"
+        monarch_name = "Robert I"
+        dynasty = "Beaumont"
+        birth_date = 1402.3.12
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+
+    #Queen Consort: Joan Astley (Bringing vital regional land-owning family alliances)
+    queen = {
+        country_of_origin = ENG
+        name = "Joan"
+        dynasty = "Astley"
+        birth_date = 1412.7.19
+        death_date = 1469.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: John (The rising young lineage successor, future comtal captain)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "Beaumont"
+        birth_date = 1432.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+
+    #Leader Array: Elite Frontline Command
+    leader = {
+        name = "Leicester City Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

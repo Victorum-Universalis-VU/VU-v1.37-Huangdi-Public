@@ -1,0 +1,52 @@
+#106 - Modena
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Modena" 
+is_city = yes	# Estimated #wtf Paradox Modena was a city long before Swedes discovered tools -Nikicaga #Hehe Nikicaga... though you're not wrong. To be fair, they have apparently removed this note in recent versions. -Darth Modus
+
+#Province Culture
+culture = romagnan 
+
+#Province Religion
+religion = catholic 
+
+#Province Trade Goods
+trade_goods = wine # famous vinegar and Lambrusco wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOD
+controller = MOD
+add_core = MOD
+
+#Imperial Status
+hre = yes 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1291.5.24 = { #VictorumUniversalis batch edit shortcut first performance start begins
+	owner = FER
+	controller = FER
+	add_core = FER
+}
+1291.5.26 = { #VictorumUniversalis batch edit shortcut first performance start ends
+	owner = MOD
+	controller = MOD
+	remove_core = FER
+}

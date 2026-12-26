@@ -1,0 +1,47 @@
+#2370 - Kungirot
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kungirot"
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KGL
+controller = KGL
+add_core = KGL
+
+#Claimants
+add_core = KHI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = NOG
+	controller = NOG
+	add_core = NOG
+	remove_core = KGL
+	culture = nogaybak
+} # VU revert to 1444 - DM

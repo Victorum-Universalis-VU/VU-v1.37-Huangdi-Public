@@ -1,0 +1,122 @@
+#MTF - Montfort
+government = monarchy
+add_government_reform = vu_unlocked_eng_earldom_reform
+government_rank = 4 #Earldom
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 4376 #Leicester
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Authentic historical rivalries tracing the de Montfort family struggles over the Midlands
+    historical_rival = SUF #Duchy of Suffolk / Competitor for southeastern and East Anglian influence
+    historical_rival = LNN #Earldom of Lincoln / Direct Midland rival held by the competing house of Chester
+    historical_friend = ENG #Kingdom of England / Legal sovereign crown anchor link
+
+    #Ruler: Simon I (Simon de Montfort, 5th Earl of Leicester and Lord of Montfort, Albigensian Crusader)
+    monarch = {
+        name = "Simon"
+        monarch_name = "Simon I"
+        dynasty = "de Montfort"
+        birth_date = 1173.1.1
+        adm = 3 #Focused on defending the family's sprawling cross-channel claims and records
+        dip = 4 #Shrewd high-stakes international player balancing French and English loyalties
+        mil = 5 #Fearsome military tactician and legendary commander of elite vanguard armies
+    }
+
+    #Queen Consort: Alix de Montmorency (Bringing massive political weight from high French lines)
+    queen = {
+        country_of_origin = FRA
+        name = "Alix"
+        dynasty = "de Montmorency"
+        birth_date = 1178.4.15
+        death_date = 1221.2.25
+        female = yes
+        adm = 4 #Highly astute administrator who managed the family's vast properties flawlessly
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Simon (The future 6th Earl of Leicester and champion of early parliamentary limits)
+    heir = {
+        name = "Simon"
+        monarch_name = "Simon II"
+        dynasty = "de Montfort"
+        birth_date = 1208.5.23
+        death_date = 1265.8.4
+        claim = 100
+        adm = 4 #Brilliant administrative reformer destined to challenge the absolute power of the crown
+        dip = 4
+        mil = 5 #Elite operational field general who famously broke royal battle lines at Lewes
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #The elder Simon de Montfort personally commanding the premier Midland vanguard shock host
+    leader = {
+        name = "Simon de Montfort"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 5 #Fearsome shock leader who completely shattered massed formations in close combat
+        siege = 3
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned closer to the high-stakes northern Neville and West Midland territorial disputes
+    historical_rival = WRK #Earldom of Warwick / Bitter regional competitors for dominance over the West Midlands
+    historical_rival = B0L #The Liberty of London / Competitive friction over state council dominance
+    historical_friend = ENG #Kingdom of England / High-tier crown favorite alignment status
+
+    #Ruler: John I (John de Montfort cadet remnant branch, preserving the ancestral line)
+    monarch = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "de Montfort"
+        birth_date = 1402.3.12
+        adm = 4 #Astute domestic manager who consolidated vast regional estate registries and wool tolls
+        dip = 3 #Capable court negotiator who successfully navigated complex royal council factions
+        mil = 3 #Relied on traditional town militia rings and heavily fortified manor house gatehouses
+    }
+
+    #Queen Consort: Joan Clinton (Bringing vital regional land-owning family alliances to the see)
+    queen = {
+        country_of_origin = ENG
+        name = "Joan"
+        dynasty = "Clinton"
+        birth_date = 1412.7.19
+        death_date = 1469.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: William (The rising young lineage successor, future comtal captain)
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "de Montfort"
+        birth_date = 1432.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier kingdom legal jurisprudence
+        mil = 4 #Capable young military commander veteran in leading elite frontline troops
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced local marshal commissioned to safeguard the critical valley trade corridors
+    leader = {
+        name = "Montfort Clan Captain"
+        type = general
+        manuever = 4 #Excellent operational navigation through local rolling hills, fields, and river passes
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

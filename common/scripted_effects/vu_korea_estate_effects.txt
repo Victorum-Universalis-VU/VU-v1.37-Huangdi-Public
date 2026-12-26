@@ -1,0 +1,100 @@
+# VU 2026-12: loyalty effects for the Korean estates, like vanilla's add_estate_nobles_loyalty_effect
+add_estate_korea_yangban_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_yangban }
+		add_estate_loyalty = {
+			estate = estate_korea_yangban
+			loyalty = 10
+		}
+	}
+}
+
+reduce_estate_korea_yangban_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_yangban }
+		add_estate_loyalty = {
+			estate = estate_korea_yangban
+			loyalty = -10
+		}
+	}
+}
+
+add_estate_korea_jeongbu_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_jeongbu }
+		add_estate_loyalty = {
+			estate = estate_korea_jeongbu
+			loyalty = 10
+		}
+	}
+}
+
+reduce_estate_korea_jeongbu_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_jeongbu }
+		add_estate_loyalty = {
+			estate = estate_korea_jeongbu
+			loyalty = -10
+		}
+	}
+}
+
+add_estate_korea_jungin_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_jungin }
+		add_estate_loyalty = {
+			estate = estate_korea_jungin
+			loyalty = 10
+		}
+	}
+}
+
+reduce_estate_korea_jungin_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_jungin }
+		add_estate_loyalty = {
+			estate = estate_korea_jungin
+			loyalty = -10
+		}
+	}
+}
+
+add_estate_korea_sangmin_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_sangmin }
+		add_estate_loyalty = {
+			estate = estate_korea_sangmin
+			loyalty = 10
+		}
+	}
+}
+
+reduce_estate_korea_sangmin_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_sangmin }
+		add_estate_loyalty = {
+			estate = estate_korea_sangmin
+			loyalty = -10
+		}
+	}
+}
+
+add_estate_korea_cheonmin_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_cheonmin }
+		add_estate_loyalty = {
+			estate = estate_korea_cheonmin
+			loyalty = 10
+		}
+	}
+}
+
+reduce_estate_korea_cheonmin_loyalty_effect = {
+	if = {
+		limit = { has_estate = estate_korea_cheonmin }
+		add_estate_loyalty = {
+			estate = estate_korea_cheonmin
+			loyalty = -10
+		}
+	}
+}

@@ -1,0 +1,51 @@
+#8404 - Chagai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Naalbandin"		#Not really sure, which one was more important - Naalbandin, Chaghi or Nuski. Dalbadin seems to have the oldest history, so going with it
+is_city = yes
+
+#Province Culture
+culture = baluchi
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = salt		#Either salt due to its salt lakes or some fruits the town is fameous for
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = SFF
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = BAL
+	controller = BAL
+	add_core = BAL
+	remove_core = SFF
+}

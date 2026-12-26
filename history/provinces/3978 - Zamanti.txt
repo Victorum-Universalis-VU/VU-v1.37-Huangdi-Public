@@ -1,0 +1,46 @@
+#3978 - Zamanti
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pinarbasi"
+is_city = yes
+
+#Province Culture
+culture = cappadocian_greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RUM
+controller = RUM
+add_core = RUM
+
+#Claimants
+add_core = ERE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = DUL controller = DUL add_core = DUL }

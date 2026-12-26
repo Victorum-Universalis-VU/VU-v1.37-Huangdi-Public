@@ -1,0 +1,120 @@
+#VU Gazaria - founding of the Genoese colony at Caffa (VU 2026-10-23, Darth Modus)
+#Chain: decisions/vu_gazaria_decisions.txt + common/scripted_effects/vu_gazaria_effects.txt
+namespace = vu_gazaria
+
+# Genoa asks the owner of Caffa for a colony (FROM = Genoa, who took the decision)
+country_event = {
+	id = vu_gazaria.1
+	title = vu_gazaria.1.t
+	desc = vu_gazaria.1.d
+	picture = VU_GAZARIA_CONCESSION_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		owns = 285
+		NOT = { exists = GZR }
+	}
+
+	option = { # Grant the concession
+		name = vu_gazaria.1.a
+		trigger = { 285 = { is_capital = no } }
+		ai_chance = { factor = 90 }
+		add_treasury = 100
+		add_country_modifier = {
+			name = vu_gaz_genoese_trade_bonus
+			duration = 7300
+		}
+		custom_tooltip = vu_gazaria.1.a_tt
+		hidden_effect = {
+			285 = { vu_found_gazaria = yes }
+			FROM = { country_event = { id = vu_gazaria.2 } }
+		}
+	}
+
+	option = { # Refuse
+		name = vu_gazaria.1.b
+		ai_chance = { factor = 10 }
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = vu_gaz_caffa_refused
+			}
+		}
+		hidden_effect = {
+			FROM = { country_event = { id = vu_gazaria.3 } }
+		}
+	}
+}
+
+# Genoa: the colony is granted
+country_event = {
+	id = vu_gazaria.2
+	title = vu_gazaria.2.t
+	desc = vu_gazaria.2.d
+	picture = VU_GAZARIA_CONCESSION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_gazaria.2.a
+		add_prestige = 10
+	}
+}
+
+# Genoa: the colony is refused
+country_event = {
+	id = vu_gazaria.3
+	title = vu_gazaria.3.t
+	desc = vu_gazaria.3.d
+	picture = VU_GAZARIA_REFUSED_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_gazaria.3.a
+	}
+}
+
+# FALLBACK, 1 January 1280 (scheduled once at game start on Caffa itself): the concession happens anyway
+province_event = {
+	id = vu_gazaria.4
+	title = vu_gazaria.4.t
+	desc = vu_gazaria.4.d
+	picture = VU_GAZARIA_CONCESSION_eventPicture
+	is_triggered_only = yes
+	hidden = yes
+
+	trigger = {
+		NOT = { exists = GZR }
+		NOT = { has_global_flag = vu_gazaria_founded }
+		exists = GEN
+		is_capital = no
+		owner = { NOT = { war_with = GEN } }
+	}
+
+	option = {
+		name = vu_gazaria.4.a
+		owner = {
+			save_event_target_as = vu_gazaria_old_owner
+			add_treasury = 100
+			add_country_modifier = {
+				name = vu_gaz_genoese_trade_bonus
+				duration = 7300
+			}
+		}
+		vu_found_gazaria = yes
+		event_target:vu_gazaria_old_owner = { country_event = { id = vu_gazaria.5 } }
+		GEN = { country_event = { id = vu_gazaria.5 } }
+	}
+}
+
+# Both sides: the concession is confirmed
+country_event = {
+	id = vu_gazaria.5
+	title = vu_gazaria.5.t
+	desc = vu_gazaria.5.d
+	picture = VU_GAZARIA_CONCESSION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_gazaria.5.a
+	}
+}

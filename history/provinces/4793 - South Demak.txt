@@ -1,0 +1,41 @@
+#4793 - South Demak
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pajang"
+is_city = yes
+
+#Province Culture
+culture = javanese
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the kingdom of Kediri (Kertajaya) - VU 2026-10-28)
+owner = KDR
+controller = KDR
+add_core = KDR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of maritime South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = MAJ
+	controller = MAJ
+	add_core = MAJ
+	remove_core = KDR
+}

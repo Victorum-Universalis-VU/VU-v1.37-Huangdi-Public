@@ -1,0 +1,50 @@
+#TSL - Tsalpa
+#VU 2026-10-28 - Tibet 1215 tag.
+
+graphical_culture = asiangfx
+
+color = { 200 150 60 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = {
+	"Zhang #0" = 40
+	"Sangye Ngodrub #0" = 40
+	"Shakya Yeshe #0" = 40
+	"Gar Gyaltsen #0" = 20
+	"Monlam Dorje #0" = 20
+	"Kunga Dorje #0" = 20
+	"Rinchen Pal #0" = 20
+	"Drakpa Rinchen #0" = 20
+	"Sonam Gyaltsen #0" = 20
+	"Pal #0" = 20
+}
+
+leader_names = {
+	Gar Tsalpa Gungthang Lhasa Zhang Yudrakpa Tsondru Drakpa Dorje Rinchen Monlam Kunga Sangye Ngodrub Shakya Yeshe Gyaltsen Pal Sonam Lodro
+}
+
+ship_names = {
+	"Lhasa" "Sakya" "Drikung" "Tsang" "Yarlung" "Kailash" "Manasarovar" "Tsangpo" "Namtso" "Yamdrok" "Chomolungma" "Garuda" "Snow Lion" "Dorje" "Padma" "Tara" "Manjushri" "Avalokita" "Vajrapani" "Ratna"
+}

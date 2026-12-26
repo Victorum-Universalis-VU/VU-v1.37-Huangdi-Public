@@ -1,0 +1,46 @@
+#6476 - Anju
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Anju"
+is_city = yes
+
+#Province Culture
+culture = korean
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KOR
+controller = KOR
+add_core = KOR
+
+#Claimants
+add_core = GOG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 7
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes # The Anju Castle is a military fortress built during the Goguryeo kingdom, later rebuilt during Joseon era.

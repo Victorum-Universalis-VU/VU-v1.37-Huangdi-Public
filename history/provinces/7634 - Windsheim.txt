@@ -1,0 +1,33 @@
+#7634 - Windsheim
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Neustadt"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WIN
+controller = WIN
+add_core = WIN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

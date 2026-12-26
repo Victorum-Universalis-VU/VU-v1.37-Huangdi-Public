@@ -1,0 +1,76 @@
+#3688 - Alamut
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alamut"
+is_city = yes
+
+#Province Culture
+culture = mazandarani
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = iron	#Weapon making and smithing due to Castle
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5
+base_manpower = 5
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes		#Alamut Castle
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+# Nizari rule at the 1215 bookmark. Alamut fell in winter 1256.
+1215.5.3 = { owner = NZA controller = NZA add_core = NZA remove_core = K4W }
+
+1256.12.31 = {
+	remove_core = NZA
+	owner = ILK
+	controller = ILK
+	add_devastation = 50
+	base_tax = 3
+	base_production = 2
+} #Mongols capture the fort and pillage it
+1275.1.1 = {
+	owner = HAH
+	controller = HAH
+	add_devastation = -50
+} #Retaken by the Assassins
+1282.1.1 = {
+	owner = ILK
+	controller = ILK
+	add_core = ILK
+	fort_15th = no
+	base_tax = 2
+	base_production = 1
+	base_manpower = 1
+	trade_goods = salt		#Generic, after the production of smithing goods ends
+} #Siezed again by the Mongols, castle destroyed and and its significance won't return
+1335.1.1 = {
+	owner = KRY
+	controller = KRY
+	add_core = KRY
+	remove_core = ILK
+} #Collapse of the Ilkhanate
+
+1444.11.11 = { add_core = K4W } # Preserve the original 1444 core setup.

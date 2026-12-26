@@ -1,0 +1,33 @@
+#5306 - Mizda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mizda"
+is_city = yes
+
+#Province Culture
+culture = libyan_berber_culture
+
+#Province Religion
+religion = ibadi
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GDM
+controller = GDM
+add_core = GDM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 

@@ -1,0 +1,32 @@
+#2280 - Biram
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Biram"
+
+#Province Culture
+culture = hausa 
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dyes
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAN
+controller = KAN
+add_core = KAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 2 

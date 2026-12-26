@@ -1,0 +1,35 @@
+#QKH - Qara Khitai (Kara-Khitan Khanate / Western Liao)
+
+graphical_culture = mongolgfx
+
+color = { 45 85 75 }
+
+historical_idea_groups = {
+	administrative_ideas
+	offensive_ideas
+	defensive_ideas
+	trade_ideas
+	innovativeness_ideas
+	economic_ideas
+	quality_ideas
+	religious_ideas
+}
+
+monarch_names = {
+	"Dashi #0" = 40 "Yilie #0" = 30 "Zhilugu #0" = 30 "Pusuwan #0" = 20 "Kuchlug #0" = 20 "Yelu #0" = 20 "Tabuyan #0" = 10 "Bilge #0" = 10 "Toghrul #0" = 10 "Arslan #0" = 10 "Buyruk #0" = 5 "Terken #-1" = -1
+}
+
+leader_names = {
+	Yelu Xiao Dashi Zhilugu Tabuyan Pusuwan Yilie Kuchlug Balaq Ozar Arslan Toghrul
+}
+
+ship_names = {
+	Kashgar Yarkand Khotan Aksu Kucha Balasagun Talas Suyab Almalik Ili Tarim Chu
+}
+
+army_names = {
+	"$PROVINCE$ Ordusu"
+}
+fleet_names = {
+	"$PROVINCE$ Donanmasi"
+}

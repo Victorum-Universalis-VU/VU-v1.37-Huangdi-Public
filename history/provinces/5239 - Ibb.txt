@@ -1,0 +1,38 @@
+#5239 - Ibb
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ibb"
+is_city = yes
+
+#Province Culture
+culture = yemeni_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = coffee			#Grain could also work, area known as some of the best agricultural land in Yemen, especially when the rest of the country is in drought
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY
+controller = AYY
+add_core = AYY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = YEM controller = YEM add_core = YEM } # Ghamd territorial lands - By San Felipe

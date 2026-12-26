@@ -1,0 +1,30 @@
+# 10007 - PROV10007
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 709; reverts to Sphinxy's 1444 data below.
+
+owner = XIA
+controller = XIA
+add_core = XIA
+add_core = OIR
+culture = mongol
+religion = vajrayana
+capital = "Hanggin"
+trade_goods = livestock
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	add_core = AXA
+	remove_core = OIR
+	remove_core = XIA
+	culture = alasha
+	religion = tengri_pagan_reformed
+	owner = OIR
+	controller = OIR
+	add_core = OIR
+	remove_core = AXA	# VU 2026-12: 1444 owner fix (Mongol otog names date from c.1500)
+} # VU revert to 1444 (Sphinxy China)

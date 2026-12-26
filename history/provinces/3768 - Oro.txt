@@ -1,0 +1,33 @@
+#3768 - Oro
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oro"
+is_city = yes
+
+#Province Culture
+culture = papuan
+
+#Province Religion
+religion = imunu
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = ORR
+owner = ORR
+controller = ORR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

@@ -1,0 +1,35 @@
+#4483 - Morang
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rangeli"
+is_city = yes
+
+#Province Culture
+culture = nepali
+
+#Province Religion
+religion = bon
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LWA
+controller = LWA
+add_core = LWA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+#1774 #Gorkha

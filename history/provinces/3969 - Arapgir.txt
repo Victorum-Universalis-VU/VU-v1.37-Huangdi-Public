@@ -1,0 +1,41 @@
+#3969 - Arapgir
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Arapgir"
+is_city = yes
+
+#Province Culture
+culture = armenian
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = wine		#Arapgir was market town expanded by Seljuks, wine looks fair
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RUM
+controller = RUM
+add_core = RUM
+
+#Claimants
+add_core = ERE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AKK controller = AKK add_core = AKK }

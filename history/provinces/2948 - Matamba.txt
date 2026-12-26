@@ -1,0 +1,33 @@
+#2948 - Matamba
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Matamba"
+is_city = yes
+
+#Province Culture
+culture = mbundu
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MTB
+controller = MTB
+add_core = MTB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 4

@@ -1,0 +1,47 @@
+#3235 - Nenagh
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nenagh"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ORD
+controller = ORD
+add_core = ORD
+
+#Claimants
+add_core = ANI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = UIB controller = UIB add_core = UIB } # O'Brien/Thomond - North Tipperary was Donnchadh Cairbreach O'Brien's territory in 1215
+1444.11.11 = { owner = ORD controller = ORD add_core = ORD } # Ormond clan territory - By San Felipe

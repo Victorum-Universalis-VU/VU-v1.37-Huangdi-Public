@@ -1,0 +1,93 @@
+#CT5 - Caithness
+government = monarchy
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+add_accepted_culture = gallgaidheil
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+historical_rival = CBE
+capital = 3448 #Girnigoe
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this date, Caithness functions as an autonomous,
+    # highly independent Norse-Gaelic marcher earldom, heavily shifting between Scottish
+    # and Norwegian spheres. Using the Independent County (Rank 4) format:
+    add_government_reform = vu_unlocked_eue_county_reform
+    government_rank = 4 # County / Earldom Tier
+
+    historical_rival = SNC # Clan Sinclair / Bitter local territorial and administrative rival
+    historical_rival = SUT # Earldom of Sutherland / Competitive southern highland neighbor
+    historical_friend = ORK # Orkney / Crucial ancestral maritime and dynastic Norse-Gaelic link
+
+    monarch = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "Haraldsson"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Magnus"
+        monarch_name = "Magnus I"
+        dynasty = "Haraldsson"
+        birth_date = 1202.1.1
+        death_date = 1239.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Pentland Firth Warden"
+        type = general
+        manuever = 4 # Excellent operational navigation through treacherous northern straits and coastal cliffs
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Caithness operates strictly as an integrated, high-tier
+    # subject comtal peerage under the direct sovereign network of the Scottish Crown.
+    # Instantiating the Subject County (Rank 4) layout from your master reference matrix:
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County / Earldom Tier
+
+    historical_rival = RS5 # Ross / Competitive northern Highland regional clan powerhouse block
+    historical_friend = SCO # Kingdom of Scotland / Direct sovereign crown anchor and liege
+
+    monarch = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "Sinclair"
+        birth_date = 1410.1.1
+        adm = 5
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "Sinclair"
+        birth_date = 1435.1.1
+        death_date = 1484.5.10
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Caithness March Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

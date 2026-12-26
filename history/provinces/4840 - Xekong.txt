@@ -1,0 +1,50 @@
+#4840 - Xekong
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Xekong"
+is_city = yes
+
+#Province Culture
+culture = upper_katuic
+
+#Province Religion
+religion = satsana_phi
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Khmer Empire of Jayavarman VII at its greatest extent (Lavo, Suvarnapura, Sukhothai, Phimai, Say Fong) - VU 2026-10-28)
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Claimants
+add_core = CHK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1
+base_manpower = 1
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = TKM
+	controller = TKM
+	add_core = TKM
+	remove_core = KHM
+	remove_core = LXA
+}

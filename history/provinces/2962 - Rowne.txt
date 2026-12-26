@@ -1,0 +1,55 @@
+#2962 - Rowne
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rowne"
+is_city = yes
+
+#Province Culture
+culture = volhynian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KIR
+controller = KIR
+add_core = KIR
+
+#Claimants
+add_core = VOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 1 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 15
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.1.11 = {
+	owner = LIT
+	controller = LIT
+	add_core = LIT
+	add_core = VOL
+	remove_core = KIR
+}

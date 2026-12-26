@@ -1,0 +1,43 @@
+#2302 - Içel
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gazipasa"
+is_city = yes
+
+#Province Culture
+culture = cilician
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAR
+controller = KAR
+add_core = KAR
+
+#Claimants
+add_core = CIL
+add_core = CYP			#King Leo V of Cilicia was a Lusignan, and this title of Cilicia went to Cyprus, as would have the land if not for Mamluk influence. Giving a core.
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = CIL controller = CIL add_core = CIL } # Cilicia territorial lands - By San Felipe
+1444.11.11 = { owner = KAR controller = KAR add_core = KAR } # Karaman territorial lands - By San Felipe

@@ -1,0 +1,61 @@
+#4489 - Hajipur
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hajipur"
+is_city = yes
+
+#Province Culture
+culture = maithili
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = glass
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Khalji rulers of Lakhnauti (Iwaz Khalji) - Bengal and Bihar - VU 2026-10-28)
+owner = BNG
+controller = BNG
+add_core = BNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_jains_or_burghers_effect = yes
+add_permanent_province_modifier = {
+	name = gangetic_plains_modifier
+	duration = -1
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = JNP
+	controller = JNP
+	add_core = JNP
+	remove_core = BNG
+}

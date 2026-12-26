@@ -1,0 +1,39 @@
+#DRP - Dorpat
+government = theocracy
+add_government_reform = church_of_baltics_bishopric_reform
+government_rank = 3 #Bishopric
+primary_culture = estonian # [VU fix] was prussian
+add_accepted_culture = estonian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 1834
+
+#History by DM
+1215.5.3 = {
+	# Ugaunia -- the Estonians of the Tartu country. Bishopric founded 1224.
+	# The undated block above is the 1444 truth and is restored below.
+	government = monarchy
+	add_government_reform = vu_unlocked_baltic_pagan_chiefdom_reform
+	government_rank = 1 #Lordship - a pagan tribal chiefdom
+	religion = baltic_pagan_reformed
+}
+
+1444.11.11 = {
+	# Restore the 1444 truth.
+	government = theocracy
+	add_government_reform = church_of_baltics_bishopric_reform
+	set_government_rank = 3
+	religion = catholic
+}
+
+1441.1.1 = {
+	monarch = {
+		name = "Bartholomäus Savijerwe"
+		birth_date = 1395.1.1
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}

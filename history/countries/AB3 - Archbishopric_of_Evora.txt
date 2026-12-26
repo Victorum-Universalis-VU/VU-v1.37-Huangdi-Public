@@ -1,0 +1,47 @@
+#AB3 - Archbishopric_of_Evora
+government = theocracy
+primary_culture = portugese
+religion = catholic
+#technology_group = western
+technology_group = portuguese_tech_group
+unit_type = western
+capital = 4150 # Evora
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Sovereign independent ecclesiastical territory.
+    # Prince-Archbishoprics are strictly assigned to Marquisate/March level (Rank 5).
+    add_government_reform = church_of_portugal_archbishopric_reform
+    government_rank = 5 # Prince-Archbishopric Tier
+
+    historical_rival = BDH # Badajoz / Synced to your active database tag
+    historical_rival = CAS # Castile / Encroaching eastern dynastic threat to Portuguese regional spacing
+    historical_friend = POR # Portugal / Core protective crown anchor and defensive ally
+
+    monarch = {
+        name = "Soeiro"
+        monarch_name = "Soeiro I"
+        dynasty = "Rodrigues"
+        birth_date = 1170.1.1
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    # No redundant reform or rank entries needed as they carry over from 1215.
+    historical_rival = CAS # Castile
+    historical_friend = POR # Portugal
+
+    # Active historical Bishop of Évora in November 1444: Vasco Perdigão
+    monarch = {
+        name = "Vasco"
+        monarch_name = "Vasco I"
+        dynasty = "Perdigão"
+        birth_date = 1395.1.1
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+}

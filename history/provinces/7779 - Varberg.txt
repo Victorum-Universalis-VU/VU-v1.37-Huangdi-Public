@@ -1,0 +1,41 @@
+#7779 - Varberg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Varberg"
+is_city = yes
+
+#Province Culture
+culture = danish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HLL
+controller = HLL
+add_core = HLL
+
+#Claimants
+add_core = SKN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1440.1.1 = { owner = DAN controller = DAN add_core = DAN } # Danish territorial lands - By San Felipe

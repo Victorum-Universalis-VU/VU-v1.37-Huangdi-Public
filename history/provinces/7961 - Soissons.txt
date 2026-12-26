@@ -1,0 +1,41 @@
+#7961 - Soissons
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Soissons"
+is_city = yes
+
+#Province Culture
+culture = cosmopolitan_french
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = COU			#Also under St. Pol, id est TRN, but this is a complicated situation of de jure vassals in one feudal holding but indepedent in another, so calling it France with estate. That is probably as close as we're going to get to reality.
+controller = COU
+add_core = COU
+
+#Claimants
+add_core = CHP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = FRA controller = FRA add_core = FRA } # Part of the Royal French Domain - By San Felipe

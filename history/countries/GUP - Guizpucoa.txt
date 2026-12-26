@@ -1,0 +1,71 @@
+#GUP - Guizpucoa
+government = monarchy
+primary_culture = basque
+add_accepted_culture = castillian
+religion = catholic
+#technology_group = western
+technology_group = spanish_tech_group
+unit_type = western
+capital = 8016 #Guizpucoa
+
+#Global Diplomatic Defaults
+historical_friend = CAS # Castile / Core crown protector and sovereign dynastic ally
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent seigneurial lordship
+    # of Gipuzkoa, operating under your Lordship standard (Rank 1).
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 # Lordship Tier
+
+    historical_rival = NAV # Navarre / Traditional regional border competitor contesting highland passes
+    historical_rival = ENG # Kingdom of England / Encroaching Gascon-Aquitaine maritime threat to the north
+
+    monarch = {
+        name = "Lope"
+        monarch_name = "Lope I"
+        dynasty = "de Haro" # High-noble lineage heavily influential across the Basque and Castilian borderlands
+        birth_date = 1170.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable frontier captain securing the strategic Pyrenean coastal gaps and passes
+    }
+
+    # Heir slot left completely empty at the 1215 threshold to guarantee no future birth paradox.
+
+    leader = {
+        name = "Cantabrian Sea Captain"
+        type = admiral
+        manuever = 4 # Superb operational navigation through tricky Basque coastal bays and rocky gulfs
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Heavily consolidated under the Crown of Castile as an
+    # autonomous, privileged frontier territory governed by its noble brotherhood assemblies (Hermandades).
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = NAV # Navarre / Continuous intense border and trade custom toll disputes
+
+    monarch = {
+        name = "Juan"
+        monarch_name = "Juan II" # Juan II of Castile ruling the Basque dependencies directly
+        dynasty = "Trastámara"
+        birth_date = 1405.3.6
+        adm = 3
+        dip = 4 # Shrewd high-stakes negotiator deeply active within volatile Iberian court politics
+        mil = 3
+    }
+    heir = {
+        name = "Enrique"
+        monarch_name = "Enrique IV"
+        dynasty = "Trastámara"
+        birth_date = 1425.1.5
+        claim = 95
+        adm = 2
+        dip = 3
+        mil = 3
+    }
+}

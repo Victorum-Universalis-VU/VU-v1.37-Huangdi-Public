@@ -1,0 +1,33 @@
+#SUK - Sukhothai
+government = monarchy
+add_government_reform = mandala_reform
+government_rank = 7 #High_Kingdom
+primary_culture = central_thai
+religion = buddhism
+technology_group = chinese
+capital = 601	# Sukhothai
+
+#History by DM
+1419.1.1 = {
+	monarch = {
+		name = "Thammaracha IV"
+		dynasty = "Phra Ruang"
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+}
+
+1437.1.1 = {
+	heir = {
+		name = "Trailok"
+		monarch_name = "Trailok"
+		dynasty = "Suphannaphum"
+		birth_date = 1431.1.1
+		death_date = 1488.1.1
+		claim = 95
+		adm = 6
+		dip = 3
+		mil = 3
+	}
+}

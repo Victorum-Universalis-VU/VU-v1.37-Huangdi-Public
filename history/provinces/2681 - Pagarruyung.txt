@@ -1,0 +1,41 @@
+#2681 - Pagarruyung
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pagarruyung"
+is_city = yes
+
+#Province Culture
+culture = sumatran
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Srivijaya (Malayu-Jambi and Dharmasraya), lord of the Strait of Malacca - VU 2026-10-28)
+owner = SVJ
+controller = SVJ
+add_core = SVJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of maritime South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = PGR
+	controller = PGR
+	add_core = PGR
+	remove_core = SVJ
+}

@@ -1,0 +1,68 @@
+#AC3 - Acre
+government = monarchy
+primary_culture = cosmopolitan_french
+religion = catholic
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+capital = 1855 #Acre
+national_focus = DIP
+
+#History by DM
+1201.1.1 = { #Constant Levantine naval warfare and border friction with the Egyptian outposts
+    historical_rival = MAM #Mamluk / Ayyubid Egypt Base Tag
+}
+
+1212.5.15 = { #Friction with neighboring local lordships over coastal trade hegemony
+    historical_rival = T3P #County of Tripoli
+}
+
+1215.5.3 = {
+    # Applying line 22 from your master sheet (Independent Marcher Barony)
+    add_government_reform = vu_unlocked_christian_crusader_principality_reform #VU 2026-10-16: Acre is Jerusalem's royal capital in 1215 - AC3 is a claim/releasable only (Modus); independent-tier reform if ever released
+    government_rank = 7 #Principality - Acre
+
+    #Active 1215 Timeline Diplomatic Links
+    #The powerhouse base at Acre coordinates the central defense of the Kingdom
+    historical_friend = KOJ #Kingdom of Jerusalem Tag / Synced to your active database tag
+    historical_rival = MAM
+
+    #Ruler: John of Ibelin, Lord of Beirut and Guardian of the Realm (The "Old Lord of Beirut")
+    monarch = {
+        name = "John I"
+        dynasty = "Ibelin"
+        birth_date = 1177.1.1
+        adm = 5 #Brilliant legal mind who compiled the legendary Assizes of Jerusalem
+        dip = 4 #Masterful diplomat who effectively led the baronial opposition against imperial overreach
+        mil = 4 #Veteran military commander who heavily reinforced the southern coastal ramparts
+    }
+    add_ruler_personality = vu_legendary_statesman_personality
+
+    #Queen Consort: Melisende of Arsur (Lady of Ibelin)
+    queen = {
+        country_of_origin = KOJ #---INTEGRATED MECHANICAL ORIGIN TOKEN (Jerusalem/Levant)---
+        name = "Melisende"
+        dynasty = "Arsur"
+        birth_date = 1188.1.1
+        death_date = 1236.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Balian of Ibelin (Eldest son, future Constable of Jerusalem and Lord of Beirut)
+    heir = {
+        name = "Balian"
+        monarch_name = "Balian I"
+        dynasty = "Ibelin"
+        birth_date = 1208.1.1
+        death_date = 1247.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 4 #Capable tactical commander who later defended the baronial rights against the Hohenstaufens
+    }
+    add_heir_personality = vu_defender_personality
+}
+

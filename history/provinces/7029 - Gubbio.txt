@@ -1,0 +1,44 @@
+#7029 - Gubbio
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gubbio"
+is_city = yes
+
+#Province Culture
+culture = umbrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = glass # majolica
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GUB
+controller = GUB
+add_core = GUB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 4
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe
+1384.1.1 = {
+	owner = URB
+	controller = URB
+	add_core = URB
+} 
+1444.11.11 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe

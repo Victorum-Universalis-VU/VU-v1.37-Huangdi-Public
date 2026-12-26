@@ -1,0 +1,38 @@
+#3275 - Jura
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Taigh na Creige"
+is_city = yes
+
+#Province Culture
+culture = gallgaidheil
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MDD
+controller = MDD
+add_core = MDD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MDD controller = MDD add_core = MDD } # The MacDonald territory - By San Felipe

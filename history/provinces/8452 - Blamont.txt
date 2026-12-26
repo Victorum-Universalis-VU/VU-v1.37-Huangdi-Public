@@ -1,0 +1,38 @@
+#8452 - Blâmont
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Blâmont"
+is_city = yes
+
+#Province Culture
+culture = alsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = zinc
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BMN
+controller = BMN
+add_core = BMN 
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 2
+
+#Resources
+latent_trade_goods = {
+	coal
+}

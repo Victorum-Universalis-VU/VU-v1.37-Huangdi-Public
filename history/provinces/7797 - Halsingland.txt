@@ -1,0 +1,41 @@
+#7797 - Halsingland
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hudiksvall" #Technically merged from Hudik & Vallen. Not sure why Bollnäs was picked as it was nowhere near as important historically.
+is_city = yes
+
+#Province Culture
+culture = swedish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = GHL
+owner = GHL
+controller = GHL
+
+#Claimants
+add_core = NRB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1440.1.1 = { owner = SWE controller = SWE add_core = SWE } # Swedish territorial lands - By San Felipe

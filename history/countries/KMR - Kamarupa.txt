@@ -1,0 +1,20 @@
+#KMR - Kamarupa
+#VU 2026-10-28: India 1215 tag
+government = monarchy
+add_government_reform = nayankara_reform
+government_rank = 6
+primary_culture = assamese
+religion = hinduism
+technology_group = indian
+capital = 2042
+
+#Raja Prithu of Kamarupa, defeated and killed by Iltutmish's son Nasiruddin Mahmud in 1228 - often identified with the Kamarupa king who destroyed Bakhtiyar Khalji's Tibet expedition (1206). Identification and dates: VERIFY.
+1205.1.1 = {
+	monarch = {
+		name = "Prithu"
+		dynasty = "Kamarupa"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

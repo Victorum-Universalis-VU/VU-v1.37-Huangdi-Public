@@ -1,0 +1,36 @@
+#7728 - Prijedor
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dubica"
+is_city = yes
+
+#Province Culture
+culture = croatian
+
+#Province Religion
+religion = bogomilist_new	#was catholic, regions of Bosnia and Hum were last places of Bogomilist heresy until Ottoman conquest
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CRO
+controller = CRO
+add_core = CRO
+
+#Claimants
+add_core = CSN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 

@@ -1,0 +1,45 @@
+#191 - Nevers
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nevers"
+is_city = yes
+
+#Province Culture
+culture = burgundian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NEV
+controller = NEV
+add_core = NEV
+
+#Claimants
+add_core = FDB
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

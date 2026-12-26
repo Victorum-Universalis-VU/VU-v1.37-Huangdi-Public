@@ -1,0 +1,32 @@
+# VU ages without their own sound: reuse vanilla age stingers until VU has its own.
+# Without these, the upsound of these age windows in interface/ages_view.gui points at nothing.
+sound = {
+	name = age_of_feudalism
+	file = "age_of_discovery.wav"
+}
+sound = {
+	name = age_of_death
+	file = "age_of_reformation.wav"
+}
+
+#Sounds of the Ages by SF, moved in from the retired submod
+sound = {
+	name = SAN_age_of_discovery
+	file = "SAN_age_of_discovery.wav"
+}
+sound = {
+	name = SAN_age_of_reformation
+	file = "SAN_age_of_reformation.wav"
+}
+sound = {
+	name = SAN_age_of_absolutism
+	file = "SAN_age_of_absolutism.wav"
+}
+sound = {
+	name = SAN_age_of_revolutions
+	file = "SAN_age_of_revolutions.wav"
+}
+sound = {
+	name = SAN_age_of_change
+	file = "SAN_age_of_change.wav"
+}

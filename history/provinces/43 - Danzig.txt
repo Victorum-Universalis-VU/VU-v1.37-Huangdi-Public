@@ -1,0 +1,76 @@
+#43 - Danzig
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Danzig"
+is_city = yes
+
+#Province Culture
+culture = kashubian_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth		#was grain. Grain could be reasonable as end point of grain trade flowing down Vistula but Danzig was trade powerhouse of the Baltic so cloth is more important
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POL
+controller = POL
+add_core = POL
+
+#Claimants
+add_core = PML
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 9			#Trading powerhouse, but also one of the largest 5 cities in Christian Europe outside of France and Italy for much of the period
+base_production = 10
+base_manpower = 8
+
+#Commerce
+center_of_trade = 4
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = vistula_estuary_modifier
+    duration = -1
+}
+
+#Monuments
+add_permanent_province_modifier = {
+    name = vu_kornhaus_der_hansa
+    duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_4
+    duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PML controller = PML add_core = PML }
+1294.12.25 = { owner = POL controller = POL add_core = POL }
+
+1444.11.11 = {
+	owner = TEU
+	controller = TEU
+	add_core = TEU
+	
+	#Claimants
+	add_core = DNZ
+	remove_core = POL
+	culture = prussian
+}

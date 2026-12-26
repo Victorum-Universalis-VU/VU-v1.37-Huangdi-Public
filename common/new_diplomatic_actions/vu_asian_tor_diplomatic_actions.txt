@@ -1,0 +1,78 @@
+# VU ToR: actions that move an existing vanilla subject onto vu_asian_tributary_state or
+# vu_hindu_samanta (2026-12). Same pattern as vu_invite_vassal_to_become_a_beylik.
+
+vu_invite_tributary_to_become_asian_tributary = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_invite_tributary_to_become_asian_tributary_alert_tooltip
+	is_visible = {
+		FROM = {
+			is_subject_of = ROOT
+			is_subject_of_type = tributary_state
+		}
+		can_create_subject_type = {
+			subject = FROM
+			subject_type = vu_asian_tributary_state
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = { FROM = { liberty_desire = 50 } }
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = { NOT = { liberty_desire = 50 } }
+			}
+		}
+	}
+	on_accept = {
+		create_subject = {
+			subject_type = vu_asian_tributary_state
+			subject = FROM
+		}
+		vu_colour_refresh = yes
+	}
+	ai_will_do = {
+		always = no # As the beylik action: AI not taught yet
+	}
+}
+
+vu_invite_vassal_to_become_a_samanta = {
+	category = influence
+	alert_index = 6
+	alert_tooltip = vu_invite_vassal_to_become_a_samanta_alert_tooltip
+	is_visible = {
+		NOT = { FROM = { is_subject_of_type = vu_self_governing_city_subject } }
+		FROM = {
+			is_subject_of = ROOT
+			OR = {
+				is_subject_of_type = vassal
+				is_subject_of_type = client_vassal
+			}
+			government = monarchy
+		}
+		can_create_subject_type = {
+			subject = FROM
+			subject_type = vu_hindu_samanta
+		}
+	}
+	is_allowed = {
+		if = {
+			limit = { FROM = { liberty_desire = 50 } }
+			custom_trigger_tooltip = {
+				tooltip = FROM_IS_REBELLIOUS_TT
+				FROM = { NOT = { liberty_desire = 50 } }
+			}
+		}
+	}
+	on_accept = {
+		create_subject = {
+			subject_type = vu_hindu_samanta
+			subject = FROM
+		}
+		vu_colour_refresh = yes
+		vu_notify_peerage_elevation = yes
+	}
+	ai_will_do = {
+		always = no
+	}
+}

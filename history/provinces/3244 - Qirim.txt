@@ -1,0 +1,49 @@
+#3244 - Qirim
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Eski Qirim"
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = seafood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ULA
+controller = ULA
+add_core = ULA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5
+base_manpower = 6
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Triggered Modifiers
+add_province_triggered_modifier = vu_crimea_eco
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = CRI
+	controller = CRI
+	add_core = CRI
+	remove_core = ULA
+	culture = crimean
+} # VU revert to 1444 -

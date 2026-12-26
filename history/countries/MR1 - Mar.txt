@@ -1,0 +1,37 @@
+#MR1 - Earldom (Mormaerdom) of Mar
+government = monarchy
+add_government_reform = vu_celtic_earldom_reform
+government_rank = 4 #Earldom (Mormaerdom of Mar)
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+religion = catholic
+technology_group = western
+unit_type = western
+capital = 251 #Mar (Aberdeen / Kildrummy)
+
+#History by DM
+1215.5.3 = {
+	# Duncan (Donnchadh), Earl of Mar - one of the ancient Celtic mormaerdoms of Scotland,
+	# centred on Strathdon (Kildrummy). An earldom subject of the Kingdom of Scotland.
+	historical_friend = SCO
+
+	monarch = {
+		name = "Duncan"
+		monarch_name = "Duncan I"
+		dynasty = "of Mar"
+		birth_date = 1170.1.1
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+	heir = {
+		name = "William"
+		monarch_name = "William I"
+		dynasty = "of Mar"
+		birth_date = 1200.1.1
+		claim = 100
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+}

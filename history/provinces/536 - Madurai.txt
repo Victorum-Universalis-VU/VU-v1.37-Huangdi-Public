@@ -1,0 +1,60 @@
+#536 - Madurai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Madurai"
+is_city = yes
+
+#Province Culture
+culture = tamil
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = silk
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Pandyas of Madurai - VU 2026-10-28)
+owner = PND
+controller = PND
+add_core = PND
+
+#Claimants
+add_core = PDK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 8
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+#Effects
+add_brahmins_or_church_effect = yes
+add_local_autonomy = 25
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	add_core = MAD
+	add_core = VIJ
+	remove_core = PDK
+	owner = VIJ
+	controller = VIJ
+	remove_core = PND	# VU 2026-12: 1444 owner fix (Vijayanagara land in 1444)
+}

@@ -1,0 +1,40 @@
+#2261 - Kala
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Isaq"
+
+#Province Culture
+culture = bozo 
+
+#Province Religion
+religion = maa_ngala #Fetishism
+
+#Province Trade Goods
+trade_goods = fish #river fisheries
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JNN
+controller = JNN
+add_core = JNN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 9
+base_production = 9
+base_manpower = 4 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 40
+native_ferocity = 4
+native_hostileness = 9

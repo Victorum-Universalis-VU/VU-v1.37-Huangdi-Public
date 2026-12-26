@@ -1,0 +1,84 @@
+#CHP - Champagne
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 186	# Reims
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Subject county under the direct suzerainty of the French Crown Domain
+    # Matches 'vu_eue_county_reform' (Subject County / Rank 4)
+    historical_rival = BUR # Duchy of Burgundy / Competitive southern feudal powerhouse neighbor
+    historical_rival = FLD # County of Flanders / Major northern commercial textile competitor
+    historical_friend = FRA # Kingdom of France / Strong Capetian sovereign overlord and royal dynastic bond
+
+    monarch = {
+        name = "Thibaut"
+        monarch_name = "Thibaut IV"
+        dynasty = "de Blois"
+        birth_date = 1201.5.30
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Blanche"
+        dynasty = "of Navarre"
+        birth_date = 1177.1.1
+        death_date = 1229.3.12
+        claim = 100
+        female = yes
+        adm = 4
+        dip = 3
+        mil = 2
+    }
+    leader = {
+        name = "Thibaut de Blois"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 Alignment: Restored French appanage boundary line under the Valois Crown orbit
+    historical_rival = BUR # Duchy of Burgundy / Encroaching eastern threat claiming borderlands
+    historical_rival = ENG # Kingdom of England / Hardline focus to expel remaining Anglo-Burgundian forces
+    historical_friend = FRA # Kingdom of France / Deep strategic integration with the Valois crown core
+
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean IV"
+        dynasty = "de Valois"
+        birth_date = 1405.3.12
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Louis"
+        monarch_name = "Louis I"
+        dynasty = "de Valois"
+        birth_date = 1423.7.3
+        death_date = 1483.8.30
+        claim = 95
+        adm = 5
+        dip = 4
+        mil = 4
+    }
+    leader = {
+        name = "Marne Pass Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

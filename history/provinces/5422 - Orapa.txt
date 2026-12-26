@@ -1,0 +1,44 @@
+#5422 - Orapa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Orapa" 
+
+#Province Culture
+culture = gui_culture
+
+#Province Religion
+religion = okuruuo 
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GUI
+controller = GUI
+add_core = GUI
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 4
+native_ferocity = 7
+native_hostileness = 3

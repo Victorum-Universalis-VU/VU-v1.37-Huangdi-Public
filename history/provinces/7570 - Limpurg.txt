@@ -1,0 +1,36 @@
+#7570 - Limpurg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Limpurg"
+is_city = yes
+
+#Province Culture
+culture = bavarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth	#fustians
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LMP
+controller = LMP
+add_core = LMP
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1

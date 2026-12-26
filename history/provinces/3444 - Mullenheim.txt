@@ -1,0 +1,43 @@
+#3444 - Mullenheim
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mullenheim"
+is_city = yes
+
+#Province Culture
+culture = alsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MUH
+controller = MUH
+add_core = MUH 
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = RPL controller = RPL add_core = RPL }

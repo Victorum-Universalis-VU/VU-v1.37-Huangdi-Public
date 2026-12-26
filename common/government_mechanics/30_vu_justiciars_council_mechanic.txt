@@ -1,0 +1,95 @@
+#VU - The Justiciar's Council of the Lordship of Ireland (Darth Modus, 2026-10-14). Modelled on the
+# Council of Nobles (27_, Bohemia) and the Baronial Council (29_vu_baronial_council_mechanic.txt, England).
+# Granted by vu_irish_justiciars_council_reform (vu_parliament_reforms.txt) - the Lordship's tier-2 reform
+# in 1215, replaced by the Parliament of Ireland via the decision "Summon the Knights of the Shires" (1297-1493).
+# Until Edward I the colony's assembly was a council of bishops, abbots and lay peers summoned by the
+# Justiciar. He accounted at the Dublin Exchequer for Ireland's taxes and aids and kept the royal
+# castles from them (Oxford agreement, 1220), dealt with the Gaelic kings beyond the colony, and called
+# out the tenants by knight service - who stood outside the council - as the Crown's feudal host.
+# The mechanic accrues "Justiciar's Authority"; spending it convenes the council: a 10-year session
+# modifier + a meeting event. AI never uses it (ai_chance factor 0).
+
+vu_justiciars_council_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 24 #VU 2026-10-30: own frame (Modus's art: Irish harp - Justiciar's Council) - was 22 = Bohemian Council of Nobles
+
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		vu_justiciars_authority = {
+			max = 100
+			base_monthly_growth = 0.25
+			scaled_modifier = {
+				modifier = {
+					legitimacy = 0.5
+					nobles_loyalty_modifier = 0.05
+					church_loyalty_modifier = 0.05
+				}
+			}
+		}
+	}
+
+	interactions = {
+		vu_justiciars_council_exchequer_interaction = {
+			icon = GFX_vu_justiciars_council_adm_button
+			cost_type = vu_justiciars_authority
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_justiciars_council_exchequer_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_justiciars_council_exchequer_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_justiciars_council.1
+					tooltip = vu_justiciars_council_exchequer_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_justiciars_council_kings_interaction = {
+			icon = GFX_vu_justiciars_council_dip_button
+			cost_type = vu_justiciars_authority
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_justiciars_council_kings_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_justiciars_council_kings_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_justiciars_council.2
+					tooltip = vu_justiciars_council_kings_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_justiciars_council_service_interaction = {
+			icon = GFX_vu_justiciars_council_mil_button
+			cost_type = vu_justiciars_authority
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_justiciars_council_service_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_justiciars_council_service_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_justiciars_council.3
+					tooltip = vu_justiciars_council_service_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+	}
+}

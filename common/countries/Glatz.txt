@@ -1,0 +1,57 @@
+#GLZ - Glatz
+
+graphical_culture = westerngfx
+
+color = { 132  104  158 }
+
+historical_idea_groups = {
+	defensive_ideas
+	trade_ideas
+	administrative_ideas
+	economic_ideas
+	innovativeness_ideas
+	quality_ideas
+	offensive_ideas
+	diplomatic_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Heinrich #0" = 60
+	"Konrad #0" = 40
+	"Johann #0" = 40
+	"Hynek #0" = 30
+	"Nikolaus #0" = 30
+	"Friedrich #0" = 30
+	"Wenzel #0" = 30
+	"Georg #0" = 20
+	"Otto #0" = 20
+	"Bernhard #0" = 20
+	"Albrecht #0" = 20
+	"Peter #0" = 20
+	"Dietrich #0" = 15
+	"Kaspar #0" = 15
+	"Ulrich #0" = 15
+	"Hedwig #0" = -10
+	"Agnes #0" = -10
+}
+
+leader_names = {
+	"von Glatz" "von Wartenberg" "z Lichtenburka" "von Donin" "von Schellendorf" "von Pannwitz" "von Reichenbach" "von Mosch" "von Stillfried" "von Tschischwitz"
+}
+
+ship_names = {
+	"Glatz" "Neisse" "Habelschwerdt" "Reinerz" "Landeck" "Mittelwalde" "Wartha" "Heuscheuer" "Reichenbach" "Stillfried"
+}
+
+army_names = {
+	"Armee von $PROVINCE$"
+}
+fleet_names = {
+	"Flotte von $PROVINCE$"
+}

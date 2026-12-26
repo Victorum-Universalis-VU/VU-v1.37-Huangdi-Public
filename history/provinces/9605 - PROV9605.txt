@@ -1,0 +1,24 @@
+# 9605 - PROV9605
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4485; reverts to Sphinxy's 1444 data below.
+
+owner = JML
+controller = JML
+add_core = JML
+culture = nepali
+religion = hinduism
+capital = ""
+trade_goods = iron
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 4
+is_city = yes
+
+1444.11.11 = {
+	owner = IKK
+	controller = IKK
+	add_core = IKK
+	remove_core = JML
+	culture = gurung
+	religion = tantra
+} # VU revert to 1444 (Sphinxy China)

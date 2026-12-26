@@ -1,0 +1,91 @@
+#KIE - Kiev
+government = monarchy
+#technology_group = western
+technology_group = russian_tech_group
+unit_type = eastern
+religion = orthodox
+primary_culture = ruthenian
+capital = 280 #Kiev
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Kiev stands as the historic, highly prestigious center of
+    # the Rurikid world, functioning as a fully sovereign Grand Principality.
+    # Instantiating line 23 from your master reference matrix:
+    add_government_reform = vu_unlocked_eue_principality_reform
+    government_rank = 7 # Principality Tier
+
+    historical_rival = GAL # Galicia-Volhynia / Persistent western competitor contesting the grand princely throne
+    historical_rival = VLD # Suzdal-Vladimir / Direct northeast Rurikid rival power block fighting for supremacy
+    historical_friend = CHR # Chernigov / Traditional local southern Rurikid defensive ally
+
+    monarch = {
+        name = "Mstislav"
+        monarch_name = "Mstislav III"
+        dynasty = "Rurikovich"
+        birth_date = 1156.1.1
+        adm = 4 # Capable manager who heavily expanded the city's ecclesiastical infrastructure and defenses
+        dip = 4 # Masterful diplomat who successfully brokered the grand coalition against the Cumans
+        mil = 4 # Hardened commander who famously led the core vanguard forces at the Battle of the Kalka River
+    }
+    heir = {
+        name = "Vsevolod"
+        monarch_name = "Vsevolod I"
+        dynasty = "Rurikovich"
+        birth_date = 1182.1.1
+        death_date = 1246.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Mstislav Romanovich"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 # Fearsome shock tactician seasoned by extensive Rus frontier campaigns
+        siege = 3
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Kiev is no longer an independent Grand Principality.
+    # It has been absorbed into the Grand Duchy of Lithuania, ruled as a highly formalized subject
+    # appanage principality under the Olgerdovich / Jagiellon lines.
+    # Instantiating your precise request matching line 24 from your master reference matrix:
+    add_government_reform = vu_eue_principality_reform
+    set_government_rank = 7 # Principality Tier
+
+    historical_rival = CRI # Crimea / Existential Sunni Tatar raider threat pressing its southern borders
+    historical_friend = LIT # Lithuania / Direct sovereign overlord and grand protector block
+
+    monarch = {
+        name = "Aleksandras"
+        monarch_name = "Olelko I"
+        dynasty = "Olgerdovich"
+        birth_date = 1395.1.1
+        adm = 5 # Masterful administrative developer who completely restored Kiev's regional codes and courts
+        dip = 4 # Shrewd court diplomat deeply embedded in the high Lithuanian grand ducal councils
+        mil = 4 # Capable marcher general who heavily modernized the wooden frontier hill bastions
+    }
+    heir = {
+        name = "Semen"
+        monarch_name = "Semen I"
+        dynasty = "Olgerdovich"
+        birth_date = 1420.1.1
+        death_date = 1470.1.1
+        claim = 95
+        adm = 4
+        dip = 4
+        mil = 4
+    }
+    leader = {
+        name = "Olelko of Kiev"
+        type = general
+        manuever = 4 # Superb operational navigation through local river wetlands and open steppe borders
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

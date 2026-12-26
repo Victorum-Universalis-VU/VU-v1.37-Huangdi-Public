@@ -1,0 +1,36 @@
+#2831 - Tiahuanoco
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tiahuanoco"
+is_city = yes
+
+#Province Culture
+culture = aimara
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = potato
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PCJ
+controller = PCJ
+add_core = PCJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 6
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2

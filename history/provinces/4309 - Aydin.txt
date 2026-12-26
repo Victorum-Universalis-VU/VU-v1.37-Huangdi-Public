@@ -1,0 +1,42 @@
+#4309 - Tire	#was Aydin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tire"
+is_city = yes
+
+#Province Culture
+culture = greek				#Greeks were majority around coastline back then
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUR
+controller = TUR
+add_core = TUR
+
+#Claimants
+add_core = AYD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = NIC controller = NIC add_core = NIC } # Nicean territorial lands - By San Felipe
+1444.11.11 = { owner = TUR controller = TUR add_core = TUR add_core = BYZ } # Turkish territorial lands - By San Felipe

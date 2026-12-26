@@ -1,0 +1,91 @@
+#DAU - Dauphine
+government = monarchy
+technology_group = french_tech_group
+unit_type = western
+religion = catholic
+primary_culture = occitain
+capital = 204 # Grenoble
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent principality under the House of Albon.
+    add_government_reform = vu_unlocked_eue_duchy_reform
+    government_rank = 6 # Duchy Tier
+    historical_rival = SAV # Savoy / Existential Alpine frontier rival contesting borders and tolls
+    historical_rival = PRO # Provence / Competitive southern Occitan power block
+    historical_friend = FRA # Kingdom of France / Strategic dynastic ally and protective anchor
+    monarch = {
+        name = "André"
+        monarch_name = "Guigues VI"
+        dynasty = "d'Albon"
+        birth_date = 1184.1.1
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    # Heir slot is left blank for the 1215 bookmark to prevent future birth date crash loops.
+    leader = {
+        name = "Dauphine Alpine Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1225.1.1 = {
+    # TIMELINE SEPARATION PASS: Instantiating the birth of the legitimate male heir.
+    # The engine seamlessly introduces him to the national ledger at this exact date.
+    heir = {
+        name = "Guigues"
+        monarch_name = "Guigues VII"
+        dynasty = "d'Albon"
+        birth_date = 1225.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Premium autonomous subject appanage under the French Crown.
+    add_government_reform = vu_eue_duchy_reform
+    set_government_rank = 6 # Duchy Tier
+
+    historical_rival = SAV # Savoy / Continuous intense Franco-Alpine border disputes
+    historical_friend = FRA # Kingdom of France / Core royal Valois crown anchor and direct sovereign overlord
+
+    monarch = {
+        name = "Louis"
+        monarch_name = "Louis XI"
+        dynasty = "Valois"
+        birth_date = 1423.7.3
+        adm = 5
+        dip = 5
+        mil = 3
+    }
+}
+
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Following the Treaty of Romans, Dauphiné has been fully
+    # integrated as a premium, highly autonomous subject appanage under the French Crown.
+    # Instantiating line 17 of your master reference matrix:
+    add_government_reform = vu_eue_duchy_reform
+    set_government_rank = 6 # Duchy Tier
+
+    historical_rival = SAV # Savoy / Continuous intense Franco-Alpine border disputes
+    historical_friend = FRA # Kingdom of France / Core royal Valois crown anchor and direct sovereign overlord
+
+    monarch = {
+        name = "Louis"
+        monarch_name = "Louis XI" # The future 'Universal Spider' ruling as Dauphin of Dauphiné directly
+        dynasty = "Valois"
+        birth_date = 1423.7.3
+        adm = 5 # Brilliant, ruthless administrative organizer who modernized state networks and registries
+        dip = 5 # Masterful high-stakes negotiator pulling complex anti-Burgundian diplomatic loops
+        mil = 3
+    }
+}

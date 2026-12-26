@@ -1,0 +1,38 @@
+#5663 - Kozelsk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kozelsk"
+is_city = yes
+
+#Province Culture
+culture = ryazanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SPK			#As far as I can tell? Oka was really a huge, complicated mess at this point. More properly, it SEEMS that Kozelsk was acquired by Vladimir the Bold in 1408 and APPEARS to have been held as a PU principality until 1445, but anyone reading this who knows better is encouraged to correct me.
+controller = SPK
+add_core = SPK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 1 
+
+#Resources
+latent_trade_goods = {
+	coal
+}

@@ -1,0 +1,33 @@
+#798 - Nsoyo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nsoyo"
+is_city = yes
+
+#Province Culture
+culture = mbundu
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NDO
+controller = NDO
+add_core = NDO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 2 

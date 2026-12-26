@@ -1,0 +1,48 @@
+#NPT - Northampton (Commercial Borough / "County Corporate")
+government = republic
+add_government_reform = vu_rep_borough_reform
+government_rank = 4 #County Corporate
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was midlander (accents are province modifiers now)
+capital = 8126 #Northampton
+
+#History by DM
+1215.5.3 = {
+	historical_friend = ENG #Kingdom of England - royal charter grantor and sovereign link
+
+	#Ruler: Mayor of the borough of Northampton (chartered market & wool town on the Nene)
+	monarch = {
+		name = "William"
+		monarch_name = "William I"
+		dynasty = "Chamberlain"
+		birth_date = 1170.1.1
+		adm = 4 #Capable urban administrator of the market liberties
+		dip = 3 #Negotiated trading privileges from the crown
+		mil = 2
+	}
+	#Consort: mechanical null for the oligarchic merchant-borough block
+	queen = {
+		country_of_origin = NPT
+		name = "Isabel"
+		dynasty = "Merchant Guild"
+		birth_date = 1180.1.1
+		death_date = 1240.1.1
+		female = yes
+		adm = 2
+		dip = 2
+		mil = 1
+	}
+	heir = {
+		name = "Richard"
+		monarch_name = "Richard I"
+		dynasty = "Draper"
+		birth_date = 1195.1.1
+		death_date = 1250.1.1
+		claim = 100
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}

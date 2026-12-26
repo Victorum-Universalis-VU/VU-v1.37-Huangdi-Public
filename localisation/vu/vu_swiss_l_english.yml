@@ -1,0 +1,54 @@
+﻿l_english:
+
+ #################################################################
+ # THE OLD SWISS CONFEDERACY - VU original
+ #################################################################
+
+ # --- 1218: the last Zahringen ---
+ vu_swiss.1.t: "The Last of the Zähringen"
+ vu_swiss.1.d: "Berthold V is dead, with no heir, and there was never going to be one.\n\nHe was offered the crown of the Romans twice and turned it down twice, on the grounds that a duke who owns his own mountains does not need a king's headaches. He founded §YBern§! on a bend of the Aare in 1191 and walled it because he could see what it would be worth. His father founded §YFribourg§!. He held the Rectorate of Burgundy, the imperial advocacy over Zürich, and more of these valleys than anyone before him.\n\nNow he is dead and the duchy simply stops. The lands go to his sisters' husbands, Kyburg and Urach, and the title goes nowhere, because there is no one to hold it.\n\nBern and Zürich were held of the Zähringen and of nobody else, and now there is nobody above them at all. They are §Yfree imperial cities§!, answerable only to an Emperor who is in Sicily with other problems.\n\nThe Habsburgs will notice the gap, and so will everyone else. Whatever grows in it will be very hard to dig out."
+ vu_swiss.1.a: "There is no heir. There has never been an heir. Let it end."
+
+ # --- 1231 / 1240: Reichsfreiheit ---
+ vu_swiss.2.t: "The Charter of Uri"
+ vu_swiss.2.d: "It is one sheet of parchment and it changes everything.\n\nThe King has granted Uri §YReichsfreiheit§!, imperial immediacy. No count, no duke, no bailiff and no advocate stands between the valley and the Emperor, and the Emperor is a long way away and means to stay there.\n\nWe did not win this. We were §Ygiven§! it, and we know why. The Gotthard pass has just been opened, the Schöllenen gorge bridged and the road cut, and Uri sits at the northern end of the shortest route from Germany to Italy. The King would rather deal with a valley of herdsmen who owe him everything than with a Habsburg count who owes him nothing and sits on his road.\n\nSo we are free because we are useful. It is not a noble reason, but it is a §Ydurable§! one."
+ vu_swiss.2.a: "The pass is worth more to the King than we are to the Habsburgs."
+
+ vu_swiss.3.t: "The Charter of Schwyz"
+ vu_swiss.3.d: "The same charter, from a different Emperor, for the same reason.\n\nFrederick II has granted Schwyz imperial immediacy. He did it while excommunicated, while at war with the Pope, and while badly in need of anyone in the Alps who is not a Habsburg.\n\nThe Habsburgs are furious. They have held the advocacy over this valley for a century and have been written out of it with a stroke of the imperial pen, and there is nothing they can do, because the Emperor did it.\n\nThey will spend the next two hundred and fifty years not forgetting it.\n\nThis valley has perhaps fifteen hundred fighting men, no city, no cathedral and no coin of its own, and one day it will give its name to the whole country."
+ vu_swiss.3.a: "The same charter, and the same reason, and the same signature."
+
+ # --- 1291: the Everlasting League ---
+ vu_swiss.4.t: "The Everlasting League"
+ vu_swiss.4.d: "Rudolf of Habsburg died on the fifteenth of July. He was King of the Romans, the first of his house to be anything at all, and he spent thirty years quietly buying, marrying and inheriting his way into every valley he could reach.\n\nHe has been dead three weeks.\n\nThe men of §YUri§!, §YSchwyz§! and §YUnterwalden§! have met, sworn and put it in writing. They will help one another with counsel and aid, with body and goods, inside the valleys and out, against anyone who does them violence. They will accept no judge who bought his office and no judge from outside their own valleys. And the oath is §Yeverlasting§!.\n\nIt does not name the Habsburgs. It does not need to, because everyone who signs it knows who it is about, and so does every Habsburg who reads it.\n\nIt is not a declaration of independence, and it is not a nation. It is three valleys of cowherds agreeing, in careful Latin, that a lord who comes for one of them comes for all of them.\n\nIt will hold for seven hundred years."
+ vu_swiss.4.a: "Rudolf is dead. Swear it now, before they choose another one."
+ vu_swiss.4.b: "Each valley for itself. It has worked so far."
+
+ # --- 1315: Morgarten ---
+ vu_swiss.5.t: "Morgarten"
+ vu_swiss.5.d: "Duke Leopold brought the flower of Austrian chivalry up the shore of the Ägerisee in November, on a road with a lake on one side and a mountain on the other, to teach some peasants a lesson.\n\nThey were waiting above him. They had spent a fortnight building a wall of tree trunks and stones, and they let the column get well into the defile before they cut the ropes.\n\nA knight on a horse in a narrow place under a hillside is not a soldier, he is an expensive target. They rolled rocks and trunks down onto the packed column until it stopped being one, then came down after it with §Yhalberds§!, a farm tool with a hook made for pulling a man off his horse. They killed them in the mud between the mountain and the water, and the ones who ran into the lake drowned in their armour.\n\nLeopold got out. The chroniclers say he came back to Winterthur half dead with fright.\n\nEurope has just been shown something it will refuse to believe for another two hundred years: infantry that cannot be flanked, on ground of its own choosing, can beat any cavalry in the world."
+ vu_swiss.5.a: "Let them come up the lake road. Let them all come up the lake road."
+
+ # --- 1386: Sempach ---
+ vu_swiss.6.t: "Sempach"
+ vu_swiss.6.d: "This time they got off their horses.\n\nLeopold III had learned the lesson of Morgarten. He kept his columns out of the defiles and brought his knights to Sempach on foot, in full plate, behind a hedge of levelled lances. On flat ground that is about the hardest thing there is to attack, and for a while it held. The Confederates died on the lance points and could not get in.\n\nBut it was a hot July afternoon, and the men inside the plate had been standing in it for hours, and the halberds began to find the gaps.\n\nWhen the line broke it broke completely. §YLeopold III, Duke of Austria, died in the field§!. He was not captured or ransomed, he was killed in a hayfield by farmers, and six hundred of his nobles died around him.\n\nAfter Morgarten the Habsburgs came back. After Sempach they stopped coming.\n\nOther princes have been watching, and they will pay good money for men who can do this. For the next two hundred years the best infantry in Europe will be Swiss, and it will be for hire."
+ vu_swiss.6.a: "A duke of Austria is dead in a hayfield. Let it be understood."
+
+ #################################################################
+ # Modifiers
+ #################################################################
+
+ vu_free_imperial_city: "Free Imperial City"
+ desc_vu_free_imperial_city: "The Zähringen are extinct, and there is now nobody above us at all — nobody but an Emperor who is in Sicily and has other problems."
+
+ vu_reichsfreiheit: "Reichsfreiheit"
+ desc_vu_reichsfreiheit: "Imperial immediacy. No count, no duke, no bailiff, no advocate — the valley answers to the Emperor and to nobody in between, and the Emperor is a long way away. We are free because we are useful. That is not a noble reason; it is a durable one."
+
+ vu_the_everlasting_league: "The Everlasting League"
+ desc_vu_the_everlasting_league: "Help one another with counsel and with aid, with body and with goods, within the valleys and without, against any and all who do them violence. It does not name the Habsburgs. It does not have to."
+
+ vu_morgarten: "Morgarten"
+ desc_vu_morgarten: "Infantry who cannot be flanked, on ground they chose, will destroy any cavalry in the world. Europe will refuse to believe this for another two hundred years."
+
+ vu_sempach: "Sempach"
+ desc_vu_sempach: "A Duke of Austria died in a hayfield, killed by farmers, with six hundred of his nobility around him. After Morgarten they came back. After Sempach, they stop coming back."

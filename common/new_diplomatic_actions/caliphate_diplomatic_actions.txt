@@ -1,0 +1,675 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CALIPHATE DIPLOMATIC ACTIONS
+#==========================================================
+# Written for VU v1.37.* by Darth Modus
+# Replaces the old vu_abbasid_diplomatic_actions framework.
+# All ME event hooks, broken variable blocks, and nested-if
+# chains have been removed or rewritten from scratch.
+#==========================================================
+
+# ACTION 1: Denounce a Rival Caliph Claimant
+# Costs 50 DIP. Cooldown: 10 years.
+# Visible only against same-religion enemies of the Caliph.
+vu_caliphate_denounce = {
+    category = subsidies
+    require_acceptance = no
+
+    is_visible = {
+        vu_is_ToR_caliphate = yes
+        FROM = {
+            is_enemy = ROOT
+            religion = ROOT
+            vu_is_ToR_caliphate = no
+        }
+    }
+
+    is_allowed = {
+        dip_power = 50
+        custom_trigger_tooltip = {
+            tooltip = vu_caliphate_denounce_cooldown_tt
+            OR = {
+                NOT = { has_country_flag = vu_caliphate_denounced_recently }
+                had_country_flag = {
+                    flag = vu_caliphate_denounced_recently
+                    days = 3650
+                }
+            }
+        }
+    }
+
+    on_accept = {
+        add_dip_power = -50
+        set_country_flag = vu_caliphate_denounced_recently
+        add_power_projection = {
+            type = forced_to_denounce_rival
+            amount = 10
+        }
+        FROM = {
+            add_country_modifier = {
+                name = Abbasid_got_denounced
+                duration = 3650
+            }
+            add_opinion = {
+                who = ROOT
+                modifier = abbasid_denounced_us
+            }
+            every_neighbor_country = {
+                limit = { religion = ROOT }
+                add_opinion = {
+                    who = PREV
+                    modifier = abbasid_got_denounced_by_caliph_opinion
+                }
+            }
+        }
+    }
+
+    ai_will_do = {
+        always = yes
+    }
+}
+
+#==========================================================
+
+# ACTION 2: Call Jihad
+# Costs 100 DIP. Cooldown: 25 years.
+# Grants a Caliph Jihad CB against an infidel nation.
+vu_caliphate_call_jihad = {
+    category = subsidies
+    require_acceptance = no
+
+    is_visible = {
+        vu_is_ToR_caliphate = yes
+        FROM = {
+            NOT = { religion_group = ROOT }
+        }
+    }
+
+    is_allowed = {
+        dip_power = 100
+        custom_trigger_tooltip = {
+            tooltip = vu_caliphate_call_jihad_cooldown_tt
+            OR = {
+                NOT = { has_country_flag = vu_caliphate_jihad_called_recently }
+                had_country_flag = {
+                    flag = vu_caliphate_jihad_called_recently
+                    days = 9125
+                }
+            }
+        }
+    }
+
+    on_accept = {
+        add_dip_power = -100
+        set_country_flag = vu_caliphate_jihad_called_recently
+        add_casus_belli = {
+            target = FROM
+            type = vu_cb_caliphate_jihad
+            months = 60
+        }
+        FROM = {
+            add_opinion = {
+                who = ROOT
+                modifier = abbasid_called_jihad_on_us
+            }
+        }
+    }
+
+    ai_will_do = {
+        FROM = { is_neighbor_of = ROOT }
+        OR = {
+            ai_attitude = { who = FROM attitude = attitude_hostile }
+            ai_attitude = { who = FROM attitude = attitude_rivalry }
+        }
+    }
+}
+
+#==========================================================
+
+# ACTION 3: Grant Caliphal Praise
+# Cooldown: 5 years. Boosts mutual trust and FROM's opinion.
+# Historical: Caliphs used public endorsement as political currency.
+vu_caliphate_give_praise = {
+    category = subsidies
+    require_acceptance = no
+
+    is_visible = {
+        vu_is_ToR_caliphate = yes
+        FROM = {
+            religion = ROOT
+        }
+    }
+
+    is_allowed = {
+        custom_trigger_tooltip = {
+            tooltip = vu_caliphate_give_praise_cooldown_tt
+            OR = {
+                NOT = { has_country_flag = vu_caliphate_praised_recently }
+                had_country_flag = {
+                    flag = vu_caliphate_praised_recently
+                    days = 1825
+                }
+            }
+        }
+    }
+
+    on_accept = {
+        set_country_flag = vu_caliphate_praised_recently
+        add_trust = {
+            who = FROM
+            value = 5
+            mutual = yes
+        }
+        FROM = {
+            add_opinion = {
+                who = ROOT
+                modifier = abbasid_praised_us
+            }
+        }
+    }
+
+    ai_will_do = {
+        FROM = { alliance_with = ROOT }
+    }
+}
+
+#==========================================================
+
+# ACTION 4: Recruit Foreign Scholar
+# Cooldown: 20 years. Draws a discounted advisor from FROM.
+# Cost reduction scales with FROM's opinion and innovativeness.
+# A-Historical Route: If FROM has heretical theology, the scholar
+# may bring dangerous ideas into the court (chance of unrest).
+vu_caliphate_recruit_scholar = {
+    category = subsidies
+    require_acceptance = no
+
+    is_visible = {
+        vu_is_ToR_caliphate = yes
+        FROM = {
+            religion = ROOT
+        }
+    }
+
+    is_allowed = {
+        custom_trigger_tooltip = {
+            tooltip = vu_caliphate_recruit_scholar_cooldown_tt
+            OR = {
+                NOT = { has_country_flag = vu_caliphate_recruited_scholar_recently }
+                had_country_flag = {
+                    flag = vu_caliphate_recruited_scholar_recently
+                    days = 7300
+                }
+            }
+        }
+    }
+
+    on_accept = {
+        set_country_flag = vu_caliphate_recruited_scholar_recently
+        # Calculate opinion-based reduction (capped at 30% for 150 opinion)
+        set_variable = { which = vu_scholar_reduction value = 0 }
+        if = {
+            limit = { FROM = { has_opinion = { who = ROOT value = 25 } } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        if = {
+            limit = { FROM = { has_opinion = { who = ROOT value = 50 } } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        if = {
+            limit = { FROM = { has_opinion = { who = ROOT value = 75 } } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        if = {
+            limit = { FROM = { has_opinion = { who = ROOT value = 100 } } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        if = {
+            limit = { FROM = { has_opinion = { who = ROOT value = 125 } } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        if = {
+            limit = { FROM = { has_opinion = { who = ROOT value = 150 } } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        # Add innovativeness-based reduction (capped at 25% for 50 innovativeness)
+        if = {
+            limit = { FROM = { innovativeness = 10 } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        if = {
+            limit = { FROM = { innovativeness = 20 } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        if = {
+            limit = { FROM = { innovativeness = 30 } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        if = {
+            limit = { FROM = { innovativeness = 40 } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        if = {
+            limit = { FROM = { innovativeness = 50 } }
+            change_variable = { which = vu_scholar_reduction value = 5 }
+        }
+        # Apply: a country modifier granting advisor cost reduction
+        # Duration scales with relationship quality (base 1825 = 5 years)
+        add_country_modifier = {
+            name = vu_caliphate_scholar_in_residence
+            duration = 1825
+        }
+        # A-historical route: heretical school risk
+        if = {
+            limit = {
+                FROM = {
+                    NOT = {
+                        religious_school = {
+                            group = muslim
+                            school = shafi_school
+                        }
+                    }
+                    NOT = {
+                        religious_school = {
+                            group = muslim
+                            school = hanafi_school
+                        }
+                    }
+                }
+            }
+            random = {
+                chance = 25
+                add_country_modifier = {
+                    name = vu_caliphate_heterodox_ideas
+                    duration = 730
+                }
+            }
+        }
+        set_variable = { which = vu_scholar_reduction value = 0 }
+    }
+
+    ai_will_do = {
+        OR = {
+            FROM = {
+                has_opinion = { who = ROOT value = 100 }
+                innovativeness = 25
+            }
+        }
+        FROM = { alliance_with = ROOT }
+    }
+}
+
+#==========================================================
+
+# ACTION 5: Defend the Faith — Send Military Aid
+# Costs 50 MIL. Cooldown: 30 years.
+# FROM must share the Caliph's religion and be at war with infidels.
+vu_caliphate_defend_faith = {
+    category = subsidies
+    require_acceptance = no
+
+    is_visible = {
+        vu_is_ToR_caliphate = yes
+    }
+
+    is_allowed = {
+        FROM = {
+            religion = ROOT
+            at_war_with_religious_enemy = yes
+        }
+        mil_power = 50
+        custom_trigger_tooltip = {
+            tooltip = vu_caliphate_defend_faith_cooldown_tt
+            OR = {
+                NOT = { has_country_flag = vu_caliphate_aid_sent_recently }
+                had_country_flag = {
+                    flag = vu_caliphate_aid_sent_recently
+                    days = 10950
+                }
+            }
+        }
+    }
+
+    on_accept = {
+        add_mil_power = -50
+        set_country_flag = vu_caliphate_aid_sent_recently
+        FROM = {
+            add_opinion = {
+                who = ROOT
+                modifier = ABA_supported_us
+            }
+            add_country_modifier = {
+                name = ABA_help_from_caliph
+                duration = 5475
+            }
+        }
+    }
+
+    ai_will_do = {
+        FROM = { NOT = { is_rival = ROOT } }
+        mil_power = 500
+        FROM = { alliance_with = ROOT }
+    }
+}
+
+#==========================================================
+
+# ACTION 6: Collect the Zakat
+# Requires acceptance. Cooldown: 10 years.
+# FROM pays half their yearly income; receives Stability in return.
+# Historical: Zakat was an obligatory religious alms-tax.
+vu_caliphate_collect_zakat = {
+    category = subsidies
+    require_acceptance = yes
+
+    is_visible = {
+        vu_is_ToR_caliphate = yes
+        FROM = {
+            vu_is_ToR_caliphate = no
+        }
+    }
+
+    is_allowed = {
+        FROM = {
+            religion = ROOT
+            years_of_income = 0.5
+        }
+        custom_trigger_tooltip = {
+            tooltip = vu_caliphate_collect_zakat_cooldown_tt
+            OR = {
+                NOT = { has_country_flag = vu_caliphate_zakat_collected_recently }
+                had_country_flag = {
+                    flag = vu_caliphate_zakat_collected_recently
+                    days = 3650
+                }
+            }
+        }
+    }
+
+    on_accept = {
+        set_country_flag = vu_caliphate_zakat_collected_recently
+        FROM = {
+            add_stability = 1
+        }
+        # Transfer half of FROM's yearly income to ROOT in increments
+        export_to_variable = {
+            which = vu_zakat_pool
+            value = years_of_income
+            who = FROM
+        }
+        multiply_variable = {
+            which = vu_zakat_pool
+            value = 0.5
+        }
+        while = {
+            limit = {
+                check_variable = { which = vu_zakat_pool value = 10 }
+            }
+            ROOT = { add_treasury = 10 }
+            FROM = { add_treasury = -10 }
+            change_variable = { which = vu_zakat_pool value = -10 }
+        }
+        while = {
+            limit = {
+                check_variable = { which = vu_zakat_pool value = 1 }
+            }
+            ROOT = { add_treasury = 1 }
+            FROM = { add_treasury = -1 }
+            change_variable = { which = vu_zakat_pool value = -1 }
+        }
+        while = {
+            limit = {
+                check_variable = { which = vu_zakat_pool value = 0.1 }
+            }
+            ROOT = { add_treasury = 0.1 }
+            FROM = { add_treasury = -0.1 }
+            change_variable = { which = vu_zakat_pool value = -0.1 }
+        }
+        set_variable = { which = vu_zakat_pool value = 0 }
+    }
+
+    ai_acceptance = {
+        add_entry = {
+            name = TRUST
+            set_variable = { which = ai_value value = 0 }
+            export_to_variable = {
+                variable_name = ai_value
+                value = trust
+                who = FROM
+                with = ROOT
+            }
+            subtract_variable = { which = ai_value value = 50 }
+            multiply_variable = { which = ai_value value = 0.4 }
+        }
+        add_entry = {
+            name = OPINION
+            set_variable = { which = ai_value value = 0 }
+            export_to_variable = {
+                variable_name = ai_value
+                value = opinion
+                who = FROM
+                with = ROOT
+            }
+            multiply_variable = { which = ai_value value = 0.2 }
+        }
+        add_entry = {
+            name = DIPLO_IS_RIVAL
+            limit = {
+                FROM = {
+                    ai_attitude = {
+                        who = ROOT
+                        attitude = attitude_rivalry
+                    }
+                }
+            }
+            set_variable = { which = ai_value value = -1000 }
+        }
+        add_entry = {
+            name = DIPLO_REP
+            set_variable = { which = ai_value value = 0 }
+            export_to_variable = {
+                variable_name = ai_value
+                value = trigger_value:diplomatic_reputation
+            }
+            multiply_variable = { which = ai_value value = 2 }
+        }
+        add_entry = {
+            name = STABILITY_PENALTY
+            set_variable = { which = ai_value value = 0 }
+            export_to_variable = {
+                variable_name = ai_value
+                value = stability
+                who = FROM
+                with = ROOT
+            }
+            multiply_variable = { which = ai_value value = -25 }
+        }
+    }
+
+    ai_will_do = {
+        FROM = { NOT = { is_rival = ROOT } }
+    }
+}
+
+#==========================================================
+
+# ACTION 7: Ransom the Caliph
+# Requires acceptance. Visible only when ROOT holds the Caliph prisoner
+# (flag set by the abbasid capture scripted effect).
+# FROM pays ROOT one year of income; the Caliph moves to FROM's capital.
+# Historical: After the Mongol sack of Baghdad, Sunni powers competed
+# to house the Abbasid shadow-caliph for legitimacy.
+# A-Historical Route: A non-Abbasid or Shia power may attempt to install
+# their own puppet claimant if they purchase the Caliph.
+vu_caliphate_ransom_caliph = {
+    category = subsidies
+    require_acceptance = yes
+
+    is_visible = {
+        has_country_flag = vu_caliphate_ransom_active
+    }
+
+    is_allowed = {
+        FROM = {
+            religion = sunni
+            is_at_war = no
+            is_subject = no
+        }
+        custom_trigger_tooltip = {
+            tooltip = vu_caliphate_ransom_cooldown_tt
+            OR = {
+                NOT = { has_country_flag = vu_caliphate_ransomed_recently }
+                had_country_flag = {
+                    flag = vu_caliphate_ransomed_recently
+                    days = 3650
+                }
+            }
+        }
+    }
+
+    on_accept = {
+        # Guard: resolve only once, while ROOT still holds the captured Caliph.
+        # Stops multiple simultaneous offers from each paying out (one Caliph = one ransom).
+        if = {
+            limit = { has_country_flag = vu_caliphate_ransom_active }
+            clr_country_flag = vu_caliphate_ransom_active
+            set_country_flag = vu_caliphate_ransomed_recently
+        # Transfer one year of FROM's income to ROOT
+        export_to_variable = {
+            which = vu_ransom_payment
+            value = years_of_income
+            who = FROM
+        }
+        while = {
+            limit = {
+                check_variable = { which = vu_ransom_payment value = 10 }
+            }
+            ROOT = { add_treasury = 10 }
+            FROM = { add_treasury = -10 }
+            change_variable = { which = vu_ransom_payment value = -10 }
+        }
+        while = {
+            limit = {
+                check_variable = { which = vu_ransom_payment value = 1 }
+            }
+            ROOT = { add_treasury = 1 }
+            FROM = { add_treasury = -1 }
+            change_variable = { which = vu_ransom_payment value = -1 }
+        }
+        while = {
+            limit = {
+                check_variable = { which = vu_ransom_payment value = 0.1 }
+            }
+            ROOT = { add_treasury = 0.1 }
+            FROM = { add_treasury = -0.1 }
+            change_variable = { which = vu_ransom_payment value = -0.1 }
+        }
+        set_variable = { which = vu_ransom_payment value = 0 }
+        # Move the Caliph to FROM's capital
+        FROM = {
+            capital_scope = {
+                save_global_event_target_as = Caliph_province
+                vu_caliphate_set_province = yes
+            }
+            add_legitimacy = 10
+            add_prestige = 10
+            add_country_modifier = {
+                name = ABA_supremacy_over_the_caliph
+                duration = 3650
+            }
+        }
+        ROOT = {
+            add_prestige = -10
+        }
+        # A-historical: Shia or heterodox powers installing a puppet
+        if = {
+            limit = {
+                FROM = {
+                    NOT = { religion = sunni }
+                }
+            }
+            FROM = {
+                add_country_modifier = {
+                    name = vu_caliphate_puppet_caliph
+                    duration = 3650
+                }
+            }
+        }
+        } # end ransom-active guard
+    }
+
+    ai_acceptance = {
+        add_entry = {
+            name = TRUST
+            set_variable = { which = ai_value value = 0 }
+            export_to_variable = {
+                variable_name = ai_value
+                value = trust
+                who = FROM
+                with = ROOT
+            }
+            subtract_variable = { which = ai_value value = 50 }
+            multiply_variable = { which = ai_value value = 2 }
+        }
+        add_entry = {
+            name = OPINION
+            set_variable = { which = ai_value value = 0 }
+            export_to_variable = {
+                variable_name = ai_value
+                value = opinion
+                who = FROM
+                with = ROOT
+            }
+            multiply_variable = { which = ai_value value = 0.25 }
+        }
+        add_entry = {
+            name = DIPLO_IS_RIVAL
+            limit = {
+                FROM = {
+                    ai_attitude = {
+                        who = ROOT
+                        attitude = attitude_rivalry
+                    }
+                }
+            }
+            set_variable = { which = ai_value value = -1000 }
+        }
+        add_entry = {
+            name = MAJOR_POWER_WANTS_CALIPH
+            limit = {
+                FROM = {
+                    total_development = 300
+                    OR = {
+                        ai_attitude = { who = ROOT attitude = attitude_friendly }
+                        ai_attitude = { who = ROOT attitude = attitude_neutral }
+                    }
+                }
+            }
+            set_variable = { which = ai_value value = 50 }
+        }
+        add_entry = {
+            name = PRESTIGE_SEEKER
+            limit = {
+                FROM = {
+                    prestige = -25
+                    NOT = { prestige = 25 }
+                }
+            }
+            set_variable = { which = ai_value value = 30 }
+        }
+    }
+
+    ai_will_do = {
+        FROM = {
+            OR = {
+                alliance_with = ROOT
+                AND = {
+                    total_development = 300
+                    OR = {
+                        ai_attitude = { who = ROOT attitude = attitude_friendly }
+                        ai_attitude = { who = ROOT attitude = attitude_neutral }
+                    }
+                }
+            }
+        }
+    }
+}

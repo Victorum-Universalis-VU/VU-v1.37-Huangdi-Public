@@ -1,0 +1,47 @@
+#399 - Suhar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Suhar"
+is_city = yes
+
+#Province Culture
+culture = omani_culture
+
+#Province Religion
+religion = ibadi
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MUS
+controller = MUS
+add_core = MUS
+
+#Claimants
+add_core = OMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 5
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}

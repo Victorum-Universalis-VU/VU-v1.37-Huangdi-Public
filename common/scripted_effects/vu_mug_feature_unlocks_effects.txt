@@ -1,0 +1,22 @@
+# Mughal feature-unlock ignition - VU / Darth Modus
+# Activates the built-but-unreachable Mughal mercenary companies + flagship modification by setting
+# the enable flags they gate on (all confirmed POSITIVE triggers). Set once per country
+# (sentinel-guarded). Called for the Mughals (tag = MUG) - see vu_mug_feature_unlocks_on_actions.txt.
+#
+# Sets: vu_mug_sowars_mercs   (vu_mug_sowars mercenary company - elite Mughal cavalry),
+#       vu_mug_allows_ahadis  (vu_mug_ahadis mercenary company - ahadi gentlemen-troopers),
+#       vu_mug_pride_of_fleet (vu_mug_pride_of_the_fleet flagship modification).
+#
+# NOT here: vu_mug_gurkhas - that merc was reading a dead flag of the same name; it now reads the
+#           existing mission-unlock flag MUG_unlock_gurkhas_flag (set by WoC_Mughal_Missions), so
+#           the gurkha merc stays mission-earned rather than handed out for free.
+
+vu_mug_grant_feature_unlocks = {
+	if = {
+		limit = { NOT = { has_country_flag = vu_mug_feature_unlocks_granted } }
+		set_country_flag = vu_mug_feature_unlocks_granted
+		set_country_flag = vu_mug_sowars_mercs
+		set_country_flag = vu_mug_allows_ahadis
+		set_country_flag = vu_mug_pride_of_fleet
+	}
+}

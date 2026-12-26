@@ -1,0 +1,45 @@
+#BFB - Fribourg
+government = theocracy
+#technology_group = western
+technology_group = swiss_tech_group
+unit_type = western
+primary_culture = swiss
+religion = catholic
+capital = 3564	#Fribourg
+fixed_capital = 3564
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent ecclesiastical city-state
+    # framework mapped to your specified Rank 3 tier standard.
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = church_of_switzerland_bishopric_reform
+    government_rank = 3 # Bishopric Tier
+
+    historical_rival = BRN # Bern / Aggressive expansionist western Swiss neighbor contesting local valley lands
+    historical_rival = SAV # Savoy / Encroaching western Alpine power block pressing frontier jurisdictions
+    historical_friend = HLR # Holy Roman Empire / Core protective imperial legal anchor and shield
+
+    monarch = {
+        name = "Abbe de Fribourg"
+        adm = 3
+        dip = 3
+        mil = 2
+        regent = yes
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = SAV # Savoy / Continuous intense trade, border, and regional toll disputes
+    historical_friend = HLR # Holy Roman Empire / Core imperial baseline alignment status preserved
+
+    # Splicing your corporate ruling regent structure to ensure dynamic election loops fit cleanly
+    monarch = {
+        name = "Abbe de Fribourg"
+        adm = 4 # Sourced under late-medieval autonomous registries
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}

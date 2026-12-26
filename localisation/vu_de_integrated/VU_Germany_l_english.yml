@@ -1,0 +1,75 @@
+﻿l_english:
+ # Missions:
+ 
+ GER_OWNS_GERMAN_PROVINCES_IN_NORTH_GERMANY: "All provinces in the §YNorth German region§! that are part of the §YGermanic§! culture group (except §YSwiss§!, §YAustrian§!, §YDutch§! and §YFlemish§!) are owned by §Y[Root.GetName]§!"
+ GER_OWNS_GERMAN_PROVINCES_IN_SOUTH_GERMANY: "All provinces in the §YSouth German region§! that are part of the §YGermanic§! culture group (except §YSwiss§!, §YAustrian§!, §YDutch§! and §YFlemish§!) are owned by §Y[Root.GetName]§!"
+ 
+ # Modifiers:
+ germany_grossdeutsche_loesung_modifier: "Großdeutsche Lösung"
+ germany_plundering_the_polders_modifier: "Around French Fortifications"
+ germany_revenge_for_fontenoy_modifier: "Fontenoy Avenged"
+ germany_reintegrating_the_french_province_modifier: "Enriching the French Lands"
+ germany_bolstering_the_german_economy_modifier: "Start of German Proto-Industrialization"
+ germany_preparing_high_seas_fleet_modifier: "The Hochseeflotte"
+ germany_the_deutsche_marine_modifier: "Terror of the Seas"
+ germany_manufakturen_programm_province_modifier: "Part of the Manufakturen-Programm"
+ germany_german_conscription_system_province_modifier: "Major Conscription Centers"
+ germany_maneuver_warfare_modifier: "Maneuver Warfare"
+ germany_modernization_of_tactics_modifier: "Modernization of German Tactics"
+ germany_new_infantry_doctrine_modifier: "Modern Infantry Doctrine"
+ germany_fate_of_the_polish_culture: "Angered by Forced Conversion"
+ germany_undoing_the_treaty_of_verdun_1: "Emperor of Carolingian Empire"
+ germany_undoing_the_treaty_of_verdun_2: "Nation Before Title"
+ germany_our_place_in_the_sun_modifier: "German Imperialism"
+ germany_deutsch_suedwestafrika_province_modifier: "German Colonial Policy"
+ germany_deutsch_ostafrika_modifier: "Colonial Empire"
+ germany_kaiser_wilhelms_land_province_modifier: "Musterkolonie"
+ germany_control_australian_trade_modifier: "Handelsmarine"
+ 
+ # Trade Modifiers:
+ germany_deutsch_kamerun_trade_modifier: "German Presence in Kamerun"
+ 
+ # Opinion Modifiers:
+ germany_undoing_the_treaty_of_verdun_opinion: "Claimed to be Successor of the Carolingian Empire"
+ germany_undoing_the_treaty_of_verdun_opinion_light: "Claimed to be Successor of the Carolingian Empire"
+ germany_undoing_the_treaty_of_verdun_opinion_positive: "Did not claim to be Successor of the Carolingian Empire"
+ 
+ # Events:
+ vu_Germany_Events.EVTNAME1: "The Kaiserreich"
+ vu_Germany_Events.EVTDESC1: "With the unification of every important German state, we can finally look to give representation to most of them. A change in our working government will be needed in order to achieve that. A more libertarian approach in fact."
+ vu_Germany_Events1.EVTOPT1: "Long live the Kaiserreich!"
+ vu_Germany_Events1.EVTOPT2: "Libertarian thoughts is not what [Root.GetName] needs."
+ vu_Germany_Events1.EVTOPT3: "The Fires of Revolution prevail! Long live the German Peasant Republic!"
+
+ vu_Germany_Events.EVTNAME2: "Fate of the Slavic Cultures"
+ vu_Germany_Events.EVTDESC2: "The Polish nation is defeated, and the fate of the Slavic peoples is in our hands."
+ vu_Germany_Events2.EVTOPT1: "Let them exist, they already have caused enough trouble."
+ vu_Germany_Events2.EVTOPT2: "No Slav shall be left alive!"
+ 
+ vu_Germany_Events.EVTNAME3: "Undoing the Treaty of Verdun"
+ vu_Germany_Events.EVTDESC3: "With the unification of Italy and France, we can at last proclaim ourselves as the uncontested Emperor of the Carolingian Empire. This, however, will not be taken brightly by other European states."
+ vu_Germany_Events3.EVTOPT1: "Emperor of Germany, France, and Italy! Successor of Charlemagne!"
+ vu_Germany_Events3.EVTOPT2: "We cannot risk a global conflict, which will likely not develop in our favor."
+ 
+ # Parliament:
+ 
+ desc_germany_fate_of_the_polish_culture: "Our policy toward Polish culture in the eastern borderlands will shape their long-term character."
+ desc_germany_undoing_the_treaty_of_verdun_1: "The first steps have been taken to undo the divisions imposed by the Treaty of Verdun."
+ desc_germany_undoing_the_treaty_of_verdun_2: "The Treaty of Verdun has been overturned, completing the reunification of the old Frankish heartland."
+ desc_germany_deutsch_suedwestafrika_province_modifier: "German South-West Africa is being developed as a colonial possession, with settlers and administrators establishing German institutions."
+ desc_germany_deutsch_ostafrika_modifier: "German East Africa is being transformed by colonial administration, with infrastructure, plantations, and a growing settler community."
+ desc_germany_reintegrating_the_french_province_modifier: "The French province is being reintegrated into our realm, with administration, law, and culture gradually reshaped."
+ desc_germany_our_place_in_the_sun_modifier: "Germany is asserting its rightful place among the great colonial powers, staking claims to territory and resources around the globe."
+ desc_germany_kaiser_wilhelms_land_province_modifier: "Kaiser-Wilhelmsland is being developed as a German colonial possession in the Pacific, securing our influence in the region."
+ desc_germany_control_australian_trade_modifier: "Germany is positioning itself to control Australian trade, establishing ports and commercial ties with this distant continent."
+ desc_germany_new_infantry_doctrine_modifier: "A new infantry doctrine is transforming the German army, combining firepower, discipline, and tactical flexibility."
+ desc_germany_grossdeutsche_loesung_modifier: "The Grossdeutsche solution unites all German-speaking peoples under a single banner, creating a powerful empire in central Europe."
+ desc_germany_plundering_the_polders_modifier: "German forces have plundered the rich polders of the Low Countries, seizing resources and punishing resistance."
+ desc_germany_revenge_for_fontenoy_modifier: "Germany's revenge for past defeats has been exacted at last, restoring national honour and demonstrating our military prowess."
+ desc_germany_german_conscription_system_province_modifier: "The German conscription system has been extended to this province, ensuring a steady supply of trained soldiers."
+ desc_germany_maneuver_warfare_modifier: "The German art of manoeuvre warfare, combining speed, concentration, and decisive strikes, is revolutionising military practice."
+ desc_germany_bolstering_the_german_economy_modifier: "A programme to bolster the German economy is bearing fruit, with industrial output, trade, and state revenues all rising."
+ desc_germany_preparing_high_seas_fleet_modifier: "The High Seas Fleet is being prepared, with new warships commissioned and crews trained to challenge for naval supremacy."
+ desc_germany_the_deutsche_marine_modifier: "The Deutsche Marine is growing into a formidable force, with modern warships and professional crews."
+ desc_germany_modernization_of_tactics_modifier: "German military tactics are being modernised, incorporating the latest developments in weapons, drill, and field organisation."
+ desc_germany_manufakturen_programm_province_modifier: "The Manufakturen Programme is industrialising this province, with new factories and workshops producing goods for the German market."

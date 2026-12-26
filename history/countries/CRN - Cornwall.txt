@@ -1,0 +1,121 @@
+#CRN - Cornwall
+government = monarchy
+add_government_reform = vu_unlocked_cornish_kernow_reform #VU 2026-10-15: own ladder
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_cornish_culture
+add_accepted_culture = english
+religion = catholic
+capital = 233 # Truro
+
+#History by DM
+1201.1.1 = { #Bitter privateering conflicts and tin mining trade disputes across the peninsula
+    historical_rival = EXE #Earldom / March of Exeter
+}
+
+1212.5.15 = { #Naval skirmishes and border enforcement over Severn trade hegemony
+    historical_rival = BCC #City-State of Bristol
+}
+
+1215.5.3 = {
+	add_government_reform = vu_cornish_cenedl_reform #VU 2026-10-15: Cornish ladder (Cenedl, ranks 1-5) - an English earldom in 1215 (Henry FitzCount); was vu_celtic_earldom_reform
+    #---NOTE: TANISTRY-CELTIC HYBRID IS CONFIGURED AS THE BASE REFORM AT THE TOP OF THE FILE---
+    government_rank = 4 #Earldom (VU 2026-10-15: was 7 Principality - anachronistic)
+
+    #Active 1215 Timeline Diplomatic Links
+    #Henry FitzCount maintains maritime security links with the Celtic lords across the water
+    historical_friend = MRG #Glamorgan March / South Wales
+
+    #Ruler: Henry FitzCount, Earl of Cornwall (High Sheriff and Warden of the Stannaries)
+    monarch = {
+        name = "Henry I"
+        dynasty = "FitzCount"
+        birth_date = 1170.1.1
+        adm = 4 #Shrewd economic manager who expanded control over the lucrative tin mines
+        dip = 3
+        mil = 4 #Loyal royal commander who fortified Launceston Castle against rebel barons
+    }
+
+    #Queen Consort: Beatrice de Valle (Injected placeholder using maternal family lineage)
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (Wessex/Cornwall Area)---
+        name = "Beatrice"
+        dynasty = "de Valle" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1182.1.1
+        death_date = 1238.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Reginald FitzCount (Custom successor lineage to maintain independent tag parsing)
+    heir = {
+        name = "Reginald"
+        monarch_name = "Reginald I"
+        dynasty = "FitzCount" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1202.1.1 #We have burger all - Prussia
+        death_date = 1242.1.1
+        claim = 100
+        adm = 3
+        dip = 2
+        mil = 4 #Capable tactical raider focused on privateering along the Atlantic shores
+    }
+}
+
+1380.1.1 = { #Creation of the formal Duchy / Strategic shift toward cross-channel naval projection
+    remove_historical_rival = BCC
+    historical_rival = FRA #Kingdom of France
+    historical_friend = EXE #Coordinated defense network with Exeter established
+}
+
+1392.1.1 = { #Autonomous Stannary Parliaments and Ducal law blocks codified
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 6 #Duchy / Autonomous March
+}
+
+1444.1.1 = {
+	add_government_reform = vu_cornish_kernow_reform #VU 2026-10-15: Cornish ladder (Kernow, ranks 6-8) - the Duchy of Cornwall (1337), English crown PU; was vu_eue_duchy_reform
+	government_rank = 6 #Duchy
+    #Active 1444 Timeline Rivalries and Alliances
+    historical_rival = FRA
+    historical_friend = EXE
+
+    #Ruler: Michael An Gof, Born leader of the Kernow March (Representing autonomous Celtic assembly)
+    monarch = {
+        name = "Michael I"
+        dynasty = "An Gof"
+        birth_date = 1410.1.1
+        adm = 4 #Aggressive defender of ancient Stannary rights and regional tax exemptions
+        dip = 2
+        mil = 4 #Charismatic folk commander capable of raising massive peasant levies
+    }
+
+    #Queen Consort: Meredydd of Cornwall
+    queen = {
+        country_of_origin = WLS #---INTEGRATED MECHANICAL ORIGIN TOKEN (Celtic Fringe/Wales)---
+        name = "Meredydd"
+        dynasty = "Glynd?r" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1418.1.1
+        death_date = 1475.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Thomas Flamank (Educated legal mind and future champion of Cornish liberties)
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "Flamank" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1431.1.1
+        death_date = 1497.6.27
+        claim = 90
+        adm = 4 #Brilliant legal strategist who fiercely rejected unfair royal taxation policies
+        dip = 3
+        mil = 3
+    }
+}

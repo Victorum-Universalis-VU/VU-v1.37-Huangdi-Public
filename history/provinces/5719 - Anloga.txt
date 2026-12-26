@@ -1,0 +1,37 @@
+#5719 - Anloga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Anloga"
+
+#Province Culture
+culture = ewe
+
+#Province Religion
+religion = akom #Fetishism
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Claimants
+add_core = ASH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3
+base_manpower = 2 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 60
+native_ferocity = 4
+native_hostileness = 9

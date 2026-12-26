@@ -1,0 +1,41 @@
+#TNC - Trencin
+government = monarchy
+primary_culture = slovak
+add_accepted_culture = hungarian
+religion = catholic
+technology_group = hungarian_tech_group
+unit_type = eastern
+capital = 4236 # Trencin
+
+#History by DM
+1215.1.1 = {
+	# The Vah valley stronghold of Trencin, seat of the Slovak nobility under the Hungarian crown.
+	add_government_reform = vu_eue_barony_reform
+	government_rank = 2 # Barony Tier
+
+	historical_rival = SPS # Spis / rival Upper Hungarian county across the Tatras
+	historical_rival = ADS # Andrassy / neighbouring Gemer barony
+	historical_friend = HUN # Hungary / sovereign crown
+
+	monarch = {
+		name = "Matus" # echoing Matus Cak, the Lord of the Vah and the Tatras
+		dynasty = "Cak"
+		birth_date = 1175.1.1
+		adm = 3
+		dip = 3
+		mil = 4 # Marcher lord holding the mountain passes of the Vah
+	}
+}
+
+1444.1.1 = {
+	historical_friend = HUN
+
+	monarch = {
+		name = "Stefan"
+		dynasty = "Zapolya"
+		birth_date = 1400.1.1
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+}

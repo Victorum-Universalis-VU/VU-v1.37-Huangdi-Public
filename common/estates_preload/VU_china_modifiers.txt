@@ -1,0 +1,345 @@
+#03_estate_modifiers
+
+estate_aristocracy = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_aristocracy_loyalty_modifier
+		trigger = {
+			has_estate = estate_aristocracy
+		}
+	}
+
+	modifier_definition = {
+		type = loyalty
+		key = aristocracy_loyalty_modifier
+		trigger = {
+			has_estate = estate_aristocracy
+		}
+	}
+	
+	modifier_definition = {
+		type = influence
+		key = aristocracy_influence_modifier
+		trigger = {
+			has_estate = estate_aristocracy
+		}
+	}
+
+	modifier_definition = {
+		type = influence
+		key = estate_aristocracy_influence_modifier
+		trigger = {
+			has_estate = estate_aristocracy
+		}
+	}
+	
+	modifier_definition = {
+		type = privileges
+		key = aristocracy_privilege_slots
+		trigger = {
+			has_estate = estate_aristocracy
+		}
+	}
+}
+
+estate_army_officers = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_army_officers_loyalty_modifier
+		trigger = {
+			has_estate = estate_army_officers
+		}
+	}
+	
+	modifier_definition = {
+		type = loyalty
+		key = army_officers_loyalty_modifier
+		trigger = {
+			has_estate = estate_army_officers
+		}
+	}
+
+	modifier_definition = {
+		type = influence
+		key = estate_army_officers_influence_modifier
+		trigger = {
+			has_estate = estate_army_officers
+		}
+	}
+	
+	modifier_definition = {
+		type = privileges
+		key = army_officers_privilege_slots
+		trigger = {
+			has_estate = estate_army_officers
+		}
+	}
+}
+
+estate_artisans = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_artisans_loyalty_modifier
+		trigger = {
+			has_estate = estate_artisans
+		}
+	}
+
+	modifier_definition = {
+		type = loyalty
+		key = artisans_loyalty_modifier
+		trigger = {
+			has_estate = estate_artisans
+		}
+	}
+	
+	modifier_definition = {
+		type = influence
+		key = artisans_influence_modifier
+		trigger = {
+			has_estate = estate_artisans
+		}
+	}
+
+	modifier_definition = {
+		type = influence
+		key = estate_artisans_influence_modifier
+		trigger = {
+			has_estate = estate_artisans
+		}
+	}
+	
+	modifier_definition = {
+		type = privileges
+		key = artisans_privilege_slots
+		trigger = {
+			has_estate = estate_artisans
+		}
+	}
+}
+
+estate_bureaucrats = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_bureaucrats_loyalty_modifier
+		trigger = {
+			has_estate = estate_bureaucrats 
+		}
+	}
+
+	modifier_definition = {
+		type = loyalty
+		key = bureaucrats_loyalty_modifier
+		trigger = {
+			has_estate = estate_bureaucrats
+		}
+	}
+	
+	modifier_definition = {
+		type = influence
+		key = bureaucrats_influence_modifier
+		trigger = {
+			has_estate = estate_bureaucrats
+		}
+	}
+
+	modifier_definition = {
+		type = influence
+		key = estate_bureaucrats_influence_modifier
+		trigger = {
+			has_estate = estate_bureaucrats
+		}
+	}
+	
+	modifier_definition = {
+		type = privileges
+		key = bureaucrats_privilege_slots
+		trigger = {
+			has_estate = estate_bureaucrats
+		}
+	}
+}
+
+estate_merchants = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_merchants_loyalty_modifier
+		trigger = {
+			has_estate = estate_merchants
+		}
+	}
+	
+	modifier_definition = {
+		type = loyalty
+		key = merchants_loyalty_modifier
+		trigger = {
+			has_estate = estate_merchants
+		}
+	}
+	
+	modifier_definition = {
+		type = influence
+		key = merchants_influence_modifier
+		trigger = {
+			has_estate = estate_merchants
+		}
+	}
+
+	modifier_definition = {
+		type = influence
+		key = estate_merchants_influence_modifier
+		trigger = {
+			has_estate = estate_merchants
+		}
+	}
+	
+	modifier_definition = {
+		type = privileges
+		key = merchants_privilege_slots
+		trigger = {
+			has_estate = estate_merchants
+		}
+	}
+}
+
+estate_peasantry = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_peasantry_loyalty_modifier
+		trigger = {
+			has_estate = estate_peasantry
+		}
+	}
+	
+	modifier_definition = {
+		type = loyalty
+		key = peasantry_loyalty_modifier
+		trigger = {
+			has_estate = estate_peasantry
+		}
+	}
+	
+	modifier_definition = {
+		type = influence
+		key = peasantry_influence_modifier
+		trigger = {
+			has_estate = estate_peasantry
+		}
+	}
+
+	modifier_definition = {
+		type = influence
+		key = estate_peasantry_influence_modifier
+		trigger = {
+			has_estate = estate_peasantry
+		}
+	}
+	
+	modifier_definition = {
+		type = privileges
+		key = peasantry_privilege_slots
+		trigger = {
+			has_estate = estate_peasantry
+		}
+	}
+}
+
+estate_temple = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_temple_loyalty_modifier
+		trigger = {
+			has_estate = estate_temple
+		}
+	}
+	
+	modifier_definition = {
+		type = loyalty
+		key = temple_loyalty_modifier
+		trigger = {
+			has_estate = estate_temple
+		}
+	}
+	
+	modifier_definition = {
+		type = influence
+		key = temple_influence_modifier
+		trigger = {
+			has_estate = estate_temple
+		}
+	}
+
+	modifier_definition = {
+		type = influence
+		key = estate_temple_influence_modifier
+		trigger = {
+			has_estate = estate_temple
+		}
+	}
+	
+	modifier_definition = {
+		type = privileges
+		key = temple_privilege_slots
+		trigger = {
+			has_estate = estate_temple
+		}
+	}
+}
+
+estate_korea_jeongbu = {
+	modifier_definition = {
+		type = loyalty
+		key = estate_korea_jeongbu_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_jeongbu
+		}
+	}
+	
+	modifier_definition = {
+		type = loyalty
+		key = korea_jeongbu_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_jeongbu
+		}
+	}
+
+	modifier_definition = {
+		type = influence
+		key = estate_korea_jeongbu_influence_modifier
+		trigger = {
+			has_estate = estate_korea_jeongbu
+		}
+	}
+	
+	modifier_definition = {
+		type = influence
+		key = korea_jeongbu_influence_modifier
+		trigger = {
+			has_estate = estate_korea_jeongbu
+		}
+	}
+	
+	modifier_definition = {
+		type = privileges
+		key = korea_jeongbu_privilege_slots
+		trigger = {
+			has_estate = estate_korea_jeongbu
+		}
+	}
+	
+	modifier_definition = {
+		type = loyalty
+		key = korea_jeongbu_exclusive_loyalty_modifier
+		trigger = {
+			has_estate = estate_korea_jeongbu
+		}
+	}
+	
+	modifier_definition = {
+		type = influence
+		key = korea_jeongbu_exclusive_influence_modifier
+		trigger = {
+			has_estate = estate_korea_jeongbu
+		}
+	}
+}

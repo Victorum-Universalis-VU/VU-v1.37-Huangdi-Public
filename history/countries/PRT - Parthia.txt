@@ -1,0 +1,50 @@
+#PRT - Parthia
+government = monarchy
+primary_culture = persian
+religion = zoroastrian
+technology_group = persian_tech_group
+unit_type = muslim
+capital = 437 #Ashgabat (Nisa)
+add_army_professionalism = 0.05
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initialising a high-prestige Restoration timeline
+    # for the Zoroastrian Empire. Deploying your premium Rank 9 Shahanshahdom matrix asset.
+    # Instantiating line 29 of your master reference matrix:
+    add_government_reform = vu_persian_shahenshahdom_reform
+    government_rank = 9 # Empire / Shahanshahdom Tier
+
+    historical_rival = K4W # Khwarazm / Aggressive eastern Persianate competitive superpower block contesting the Oxus
+    historical_rival = RUM # Sultanate of Rum / Anatolian rival competing for Middle Eastern dominance
+    historical_friend = SAS # Sasanian / Sibling Zoroastrian restoration network and strategic defensive shield
+
+    monarch = {
+        name = "Arsaces"
+        monarch_name = "Arsaces XXX"
+        dynasty = "Arsacis" # Revived classical Parthian imperial dynasty
+        birth_date = 1170.1.1
+        adm = 4
+        dip = 4
+        mil = 5 # Masterful military commander specialized in steppe-fringe warfare and heavy cavalry maneuvers
+    }
+    heir = {
+        name = "Mithridates"
+        monarch_name = "Mithridates VII"
+        dynasty = "Arsacis"
+        birth_date = 1198.1.1
+        death_date = 1260.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Arsaces Arsacis"
+        type = general
+        manuever = 5 # Exceptional operational movement through the rugged Iranian plateaus and Central Asian desert fringes
+        fire = 2
+        shock = 5 # Elite shock tactical commander utilizing devastating Parthian horse archer tactics and heavy cataphract arrays
+        siege = 2
+    }
+}

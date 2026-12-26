@@ -1,0 +1,26 @@
+﻿l_english:
+ #New VU 1.37.* Generic Merchantlist Republic by SF
+ vu_make_merchantlist_republic_desc: "@[From.GetTag] §Y[From.GetName]§! is made into a Repubblica Mercantile of @[Root.GetTag] §Y[Root.GetName]§!."
+ CB_ALLOWED_vu_make_merchantlist_republic: "Force Repubblica Mercantile"
+ PEACE_vu_make_merchantlist_republic: "$TAKERS$ Repubblica Mercantile"
+ #New VU 1.37.* Venetian Republic by SF
+ CB_ALLOWED_vu_make_venetian_republic: "Force Stato da Màr"
+ PEACE_vu_make_venetian_republic: "$TAKERS$ Stato da Màr"
+ #New VU 1.37.* Genoese Commercial Republic by SF & Prussia
+ CB_ALLOWED_vu_make_genoese_commercial_republic: "Force Stato do Mâ"
+ PEACE_vu_make_genoese_commercial_republic: "$TAKERS$ Stato do Mâ"
+ #New Mercenary companies
+ vu_merc_local_large_free_company: "Large Free Company"
+ vu_merc_local_cavalry_free_company: "Free Cavalry Company"
+ vu_merc_local_large_cavalry_free_company: "Large Free Cavalry Company"
+ vu_merc_local_small_siege_company: "Small Siege Company"
+ vu_merc_local_large_siege_company: "Large Siege Company"
+
+ # VU Middle Eastern Mercenary Companies
+ vu_merc_ottoman_janissaries: "Ottoman Janissaries"
+ vu_merc_sipahi: "Anatolian Sipahi"
+ vu_merc_mamluke_guard: "Mamluke Guard"
+ vu_merc_syrian_ghazi: "Syrian Ghazi Warriors"
+ vu_merc_mesopotamian_cavalry: "Mesopotamian Horse Archers"
+ vu_merc_timurid_ghulam: "Timurid Ghulam Cavalry"
+ vu_merc_timurid_war_elephants: "Timurid War Elephants"

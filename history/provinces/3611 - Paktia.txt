@@ -1,0 +1,42 @@
+#3611 - Paktia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gardez"
+is_city = yes
+
+#Province Culture
+culture = pashtun
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = rice		#related to traditional dish, made from rice
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = TIM
+add_core = AFS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 4
+base_manpower = 6
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AFG controller = AFG add_core = AFG }

@@ -1,0 +1,92 @@
+#MLL - Mologa
+government = monarchy
+#technology_group = western
+technology_group = russian_tech_group
+unit_type = eastern
+religion = orthodox
+primary_culture = muscovite
+capital = 4250
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this early threshold, the lands of Mologa along the upper
+    # Volga are completely integrated parts of the Grand Principality of Vladimir-Suzdal.
+    # It does not exist as an independent Rank 7 Principality yet.
+    # Re-tiering to line 2 of your master reference sheet (Independent Lordship / Minor Appanage):
+    add_government_reform = vu_unlocked_eue_lordship_reform
+    government_rank = 1 # Lordship / Minor Appanage Tier
+
+    historical_rival = NOV # Novgorod / Competitive northern merchant republic contesting local trade river tolls
+    historical_rival = RYA # Ryazan / Strategic southern Rurikid rival power block
+    historical_friend = VLD # Suzdal-Vladimir / Direct ancestral sovereign anchor and protector
+
+    monarch = {
+        name = "Konstantin"
+        monarch_name = "Konstantin I"
+        dynasty = "Rurikovich"
+        birth_date = 1186.5.18
+        adm = 4 # Capable administrator who distributed the upper Volga lands among his heirs
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Vsevolod"
+        monarch_name = "Vsevolod I"
+        dynasty = "Rurikovich"
+        birth_date = 1210.6.18
+        death_date = 1238.3.4
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 # Destined to fall fighting the Mongol vanguard at the Battle of the Sit River
+    }
+    leader = {
+        name = "Volga River Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through tricky Russian waterways and marshes
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Mologa operates as a formalized, distinct Rurikid appanage
+    # principality, holding onto its sovereign independence right before being absorbed by Muscovy.
+    # Instantiating line 23 from your master reference matrix as requested:
+    add_government_reform = vu_unlocked_eue_principality_reform
+    set_government_rank = 7 # Principality Tier
+
+    historical_rival = MOS # Muscovy / Aggressive southern expansionist powerhouse seeking annexation
+    historical_rival = TVE # Tver / Intense competitive regional Rurikid neighbor
+    historical_friend = NOV # Novgorod / Crucial economic partner balancing Muscovite pressure
+
+    monarch = {
+        name = "Ivan"
+        monarch_name = "Ivan I"
+        dynasty = "Molojsky"
+        birth_date = 1402.1.1
+        adm = 4 # Astute domestic lord who maintained state archives and collected local transit tolls
+        dip = 4 # Shrewd diplomat navigating the complex, volatile politics of the Russian appanages
+        mil = 3 # Relied on heavily fortified wooden ramparts and local boyar defensive shields
+    }
+    heir = {
+        name = "Dmitry"
+        monarch_name = "Dmitry I"
+        dynasty = "Molojsky"
+        birth_date = 1428.1.1
+        death_date = 1475.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4 # Trained extensively to lead elite Slavic vanguard horse archers in the field
+    }
+    leader = {
+        name = "Mologa Border Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

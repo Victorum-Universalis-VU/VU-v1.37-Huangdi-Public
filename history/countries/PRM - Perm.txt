@@ -1,0 +1,89 @@
+#PRM - Perm
+government = monarchy
+primary_culture = vu_komi
+religion = orthodox
+#technology_group = western
+technology_group = russian_tech_group
+unit_type = eastern
+capital = 1963	# Cherdyn
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Great Perm (Velikaya Perm) at this threshold operates as
+    # a highly autonomous tribal confederacy of the Komi-Permyak peoples, heavily paying fur
+    # tributes to Novgorod. Using the subject Lordship/Confederacy format from your master sheet:
+    add_government_reform = vu_eue_lordship_reform
+    government_rank = 1 # Lordship / Tribal Confederacy Tier
+
+    historical_rival = NOV # Novgorod / Overbearing trading republic demanding continuous sable and fur tributes
+    historical_rival = BUL # Volga Bulgaria / Powerful southern Islamic neighbor contesting Volga-Kama trade
+    historical_friend = VLD # Suzdal-Vladimir / Strategic Rurikid balancing partner against Novgorod
+
+    monarch = {
+        name = "Kudym"
+        monarch_name = "Kudym I"
+        dynasty = "Velikopermsky"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Yuri"
+        monarch_name = "Yuri I"
+        dynasty = "Velikopermsky"
+        birth_date = 1205.1.1
+        death_date = 1265.5.12
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Kama River Warden"
+        type = general
+        manuever = 5 # Exceptional operational movement through dense subarctic taiga and frozen rivers
+        fire = 1
+        shock = 3
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Perm is a highly formalized Christianized state.
+    # It functions as a powerful, semi-autonomous marcher Principality under Muscovite suzerainty.
+    # Instantiating line 24 from your master reference matrix:
+    add_government_reform = vu_eue_principality_reform
+    set_government_rank = 7 # Principality Tier
+
+    historical_rival = KAZ # Kazan / Immediate existential Sunni Tatar threat pressing its southern borders
+    historical_friend = MOS # Muscovy / Direct sovereign overlord and religious protector block
+
+    monarch = {
+        name = "Yermolay I"
+        dynasty = "Velikopermsky"
+        adm = 6
+        dip = 4
+        mil = 5
+    }
+    heir = {
+        name = "Mikhail"
+        monarch_name = "Mikhail I"
+        dynasty = "Velikopermsky"
+        birth_date = 1420.1.1
+        death_date = 1481.1.1
+        claim = 95
+        adm = 6
+        dip = 5
+        mil = 5
+    }
+    leader = {
+        name = "Mikhail Velikopermsky"
+        type = general
+        manuever = 4
+        fire = 2
+        shock = 4
+        siege = 2
+    }
+}
+

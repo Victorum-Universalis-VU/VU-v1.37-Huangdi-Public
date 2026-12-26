@@ -1,0 +1,76 @@
+#VU - The Lords of the Articles (Darth Modus, 2026-10-30). Granted by vu_sco_lords_of_the_articles_reform
+# (vu_parliament_reforms.txt) through the decision vu_sco_appoint_lords_of_the_articles (1450-1639, 1660-1689).
+# The committee of the Three Estates that drafted the acts Parliament then passed; from c.1612 the Crown chose it.
+# SIMPLE VERSION (Modus): the buttons add a 10-year session modifier only. AI never uses it (ai_chance factor 0).
+
+vu_lords_of_the_articles_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 30 #the saltire and lion - shared with the Three Estates, which it replaces in the same tier (Modus 2026-10-30)
+
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		vu_articles_crown_hold = {
+			max = 100
+			base_monthly_growth = 0.25
+			scaled_modifier = {
+				modifier = {
+					legitimacy = 0.5
+					max_absolutism = 5
+				}
+			}
+		}
+	}
+
+	interactions = {
+		vu_lords_of_the_articles_acts_interaction = {
+			icon = GFX_vu_lords_of_the_articles_adm_button
+			cost_type = vu_articles_crown_hold
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_lords_of_the_articles_acts_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_lords_of_the_articles_acts_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_lords_of_the_articles_peace_interaction = {
+			icon = GFX_vu_lords_of_the_articles_dip_button
+			cost_type = vu_articles_crown_hold
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_lords_of_the_articles_peace_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_lords_of_the_articles_peace_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_lords_of_the_articles_wapinschaw_interaction = {
+			icon = GFX_vu_lords_of_the_articles_mil_button
+			cost_type = vu_articles_crown_hold
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_lords_of_the_articles_wapinschaw_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_lords_of_the_articles_wapinschaw_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+	}
+}

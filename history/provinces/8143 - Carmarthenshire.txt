@@ -1,0 +1,42 @@
+#8143 - Carmarthen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Carmarthen"
+is_city = yes
+
+#Province Culture
+culture = celtic_welsh_culture #Was welsh
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DEH
+controller = DEH
+add_core = DEH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = WLS 
+	controller = WLS 
+	add_core = WLS 
+}

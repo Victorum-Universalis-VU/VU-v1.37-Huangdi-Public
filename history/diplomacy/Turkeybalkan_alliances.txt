@@ -1,0 +1,184 @@
+################################################################
+####################### Byzantium (VU) #########################
+################################################################
+
+###########
+# Vassals #
+###########
+
+# Athens, a Byzantine vassal
+dependency = {
+	subject_type = vu_byzantine_duchy
+	first = BYZ
+	second = ATH
+	start_date = 1444.1.1
+	end_date = 1453.5.29
+}
+
+dependency = { #VU 2026-10-16 (Modus): Gattilusi lords of Lesbos, Byzantine vassals until the fall of Constantinople
+	subject_type = vu_byzantine_lordship #was vu_byzantine_duchy (rank 6) - Lesbos is a rank-1 Lordship, true to title
+	first = BYZ
+	second = LES
+	start_date = 1444.1.1
+	end_date = 1453.5.29 #was 1444.11.16 (batch-edit artifact - broke 5 days into a 1444 game). After 1453 the Gattilusi paid tribute to the Ottomans until 1462
+}
+
+################################################################
+######################## Georgia (VU) ########################
+################################################################
+
+##############
+# Guarantees #
+##############
+
+#Trebizond guaranteed by Georgia
+guarantee = {
+	first = GEO
+	second = TRE
+	start_date = 1398.1.1
+	end_date = 1461.1.1
+}
+
+##########
+# Unions #
+##########
+
+dependency = {
+    subject_type = vu_hungarian_crown_PU
+	first = HUN
+	second = CRO
+	start_date = 1444.1.1
+	end_date = 1526.1.1
+}
+
+#Principality of Transylvania
+dependency = {
+    subject_type = vu_hungarian_crown_PU
+    first = HUN
+    second = TRA
+    start_date = 1444.1.1
+    end_date = 1526.8.30
+}
+
+################################################################
+###################### Trebizond (VU) ########################
+################################################################
+
+###########
+# Vassals #
+###########
+
+dependency = {
+	subject_type = vu_byzantine_principality
+	first = TRE
+	second = FEO
+	start_date = 1444.1.1
+	end_date = 1444.11.16 #VictorumUniversalis batch edit shortcut second performance start begins
+}
+
+################################################################
+######################## Turkey (VU) #########################
+################################################################
+
+#####################################
+# Turkish Tributaries Beylik Vassal #
+#####################################
+
+#Byzantines forced to pay tribute since 1424
+#dependency = {
+#	subject_type = vu_turkish_tributary_beylik_vassal
+#	first = TUR
+#	second = BYZ
+#	start_date = 1444.1.1 #Was 1403.2.1
+#	end_date = 1453.1.1
+#}
+
+#Ten year truce between Ottobros and Serbia wherin both sides agreed not to attack eachother or support eachother's enemies
+dependency = {
+    subject_type = vu_turkish_tributary_beylik_vassal
+    first = TUR
+    second = SER
+    start_date = 1444.1.1
+    end_date = 1454.1.1
+}
+
+#Since 1417 to the late 19th century
+dependency = {
+    subject_type = vu_turkish_tributary_beylik_vassal
+    first = TUR
+    second = WAL
+    start_date = 1444.1.1 #Was 1417.1.1
+    end_date = 1856.1.1
+}
+
+#Since 1444 to 1461
+dependency = {
+    subject_type = vu_turkish_tributary_beylik_vassal
+    first = TUR
+    second = CND
+    start_date = 1444.1.1
+    end_date = 1461.1.1
+}
+
+#Since 1444 to 1461
+#dependency = {
+#    subject_type = vu_turkish_tributary_beylik_vassal
+#    first = TUR
+#    second = EPI
+#    start_date = 1417.1.1
+#    end_date = 1479.1.1
+#}
+
+##############
+# Guarantees #
+##############
+
+# Ottoman guarantee
+guarantee = {
+	first = TUR
+	second = RAG
+	start_date = 1444.1.1
+	end_date = 1528.1.1
+}
+
+###################
+# Royal Marriages #
+###################
+
+# Ottoman Royal Marriage 
+royal_marriage = {
+	first = TUR
+	second = DUL
+	start_date = 1403.1.1
+	end_date = 1421.1.1
+}
+
+# Ottoman Royal Marriage 
+royal_marriage = {
+	first = TUR
+	second = CND
+	start_date = 1423.1.1
+	end_date = 1444.1.1
+}
+
+# [VU] ACH carries the SUBJECT-tier vu_eue_principality_reform at the 1444 bookmark and its own
+# history comment calls it a "Byzantine subject appanage principality under the Palaiologos" --
+# but no overlord is declared. Thomas Palaiologos ruled the Morea as Despot under his brother the
+# Emperor; the Ottomans took Mistra in 1460.
+#
+# NOT ENABLED, and it MUST NOT BE until ACH owns land at 1444. The province files revert Achaea
+# (1773) and Morea (145) to BYZ at 1444.11.11, so ACH holds ZERO provinces at that bookmark --
+# and a landless tag wired into a live dependency is the phantom-tag CTD at "Executing History".
+# Two ways to close this, Modus's call:
+#   (a) ACH is ALIVE at 1444 -> give it its Morea provinces back at 1444.11.11, then enable this.
+#   (b) ACH is NOT alive at 1444 -> leave this disabled AND drop the vu_eue_ (subject) reform
+#       from its 1444.1.1 block, because a subject reform with no overlord is the thing that
+#       started this whole thread.
+#VU 2026-10-16 ENABLED (Modus: ACH is ALIVE at 1444 - Thomas Palaiologos holds Achaea, province 1773)
+dependency = {
+	subject_type = vu_byzantine_principality
+	first = BYZ
+	second = ACH
+	start_date = 1444.1.1
+	end_date = 1460.6.1
+}

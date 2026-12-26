@@ -1,0 +1,33 @@
+spriteTypes = {
+	# Buttons in the subjects window. Placeholder art, 34x34: replace the .dds files, keep the names.
+	spriteType = {
+		name = "GFX_vu_subject_button_policies"
+		texturefile = "gfx//interface//subject_buttons//vu_subject_button_policies.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_vu_subject_button_call_to_war"
+		texturefile = "gfx//interface//subject_buttons//vu_subject_button_call_to_war.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_vu_subject_button_raise_levies"
+		texturefile = "gfx//interface//subject_buttons//vu_subject_button_raise_levies.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_vu_subject_button_demand_tribute"
+		texturefile = "gfx//interface//subject_buttons//vu_subject_button_demand_tribute.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_vu_subject_button_reward"
+		texturefile = "gfx//interface//subject_buttons//vu_subject_button_reward.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_vu_subject_button_build"
+		texturefile = "gfx//interface//subject_buttons//vu_subject_button_build.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+}

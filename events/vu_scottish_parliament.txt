@@ -1,0 +1,41 @@
+namespace = vu_scottish_parliament
+
+########################################################################################
+# THE PARLIAMENT OF SCOTLAND - THE THREE ESTATES (advisory) (Darth Modus, 2026-10-30)
+#
+# Scotland's kings took counsel from a colloquium of bishops, abbots and earls. The first assembly
+# on record called a PARLIAMENT met under King John Balliol at Scone in February 1293. It sat as
+# ONE chamber of the Three Estates - the prelates, the nobles and, from Cambuskenneth (1326), the
+# commissioners of the royal burghs - and lasted until the Union with England in 1707.
+#
+# DON'T RAILROAD (Modus, 2026-10-14): this event only ADVISES. It unlocks the decision
+# "Summon the Three Estates" (decisions/vu_parliament_decisions.txt), open 1293-1707. The DECISION
+# sets vu_has_own_parliament and adds vu_sco_three_estates_reform. The AI takes it.
+# Simple version (Modus, 2026-10-30); the full Scottish council line is queued.
+########################################################################################
+
+country_event = {
+	id = vu_scottish_parliament.1
+	title = "vu_scottish_parliament.1.t"
+	desc = "vu_scottish_parliament.1.d"
+	picture = "vu_parliament_of_scotland_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = SCO
+		is_year = 1293
+		NOT = { is_year = 1708 }
+		NOT = { has_country_flag = vu_has_own_parliament }
+		NOT = { has_country_flag = vu_scottish_parliament_advised }
+	}
+
+	option = {
+		# Noted - the decision is now available.
+		name = "vu_scottish_parliament.1.a"
+		hidden_effect = {
+			set_country_flag = vu_scottish_parliament_advised
+		}
+	}
+}

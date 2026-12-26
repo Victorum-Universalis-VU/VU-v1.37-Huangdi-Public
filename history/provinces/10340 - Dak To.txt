@@ -1,0 +1,40 @@
+#10340 - Dak To (split from 4823, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dak To"
+is_city = yes
+
+#Province Culture
+culture = north_bahnaric
+
+#Province Religion
+religion = khmer_loeu
+
+#Province Trade Goods
+trade_goods = fruit
+
+#Default
+owner = JAR
+controller = JAR
+add_core = JAR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = BHN
+	controller = BHN
+	add_core = BHN
+	remove_core = JAR
+	culture = north_bahnaric
+	religion = khmer_loeu
+} # Sphinxy's VU China Alpha

@@ -1,0 +1,15 @@
+# 9412 - PROV9412
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2080; reverts to Sphinxy's 1444 data below.
+
+owner = ORI
+controller = ORI
+add_core = ORI
+culture = oriya
+religion = hinduism
+capital = ""
+trade_goods = salt
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+is_city = yes

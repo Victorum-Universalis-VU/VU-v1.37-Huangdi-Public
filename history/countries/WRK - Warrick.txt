@@ -1,0 +1,82 @@
+#WRK - Warwick
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was midlander (accents are province modifiers now)
+capital = 8128 #Warwick
+
+#History by DM
+1215.1.1 = {
+    historical_rival = LCT # Earldom of Leicester / Direct Midland comtal competitor over border estates
+    historical_rival = LNN # Earldom of Lincoln / Aggressive neighboring northern comtal power
+    historical_friend = ENG # Kingdom of England / Sovereign crown anchor and legal protector
+
+    monarch = {
+        name = "Henry"
+        monarch_name = "Henry I"
+        dynasty = "de Beaumont"
+        birth_date = 1192.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "de Beaumont"
+        birth_date = 1208.1.1
+        death_date = 1242.6.26
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Henry de Beaumont"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    historical_rival = LCT # Earldom of Leicester / Deep historical Midlands power struggle for regional primacy
+    historical_rival = B0L # The Liberty of London / Competitive friction over state council and trade monopoly dominance
+    historical_friend = ENG # Kingdom of England / Core royal Lancastrian court alignment link
+
+    monarch = {
+        name = "Henry"
+        monarch_name = "Henry II"
+        dynasty = "Beauchamp"
+        birth_date = 1425.3.22
+        death_date = 1446.6.11
+        adm = 4
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Richard"
+        monarch_name = "Richard I"
+        dynasty = "Neville"
+        birth_date = 1428.11.22
+        death_date = 1471.4.14
+        claim = 90
+        adm = 5 # Designed to represent the massive administrative capability of the future Kingmaker
+        dip = 5
+        mil = 5 # Elite operational commander who will systematically dictate the early Wars of the Roses
+    }
+    leader = {
+        name = "Henry Beauchamp"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

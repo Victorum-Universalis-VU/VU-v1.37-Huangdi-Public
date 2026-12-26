@@ -1,0 +1,36 @@
+#4348 - Ifugao
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ifugao"
+is_city = yes
+
+#Province Culture
+culture = ifugao
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = IFG
+controller = IFG
+add_core = IFG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+#Commerce
+center_of_trade = 1

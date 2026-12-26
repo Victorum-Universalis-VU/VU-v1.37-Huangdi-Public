@@ -1,0 +1,33 @@
+#8469 - Landau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Landau"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZWE
+controller = ZWE
+add_core = ZWE
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

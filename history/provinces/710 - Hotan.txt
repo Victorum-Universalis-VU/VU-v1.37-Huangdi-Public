@@ -1,0 +1,52 @@
+#710 - Hotan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hotan"
+is_city = yes
+
+#Province Culture
+culture = uyghur
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = jade #Hotan Jade
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = QKH
+controller = QKH
+add_core = QKH
+
+#Claimants
+add_core = KAS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	add_core = CHG
+	remove_core = KAS
+	remove_core = QKH
+	owner = KAS
+	controller = KAS
+	add_core = KAS
+	remove_core = CHG	# VU 2026-12: 1444 owner fix (Dughlats held Khotan)
+} # VU revert to 1444 - DM

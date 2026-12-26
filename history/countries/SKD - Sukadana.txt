@@ -1,0 +1,19 @@
+#SKD - Sukadana
+government = monarchy
+add_government_reform = vu_migratory_capital_system_reform
+government_rank = 3 #Raja
+primary_culture = malayan
+religion = hinduism
+technology_group = chinese
+capital = 2706 #Sukadana
+
+#History by DM
+1440.1.1 = {
+	monarch = {
+		name = "Brawijaya"
+		dynasty = "Tanjungpura"
+		adm = 3
+		dip = 4
+		mil = 2
+	}
+}

@@ -1,0 +1,25 @@
+# 10116 - PROV10116
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4213; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+add_core = CXI
+add_core = SHU
+culture = sichuanese
+religion = taoism
+capital = "Yibin"
+trade_goods = dyes
+hre = no
+base_tax = 7
+base_production = 7
+base_manpower = 6
+
+1444.11.11 = {
+	owner = ZNX
+	controller = ZNX
+	add_core = ZNX
+	remove_core = CXI
+	remove_core = SNG
+	religion = wuism
+} # VU revert to 1444 (Sphinxy China)

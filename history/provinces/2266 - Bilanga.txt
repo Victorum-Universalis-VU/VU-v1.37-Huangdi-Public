@@ -1,0 +1,36 @@
+#2266 - Bilanga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Bilanga"
+
+#Province Culture
+culture = mossi 
+
+#Province Religion
+religion = nommos #Fetishism
+
+#Province Trade Goods
+trade_goods = palm_oil
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = WGD
+controller = WGD
+add_core = WGD
+
+#Claimants
+add_core = MSI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 

@@ -1,0 +1,32 @@
+#IDG - Indragiri
+government = monarchy
+add_government_reform = islamic_grand_muftate_reform
+primary_culture = malayan
+religion = sunni
+technology_group = chinese
+capital = 2676	# Indragiri
+
+#History by DM
+1297.1.1 = {
+	add_piety = -0.1
+}
+
+1337.1.1 = {
+	monarch = {
+		name = "Nara Singa I"
+		dynasty = "Indragiri"
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+}
+
+1400.1.1 = {
+	monarch = {
+		name = "Jamalluddin Inayatsya"
+		dynasty = "Indragiri"
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}

@@ -1,0 +1,57 @@
+# Kazan flavour-event firers - VU / Darth Modus
+# Drives the original VU Kazan chain (events/VU_Kazan_Events.txt). The earlier missions that used to
+# fire that chain were removed during de-integration, so the chain is fired from here instead.
+# ROOT = country.
+
+# The Suzdal campaign + capture of Vasiliy II: Kazan wins a battle against Muscovy.
+# on_battle_won_country: ROOT = winner, FROM = loser.
+on_battle_won_country = {
+	if = {
+		limit = {
+			tag = KAZ
+			from = { tag = MOS }
+			NOT = { has_country_flag = vu_kaz_suzdal_fired }
+		}
+		set_country_flag = vu_kaz_suzdal_fired
+		country_event = { id = vu_Kazan_Events.1 }
+	}
+}
+
+on_bi_yearly_pulse = {
+	# The submission of Perm - Kazan neighbours or already holds sway over Perm.
+	if = {
+		limit = {
+			tag = KAZ
+			exists = PRM
+			OR = {
+				is_neighbor_of = PRM
+				PRM = { is_subject_of = ROOT }
+			}
+			NOT = { has_country_flag = vu_kaz_perm_fired }
+		}
+		set_country_flag = vu_kaz_perm_fired
+		country_event = { id = vu_Kazan_Events.4 }
+	}
+	# A seat at Hajtarkan - Kazan holds Astrakhan (464) but is not yet based there.
+	if = {
+		limit = {
+			tag = KAZ
+			owns = 464
+			NOT = { capital = 464 }
+			NOT = { has_country_flag = vu_kaz_hajtarkan_fired }
+		}
+		set_country_flag = vu_kaz_hajtarkan_fired
+		country_event = { id = vu_Kazan_Events.5 }
+	}
+	# A seat at Moscow - Kazan holds Moscow (295) but is not yet based there.
+	if = {
+		limit = {
+			tag = KAZ
+			owns = 295
+			NOT = { capital = 295 }
+			NOT = { has_country_flag = vu_kaz_moscow_seat_fired }
+		}
+		set_country_flag = vu_kaz_moscow_seat_fired
+		country_event = { id = vu_Kazan_Events.6 }
+	}
+}

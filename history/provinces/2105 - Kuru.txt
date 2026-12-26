@@ -1,0 +1,49 @@
+#2105 - Kuru
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kuru"
+is_city = yes
+
+#Province Culture
+culture = orochic
+
+#Province Religion
+religion = saman
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = MYR
+add_core = JIN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 2 
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = DZH
+	controller = DZH
+	add_core = DZH
+	remove_core = JIN
+	remove_core = KHA
+	remove_core = MYR
+} # VU revert to 1444 - DM

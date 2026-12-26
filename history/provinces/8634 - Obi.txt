@@ -1,0 +1,40 @@
+#8634 - Obi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Obira"
+
+#Province Culture
+culture = moluccan
+
+#Province Religion
+religion = pasawari
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Province Modifiers
+add_permanent_province_modifier = {
+	name = vu_weaker_spice_islands_modifier
+	duration = -1
+}
+
+#Native Inhabitants
+native_size = 20
+native_ferocity = 1
+native_hostileness = 1

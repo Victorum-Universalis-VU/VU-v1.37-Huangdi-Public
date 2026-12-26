@@ -1,0 +1,41 @@
+#6430 - Rikuchu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kosuiji Castle"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = iron #Known for its iron ore deposits, particularly in Kamaishi, which became a major center for iron and steel production in the 19th century. - SF
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: held by KSA - VU 2026-10-28)
+owner = KSA
+controller = KSA
+add_core = KSA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = SBA
+	controller = SBA
+	add_core = SBA
+	remove_core = KSA
+}

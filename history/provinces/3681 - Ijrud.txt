@@ -1,0 +1,38 @@
+#3681 - Ijrud
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zarrinabad"
+is_city = yes
+
+#Province Culture
+culture = persian
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 3 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1442.1.1 = { owner = QOM controller = QOM add_core = QOM } #Death of Yusuf Khwaja, governor of Rayy. Appointment of Sultan Muhammad b. Baysunghur as governor of northern Iran.

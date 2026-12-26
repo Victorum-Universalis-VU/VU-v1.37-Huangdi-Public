@@ -1,0 +1,33 @@
+#3053 - Schwabisch_Hall
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Schwäbisch Hall"
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = URA
+controller = URA
+add_core = URA
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

@@ -1,0 +1,47 @@
+#15 - Jylland
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ribe"			#Oldest city in Scandinavia, much richer in the EU4 period than now
+is_city = yes
+
+#Province Culture
+culture = danish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DAN
+controller = DAN
+add_core = DAN
+
+#Claimants
+add_core = JUT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}

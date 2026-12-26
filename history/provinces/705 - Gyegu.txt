@@ -1,0 +1,43 @@
+#705 - Dangla
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gyegu"
+is_city = yes
+
+#Province Culture
+culture = khams
+
+#Province Religion
+religion = bon
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAM
+controller = KAM
+add_core = KAM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1
+
+1444.11.11 = {
+	owner = JAY
+	controller = JAY
+	add_core = JAY
+	remove_core = KAM
+} # VU revert to 1444 (Sphinxy China)

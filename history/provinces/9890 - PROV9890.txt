@@ -1,0 +1,25 @@
+# 9890 - PROV9890
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 676; reverts to Sphinxy's 1444 data below.
+
+owner = SKY
+controller = SKY
+add_core = SKY
+add_core = PHA
+culture = tibetan
+religion = bon
+capital = ""
+trade_goods = grain
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	owner = OMO
+	controller = OMO
+	add_core = OMO
+	remove_core = PHA
+	remove_core = SKY
+	culture = dzongkha
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,20 @@
+#FAD - Fadl
+government = tribal
+add_government_reform = unlocked_islamic_emirate_reform
+government_rank = 5
+technology_group = muslim
+primary_culture = bedouin_arabic
+religion = sunni
+capital = 405 #Palmyra
+religious_school = shafii_school
+
+#History by DM
+1436.1.1 = {
+	monarch = {
+		name = "Qirqmas"
+		dynasty = "Al Abu Risha"
+		adm = 3
+		dip = 1
+		mil = 3
+	}
+}

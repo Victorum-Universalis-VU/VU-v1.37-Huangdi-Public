@@ -1,0 +1,1408 @@
+#####################################################################################################
+# CYPRUS - VU content (Darth Modus / VU, 2026-10-15). Rewritten from the de-integrated Missions Expanded
+# Cyprus events and tailored to the merged Cyprus mission tree (missions/EMP_CrusaderMissions.txt).
+# Re-wired (they were never fired): the Morea fort chain .6-.8 (+ scroll decision -> .15) follows the
+# War of Independence mission; .16/.17 (reactions to a Christian Jerusalem) follow Paradox's
+# EMP_crusader_jerusalem when Cyprus completes it. No vu_use_custom_missions gate (Modus).
+#####################################################################################################
+namespace = vu_cyprus
+
+country_event = { 
+	id = vu_cyprus.1
+	title = vu_cyprus.1.t
+	desc = vu_cyprus.1.d
+	picture = RELIGIOUS_TURMOIL_eventPicture
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = CYP
+		owns = 321
+	}
+
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	option = {
+		name = vu_cyprus.1.a
+
+		ai_chance = {
+			factor = 0.5
+		}
+
+		321 = {
+			change_religion = catholic
+			add_cardinal = yes
+			spawn_rebels = {
+				type = orthodox_rebels
+				size = 1
+			}
+		}
+		add_papal_influence = 20
+		set_country_flag = vu_cyp_is_catholic
+		swap_non_generic_missions = yes
+		set_country_flag = vu_cyp_kingdom_greece
+		set_country_flag = formed_jerusalem
+	}
+
+	option = {
+		name = vu_cyprus.1.b
+
+		ai_chance = {
+			factor = 0.5
+		}
+		change_religion = orthodox
+		change_primary_culture = greek
+		add_patriarch_authority = 0.20
+		321 = {
+			spawn_rebels = {
+				type = catholic_rebels
+				size = 1
+			}
+		}
+		set_country_flag = vu_cyp_is_orthodox
+		swap_non_generic_missions = yes
+		set_country_flag = vu_cyp_decision_kingdom_jerusalem
+		set_country_flag = formed_jerusalem
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.2
+	title = vu_cyprus.2.t
+	desc = vu_cyprus.2.d
+	picture = POPE_PREACHING_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cyprus.2.a
+
+		ai_chance = {
+			factor = 0.33
+		}
+
+		add_manpower = -3
+		321 = {
+			infantry = FROM
+			infantry = FROM
+			infantry = FROM
+		}
+	}
+
+	option = {
+		name = vu_cyprus.2.b
+
+		ai_chance = {
+			factor = 0.33
+		}
+
+		FROM = {
+			add_treasury = 50
+		}
+	}
+
+	option = {
+		name = vu_cyprus.2.c
+
+		ai_chance = {
+			factor = 0.33
+		}
+
+		every_country = {
+			limit = {
+				religion = catholic
+				NOT = { tag = ROOT } # VU 2026-10-24: the Pope is Catholic too - 'Trying to set opinion against itself'
+			}
+			add_opinion = {
+				who = ROOT
+				modifier = vu_cyp_pap_affairs_italy
+			}
+		}
+		add_ruler_modifier = {
+			name = vu_cyp_pap_abandoned_cyprus
+			duration = -1
+			hidden = yes
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.3
+	title = vu_cyprus.3.t
+	desc = vu_cyprus.3.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = CYP
+		owns = 321
+		is_year = 1269
+		has_country_flag = vu_cyp_is_catholic
+		NOT = { has_country_flag = vu_cyp_decision_kingdom_jerusalem }
+	}
+
+	mean_time_to_happen = {
+		months = 160
+	}
+
+	option = {
+		name = vu_cyprus.3.a
+
+		ai_chance = {
+			factor = 0.5
+		}
+
+		add_treasury = 3000
+		add_prestige = -30
+		custom_tooltip = vu_cyprus.3.tt
+		random_country = {
+			limit = {
+				religion = catholic
+			}
+			1854 = {
+				if = {
+					limit = {
+						NOT = { is_core = PREV }
+					}
+					add_permanent_claim = PREV
+				}
+			}
+			364 = {
+				if = {
+					limit = {
+						NOT = { is_core = PREV }
+					}
+					add_permanent_claim = PREV
+				}
+			}
+			379 = {
+				if = {
+					limit = {
+						NOT = { is_core = PREV }
+					}
+					add_permanent_claim = PREV
+				}
+			}
+		}
+		set_country_flag = vu_cyp_decision_kingdom_jerusalem
+		set_country_flag = formed_jerusalem
+	}
+
+	option = {
+		name = vu_cyprus.3.b
+
+		ai_chance = {
+			factor = 0.5
+		}
+
+		add_prestige = 10
+		1854 = {
+			if = {
+				limit = {
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		364 = {
+			if = {
+				limit = {
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+		379 = {
+			if = {
+				limit = {
+					NOT = { is_core = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.4
+	title = vu_cyprus.4.t
+	desc = vu_cyprus.4.d
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cyprus.4.a
+
+		ai_chance = { factor = 0.5 }
+		
+		FROM = {
+			create_march = ROOT
+		}
+	}
+
+	option = {
+		name = vu_cyprus.4.b
+
+		ai_chance = { factor = 0.5 }
+
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = vu_cyp_kni_declined_pact
+			}
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.5
+	title = vu_cyprus.5.t
+	desc = vu_cyprus.5.d
+	picture = BIG_BOOK_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_cyprus.5.a
+		ai_chance = {
+			factor = 0.5
+		}
+		add_treasury = -100
+		add_prestige = 50
+		163 = {
+			if = {
+				
+				limit = {
+					has_building = fort_15th
+				}
+				add_building_construction = {
+					building = fort_16th
+					speed = 0.5
+					cost = 0
+				}
+			}
+			
+			else_if = {
+				limit = {
+					has_building = fort_16th
+				}
+				add_building_construction = {
+					building = fort_17th
+					speed = 0.5
+					cost = 0
+				}
+			}
+			
+			else_if = {
+				limit = {
+					has_building = fort_17th
+				}
+				add_building_construction = {
+					building = fort_18th
+					speed = 0.5
+					cost = 0
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { 
+						has_building = fort_15th
+						has_building = fort_16th
+						has_building = fort_17th
+						has_building = fort_18th
+					}
+				}
+				add_building_construction = {
+					building = fort_15th
+					speed = 0.5
+					cost = 0
+				}
+			}
+			add_province_modifier = {
+				name = vu_cyp_labyrinth_crete
+				duration = -1
+			}
+		}
+	}
+	option = {
+		name = vu_cyprus.5.b
+		ai_chance = {
+			factor = 0.5
+		}
+		add_prestige = -15
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.6
+	title = vu_cyprus.6.t
+	desc = vu_cyprus.6.d
+	picture = FORT_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.6.a
+
+		ai_chance = {
+			factor = 0.5
+		}
+
+		country_event = { id = vu_cyprus.7 days = 90 tooltip = vu_cyprus.7.tt }
+	}
+	option = {
+		name = vu_cyprus.6.b
+
+		ai_chance = {
+			factor = 0.5
+		}
+
+		add_prestige = -5
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.7
+	title = vu_cyprus.7.t
+	desc = vu_cyprus.7.d
+	picture = FORT_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.7.a
+		ai_chance = {
+			factor = 0.5
+		}
+		add_manpower = -1
+		country_event = { id = vu_cyprus.8 days = 10 tooltip = vu_cyprus.8.tt }
+	}
+	option = {
+		name = vu_cyprus.7.b
+		ai_chance = {
+			factor = 0.5
+		}
+		add_prestige = -5
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.8
+	title = vu_cyprus.8.t
+	desc = vu_cyprus.8.d
+	picture = FORT_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.8.a
+		ai_chance = {
+			factor = 0.5
+		}
+		add_treasury = 1000
+	}
+	option = {
+		name = vu_cyprus.8.b
+		ai_chance = {
+			factor = 0.5
+		}
+		set_country_flag = vu_cyp_read_latin_scroll
+		add_treasury = 750
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.9
+	title = vu_cyprus.9.t
+	desc = vu_cyprus.9.d
+	picture = CORRUPTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.9.a
+		ai_chance = {
+			factor = 0.5
+		}
+		add_treasury = -50
+		define_admiral = {
+			fire = 4
+			shock = 3
+			manuever = 5
+			siege = 1
+		}
+	}
+	option = {
+		name = vu_cyprus.9.b
+		ai_chance = {
+			factor = 0.5
+		}
+		add_prestige = -5
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.10
+	title = vu_cyprus.10.t
+	desc = vu_cyprus.10.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.10.a
+		ai_chance = {
+			factor = 0.5
+		}
+		add_treasury = -100
+		every_province = {
+			limit = {
+				culture_group = byzantine
+				owner = {
+					NOT = { culture_group = byzantine }
+				}
+				NOT = { 
+					owned_by = ROOT
+					owned_by = GRE 
+				}
+			}
+			add_unrest = 15
+		}
+		if = {
+			limit = {
+				exists = TUR
+			}
+			TUR = {
+				country_event = { id = vu_cyprus.12 }
+			}
+		}
+		country_event = { id = vu_cyprus.11 }
+	}
+	option = {
+		name = vu_cyprus.10.b
+		ai_chance = {
+			factor = 0.5
+		}
+		add_prestige = -10
+		if = {
+			limit = {
+				exists = TUR
+			}
+			TUR = {
+				country_event = { id = vu_cyprus.12 }
+			}
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.11
+	title = vu_cyprus.11.t
+	desc = vu_cyprus.11.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.11.a
+		ai_chance = {
+			factor = 1
+		}
+		every_province = {
+			limit = {
+				culture_group = byzantine
+				owner = {
+					NOT = { culture_group = byzantine }
+				}
+				NOT = { 
+					owned_by = ROOT
+					owned_by = GRE 
+				}
+			}
+			add_unrest = 15
+		}
+		144 = {
+			if = {
+				limit = {
+					NOT = { country_or_subject_holds = ROOT }
+					owner = {
+						NOT = { culture_group = byzantine }
+					}
+				}
+				spawn_rebels = {
+					friend = ROOT
+					type = cypriot_rebels
+					size = 3
+				}
+			}
+		}
+		146 = {
+			if = {
+				limit = {
+					NOT = { country_or_subject_holds = ROOT }
+					owner = {
+						NOT = { culture_group = byzantine }
+					}
+				}
+				spawn_rebels = {
+					friend = ROOT
+					type = cypriot_rebels
+					size = 3
+				}
+			}
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.12
+	title = vu_cyprus.12.t
+	desc = vu_cyprus.12.d
+	picture = CIVIL_WAR_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = vu_cyprus.12.a
+		ai_chance = {
+			factor = 0.5
+		}
+		add_manpower = -4
+		add_treasury = -50
+		every_owned_province = {
+			limit = {
+				culture_group = byzantine
+			}
+			add_unrest = -12
+		}
+	}
+	option = {
+		name = vu_cyprus.12.b
+		ai_chance = {
+			factor = 0.5
+		}
+		add_prestige = 10
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.13
+	title = vu_cyprus.13.t
+	desc = vu_cyprus.13.d
+	picture = ELECTION_REPUBLICAN_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.13.a
+		ai_chance = {
+			factor = 1
+		}
+		set_country_flag = formed_greece_flag
+		set_country_flag = vu_cyp_kingdom_greece
+		change_tag = GRE
+		remove_non_electors_emperors_from_empire_effect = yes
+		if = {
+			limit = {
+				NOT = { government_rank = 8 }
+			}
+			set_government_rank = 8
+		}
+		random_owned_province = {
+			limit = { culture = greek }
+			add_base_tax = 1
+		}
+		add_country_modifier = {
+			name = "centralization_modifier"
+			duration = 7300
+		}
+		aegean_archipelago_area = {
+			limit = {
+				NOT = { 
+					owned_by = ROOT
+					province_id = 143 
+				}
+			}
+			add_permanent_claim = GRE
+		}
+		northern_greece_area = {
+			limit = {
+				NOT = {
+					owned_by = ROOT
+					province_id = 143
+				}
+			}
+			add_permanent_claim = GRE
+		}
+		morea_area = {
+			limit = {
+				NOT = {
+					owned_by = ROOT
+					province_id = 143
+				}
+			}
+			add_permanent_claim = GRE
+		}
+		macedonia_area = {
+			limit = {
+				NOT = {
+					owned_by = ROOT
+					province_id = 143
+				}
+			}
+			add_permanent_claim = GRE
+		}
+		add_prestige = 10
+		if = {
+			limit = {
+				capital_scope = {
+					NOT = {
+						area = morea_area
+						area = northern_greece_area
+						area = macedonia_area
+					} 	
+				}
+			}
+			set_capital = 146
+		}
+		if = {
+			limit = {
+				NOT = { has_idea_group = greek_ideas }
+				is_playing_custom_nation = no
+			}
+			country_event = { id = ideagroups.1 } 
+		}
+		every_country = {
+			limit = {
+				religion_group = christian
+				NOT = {
+					alliance_with = TUR
+				}
+			}
+			country_event = { id = vu_cyprus.14 }
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.14
+	title = vu_cyprus.14.t
+	desc = vu_cyprus.14.d
+	picture = BATTLE_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.14.a
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.15
+	title = vu_cyprus.15.t
+	desc = vu_cyprus.15.d
+	picture = FLAGSHIP_SUNK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.15.a
+		ai_chance = {
+			factor = 1
+		}
+		add_country_modifier = {
+			name = vu_cyp_greek_fire
+			duration = -1
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.16
+	title = vu_cyprus.16.t
+	desc = vu_cyprus.16.d
+	picture = RELIGIOUS_WARS_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.16.a
+		ai_chance = {
+			factor = 0.5
+		}
+		1854 = {
+			if = {
+				limit = {
+					NOT = { 
+						is_core = ROOT
+						is_claim = ROOT
+						is_permanent_claim = ROOT 
+					}
+				}
+				add_claim = ROOT
+			}
+		}
+		364 = {
+			if = {
+				limit = {
+					NOT = {
+						is_core = ROOT
+						is_claim = ROOT
+						is_permanent_claim = ROOT
+					}
+				}
+				add_claim = ROOT
+			}
+		}
+		379 = {
+			if = {
+				limit = {
+					NOT = {
+						is_core = ROOT
+						is_claim = ROOT
+						is_permanent_claim = ROOT
+					}
+				}
+				add_claim = ROOT
+			}
+		}
+		reverse_add_opinion = {
+			who = FROM
+			modifier = vu_cyp_attack_holy
+		}
+	}
+	option = {
+		name = vu_cyprus.16.b
+		ai_chance = {
+			factor = 0.5
+		}
+		add_prestige = -10
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.17
+	title = vu_cyprus.17.t
+	desc = vu_cyprus.17.d
+	picture = BIG_BOOK_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.17.a
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.18
+	title = vu_cyprus.18.t
+	desc = vu_cyprus.18.d
+	picture = RELIGIOUS_CONVERSION_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = vu_cyprus.18.a
+		ai_chance = {
+			factor = 0.5
+		}
+		FROM = { save_event_target_as = coronation_target }
+		add_trust = {
+			who = FROM
+			value = 50
+			mutual = yes
+		}
+		FROM = {
+			country_event = { id = vu_cyprus.22 days = 30 tooltip = vu_cyprus.22.tt }
+		}
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = vu_cyp_pap_coronation_present
+			}
+		}
+		add_opinion = {
+			who = FROM
+			modifier = vu_cyp_pap_coronation_present
+		}
+		every_country = {
+			limit = {
+				NOT = { 
+					tag = ROOT
+					tag = FROM
+				}
+				religion = catholic
+			}
+			country_event = { id = vu_cyprus.20 }
+			country_event = { id = vu_cyprus.21 }
+		}
+	}
+	option = {
+		name = vu_cyprus.18.b
+		ai_chance = {
+			factor = 0.5
+		}
+		add_prestige = -90
+		add_trust = {
+			who = FROM
+			value = -90
+			mutual = yes
+		}
+		add_opinion = {
+			who = FROM
+			modifier = vu_cyp_pap_crusades_over
+		}
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = vu_cyp_pap_crusades_over
+			}
+			country_event = { id = vu_cyprus.19 }
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.19
+	title = vu_cyprus.19.t
+	desc = vu_cyprus.19.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.19.a
+		ai_chance = {
+			factor = 0.5
+		}
+		add_prestige = 25
+		
+		every_province = {
+			limit = {
+				OR = {
+					area = trans_jordan_area
+					area = palestine_area
+					province_id = 378 
+					province_id = 1855 
+					province_id = 4268 
+				}
+			}
+			add_core = KOJ
+		}
+		if = {
+			limit = {
+				OR = {
+					AND = {
+						NOT = { 
+							tag = KNI
+							tag = CYP
+							tag = PRO 
+						}
+					}
+					
+				}
+			}
+			release = KOJ
+			KOJ = { change_primary_culture = ROOT }
+		}
+		if = {
+			limit = {
+				OR = {
+					tag = KNI
+					tag = CYP
+					tag = PRO
+				}
+				
+			}
+			if = {
+				limit = { tag = KNI }
+				set_country_flag = knights_formed_jerusalem
+			}
+			change_tag = KOJ
+			swap_non_generic_missions = yes
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } 
+			}
+		}
+		KOJ = {
+			set_capital = 379 
+			change_religion = catholic
+			if = {
+				limit = {
+					NOT = { government = monarchy }
+				}
+				change_government = monarchy
+				set_legacy_government = feudal_monarchy
+			}
+			if = {
+				limit = {
+					NOT = { government_rank = 8 }
+				}
+				set_government_rank = 8
+			}
+			set_country_flag = formed_jerusalem
+		}
+		add_country_modifier = {
+			name = vu_cyp_king_jerusalem
+			duration = 9000
+		}
+	}
+	option = {
+		name = vu_cyprus.19.b
+		ai_chance = {
+			factor = 0.5
+		}
+		add_prestige = 50
+		
+		every_province = {
+			limit = {
+				OR = {
+					area = trans_jordan_area
+					area = palestine_area
+					province_id = 378 
+					province_id = 1855 
+					province_id = 4268 
+				}
+			}
+			add_core = KOJ
+		}
+		if = {
+			limit = {
+				OR = {
+					AND = {
+						NOT = { 
+							tag = KNI
+							tag = CYP
+							tag = PRO 
+						}
+					}
+					
+				}
+			}
+			release = KOJ
+			KOJ = { change_primary_culture = ROOT }
+		}
+		if = {
+			limit = {
+				OR = {
+					tag = KNI
+					tag = CYP
+					tag = PRO
+				}
+				
+			}
+			if = {
+				limit = { tag = KNI }
+				set_country_flag = knights_formed_jerusalem
+			}
+			change_tag = KOJ
+			swap_non_generic_missions = yes
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } 
+			}
+		}
+		KOJ = {
+			set_capital = 379 
+			change_religion = catholic
+			if = {
+				limit = {
+					NOT = { government = monarchy }
+				}
+				change_government = monarchy
+				set_legacy_government = feudal_monarchy
+			}
+			if = {
+				limit = {
+					NOT = { government_rank = 8 }
+				}
+				set_government_rank = 8
+			}
+			set_country_flag = formed_jerusalem
+		}
+		if = {
+			limit = {
+				exists = PAP
+			}
+			add_casus_belli = {
+				target = PAP
+				type = cb_vassalize_mission
+				months = 120
+			}
+		}
+		add_country_modifier = {
+			name = vu_cyp_king_jerusalem
+			duration = 9000
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.20
+	title = vu_cyprus.20.t
+	desc = vu_cyprus.20.d
+	picture = RELIGIOUS_WARS_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.20.a
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.21
+	title = vu_cyprus.21.t
+	desc = vu_cyprus.21.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.21.a
+		ai_chance = {
+			factor = 0.33
+		}
+		if = {
+			limit = {
+				exists = KOJ
+			}
+			add_opinion = {
+				who = KOJ
+				modifier = vu_cyp_coronation_present
+			}
+			KOJ = {
+				add_opinion = {
+					who = ROOT
+					modifier = vu_cyp_coronation_present
+				}
+			}
+		}
+		else = {
+			add_opinion = {
+				who = event_target:coronation_target
+				modifier = vu_cyp_coronation_present
+			}
+			event_target:coronation_target = {
+				add_opinion = {
+					who = ROOT
+					modifier = vu_cyp_coronation_present
+				}
+			}
+		}
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = vu_cyp_coronation_present
+			}
+		}
+		add_opinion = {
+			who = FROM
+			modifier = vu_cyp_coronation_present
+		}
+		country_event = { id = vu_cyprus.23 }
+	}
+	option = {
+		name = vu_cyprus.21.b
+		ai_chance = {
+			factor = 0.33
+		}
+		add_prestige = -10
+		if = {
+			limit = {
+				exists = KOJ
+			}
+			add_opinion = {
+				who = KOJ
+				modifier = vu_cyp_coronation_absent
+			}
+			KOJ = {
+				add_opinion = {
+					who = ROOT
+					modifier = vu_cyp_coronation_absent
+				}
+			}
+		}
+		else = {
+			add_opinion = {
+				who = event_target:coronation_target
+				modifier = vu_cyp_coronation_absent
+			}
+			event_target:coronation_target = {
+				add_opinion = {
+					who = ROOT
+					modifier = vu_cyp_coronation_absent
+				}
+			}
+		}
+		add_opinion = {
+			who = FROM
+			modifier = vu_cyp_pap_coronation_absent
+		}
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = vu_cyp_pap_coronation_absent
+			}
+		}
+	}
+	option = {
+		name = vu_cyprus.21.c
+		ai_chance = {
+			factor = 0.33
+		}
+		trigger = {
+			ruler_has_personality = greedy_personality
+		}
+		if = {
+			limit = {
+				exists = KOJ
+			}
+			add_opinion = {
+				who = KOJ
+				modifier = vu_cyp_coronation_greedy
+			}
+			KOJ = {
+				add_opinion = {
+					who = ROOT
+					modifier = vu_cyp_coronation_greedy
+				}
+			}
+		}
+		else = {
+			add_opinion = {
+				who = event_target:coronation_target
+				modifier = vu_cyp_coronation_greedy
+			}
+			event_target:coronation_target = {
+				add_opinion = {
+					who = ROOT
+					modifier = vu_cyp_coronation_greedy
+				}
+			}
+		}
+		add_opinion = {
+			who = FROM
+			modifier = vu_cyp_coronation_present
+		}
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = vu_cyp_coronation_present
+			}
+		}
+		country_event = { id = vu_cyprus.23 }
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.22
+	title = vu_cyprus.22.t
+	desc = vu_cyprus.22.d
+	picture = POPE_PREACHING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = vu_cyprus.22.a
+		ai_chance = {
+			factor = 0.50
+		}
+		add_prestige = 50
+		
+		every_province = {
+			limit = {
+				OR = {
+					area = trans_jordan_area
+					area = palestine_area
+					province_id = 378 
+					province_id = 1855 
+					province_id = 4268 
+				}
+			}
+			add_core = KOJ
+		}
+		if = {
+			limit = {
+				OR = {
+					AND = {
+						NOT = { 
+							tag = KNI
+							tag = CYP
+							tag = PRO 
+						}
+					}
+					
+				}
+			}
+			release = KOJ
+			KOJ = { change_primary_culture = ROOT }
+		}
+		if = {
+			limit = {
+				OR = {
+					tag = KNI
+					tag = CYP
+					tag = PRO
+				}
+				
+			}
+			if = {
+				limit = { tag = KNI }
+				set_country_flag = knights_formed_jerusalem
+			}
+			change_tag = KOJ
+			swap_non_generic_missions = yes
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } 
+			}
+		}
+		KOJ = {
+			set_capital = 379 
+			change_religion = catholic
+			if = {
+				limit = {
+					NOT = { government = monarchy }
+				}
+				change_government = monarchy
+				set_legacy_government = feudal_monarchy
+			}
+			if = {
+				limit = {
+					NOT = { government_rank = 8 }
+				}
+				set_government_rank = 8
+			}
+			set_country_flag = formed_jerusalem
+		}
+	}
+	option = {
+		name = vu_cyprus.22.b
+		ai_chance = {
+			factor = 0.50
+		}
+		add_prestige = 100
+		every_country = {
+			limit = {
+				religion = catholic
+				NOT = { tag = CYP } # VU 2026-10-24: Cyprus itself is Catholic - 'Trying to set opinion against itself'
+			}
+			add_opinion = {
+				who = CYP
+				modifier = vu_cyp_coronation_catholics
+			}
+			CYP = {
+				add_opinion = {
+					who = PREV # VU 2026-10-24: was ROOT (= Cyprus itself); PREV = the Catholic country of this loop
+					modifier = vu_cyp_coronation_catholics
+				}
+			}
+		}
+		add_opinion = {
+			who = PAP
+			modifier = vu_cyp_coronation_pap
+		}
+		PAP = {
+			add_opinion = {
+				who = ROOT
+				modifier = vu_cyp_coronation_pap
+			}
+		}
+		
+		every_province = {
+			limit = {
+				OR = {
+					area = trans_jordan_area
+					area = palestine_area
+					province_id = 378 
+					province_id = 1855 
+					province_id = 4268 
+				}
+			}
+			add_core = KOJ
+		}
+		if = {
+			limit = {
+				OR = {
+					AND = {
+						NOT = { 
+							tag = KNI
+							tag = CYP
+							tag = PRO 
+						}
+					}
+					
+				}
+			}
+			release = KOJ
+			KOJ = { change_primary_culture = ROOT }
+		}
+		if = {
+			limit = {
+				OR = {
+					tag = KNI
+					tag = CYP
+					tag = PRO
+				}
+				
+			}
+			if = {
+				limit = { tag = KNI }
+				set_country_flag = knights_formed_jerusalem
+			}
+			change_tag = KOJ
+			swap_non_generic_missions = yes
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } 
+			}
+		}
+		KOJ = {
+			set_capital = 379 
+			change_religion = catholic
+			if = {
+				limit = {
+					NOT = { government = monarchy }
+				}
+				change_government = monarchy
+				set_legacy_government = feudal_monarchy
+			}
+			if = {
+				limit = {
+					NOT = { government_rank = 8 }
+				}
+				set_government_rank = 8
+			}
+			set_country_flag = formed_jerusalem
+		}
+	}
+}
+
+country_event = { 
+	id = vu_cyprus.23
+	title = vu_cyprus.23.t
+	desc = vu_cyprus.23.d
+	picture = FEAST_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.23.a
+		ai_chance = {
+			factor = 1
+		}
+		add_prestige = 10
+		add_legitimacy_equivalent = { amount = 5 republican_tradition = 3 }
+		add_country_modifier = {
+			name = vu_cyp_coronation_day
+			duration = 3650
+		}
+	}
+}
+
+country_event = {
+	id = vu_cyprus.24
+	title = vu_cyprus.24.t
+	desc = vu_cyprus.24.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = vu_cyprus.24.a
+		ai_chance = { factor = 0.5 }
+		change_government = monarchy
+		add_government_reform = athenian_monarchy
+	}
+	option = {
+		name = vu_cyprus.24.b
+		ai_chance = { factor = 0.5 }
+		change_government = republic
+		add_government_reform = athenian_republic
+	}
+	option = {
+		name = vu_cyprus.24.c
+		ai_chance = { factor = 0 }
+		add_prestige = 5
+	}
+}

@@ -1,0 +1,40 @@
+#1792 - Imerina
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alasora"
+
+#Province Culture
+culture = madagasque
+
+#Province Religion
+religion = fomba_gasy #Fetishism
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MIR
+controller = MIR
+add_core = MIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 6
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2
+
+# 1215 local representation, not a claim of fixed historical borders.
+1215.5.3 = { owner = X7K controller = X7K add_core = X7K remove_core = MIR }
+
+1444.11.11 = { owner = MIR controller = MIR remove_core = X7K add_core = MIR } # Restore the existing 1444 setup.

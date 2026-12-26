@@ -1,0 +1,20 @@
+# 9372 - PROV9372
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 535; reverts to Sphinxy's 1444 data below.
+
+owner = KOC
+controller = KOC
+add_core = KOC
+culture = malayalam
+religion = hinduism
+capital = ""
+trade_goods = pearls
+hre = no
+base_tax = 5
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+1444.11.11 = {
+	culture = malayalam		#VU merge: Sphinxy had knanaya, which is not a defined culture
+	religion = nestorian
+} # VU revert to 1444 (Sphinxy China)

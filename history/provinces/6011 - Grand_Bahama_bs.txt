@@ -1,0 +1,40 @@
+#6011 - Grand Bahama
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Bahama"
+
+#Province Culture
+culture = west_taino
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KLO
+controller = KLO
+add_core = KLO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 1
+native_hostileness = 1

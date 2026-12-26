@@ -1,0 +1,38 @@
+#2073 - Baltistan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Skardu"
+is_city = yes
+
+#Province Culture
+culture = kashmiri #Dardic/Shina and Balti
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = saffron #SHOULDN'T BE PAPER HERE!
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LDK
+controller = LDK
+add_core = LDK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1410.1.1 = { religion = shiite } #Converted to islam in early 15th century

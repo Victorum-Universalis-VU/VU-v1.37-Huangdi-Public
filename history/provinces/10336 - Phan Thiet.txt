@@ -1,0 +1,53 @@
+#10336 - Phan Thiet (split from 605, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Phan Thiet"
+is_city = yes
+
+#Province Culture
+culture = chrau_jro
+
+#Province Religion
+religion = khmer_loeu
+
+#Province Trade Goods
+trade_goods = pearls
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Claimants
+add_core = CCC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+
+#Special Modifiers
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+}
+
+1444.11.11 = {
+	culture = chrau_jro
+	religion = khmer_loeu
+} # Sphinxy's VU China Alpha

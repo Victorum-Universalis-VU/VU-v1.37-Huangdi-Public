@@ -1,0 +1,44 @@
+#6918 - My_Hiep
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "My Hiep"
+is_city = yes
+
+#Province Culture
+culture = khmer
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Claimants
+add_core = CCC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = mekong_estuary_modifier
+	duration = -1
+}

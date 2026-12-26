@@ -1,0 +1,26 @@
+# 9105 - Linxiang
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 6767; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+add_core = NNG
+culture = gan
+religion = confucianism
+capital = "Linxiang"
+trade_goods = silk
+hre = no
+base_tax = 7
+base_production = 7
+base_manpower = 5
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = SNG
+} # VU revert to 1444 (Sphinxy China)

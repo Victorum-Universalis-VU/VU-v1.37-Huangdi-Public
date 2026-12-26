@@ -1,0 +1,36 @@
+#5559 - Abaza
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pasebai"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = abaza
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CIR
+controller = CIR
+add_core = CIR
+
+#Claimants
+add_core = ABZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 4 

@@ -1,0 +1,38 @@
+#427 - Qumis
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Damghan"
+is_city = yes
+
+#Province Culture
+culture = khorasani
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = saffron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = KHO controller = KHO add_core = KHO } # Babur Ibn-Baysunkur

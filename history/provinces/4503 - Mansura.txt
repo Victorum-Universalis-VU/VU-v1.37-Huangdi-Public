@@ -1,0 +1,46 @@
+#4503 - Mansura
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mansura"
+is_city = yes
+
+#Province Culture
+culture = sindhi
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = paper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SND
+controller = SND
+add_core = SND
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 4
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+#Effects
+add_brahmins_or_church_effect = yes
+add_permanent_province_modifier = {
+	name = gangetic_plains_modifier
+	duration = -1
+}

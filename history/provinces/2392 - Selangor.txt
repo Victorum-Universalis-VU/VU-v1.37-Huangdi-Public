@@ -1,0 +1,46 @@
+#2392 - Selangor
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kuala Selangor"
+is_city = yes
+
+#Province Culture
+culture = malayan
+
+#Province Religion
+religion = mahayana #VU 2026-10-28: 1215 religion (1444: sunni)
+
+#Province Trade Goods
+trade_goods = elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Srivijaya (Malayu-Jambi and Dharmasraya), lord of the Strait of Malacca - VU 2026-10-28)
+owner = SVJ
+controller = SVJ
+add_core = SVJ
+
+#Claimants
+add_core = PRK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of maritime South-East Asia in 1215) =====
+1444.11.11 = {
+	religion = sunni #VU 2026-10-28: 1215 revert
+	
+	owner = MLC
+	controller = MLC
+	add_core = MLC
+	remove_core = SVJ
+}

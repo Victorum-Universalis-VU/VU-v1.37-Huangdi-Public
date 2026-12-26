@@ -1,0 +1,36 @@
+#NMR - Namur (Margraviate of Namur)
+government = monarchy
+primary_culture = wallonian
+religion = catholic
+technology_group = french_tech_group
+unit_type = western
+capital = 8508 # Gembloux (Namur)
+fixed_capital = 8508 # Cannot move capital away from this province & no power cost to move to it
+
+#History by DM
+1215.5.3 = {
+	add_government_reform = vu_eue_marquisate_reform
+	government_rank = 5 #Marquisate
+    monarch = {
+        name = "Yolanda"
+        dynasty = "van Flanderen"
+        birth_date = 1175.1.1
+        death_date = 1219.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+        female = yes
+    }
+    add_ruler_personality = silver_tongue_personality
+    heir = {
+        name = "Philip"
+        monarch_name = "Philip II"
+        dynasty = "de Courtenay"
+        birth_date = 1194.1.1
+        death_date = 1226.1.1 #Died on Crusade
+        claim = 95
+        adm = 3
+        dip = 3 #Fancied herself a traitor/trader
+        mil = 4
+    }
+}

@@ -1,0 +1,41 @@
+#10236 - Kampung (split from 4814, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kampung"
+is_city = yes
+
+#Province Culture
+culture = malayan
+
+#Province Religion
+religion = pawang
+
+#Province Trade Goods
+trade_goods = rice
+
+#Default
+owner = PAH
+controller = PAH
+add_core = PAH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = OAS
+	controller = OAS
+	add_core = OAS
+	add_core = PAH
+	add_core = JOH
+	culture = senoic
+	religion = pawang
+} # Sphinxy's VU China Alpha

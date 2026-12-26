@@ -1,0 +1,47 @@
+#3609 - Paktika
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Urgun"
+is_city = yes
+
+#Province Culture
+culture = pashtun
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = camel		#generic for poor region
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = TIM
+add_core = AFS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25	#many local tribes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AFG controller = AFG add_core = AFG }

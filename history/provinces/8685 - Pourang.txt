@@ -1,0 +1,42 @@
+#8685 - Pourang
+
+#Pourang
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Phnom Sambok"
+is_city = yes
+
+#Province Culture
+culture = muong
+
+#Province Religion
+religion = khmer_loeu
+
+#Province Trade Goods
+trade_goods = citrus
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+1444.11.11 = {
+	owner = MNN
+	controller = MNN
+	add_core = MNN
+	remove_core = KHM
+}

@@ -1,0 +1,55 @@
+#10282 - Mojokerto (split from 628, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mojokerto"
+is_city = yes
+
+#Province Culture
+culture = madurese
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = rice
+
+#Default (1215.5.3: the kingdom of Kediri (Kertajaya) - VU 2026-10-28)
+owner = KDR
+controller = KDR
+add_core = KDR
+
+#Claimants
+add_core = SRB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of maritime South-East Asia in 1215) =====
+1444.11.11 = {
+	religion = sunni
+	owner = MAJ
+	controller = MAJ
+	add_core = MAJ
+	remove_core = KDR
+}

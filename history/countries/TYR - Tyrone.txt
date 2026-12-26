@@ -1,0 +1,120 @@
+#TYR - Tyrone
+government = monarchy
+add_government_reform = vu_irish_clan_reform
+government_rank = 1 #Clan
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_irish_culture #Was irish
+add_accepted_culture = gallgaidheil			#The distinction between Gallgael and Gael was minimal by the 15th century, if not much sooner, but Ive already recieved multiple requests for this subculture, so give the people that for which they clamour...
+religion = catholic
+capital = 372	# Tyrone
+historical_friend = TRY
+historical_friend = CLN
+historical_rival = ENG			#Trying to prevent England from suiciding by alliance with 4 Irish OPMs
+
+# ==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR COUNTY OF ZUTPHEN
+# ==========================================================
+1177.1.1 = { # John de Courcy invades Ulster / Anglo-Norman existential threat
+    historical_rival = ENG
+}
+1201.5.15 = { # Western border clash / O'Donnell invasion ambushed
+    historical_rival = TRY # Tír Chonaill / Donegal (Replace with your exact tag, e.g., DON)
+}
+1210.1.1 = { # Alan of Galloway's fleet invasions / Sponsorship of Scottish pretenders
+    historical_rival = SCO # Scotland / Galloway
+}
+1215.5.3 = {
+    monarch = {
+        name = "Aed Meith"
+        dynasty = "Ui Neill"
+        birth_date = 1170.1.1
+        death_date = 1230.1.1
+        adm = 2
+        dip = 2
+        mil = 3
+    }
+    # Spouse not reliably documented
+    heir = {
+        name = "Domhnall"
+        monarch_name = "Domhnall Mor"
+        dynasty = "Ui Neill"
+        birth_date = 1200.1.1
+        death_date = 1241.1.1
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 3
+    }
+}
+1397.1.1 = {
+	monarch = {
+		name = "Niall"
+		dynasty = "Ó Néill"
+		adm = 2
+		dip = 2
+		mil = 0
+	}
+}
+1397.1.1 = {
+	heir = {
+		name = "Donal"
+		monarch_name = "Donal"
+		dynasty = "Ó Néill"
+		birth_date = 1383.1.1
+		death_date = 1432.1.1
+		claim = 95
+		adm = 1
+		dip = 0
+		mil = 3
+	}
+}
+1403.1.1 = {
+	monarch = {
+		name = "Donal"
+		dynasty = "Ó Néill"
+		adm = 1
+		dip = 0
+		mil = 3
+	}
+}
+1412.1.1 = {
+	heir = {
+		name = "Eoghan"
+		monarch_name = "Eoghan II"
+		dynasty = "Ó Néill"
+		birth_date = 1412.1.1
+		death_date = 1455.1.1
+		claim = 95
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+}
+1432.1.1 = {
+	monarch = {
+		name = "Eoghan II"
+		dynasty = "Ó Néill"
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+	clear_scripted_personalities = yes
+	add_ruler_personality = fertile_personality
+	add_ruler_personality = bold_fighter_personality
+}
+
+1435.1.1 = {
+	heir = {
+		name = "Einrí"
+		monarch_name = "Einrí I"
+		dynasty = "Ó Néill"
+		birth_date = 1435.1.1
+		death_date = 1484.1.1
+		claim = 95
+		adm = 1
+		dip = 1
+		mil = 2
+	}
+}

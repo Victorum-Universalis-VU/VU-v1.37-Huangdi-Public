@@ -1,0 +1,33 @@
+#7583 - Leutkirch
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Leutkirch" 
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AUG
+controller = AUG
+add_core = AUG
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

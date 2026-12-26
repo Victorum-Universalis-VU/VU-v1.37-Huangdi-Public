@@ -1,0 +1,41 @@
+#3727 - Baddayn
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kaleybar"
+is_city = yes
+
+#Province Culture
+culture = azerbaijani
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = citrus		# "This county produces pomegranates of incomparable beauty, excellent figs and grapes that are dried on fires."
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+#add_core = PER
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = QAR controller = QAR add_core = QAR }

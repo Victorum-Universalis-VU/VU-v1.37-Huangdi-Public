@@ -1,0 +1,49 @@
+#5092 - Bastia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Calvi"	#switches to Bastia later
+is_city = yes
+
+#Province Culture
+culture = corsican_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PIS
+controller = PIS
+add_core = PIS
+
+#Claimants
+add_core = GEN
+add_claim = ARA
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1401.1.1 = {
+	capital = "Bastia"
+}
+1441.1.1 = {
+    owner = COR
+    controller = COR
+    add_core = COR
+}

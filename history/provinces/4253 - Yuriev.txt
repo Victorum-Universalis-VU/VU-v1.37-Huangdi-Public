@@ -1,0 +1,33 @@
+#4253 - Pereyaslavl-Zalesskiy & Yuriev-Polskiy
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Volochok"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOS
+controller = MOS  
+add_core = MOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 6
+base_manpower = 2 

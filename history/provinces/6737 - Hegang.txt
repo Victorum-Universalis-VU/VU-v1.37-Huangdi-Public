@@ -1,0 +1,49 @@
+#6737 - Hegang
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hegang"
+is_city = yes
+
+#Province Culture
+culture = manchu
+
+#Province Religion
+religion = saman
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = NHX
+add_core = JIN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = ULC
+	controller = ULC
+	add_core = ULC
+	remove_core = JIN
+	remove_core = KHA
+	remove_core = NHX
+} # VU revert to 1444 - DM

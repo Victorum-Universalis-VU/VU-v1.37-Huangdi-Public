@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "GREAT_FIRE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_american_events/GREAT_FIRE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "USA_GREAT_FIRE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_american_events/USA_GREAT_FIRE_eventPicture.dds"
+    }
+}

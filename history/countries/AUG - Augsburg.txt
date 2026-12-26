@@ -1,0 +1,126 @@
+#AUG - Augsburg
+government = theocracy
+add_government_reform = church_of_germany_bishopric_reform
+government_rank = 4 #Prince-Bishopric
+primary_culture = swabian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 1868
+fixed_capital = 1868 # Cannot move capital away from this province & no power cost to move to it
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR AUG
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Intense territorial and jurisdictional friction over the Lech valley and Swabian borders
+    historical_rival = BAV #Duchy of Bavaria / Aggressive eastern Wittelsbach expansionist threat
+    historical_rival = WBG #Bishopric of Würzburg / Competitive northern Franconian ecclesiastical rival
+    historical_friend = HAB #House of Habsburg / Austria / Strategic imperial ally and protective shield
+
+    #Ruler: Siegfried I (Siegfried von Rechberg, Prince-Bishop of Augsburg, expanding the see's authority)
+    monarch = {
+        name = "Siegfried"
+        monarch_name = "Siegfried I"
+        dynasty = "von Rechberg"
+        birth_date = 1170.1.1
+        adm = 4 #Astute administrator who systematically settled and stabilized the episcopal lands
+        dip = 4 #Shrewd diplomat who successfully navigated the volatile Staufen imperial court
+        mil = 2 #Relied on traditional town fortifications, defensive river crossings, and guards
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE PRINCE-BISHOPRIC SEE]
+    queen = {
+        country_of_origin = AUG
+        name = "Maria"
+        dynasty = "Monastic Guild"
+        birth_date = 1180.1.1
+        death_date = 1240.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Siboto (Siboto von Seefeld, groomed canonical clerk and future high church successor)
+    heir = {
+        name = "Siboto"
+        monarch_name = "Siboto I"
+        dynasty = "von Seefeld"
+        birth_date = 1195.3.12
+        death_date = 1227.10.4
+        claim = 100
+        adm = 4 #Strong administrative mind expanding early episcopal property registries
+        dip = 3
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #The Episcopal Bailiff commissioned to handle municipal security across the Lech approaches
+    leader = {
+        name = "Augsburg City Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3 #Trained to defend narrow valley causeways and fortified bridge networks
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the volatile late-medieval landscape to resist aggressive Wittelsbach expansion
+    historical_rival = BAV #Duchy of Bavaria / Continuous existential friction over secularization attempts
+    historical_friend = HAB #House of Habsburg / Austria / Crucial imperial sovereign anchor and protector
+
+    #Ruler: Peter I (Peter von Schaumberg, Prince-Bishop of Augsburg and Cardinal, powerhouse diplomat)
+    monarch = {
+        name = "Peter"
+        monarch_name = "Peter I"
+        dynasty = "von Schaumberg"
+        birth_date = 1388.1.1
+        adm = 5 #Masterful administrator who heavily reformed the see's finances and judicial systems
+        dip = 5 #Elite diplomatic operator who served as a top imperial advisor and peace broker
+        mil = 3 #Capable marcher organizer who heavily modernized the episcopal castle defenses
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR THEOCRATIC PRINCE-BISHOPRIC LAYOUT]
+    queen = {
+        country_of_origin = AUG
+        name = "Elisabeth"
+        dynasty = "Monastic Guild"
+        birth_date = 1410.1.1
+        death_date = 1470.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Johann (Johann von Werdenberg, rising ecclesiastical clerk and structural successor)
+    heir = {
+        name = "Johann"
+        monarch_name = "Johann I"
+        dynasty = "von Werdenberg"
+        birth_date = 1430.1.1
+        death_date = 1486.3.8
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in Swabian circle jurisprudence
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced secular field captain contracted to safeguard the critical Lech valley corridors
+    leader = {
+        name = "Lech Frontier Captain"
+        type = general
+        manuever = 4 #Excellent operational navigation through local river wetlands and bottlenecks
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

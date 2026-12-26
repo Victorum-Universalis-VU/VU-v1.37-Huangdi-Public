@@ -1,0 +1,47 @@
+#PLK - Plock
+government = theocracy
+technology_group = polish_tech_group
+unit_type = eastern
+religion = catholic
+primary_culture = polish
+capital = 256 #Plock
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent Bishopric of P?ock.
+    # Instantiating line 4 of your master sheet (Independent City-State Tier at Rank 3).
+    add_government_reform = church_of_poland_bishopric_reform
+    government_rank = 3 # Bishopric Tier
+
+    historical_rival = GNE # Gniezno / Synced to your active database tag
+    historical_rival = SIL # Silesia / Competitive western regional Piast power block
+    historical_friend = POL # Poland / Sibling cultural anchor and core dynastic network ally
+
+    monarch = {
+        name = "Gedko"
+        monarch_name = "Gedko I"
+        dynasty = "Powa?a" # Historically the prominent active 13th-century Bishop of P?ock
+        birth_date = 1170.1.1
+        adm = 4 # Capable administrator who managed extensive Masovian church properties and charters
+        dip = 3
+        mil = 3 # Heavily fortified local diocesan granaries against Baltic pagan raiding parties
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = TEU # Teutonic Order / Existential northern Baltic crusader threat pressing borders
+    historical_friend = POL # Poland / Core royal Jagellonian court alignment status preserved
+
+    # Active historical Bishop of P?ock in November 1444: Pawe? Gi?ycki
+    monarch = {
+        name = "Pawel"
+        monarch_name = "Pawe? I"
+        dynasty = "Gi?ycki" # Historically translated to the active 1444 prelate
+        birth_date = 1400.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 4 # Astute domestic manager who successfully protected Masovian boundary registries
+        dip = 4 # Shrewd court diplomat active within the inner Polish royal councils
+        mil = 2
+    }
+}
+

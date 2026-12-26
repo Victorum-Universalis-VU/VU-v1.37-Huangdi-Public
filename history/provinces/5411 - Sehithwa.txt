@@ -1,0 +1,42 @@
+#5411 - Sehithwa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sehithwa" 
+
+#Province Culture
+culture = ilani_culture
+
+#Province Religion
+religion = okuruuo 
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ILN
+controller = ILN
+add_core = ILN
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 6
+native_hostileness = 2

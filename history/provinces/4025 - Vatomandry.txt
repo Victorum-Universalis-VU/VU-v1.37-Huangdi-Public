@@ -1,0 +1,32 @@
+#4025 - Vatomandry
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vatomandry"
+
+#Province Culture
+culture = madagasque
+
+#Province Religion
+religion = fomba_gasy #Fetishism
+
+#Province Trade Goods
+trade_goods = exotic_animals
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BTS
+controller = BTS
+add_core = BTS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 4
+base_manpower = 4

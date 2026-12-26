@@ -1,0 +1,21 @@
+# VU ToR: modifiers for vu_asian_tributary_state and vu_hindu_samanta (2026-12, Sphinxy China merge)
+
+vu_asian_tributary_state_modifier = {
+	improve_relation_modifier = 0.1
+	global_unrest = -1
+}
+
+vu_asian_tributary_state_overlord_modifier = {
+	prestige = 0.1
+	diplomatic_reputation = 0.25
+}
+
+vu_hindu_samanta_subject = {
+	global_unrest = -1
+	land_morale = 0.05
+}
+
+vu_hindu_samanta_overlord = {
+	legitimacy = 0.1
+	land_forcelimit = 0.5
+}

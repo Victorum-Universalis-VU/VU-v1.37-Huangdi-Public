@@ -1,0 +1,72 @@
+#LYO - County of Lyon
+government = theocracy
+add_government_reform = church_of_france_archbishopric_reform
+government_rank = 5 # Archbishopric
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 203 #Lyon
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR LYO
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Persistent defense of episcopal-comtal jurisdiction against encroaching regional counts
+    historical_rival = SAV #Savoie / Aggressive eastern alpine neighbor contesting control of the Rhône
+    historical_rival = FOR #Forez / Neighboring western comtal branch rival; bitter competitor for local land rights
+    historical_friend = FRA #Kingdom of France / Strategic protector and sovereign ally balancing imperial influence
+
+    #Ruler: Renaud I (Renaud II of Forez, Archbishop and Count of Lyon, pioneering regional defense)
+    monarch = {
+        name = "Renaud"
+        monarch_name = "Renaud I"
+        dynasty = "de Forez"
+        birth_date = 1170.1.1
+        adm = 5 #Masterful city organizer who heavily expanded market privileges, river tolls, and civic fortifications
+        dip = 4 #Shrewd high-stakes negotiator who masterfully balanced the see between the Emperor and Capetian crown
+        mil = 3 #Relied on traditional town militia rings, massive river gates, and fortified valley stone keeps
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #The City Captain contracted to manage the urban militia and river checkpoint defenses
+    leader = {
+        name = "Rhone Fleet Warden"
+        type = general
+        manuever = 4 #Superb mobility through local narrow river valleys and tricky marsh bottlenecks
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #The premium commercial banking crossroads and trade fair center of southeastern France
+    historical_rival = ENG #Kingdom of England / Hardline focus to expel remaining Plantagenet Gascon garrisons
+    historical_friend = FRA #Kingdom of France / Strong economic integration with the Valois royal core
+
+    #Ruler: Amédée I (Amédée de Talaru, Archbishop-Count of Lyon, veteran state administrator)
+    monarch = {
+        name = "Amedee"
+        monarch_name = "Amedee I"
+        dynasty = "de Talaru"
+        birth_date = 1395.3.12
+        adm = 5 #Financial genius who masterfully managed the explosive expansion of the early silk fairs and banks
+        dip = 4 #Highly connected court player who successfully defended the city's special tax exemption charters
+        mil = 2 #Favored gold, architectural patronage, and defensive stability over active field campaigns
+    }
+
+    #Leader Array: Elite Frontline Command
+    #State-appointed field captain contracted to protect the critical Saône and Rhône confluence checkpoints
+    leader = {
+        name = "Lyon Fair Marshal"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Capable vanguard officer trained to handle sudden urban and field skirmishes
+        siege = 2
+    }
+}

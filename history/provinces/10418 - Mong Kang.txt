@@ -1,0 +1,40 @@
+#10418 - Mong Kang (split from 583, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Kang"
+is_city = yes
+
+#Province Culture
+culture = palaung
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+#Default
+owner = HSE
+controller = HSE
+add_core = HSE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+#Commerce
+
+1444.11.11 = {
+	owner = MGC
+	controller = MGC
+	add_core = MGC
+	remove_core = HSE
+} # Sphinxy's VU China Alpha

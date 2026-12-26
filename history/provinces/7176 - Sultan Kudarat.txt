@@ -1,0 +1,36 @@
+#7176 - Sultan Kudarat
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Isulan"
+
+#Province Culture
+culture = maguindanao #VU 2026-10-29: was illongo - the Pulangi valley is Maguindanaon land; Ilonggo settlers came in the 1930s-1970s
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 50
+native_ferocity = 2
+native_hostileness = 9
+
+ # Ferdinand Magellan

@@ -1,0 +1,33 @@
+country_decisions = {
+
+	# Ragusa (1377) and Venice (1423) set up the first quarantine stations
+	vu_bd_build_lazaretto = {
+		major = yes
+		potential = {
+			has_global_flag = vu_bd_began
+			vu_bd_plague_era = yes
+			NOT = { has_country_modifier = vu_bd_lazaretto }
+			any_owned_province = {
+				has_port = yes
+				vu_bd_plague_lands = yes
+			}
+		}
+		allow = {
+			treasury = 100
+			adm_power = 50
+		}
+		effect = {
+			add_treasury = -100
+			add_adm_power = -50
+			add_country_modifier = { name = vu_bd_lazaretto duration = 7300 }
+			custom_tooltip = vu_bd_build_lazaretto_tt
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { any_province = { vu_bd_is_infected = yes } }
+			}
+		}
+	}
+}

@@ -1,0 +1,46 @@
+#10181 - Mie (split from 5698, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mie"
+is_city = yes
+
+#Province Culture
+culture = kinki 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = fruit
+
+#Default (1215.5.3: Ouchi (Hiraga) Koreyoshi - shugo of Mino, Iga, Ise, Echizen - VU 2026-10-28)
+owner = HRG
+controller = HRG
+add_core = HRG
+
+#Claimants
+add_core = KTB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = KTB
+	controller = KTB
+	add_core = KTB
+	remove_core = ISK
+	owner = ISK
+	controller = ISK
+	add_core = ISK
+	remove_core = HRG
+}

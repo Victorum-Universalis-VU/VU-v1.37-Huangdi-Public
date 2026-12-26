@@ -1,0 +1,72 @@
+#CLV - Clive
+government = monarchy
+add_government_reform = vu_eue_barony_reform
+government_rank = 2 #Barony
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 240 #Cheshire-Salop Border / West Midlands March Core
+historical_rival = FRA #Kingdom of France / Hardline geopolitical combat against French East India Company interests
+historical_rival = BNG #Subah of Bengal / Direct operational administrative target following Plassey
+historical_friend = ENG
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR CLV
+#==========================================================
+
+#1762.3.15 = {
+#    #Active 1762 Timeline Rivalries and Alliances (The Era of Sir Robert Clive)
+#    #Formed upon Robert Clive's elevation to the Peerage as 1st Baron Clive of Plassey
+#    historical_rival = FRA #Kingdom of France / Hardline geopolitical combat against French East India Company interests
+#    historical_rival = BNG #Subah of Bengal / Direct operational administrative target following Plassey
+#    historical_friend = ENG #Kingdom of Great Britain / Total imperial state alignment and crown favorite status
+#
+#    #Ruler: Robert I (Sir Robert Clive, 1st Baron Clive of Plassey, "Clive of India")
+#    monarch = {
+#        name = "Robert"
+#        monarch_name = "Robert I"
+#        dynasty = "Clive"
+#        birth_date = 1725.9.29
+#        adm = 5 #Masterful extractor of state revenues who completely secured the legendary Diwani taxation rights
+#        dip = 4 #Shrewd political strategist who expertly brokered the Treaty of Allahabad and local alliances
+#        mil = 5 #Elite vanguard tactician who famously broke local and French lines at Arcot and Plassey
+#    }
+#
+#    #Queen Consort: Margaret Maskelyne (Strong administrative partner from high East India Company circles)
+#    queen = {
+#        country_of_origin = ENG
+#        name = "Margaret"
+#        dynasty = "Maskelyne"
+#        birth_date = 1735.1.1
+#        death_date = 1817.12.28
+#        female = yes
+#        adm = 3
+#        dip = 3
+#        mil = 1
+#    }
+#
+#    #Heir: Edward (The future 2nd Baron Clive and 1st Earl of Powis, ensuring stable dynastic power)
+#    heir = {
+#        name = "Edward"
+#        monarch_name = "Edward I"
+#        dynasty = "Clive"
+#        birth_date = 1754.3.7
+#        death_date = 1839.5.16
+#        claim = 100
+#        adm = 4 #Capable colonial manager who later served with distinction as the Governor of Madras
+#        dip = 3
+#        mil = 3
+#    }
+#
+#    #Leader Array: Active Elite Vanguard Command
+#    #Sir Robert Clive commissioned directly as a premium field general to secure the empire
+#    leader = {
+#        name = "Robert Clive"
+#        type = general
+#        manuever = 4
+#        fire = 2
+#        shock = 5 #Fearsome tactical officer whose aggressive shock maneuvers crushed vast opposing armies
+#        siege = 4 #Brilliant operational siege engineer famous for the defense and capture of major fortresses
+#    }
+#}

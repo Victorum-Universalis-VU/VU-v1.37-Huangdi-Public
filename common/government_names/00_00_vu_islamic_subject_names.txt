@@ -1,0 +1,8139 @@
+# Islamic Subject System - A1 Wilayah Overlord Sphere Names (53 Spheres x 3 Focuses) - Panthera
+# Auto-generated from islamic_subject_reforms_mapping.md Section 3; loads before 00_government_names.txt - Panthera
+
+# Sphere 1 (ECON) - Panthera
+vu_a1_sphere_1_econ = {
+	rank = {
+		1 = VU_A1_S1_ECON_R1
+		2 = VU_A1_S1_ECON_R2
+		3 = VU_A1_S1_ECON_R3
+		4 = VU_A1_S1_ECON_R4
+		5 = VU_A1_S1_ECON_R5
+		6 = VU_A1_S1_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = al_suryah_arabic
+				primary_culture = palastinian_arabic
+				primary_culture = al_iraqiya_arabic
+				primary_culture = hejazi_culture
+				primary_culture = bedouin_arabic
+				primary_culture = omani_culture
+				primary_culture = yemeni_culture
+				primary_culture = gulf_arabic
+				primary_culture = mahri_culture
+				primary_culture = soqotri
+				primary_culture = syriac_culture
+				primary_culture = druze_culture
+				primary_culture = assyrian
+				primary_culture = aramaic
+				primary_culture = mandaic
+				primary_culture = hebrew
+				primary_culture = mizrahi
+			}
+		}
+	}
+}
+
+# Sphere 1 (MIL) - Panthera
+vu_a1_sphere_1_mil = {
+	rank = {
+		1 = VU_A1_S1_MIL_R1
+		2 = VU_A1_S1_MIL_R2
+		3 = VU_A1_S1_MIL_R3
+		4 = VU_A1_S1_MIL_R4
+		5 = VU_A1_S1_MIL_R5
+		6 = VU_A1_S1_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = al_suryah_arabic
+				primary_culture = palastinian_arabic
+				primary_culture = al_iraqiya_arabic
+				primary_culture = hejazi_culture
+				primary_culture = bedouin_arabic
+				primary_culture = omani_culture
+				primary_culture = yemeni_culture
+				primary_culture = gulf_arabic
+				primary_culture = mahri_culture
+				primary_culture = soqotri
+				primary_culture = syriac_culture
+				primary_culture = druze_culture
+				primary_culture = assyrian
+				primary_culture = aramaic
+				primary_culture = mandaic
+				primary_culture = hebrew
+				primary_culture = mizrahi
+			}
+		}
+	}
+}
+
+# Sphere 1 (SCHOL) - Panthera
+vu_a1_sphere_1_schol = {
+	rank = {
+		1 = VU_A1_S1_SCHOL_R1
+		2 = VU_A1_S1_SCHOL_R2
+		3 = VU_A1_S1_SCHOL_R3
+		4 = VU_A1_S1_SCHOL_R4
+		5 = VU_A1_S1_SCHOL_R5
+		6 = VU_A1_S1_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = al_suryah_arabic
+				primary_culture = palastinian_arabic
+				primary_culture = al_iraqiya_arabic
+				primary_culture = hejazi_culture
+				primary_culture = bedouin_arabic
+				primary_culture = omani_culture
+				primary_culture = yemeni_culture
+				primary_culture = gulf_arabic
+				primary_culture = mahri_culture
+				primary_culture = soqotri
+				primary_culture = syriac_culture
+				primary_culture = druze_culture
+				primary_culture = assyrian
+				primary_culture = aramaic
+				primary_culture = mandaic
+				primary_culture = hebrew
+				primary_culture = mizrahi
+			}
+		}
+	}
+}
+
+# Sphere 2 (ECON) - Panthera
+vu_a1_sphere_2_econ = {
+	rank = {
+		1 = VU_A1_S2_ECON_R1
+		2 = VU_A1_S2_ECON_R2
+		3 = VU_A1_S2_ECON_R3
+		4 = VU_A1_S2_ECON_R4
+		5 = VU_A1_S2_ECON_R5
+		6 = VU_A1_S2_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = al_misr_arabic
+				primary_culture = coptic_culture
+				primary_culture = nubian
+				primary_culture = beja
+				primary_culture = funj_culture
+				primary_culture = rufaa_culture
+				primary_culture = berta_culture
+				primary_culture = acholi
+				primary_culture = luo_culture
+			}
+		}
+	}
+}
+
+# Sphere 2 (MIL) - Panthera
+vu_a1_sphere_2_mil = {
+	rank = {
+		1 = VU_A1_S2_MIL_R1
+		2 = VU_A1_S2_MIL_R2
+		3 = VU_A1_S2_MIL_R3
+		4 = VU_A1_S2_MIL_R4
+		5 = VU_A1_S2_MIL_R5
+		6 = VU_A1_S2_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = al_misr_arabic
+				primary_culture = coptic_culture
+				primary_culture = nubian
+				primary_culture = beja
+				primary_culture = funj_culture
+				primary_culture = rufaa_culture
+				primary_culture = berta_culture
+				primary_culture = acholi
+				primary_culture = luo_culture
+			}
+		}
+	}
+}
+
+# Sphere 2 (SCHOL) - Panthera
+vu_a1_sphere_2_schol = {
+	rank = {
+		1 = VU_A1_S2_SCHOL_R1
+		2 = VU_A1_S2_SCHOL_R2
+		3 = VU_A1_S2_SCHOL_R3
+		4 = VU_A1_S2_SCHOL_R4
+		5 = VU_A1_S2_SCHOL_R5
+		6 = VU_A1_S2_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = al_misr_arabic
+				primary_culture = coptic_culture
+				primary_culture = nubian
+				primary_culture = beja
+				primary_culture = funj_culture
+				primary_culture = rufaa_culture
+				primary_culture = berta_culture
+				primary_culture = acholi
+				primary_culture = luo_culture
+			}
+		}
+	}
+}
+
+# Sphere 3 (ECON) - Panthera
+vu_a1_sphere_3_econ = {
+	rank = {
+		1 = VU_A1_S3_ECON_R1
+		2 = VU_A1_S3_ECON_R2
+		3 = VU_A1_S3_ECON_R3
+		4 = VU_A1_S3_ECON_R4
+		5 = VU_A1_S3_ECON_R5
+		6 = VU_A1_S3_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = turkish
+			}
+		}
+	}
+}
+
+# Sphere 3 (MIL) - Panthera
+vu_a1_sphere_3_mil = {
+	rank = {
+		1 = VU_A1_S3_MIL_R1
+		2 = VU_A1_S3_MIL_R2
+		3 = VU_A1_S3_MIL_R3
+		4 = VU_A1_S3_MIL_R4
+		5 = VU_A1_S3_MIL_R5
+		6 = VU_A1_S3_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = turkish
+			}
+		}
+	}
+}
+
+# Sphere 3 (SCHOL) - Panthera
+vu_a1_sphere_3_schol = {
+	rank = {
+		1 = VU_A1_S3_SCHOL_R1
+		2 = VU_A1_S3_SCHOL_R2
+		3 = VU_A1_S3_SCHOL_R3
+		4 = VU_A1_S3_SCHOL_R4
+		5 = VU_A1_S3_SCHOL_R5
+		6 = VU_A1_S3_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = turkish
+			}
+		}
+	}
+}
+
+# Sphere 4 (ECON) - Panthera
+vu_a1_sphere_4_econ = {
+	rank = {
+		1 = VU_A1_S4_ECON_R1
+		2 = VU_A1_S4_ECON_R2
+		3 = VU_A1_S4_ECON_R3
+		4 = VU_A1_S4_ECON_R4
+		5 = VU_A1_S4_ECON_R5
+		6 = VU_A1_S4_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = persian
+				primary_culture = luri
+				primary_culture = kurdish
+				primary_culture = mazandarani
+				primary_culture = talysh
+				primary_culture = tati
+				primary_culture = qashqai
+				primary_culture = khalaj
+				primary_culture = azerbaijani
+			}
+		}
+	}
+}
+
+# Sphere 4 (MIL) - Panthera
+vu_a1_sphere_4_mil = {
+	rank = {
+		1 = VU_A1_S4_MIL_R1
+		2 = VU_A1_S4_MIL_R2
+		3 = VU_A1_S4_MIL_R3
+		4 = VU_A1_S4_MIL_R4
+		5 = VU_A1_S4_MIL_R5
+		6 = VU_A1_S4_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = persian
+				primary_culture = luri
+				primary_culture = kurdish
+				primary_culture = mazandarani
+				primary_culture = talysh
+				primary_culture = tati
+				primary_culture = qashqai
+				primary_culture = khalaj
+				primary_culture = azerbaijani
+			}
+		}
+	}
+}
+
+# Sphere 4 (SCHOL) - Panthera
+vu_a1_sphere_4_schol = {
+	rank = {
+		1 = VU_A1_S4_SCHOL_R1
+		2 = VU_A1_S4_SCHOL_R2
+		3 = VU_A1_S4_SCHOL_R3
+		4 = VU_A1_S4_SCHOL_R4
+		5 = VU_A1_S4_SCHOL_R5
+		6 = VU_A1_S4_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = persian
+				primary_culture = luri
+				primary_culture = kurdish
+				primary_culture = mazandarani
+				primary_culture = talysh
+				primary_culture = tati
+				primary_culture = qashqai
+				primary_culture = khalaj
+				primary_culture = azerbaijani
+			}
+		}
+	}
+}
+
+# Sphere 5 (ECON) - Panthera
+vu_a1_sphere_5_econ = {
+	rank = {
+		1 = VU_A1_S5_ECON_R1
+		2 = VU_A1_S5_ECON_R2
+		3 = VU_A1_S5_ECON_R3
+		4 = VU_A1_S5_ECON_R4
+		5 = VU_A1_S5_ECON_R5
+		6 = VU_A1_S5_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = khorasani
+				primary_culture = horasanli
+				primary_culture = turkmeni
+				primary_culture = khwarezmian
+				primary_culture = turco_iranian
+				primary_culture = tajik
+				primary_culture = hazara
+				primary_culture = aimaq
+				primary_culture = afghani
+				primary_culture = pashtun
+				primary_culture = baluchi
+				primary_culture = pamiri
+				primary_culture = kafir
+				primary_culture = ashkun
+			}
+		}
+	}
+}
+
+# Sphere 5 (MIL) - Panthera
+vu_a1_sphere_5_mil = {
+	rank = {
+		1 = VU_A1_S5_MIL_R1
+		2 = VU_A1_S5_MIL_R2
+		3 = VU_A1_S5_MIL_R3
+		4 = VU_A1_S5_MIL_R4
+		5 = VU_A1_S5_MIL_R5
+		6 = VU_A1_S5_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = khorasani
+				primary_culture = horasanli
+				primary_culture = turkmeni
+				primary_culture = khwarezmian
+				primary_culture = turco_iranian
+				primary_culture = tajik
+				primary_culture = hazara
+				primary_culture = aimaq
+				primary_culture = afghani
+				primary_culture = pashtun
+				primary_culture = baluchi
+				primary_culture = pamiri
+				primary_culture = kafir
+				primary_culture = ashkun
+			}
+		}
+	}
+}
+
+# Sphere 5 (SCHOL) - Panthera
+vu_a1_sphere_5_schol = {
+	rank = {
+		1 = VU_A1_S5_SCHOL_R1
+		2 = VU_A1_S5_SCHOL_R2
+		3 = VU_A1_S5_SCHOL_R3
+		4 = VU_A1_S5_SCHOL_R4
+		5 = VU_A1_S5_SCHOL_R5
+		6 = VU_A1_S5_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = khorasani
+				primary_culture = horasanli
+				primary_culture = turkmeni
+				primary_culture = khwarezmian
+				primary_culture = turco_iranian
+				primary_culture = tajik
+				primary_culture = hazara
+				primary_culture = aimaq
+				primary_culture = afghani
+				primary_culture = pashtun
+				primary_culture = baluchi
+				primary_culture = pamiri
+				primary_culture = kafir
+				primary_culture = ashkun
+			}
+		}
+	}
+}
+
+# Sphere 6 (ECON) - Panthera
+vu_a1_sphere_6_econ = {
+	rank = {
+		1 = VU_A1_S6_ECON_R1
+		2 = VU_A1_S6_ECON_R2
+		3 = VU_A1_S6_ECON_R3
+		4 = VU_A1_S6_ECON_R4
+		5 = VU_A1_S6_ECON_R5
+		6 = VU_A1_S6_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = moroccan
+				primary_culture = algerian
+				primary_culture = tunisian
+				primary_culture = tripolitanian
+				primary_culture = fezzan_arabic
+				primary_culture = riffian
+				primary_culture = kabylian
+				primary_culture = shilha
+				primary_culture = zayane
+				primary_culture = ait_atta
+				primary_culture = shawiya
+				primary_culture = shenwa
+				primary_culture = mozabite
+				primary_culture = tuareg
+				primary_culture = lamtuna
+				primary_culture = libyan_berber_culture
+				primary_culture = siwa_culture
+				primary_culture = guanche
+				primary_culture = afro_roman
+			}
+		}
+	}
+}
+
+# Sphere 6 (MIL) - Panthera
+vu_a1_sphere_6_mil = {
+	rank = {
+		1 = VU_A1_S6_MIL_R1
+		2 = VU_A1_S6_MIL_R2
+		3 = VU_A1_S6_MIL_R3
+		4 = VU_A1_S6_MIL_R4
+		5 = VU_A1_S6_MIL_R5
+		6 = VU_A1_S6_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = moroccan
+				primary_culture = algerian
+				primary_culture = tunisian
+				primary_culture = tripolitanian
+				primary_culture = fezzan_arabic
+				primary_culture = riffian
+				primary_culture = kabylian
+				primary_culture = shilha
+				primary_culture = zayane
+				primary_culture = ait_atta
+				primary_culture = shawiya
+				primary_culture = shenwa
+				primary_culture = mozabite
+				primary_culture = tuareg
+				primary_culture = lamtuna
+				primary_culture = libyan_berber_culture
+				primary_culture = siwa_culture
+				primary_culture = guanche
+				primary_culture = afro_roman
+			}
+		}
+	}
+}
+
+# Sphere 6 (SCHOL) - Panthera
+vu_a1_sphere_6_schol = {
+	rank = {
+		1 = VU_A1_S6_SCHOL_R1
+		2 = VU_A1_S6_SCHOL_R2
+		3 = VU_A1_S6_SCHOL_R3
+		4 = VU_A1_S6_SCHOL_R4
+		5 = VU_A1_S6_SCHOL_R5
+		6 = VU_A1_S6_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = moroccan
+				primary_culture = algerian
+				primary_culture = tunisian
+				primary_culture = tripolitanian
+				primary_culture = fezzan_arabic
+				primary_culture = riffian
+				primary_culture = kabylian
+				primary_culture = shilha
+				primary_culture = zayane
+				primary_culture = ait_atta
+				primary_culture = shawiya
+				primary_culture = shenwa
+				primary_culture = mozabite
+				primary_culture = tuareg
+				primary_culture = lamtuna
+				primary_culture = libyan_berber_culture
+				primary_culture = siwa_culture
+				primary_culture = guanche
+				primary_culture = afro_roman
+			}
+		}
+	}
+}
+
+# Sphere 7 (ECON) - Panthera
+vu_a1_sphere_7_econ = {
+	rank = {
+		1 = VU_A1_S7_ECON_R1
+		2 = VU_A1_S7_ECON_R2
+		3 = VU_A1_S7_ECON_R3
+		4 = VU_A1_S7_ECON_R4
+		5 = VU_A1_S7_ECON_R5
+		6 = VU_A1_S7_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = andalusi_arabic
+				primary_culture = iberian_islamic
+				primary_culture = castillian
+				primary_culture = leonese
+				primary_culture = asturian
+				primary_culture = galician
+				primary_culture = katsila
+				primary_culture = aragonese
+				primary_culture = catalan
+				primary_culture = portugese
+				primary_culture = basque
+				primary_culture = sephardi
+			}
+		}
+	}
+}
+
+# Sphere 7 (MIL) - Panthera
+vu_a1_sphere_7_mil = {
+	rank = {
+		1 = VU_A1_S7_MIL_R1
+		2 = VU_A1_S7_MIL_R2
+		3 = VU_A1_S7_MIL_R3
+		4 = VU_A1_S7_MIL_R4
+		5 = VU_A1_S7_MIL_R5
+		6 = VU_A1_S7_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = andalusi_arabic
+				primary_culture = iberian_islamic
+				primary_culture = castillian
+				primary_culture = leonese
+				primary_culture = asturian
+				primary_culture = galician
+				primary_culture = katsila
+				primary_culture = aragonese
+				primary_culture = catalan
+				primary_culture = portugese
+				primary_culture = basque
+				primary_culture = sephardi
+			}
+		}
+	}
+}
+
+# Sphere 7 (SCHOL) - Panthera
+vu_a1_sphere_7_schol = {
+	rank = {
+		1 = VU_A1_S7_SCHOL_R1
+		2 = VU_A1_S7_SCHOL_R2
+		3 = VU_A1_S7_SCHOL_R3
+		4 = VU_A1_S7_SCHOL_R4
+		5 = VU_A1_S7_SCHOL_R5
+		6 = VU_A1_S7_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = andalusi_arabic
+				primary_culture = iberian_islamic
+				primary_culture = castillian
+				primary_culture = leonese
+				primary_culture = asturian
+				primary_culture = galician
+				primary_culture = katsila
+				primary_culture = aragonese
+				primary_culture = catalan
+				primary_culture = portugese
+				primary_culture = basque
+				primary_culture = sephardi
+			}
+		}
+	}
+}
+
+# Sphere 8 (ECON) - Panthera
+vu_a1_sphere_8_econ = {
+	rank = {
+		1 = VU_A1_S8_ECON_R1
+		2 = VU_A1_S8_ECON_R2
+		3 = VU_A1_S8_ECON_R3
+		4 = VU_A1_S8_ECON_R4
+		5 = VU_A1_S8_ECON_R5
+		6 = VU_A1_S8_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = georgian
+				primary_culture = mingrelian
+				primary_culture = svan
+				primary_culture = laz_culture
+				primary_culture = armenian
+				primary_culture = cilician
+				primary_culture = circassian
+				primary_culture = kabardian
+				primary_culture = abkhaz
+				primary_culture = abaza
+				primary_culture = ubykh
+				primary_culture = chechen
+				primary_culture = ingush
+				primary_culture = avar
+				primary_culture = dargic
+				primary_culture = lak
+				primary_culture = dagestani
+				primary_culture = tsakhur
+				primary_culture = tsez
+				primary_culture = kumyk
+				primary_culture = balkar
+				primary_culture = karachay
+				primary_culture = alan
+			}
+		}
+	}
+}
+
+# Sphere 8 (MIL) - Panthera
+vu_a1_sphere_8_mil = {
+	rank = {
+		1 = VU_A1_S8_MIL_R1
+		2 = VU_A1_S8_MIL_R2
+		3 = VU_A1_S8_MIL_R3
+		4 = VU_A1_S8_MIL_R4
+		5 = VU_A1_S8_MIL_R5
+		6 = VU_A1_S8_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = georgian
+				primary_culture = mingrelian
+				primary_culture = svan
+				primary_culture = laz_culture
+				primary_culture = armenian
+				primary_culture = cilician
+				primary_culture = circassian
+				primary_culture = kabardian
+				primary_culture = abkhaz
+				primary_culture = abaza
+				primary_culture = ubykh
+				primary_culture = chechen
+				primary_culture = ingush
+				primary_culture = avar
+				primary_culture = dargic
+				primary_culture = lak
+				primary_culture = dagestani
+				primary_culture = tsakhur
+				primary_culture = tsez
+				primary_culture = kumyk
+				primary_culture = balkar
+				primary_culture = karachay
+				primary_culture = alan
+			}
+		}
+	}
+}
+
+# Sphere 8 (SCHOL) - Panthera
+vu_a1_sphere_8_schol = {
+	rank = {
+		1 = VU_A1_S8_SCHOL_R1
+		2 = VU_A1_S8_SCHOL_R2
+		3 = VU_A1_S8_SCHOL_R3
+		4 = VU_A1_S8_SCHOL_R4
+		5 = VU_A1_S8_SCHOL_R5
+		6 = VU_A1_S8_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = georgian
+				primary_culture = mingrelian
+				primary_culture = svan
+				primary_culture = laz_culture
+				primary_culture = armenian
+				primary_culture = cilician
+				primary_culture = circassian
+				primary_culture = kabardian
+				primary_culture = abkhaz
+				primary_culture = abaza
+				primary_culture = ubykh
+				primary_culture = chechen
+				primary_culture = ingush
+				primary_culture = avar
+				primary_culture = dargic
+				primary_culture = lak
+				primary_culture = dagestani
+				primary_culture = tsakhur
+				primary_culture = tsez
+				primary_culture = kumyk
+				primary_culture = balkar
+				primary_culture = karachay
+				primary_culture = alan
+			}
+		}
+	}
+}
+
+# Sphere 9 (ECON) - Panthera
+vu_a1_sphere_9_econ = {
+	rank = {
+		1 = VU_A1_S9_ECON_R1
+		2 = VU_A1_S9_ECON_R2
+		3 = VU_A1_S9_ECON_R3
+		4 = VU_A1_S9_ECON_R4
+		5 = VU_A1_S9_ECON_R5
+		6 = VU_A1_S9_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = crimean
+				primary_culture = astrakhani
+				primary_culture = mishary
+				primary_culture = kazani
+				primary_culture = chuvash
+				primary_culture = bashkir
+				primary_culture = bulgar
+				primary_culture = khazar
+				primary_culture = hunnic
+				primary_culture = siberian
+			}
+		}
+	}
+}
+
+# Sphere 9 (MIL) - Panthera
+vu_a1_sphere_9_mil = {
+	rank = {
+		1 = VU_A1_S9_MIL_R1
+		2 = VU_A1_S9_MIL_R2
+		3 = VU_A1_S9_MIL_R3
+		4 = VU_A1_S9_MIL_R4
+		5 = VU_A1_S9_MIL_R5
+		6 = VU_A1_S9_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = crimean
+				primary_culture = astrakhani
+				primary_culture = mishary
+				primary_culture = kazani
+				primary_culture = chuvash
+				primary_culture = bashkir
+				primary_culture = bulgar
+				primary_culture = khazar
+				primary_culture = hunnic
+				primary_culture = siberian
+			}
+		}
+	}
+}
+
+# Sphere 9 (SCHOL) - Panthera
+vu_a1_sphere_9_schol = {
+	rank = {
+		1 = VU_A1_S9_SCHOL_R1
+		2 = VU_A1_S9_SCHOL_R2
+		3 = VU_A1_S9_SCHOL_R3
+		4 = VU_A1_S9_SCHOL_R4
+		5 = VU_A1_S9_SCHOL_R5
+		6 = VU_A1_S9_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = crimean
+				primary_culture = astrakhani
+				primary_culture = mishary
+				primary_culture = kazani
+				primary_culture = chuvash
+				primary_culture = bashkir
+				primary_culture = bulgar
+				primary_culture = khazar
+				primary_culture = hunnic
+				primary_culture = siberian
+			}
+		}
+	}
+}
+
+# Sphere 10 (ECON) - Panthera
+vu_a1_sphere_10_econ = {
+	rank = {
+		1 = VU_A1_S10_ECON_R1
+		2 = VU_A1_S10_ECON_R2
+		3 = VU_A1_S10_ECON_R3
+		4 = VU_A1_S10_ECON_R4
+		5 = VU_A1_S10_ECON_R5
+		6 = VU_A1_S10_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = uzbehk
+				primary_culture = khazak
+				primary_culture = nogaybak
+				primary_culture = karapapak
+				primary_culture = kirgiz
+				primary_culture = uyghur
+				primary_culture = dzungar
+			}
+		}
+	}
+}
+
+# Sphere 10 (MIL) - Panthera
+vu_a1_sphere_10_mil = {
+	rank = {
+		1 = VU_A1_S10_MIL_R1
+		2 = VU_A1_S10_MIL_R2
+		3 = VU_A1_S10_MIL_R3
+		4 = VU_A1_S10_MIL_R4
+		5 = VU_A1_S10_MIL_R5
+		6 = VU_A1_S10_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = uzbehk
+				primary_culture = khazak
+				primary_culture = nogaybak
+				primary_culture = karapapak
+				primary_culture = kirgiz
+				primary_culture = uyghur
+				primary_culture = dzungar
+			}
+		}
+	}
+}
+
+# Sphere 10 (SCHOL) - Panthera
+vu_a1_sphere_10_schol = {
+	rank = {
+		1 = VU_A1_S10_SCHOL_R1
+		2 = VU_A1_S10_SCHOL_R2
+		3 = VU_A1_S10_SCHOL_R3
+		4 = VU_A1_S10_SCHOL_R4
+		5 = VU_A1_S10_SCHOL_R5
+		6 = VU_A1_S10_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = uzbehk
+				primary_culture = khazak
+				primary_culture = nogaybak
+				primary_culture = karapapak
+				primary_culture = kirgiz
+				primary_culture = uyghur
+				primary_culture = dzungar
+			}
+		}
+	}
+}
+
+# Sphere 11 (ECON) - Panthera
+vu_a1_sphere_11_econ = {
+	rank = {
+		1 = VU_A1_S11_ECON_R1
+		2 = VU_A1_S11_ECON_R2
+		3 = VU_A1_S11_ECON_R3
+		4 = VU_A1_S11_ECON_R4
+		5 = VU_A1_S11_ECON_R5
+		6 = VU_A1_S11_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = mongol
+				primary_culture = chahar
+				primary_culture = khalkha
+				primary_culture = oirats
+				primary_culture = evenk
+				primary_culture = yakut
+				primary_culture = yukagyr
+				primary_culture = buryat
+				primary_culture = tuvan
+				primary_culture = tungus
+			}
+		}
+	}
+}
+
+# Sphere 11 (MIL) - Panthera
+vu_a1_sphere_11_mil = {
+	rank = {
+		1 = VU_A1_S11_MIL_R1
+		2 = VU_A1_S11_MIL_R2
+		3 = VU_A1_S11_MIL_R3
+		4 = VU_A1_S11_MIL_R4
+		5 = VU_A1_S11_MIL_R5
+		6 = VU_A1_S11_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = mongol
+				primary_culture = chahar
+				primary_culture = khalkha
+				primary_culture = oirats
+				primary_culture = evenk
+				primary_culture = yakut
+				primary_culture = yukagyr
+				primary_culture = buryat
+				primary_culture = tuvan
+				primary_culture = tungus
+			}
+		}
+	}
+}
+
+# Sphere 11 (SCHOL) - Panthera
+vu_a1_sphere_11_schol = {
+	rank = {
+		1 = VU_A1_S11_SCHOL_R1
+		2 = VU_A1_S11_SCHOL_R2
+		3 = VU_A1_S11_SCHOL_R3
+		4 = VU_A1_S11_SCHOL_R4
+		5 = VU_A1_S11_SCHOL_R5
+		6 = VU_A1_S11_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = mongol
+				primary_culture = chahar
+				primary_culture = khalkha
+				primary_culture = oirats
+				primary_culture = evenk
+				primary_culture = yakut
+				primary_culture = yukagyr
+				primary_culture = buryat
+				primary_culture = tuvan
+				primary_culture = tungus
+			}
+		}
+	}
+}
+
+# Sphere 12 (ECON) - Panthera
+vu_a1_sphere_12_econ = {
+	rank = {
+		1 = VU_A1_S12_ECON_R1
+		2 = VU_A1_S12_ECON_R2
+		3 = VU_A1_S12_ECON_R3
+		4 = VU_A1_S12_ECON_R4
+		5 = VU_A1_S12_ECON_R5
+		6 = VU_A1_S12_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = greek
+				primary_culture = athenian
+				primary_culture = corinthian
+				primary_culture = spartan
+				primary_culture = theban
+				primary_culture = arvanite
+				primary_culture = cypriot
+				primary_culture = anatolian_greek
+				primary_culture = cappadocian_greek
+				primary_culture = pontic_greek
+				primary_culture = goths
+				primary_culture = griko
+			}
+		}
+	}
+}
+
+# Sphere 12 (MIL) - Panthera
+vu_a1_sphere_12_mil = {
+	rank = {
+		1 = VU_A1_S12_MIL_R1
+		2 = VU_A1_S12_MIL_R2
+		3 = VU_A1_S12_MIL_R3
+		4 = VU_A1_S12_MIL_R4
+		5 = VU_A1_S12_MIL_R5
+		6 = VU_A1_S12_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = greek
+				primary_culture = athenian
+				primary_culture = corinthian
+				primary_culture = spartan
+				primary_culture = theban
+				primary_culture = arvanite
+				primary_culture = cypriot
+				primary_culture = anatolian_greek
+				primary_culture = cappadocian_greek
+				primary_culture = pontic_greek
+				primary_culture = goths
+				primary_culture = griko
+			}
+		}
+	}
+}
+
+# Sphere 12 (SCHOL) - Panthera
+vu_a1_sphere_12_schol = {
+	rank = {
+		1 = VU_A1_S12_SCHOL_R1
+		2 = VU_A1_S12_SCHOL_R2
+		3 = VU_A1_S12_SCHOL_R3
+		4 = VU_A1_S12_SCHOL_R4
+		5 = VU_A1_S12_SCHOL_R5
+		6 = VU_A1_S12_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = greek
+				primary_culture = athenian
+				primary_culture = corinthian
+				primary_culture = spartan
+				primary_culture = theban
+				primary_culture = arvanite
+				primary_culture = cypriot
+				primary_culture = anatolian_greek
+				primary_culture = cappadocian_greek
+				primary_culture = pontic_greek
+				primary_culture = goths
+				primary_culture = griko
+			}
+		}
+	}
+}
+
+# Sphere 13 (ECON) - Panthera
+vu_a1_sphere_13_econ = {
+	rank = {
+		1 = VU_A1_S13_ECON_R1
+		2 = VU_A1_S13_ECON_R2
+		3 = VU_A1_S13_ECON_R3
+		4 = VU_A1_S13_ECON_R4
+		5 = VU_A1_S13_ECON_R5
+		6 = VU_A1_S13_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = bosnian
+				primary_culture = serbian
+				primary_culture = croatian
+				primary_culture = slovene
+				primary_culture = bulgarian
+				primary_culture = gagauz
+				primary_culture = albanian
+				primary_culture = aromanian_culture
+				primary_culture = romanian
+				primary_culture = romano_dacian
+				primary_culture = transylvanian
+			}
+		}
+	}
+}
+
+# Sphere 13 (MIL) - Panthera
+vu_a1_sphere_13_mil = {
+	rank = {
+		1 = VU_A1_S13_MIL_R1
+		2 = VU_A1_S13_MIL_R2
+		3 = VU_A1_S13_MIL_R3
+		4 = VU_A1_S13_MIL_R4
+		5 = VU_A1_S13_MIL_R5
+		6 = VU_A1_S13_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = bosnian
+				primary_culture = serbian
+				primary_culture = croatian
+				primary_culture = slovene
+				primary_culture = bulgarian
+				primary_culture = gagauz
+				primary_culture = albanian
+				primary_culture = aromanian_culture
+				primary_culture = romanian
+				primary_culture = romano_dacian
+				primary_culture = transylvanian
+			}
+		}
+	}
+}
+
+# Sphere 13 (SCHOL) - Panthera
+vu_a1_sphere_13_schol = {
+	rank = {
+		1 = VU_A1_S13_SCHOL_R1
+		2 = VU_A1_S13_SCHOL_R2
+		3 = VU_A1_S13_SCHOL_R3
+		4 = VU_A1_S13_SCHOL_R4
+		5 = VU_A1_S13_SCHOL_R5
+		6 = VU_A1_S13_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = bosnian
+				primary_culture = serbian
+				primary_culture = croatian
+				primary_culture = slovene
+				primary_culture = bulgarian
+				primary_culture = gagauz
+				primary_culture = albanian
+				primary_culture = aromanian_culture
+				primary_culture = romanian
+				primary_culture = romano_dacian
+				primary_culture = transylvanian
+			}
+		}
+	}
+}
+
+# Sphere 14 (ECON) - Panthera
+vu_a1_sphere_14_econ = {
+	rank = {
+		1 = VU_A1_S14_ECON_R1
+		2 = VU_A1_S14_ECON_R2
+		3 = VU_A1_S14_ECON_R3
+		4 = VU_A1_S14_ECON_R4
+		5 = VU_A1_S14_ECON_R5
+		6 = VU_A1_S14_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = cosmopolitan_french
+				primary_culture = normand
+				primary_culture = picard_culture
+				primary_culture = wallonian
+				primary_culture = burgundian
+				primary_culture = lorraine_culture
+				primary_culture = poitevin_culture
+				primary_culture = angevin_culture
+				primary_culture = gallo_culture
+				primary_culture = anglois
+				primary_culture = occitain
+				primary_culture = gascon
+				primary_culture = aquitaine
+				primary_culture = auvergnat_culture
+				primary_culture = arpitan
+			}
+		}
+	}
+}
+
+# Sphere 14 (MIL) - Panthera
+vu_a1_sphere_14_mil = {
+	rank = {
+		1 = VU_A1_S14_MIL_R1
+		2 = VU_A1_S14_MIL_R2
+		3 = VU_A1_S14_MIL_R3
+		4 = VU_A1_S14_MIL_R4
+		5 = VU_A1_S14_MIL_R5
+		6 = VU_A1_S14_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = cosmopolitan_french
+				primary_culture = normand
+				primary_culture = picard_culture
+				primary_culture = wallonian
+				primary_culture = burgundian
+				primary_culture = lorraine_culture
+				primary_culture = poitevin_culture
+				primary_culture = angevin_culture
+				primary_culture = gallo_culture
+				primary_culture = anglois
+				primary_culture = occitain
+				primary_culture = gascon
+				primary_culture = aquitaine
+				primary_culture = auvergnat_culture
+				primary_culture = arpitan
+			}
+		}
+	}
+}
+
+# Sphere 14 (SCHOL) - Panthera
+vu_a1_sphere_14_schol = {
+	rank = {
+		1 = VU_A1_S14_SCHOL_R1
+		2 = VU_A1_S14_SCHOL_R2
+		3 = VU_A1_S14_SCHOL_R3
+		4 = VU_A1_S14_SCHOL_R4
+		5 = VU_A1_S14_SCHOL_R5
+		6 = VU_A1_S14_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = cosmopolitan_french
+				primary_culture = normand
+				primary_culture = picard_culture
+				primary_culture = wallonian
+				primary_culture = burgundian
+				primary_culture = lorraine_culture
+				primary_culture = poitevin_culture
+				primary_culture = angevin_culture
+				primary_culture = gallo_culture
+				primary_culture = anglois
+				primary_culture = occitain
+				primary_culture = gascon
+				primary_culture = aquitaine
+				primary_culture = auvergnat_culture
+				primary_culture = arpitan
+			}
+		}
+	}
+}
+
+# Sphere 15 (ECON) - Panthera
+vu_a1_sphere_15_econ = {
+	rank = {
+		1 = VU_A1_S15_ECON_R1
+		2 = VU_A1_S15_ECON_R2
+		3 = VU_A1_S15_ECON_R3
+		4 = VU_A1_S15_ECON_R4
+		5 = VU_A1_S15_ECON_R5
+		6 = VU_A1_S15_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = neapolitan
+				primary_culture = sicilian
+				primary_culture = maltese
+				primary_culture = sardinian
+				primary_culture = lombard
+				primary_culture = piedmontese
+				primary_culture = romagnan
+				primary_culture = tuscan
+				primary_culture = umbrian
+				primary_culture = ligurian
+				primary_culture = corsican_culture
+				primary_culture = venetian
+				primary_culture = dalmatian
+				primary_culture = friulian_culture
+				primary_culture = ladin_culture
+				primary_culture = romanch_culture
+			}
+		}
+	}
+}
+
+# Sphere 15 (MIL) - Panthera
+vu_a1_sphere_15_mil = {
+	rank = {
+		1 = VU_A1_S15_MIL_R1
+		2 = VU_A1_S15_MIL_R2
+		3 = VU_A1_S15_MIL_R3
+		4 = VU_A1_S15_MIL_R4
+		5 = VU_A1_S15_MIL_R5
+		6 = VU_A1_S15_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = neapolitan
+				primary_culture = sicilian
+				primary_culture = maltese
+				primary_culture = sardinian
+				primary_culture = lombard
+				primary_culture = piedmontese
+				primary_culture = romagnan
+				primary_culture = tuscan
+				primary_culture = umbrian
+				primary_culture = ligurian
+				primary_culture = corsican_culture
+				primary_culture = venetian
+				primary_culture = dalmatian
+				primary_culture = friulian_culture
+				primary_culture = ladin_culture
+				primary_culture = romanch_culture
+			}
+		}
+	}
+}
+
+# Sphere 15 (SCHOL) - Panthera
+vu_a1_sphere_15_schol = {
+	rank = {
+		1 = VU_A1_S15_SCHOL_R1
+		2 = VU_A1_S15_SCHOL_R2
+		3 = VU_A1_S15_SCHOL_R3
+		4 = VU_A1_S15_SCHOL_R4
+		5 = VU_A1_S15_SCHOL_R5
+		6 = VU_A1_S15_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = neapolitan
+				primary_culture = sicilian
+				primary_culture = maltese
+				primary_culture = sardinian
+				primary_culture = lombard
+				primary_culture = piedmontese
+				primary_culture = romagnan
+				primary_culture = tuscan
+				primary_culture = umbrian
+				primary_culture = ligurian
+				primary_culture = corsican_culture
+				primary_culture = venetian
+				primary_culture = dalmatian
+				primary_culture = friulian_culture
+				primary_culture = ladin_culture
+				primary_culture = romanch_culture
+			}
+		}
+	}
+}
+
+# Sphere 16 (ECON) - Panthera
+vu_a1_sphere_16_econ = {
+	rank = {
+		1 = VU_A1_S16_ECON_R1
+		2 = VU_A1_S16_ECON_R2
+		3 = VU_A1_S16_ECON_R3
+		4 = VU_A1_S16_ECON_R4
+		5 = VU_A1_S16_ECON_R5
+		6 = VU_A1_S16_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = ger_dutch
+				primary_culture = ger_brabantian
+				primary_culture = ger_dutch_saxon
+				primary_culture = ger_zeelandic
+				primary_culture = ger_limburgish
+				primary_culture = ger_guelders
+				primary_culture = ger_flemish
+				primary_culture = ger_frisian
+				primary_culture = ger_east_frisian
+				primary_culture = ger_north_frisian
+				primary_culture = dutch
+				primary_culture = brabantian
+				primary_culture = dutch_saxon
+				primary_culture = zeelandic
+				primary_culture = limburgish
+				primary_culture = guelders
+				primary_culture = flemish
+				primary_culture = frisian
+				primary_culture = east_frisian
+				primary_culture = north_frisian
+				primary_culture = gothic_ger
+			}
+		}
+	}
+}
+
+# Sphere 16 (MIL) - Panthera
+vu_a1_sphere_16_mil = {
+	rank = {
+		1 = VU_A1_S16_MIL_R1
+		2 = VU_A1_S16_MIL_R2
+		3 = VU_A1_S16_MIL_R3
+		4 = VU_A1_S16_MIL_R4
+		5 = VU_A1_S16_MIL_R5
+		6 = VU_A1_S16_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = ger_dutch
+				primary_culture = ger_brabantian
+				primary_culture = ger_dutch_saxon
+				primary_culture = ger_zeelandic
+				primary_culture = ger_limburgish
+				primary_culture = ger_guelders
+				primary_culture = ger_flemish
+				primary_culture = ger_frisian
+				primary_culture = ger_east_frisian
+				primary_culture = ger_north_frisian
+				primary_culture = dutch
+				primary_culture = brabantian
+				primary_culture = dutch_saxon
+				primary_culture = zeelandic
+				primary_culture = limburgish
+				primary_culture = guelders
+				primary_culture = flemish
+				primary_culture = frisian
+				primary_culture = east_frisian
+				primary_culture = north_frisian
+				primary_culture = gothic_ger
+			}
+		}
+	}
+}
+
+# Sphere 16 (SCHOL) - Panthera
+vu_a1_sphere_16_schol = {
+	rank = {
+		1 = VU_A1_S16_SCHOL_R1
+		2 = VU_A1_S16_SCHOL_R2
+		3 = VU_A1_S16_SCHOL_R3
+		4 = VU_A1_S16_SCHOL_R4
+		5 = VU_A1_S16_SCHOL_R5
+		6 = VU_A1_S16_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = ger_dutch
+				primary_culture = ger_brabantian
+				primary_culture = ger_dutch_saxon
+				primary_culture = ger_zeelandic
+				primary_culture = ger_limburgish
+				primary_culture = ger_guelders
+				primary_culture = ger_flemish
+				primary_culture = ger_frisian
+				primary_culture = ger_east_frisian
+				primary_culture = ger_north_frisian
+				primary_culture = dutch
+				primary_culture = brabantian
+				primary_culture = dutch_saxon
+				primary_culture = zeelandic
+				primary_culture = limburgish
+				primary_culture = guelders
+				primary_culture = flemish
+				primary_culture = frisian
+				primary_culture = east_frisian
+				primary_culture = north_frisian
+				primary_culture = gothic_ger
+			}
+		}
+	}
+}
+
+# Sphere 17 (ECON) - Panthera
+vu_a1_sphere_17_econ = {
+	rank = {
+		1 = VU_A1_S17_ECON_R1
+		2 = VU_A1_S17_ECON_R2
+		3 = VU_A1_S17_ECON_R3
+		4 = VU_A1_S17_ECON_R4
+		5 = VU_A1_S17_ECON_R5
+		6 = VU_A1_S17_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = holsatian
+				primary_culture = lower_saxon
+				primary_culture = hannoverian
+				primary_culture = eastphalian
+				primary_culture = westphalian
+				primary_culture = saxon
+				primary_culture = pommeranian
+				primary_culture = prussian
+				primary_culture = silesian_german
+				primary_culture = baltic_german
+				primary_culture = transylvanian_saxons
+				primary_culture = hessian
+				primary_culture = franconian
+				primary_culture = luxembourgish
+				primary_culture = alsatian
+				primary_culture = swabian
+				primary_culture = bavarian
+				primary_culture = austrian
+				primary_culture = swiss
+				primary_culture = ashkenazi
+			}
+		}
+	}
+}
+
+# Sphere 17 (MIL) - Panthera
+vu_a1_sphere_17_mil = {
+	rank = {
+		1 = VU_A1_S17_MIL_R1
+		2 = VU_A1_S17_MIL_R2
+		3 = VU_A1_S17_MIL_R3
+		4 = VU_A1_S17_MIL_R4
+		5 = VU_A1_S17_MIL_R5
+		6 = VU_A1_S17_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = holsatian
+				primary_culture = lower_saxon
+				primary_culture = hannoverian
+				primary_culture = eastphalian
+				primary_culture = westphalian
+				primary_culture = saxon
+				primary_culture = pommeranian
+				primary_culture = prussian
+				primary_culture = silesian_german
+				primary_culture = baltic_german
+				primary_culture = transylvanian_saxons
+				primary_culture = hessian
+				primary_culture = franconian
+				primary_culture = luxembourgish
+				primary_culture = alsatian
+				primary_culture = swabian
+				primary_culture = bavarian
+				primary_culture = austrian
+				primary_culture = swiss
+				primary_culture = ashkenazi
+			}
+		}
+	}
+}
+
+# Sphere 17 (SCHOL) - Panthera
+vu_a1_sphere_17_schol = {
+	rank = {
+		1 = VU_A1_S17_SCHOL_R1
+		2 = VU_A1_S17_SCHOL_R2
+		3 = VU_A1_S17_SCHOL_R3
+		4 = VU_A1_S17_SCHOL_R4
+		5 = VU_A1_S17_SCHOL_R5
+		6 = VU_A1_S17_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = holsatian
+				primary_culture = lower_saxon
+				primary_culture = hannoverian
+				primary_culture = eastphalian
+				primary_culture = westphalian
+				primary_culture = saxon
+				primary_culture = pommeranian
+				primary_culture = prussian
+				primary_culture = silesian_german
+				primary_culture = baltic_german
+				primary_culture = transylvanian_saxons
+				primary_culture = hessian
+				primary_culture = franconian
+				primary_culture = luxembourgish
+				primary_culture = alsatian
+				primary_culture = swabian
+				primary_culture = bavarian
+				primary_culture = austrian
+				primary_culture = swiss
+				primary_culture = ashkenazi
+			}
+		}
+	}
+}
+
+# Sphere 18 (ECON) - Panthera
+vu_a1_sphere_18_econ = {
+	rank = {
+		1 = VU_A1_S18_ECON_R1
+		2 = VU_A1_S18_ECON_R2
+		3 = VU_A1_S18_ECON_R3
+		4 = VU_A1_S18_ECON_R4
+		5 = VU_A1_S18_ECON_R5
+		6 = VU_A1_S18_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = swedish
+				primary_culture = danish
+				primary_culture = norwegian
+				primary_culture = gotlander
+				primary_culture = scanian
+				primary_culture = icelandic
+				primary_culture = faroese
+				primary_culture = greenlandic
+				primary_culture = norse
+				primary_culture = sapmi
+			}
+		}
+	}
+}
+
+# Sphere 18 (MIL) - Panthera
+vu_a1_sphere_18_mil = {
+	rank = {
+		1 = VU_A1_S18_MIL_R1
+		2 = VU_A1_S18_MIL_R2
+		3 = VU_A1_S18_MIL_R3
+		4 = VU_A1_S18_MIL_R4
+		5 = VU_A1_S18_MIL_R5
+		6 = VU_A1_S18_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = swedish
+				primary_culture = danish
+				primary_culture = norwegian
+				primary_culture = gotlander
+				primary_culture = scanian
+				primary_culture = icelandic
+				primary_culture = faroese
+				primary_culture = greenlandic
+				primary_culture = norse
+				primary_culture = sapmi
+			}
+		}
+	}
+}
+
+# Sphere 18 (SCHOL) - Panthera
+vu_a1_sphere_18_schol = {
+	rank = {
+		1 = VU_A1_S18_SCHOL_R1
+		2 = VU_A1_S18_SCHOL_R2
+		3 = VU_A1_S18_SCHOL_R3
+		4 = VU_A1_S18_SCHOL_R4
+		5 = VU_A1_S18_SCHOL_R5
+		6 = VU_A1_S18_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = swedish
+				primary_culture = danish
+				primary_culture = norwegian
+				primary_culture = gotlander
+				primary_culture = scanian
+				primary_culture = icelandic
+				primary_culture = faroese
+				primary_culture = greenlandic
+				primary_culture = norse
+				primary_culture = sapmi
+			}
+		}
+	}
+}
+
+# Sphere 19 (ECON) - Panthera
+vu_a1_sphere_19_econ = {
+	rank = {
+		1 = VU_A1_S19_ECON_R1
+		2 = VU_A1_S19_ECON_R2
+		3 = VU_A1_S19_ECON_R3
+		4 = VU_A1_S19_ECON_R4
+		5 = VU_A1_S19_ECON_R5
+		6 = VU_A1_S19_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = english
+				primary_culture = anglo_irish
+				primary_culture = lowland_scottish
+			}
+		}
+	}
+}
+
+# Sphere 19 (MIL) - Panthera
+vu_a1_sphere_19_mil = {
+	rank = {
+		1 = VU_A1_S19_MIL_R1
+		2 = VU_A1_S19_MIL_R2
+		3 = VU_A1_S19_MIL_R3
+		4 = VU_A1_S19_MIL_R4
+		5 = VU_A1_S19_MIL_R5
+		6 = VU_A1_S19_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = english
+				primary_culture = anglo_irish
+				primary_culture = lowland_scottish
+			}
+		}
+	}
+}
+
+# Sphere 19 (SCHOL) - Panthera
+vu_a1_sphere_19_schol = {
+	rank = {
+		1 = VU_A1_S19_SCHOL_R1
+		2 = VU_A1_S19_SCHOL_R2
+		3 = VU_A1_S19_SCHOL_R3
+		4 = VU_A1_S19_SCHOL_R4
+		5 = VU_A1_S19_SCHOL_R5
+		6 = VU_A1_S19_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = english
+				primary_culture = anglo_irish
+				primary_culture = lowland_scottish
+			}
+		}
+	}
+}
+
+# Sphere 20 (ECON) - Panthera
+vu_a1_sphere_20_econ = {
+	rank = {
+		1 = VU_A1_S20_ECON_R1
+		2 = VU_A1_S20_ECON_R2
+		3 = VU_A1_S20_ECON_R3
+		4 = VU_A1_S20_ECON_R4
+		5 = VU_A1_S20_ECON_R5
+		6 = VU_A1_S20_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = celtic_irish_culture
+				primary_culture = celtic_highland_scottish_culture
+				primary_culture = gallgaidheil
+				primary_culture = manx
+				primary_culture = celtic_welsh_culture
+				primary_culture = celtic_cornish_culture
+				primary_culture = celtic_breton_culture
+				primary_culture = galician_celtic
+			}
+		}
+	}
+}
+
+# Sphere 20 (MIL) - Panthera
+vu_a1_sphere_20_mil = {
+	rank = {
+		1 = VU_A1_S20_MIL_R1
+		2 = VU_A1_S20_MIL_R2
+		3 = VU_A1_S20_MIL_R3
+		4 = VU_A1_S20_MIL_R4
+		5 = VU_A1_S20_MIL_R5
+		6 = VU_A1_S20_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = celtic_irish_culture
+				primary_culture = celtic_highland_scottish_culture
+				primary_culture = gallgaidheil
+				primary_culture = manx
+				primary_culture = celtic_welsh_culture
+				primary_culture = celtic_cornish_culture
+				primary_culture = celtic_breton_culture
+				primary_culture = galician_celtic
+			}
+		}
+	}
+}
+
+# Sphere 20 (SCHOL) - Panthera
+vu_a1_sphere_20_schol = {
+	rank = {
+		1 = VU_A1_S20_SCHOL_R1
+		2 = VU_A1_S20_SCHOL_R2
+		3 = VU_A1_S20_SCHOL_R3
+		4 = VU_A1_S20_SCHOL_R4
+		5 = VU_A1_S20_SCHOL_R5
+		6 = VU_A1_S20_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = celtic_irish_culture
+				primary_culture = celtic_highland_scottish_culture
+				primary_culture = gallgaidheil
+				primary_culture = manx
+				primary_culture = celtic_welsh_culture
+				primary_culture = celtic_cornish_culture
+				primary_culture = celtic_breton_culture
+				primary_culture = galician_celtic
+			}
+		}
+	}
+}
+
+# Sphere 21 (ECON) - Panthera
+vu_a1_sphere_21_econ = {
+	rank = {
+		1 = VU_A1_S21_ECON_R1
+		2 = VU_A1_S21_ECON_R2
+		3 = VU_A1_S21_ECON_R3
+		4 = VU_A1_S21_ECON_R4
+		5 = VU_A1_S21_ECON_R5
+		6 = VU_A1_S21_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = muscovite
+				primary_culture = novgorodian
+				primary_culture = ryazanian
+				primary_culture = russian
+				primary_culture = byelorussian
+				primary_culture = ruthenian
+				primary_culture = volhynian
+				primary_culture = polesian
+				primary_culture = rusyn
+				primary_culture = cossack
+			}
+		}
+	}
+}
+
+# Sphere 21 (MIL) - Panthera
+vu_a1_sphere_21_mil = {
+	rank = {
+		1 = VU_A1_S21_MIL_R1
+		2 = VU_A1_S21_MIL_R2
+		3 = VU_A1_S21_MIL_R3
+		4 = VU_A1_S21_MIL_R4
+		5 = VU_A1_S21_MIL_R5
+		6 = VU_A1_S21_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = muscovite
+				primary_culture = novgorodian
+				primary_culture = ryazanian
+				primary_culture = russian
+				primary_culture = byelorussian
+				primary_culture = ruthenian
+				primary_culture = volhynian
+				primary_culture = polesian
+				primary_culture = rusyn
+				primary_culture = cossack
+			}
+		}
+	}
+}
+
+# Sphere 21 (SCHOL) - Panthera
+vu_a1_sphere_21_schol = {
+	rank = {
+		1 = VU_A1_S21_SCHOL_R1
+		2 = VU_A1_S21_SCHOL_R2
+		3 = VU_A1_S21_SCHOL_R3
+		4 = VU_A1_S21_SCHOL_R4
+		5 = VU_A1_S21_SCHOL_R5
+		6 = VU_A1_S21_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = muscovite
+				primary_culture = novgorodian
+				primary_culture = ryazanian
+				primary_culture = russian
+				primary_culture = byelorussian
+				primary_culture = ruthenian
+				primary_culture = volhynian
+				primary_culture = polesian
+				primary_culture = rusyn
+				primary_culture = cossack
+			}
+		}
+	}
+}
+
+# Sphere 22 (ECON) - Panthera
+vu_a1_sphere_22_econ = {
+	rank = {
+		1 = VU_A1_S22_ECON_R1
+		2 = VU_A1_S22_ECON_R2
+		3 = VU_A1_S22_ECON_R3
+		4 = VU_A1_S22_ECON_R4
+		5 = VU_A1_S22_ECON_R5
+		6 = VU_A1_S22_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = polish
+				primary_culture = kashubian_culture
+				primary_culture = polabian_culture
+				primary_culture = sorbian
+				primary_culture = wendish
+				primary_culture = polishBOH
+				primary_culture = sorbianBOH
+				primary_culture = czech
+				primary_culture = moravian
+				primary_culture = schlesian
+				primary_culture = slovak
+				primary_culture = czechBOH
+				primary_culture = schlesianBOH
+			}
+		}
+	}
+}
+
+# Sphere 22 (MIL) - Panthera
+vu_a1_sphere_22_mil = {
+	rank = {
+		1 = VU_A1_S22_MIL_R1
+		2 = VU_A1_S22_MIL_R2
+		3 = VU_A1_S22_MIL_R3
+		4 = VU_A1_S22_MIL_R4
+		5 = VU_A1_S22_MIL_R5
+		6 = VU_A1_S22_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = polish
+				primary_culture = kashubian_culture
+				primary_culture = polabian_culture
+				primary_culture = sorbian
+				primary_culture = wendish
+				primary_culture = polishBOH
+				primary_culture = sorbianBOH
+				primary_culture = czech
+				primary_culture = moravian
+				primary_culture = schlesian
+				primary_culture = slovak
+				primary_culture = czechBOH
+				primary_culture = schlesianBOH
+			}
+		}
+	}
+}
+
+# Sphere 22 (SCHOL) - Panthera
+vu_a1_sphere_22_schol = {
+	rank = {
+		1 = VU_A1_S22_SCHOL_R1
+		2 = VU_A1_S22_SCHOL_R2
+		3 = VU_A1_S22_SCHOL_R3
+		4 = VU_A1_S22_SCHOL_R4
+		5 = VU_A1_S22_SCHOL_R5
+		6 = VU_A1_S22_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = polish
+				primary_culture = kashubian_culture
+				primary_culture = polabian_culture
+				primary_culture = sorbian
+				primary_culture = wendish
+				primary_culture = polishBOH
+				primary_culture = sorbianBOH
+				primary_culture = czech
+				primary_culture = moravian
+				primary_culture = schlesian
+				primary_culture = slovak
+				primary_culture = czechBOH
+				primary_culture = schlesianBOH
+			}
+		}
+	}
+}
+
+# Sphere 23 (ECON) - Panthera
+vu_a1_sphere_23_econ = {
+	rank = {
+		1 = VU_A1_S23_ECON_R1
+		2 = VU_A1_S23_ECON_R2
+		3 = VU_A1_S23_ECON_R3
+		4 = VU_A1_S23_ECON_R4
+		5 = VU_A1_S23_ECON_R5
+		6 = VU_A1_S23_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = hungarian
+				primary_culture = szekely
+				primary_culture = cuman
+			}
+		}
+	}
+}
+
+# Sphere 23 (MIL) - Panthera
+vu_a1_sphere_23_mil = {
+	rank = {
+		1 = VU_A1_S23_MIL_R1
+		2 = VU_A1_S23_MIL_R2
+		3 = VU_A1_S23_MIL_R3
+		4 = VU_A1_S23_MIL_R4
+		5 = VU_A1_S23_MIL_R5
+		6 = VU_A1_S23_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = hungarian
+				primary_culture = szekely
+				primary_culture = cuman
+			}
+		}
+	}
+}
+
+# Sphere 23 (SCHOL) - Panthera
+vu_a1_sphere_23_schol = {
+	rank = {
+		1 = VU_A1_S23_SCHOL_R1
+		2 = VU_A1_S23_SCHOL_R2
+		3 = VU_A1_S23_SCHOL_R3
+		4 = VU_A1_S23_SCHOL_R4
+		5 = VU_A1_S23_SCHOL_R5
+		6 = VU_A1_S23_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = hungarian
+				primary_culture = szekely
+				primary_culture = cuman
+			}
+		}
+	}
+}
+
+# Sphere 24 (ECON) - Panthera
+vu_a1_sphere_24_econ = {
+	rank = {
+		1 = VU_A1_S24_ECON_R1
+		2 = VU_A1_S24_ECON_R2
+		3 = VU_A1_S24_ECON_R3
+		4 = VU_A1_S24_ECON_R4
+		5 = VU_A1_S24_ECON_R5
+		6 = VU_A1_S24_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = lithuanian
+				primary_culture = pruthenian
+				primary_culture = yotvingian_culture
+				primary_culture = sklavian
+				primary_culture = curonian
+				primary_culture = zemgalian
+				primary_culture = selonian
+				primary_culture = latgalian
+				primary_culture = latvian
+				primary_culture = finnish
+				primary_culture = karelian
+				primary_culture = ingrian
+				primary_culture = vu_vepsian
+				primary_culture = vu_livviki
+				primary_culture = vu_ludic
+				primary_culture = estonian
+				primary_culture = livonian
+			}
+		}
+	}
+}
+
+# Sphere 24 (MIL) - Panthera
+vu_a1_sphere_24_mil = {
+	rank = {
+		1 = VU_A1_S24_MIL_R1
+		2 = VU_A1_S24_MIL_R2
+		3 = VU_A1_S24_MIL_R3
+		4 = VU_A1_S24_MIL_R4
+		5 = VU_A1_S24_MIL_R5
+		6 = VU_A1_S24_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = lithuanian
+				primary_culture = pruthenian
+				primary_culture = yotvingian_culture
+				primary_culture = sklavian
+				primary_culture = curonian
+				primary_culture = zemgalian
+				primary_culture = selonian
+				primary_culture = latgalian
+				primary_culture = latvian
+				primary_culture = finnish
+				primary_culture = karelian
+				primary_culture = ingrian
+				primary_culture = vu_vepsian
+				primary_culture = vu_livviki
+				primary_culture = vu_ludic
+				primary_culture = estonian
+				primary_culture = livonian
+			}
+		}
+	}
+}
+
+# Sphere 24 (SCHOL) - Panthera
+vu_a1_sphere_24_schol = {
+	rank = {
+		1 = VU_A1_S24_SCHOL_R1
+		2 = VU_A1_S24_SCHOL_R2
+		3 = VU_A1_S24_SCHOL_R3
+		4 = VU_A1_S24_SCHOL_R4
+		5 = VU_A1_S24_SCHOL_R5
+		6 = VU_A1_S24_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = lithuanian
+				primary_culture = pruthenian
+				primary_culture = yotvingian_culture
+				primary_culture = sklavian
+				primary_culture = curonian
+				primary_culture = zemgalian
+				primary_culture = selonian
+				primary_culture = latgalian
+				primary_culture = latvian
+				primary_culture = finnish
+				primary_culture = karelian
+				primary_culture = ingrian
+				primary_culture = vu_vepsian
+				primary_culture = vu_livviki
+				primary_culture = vu_ludic
+				primary_culture = estonian
+				primary_culture = livonian
+			}
+		}
+	}
+}
+
+# Sphere 25 (ECON) - Panthera
+vu_a1_sphere_25_econ = {
+	rank = {
+		1 = VU_A1_S25_ECON_R1
+		2 = VU_A1_S25_ECON_R2
+		3 = VU_A1_S25_ECON_R3
+		4 = VU_A1_S25_ECON_R4
+		5 = VU_A1_S25_ECON_R5
+		6 = VU_A1_S25_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = vu_komi
+				primary_culture = vu_mari
+				primary_culture = vu_udmurt
+				primary_culture = vu_erzya
+				primary_culture = vu_mordvinic
+				primary_culture = uralic
+				primary_culture = ostyaki
+				primary_culture = samoyed
+				primary_culture = vu_solkup
+			}
+		}
+	}
+}
+
+# Sphere 25 (MIL) - Panthera
+vu_a1_sphere_25_mil = {
+	rank = {
+		1 = VU_A1_S25_MIL_R1
+		2 = VU_A1_S25_MIL_R2
+		3 = VU_A1_S25_MIL_R3
+		4 = VU_A1_S25_MIL_R4
+		5 = VU_A1_S25_MIL_R5
+		6 = VU_A1_S25_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = vu_komi
+				primary_culture = vu_mari
+				primary_culture = vu_udmurt
+				primary_culture = vu_erzya
+				primary_culture = vu_mordvinic
+				primary_culture = uralic
+				primary_culture = ostyaki
+				primary_culture = samoyed
+				primary_culture = vu_solkup
+			}
+		}
+	}
+}
+
+# Sphere 25 (SCHOL) - Panthera
+vu_a1_sphere_25_schol = {
+	rank = {
+		1 = VU_A1_S25_SCHOL_R1
+		2 = VU_A1_S25_SCHOL_R2
+		3 = VU_A1_S25_SCHOL_R3
+		4 = VU_A1_S25_SCHOL_R4
+		5 = VU_A1_S25_SCHOL_R5
+		6 = VU_A1_S25_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = vu_komi
+				primary_culture = vu_mari
+				primary_culture = vu_udmurt
+				primary_culture = vu_erzya
+				primary_culture = vu_mordvinic
+				primary_culture = uralic
+				primary_culture = ostyaki
+				primary_culture = samoyed
+				primary_culture = vu_solkup
+			}
+		}
+	}
+}
+
+# Sphere 26 (ECON) - Panthera
+vu_a1_sphere_26_econ = {
+	rank = {
+		1 = VU_A1_S26_ECON_R1
+		2 = VU_A1_S26_ECON_R2
+		3 = VU_A1_S26_ECON_R3
+		4 = VU_A1_S26_ECON_R4
+		5 = VU_A1_S26_ECON_R5
+		6 = VU_A1_S26_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = mali
+				primary_culture = mende
+				primary_culture = songhai
+				primary_culture = soninke
+				primary_culture = bambara
+				primary_culture = bozo
+				primary_culture = dyola
+				primary_culture = temne
+				primary_culture = balante
+				primary_culture = susu
+				primary_culture = malinke
+				primary_culture = dan_culture
+				primary_culture = loma_kpelle
+				primary_culture = senegambian
+				primary_culture = fulani
+				primary_culture = kissi
+				primary_culture = gola
+				primary_culture = wolof
+				primary_culture = serer
+				primary_culture = yorumba
+				primary_culture = adja
+				primary_culture = aizo
+				primary_culture = aka
+				primary_culture = adangme
+				primary_culture = anyi
+				primary_culture = baule
+				primary_culture = bete
+				primary_culture = brong
+				primary_culture = bassa
+				primary_culture = ewe
+				primary_culture = fanti
+				primary_culture = kru
+				primary_culture = ngere
+				primary_culture = nupe
+				primary_culture = fon
+				primary_culture = grunshi
+				primary_culture = mossi
+				primary_culture = dagomba
+				primary_culture = bargu
+				primary_culture = gurma
+				primary_culture = kabre
+				primary_culture = ouatchi
+				primary_culture = senufo
+				primary_culture = somba
+			}
+		}
+	}
+}
+
+# Sphere 26 (MIL) - Panthera
+vu_a1_sphere_26_mil = {
+	rank = {
+		1 = VU_A1_S26_MIL_R1
+		2 = VU_A1_S26_MIL_R2
+		3 = VU_A1_S26_MIL_R3
+		4 = VU_A1_S26_MIL_R4
+		5 = VU_A1_S26_MIL_R5
+		6 = VU_A1_S26_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = mali
+				primary_culture = mende
+				primary_culture = songhai
+				primary_culture = soninke
+				primary_culture = bambara
+				primary_culture = bozo
+				primary_culture = dyola
+				primary_culture = temne
+				primary_culture = balante
+				primary_culture = susu
+				primary_culture = malinke
+				primary_culture = dan_culture
+				primary_culture = loma_kpelle
+				primary_culture = senegambian
+				primary_culture = fulani
+				primary_culture = kissi
+				primary_culture = gola
+				primary_culture = wolof
+				primary_culture = serer
+				primary_culture = yorumba
+				primary_culture = adja
+				primary_culture = aizo
+				primary_culture = aka
+				primary_culture = adangme
+				primary_culture = anyi
+				primary_culture = baule
+				primary_culture = bete
+				primary_culture = brong
+				primary_culture = bassa
+				primary_culture = ewe
+				primary_culture = fanti
+				primary_culture = kru
+				primary_culture = ngere
+				primary_culture = nupe
+				primary_culture = fon
+				primary_culture = grunshi
+				primary_culture = mossi
+				primary_culture = dagomba
+				primary_culture = bargu
+				primary_culture = gurma
+				primary_culture = kabre
+				primary_culture = ouatchi
+				primary_culture = senufo
+				primary_culture = somba
+			}
+		}
+	}
+}
+
+# Sphere 26 (SCHOL) - Panthera
+vu_a1_sphere_26_schol = {
+	rank = {
+		1 = VU_A1_S26_SCHOL_R1
+		2 = VU_A1_S26_SCHOL_R2
+		3 = VU_A1_S26_SCHOL_R3
+		4 = VU_A1_S26_SCHOL_R4
+		5 = VU_A1_S26_SCHOL_R5
+		6 = VU_A1_S26_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = mali
+				primary_culture = mende
+				primary_culture = songhai
+				primary_culture = soninke
+				primary_culture = bambara
+				primary_culture = bozo
+				primary_culture = dyola
+				primary_culture = temne
+				primary_culture = balante
+				primary_culture = susu
+				primary_culture = malinke
+				primary_culture = dan_culture
+				primary_culture = loma_kpelle
+				primary_culture = senegambian
+				primary_culture = fulani
+				primary_culture = kissi
+				primary_culture = gola
+				primary_culture = wolof
+				primary_culture = serer
+				primary_culture = yorumba
+				primary_culture = adja
+				primary_culture = aizo
+				primary_culture = aka
+				primary_culture = adangme
+				primary_culture = anyi
+				primary_culture = baule
+				primary_culture = bete
+				primary_culture = brong
+				primary_culture = bassa
+				primary_culture = ewe
+				primary_culture = fanti
+				primary_culture = kru
+				primary_culture = ngere
+				primary_culture = nupe
+				primary_culture = fon
+				primary_culture = grunshi
+				primary_culture = mossi
+				primary_culture = dagomba
+				primary_culture = bargu
+				primary_culture = gurma
+				primary_culture = kabre
+				primary_culture = ouatchi
+				primary_culture = senufo
+				primary_culture = somba
+			}
+		}
+	}
+}
+
+# Sphere 27 (ECON) - Panthera
+vu_a1_sphere_27_econ = {
+	rank = {
+		1 = VU_A1_S27_ECON_R1
+		2 = VU_A1_S27_ECON_R2
+		3 = VU_A1_S27_ECON_R3
+		4 = VU_A1_S27_ECON_R4
+		5 = VU_A1_S27_ECON_R5
+		6 = VU_A1_S27_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = hausa
+				primary_culture = kanuri
+				primary_culture = bilala
+				primary_culture = tunjur
+				primary_culture = fur_culture
+				primary_culture = tegali_culture
+			}
+		}
+	}
+}
+
+# Sphere 27 (MIL) - Panthera
+vu_a1_sphere_27_mil = {
+	rank = {
+		1 = VU_A1_S27_MIL_R1
+		2 = VU_A1_S27_MIL_R2
+		3 = VU_A1_S27_MIL_R3
+		4 = VU_A1_S27_MIL_R4
+		5 = VU_A1_S27_MIL_R5
+		6 = VU_A1_S27_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = hausa
+				primary_culture = kanuri
+				primary_culture = bilala
+				primary_culture = tunjur
+				primary_culture = fur_culture
+				primary_culture = tegali_culture
+			}
+		}
+	}
+}
+
+# Sphere 27 (SCHOL) - Panthera
+vu_a1_sphere_27_schol = {
+	rank = {
+		1 = VU_A1_S27_SCHOL_R1
+		2 = VU_A1_S27_SCHOL_R2
+		3 = VU_A1_S27_SCHOL_R3
+		4 = VU_A1_S27_SCHOL_R4
+		5 = VU_A1_S27_SCHOL_R5
+		6 = VU_A1_S27_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = hausa
+				primary_culture = kanuri
+				primary_culture = bilala
+				primary_culture = tunjur
+				primary_culture = fur_culture
+				primary_culture = tegali_culture
+			}
+		}
+	}
+}
+
+# Sphere 28 (ECON) - Panthera
+vu_a1_sphere_28_econ = {
+	rank = {
+		1 = VU_A1_S28_ECON_R1
+		2 = VU_A1_S28_ECON_R2
+		3 = VU_A1_S28_ECON_R3
+		4 = VU_A1_S28_ECON_R4
+		5 = VU_A1_S28_ECON_R5
+		6 = VU_A1_S28_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = somali
+				primary_culture = harari
+				primary_culture = afar
+				primary_culture = oromo
+				primary_culture = tigray
+				primary_culture = sidamo
+				primary_culture = amhara
+				primary_culture = beta_israeli
+			}
+		}
+	}
+}
+
+# Sphere 28 (MIL) - Panthera
+vu_a1_sphere_28_mil = {
+	rank = {
+		1 = VU_A1_S28_MIL_R1
+		2 = VU_A1_S28_MIL_R2
+		3 = VU_A1_S28_MIL_R3
+		4 = VU_A1_S28_MIL_R4
+		5 = VU_A1_S28_MIL_R5
+		6 = VU_A1_S28_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = somali
+				primary_culture = harari
+				primary_culture = afar
+				primary_culture = oromo
+				primary_culture = tigray
+				primary_culture = sidamo
+				primary_culture = amhara
+				primary_culture = beta_israeli
+			}
+		}
+	}
+}
+
+# Sphere 28 (SCHOL) - Panthera
+vu_a1_sphere_28_schol = {
+	rank = {
+		1 = VU_A1_S28_SCHOL_R1
+		2 = VU_A1_S28_SCHOL_R2
+		3 = VU_A1_S28_SCHOL_R3
+		4 = VU_A1_S28_SCHOL_R4
+		5 = VU_A1_S28_SCHOL_R5
+		6 = VU_A1_S28_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = somali
+				primary_culture = harari
+				primary_culture = afar
+				primary_culture = oromo
+				primary_culture = tigray
+				primary_culture = sidamo
+				primary_culture = amhara
+				primary_culture = beta_israeli
+			}
+		}
+	}
+}
+
+# Sphere 29 (ECON) - Panthera
+vu_a1_sphere_29_econ = {
+	rank = {
+		1 = VU_A1_S29_ECON_R1
+		2 = VU_A1_S29_ECON_R2
+		3 = VU_A1_S29_ECON_R3
+		4 = VU_A1_S29_ECON_R4
+		5 = VU_A1_S29_ECON_R5
+		6 = VU_A1_S29_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = mbundu
+				primary_culture = luba
+				primary_culture = matamba
+				primary_culture = kongolese
+				primary_culture = yaka
+				primary_culture = kuba
+				primary_culture = mbangala
+				primary_culture = jukun
+				primary_culture = sawabantu
+				primary_culture = ovambo_culture
+				primary_culture = kavango_culture
+				primary_culture = mucubal
+				primary_culture = ovimbundu
+				primary_culture = nyaneka_humbe
+				primary_culture = chokwe
+				primary_culture = lunda
+				primary_culture = ganguela
+				primary_culture = mbunda
+				primary_culture = malwena
+				primary_culture = malwimbi
+				primary_culture = xindonga
+			}
+		}
+	}
+}
+
+# Sphere 29 (MIL) - Panthera
+vu_a1_sphere_29_mil = {
+	rank = {
+		1 = VU_A1_S29_MIL_R1
+		2 = VU_A1_S29_MIL_R2
+		3 = VU_A1_S29_MIL_R3
+		4 = VU_A1_S29_MIL_R4
+		5 = VU_A1_S29_MIL_R5
+		6 = VU_A1_S29_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = mbundu
+				primary_culture = luba
+				primary_culture = matamba
+				primary_culture = kongolese
+				primary_culture = yaka
+				primary_culture = kuba
+				primary_culture = mbangala
+				primary_culture = jukun
+				primary_culture = sawabantu
+				primary_culture = ovambo_culture
+				primary_culture = kavango_culture
+				primary_culture = mucubal
+				primary_culture = ovimbundu
+				primary_culture = nyaneka_humbe
+				primary_culture = chokwe
+				primary_culture = lunda
+				primary_culture = ganguela
+				primary_culture = mbunda
+				primary_culture = malwena
+				primary_culture = malwimbi
+				primary_culture = xindonga
+			}
+		}
+	}
+}
+
+# Sphere 29 (SCHOL) - Panthera
+vu_a1_sphere_29_schol = {
+	rank = {
+		1 = VU_A1_S29_SCHOL_R1
+		2 = VU_A1_S29_SCHOL_R2
+		3 = VU_A1_S29_SCHOL_R3
+		4 = VU_A1_S29_SCHOL_R4
+		5 = VU_A1_S29_SCHOL_R5
+		6 = VU_A1_S29_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = mbundu
+				primary_culture = luba
+				primary_culture = matamba
+				primary_culture = kongolese
+				primary_culture = yaka
+				primary_culture = kuba
+				primary_culture = mbangala
+				primary_culture = jukun
+				primary_culture = sawabantu
+				primary_culture = ovambo_culture
+				primary_culture = kavango_culture
+				primary_culture = mucubal
+				primary_culture = ovimbundu
+				primary_culture = nyaneka_humbe
+				primary_culture = chokwe
+				primary_culture = lunda
+				primary_culture = ganguela
+				primary_culture = mbunda
+				primary_culture = malwena
+				primary_culture = malwimbi
+				primary_culture = xindonga
+			}
+		}
+	}
+}
+
+# Sphere 30 (ECON) - Panthera
+vu_a1_sphere_30_econ = {
+	rank = {
+		1 = VU_A1_S30_ECON_R1
+		2 = VU_A1_S30_ECON_R2
+		3 = VU_A1_S30_ECON_R3
+		4 = VU_A1_S30_ECON_R4
+		5 = VU_A1_S30_ECON_R5
+		6 = VU_A1_S30_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = rwandan
+				primary_culture = ganda
+				primary_culture = masaba
+				primary_culture = takama
+				primary_culture = bena
+				primary_culture = bantu
+				primary_culture = swahili
+				primary_culture = madagascan
+				primary_culture = madagasque
+			}
+		}
+	}
+}
+
+# Sphere 30 (MIL) - Panthera
+vu_a1_sphere_30_mil = {
+	rank = {
+		1 = VU_A1_S30_MIL_R1
+		2 = VU_A1_S30_MIL_R2
+		3 = VU_A1_S30_MIL_R3
+		4 = VU_A1_S30_MIL_R4
+		5 = VU_A1_S30_MIL_R5
+		6 = VU_A1_S30_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = rwandan
+				primary_culture = ganda
+				primary_culture = masaba
+				primary_culture = takama
+				primary_culture = bena
+				primary_culture = bantu
+				primary_culture = swahili
+				primary_culture = madagascan
+				primary_culture = madagasque
+			}
+		}
+	}
+}
+
+# Sphere 30 (SCHOL) - Panthera
+vu_a1_sphere_30_schol = {
+	rank = {
+		1 = VU_A1_S30_SCHOL_R1
+		2 = VU_A1_S30_SCHOL_R2
+		3 = VU_A1_S30_SCHOL_R3
+		4 = VU_A1_S30_SCHOL_R4
+		5 = VU_A1_S30_SCHOL_R5
+		6 = VU_A1_S30_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = rwandan
+				primary_culture = ganda
+				primary_culture = masaba
+				primary_culture = takama
+				primary_culture = bena
+				primary_culture = bantu
+				primary_culture = swahili
+				primary_culture = madagascan
+				primary_culture = madagasque
+			}
+		}
+	}
+}
+
+# Sphere 31 (ECON) - Panthera
+vu_a1_sphere_31_econ = {
+	rank = {
+		1 = VU_A1_S31_ECON_R1
+		2 = VU_A1_S31_ECON_R2
+		3 = VU_A1_S31_ECON_R3
+		4 = VU_A1_S31_ECON_R4
+		5 = VU_A1_S31_ECON_R5
+		6 = VU_A1_S31_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = makua
+				primary_culture = nguni
+				primary_culture = bemba
+				primary_culture = shona
+				primary_culture = nyasa
+				primary_culture = zulu
+				primary_culture = tswana_culture
+				primary_culture = tsonga_culture
+				primary_culture = khoisan
+				primary_culture = san_culture
+				primary_culture = kama_culture
+				primary_culture = tshu_khwe_culture
+				primary_culture = tshu_culture
+				primary_culture = kwadi_culture
+				primary_culture = juu_culture
+				primary_culture = gana_culture
+				primary_culture = nharo_culture
+				primary_culture = xoo_culture
+				primary_culture = khomani_culture
+				primary_culture = gui_culture
+				primary_culture = kung_culture
+				primary_culture = amkoe_culture
+				primary_culture = ilani_culture
+			}
+		}
+	}
+}
+
+# Sphere 31 (MIL) - Panthera
+vu_a1_sphere_31_mil = {
+	rank = {
+		1 = VU_A1_S31_MIL_R1
+		2 = VU_A1_S31_MIL_R2
+		3 = VU_A1_S31_MIL_R3
+		4 = VU_A1_S31_MIL_R4
+		5 = VU_A1_S31_MIL_R5
+		6 = VU_A1_S31_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = makua
+				primary_culture = nguni
+				primary_culture = bemba
+				primary_culture = shona
+				primary_culture = nyasa
+				primary_culture = zulu
+				primary_culture = tswana_culture
+				primary_culture = tsonga_culture
+				primary_culture = khoisan
+				primary_culture = san_culture
+				primary_culture = kama_culture
+				primary_culture = tshu_khwe_culture
+				primary_culture = tshu_culture
+				primary_culture = kwadi_culture
+				primary_culture = juu_culture
+				primary_culture = gana_culture
+				primary_culture = nharo_culture
+				primary_culture = xoo_culture
+				primary_culture = khomani_culture
+				primary_culture = gui_culture
+				primary_culture = kung_culture
+				primary_culture = amkoe_culture
+				primary_culture = ilani_culture
+			}
+		}
+	}
+}
+
+# Sphere 31 (SCHOL) - Panthera
+vu_a1_sphere_31_schol = {
+	rank = {
+		1 = VU_A1_S31_SCHOL_R1
+		2 = VU_A1_S31_SCHOL_R2
+		3 = VU_A1_S31_SCHOL_R3
+		4 = VU_A1_S31_SCHOL_R4
+		5 = VU_A1_S31_SCHOL_R5
+		6 = VU_A1_S31_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = makua
+				primary_culture = nguni
+				primary_culture = bemba
+				primary_culture = shona
+				primary_culture = nyasa
+				primary_culture = zulu
+				primary_culture = tswana_culture
+				primary_culture = tsonga_culture
+				primary_culture = khoisan
+				primary_culture = san_culture
+				primary_culture = kama_culture
+				primary_culture = tshu_khwe_culture
+				primary_culture = tshu_culture
+				primary_culture = kwadi_culture
+				primary_culture = juu_culture
+				primary_culture = gana_culture
+				primary_culture = nharo_culture
+				primary_culture = xoo_culture
+				primary_culture = khomani_culture
+				primary_culture = gui_culture
+				primary_culture = kung_culture
+				primary_culture = amkoe_culture
+				primary_culture = ilani_culture
+			}
+		}
+	}
+}
+
+# Sphere 32 (ECON) - Panthera
+vu_a1_sphere_32_econ = {
+	rank = {
+		1 = VU_A1_S32_ECON_R1
+		2 = VU_A1_S32_ECON_R2
+		3 = VU_A1_S32_ECON_R3
+		4 = VU_A1_S32_ECON_R4
+		5 = VU_A1_S32_ECON_R5
+		6 = VU_A1_S32_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = panjabi
+				primary_culture = kashmiri
+				primary_culture = sindhi
+				primary_culture = rajput
+				primary_culture = gujarati
+				primary_culture = parsi
+				primary_culture = saurashtri
+				primary_culture = brahui
+			}
+		}
+	}
+}
+
+# Sphere 32 (MIL) - Panthera
+vu_a1_sphere_32_mil = {
+	rank = {
+		1 = VU_A1_S32_MIL_R1
+		2 = VU_A1_S32_MIL_R2
+		3 = VU_A1_S32_MIL_R3
+		4 = VU_A1_S32_MIL_R4
+		5 = VU_A1_S32_MIL_R5
+		6 = VU_A1_S32_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = panjabi
+				primary_culture = kashmiri
+				primary_culture = sindhi
+				primary_culture = rajput
+				primary_culture = gujarati
+				primary_culture = parsi
+				primary_culture = saurashtri
+				primary_culture = brahui
+			}
+		}
+	}
+}
+
+# Sphere 32 (SCHOL) - Panthera
+vu_a1_sphere_32_schol = {
+	rank = {
+		1 = VU_A1_S32_SCHOL_R1
+		2 = VU_A1_S32_SCHOL_R2
+		3 = VU_A1_S32_SCHOL_R3
+		4 = VU_A1_S32_SCHOL_R4
+		5 = VU_A1_S32_SCHOL_R5
+		6 = VU_A1_S32_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = panjabi
+				primary_culture = kashmiri
+				primary_culture = sindhi
+				primary_culture = rajput
+				primary_culture = gujarati
+				primary_culture = parsi
+				primary_culture = saurashtri
+				primary_culture = brahui
+			}
+		}
+	}
+}
+
+# Sphere 33 (ECON) - Panthera
+vu_a1_sphere_33_econ = {
+	rank = {
+		1 = VU_A1_S33_ECON_R1
+		2 = VU_A1_S33_ECON_R2
+		3 = VU_A1_S33_ECON_R3
+		4 = VU_A1_S33_ECON_R4
+		5 = VU_A1_S33_ECON_R5
+		6 = VU_A1_S33_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = avadhi
+				primary_culture = kanauji
+				primary_culture = vindhyan
+				primary_culture = malvi
+				primary_culture = assamese
+				primary_culture = bengali
+				primary_culture = kochi
+				primary_culture = bihari
+				primary_culture = pahari
+				primary_culture = nepali
+				primary_culture = oriya
+				primary_culture = gondi
+				primary_culture = garjati
+				primary_culture = jharkhandi
+			}
+		}
+	}
+}
+
+# Sphere 33 (MIL) - Panthera
+vu_a1_sphere_33_mil = {
+	rank = {
+		1 = VU_A1_S33_MIL_R1
+		2 = VU_A1_S33_MIL_R2
+		3 = VU_A1_S33_MIL_R3
+		4 = VU_A1_S33_MIL_R4
+		5 = VU_A1_S33_MIL_R5
+		6 = VU_A1_S33_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = avadhi
+				primary_culture = kanauji
+				primary_culture = vindhyan
+				primary_culture = malvi
+				primary_culture = assamese
+				primary_culture = bengali
+				primary_culture = kochi
+				primary_culture = bihari
+				primary_culture = pahari
+				primary_culture = nepali
+				primary_culture = oriya
+				primary_culture = gondi
+				primary_culture = garjati
+				primary_culture = jharkhandi
+			}
+		}
+	}
+}
+
+# Sphere 33 (SCHOL) - Panthera
+vu_a1_sphere_33_schol = {
+	rank = {
+		1 = VU_A1_S33_SCHOL_R1
+		2 = VU_A1_S33_SCHOL_R2
+		3 = VU_A1_S33_SCHOL_R3
+		4 = VU_A1_S33_SCHOL_R4
+		5 = VU_A1_S33_SCHOL_R5
+		6 = VU_A1_S33_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = avadhi
+				primary_culture = kanauji
+				primary_culture = vindhyan
+				primary_culture = malvi
+				primary_culture = assamese
+				primary_culture = bengali
+				primary_culture = kochi
+				primary_culture = bihari
+				primary_culture = pahari
+				primary_culture = nepali
+				primary_culture = oriya
+				primary_culture = gondi
+				primary_culture = garjati
+				primary_culture = jharkhandi
+			}
+		}
+	}
+}
+
+# Sphere 34 (ECON) - Panthera
+vu_a1_sphere_34_econ = {
+	rank = {
+		1 = VU_A1_S34_ECON_R1
+		2 = VU_A1_S34_ECON_R2
+		3 = VU_A1_S34_ECON_R3
+		4 = VU_A1_S34_ECON_R4
+		5 = VU_A1_S34_ECON_R5
+		6 = VU_A1_S34_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = marathi
+				primary_culture = kannada
+				primary_culture = malayalam
+				primary_culture = tamil
+				primary_culture = telegu
+				primary_culture = sinhala
+			}
+		}
+	}
+}
+
+# Sphere 34 (MIL) - Panthera
+vu_a1_sphere_34_mil = {
+	rank = {
+		1 = VU_A1_S34_MIL_R1
+		2 = VU_A1_S34_MIL_R2
+		3 = VU_A1_S34_MIL_R3
+		4 = VU_A1_S34_MIL_R4
+		5 = VU_A1_S34_MIL_R5
+		6 = VU_A1_S34_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = marathi
+				primary_culture = kannada
+				primary_culture = malayalam
+				primary_culture = tamil
+				primary_culture = telegu
+				primary_culture = sinhala
+			}
+		}
+	}
+}
+
+# Sphere 34 (SCHOL) - Panthera
+vu_a1_sphere_34_schol = {
+	rank = {
+		1 = VU_A1_S34_SCHOL_R1
+		2 = VU_A1_S34_SCHOL_R2
+		3 = VU_A1_S34_SCHOL_R3
+		4 = VU_A1_S34_SCHOL_R4
+		5 = VU_A1_S34_SCHOL_R5
+		6 = VU_A1_S34_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = marathi
+				primary_culture = kannada
+				primary_culture = malayalam
+				primary_culture = tamil
+				primary_culture = telegu
+				primary_culture = sinhala
+			}
+		}
+	}
+}
+
+# Sphere 35 (ECON) - Panthera
+vu_a1_sphere_35_econ = {
+	rank = {
+		1 = VU_A1_S35_ECON_R1
+		2 = VU_A1_S35_ECON_R2
+		3 = VU_A1_S35_ECON_R3
+		4 = VU_A1_S35_ECON_R4
+		5 = VU_A1_S35_ECON_R5
+		6 = VU_A1_S35_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = chihan
+				primary_culture = cantonese
+				primary_culture = jin
+				primary_culture = wu
+				primary_culture = chimin
+				primary_culture = hakka
+				primary_culture = gan
+				primary_culture = xiang
+				primary_culture = sichuanese
+				primary_culture = jianghuai
+				primary_culture = xibei
+				primary_culture = hubei
+				primary_culture = zhongyuan
+				primary_culture = shandong_culture
+				primary_culture = chaoxian
+				primary_culture = manchu
+				primary_culture = manchu_new
+				primary_culture = miao
+				primary_culture = zhuang
+			}
+		}
+	}
+}
+
+# Sphere 35 (MIL) - Panthera
+vu_a1_sphere_35_mil = {
+	rank = {
+		1 = VU_A1_S35_MIL_R1
+		2 = VU_A1_S35_MIL_R2
+		3 = VU_A1_S35_MIL_R3
+		4 = VU_A1_S35_MIL_R4
+		5 = VU_A1_S35_MIL_R5
+		6 = VU_A1_S35_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = chihan
+				primary_culture = cantonese
+				primary_culture = jin
+				primary_culture = wu
+				primary_culture = chimin
+				primary_culture = hakka
+				primary_culture = gan
+				primary_culture = xiang
+				primary_culture = sichuanese
+				primary_culture = jianghuai
+				primary_culture = xibei
+				primary_culture = hubei
+				primary_culture = zhongyuan
+				primary_culture = shandong_culture
+				primary_culture = chaoxian
+				primary_culture = manchu
+				primary_culture = manchu_new
+				primary_culture = miao
+				primary_culture = zhuang
+			}
+		}
+	}
+}
+
+# Sphere 35 (SCHOL) - Panthera
+vu_a1_sphere_35_schol = {
+	rank = {
+		1 = VU_A1_S35_SCHOL_R1
+		2 = VU_A1_S35_SCHOL_R2
+		3 = VU_A1_S35_SCHOL_R3
+		4 = VU_A1_S35_SCHOL_R4
+		5 = VU_A1_S35_SCHOL_R5
+		6 = VU_A1_S35_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = chihan
+				primary_culture = cantonese
+				primary_culture = jin
+				primary_culture = wu
+				primary_culture = chimin
+				primary_culture = hakka
+				primary_culture = gan
+				primary_culture = xiang
+				primary_culture = sichuanese
+				primary_culture = jianghuai
+				primary_culture = xibei
+				primary_culture = hubei
+				primary_culture = zhongyuan
+				primary_culture = shandong_culture
+				primary_culture = chaoxian
+				primary_culture = manchu
+				primary_culture = manchu_new
+				primary_culture = miao
+				primary_culture = zhuang
+			}
+		}
+	}
+}
+
+# Sphere 36 (ECON) - Panthera
+vu_a1_sphere_36_econ = {
+	rank = {
+		1 = VU_A1_S36_ECON_R1
+		2 = VU_A1_S36_ECON_R2
+		3 = VU_A1_S36_ECON_R3
+		4 = VU_A1_S36_ECON_R4
+		5 = VU_A1_S36_ECON_R5
+		6 = VU_A1_S36_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = tibetan
+				primary_culture = yi
+				primary_culture = bai
+				primary_culture = tibetan_new
+			}
+		}
+	}
+}
+
+# Sphere 36 (MIL) - Panthera
+vu_a1_sphere_36_mil = {
+	rank = {
+		1 = VU_A1_S36_MIL_R1
+		2 = VU_A1_S36_MIL_R2
+		3 = VU_A1_S36_MIL_R3
+		4 = VU_A1_S36_MIL_R4
+		5 = VU_A1_S36_MIL_R5
+		6 = VU_A1_S36_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = tibetan
+				primary_culture = yi
+				primary_culture = bai
+				primary_culture = tibetan_new
+			}
+		}
+	}
+}
+
+# Sphere 36 (SCHOL) - Panthera
+vu_a1_sphere_36_schol = {
+	rank = {
+		1 = VU_A1_S36_SCHOL_R1
+		2 = VU_A1_S36_SCHOL_R2
+		3 = VU_A1_S36_SCHOL_R3
+		4 = VU_A1_S36_SCHOL_R4
+		5 = VU_A1_S36_SCHOL_R5
+		6 = VU_A1_S36_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = tibetan
+				primary_culture = yi
+				primary_culture = bai
+				primary_culture = tibetan_new
+			}
+		}
+	}
+}
+
+# Sphere 37 (ECON) - Panthera
+vu_a1_sphere_37_econ = {
+	rank = {
+		1 = VU_A1_S37_ECON_R1
+		2 = VU_A1_S37_ECON_R2
+		3 = VU_A1_S37_ECON_R3
+		4 = VU_A1_S37_ECON_R4
+		5 = VU_A1_S37_ECON_R5
+		6 = VU_A1_S37_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = korean
+				primary_culture = korean_new
+			}
+		}
+	}
+}
+
+# Sphere 37 (MIL) - Panthera
+vu_a1_sphere_37_mil = {
+	rank = {
+		1 = VU_A1_S37_MIL_R1
+		2 = VU_A1_S37_MIL_R2
+		3 = VU_A1_S37_MIL_R3
+		4 = VU_A1_S37_MIL_R4
+		5 = VU_A1_S37_MIL_R5
+		6 = VU_A1_S37_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = korean
+				primary_culture = korean_new
+			}
+		}
+	}
+}
+
+# Sphere 37 (SCHOL) - Panthera
+vu_a1_sphere_37_schol = {
+	rank = {
+		1 = VU_A1_S37_SCHOL_R1
+		2 = VU_A1_S37_SCHOL_R2
+		3 = VU_A1_S37_SCHOL_R3
+		4 = VU_A1_S37_SCHOL_R4
+		5 = VU_A1_S37_SCHOL_R5
+		6 = VU_A1_S37_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = korean
+				primary_culture = korean_new
+			}
+		}
+	}
+}
+
+# Sphere 38 (ECON) - Panthera
+vu_a1_sphere_38_econ = {
+	rank = {
+		1 = VU_A1_S38_ECON_R1
+		2 = VU_A1_S38_ECON_R2
+		3 = VU_A1_S38_ECON_R3
+		4 = VU_A1_S38_ECON_R4
+		5 = VU_A1_S38_ECON_R5
+		6 = VU_A1_S38_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = togoku
+				primary_culture = hokkaido
+				primary_culture = kanto
+				primary_culture = tokai
+				primary_culture = shikoku
+				primary_culture = hokuriku
+				primary_culture = kinki
+				primary_culture = chugoku
+				primary_culture = unpaku
+				primary_culture = vu_hachijo
+				primary_culture = vu_ryukyuan
+				primary_culture = kyushuan
+				primary_culture = honichi
+				primary_culture = satsugu
+				primary_culture = japanese
+				primary_culture = ainu
+				primary_culture = kamchatkan
+				primary_culture = nivkh
+			}
+		}
+	}
+}
+
+# Sphere 38 (MIL) - Panthera
+vu_a1_sphere_38_mil = {
+	rank = {
+		1 = VU_A1_S38_MIL_R1
+		2 = VU_A1_S38_MIL_R2
+		3 = VU_A1_S38_MIL_R3
+		4 = VU_A1_S38_MIL_R4
+		5 = VU_A1_S38_MIL_R5
+		6 = VU_A1_S38_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = togoku
+				primary_culture = hokkaido
+				primary_culture = kanto
+				primary_culture = tokai
+				primary_culture = shikoku
+				primary_culture = hokuriku
+				primary_culture = kinki
+				primary_culture = chugoku
+				primary_culture = unpaku
+				primary_culture = vu_hachijo
+				primary_culture = vu_ryukyuan
+				primary_culture = kyushuan
+				primary_culture = honichi
+				primary_culture = satsugu
+				primary_culture = japanese
+				primary_culture = ainu
+				primary_culture = kamchatkan
+				primary_culture = nivkh
+			}
+		}
+	}
+}
+
+# Sphere 38 (SCHOL) - Panthera
+vu_a1_sphere_38_schol = {
+	rank = {
+		1 = VU_A1_S38_SCHOL_R1
+		2 = VU_A1_S38_SCHOL_R2
+		3 = VU_A1_S38_SCHOL_R3
+		4 = VU_A1_S38_SCHOL_R4
+		5 = VU_A1_S38_SCHOL_R5
+		6 = VU_A1_S38_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = togoku
+				primary_culture = hokkaido
+				primary_culture = kanto
+				primary_culture = tokai
+				primary_culture = shikoku
+				primary_culture = hokuriku
+				primary_culture = kinki
+				primary_culture = chugoku
+				primary_culture = unpaku
+				primary_culture = vu_hachijo
+				primary_culture = vu_ryukyuan
+				primary_culture = kyushuan
+				primary_culture = honichi
+				primary_culture = satsugu
+				primary_culture = japanese
+				primary_culture = ainu
+				primary_culture = kamchatkan
+				primary_culture = nivkh
+			}
+		}
+	}
+}
+
+# Sphere 39 (ECON) - Panthera
+vu_a1_sphere_39_econ = {
+	rank = {
+		1 = VU_A1_S39_ECON_R1
+		2 = VU_A1_S39_ECON_R2
+		3 = VU_A1_S39_ECON_R3
+		4 = VU_A1_S39_ECON_R4
+		5 = VU_A1_S39_ECON_R5
+		6 = VU_A1_S39_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = khmer
+				primary_culture = vietnamese
+				primary_culture = vietnamese_new
+				primary_culture = mon
+				primary_culture = degar
+				primary_culture = orang_asli
+				primary_culture = burmese
+				primary_culture = chin
+				primary_culture = karen
+				primary_culture = kachin
+				primary_culture = arakanese
+				primary_culture = central_thai
+				primary_culture = lao
+				primary_culture = northern_thai
+				primary_culture = shan
+				primary_culture = khun
+				primary_culture = tai
+				primary_culture = cham
+			}
+		}
+	}
+}
+
+# Sphere 39 (MIL) - Panthera
+vu_a1_sphere_39_mil = {
+	rank = {
+		1 = VU_A1_S39_MIL_R1
+		2 = VU_A1_S39_MIL_R2
+		3 = VU_A1_S39_MIL_R3
+		4 = VU_A1_S39_MIL_R4
+		5 = VU_A1_S39_MIL_R5
+		6 = VU_A1_S39_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = khmer
+				primary_culture = vietnamese
+				primary_culture = vietnamese_new
+				primary_culture = mon
+				primary_culture = degar
+				primary_culture = orang_asli
+				primary_culture = burmese
+				primary_culture = chin
+				primary_culture = karen
+				primary_culture = kachin
+				primary_culture = arakanese
+				primary_culture = central_thai
+				primary_culture = lao
+				primary_culture = northern_thai
+				primary_culture = shan
+				primary_culture = khun
+				primary_culture = tai
+				primary_culture = cham
+			}
+		}
+	}
+}
+
+# Sphere 39 (SCHOL) - Panthera
+vu_a1_sphere_39_schol = {
+	rank = {
+		1 = VU_A1_S39_SCHOL_R1
+		2 = VU_A1_S39_SCHOL_R2
+		3 = VU_A1_S39_SCHOL_R3
+		4 = VU_A1_S39_SCHOL_R4
+		5 = VU_A1_S39_SCHOL_R5
+		6 = VU_A1_S39_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = khmer
+				primary_culture = vietnamese
+				primary_culture = vietnamese_new
+				primary_culture = mon
+				primary_culture = degar
+				primary_culture = orang_asli
+				primary_culture = burmese
+				primary_culture = chin
+				primary_culture = karen
+				primary_culture = kachin
+				primary_culture = arakanese
+				primary_culture = central_thai
+				primary_culture = lao
+				primary_culture = northern_thai
+				primary_culture = shan
+				primary_culture = khun
+				primary_culture = tai
+				primary_culture = cham
+			}
+		}
+	}
+}
+
+# Sphere 40 (ECON) - Panthera
+vu_a1_sphere_40_econ = {
+	rank = {
+		1 = VU_A1_S40_ECON_R1
+		2 = VU_A1_S40_ECON_R2
+		3 = VU_A1_S40_ECON_R3
+		4 = VU_A1_S40_ECON_R4
+		5 = VU_A1_S40_ECON_R5
+		6 = VU_A1_S40_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = malayan
+				primary_culture = sumatran
+				primary_culture = javanese
+				primary_culture = bornean
+				primary_culture = acehnese
+				primary_culture = banjarese
+				primary_culture = batak
+				primary_culture = kutainese
+				primary_culture = musi
+				primary_culture = sundanese
+			}
+		}
+	}
+}
+
+# Sphere 40 (MIL) - Panthera
+vu_a1_sphere_40_mil = {
+	rank = {
+		1 = VU_A1_S40_MIL_R1
+		2 = VU_A1_S40_MIL_R2
+		3 = VU_A1_S40_MIL_R3
+		4 = VU_A1_S40_MIL_R4
+		5 = VU_A1_S40_MIL_R5
+		6 = VU_A1_S40_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = malayan
+				primary_culture = sumatran
+				primary_culture = javanese
+				primary_culture = bornean
+				primary_culture = acehnese
+				primary_culture = banjarese
+				primary_culture = batak
+				primary_culture = kutainese
+				primary_culture = musi
+				primary_culture = sundanese
+			}
+		}
+	}
+}
+
+# Sphere 40 (SCHOL) - Panthera
+vu_a1_sphere_40_schol = {
+	rank = {
+		1 = VU_A1_S40_SCHOL_R1
+		2 = VU_A1_S40_SCHOL_R2
+		3 = VU_A1_S40_SCHOL_R3
+		4 = VU_A1_S40_SCHOL_R4
+		5 = VU_A1_S40_SCHOL_R5
+		6 = VU_A1_S40_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = malayan
+				primary_culture = sumatran
+				primary_culture = javanese
+				primary_culture = bornean
+				primary_culture = acehnese
+				primary_culture = banjarese
+				primary_culture = batak
+				primary_culture = kutainese
+				primary_culture = musi
+				primary_culture = sundanese
+			}
+		}
+	}
+}
+
+# Sphere 41 (ECON) - Panthera
+vu_a1_sphere_41_econ = {
+	rank = {
+		1 = VU_A1_S41_ECON_R1
+		2 = VU_A1_S41_ECON_R2
+		3 = VU_A1_S41_ECON_R3
+		4 = VU_A1_S41_ECON_R4
+		5 = VU_A1_S41_ECON_R5
+		6 = VU_A1_S41_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = sulawesi
+				primary_culture = nusa_tenggara
+				primary_culture = north_sulawesi
+				primary_culture = butonese
+				primary_culture = filipino
+				primary_culture = visayan
+				primary_culture = formosan_culture
+				primary_culture = east_formosan
+				primary_culture = tsouic
+				primary_culture = rukai
+				primary_culture = paiwan
+			}
+		}
+	}
+}
+
+# Sphere 41 (MIL) - Panthera
+vu_a1_sphere_41_mil = {
+	rank = {
+		1 = VU_A1_S41_MIL_R1
+		2 = VU_A1_S41_MIL_R2
+		3 = VU_A1_S41_MIL_R3
+		4 = VU_A1_S41_MIL_R4
+		5 = VU_A1_S41_MIL_R5
+		6 = VU_A1_S41_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = sulawesi
+				primary_culture = nusa_tenggara
+				primary_culture = north_sulawesi
+				primary_culture = butonese
+				primary_culture = filipino
+				primary_culture = visayan
+				primary_culture = formosan_culture
+				primary_culture = east_formosan
+				primary_culture = tsouic
+				primary_culture = rukai
+				primary_culture = paiwan
+			}
+		}
+	}
+}
+
+# Sphere 41 (SCHOL) - Panthera
+vu_a1_sphere_41_schol = {
+	rank = {
+		1 = VU_A1_S41_SCHOL_R1
+		2 = VU_A1_S41_SCHOL_R2
+		3 = VU_A1_S41_SCHOL_R3
+		4 = VU_A1_S41_SCHOL_R4
+		5 = VU_A1_S41_SCHOL_R5
+		6 = VU_A1_S41_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = sulawesi
+				primary_culture = nusa_tenggara
+				primary_culture = north_sulawesi
+				primary_culture = butonese
+				primary_culture = filipino
+				primary_culture = visayan
+				primary_culture = formosan_culture
+				primary_culture = east_formosan
+				primary_culture = tsouic
+				primary_culture = rukai
+				primary_culture = paiwan
+			}
+		}
+	}
+}
+
+# Sphere 42 (ECON) - Panthera
+vu_a1_sphere_42_econ = {
+	rank = {
+		1 = VU_A1_S42_ECON_R1
+		2 = VU_A1_S42_ECON_R2
+		3 = VU_A1_S42_ECON_R3
+		4 = VU_A1_S42_ECON_R4
+		5 = VU_A1_S42_ECON_R5
+		6 = VU_A1_S42_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = papuan
+				primary_culture = aboriginal
+				primary_culture = warlpiri
+				primary_culture = yura
+				primary_culture = paman
+				primary_culture = gunwinyguan
+				primary_culture = palawa
+				primary_culture = kulin
+				primary_culture = gamilaraay
+				primary_culture = nyoongah
+			}
+		}
+	}
+}
+
+# Sphere 42 (MIL) - Panthera
+vu_a1_sphere_42_mil = {
+	rank = {
+		1 = VU_A1_S42_MIL_R1
+		2 = VU_A1_S42_MIL_R2
+		3 = VU_A1_S42_MIL_R3
+		4 = VU_A1_S42_MIL_R4
+		5 = VU_A1_S42_MIL_R5
+		6 = VU_A1_S42_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = papuan
+				primary_culture = aboriginal
+				primary_culture = warlpiri
+				primary_culture = yura
+				primary_culture = paman
+				primary_culture = gunwinyguan
+				primary_culture = palawa
+				primary_culture = kulin
+				primary_culture = gamilaraay
+				primary_culture = nyoongah
+			}
+		}
+	}
+}
+
+# Sphere 42 (SCHOL) - Panthera
+vu_a1_sphere_42_schol = {
+	rank = {
+		1 = VU_A1_S42_SCHOL_R1
+		2 = VU_A1_S42_SCHOL_R2
+		3 = VU_A1_S42_SCHOL_R3
+		4 = VU_A1_S42_SCHOL_R4
+		5 = VU_A1_S42_SCHOL_R5
+		6 = VU_A1_S42_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = papuan
+				primary_culture = aboriginal
+				primary_culture = warlpiri
+				primary_culture = yura
+				primary_culture = paman
+				primary_culture = gunwinyguan
+				primary_culture = palawa
+				primary_culture = kulin
+				primary_culture = gamilaraay
+				primary_culture = nyoongah
+			}
+		}
+	}
+}
+
+# Sphere 43 (ECON) - Panthera
+vu_a1_sphere_43_econ = {
+	rank = {
+		1 = VU_A1_S43_ECON_R1
+		2 = VU_A1_S43_ECON_R2
+		3 = VU_A1_S43_ECON_R3
+		4 = VU_A1_S43_ECON_R4
+		5 = VU_A1_S43_ECON_R5
+		6 = VU_A1_S43_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = melanesian
+				primary_culture = moluccan
+				primary_culture = polynesian
+				primary_culture = hawaiian
+				primary_culture = maori
+				primary_culture = timorese
+				primary_culture = bimanese
+			}
+		}
+	}
+}
+
+# Sphere 43 (MIL) - Panthera
+vu_a1_sphere_43_mil = {
+	rank = {
+		1 = VU_A1_S43_MIL_R1
+		2 = VU_A1_S43_MIL_R2
+		3 = VU_A1_S43_MIL_R3
+		4 = VU_A1_S43_MIL_R4
+		5 = VU_A1_S43_MIL_R5
+		6 = VU_A1_S43_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = melanesian
+				primary_culture = moluccan
+				primary_culture = polynesian
+				primary_culture = hawaiian
+				primary_culture = maori
+				primary_culture = timorese
+				primary_culture = bimanese
+			}
+		}
+	}
+}
+
+# Sphere 43 (SCHOL) - Panthera
+vu_a1_sphere_43_schol = {
+	rank = {
+		1 = VU_A1_S43_SCHOL_R1
+		2 = VU_A1_S43_SCHOL_R2
+		3 = VU_A1_S43_SCHOL_R3
+		4 = VU_A1_S43_SCHOL_R4
+		5 = VU_A1_S43_SCHOL_R5
+		6 = VU_A1_S43_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = melanesian
+				primary_culture = moluccan
+				primary_culture = polynesian
+				primary_culture = hawaiian
+				primary_culture = maori
+				primary_culture = timorese
+				primary_culture = bimanese
+			}
+		}
+	}
+}
+
+# Sphere 44 (ECON) - Panthera
+vu_a1_sphere_44_econ = {
+	rank = {
+		1 = VU_A1_S44_ECON_R1
+		2 = VU_A1_S44_ECON_R2
+		3 = VU_A1_S44_ECON_R3
+		4 = VU_A1_S44_ECON_R4
+		5 = VU_A1_S44_ECON_R5
+		6 = VU_A1_S44_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = aleutian
+				primary_culture = inuit
+				primary_culture = yupik
+				primary_culture = kalaallisut
+				primary_culture = sugpiat
+				primary_culture = tuniit
+				primary_culture = chipewyan
+				primary_culture = athabascan
+				primary_culture = denaina
+				primary_culture = kutchin
+				primary_culture = koyukon
+				primary_culture = tanana
+				primary_culture = dakelh
+				primary_culture = tutchone
+				primary_culture = slavey
+				primary_culture = sahtu
+				primary_culture = clatskanie
+				primary_culture = nahanni
+				primary_culture = eyak
+				primary_culture = tlingit
+			}
+		}
+	}
+}
+
+# Sphere 44 (MIL) - Panthera
+vu_a1_sphere_44_mil = {
+	rank = {
+		1 = VU_A1_S44_MIL_R1
+		2 = VU_A1_S44_MIL_R2
+		3 = VU_A1_S44_MIL_R3
+		4 = VU_A1_S44_MIL_R4
+		5 = VU_A1_S44_MIL_R5
+		6 = VU_A1_S44_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = aleutian
+				primary_culture = inuit
+				primary_culture = yupik
+				primary_culture = kalaallisut
+				primary_culture = sugpiat
+				primary_culture = tuniit
+				primary_culture = chipewyan
+				primary_culture = athabascan
+				primary_culture = denaina
+				primary_culture = kutchin
+				primary_culture = koyukon
+				primary_culture = tanana
+				primary_culture = dakelh
+				primary_culture = tutchone
+				primary_culture = slavey
+				primary_culture = sahtu
+				primary_culture = clatskanie
+				primary_culture = nahanni
+				primary_culture = eyak
+				primary_culture = tlingit
+			}
+		}
+	}
+}
+
+# Sphere 44 (SCHOL) - Panthera
+vu_a1_sphere_44_schol = {
+	rank = {
+		1 = VU_A1_S44_SCHOL_R1
+		2 = VU_A1_S44_SCHOL_R2
+		3 = VU_A1_S44_SCHOL_R3
+		4 = VU_A1_S44_SCHOL_R4
+		5 = VU_A1_S44_SCHOL_R5
+		6 = VU_A1_S44_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = aleutian
+				primary_culture = inuit
+				primary_culture = yupik
+				primary_culture = kalaallisut
+				primary_culture = sugpiat
+				primary_culture = tuniit
+				primary_culture = chipewyan
+				primary_culture = athabascan
+				primary_culture = denaina
+				primary_culture = kutchin
+				primary_culture = koyukon
+				primary_culture = tanana
+				primary_culture = dakelh
+				primary_culture = tutchone
+				primary_culture = slavey
+				primary_culture = sahtu
+				primary_culture = clatskanie
+				primary_culture = nahanni
+				primary_culture = eyak
+				primary_culture = tlingit
+			}
+		}
+	}
+}
+
+# Sphere 45 (ECON) - Panthera
+vu_a1_sphere_45_econ = {
+	rank = {
+		1 = VU_A1_S45_ECON_R1
+		2 = VU_A1_S45_ECON_R2
+		3 = VU_A1_S45_ECON_R3
+		4 = VU_A1_S45_ECON_R4
+		5 = VU_A1_S45_ECON_R5
+		6 = VU_A1_S45_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = haida
+				primary_culture = salish
+				primary_culture = tsamosan
+				primary_culture = interior_salish
+				primary_culture = shuswap
+				primary_culture = nuxalk
+				primary_culture = tillamook
+				primary_culture = halkomelem
+				primary_culture = okanagan
+				primary_culture = quileute
+				primary_culture = wakashan
+				primary_culture = ktunaxa
+				primary_culture = umpqua
+				primary_culture = hupa
+				primary_culture = wiyot
+				primary_culture = chinook
+				primary_culture = yokuts
+				primary_culture = coast_penutian
+				primary_culture = plateau_penutian
+				primary_culture = tsimshianic
+				primary_culture = maiduan
+				primary_culture = utian
+				primary_culture = wintuan
+				primary_culture = klamath_culture
+				primary_culture = cayuse
+				primary_culture = siuslaw
+				primary_culture = coosan
+				primary_culture = nez_perce_culture
+				primary_culture = washoe
+				primary_culture = shastan
+				primary_culture = pomoan
+				primary_culture = salinan
+				primary_culture = yuman
+				primary_culture = cochimi
+				primary_culture = seri
+				primary_culture = esselen
+				primary_culture = chumash
+				primary_culture = waikuri
+				primary_culture = yuki_wappo
+			}
+		}
+	}
+}
+
+# Sphere 45 (MIL) - Panthera
+vu_a1_sphere_45_mil = {
+	rank = {
+		1 = VU_A1_S45_MIL_R1
+		2 = VU_A1_S45_MIL_R2
+		3 = VU_A1_S45_MIL_R3
+		4 = VU_A1_S45_MIL_R4
+		5 = VU_A1_S45_MIL_R5
+		6 = VU_A1_S45_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = haida
+				primary_culture = salish
+				primary_culture = tsamosan
+				primary_culture = interior_salish
+				primary_culture = shuswap
+				primary_culture = nuxalk
+				primary_culture = tillamook
+				primary_culture = halkomelem
+				primary_culture = okanagan
+				primary_culture = quileute
+				primary_culture = wakashan
+				primary_culture = ktunaxa
+				primary_culture = umpqua
+				primary_culture = hupa
+				primary_culture = wiyot
+				primary_culture = chinook
+				primary_culture = yokuts
+				primary_culture = coast_penutian
+				primary_culture = plateau_penutian
+				primary_culture = tsimshianic
+				primary_culture = maiduan
+				primary_culture = utian
+				primary_culture = wintuan
+				primary_culture = klamath_culture
+				primary_culture = cayuse
+				primary_culture = siuslaw
+				primary_culture = coosan
+				primary_culture = nez_perce_culture
+				primary_culture = washoe
+				primary_culture = shastan
+				primary_culture = pomoan
+				primary_culture = salinan
+				primary_culture = yuman
+				primary_culture = cochimi
+				primary_culture = seri
+				primary_culture = esselen
+				primary_culture = chumash
+				primary_culture = waikuri
+				primary_culture = yuki_wappo
+			}
+		}
+	}
+}
+
+# Sphere 45 (SCHOL) - Panthera
+vu_a1_sphere_45_schol = {
+	rank = {
+		1 = VU_A1_S45_SCHOL_R1
+		2 = VU_A1_S45_SCHOL_R2
+		3 = VU_A1_S45_SCHOL_R3
+		4 = VU_A1_S45_SCHOL_R4
+		5 = VU_A1_S45_SCHOL_R5
+		6 = VU_A1_S45_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = haida
+				primary_culture = salish
+				primary_culture = tsamosan
+				primary_culture = interior_salish
+				primary_culture = shuswap
+				primary_culture = nuxalk
+				primary_culture = tillamook
+				primary_culture = halkomelem
+				primary_culture = okanagan
+				primary_culture = quileute
+				primary_culture = wakashan
+				primary_culture = ktunaxa
+				primary_culture = umpqua
+				primary_culture = hupa
+				primary_culture = wiyot
+				primary_culture = chinook
+				primary_culture = yokuts
+				primary_culture = coast_penutian
+				primary_culture = plateau_penutian
+				primary_culture = tsimshianic
+				primary_culture = maiduan
+				primary_culture = utian
+				primary_culture = wintuan
+				primary_culture = klamath_culture
+				primary_culture = cayuse
+				primary_culture = siuslaw
+				primary_culture = coosan
+				primary_culture = nez_perce_culture
+				primary_culture = washoe
+				primary_culture = shastan
+				primary_culture = pomoan
+				primary_culture = salinan
+				primary_culture = yuman
+				primary_culture = cochimi
+				primary_culture = seri
+				primary_culture = esselen
+				primary_culture = chumash
+				primary_culture = waikuri
+				primary_culture = yuki_wappo
+			}
+		}
+	}
+}
+
+# Sphere 46 (ECON) - Panthera
+vu_a1_sphere_46_econ = {
+	rank = {
+		1 = VU_A1_S46_ECON_R1
+		2 = VU_A1_S46_ECON_R2
+		3 = VU_A1_S46_ECON_R3
+		4 = VU_A1_S46_ECON_R4
+		5 = VU_A1_S46_ECON_R5
+		6 = VU_A1_S46_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = iroquois
+				primary_culture = oneida
+				primary_culture = cayugan
+				primary_culture = onondaga
+				primary_culture = seneca
+				primary_culture = tionontate
+				primary_culture = wenro
+				primary_culture = cherokee
+				primary_culture = tuscarora
+				primary_culture = nottoway
+				primary_culture = meherrin
+				primary_culture = huron
+				primary_culture = ottawa
+				primary_culture = petun
+				primary_culture = susquehannock
+				primary_culture = laurentian
+				primary_culture = creek
+				primary_culture = seminole
+				primary_culture = choctaw
+				primary_culture = chickasaw
+				primary_culture = yuchi
+				primary_culture = yoron
+				primary_culture = natchez
+				primary_culture = yamasee
+				primary_culture = miami
+				primary_culture = algonquin
+				primary_culture = shawnee
+				primary_culture = illini
+				primary_culture = anishinabe
+				primary_culture = kickapoo
+				primary_culture = cree
+				primary_culture = mesquakie
+				primary_culture = cheyenne
+				primary_culture = blackfoot
+				primary_culture = arapaho
+				primary_culture = innu
+				primary_culture = ojicree
+				primary_culture = delaware
+				primary_culture = abenaki
+				primary_culture = mikmaq
+				primary_culture = maliseet
+				primary_culture = mahican
+				primary_culture = powhatan
+				primary_culture = pequot
+				primary_culture = beothuk
+				primary_culture = massachusset
+			}
+		}
+	}
+}
+
+# Sphere 46 (MIL) - Panthera
+vu_a1_sphere_46_mil = {
+	rank = {
+		1 = VU_A1_S46_MIL_R1
+		2 = VU_A1_S46_MIL_R2
+		3 = VU_A1_S46_MIL_R3
+		4 = VU_A1_S46_MIL_R4
+		5 = VU_A1_S46_MIL_R5
+		6 = VU_A1_S46_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = iroquois
+				primary_culture = oneida
+				primary_culture = cayugan
+				primary_culture = onondaga
+				primary_culture = seneca
+				primary_culture = tionontate
+				primary_culture = wenro
+				primary_culture = cherokee
+				primary_culture = tuscarora
+				primary_culture = nottoway
+				primary_culture = meherrin
+				primary_culture = huron
+				primary_culture = ottawa
+				primary_culture = petun
+				primary_culture = susquehannock
+				primary_culture = laurentian
+				primary_culture = creek
+				primary_culture = seminole
+				primary_culture = choctaw
+				primary_culture = chickasaw
+				primary_culture = yuchi
+				primary_culture = yoron
+				primary_culture = natchez
+				primary_culture = yamasee
+				primary_culture = miami
+				primary_culture = algonquin
+				primary_culture = shawnee
+				primary_culture = illini
+				primary_culture = anishinabe
+				primary_culture = kickapoo
+				primary_culture = cree
+				primary_culture = mesquakie
+				primary_culture = cheyenne
+				primary_culture = blackfoot
+				primary_culture = arapaho
+				primary_culture = innu
+				primary_culture = ojicree
+				primary_culture = delaware
+				primary_culture = abenaki
+				primary_culture = mikmaq
+				primary_culture = maliseet
+				primary_culture = mahican
+				primary_culture = powhatan
+				primary_culture = pequot
+				primary_culture = beothuk
+				primary_culture = massachusset
+			}
+		}
+	}
+}
+
+# Sphere 46 (SCHOL) - Panthera
+vu_a1_sphere_46_schol = {
+	rank = {
+		1 = VU_A1_S46_SCHOL_R1
+		2 = VU_A1_S46_SCHOL_R2
+		3 = VU_A1_S46_SCHOL_R3
+		4 = VU_A1_S46_SCHOL_R4
+		5 = VU_A1_S46_SCHOL_R5
+		6 = VU_A1_S46_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = iroquois
+				primary_culture = oneida
+				primary_culture = cayugan
+				primary_culture = onondaga
+				primary_culture = seneca
+				primary_culture = tionontate
+				primary_culture = wenro
+				primary_culture = cherokee
+				primary_culture = tuscarora
+				primary_culture = nottoway
+				primary_culture = meherrin
+				primary_culture = huron
+				primary_culture = ottawa
+				primary_culture = petun
+				primary_culture = susquehannock
+				primary_culture = laurentian
+				primary_culture = creek
+				primary_culture = seminole
+				primary_culture = choctaw
+				primary_culture = chickasaw
+				primary_culture = yuchi
+				primary_culture = yoron
+				primary_culture = natchez
+				primary_culture = yamasee
+				primary_culture = miami
+				primary_culture = algonquin
+				primary_culture = shawnee
+				primary_culture = illini
+				primary_culture = anishinabe
+				primary_culture = kickapoo
+				primary_culture = cree
+				primary_culture = mesquakie
+				primary_culture = cheyenne
+				primary_culture = blackfoot
+				primary_culture = arapaho
+				primary_culture = innu
+				primary_culture = ojicree
+				primary_culture = delaware
+				primary_culture = abenaki
+				primary_culture = mikmaq
+				primary_culture = maliseet
+				primary_culture = mahican
+				primary_culture = powhatan
+				primary_culture = pequot
+				primary_culture = beothuk
+				primary_culture = massachusset
+			}
+		}
+	}
+}
+
+# Sphere 47 (ECON) - Panthera
+vu_a1_sphere_47_econ = {
+	rank = {
+		1 = VU_A1_S47_ECON_R1
+		2 = VU_A1_S47_ECON_R2
+		3 = VU_A1_S47_ECON_R3
+		4 = VU_A1_S47_ECON_R4
+		5 = VU_A1_S47_ECON_R5
+		6 = VU_A1_S47_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = dakota
+				primary_culture = nakota
+				primary_culture = chiwere
+				primary_culture = osage
+				primary_culture = catawba
+				primary_culture = lakota
+				primary_culture = crow_culture
+				primary_culture = mandan_culture
+				primary_culture = dhegihan
+				primary_culture = wichita
+				primary_culture = caddo
+				primary_culture = pawnee
+				primary_culture = arikara
+				primary_culture = plains_cree
+				primary_culture = shoshone
+				primary_culture = takic
+				primary_culture = tubatulabal
+				primary_culture = mono_culture
+				primary_culture = timbisha
+				primary_culture = kawaiisu
+				primary_culture = paiute_culture
+				primary_culture = ute_culture
+				primary_culture = apache
+				primary_culture = mescalero
+				primary_culture = lipan
+				primary_culture = navajo
+				primary_culture = pueblo
+				primary_culture = kiowa
+				primary_culture = keres
+				primary_culture = hopi
+				primary_culture = zuni
+				primary_culture = piman
+				primary_culture = cahita
+				primary_culture = corachol
+				primary_culture = suma_culture
+			}
+		}
+	}
+}
+
+# Sphere 47 (MIL) - Panthera
+vu_a1_sphere_47_mil = {
+	rank = {
+		1 = VU_A1_S47_MIL_R1
+		2 = VU_A1_S47_MIL_R2
+		3 = VU_A1_S47_MIL_R3
+		4 = VU_A1_S47_MIL_R4
+		5 = VU_A1_S47_MIL_R5
+		6 = VU_A1_S47_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = dakota
+				primary_culture = nakota
+				primary_culture = chiwere
+				primary_culture = osage
+				primary_culture = catawba
+				primary_culture = lakota
+				primary_culture = crow_culture
+				primary_culture = mandan_culture
+				primary_culture = dhegihan
+				primary_culture = wichita
+				primary_culture = caddo
+				primary_culture = pawnee
+				primary_culture = arikara
+				primary_culture = plains_cree
+				primary_culture = shoshone
+				primary_culture = takic
+				primary_culture = tubatulabal
+				primary_culture = mono_culture
+				primary_culture = timbisha
+				primary_culture = kawaiisu
+				primary_culture = paiute_culture
+				primary_culture = ute_culture
+				primary_culture = apache
+				primary_culture = mescalero
+				primary_culture = lipan
+				primary_culture = navajo
+				primary_culture = pueblo
+				primary_culture = kiowa
+				primary_culture = keres
+				primary_culture = hopi
+				primary_culture = zuni
+				primary_culture = piman
+				primary_culture = cahita
+				primary_culture = corachol
+				primary_culture = suma_culture
+			}
+		}
+	}
+}
+
+# Sphere 47 (SCHOL) - Panthera
+vu_a1_sphere_47_schol = {
+	rank = {
+		1 = VU_A1_S47_SCHOL_R1
+		2 = VU_A1_S47_SCHOL_R2
+		3 = VU_A1_S47_SCHOL_R3
+		4 = VU_A1_S47_SCHOL_R4
+		5 = VU_A1_S47_SCHOL_R5
+		6 = VU_A1_S47_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = dakota
+				primary_culture = nakota
+				primary_culture = chiwere
+				primary_culture = osage
+				primary_culture = catawba
+				primary_culture = lakota
+				primary_culture = crow_culture
+				primary_culture = mandan_culture
+				primary_culture = dhegihan
+				primary_culture = wichita
+				primary_culture = caddo
+				primary_culture = pawnee
+				primary_culture = arikara
+				primary_culture = plains_cree
+				primary_culture = shoshone
+				primary_culture = takic
+				primary_culture = tubatulabal
+				primary_culture = mono_culture
+				primary_culture = timbisha
+				primary_culture = kawaiisu
+				primary_culture = paiute_culture
+				primary_culture = ute_culture
+				primary_culture = apache
+				primary_culture = mescalero
+				primary_culture = lipan
+				primary_culture = navajo
+				primary_culture = pueblo
+				primary_culture = kiowa
+				primary_culture = keres
+				primary_culture = hopi
+				primary_culture = zuni
+				primary_culture = piman
+				primary_culture = cahita
+				primary_culture = corachol
+				primary_culture = suma_culture
+			}
+		}
+	}
+}
+
+# Sphere 48 (ECON) - Panthera
+vu_a1_sphere_48_econ = {
+	rank = {
+		1 = VU_A1_S48_ECON_R1
+		2 = VU_A1_S48_ECON_R2
+		3 = VU_A1_S48_ECON_R3
+		4 = VU_A1_S48_ECON_R4
+		5 = VU_A1_S48_ECON_R5
+		6 = VU_A1_S48_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = aztek
+				primary_culture = totonac
+				primary_culture = purepecha
+				primary_culture = matlatzinca
+				primary_culture = tecos
+				primary_culture = tepic
+				primary_culture = chichimecan
+				primary_culture = guamares
+				primary_culture = otomi
+				primary_culture = yaqui
+				primary_culture = zapotek
+				primary_culture = mixtec
+				primary_culture = tlapanec
+			}
+		}
+	}
+}
+
+# Sphere 48 (MIL) - Panthera
+vu_a1_sphere_48_mil = {
+	rank = {
+		1 = VU_A1_S48_MIL_R1
+		2 = VU_A1_S48_MIL_R2
+		3 = VU_A1_S48_MIL_R3
+		4 = VU_A1_S48_MIL_R4
+		5 = VU_A1_S48_MIL_R5
+		6 = VU_A1_S48_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = aztek
+				primary_culture = totonac
+				primary_culture = purepecha
+				primary_culture = matlatzinca
+				primary_culture = tecos
+				primary_culture = tepic
+				primary_culture = chichimecan
+				primary_culture = guamares
+				primary_culture = otomi
+				primary_culture = yaqui
+				primary_culture = zapotek
+				primary_culture = mixtec
+				primary_culture = tlapanec
+			}
+		}
+	}
+}
+
+# Sphere 48 (SCHOL) - Panthera
+vu_a1_sphere_48_schol = {
+	rank = {
+		1 = VU_A1_S48_SCHOL_R1
+		2 = VU_A1_S48_SCHOL_R2
+		3 = VU_A1_S48_SCHOL_R3
+		4 = VU_A1_S48_SCHOL_R4
+		5 = VU_A1_S48_SCHOL_R5
+		6 = VU_A1_S48_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = aztek
+				primary_culture = totonac
+				primary_culture = purepecha
+				primary_culture = matlatzinca
+				primary_culture = tecos
+				primary_culture = tepic
+				primary_culture = chichimecan
+				primary_culture = guamares
+				primary_culture = otomi
+				primary_culture = yaqui
+				primary_culture = zapotek
+				primary_culture = mixtec
+				primary_culture = tlapanec
+			}
+		}
+	}
+}
+
+# Sphere 49 (ECON) - Panthera
+vu_a1_sphere_49_econ = {
+	rank = {
+		1 = VU_A1_S49_ECON_R1
+		2 = VU_A1_S49_ECON_R2
+		3 = VU_A1_S49_ECON_R3
+		4 = VU_A1_S49_ECON_R4
+		5 = VU_A1_S49_ECON_R5
+		6 = VU_A1_S49_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = yucatec
+				primary_culture = putun
+				primary_culture = mayan
+				primary_culture = highland_mayan
+				primary_culture = lacandon
+				primary_culture = wastek
+				primary_culture = chontales
+			}
+		}
+	}
+}
+
+# Sphere 49 (MIL) - Panthera
+vu_a1_sphere_49_mil = {
+	rank = {
+		1 = VU_A1_S49_MIL_R1
+		2 = VU_A1_S49_MIL_R2
+		3 = VU_A1_S49_MIL_R3
+		4 = VU_A1_S49_MIL_R4
+		5 = VU_A1_S49_MIL_R5
+		6 = VU_A1_S49_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = yucatec
+				primary_culture = putun
+				primary_culture = mayan
+				primary_culture = highland_mayan
+				primary_culture = lacandon
+				primary_culture = wastek
+				primary_culture = chontales
+			}
+		}
+	}
+}
+
+# Sphere 49 (SCHOL) - Panthera
+vu_a1_sphere_49_schol = {
+	rank = {
+		1 = VU_A1_S49_SCHOL_R1
+		2 = VU_A1_S49_SCHOL_R2
+		3 = VU_A1_S49_SCHOL_R3
+		4 = VU_A1_S49_SCHOL_R4
+		5 = VU_A1_S49_SCHOL_R5
+		6 = VU_A1_S49_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = yucatec
+				primary_culture = putun
+				primary_culture = mayan
+				primary_culture = highland_mayan
+				primary_culture = lacandon
+				primary_culture = wastek
+				primary_culture = chontales
+			}
+		}
+	}
+}
+
+# Sphere 50 (ECON) - Panthera
+vu_a1_sphere_50_econ = {
+	rank = {
+		1 = VU_A1_S50_ECON_R1
+		2 = VU_A1_S50_ECON_R2
+		3 = VU_A1_S50_ECON_R3
+		4 = VU_A1_S50_ECON_R4
+		5 = VU_A1_S50_ECON_R5
+		6 = VU_A1_S50_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = arawak
+				primary_culture = west_taino
+				primary_culture = east_taino
+				primary_culture = ineri
+				primary_culture = shebaya
+				primary_culture = guajiro
+				primary_culture = maipurean
+				primary_culture = carib
+				primary_culture = karina
+				primary_culture = yao_carib
+				primary_culture = guanahatabey
+				primary_culture = macoris
+				primary_culture = ciguayo
+				primary_culture = warao
+				primary_culture = waikeri
+			}
+		}
+	}
+}
+
+# Sphere 50 (MIL) - Panthera
+vu_a1_sphere_50_mil = {
+	rank = {
+		1 = VU_A1_S50_MIL_R1
+		2 = VU_A1_S50_MIL_R2
+		3 = VU_A1_S50_MIL_R3
+		4 = VU_A1_S50_MIL_R4
+		5 = VU_A1_S50_MIL_R5
+		6 = VU_A1_S50_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = arawak
+				primary_culture = west_taino
+				primary_culture = east_taino
+				primary_culture = ineri
+				primary_culture = shebaya
+				primary_culture = guajiro
+				primary_culture = maipurean
+				primary_culture = carib
+				primary_culture = karina
+				primary_culture = yao_carib
+				primary_culture = guanahatabey
+				primary_culture = macoris
+				primary_culture = ciguayo
+				primary_culture = warao
+				primary_culture = waikeri
+			}
+		}
+	}
+}
+
+# Sphere 50 (SCHOL) - Panthera
+vu_a1_sphere_50_schol = {
+	rank = {
+		1 = VU_A1_S50_SCHOL_R1
+		2 = VU_A1_S50_SCHOL_R2
+		3 = VU_A1_S50_SCHOL_R3
+		4 = VU_A1_S50_SCHOL_R4
+		5 = VU_A1_S50_SCHOL_R5
+		6 = VU_A1_S50_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = arawak
+				primary_culture = west_taino
+				primary_culture = east_taino
+				primary_culture = ineri
+				primary_culture = shebaya
+				primary_culture = guajiro
+				primary_culture = maipurean
+				primary_culture = carib
+				primary_culture = karina
+				primary_culture = yao_carib
+				primary_culture = guanahatabey
+				primary_culture = macoris
+				primary_culture = ciguayo
+				primary_culture = warao
+				primary_culture = waikeri
+			}
+		}
+	}
+}
+
+# Sphere 51 (ECON) - Panthera
+vu_a1_sphere_51_econ = {
+	rank = {
+		1 = VU_A1_S51_ECON_R1
+		2 = VU_A1_S51_ECON_R2
+		3 = VU_A1_S51_ECON_R3
+		4 = VU_A1_S51_ECON_R4
+		5 = VU_A1_S51_ECON_R5
+		6 = VU_A1_S51_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = inca
+				primary_culture = aimara
+				primary_culture = diaguita
+				primary_culture = qulla
+				primary_culture = chimuan
+			}
+		}
+	}
+}
+
+# Sphere 51 (MIL) - Panthera
+vu_a1_sphere_51_mil = {
+	rank = {
+		1 = VU_A1_S51_MIL_R1
+		2 = VU_A1_S51_MIL_R2
+		3 = VU_A1_S51_MIL_R3
+		4 = VU_A1_S51_MIL_R4
+		5 = VU_A1_S51_MIL_R5
+		6 = VU_A1_S51_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = inca
+				primary_culture = aimara
+				primary_culture = diaguita
+				primary_culture = qulla
+				primary_culture = chimuan
+			}
+		}
+	}
+}
+
+# Sphere 51 (SCHOL) - Panthera
+vu_a1_sphere_51_schol = {
+	rank = {
+		1 = VU_A1_S51_SCHOL_R1
+		2 = VU_A1_S51_SCHOL_R2
+		3 = VU_A1_S51_SCHOL_R3
+		4 = VU_A1_S51_SCHOL_R4
+		5 = VU_A1_S51_SCHOL_R5
+		6 = VU_A1_S51_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = inca
+				primary_culture = aimara
+				primary_culture = diaguita
+				primary_culture = qulla
+				primary_culture = chimuan
+			}
+		}
+	}
+}
+
+# Sphere 52 (ECON) - Panthera
+vu_a1_sphere_52_econ = {
+	rank = {
+		1 = VU_A1_S52_ECON_R1
+		2 = VU_A1_S52_ECON_R2
+		3 = VU_A1_S52_ECON_R3
+		4 = VU_A1_S52_ECON_R4
+		5 = VU_A1_S52_ECON_R5
+		6 = VU_A1_S52_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = jivaro
+				primary_culture = chachapoyan
+				primary_culture = muisca
+				primary_culture = cara
+				primary_culture = miskito
+				primary_culture = tupinamba
+				primary_culture = portutupinambase
+				primary_culture = guarani
+				primary_culture = charruan
+				primary_culture = ge
+				primary_culture = chacoan
+				primary_culture = toba
+				primary_culture = wichi
+			}
+		}
+	}
+}
+
+# Sphere 52 (MIL) - Panthera
+vu_a1_sphere_52_mil = {
+	rank = {
+		1 = VU_A1_S52_MIL_R1
+		2 = VU_A1_S52_MIL_R2
+		3 = VU_A1_S52_MIL_R3
+		4 = VU_A1_S52_MIL_R4
+		5 = VU_A1_S52_MIL_R5
+		6 = VU_A1_S52_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = jivaro
+				primary_culture = chachapoyan
+				primary_culture = muisca
+				primary_culture = cara
+				primary_culture = miskito
+				primary_culture = tupinamba
+				primary_culture = portutupinambase
+				primary_culture = guarani
+				primary_culture = charruan
+				primary_culture = ge
+				primary_culture = chacoan
+				primary_culture = toba
+				primary_culture = wichi
+			}
+		}
+	}
+}
+
+# Sphere 52 (SCHOL) - Panthera
+vu_a1_sphere_52_schol = {
+	rank = {
+		1 = VU_A1_S52_SCHOL_R1
+		2 = VU_A1_S52_SCHOL_R2
+		3 = VU_A1_S52_SCHOL_R3
+		4 = VU_A1_S52_SCHOL_R4
+		5 = VU_A1_S52_SCHOL_R5
+		6 = VU_A1_S52_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = jivaro
+				primary_culture = chachapoyan
+				primary_culture = muisca
+				primary_culture = cara
+				primary_culture = miskito
+				primary_culture = tupinamba
+				primary_culture = portutupinambase
+				primary_culture = guarani
+				primary_culture = charruan
+				primary_culture = ge
+				primary_culture = chacoan
+				primary_culture = toba
+				primary_culture = wichi
+			}
+		}
+	}
+}
+
+# Sphere 53 (ECON) - Panthera
+vu_a1_sphere_53_econ = {
+	rank = {
+		1 = VU_A1_S53_ECON_R1
+		2 = VU_A1_S53_ECON_R2
+		3 = VU_A1_S53_ECON_R3
+		4 = VU_A1_S53_ECON_R4
+		5 = VU_A1_S53_ECON_R5
+		6 = VU_A1_S53_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = het
+				primary_culture = huarpe
+				primary_culture = mapuche
+				primary_culture = patagonian
+				primary_culture = ranquel
+				primary_culture = yahgan
+			}
+		}
+	}
+}
+
+# Sphere 53 (MIL) - Panthera
+vu_a1_sphere_53_mil = {
+	rank = {
+		1 = VU_A1_S53_MIL_R1
+		2 = VU_A1_S53_MIL_R2
+		3 = VU_A1_S53_MIL_R3
+		4 = VU_A1_S53_MIL_R4
+		5 = VU_A1_S53_MIL_R5
+		6 = VU_A1_S53_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = het
+				primary_culture = huarpe
+				primary_culture = mapuche
+				primary_culture = patagonian
+				primary_culture = ranquel
+				primary_culture = yahgan
+			}
+		}
+	}
+}
+
+# Sphere 53 (SCHOL) - Panthera
+vu_a1_sphere_53_schol = {
+	rank = {
+		1 = VU_A1_S53_SCHOL_R1
+		2 = VU_A1_S53_SCHOL_R2
+		3 = VU_A1_S53_SCHOL_R3
+		4 = VU_A1_S53_SCHOL_R4
+		5 = VU_A1_S53_SCHOL_R5
+		6 = VU_A1_S53_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+		overlord = {
+			OR = {
+				primary_culture = het
+				primary_culture = huarpe
+				primary_culture = mapuche
+				primary_culture = patagonian
+				primary_culture = ranquel
+				primary_culture = yahgan
+			}
+		}
+	}
+}
+
+# Sphere Fallback (ECON) - Panthera
+vu_a1_sphere_fallback_econ = {
+	rank = {
+		1 = VU_A1_FALLBACK_ECON_R1
+		2 = VU_A1_FALLBACK_ECON_R2
+		3 = VU_A1_FALLBACK_ECON_R3
+		4 = VU_A1_FALLBACK_ECON_R4
+		5 = VU_A1_FALLBACK_ECON_R5
+		6 = VU_A1_FALLBACK_ECON_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_economy_reform
+		is_subject = yes
+	}
+}
+
+# Sphere Fallback (MIL) - Panthera
+vu_a1_sphere_fallback_mil = {
+	rank = {
+		1 = VU_A1_FALLBACK_MIL_R1
+		2 = VU_A1_FALLBACK_MIL_R2
+		3 = VU_A1_FALLBACK_MIL_R3
+		4 = VU_A1_FALLBACK_MIL_R4
+		5 = VU_A1_FALLBACK_MIL_R5
+		6 = VU_A1_FALLBACK_MIL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_manpower_reform
+		is_subject = yes
+	}
+}
+
+# Sphere Fallback (SCHOL) - Panthera
+vu_a1_sphere_fallback_schol = {
+	rank = {
+		1 = VU_A1_FALLBACK_SCHOL_R1
+		2 = VU_A1_FALLBACK_SCHOL_R2
+		3 = VU_A1_FALLBACK_SCHOL_R3
+		4 = VU_A1_FALLBACK_SCHOL_R4
+		5 = VU_A1_FALLBACK_SCHOL_R5
+		6 = VU_A1_FALLBACK_SCHOL_R6
+	}
+	ruler_male = {
+		1 = VU_A1_RULER_M_R1
+		2 = VU_A1_RULER_M_R2
+		3 = VU_A1_RULER_M_R3
+		4 = VU_A1_RULER_M_R4
+		5 = VU_A1_RULER_M_R5
+		6 = VU_A1_RULER_M_R6
+	}
+	ruler_female = {
+		1 = VU_A1_RULER_F_R1
+		2 = VU_A1_RULER_F_R2
+		3 = VU_A1_RULER_F_R3
+		4 = VU_A1_RULER_F_R4
+		5 = VU_A1_RULER_F_R5
+		6 = VU_A1_RULER_F_R6
+	}
+	trigger = {
+		has_reform = islamic_wilayah_scholarship_reform
+		is_subject = yes
+	}
+}
+
+
+# A2 Iqta Subject Names - Panthera
+vu_a2_iqta_names = {
+	rank = {
+		1 = VU_A2_RANK_1
+		2 = VU_A2_RANK_2
+		3 = VU_A2_RANK_3
+		4 = VU_A2_RANK_4
+		5 = VU_A2_RANK_5
+		6 = VU_A2_RANK_6
+		7 = VU_A2_RANK_7
+	}
+	ruler_male = {
+		1 = VU_A2_RULER_M_1
+		2 = VU_A2_RULER_M_2
+		3 = VU_A2_RULER_M_3
+		4 = VU_A2_RULER_M_4
+		5 = VU_A2_RULER_M_5
+		6 = VU_A2_RULER_M_6
+		7 = VU_A2_RULER_M_7
+	}
+	ruler_female = {
+		1 = VU_A2_RULER_F_1
+		2 = VU_A2_RULER_F_2
+		3 = VU_A2_RULER_F_3
+		4 = VU_A2_RULER_F_4
+		5 = VU_A2_RULER_F_5
+		6 = VU_A2_RULER_F_6
+		7 = VU_A2_RULER_F_7
+	}
+	trigger = {
+		vu_is_islamic_a2_subject = yes
+	}
+}
+
+# Frontier Ghazi March Names - Panthera
+vu_islamic_march_names = {
+	rank = {
+		1 = VU_MARCH_RANK_1
+		2 = VU_MARCH_RANK_2
+		3 = VU_MARCH_RANK_3
+		4 = VU_MARCH_RANK_4
+		5 = VU_MARCH_RANK_5
+		6 = VU_MARCH_RANK_6
+		7 = VU_MARCH_RANK_7
+		8 = VU_MARCH_RANK_8
+	}
+	ruler_male = {
+		1 = VU_MARCH_RULER_M
+		2 = VU_MARCH_RULER_M
+		3 = VU_MARCH_RULER_M
+		4 = VU_MARCH_RULER_M
+		5 = VU_MARCH_RULER_M
+		6 = VU_MARCH_RULER_M
+		7 = VU_MARCH_RULER_M
+		8 = VU_MARCH_RULER_M
+	}
+	ruler_female = {
+		1 = VU_MARCH_RULER_F
+		2 = VU_MARCH_RULER_F
+		3 = VU_MARCH_RULER_F
+		4 = VU_MARCH_RULER_F
+		5 = VU_MARCH_RULER_F
+		6 = VU_MARCH_RULER_F
+		7 = VU_MARCH_RULER_F
+		8 = VU_MARCH_RULER_F
+	}
+	trigger = {
+		is_subject_of_type = islamic_march
+	}
+}
+
+# A4 Mu'ahad Treaty Tributary Names - Panthera
+vu_a4_muahad_names = {
+	rank = {
+		1 = VU_A4_RANK_1
+		2 = VU_A4_RANK_2
+		3 = VU_A4_RANK_3
+		4 = VU_A4_RANK_4
+		5 = VU_A4_RANK_5
+		6 = VU_A4_RANK_6
+		7 = VU_A4_RANK_7
+		8 = VU_A4_RANK_8
+	}
+	ruler_male = {
+		1 = VU_A4_RULER_M
+		2 = VU_A4_RULER_M
+		3 = VU_A4_RULER_M
+		4 = VU_A4_RULER_M
+		5 = VU_A4_RULER_M
+		6 = VU_A4_RULER_M
+		7 = VU_A4_RULER_M
+		8 = VU_A4_RULER_M
+	}
+	ruler_female = {
+		1 = VU_A4_RULER_F
+		2 = VU_A4_RULER_F
+		3 = VU_A4_RULER_F
+		4 = VU_A4_RULER_F
+		5 = VU_A4_RULER_F
+		6 = VU_A4_RULER_F
+		7 = VU_A4_RULER_F
+		8 = VU_A4_RULER_F
+	}
+	trigger = {
+		vu_is_islamic_a4_subject = yes
+	}
+}

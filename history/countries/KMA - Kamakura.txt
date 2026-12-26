@@ -1,0 +1,20 @@
+#KMA - Kamakura
+#VU 2026-10-28: 1215 Japan tag (see vu_dev_notes / memory project_japan_1215)
+government = monarchy
+add_government_reform = shogunate
+primary_culture = kanto
+religion = shinto
+technology_group = japanese
+capital = 4189
+
+#Minamoto no Sanetomo, third Kamakura shogun 1203-1219; poet of the Kinkai Wakashu; real power with the Hojo regent (shikken) Hojo Yoshitoki (1205-1224). Murdered at Tsurugaoka Hachimangu 1219.
+1203.10.24 = {
+	monarch = {
+		name = "Sanetomo"
+		dynasty = "Minamoto"
+		birth_date = 1192.9.17
+		adm = 2
+		dip = 4
+		mil = 1
+	}
+}

@@ -1,0 +1,125 @@
+#TRY - Tyrconnell
+government = monarchy
+add_government_reform = vu_irish_petty_kingdom_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_irish_culture #Was irish
+add_accepted_culture = gallgaidheil			#The distinction between Gallgael and Gael was minimal by the 15th century, if not much sooner, but Ive already recieved multiple requests for this subculture, so give the people that for which they clamour...
+religion = catholic
+capital = 4380	# Donegal
+
+#=====================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR TYRCONNELL
+#=====================================================
+
+#---CHRONOLOGICAL RIVALRY LIFESPANS---
+
+1201.1.1 = { #Outbreak of the Ulster hegemony wars / Permanent cattle and border feud with Tyrone
+    historical_rival = TYR #Kingdom of Tyrone
+}
+
+1212.5.15 = { #Sligo frontier friction / Defensive troop mobilisations against O'Connor expansion
+    historical_rival = CNN #Kingdom of Connacht
+}
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    #---NOTE: TANISTRY IS CONFIGURED AS THE BASE REFORM AT THE TOP OF THE FILE---
+    government_rank = 8 #Kingdom
+
+    #Ruler: Donal Mór O'Donnell, King of Tyrconnell (Domhnall Mór Ó Domhnaill)
+    monarch = {
+        name = "Domhnall I"
+        dynasty = "O'Donnell"
+        birth_date = 1180.1.1
+        adm = 4 #Astute administrator who expanded monastic orders and fortified Donegal
+        dip = 4
+        mil = 4 #Veteran military mastermind who kept both Normans and O'Neills at bay
+    }
+
+    #Queen Consort: Lasairfhíona Ní Catháin (Princess of Ciannachta)
+    queen = {
+        country_of_origin = TYR #---INTEGRATED MECHANICAL ORIGIN TOKEN (Tyrone/Ulster Area)---
+        name = "Lasairfhíona"
+        dynasty = "O'Cahan" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1188.1.1
+        death_date = 1245.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Melaghlin O'Donnell (Maeleachlainn Ó Domhnaill / Eldest son and successor)
+    heir = {
+        name = "Maeleachlainn"
+        monarch_name = "Maeleachlainn I"
+        dynasty = "O'Donnell" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1208.1.1 #We have burger all - Prussia
+        death_date = 1247.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Fierce battlefield commander who later died fighting the Anglo-Normans
+    }
+}
+
+
+#---LATER TIMELINE ADJUSTMENTS---
+
+1380.1.1 = { #Niall Mór O'Neill expands Tyrone / Tyrconnell pivots focus to pushing back the English Pale
+    remove_historical_rival = CNN
+    historical_rival = IRE #Anglo-Ireland
+}
+
+1392.1.1 = { #Title compressed to a powerful independent marcher lordship / Tanistry stays intact
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 7 #Principality
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = IRE
+
+    #Ruler: Naghtan O'Donnell, King of Tyrconnell (Neachtan Ó Domhnaill)
+    monarch = {
+        name = "Neachtan I"
+        dynasty = "O'Donnell"
+        birth_date = 1395.1.1
+        adm = 3
+        dip = 3
+        mil = 4 #Aggressive warlord who consolidated O'Donnell supremacy in the northwest
+    }
+
+    #Queen Consort: Nuala Ní Néill (Daughter of the King of Tyrone)
+    queen = {
+        country_of_origin = TYR #---INTEGRATED MECHANICAL ORIGIN TOKEN (Tyrone)---
+        name = "Nuala"
+        dynasty = "O'Neill" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1405.1.1
+        death_date = 1460.1.1
+        female = yes
+        adm = 3
+        dip = 4 #Masterful mediator who repeatedly brought temporary peace to the Ulster dynasties
+        mil = 1
+    }
+
+    #Heir: Donal O'Donnell (Domhnall Ó Domhnaill / Successor caught in bitter succession disputes)
+    heir = {
+        name = "Domhnall"
+        monarch_name = "Domhnall III"
+        dynasty = "O'Donnell" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1422.1.1
+        death_date = 1456.1.1
+        claim = 90
+        adm = 2
+        dip = 2
+        mil = 4 #Capable tactical raider but highly politically volatile
+    }
+}

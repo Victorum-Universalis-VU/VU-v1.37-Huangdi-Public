@@ -1,0 +1,273 @@
+##########################################################################################
+# VU 2026-10-28 - BORNEO 1215: later polities are founded by event (Debatable Lands pattern).
+# .1 = notice to the new polity (visible). .10+ = hidden founding events, scheduled once at a 1215 start
+# by vu_schedule_bornean_polities. A founding only takes land that is still EMPTY.
+##########################################################################################
+namespace = vu_bor_spawn
+
+country_event = {
+	id = vu_bor_spawn.1
+	title = vu_bor_spawn.1.t
+	desc = { trigger = { tag = LDA } desc = vu_bor_spawn.1.d_LDA }
+	desc = { trigger = { tag = KUT } desc = vu_bor_spawn.1.d_KUT }
+	desc = { trigger = { tag = SGG } desc = vu_bor_spawn.1.d_SGG }
+	desc = { trigger = { tag = BEU } desc = vu_bor_spawn.1.d_BEU }
+	desc = { trigger = { tag = STG } desc = vu_bor_spawn.1.d_STG }
+	desc = { trigger = { tag = SKD } desc = vu_bor_spawn.1.d_SKD }
+	desc = { trigger = { tag = SMB } desc = vu_bor_spawn.1.d_SMB }
+	desc = { trigger = { tag = BNJ } desc = vu_bor_spawn.1.d_BNJ }
+	picture = { trigger = { tag = LDA } picture = VU_BOR_LDA_FOUNDED_eventPicture }
+	picture = { trigger = { tag = KUT } picture = VU_BOR_KUT_FOUNDED_eventPicture }
+	picture = { trigger = { tag = SGG } picture = VU_BOR_SGG_FOUNDED_eventPicture }
+	picture = { trigger = { tag = BEU } picture = VU_BOR_BEU_FOUNDED_eventPicture }
+	picture = { trigger = { tag = STG } picture = VU_BOR_STG_FOUNDED_eventPicture }
+	picture = { trigger = { tag = SKD } picture = VU_BOR_SKD_FOUNDED_eventPicture }
+	picture = { trigger = { tag = SMB } picture = VU_BOR_SMB_FOUNDED_eventPicture }
+	picture = { trigger = { tag = BNJ } picture = VU_BOR_BNJ_FOUNDED_eventPicture }
+	is_triggered_only = yes
+
+	option = {
+		name = vu_bor_spawn.1.a
+	}
+}
+
+province_event = { #LDA founded 1292.1.1
+	id = vu_bor_spawn.10
+	title = vu_bor_spawn.10.t
+	desc = vu_bor_spawn.10.d
+	picture = VU_BOR_LDA_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_bor_spawn.1
+
+	trigger = {
+		NOT = { exists = LDA }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_bor_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 8557 province_id = 8558 }
+			}
+			change_native_size = -100
+			add_core = LDA
+			cede_province = LDA
+		}
+		LDA = {
+			country_event = { id = vu_bor_spawn.1 }
+		}
+	}
+}
+
+province_event = { #KUT founded 1300.1.1
+	id = vu_bor_spawn.11
+	title = vu_bor_spawn.10.t
+	desc = vu_bor_spawn.10.d
+	picture = VU_BOR_KUT_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_bor_spawn.1
+
+	trigger = {
+		NOT = { exists = KUT }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_bor_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 638 province_id = 2712 province_id = 4799 province_id = 8626 province_id = 8627 }
+			}
+			change_native_size = -100
+			add_core = KUT
+			cede_province = KUT
+		}
+		KUT = {
+			country_event = { id = vu_bor_spawn.1 }
+		}
+	}
+}
+
+province_event = { #SGG founded 1310.4.7
+	id = vu_bor_spawn.12
+	title = vu_bor_spawn.10.t
+	desc = vu_bor_spawn.10.d
+	picture = VU_BOR_SGG_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_bor_spawn.1
+
+	trigger = {
+		NOT = { exists = SGG }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_bor_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 8546 }
+			}
+			change_native_size = -100
+			add_core = SGG
+			cede_province = SGG
+		}
+		SGG = {
+			country_event = { id = vu_bor_spawn.1 }
+		}
+	}
+}
+
+province_event = { #BEU founded 1350.1.1
+	id = vu_bor_spawn.13
+	title = vu_bor_spawn.10.t
+	desc = vu_bor_spawn.10.d
+	picture = VU_BOR_BEU_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_bor_spawn.1
+
+	trigger = {
+		NOT = { exists = BEU }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_bor_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 2709 province_id = 2710 province_id = 2711 }
+			}
+			change_native_size = -100
+			add_core = BEU
+			cede_province = BEU
+		}
+		BEU = {
+			country_event = { id = vu_bor_spawn.1 }
+		}
+	}
+}
+
+province_event = { #STG founded 1365.1.1
+	id = vu_bor_spawn.14
+	title = vu_bor_spawn.10.t
+	desc = vu_bor_spawn.10.d
+	picture = VU_BOR_STG_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_bor_spawn.1
+
+	trigger = {
+		NOT = { exists = STG }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_bor_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 8697 }
+			}
+			change_native_size = -100
+			add_core = STG
+			cede_province = STG
+		}
+		STG = {
+			country_event = { id = vu_bor_spawn.1 }
+		}
+	}
+}
+
+province_event = { #SKD founded 1365.1.1
+	id = vu_bor_spawn.15
+	title = vu_bor_spawn.10.t
+	desc = vu_bor_spawn.10.d
+	picture = VU_BOR_SKD_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_bor_spawn.1
+
+	trigger = {
+		NOT = { exists = SKD }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_bor_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 640 province_id = 2706 province_id = 8686 }
+			}
+			change_native_size = -100
+			add_core = SKD
+			cede_province = SKD
+		}
+		SKD = {
+			country_event = { id = vu_bor_spawn.1 }
+		}
+	}
+}
+
+province_event = { #SMB founded 1365.1.1
+	id = vu_bor_spawn.16
+	title = vu_bor_spawn.10.t
+	desc = vu_bor_spawn.10.d
+	picture = VU_BOR_SMB_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_bor_spawn.1
+
+	trigger = {
+		NOT = { exists = SMB }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_bor_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 4802 province_id = 4803 }
+			}
+			change_native_size = -100
+			add_core = SMB
+			cede_province = SMB
+		}
+		SMB = {
+			country_event = { id = vu_bor_spawn.1 }
+		}
+	}
+}
+
+province_event = { #BNJ founded 1387.1.1
+	id = vu_bor_spawn.17
+	title = vu_bor_spawn.10.t
+	desc = vu_bor_spawn.10.d
+	picture = VU_BOR_BNJ_FOUNDED_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_bor_spawn.1
+
+	trigger = {
+		NOT = { exists = BNJ }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_bor_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 639 province_id = 2707 province_id = 2708 province_id = 4800 province_id = 4801 province_id = 8563 province_id = 8564 province_id = 8565 province_id = 8702 }
+			}
+			change_native_size = -100
+			add_core = BNJ
+			cede_province = BNJ
+		}
+		BNJ = {
+			country_event = { id = vu_bor_spawn.1 }
+		}
+	}
+}
+

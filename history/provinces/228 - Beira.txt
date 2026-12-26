@@ -1,0 +1,51 @@
+#228 - Beira
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Viseu"
+is_city = yes
+
+#Province Culture
+culture = portugese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth #wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BJA
+controller = BJA
+add_core = BJA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+hall = yes
+road_system = yes
+temple = yes
+marketplace = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1350.1.1 = {
+    add_core = POR
+}

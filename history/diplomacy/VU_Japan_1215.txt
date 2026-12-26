@@ -1,0 +1,112 @@
+#VU 2026-10-28 (Modus: "Do Japan of 1215 first"): the gokenin (shogunal housemen) under the Kamakura shogunate in 1215.
+#Sasaki (SSK) and Hiraga (HRG) are gokenin too - in 1221 Sasaki Hirotsuna and Ouchi Korenobu sided with Go-Toba (Jokyu War).
+#Every tag here owns provinces in 1215 (phantom-tag CTD rule). The 1444 links are in Japanese_alliances.txt.
+
+vassal = {
+	first = KMA
+	second = ASK
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = NTA
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = HTA
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = STK
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = CBA
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = UTN
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = TKD
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = TGS
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = DTE
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = ASN
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = KSA
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = AKT
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = SSK
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = HRG
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = SHN
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = OTM
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = SMZ
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}
+vassal = {
+	first = KMA
+	second = SGR
+	start_date = 1215.1.1
+	end_date = 1333.7.4 #fall of Kamakura
+}

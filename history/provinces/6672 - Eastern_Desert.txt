@@ -1,0 +1,33 @@
+#6672 - Kunuz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kunuz"
+is_city = yes
+
+#Province Culture
+culture = rufaa_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = camel
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KUU
+controller = KUU
+add_core = KUU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

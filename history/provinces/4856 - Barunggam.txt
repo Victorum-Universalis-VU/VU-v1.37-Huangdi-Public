@@ -1,0 +1,39 @@
+#4856 - Barunggam
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Barunggam"
+
+#Province Culture
+culture = gamilaraay
+
+#Province Religion
+religion = dreamtime
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = GMI
+owner = GMI
+controller = GMI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 3
+base_tax = 4
+base_production = 3
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 50
+native_ferocity = 1
+native_hostileness = 1

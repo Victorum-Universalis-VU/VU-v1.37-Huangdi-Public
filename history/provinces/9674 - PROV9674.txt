@@ -1,0 +1,20 @@
+# 9674 - PROV9674
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2088; reverts to Sphinxy's 1444 data below.
+
+owner = SND
+controller = SND
+add_core = SND
+culture = sindhi
+religion = sunni
+capital = ""
+trade_goods = grain
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	culture = dhatki
+	religion = hinduism
+} # VU revert to 1444 (Sphinxy China)

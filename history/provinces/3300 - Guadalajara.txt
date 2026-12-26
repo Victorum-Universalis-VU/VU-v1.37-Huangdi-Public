@@ -1,0 +1,44 @@
+#3300 - San Marino
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "San Marino"
+is_city = yes
+
+#Province Culture
+culture = romagnan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNM
+controller = SNM
+add_core = SNM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #major fortified countryside
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe
+1444.11.11 = { owner = SNM controller = SNM add_core = SNM remove_core = PAP add_claim = PAP} # San Marino territorial lands - By San Felipe

@@ -1,0 +1,36 @@
+#7267 - Sanok
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sanok"
+is_city = yes
+
+#Province Culture
+culture = volhynian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = lumber		#No iron and no lead ore was ever found and mined in Sanok area. Someone made mistake by putting here iron in the first place. What this region is known for is tourism and dense forests covering mountains.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POL
+controller = POL
+add_core = POL
+
+#Claimants
+add_core = VOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 1

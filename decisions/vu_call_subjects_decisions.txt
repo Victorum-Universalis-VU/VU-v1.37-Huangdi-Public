@@ -1,0 +1,25 @@
+# One player-initiated mobilisation wave. Individual call actions are unchanged.
+country_decisions = {
+	vu_call_relevant_subjects = {
+		major = yes
+		potential = {
+			is_at_war = yes
+			num_of_subjects = 1
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = vu_call_subjects_cooldown_tt
+				vu_call_subject_wave_ready = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = vu_call_relevant_subjects_none_tt
+				any_subject_country = { vu_call_subject_is_relevant = yes }
+			}
+		}
+		effect = {
+			custom_tooltip = vu_call_relevant_subjects_effect_tt
+			hidden_effect = { country_event = { id = vu_call_subjects.2 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

@@ -1,0 +1,37 @@
+﻿l_english:
+
+ # VICTORUM UNIVERSALIS - FIRST BARONS WAR
+
+ # --- SUBJECT TYPE: the baronial coalition (the Army of God and Holy Church) ---
+ vu_baronial_coalition_member: "Army of God"
+ vu_baronial_coalition_member_title: "Sworn Man of the Army of God"
+ vu_baronial_coalition_member_title_plural: "Sworn Men of the Army of God"
+ vu_baronial_coalition_member_is_our: "$NAME$ is sworn to our Army of God."
+ vu_baronial_coalition_member_overlord: "Marshal of the Army of God"
+ vu_baronial_coalition_member_subject: "Sworn Man of the Army of God"
+ vu_baronial_coalition_member_desc: "A baron who has renounced his oath to the Crown and sworn himself instead to the elected Marshal of the Army of God and Holy Church. He fights where the Marshal fights, and makes no peace of his own."
+ vu_baronial_coalition_member_long_desc: "The rebel barons of 1215 did not take the field as a loose league of equals. They bound themselves by oath to an elected war leader - the Marshal of the Army of God and Holy Church - and rose or fell together.\n\nA sworn man of the coalition follows his Marshal to war and cannot treat with the enemy behind his back. The Crown cannot buy him off, cannot strip him of his lands piecemeal, and cannot end the rising by breaking one baron at a time. To end the war, the King must break the Marshal himself.\n\nAllies of the coalition - the King of Scots, and any lord who rides in after the banners are raised - are bound by no such oath, and may treat with the Crown as they please."
+
+ # --- STATIC MODIFIERS: the coalition bond ---
+ vu_baronial_coalition_overlord: "Marshal of the Army of God"
+ desc_vu_baronial_coalition_overlord: "The sworn barons answer our summons and feed themselves from their own lands. We command a host we do not have to pay for."
+ vu_baronial_coalition_subject: "Sworn to the Army of God"
+ desc_vu_baronial_coalition_subject: "We ride under the banner of the Army of God and Holy Church. Our oath is to the Marshal, not to the King, and men who fight for a cause fight harder than men who fight for a wage."
+
+ # --- THE FRENCH INTERVENTION, 21 May 1216 ---
+ vu_barons_war_intro.2.t: "The Landing at Thanet"
+ vu_barons_war_intro.2.desc: "The barons have offered the crown of England to a foreigner.\n\nPhilip Augustus will not break the peace himself - but he has not stopped his son. On the twenty-first of May, ten great ships carrying men and horses, trailed by threescore supply vessels, came out of the morning haze and put Prince Louis of France ashore on the Isle of Thanet, off the Kentish coast. Not one English sword was raised to stop him. The Cinque Ports opened their gates, Canterbury bowed its head, and twenty thousand Frenchmen are marching on London, where the citizens are said to be preparing to proclaim him King of England in St Paul's itself.\n\nHe has come for John's crown. Whether he means to hand it to us afterwards is a question for another day. Today, his host is our host."
+ vu_barons_war_intro.2.a: "The Lion has landed. On to London!"
+ vu_french_expeditionary_force_tt: "Prince Louis joins us as a general, and his expeditionary host of 20,000 Frenchmen - 16 regiments of infantry and 4 of cavalry - comes ashore in Kent."
+
+ vu_barons_war_intro.3.t: "The French Have Landed"
+ vu_barons_war_intro.3.desc: "The traitors have sold the realm.\n\nRiders from the coast bring word that the Isle of Thanet is taken, that the Cinque Ports have thrown open their harbours, and that the son of the King of France walks unopposed through Kent with twenty thousand men at his back. The barons mean to crown him at St Paul's. Half the shires of the south are already lost, and the road to London lies open.\n\nWe hold two things yet, and each of them can still break him. Dover Castle stands astride his supply line and has not yielded. And the seamen of the Cinque Ports, whatever their masters have done, know these waters better than any Frenchman alive - if we can cut the Channel behind him, his host will starve on English soil."
+ vu_barons_war_intro.3.a: "Dover must hold. Not one stone, not one hour."
+ vu_barons_war_intro.3.b: "Raise the Cinque Ports. Cut him off at sea."
+
+ # --- ENGLAND'S ANSWER TO THE INVASION ---
+ vu_dover_holds_fast: "Dover Holds Fast"
+ desc_vu_dover_holds_fast: "The Key of England has not turned. So long as Dover stands, the Frenchman's supply line runs through a fortress he does not hold, and every mile he marches inland is a mile he cannot feed."
+ vu_cinque_ports_rally: "The Cinque Ports Rally"
+ desc_vu_cinque_ports_rally: "The Wardens of the Cinque Ports have come back to their King. The Channel belongs to English keels again, and no relief convoy will reach the invader without first answering to them."
+

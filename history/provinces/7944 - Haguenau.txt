@@ -1,0 +1,41 @@
+#7944 - Haguenau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Haguenau"
+is_city = yes
+
+#Province Culture
+culture = alsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HAG
+controller = HAG
+add_core = HAG
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}

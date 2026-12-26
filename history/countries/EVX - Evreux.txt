@@ -1,0 +1,124 @@
+#EVX - County of Evreux
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = cosmopolitan_french
+capital = 3073 #Evreux
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR EVX
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Crucial frontline Norman march territory recently integrated into the Capetian crown domain
+    historical_rival = ANG #County of Angoulême / Volatile western Anglo-French marcher rival
+    historical_rival = PRE #County of Périgord / Competitive Aquitaine boundary rival
+    historical_friend = FRA #Kingdom of France / Sovereign Capetian liege and primary backer
+
+    #Ruler: Amaury I (Amaury VI of Montfort, Count of Évreux, defending his newly swapped Norman claims)
+    monarch = {
+        name = "Amaury"
+        monarch_name = "Amaury I"
+        dynasty = "de Montfort"
+        birth_date = 1184.1.1
+        adm = 3 #Focused on managing volatile post-conquest Norman ducal laws and custom tolls
+        dip = 4 #Shrewd negotiator who traded high-tier lands with King Philip II to secure rights
+        mil = 3 #Relied heavily on formidable fortress walls guarding the Iton river corridors
+    }
+
+    #Queen Consort: Jeanne de Châtillon (Bringing elite northern French dynastic backing to the line)
+    queen = {
+        country_of_origin = FRA
+        name = "Jeanne"
+        dynasty = "de Chatillon"
+        birth_date = 1192.5.10
+        death_date = 1248.11.4
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Jean (Groomed successor trained in regional comtal court administration)
+    heir = {
+        name = "Jean"
+        monarch_name = "Jean I"
+        dynasty = "de Montfort"
+        birth_date = 1208.3.15
+        death_date = 1249.9.22
+        claim = 100
+        adm = 4 #Capable manager focused on integrating the county's complex legal charters
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Amaury de Montfort personally leading march defense arrays against Anglo-Norman incursions
+    leader = {
+        name = "Amaury de Montfort"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician expert in rapid ambush along the Norman valley tracks
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Deeply embroiled in the endgame of the Hundred Years' War as a key gateway to Normandy
+    historical_rival = ENG #Kingdom of England / Focused entirely on purging English Gascon garrisons
+    historical_friend = FRA #Kingdom of France / Direct alignment with the Valois-Évreux core lines
+
+    #Ruler: Pierre I (Pierre de Brézé, legendary Grand Seneschal of Normandy and Lord of Évreux properties)
+    monarch = {
+        name = "Pierre"
+        monarch_name = "Pierre I"
+        dynasty = "de Breze"
+        birth_date = 1412.1.1
+        adm = 5 #Brilliant state administrator who heavily reformed the regional taxation systems
+        dip = 4 #Masterful court diplomat and chief minister who completely dominated the royal council
+        mil = 5 #Famed military tactician who systematically outfought English armies across Normandy
+    }
+
+    #Queen Consort: Jeanne de Bec-Crespin (Bringing immense wealth and deep Norman high-nobility heritage)
+    queen = {
+        country_of_origin = FRA
+        name = "Jeanne"
+        dynasty = "de Bec-Crespin"
+        birth_date = 1418.9.15
+        death_date = 1472.4.3
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Jacques (The future Grand Seneschal, ensuring stable continuity over the comtal lines)
+    heir = {
+        name = "Jacques"
+        monarch_name = "Jacques I"
+        dynasty = "de Breze"
+        birth_date = 1440.3.12
+        death_date = 1494.4.4
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4 #Trained extensively in operational frontier cavalry actions and logistics
+    }
+
+    #Leader Array: Elite Frontline Command
+    #The legendary Pierre de Brézé active in the field as one of France's premier operational commanders
+    leader = {
+        name = "Pierre de Breze"
+        type = general
+        manuever = 4 #Superb operational movement through dense woodlands and coastal river basins
+        fire = 2
+        shock = 5 #Fearsome heavy cavalry shock leader seasoned by major victories against English longbow lines
+        siege = 3
+    }
+}

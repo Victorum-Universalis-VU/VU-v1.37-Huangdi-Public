@@ -1,0 +1,84 @@
+#236 - London
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "London"
+is_city = yes
+
+#Province Culture
+culture = english #VU 2026-10-29: was cockney - accents are province modifiers now
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = gunpowder
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LDN #City of London - a self-governing commune since 1191
+controller = LDN
+add_core = LDN
+add_core = ENG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 11
+base_production = 9
+base_manpower = 8
+
+#Commerce
+center_of_trade = 5
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = thames_estuary_modifier
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_4
+    duration = -1
+}
+add_permanent_province_modifier = {
+	name = vu_potential_archaeological_dig
+	duration = -1
+}
+add_permanent_province_modifier = {
+	name = port_of_london_modifier
+	duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+#Government
+seat_in_parliament = yes
+
+#Buildings
+cinema = yes #East End of London
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by VU
+1444.11.11 = {
+    owner = ENG
+    controller = ENG
+    remove_core = LDN
+} #1444: the City is England's again
+
+#VU 2026-10-29: accent (Cockney)
+add_permanent_province_modifier = {
+	name = vu_accent_cockney
+	duration = -1
+}

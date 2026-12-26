@@ -1,0 +1,45 @@
+#7905 - Millhau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Millhau"
+is_city = yes
+
+#Province Culture
+culture = occitain
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TOU
+controller = TOU
+add_core = TOU
+
+#Claimants
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = AMG 
+	controller = AMG 
+	add_core = AMG 
+} # Part of the duchy of Armagnac - By San Felipe

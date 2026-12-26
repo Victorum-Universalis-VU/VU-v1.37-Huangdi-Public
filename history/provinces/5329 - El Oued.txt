@@ -1,0 +1,33 @@
+#5329 - El Oued
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "EL Oued"
+is_city = yes
+
+#Province Culture
+culture = mozabite
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dates			#Dates from the oasis
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZAB
+controller = ZAB
+add_core = ZAB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 

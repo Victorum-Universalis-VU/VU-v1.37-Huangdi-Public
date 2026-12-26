@@ -1,0 +1,36 @@
+#1962 - Kudymkar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kudymkar"
+is_city = yes
+
+#Province Culture
+culture = vu_komi
+
+#Province Religion
+religion = siberian #Sami Shamanism
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRM
+controller = PRM
+add_core = PRM
+
+#Claimants
+add_core = KOM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 

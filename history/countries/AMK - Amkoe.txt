@@ -1,0 +1,33 @@
+#AMK - Amkoe
+government = native
+primary_culture = amkoe_culture
+add_accepted_culture = tswana_culture
+religion = amadlozi
+technology_group = central_african
+unlock_cult = mwari_cult
+unlock_cult = central_african_ancestor_cult
+unlock_cult = cwezi_cult
+capital = 5419
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent native clan council
+    # structure mapped to your specified Rank 1 tier standard.
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = native_clan_council_reform
+    add_government_reform = native_martial_tradition_reform
+    add_government_reform = native_settle_down_reform
+    government_rank = 1 # Lordship / Clan Council Tier
+
+    historical_rival = KH1 # Khami / Competitive southwestern stone-walled complex neighbor 
+    historical_rival = T5W # Tswana / Local regional cattle-herding clan territorial competitor
+    historical_friend = ZIM # Mutapa / Major protective northern Shona trading kingdom anchor
+
+    monarch = {
+        name = "Native Council"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}

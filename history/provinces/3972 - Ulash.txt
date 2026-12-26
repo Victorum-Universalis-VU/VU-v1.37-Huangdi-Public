@@ -1,0 +1,41 @@
+#3972 - Ulash
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kangal"
+is_city = yes
+
+#Province Culture
+culture = armenian		#Around that time mix of Armenians and Turcomans
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = copper		#Copper-rich strip along Aldagar Mountains
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RUM
+controller = RUM
+add_core = RUM
+
+#Claimants
+add_core = ERE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = DUL controller = DUL add_core = DUL }

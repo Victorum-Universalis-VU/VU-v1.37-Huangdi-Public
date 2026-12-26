@@ -1,0 +1,185 @@
+###############################################################
+##########################   GERMANY   ########################
+###############################################################
+
+# Brandenburg and Ansbach
+dependency = {
+	subject_type = vu_cadet_branch
+	first = BRA
+	second = ANS
+	start_date = 1440.9.20
+	end_date = 1791.12.2
+}
+
+# Brandenburg and Kulmbach
+dependency = {
+	subject_type = vu_cadet_branch
+	first = BRA
+	second = KMB
+	start_date = 1440.9.20
+	end_date = 1791.12.2
+}
+
+# Mecklenburg-Stargard
+dependency = {
+    subject_type = vu_cadet_branch
+    first = M5H
+    second = STR
+    start_date = 1444.1.1 #Was 1352.11.25
+    end_date = 1471.1.1
+}
+
+# Saxony and Thuringia until the Leipziger Teilung
+dependency = {
+    subject_type = vu_german_crown_PU
+    first = SAX
+	second = THU
+	start_date = 1444.10.29
+	end_date = 1485.8.26
+}
+
+# Wurzburg and Bamberg
+dependency = {
+	subject_type = vu_christian_bishopric
+	first = WBG
+	second = BAM
+	start_date = 1444.1.1
+	end_date = 1803.1.1
+}
+
+# Munich and Passau
+dependency = {
+	subject_type = vu_christian_bishopric
+	first = UBV
+	second = PSS
+	start_date = 1444.1.1
+	end_date = 1503.11.30
+}
+
+# Bremen and Verden
+dependency = {
+	subject_type = vu_christian_bishopric
+    first = A8B
+    second = VER
+    start_date = 1444.1.1
+    end_date = 1679.6.29
+}
+
+#################################################################
+################ Bavaria & the Palatinate (VU) ##################
+#################################################################
+
+# LUDWIG I der Kelheimer, Duke of Bavaria, was granted the COUNTY PALATINE OF THE RHINE
+# in 1214 -- the year before this bookmark. Bavaria and the Palatinate are held by one
+# Wittelsbach from then until the TREATY OF PAVIA (1329) divides the house.
+dependency = {
+	subject_type = vu_german_crown_PU
+	first = BAV
+	second = PAL
+	start_date = 1215.5.3 # granted 1214
+	end_date = 1329.8.4 # the Treaty of Pavia divides the Wittelsbachs
+}
+
+#################################################################
+###################### Switzerland (VU) #########################
+#################################################################
+# An imperial advocacy (Reichsvogtei) is a LORDSHIP held of the Empire -- hence vu_german_lordship.
+# At 1444 the cantons sit under BRN (Bern) as vu_canton; this is the layer UNDERNEATH that.
+# There is NO Confederacy in 1215. The Everlasting League is 1 AUGUST 1291.
+# Uri gets Reichsfreiheit in 1231, Schwyz in 1240. Before that these are advocacies --
+# Zahringen in the west, HABSBURG over the forest valleys -- and the whole of Swiss
+# history is those valleys getting out from under the Habsburgs. See events/vu_swiss.txt.
+
+# Zurich. The Zahringen hold the imperial ADVOCACY over the city and its Fraumunster abbey.
+# Berthold V dies on 18 Feb 1218 and Zurich becomes a FREE IMPERIAL CITY -- which is exactly
+# what his death is for.
+dependency = {
+	subject_type = vu_german_lordship
+	first = ZAH
+	second = ZUR
+	start_date = 1215.5.3
+	end_date = 1218.2.18
+}
+
+# Uri. Under the Fraumunster of Zurich, with the HABSBURGS holding the advocacy. Henry (VII)
+# grants Uri REICHSFREIHEIT -- imperial immediacy -- in 1231, and it walks out.
+dependency = {
+	subject_type = vu_german_lordship
+	first = HAB
+	second = UR1
+	start_date = 1215.5.3
+	end_date = 1231.5.26
+}
+
+# Schwyz. Frederick II grants it Reichsfreiheit in 1240. It gives its name to the country.
+dependency = {
+	subject_type = vu_german_lordship
+	first = HAB
+	second = SW1
+	start_date = 1215.5.3
+	end_date = 1240.12.20
+}
+
+# Obwalden -- half of Unterwalden. Habsburg advocacy until the Everlasting League.
+dependency = {
+	subject_type = vu_german_lordship
+	first = HAB
+	second = OB9
+	start_date = 1215.5.3
+	end_date = 1291.8.1
+}
+
+# Nidwalden -- the other half of Unterwalden.
+dependency = {
+	subject_type = vu_german_lordship
+	first = HAB
+	second = N1D
+	start_date = 1215.5.3
+	end_date = 1291.8.1
+}
+
+# Lucerne. Held of the Abbey of Murbach, which SELLS it to the Habsburgs in 1291 -- and
+# Lucerne joins the Confederacy in 1332 rather than be ruled by them.
+dependency = {
+	subject_type = vu_german_lordship
+	first = HAB
+	second = LU3
+	start_date = 1215.5.3
+	end_date = 1332.11.7
+}
+
+# Zug. Habsburg, and joins the Confederacy in 1352.
+dependency = {
+	subject_type = vu_german_lordship
+	first = HAB
+	second = ZU6
+	start_date = 1215.5.3
+	end_date = 1352.6.27
+}
+
+# Glarus. Held of the Abbey of Sackingen under Habsburg advocacy; joins the League in 1352.
+dependency = {
+	subject_type = vu_german_lordship
+	first = HAB
+	second = GL4
+	start_date = 1215.5.3
+	end_date = 1352.6.4
+}
+
+# The Freie Amter -- Habsburg Aargau territory, taken by the Confederacy in 1415.
+dependency = {
+	subject_type = vu_german_lordship
+	first = HAB
+	second = FRU
+	start_date = 1215.5.3
+	end_date = 1415.4.1
+}
+
+# Appenzell belonged to the ABBOT OF ST GALLEN until it threw him off at Vogelinsegg in 1403.
+dependency = {
+	subject_type = vu_christian_abbacy
+	first = ST6
+	second = AP3
+	start_date = 1215.5.3
+	end_date = 1403.5.15
+}

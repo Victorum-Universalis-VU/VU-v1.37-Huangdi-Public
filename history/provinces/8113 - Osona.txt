@@ -1,0 +1,40 @@
+#8113 - Osona
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vic"
+is_city = yes
+
+#Province Culture
+culture = catalan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock			#Warby suggested livestock based on sausage production. An excellent idea. I also personally half-recall something about this area having a disproportionately large production of books, scrolls, and learning. Though I can't corroborate this atm, so for now, livestock. Maybe it was Lleida I'm thinking off... ah well.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAT
+controller = CAT
+add_core = CAT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+    add_core = ARA
+}

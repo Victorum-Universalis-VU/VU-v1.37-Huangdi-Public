@@ -1,0 +1,33 @@
+#2379 - Battambang
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Srok Battambang"
+is_city = yes
+
+#Province Culture
+culture = khmer
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = rice
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 2

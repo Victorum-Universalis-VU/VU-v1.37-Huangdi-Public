@@ -1,0 +1,33 @@
+#7633 - Mansfeld
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mansfeld"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = pottery #Why was there salt? I can't find no records of that, changing to pottery -Don
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MNF
+controller = MNF
+add_core = MNF
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 4 
+base_manpower = 2 

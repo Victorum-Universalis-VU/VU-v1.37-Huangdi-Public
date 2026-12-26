@@ -1,0 +1,33 @@
+#3379 - Glarus
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Glarus"
+is_city = yes
+
+#Province Culture
+culture = swiss
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GL4
+controller = GL4
+add_core = GL4
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

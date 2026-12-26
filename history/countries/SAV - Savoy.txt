@@ -1,0 +1,134 @@
+#SAV - Savoy
+government = monarchy
+add_government_reform = savoia_reform
+government_rank = 6 #Duchy
+primary_culture = piedmontese
+add_accepted_culture = arpitan
+religion = catholic
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = western
+capital = 205 # Chambéry
+add_army_professionalism = 0.05
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR COUNTY OF SAVOY
+#==========================================================
+1189.1.1 = { #Outbreak of the alpine territorial wars / Permanent feud with Dauphiné
+    historical_rival = DAU #Dauphiné
+}
+1210.1.1 = { #Provence northern expansion threat / Coastal access bottleneck
+    historical_rival = PRO #Provence
+}
+1214.1.1 = { #Piedmontese border expansion clash over Ligurian ports
+    historical_rival = GEN #Genoa
+}
+1215.5.3 = {
+    #add_government_reform = vu_eue_county_reform
+    government_rank = 4 #County_Reform
+
+    #Thomas I de Savoie (Grand Master of Alpine Pass Logistics)
+    leader = {
+        name = "Thomas de Savoie"
+        type = general
+        manuever = 4
+        fire = 2
+        shock = 3
+        siege = 1
+    }
+}
+1236.1.14 = { #Marriage of Eleanor of Provence to Henry III / Massive Anglo-Savoyard court alliance opens
+    historical_friend = ENG #Kingdom of England
+}
+1240.1.1 = {
+    #Amadeus IV de Savoie (Renowned military protector of the alpine tolls)
+    leader = {
+        name = "Amadeus de Savoie"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+1360.1.1 = {
+    #Amadeus VI de Savoie (The 'Green Count')
+    leader = {
+        name = "Amadeus VI di Savoia"
+        type = general
+        manuever = 4
+        fire = 2
+        shock = 5
+        siege = 3
+    }
+}
+1391.1.1 = {
+    #Amedeo VIII (Fixed birth year typo to 1383 and stripped invalid death_date line)
+    monarch = {
+        name = "Amedeo VIII"
+        dynasty = "di Savoia"
+        birth_date = 1383.9.4
+        adm = 1
+        dip = 1
+        mil = 2
+    }
+}
+1413.2.21 = {
+    #Birth of Ludovico / Active as heir to Amedeo VIII
+    heir = {
+        name = "Ludovico"
+        monarch_name = "Ludovico I"
+        dynasty = "di Savoia" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1413.2.21
+        death_date = 1465.1.29
+        claim = 95
+        adm = 3
+        dip = 5
+        mil = 2
+    }
+}
+1434.11.2 = {
+    monarch = {
+        name = "Ludovico I"
+        dynasty = "di Savoia"
+        adm = 3
+        dip = 5
+        mil = 2
+    }
+    queen = {
+        country_of_origin = CYP
+        name = "Anne"
+        dynasty = "de Lusignan" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1418.9.24
+        death_date = 1462.11.11
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+    heir = {
+        name = "Amedeo"
+        monarch_name = "Amedeo IX"
+        dynasty = "di Savoia" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1434.11.2
+        death_date = 1472.3.30
+        claim = 95
+        adm = 3
+        dip = 2
+        mil = 0
+    }
+    add_queen_personality = embezzler_personality
+}
+1444.1.1 = {
+    add_government_reform = savoia_reform
+    government_rank = 6 #Duchy
+    #Ludovico di Savoia
+    leader = {
+        name = "Ludovico I di Savoia"
+        type = general
+        manuever = 3
+        fire = 2
+        shock = 3
+        siege = 1
+    }
+}

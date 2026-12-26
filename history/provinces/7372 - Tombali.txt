@@ -1,0 +1,41 @@
+#7372 - Tombali
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Tombali"
+
+#Province Culture
+culture = balante
+
+#Province Religion
+religion = kope_tiatie_cac #Fetishism
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MAL
+controller = MAL
+add_core = MAL
+
+#Claimants
+add_core = KBU #Subject province within the empire
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2
+base_tax = 3
+base_production = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50

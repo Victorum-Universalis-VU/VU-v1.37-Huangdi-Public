@@ -1,0 +1,24 @@
+# Mass State Building Decisions - Panthera
+# Consolidated into a single player-only menu decision for performance and clarity.
+country_decisions = {
+
+	vu_mass_building_menu = {
+		potential = {
+			ai = no
+		}
+		allow = {
+			num_of_cities = 1
+		}
+		effect = {
+			custom_tooltip = vu_mass_building_menu_tt
+			hidden_effect = {
+				clr_country_flag = vu_mb_mode_single_subject
+				clr_country_flag = vu_mb_mode_all_subjects
+				country_event = { id = vu_mass_building.1 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

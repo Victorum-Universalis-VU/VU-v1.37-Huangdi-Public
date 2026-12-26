@@ -1,0 +1,58 @@
+# Council of Three Fires
+# Considered just making the three nations one, larger, country, but they were all nomadic, so multiple allies works well
+
+alliance = {
+	first = OJI
+	second = OTT
+	start_date = 796.1.1
+	end_date = 1836.1.1
+}
+
+alliance = {
+	first = OJI
+	second = POT
+	start_date = 796.1.1
+	end_date = 1815.1.1		#Last of POT gobbled up by the USA
+}
+
+alliance = {
+	first = OTT
+	second = POT
+	start_date = 796.1.1
+	end_date = 1815.1.1		#Last of POT gobbled up by the USA
+}
+
+dependency = {
+    subject_type = vu_benelux_crown_PU
+	first = BRB
+	second = LBG
+	start_date = 1288.6.5 # [VU fix] was 1200.1.1 -- an 88-year anachronism. Brabant did not
+	                       # get Limburg until John I won the BATTLE OF WORRINGEN, 5 June 1288.
+	end_date = 1500.1.1
+}
+
+dependency = {
+	subject_type = vu_dutch_county
+	first = HOL
+	second = ZEE
+	start_date = 1257.1.1
+	end_date = 1600.1.1
+}
+
+# Zeeland condominium: the Flemish overlordship applies to Zeeland, not to Holland.
+dependency = {
+    subject_type = vu_dutch_county
+    first = FLA
+    second = ZEE
+    start_date = 1215.5.3
+    end_date = 1256.12.31
+}
+
+# Berthout lordship in Mechelen: the 1213 agreement recognized rights held of Liege.
+dependency = {
+    subject_type = vu_dutch_lordship
+    first = LIE
+    second = MQL
+    start_date = 1215.5.3
+    end_date = 1444.11.10
+}

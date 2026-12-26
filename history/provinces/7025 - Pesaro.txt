@@ -1,0 +1,47 @@
+#7025 - Pesaro
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pesaro"
+is_city = yes
+
+#Province Culture
+culture = romagnan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = gunpowder # was glass because ancient tradition of majolica (like Faenza), but could also be Olives or Wine or Cheese/Livestock or Fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MTS
+controller = MTS
+add_core = MTS
+
+#Claimants
+add_core = PSR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe
+1444.11.11 = { owner = MTS controller = MTS add_core = MTS } # Rimini territorial lands - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = PAP
+}

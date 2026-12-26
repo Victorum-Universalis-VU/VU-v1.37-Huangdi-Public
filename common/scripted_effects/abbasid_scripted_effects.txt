@@ -1,0 +1,404 @@
+#==========================================================
+# VICTORUM UNIVERSALIS - CALIPHATE SCRIPTED EFFECTS
+#==========================================================
+# Rewritten for VU v1.37.* by Darth Modus
+# All vu_ prefixes removed. All ME event calls inlined or removed.
+#==========================================================
+
+# Sets the province where the Caliph resides.
+# Called in province scope (the capital of the host nation).
+vu_caliphate_set_province = {
+    hidden_effect = {
+        set_global_flag = vu_caliphate_caliph_exists
+        if = {
+            limit = {
+                has_saved_global_event_target = Caliph_province
+            }
+            event_target:Caliph_province = {
+                save_event_target_as = Old_caliph_province
+                vu_caliphate_remove_province_mods = yes
+            }
+        }
+        save_global_event_target_as = Caliph_province
+
+        # If the caliph just changed hands to a non-caliphate Sunni nation, remove the khalifah modifier
+        if = {
+            limit = {
+                has_saved_event_target = Old_caliph_province
+                event_target:Old_caliph_province = {
+                    owner = {
+                        NOT = { has_reform = caliphate_reform }
+                        religion = sunni
+                    }
+                }
+            }
+            event_target:Old_caliph_province = {
+                owner = {
+                    remove_country_modifier = vu_khalifah
+                    add_prestige = -10
+                    add_legitimacy = -5
+                }
+            }
+        }
+    }
+    vu_caliphate_add_province_mods = yes
+}
+
+# Parametrized effect: apply $effect$ to the owner of the Caliph province.
+#VU 2026-12: unused vu_caliphate_tag_effect removed (no references anywhere in the mod)
+
+# Applies the Caliph-in-province modifiers to the current province scope.
+vu_caliphate_add_province_mods = {
+    custom_tooltip = ABA_caliph_will_be_seated_here
+    hidden_effect = {
+        add_permanent_province_modifier = {
+            name = Abbasid_Caliph_in_province
+            duration = -1
+        }
+        add_province_triggered_modifier = ABA_grant_modifier_if_sunni
+        add_province_triggered_modifier = ABA_check_if_occupied_by_muslim
+    }
+}
+
+# Removes all Caliph-in-province modifiers from the current province scope.
+vu_caliphate_remove_province_mods = {
+    remove_province_modifier = Abbasid_Caliph_in_province
+    remove_province_modifier = Abbasid_Caliph_in_province_disabled
+    remove_province_triggered_modifier = ABA_grant_modifier_if_sunni
+    remove_province_triggered_modifier = ABA_check_if_occupied_by_muslim
+}
+
+# Effect called when a nation formally becomes the Caliphate.
+vu_caliphate_become_effect = {
+    if = {
+        limit = {
+            religion_group = muslim
+        }
+        change_government = monarchy
+
+        if = {
+            limit = { religion = sunni }
+            set_global_flag = vu_caliphate_active
+            # VU caliphate variant determined by sacred geography:
+            #   Mecca + Medina (the Haramayn) -> Hejazi Caliphate (supreme claim)
+            #   Cordoba held by a Western/al-Andalus power -> Andalusian Caliphate
+            #   otherwise -> the generic (Abbasid-style) caliphate
+            if = {
+                limit = {
+                    owns = 385 # Mecca
+                    owns = 384 # Medina
+                }
+                set_country_flag = vu_hejazi_caliphate
+            }
+            else_if = {
+                limit = {
+                    owns = 225 # Cordoba
+                    capital_scope = {
+                        OR = {
+                            region = iberia_region
+                            region = maghreb_region
+                        }
+                    }
+                }
+                set_country_flag = vu_andalusian_caliphate
+            }
+            # Grant the matching reform (Hejazi takes priority over Andalusian)
+            if = {
+                limit = { has_country_flag = vu_hejazi_caliphate }
+                add_government_reform = vu_hejazi_caliphate_reform
+            }
+            else_if = {
+                limit = { has_country_flag = vu_andalusian_caliphate }
+                add_government_reform = vu_andalusian_caliphate_reform
+            }
+            else = {
+                add_government_reform = caliphate_reform
+            }
+            hidden_effect = {
+                save_global_event_target_as = vu_caliphate_tag
+                clr_global_flag = vu_caliphate_caliph_exists
+                if = {
+                    limit = { has_saved_global_event_target = Caliph_province }
+                    event_target:Caliph_province = {
+                        save_event_target_as = Old_caliph_province
+                        vu_caliphate_remove_province_mods = yes
+                    }
+                    clear_global_event_target = Caliph_province
+                }
+            }
+        }
+        else_if = {
+            limit = { religion = ibadi }
+            add_government_reform = vu_ibadi_imamate_reform
+        }
+        else = {
+            # shiite, druze_new, and any other non-Sunni Muslim realm
+            add_government_reform = vu_shia_caliphate_reform
+        }
+
+        # FIXED: Removed broken white space tooltip nodes
+        custom_tooltip = vu_caliphate_become_tooltip
+        custom_tooltip = vu_caliphate_actions_available_tt
+    }
+}
+
+# Executes the Abbasid Caliph - removes the mechanic for 5+ years.
+vu_caliphate_execute = {
+    custom_tooltip = ABA_mechanic_will_be_disabled_for_5_years
+    hidden_effect = {
+        set_global_flag = vu_caliphate_executed
+        clr_global_flag = vu_caliphate_caliph_exists
+        if = {
+            limit = { has_saved_global_event_target = Caliph_province }
+            event_target:Caliph_province = {
+                save_event_target_as = Old_caliph_province
+                vu_caliphate_remove_province_mods = yes
+            }
+            clear_global_event_target = Caliph_province
+        }
+    }
+}
+
+# Bimonthly check: clears the active-caliphate flag if the caliphate tag no longer exists.
+vu_caliphate_bimonthly_check = {
+    if = {
+        limit = {
+            has_global_flag = vu_caliphate_active
+            event_target:vu_caliphate_tag = {
+                OR = {
+                    NOT = { exists = yes }
+                    NOT = { vu_caliphate_has_reform = yes }
+                }
+            }
+        }
+        clr_global_flag = vu_caliphate_active
+    }
+}
+
+# Sets up the ransom mechanic after the Caliph is captured.
+# Called in country scope (the captor).
+vu_caliphate_enable_ransom = {
+    custom_tooltip = ABA_enable_abbasid_ransom
+    capital_scope = {
+        vu_caliphate_set_province = yes
+    }
+    set_country_flag = vu_caliphate_ransom_active
+}
+
+#==========================================================
+# IBADI CONVERSION HELPERS (unchanged ABA_ prefix — internal)
+#==========================================================
+
+ABA_try_to_get_5_provs = {
+    if = {
+        limit = {
+            num_of_owned_provinces_with = {
+                religion = sunni
+                value = 5
+            }
+        }
+        set_country_flag = ABA_has_5_provs
+        set_country_flag = ABA_has_4_provs
+        set_country_flag = ABA_has_3_provs
+        set_country_flag = ABA_has_2_provs
+        set_country_flag = ABA_has_1_provs
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_1
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_2
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_3
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_4
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_5
+            set_province_flag = ABA_chosen
+        }
+    }
+    else = { ABA_try_to_get_4_provs = yes }
+}
+
+ABA_try_to_get_4_provs = {
+    if = {
+        limit = {
+            num_of_owned_provinces_with = { religion = sunni value = 4 }
+        }
+        set_country_flag = ABA_has_4_provs
+        set_country_flag = ABA_has_3_provs
+        set_country_flag = ABA_has_2_provs
+        set_country_flag = ABA_has_1_provs
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_1
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_2
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_3
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_4
+            set_province_flag = ABA_chosen
+        }
+    }
+    else = { ABA_try_to_get_3_provs = yes }
+}
+
+ABA_try_to_get_3_provs = {
+    if = {
+        limit = {
+            num_of_owned_provinces_with = { religion = sunni value = 3 }
+        }
+        set_country_flag = ABA_has_3_provs
+        set_country_flag = ABA_has_2_provs
+        set_country_flag = ABA_has_1_provs
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_1
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_2
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_3
+            set_province_flag = ABA_chosen
+        }
+    }
+    else = { ABA_try_to_get_2_provs = yes }
+}
+
+ABA_try_to_get_2_provs = {
+    if = {
+        limit = {
+            num_of_owned_provinces_with = { religion = sunni value = 2 }
+        }
+        set_country_flag = ABA_has_2_provs
+        set_country_flag = ABA_has_1_provs
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_1
+            set_province_flag = ABA_chosen
+        }
+        random_owned_province = {
+            limit = { religion = sunni NOT = { has_province_flag = ABA_chosen } }
+            save_event_target_as = Abbasid_ibadi_target_2
+            set_province_flag = ABA_chosen
+        }
+    }
+    else = { ABA_try_to_get_1_provs = yes }
+}
+
+ABA_try_to_get_1_provs = {
+    if = {
+        limit = { any_owned_province = { religion = sunni } }
+        set_country_flag = ABA_has_1_provs
+        random_owned_province = {
+            limit = { religion = sunni }
+            save_event_target_as = Abbasid_ibadi_target_1
+        }
+    }
+}
+
+ABA_convert_provinces_to_ibadi = {
+    if = {
+        limit = { has_country_flag = ABA_has_1_provs }
+        event_target:Abbasid_ibadi_target_1 = { change_religion = ibadi }
+        if = {
+            limit = { has_country_flag = ABA_has_2_provs }
+            event_target:Abbasid_ibadi_target_2 = { change_religion = ibadi }
+            if = {
+                limit = { has_country_flag = ABA_has_3_provs }
+                event_target:Abbasid_ibadi_target_3 = { change_religion = ibadi }
+                if = {
+                    limit = { has_country_flag = ABA_has_4_provs }
+                    event_target:Abbasid_ibadi_target_4 = { change_religion = ibadi }
+                    if = {
+                        limit = { has_country_flag = ABA_has_5_provs }
+                        event_target:Abbasid_ibadi_target_5 = { change_religion = ibadi }
+                    }
+                }
+            }
+        }
+    }
+}
+
+#==========================================================
+# SCHOLAR RECRUITMENT ADVISOR PICKER
+# Parameterized: $type$ = advisor type key
+# Uses vu_scholar_reduction variable to determine cost multiplier.
+# Reduction of 5 per step (max 55 reduction = 0.45 multiplier min).
+#==========================================================
+
+vu_caliphate_pick_advisor = {
+    if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 55 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.45 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 50 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.50 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 45 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.55 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 40 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.60 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 35 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.65 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 30 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.70 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 25 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.75 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 20 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.80 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 15 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.85 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 10 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.90 } }
+    }
+    else_if = {
+        limit = { check_variable = { which = vu_scholar_reduction value = 5 } }
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT cost_multiplier = 0.95 } }
+    }
+    else = {
+        ROOT = { define_advisor = { type = $type$ skill = 3 culture = ROOT religion = ROOT } }
+    }
+}

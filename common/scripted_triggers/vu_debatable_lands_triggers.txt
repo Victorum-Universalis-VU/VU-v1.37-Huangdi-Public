@@ -1,0 +1,29 @@
+#VU 2026-10-16 (Modus): is the ruler from one of the Border riding surnames? Used by the Debatable Lands scripted election.
+vu_dbt_has_riding_name = {
+	OR = {
+		dynasty = "Armstrong"
+		dynasty = "Graham"
+		dynasty = "Elliot"
+		dynasty = "Bell"
+		dynasty = "Irvine"
+		dynasty = "Nixon"
+		dynasty = "Crozier"
+		dynasty = "Little"
+		dynasty = "Johnstone"
+		dynasty = "Maxwell"
+		dynasty = "Scott"
+		dynasty = "Kerr"
+		dynasty = "Beattie"
+		dynasty = "Glendinning"
+		dynasty = "Noble"
+		dynasty = "Carlisle"
+		dynasty = "Routledge"
+		dynasty = "Storey"
+		dynasty = "Hetherington"
+		dynasty = "Charlton"
+		dynasty = "Robson"
+		dynasty = "Milburn"
+		dynasty = "Forster"
+		dynasty = "Fenwick"
+	}
+}

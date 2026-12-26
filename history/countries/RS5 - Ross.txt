@@ -1,0 +1,95 @@
+#RS5 - Ross
+government = monarchy
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+add_accepted_culture = gallgaidheil
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+historical_rival = CBE
+capital = 3137 #Ross
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this date, Ross operates as a semi-independent,
+    # highly autonomous northern Gaelic earldom under the legendary Ferchar mac in t-Sagairt.
+    # Utilizing line 15 of your master sheet (Independent County / Earldom Tier):
+    add_government_reform = vu_unlocked_eue_county_reform
+    government_rank = 4 # County / Earldom Tier
+
+    historical_rival = CT5 # Caithness / Competitive northern neighbor and primary territorial rival
+    historical_rival = SUT # Earldom of Sutherland / Local marcher competitor for Highland borders
+    historical_friend = SCO # Kingdom of Scotland / Allied closely to suppress northern rebellions
+
+    monarch = {
+        name = "Ferchar"
+        monarch_name = "Ferchar I"
+        dynasty = "MacTaggart"
+        birth_date = 1185.1.1
+        adm = 4 # Shrewd administrative manager who firmly established comtal authority over the north
+        dip = 3
+        mil = 5 # Legendary tactical warrior knighted by the King for crushing northern uprisings
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "MacTaggart"
+        birth_date = 1210.1.1
+        death_date = 1274.5.18
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Ferchar mac in t-Sagairt"
+        type = general
+        manuever = 4 # Exceptional navigation through rugged Highland passes, glens, and mountain routes
+        fire = 1
+        shock = 5 # Fearsome shock commander seasoned by major vanguard victories over rebel hosts
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, the Earldom of Ross is held directly by the powerful
+    # MacDonalds, Lords of the Isles. It operates as a high-tier subject comtal peerage under
+    # the Scottish Crown, though fiercely autonomous in practice.
+    # Instantiating the Subject County (Rank 4) layout from your master reference matrix:
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County / Earldom Tier
+
+    historical_rival = SUT # Earldom of Sutherland / Continuous territorial and custom toll friction
+    historical_rival = SNC # Clan Sinclair / Competitive northern Highland regional clan powerhouse block
+    historical_friend = SCO # Kingdom of Scotland / Direct sovereign crown anchor and legal protector
+
+    monarch = {
+        name = "Alexander"
+        monarch_name = "Alexander I"
+        dynasty = "MacDonald"
+        birth_date = 1390.1.1
+        adm = 4 # Capable administrator who managed the unified vast registries of Ross and the Isles
+        dip = 4 # Shrewd high-stakes negotiator balancing island autonomy with crown council obligations
+        mil = 4 # Experienced field commander veteran of massive Highland border skirmishes
+    }
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "MacDonald"
+        birth_date = 1434.1.1
+        death_date = 1503.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4 # Trained extensively to command elite West Highland vanguard galleys and highland levies
+    }
+    leader = {
+        name = "Alexander of Islay"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 3
+    }
+}

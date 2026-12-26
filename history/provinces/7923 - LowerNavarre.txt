@@ -1,0 +1,42 @@
+#7923 - LowerNavarra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "St. Jean"
+is_city = yes
+
+#Province Culture
+culture = basque
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NAV
+controller = NAV
+add_core = NAV
+
+#Claimants
+add_core = GUY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = ENG controller = ENG add_core = ENG } # Part of English Duchy of Aquitaine - By San Felipe
+1444.11.11 = { owner = NAV controller = NAV add_core = NAV } # Part of the Kingdom of Navarre - By San Felipe

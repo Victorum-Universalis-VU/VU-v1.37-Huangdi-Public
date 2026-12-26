@@ -1,0 +1,51 @@
+#CDE - Conde
+graphical_culture = westerngfx
+
+color = { 120  0  160 }
+
+historical_idea_groups = {
+	administrative_ideas
+	defensive_ideas
+	trade_ideas
+	economic_ideas
+	offensive_ideas
+	quality_ideas
+	expansion_ideas
+	influence_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Louis #0" = 100
+	"Henri #0" = 100
+	"Charles #0" = 80
+	"François #0" = 60
+	"Jean #0" = 60
+	"Philippe #0" = 40
+	"Antoine #0" = 20
+	"Gaspard #0" = 20
+	"Claude #0" = 20
+	"Robert #0" = 10
+	"Pierre #0" = 10
+	"Armand #0" = 10
+}
+
+leader_names = {
+	"de Bourbon" "de Montmorency" "de Coligny" "de Guise" "de la Trémoille" "de Nevers" "d'Enghien" "de Condé" "de Châtillon" "de Rohan" "de Joyeuse" "d'Albret"
+}
+
+ship_names = {
+	"Le Royal" "La Couronne" "Le Soleil Royal" "La Reine" "Le Triomphant" "Le Magnifique" "La Gloire" "Le Téméraire" "Le Vengeur" "L'Invincible" "Le Foudroyant" "Le Conquérant"
+}
+
+army_names = {
+	"Arm�e de $PROVINCE$"
+}
+fleet_names = {
+	"Flotte de $PROVINCE$"
+}

@@ -1,0 +1,33 @@
+#2131 - Qamdo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Qamdo"
+is_city = yes
+
+#Province Culture
+culture = khams
+
+#Province Religion
+religion = tantra
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAM
+controller = KAM
+add_core = KAM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 6

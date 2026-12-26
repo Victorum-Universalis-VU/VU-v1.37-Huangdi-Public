@@ -1,0 +1,36 @@
+#7564 - Reutlingen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Reutlingen"
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = REU
+controller = REU
+add_core = REU
+
+#Claimants
+add_core = WUR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 3

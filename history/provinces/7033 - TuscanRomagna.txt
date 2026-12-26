@@ -1,0 +1,39 @@
+#7033 - TuscanRomagna
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Portico" # Dovadola too
+is_city = yes
+
+#Province Culture
+culture = romagnan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = copper #pewter production in Dovadola
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DOV
+controller = DOV
+add_core = DOV
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = ARE controller = ARE add_core = ARE } # Arezzo territorial lands - By San Felipe
+1444.11.11 = { owner = ARE controller = ARE add_core = ARE } # Dovadola territorial lands - By San Felipe

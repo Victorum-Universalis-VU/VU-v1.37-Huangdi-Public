@@ -1,0 +1,41 @@
+#5557 - Artlar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Artlar"
+is_city = yes
+
+#Province Culture
+culture = ubykh
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = UBY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 2 
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = CIR controller = CIR add_core = CIR add_local_autonomy = 60 }

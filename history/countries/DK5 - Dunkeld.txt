@@ -1,0 +1,22 @@
+#DK5 - Dunkeld (English Earldom)
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was east_anglian (accents are province modifiers now)
+capital = 3451 #Huntingdon (Earldom of Huntingdon, held by the House of Dunkeld)
+
+#History by DM
+# Added as an English-style Earldom tag (vu_eng_earldom_reform -> displays "Earldom"; English culture required for that).
+# Seated at Huntingdon (3451) - the Earldom of Huntingdon, historically held by the Scottish House of Dunkeld.
+1215.1.1 = {
+    monarch = {
+        name = "Geoffrey"
+        dynasty = "de Dunkeld"
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}

@@ -1,0 +1,34 @@
+#MAJ - Majapahit
+government = monarchy
+add_government_reform = vu_majapahit_kingdom_reform
+government_rank = 9 #Empire
+primary_culture = javanese
+technology_group = chinese
+religion = surya_majapahit
+capital = 628	# Surabaya
+
+#History by DM
+1429.1.1 = {
+	monarch = {
+		name = "Suhita"
+		dynasty = "Rajasanagara"
+		adm = 3
+		dip = 3
+		mil = 3
+		female = yes
+	}
+}
+
+1429.1.1 = {
+	heir = {
+		name = "Kertawijaya"
+		monarch_name = "Kertawijaya"
+		dynasty = "Rajasanagara"
+		birth_date = 1429.1.1
+		death_date = 1451.1.1
+		claim = 95
+		adm = 0
+		dip = 1
+		mil = 1
+	}
+}

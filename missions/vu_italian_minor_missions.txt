@@ -1,0 +1,684 @@
+#########################################################################################
+# VU ITALIAN MINOR MISSIONS  (VU 2026-10-23, Darth Modus)                               #
+#                                                                                       #
+# The mission tree of the small Italian states - communes, signorie and city republics. #
+# VU-original: replaces the old Missions Expanded tree (italian_minor_misisons_1-5).    #
+# Applies AUTOMATICALLY to every Italian minor (vu_uses_italian_minor_tree) - there is  #
+# no 'VU or Paradox missions' choice. Gazaria has its own tree (vu_gazarian_missions).  #
+#                                                                                       #
+# Columns: 1 Trade | 2 Government | 3 Military | 4 Wealth & Culture | 5 Politics        #
+# Rows run in period order: 1 the 13th-century commune, 2-3 the age of the signorie,    #
+# 4 the 15th century (Lodi, the Renaissance), 5 the later age.                          #
+# Arrows only go straight down or one column across into the next row.                  #
+# 7 columns (Modus 2026-10-24): chains step one column across partway down - see        #
+# memory feedback_seven_column_trees; the straight chain sits in column 4.            #
+# Modifiers: common/event_modifiers/vu_itm_mission_modifiers.txt                        #
+# Text: localisation/vu/vu_italian_minor_missions_l_english.yml                         #
+#########################################################################################
+
+##### 1 - TRADE #####
+vu_italian_minor_series_1 = {
+
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { NOT = { has_country_flag = vu_no_own_mission_tree } OR = { vu_uses_italian_minor_tree = yes vu_italy_from_small_state = yes } }
+	vu_itm_merchants_guild = {
+		icon = purely_for_commerce
+		required_missions = { }
+		position = 1
+		provinces_to_highlight = {
+			owned_by = ROOT
+			is_capital = yes
+		}
+		trigger = {
+			OR = {
+				capital_scope = { has_trade_building_trigger = yes }
+				trade_income_percentage = 0.15
+			}
+		}
+		effect = {
+			add_mercantilism = 2
+			add_country_modifier = {
+				name = vu_itm_merchants_guild
+				duration = 5475
+			}
+		}
+	}
+
+	vu_itm_fondaci_abroad = {
+		icon = contracts_of_correspondence
+		required_missions = { vu_itm_merchants_guild }
+		position = 2
+		trigger = {
+			trade_income_percentage = 0.2
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 10
+				}
+			}
+		}
+		effect = {
+			add_years_of_income = 1
+			define_advisor = {
+				type = trader
+				skill = 2
+				cost_multiplier = 0.5
+			}
+		}
+	}
+
+	vu_itm_home_market = {
+		icon = mission_dominate_home_trade_node
+		required_missions = { vu_itm_fondaci_abroad }
+		position = 3
+		trigger = {
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 25
+				}
+			}
+		}
+		effect = {
+			capital_scope = { add_center_of_trade_level = 1 }
+			add_country_modifier = {
+				name = vu_itm_home_market
+				duration = 7300
+			}
+		}
+	}
+}
+
+##### 2 - GOVERNMENT #####
+vu_italian_minor_series_2 = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { NOT = { has_country_flag = vu_no_own_mission_tree } OR = { vu_uses_italian_minor_tree = yes vu_italy_from_small_state = yes } }
+	vu_itm_the_podesta = {
+		icon = reaffirm_civil_values
+		required_missions = { }
+		position = 1
+		trigger = {
+			stability = 1
+			legitimacy_equivalent = 60
+		}
+		effect = {
+			add_stability_or_adm_power = yes
+			add_country_modifier = {
+				name = vu_itm_the_podesta
+				duration = 3650
+			}
+		}
+	}
+
+	vu_itm_statutes_of_the_commune = {
+		icon = mission_noble_council
+		required_missions = { vu_itm_the_podesta }
+		position = 2
+		trigger = {
+			OR = {
+				has_adm_advisor_2 = yes
+				adm_tech = 6
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_statutes_of_the_commune
+				duration = 7300
+			}
+		}
+	}
+}
+
+##### 3 - MILITARY #####
+vu_italian_minor_series_3 = {
+
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { NOT = { has_country_flag = vu_no_own_mission_tree } OR = { vu_uses_italian_minor_tree = yes vu_italy_from_small_state = yes } }
+	vu_itm_the_communal_militia = {
+		icon = protect_against_austria
+		required_missions = { }
+		position = 1
+		trigger = {
+			army_size_percentage = 0.8
+		}
+		effect = {
+			add_yearly_manpower = 1
+			add_country_modifier = {
+				name = vu_itm_communal_militia
+				duration = 3650
+			}
+		}
+	}
+
+	vu_itm_hire_the_condottieri = {
+		icon = mission_italian_condottiere
+		required_missions = { vu_itm_the_communal_militia }
+		position = 2
+		trigger = {
+			num_of_mercenaries = 1
+			OR = {
+				MIL = 3
+				has_mil_advisor_2 = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_condottieri
+				duration = 9125
+			}
+		}
+	}
+
+	vu_itm_fortify_the_city = {
+		icon = mission_dominate_genoa
+		required_missions = { vu_itm_hire_the_condottieri }
+		position = 3
+		provinces_to_highlight = {
+			owned_by = ROOT
+			is_capital = yes
+			NOT = { has_fort_building_trigger = yes }
+		}
+		trigger = {
+			capital_scope = { has_fort_building_trigger = yes }
+		}
+		effect = {
+			add_mil_power = 50
+			capital_scope = {
+				add_province_modifier = {
+					name = vu_itm_city_walls
+					duration = -1
+				}
+			}
+		}
+	}
+}
+
+##### 4 - WEALTH & CULTURE #####
+vu_italian_minor_series_4 = {
+
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { NOT = { has_country_flag = vu_no_own_mission_tree } OR = { vu_uses_italian_minor_tree = yes vu_italy_from_small_state = yes } }
+	vu_itm_the_arti = {
+		icon = public_works
+		required_missions = { }
+		position = 1
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 2
+				OR = {
+					has_production_building_trigger = yes
+					base_production = 6
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { has_estate = estate_burghers }
+				add_estate_burghers_loyalty_effect = yes
+			}
+			add_country_modifier = {
+				name = vu_itm_the_arti
+				duration = 5475
+			}
+		}
+	}
+
+	vu_itm_a_house_of_bankers = {
+		icon = reform_the_monte
+		required_missions = { vu_itm_the_arti }
+		position = 2
+		trigger = {
+			years_of_income = 1
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_house_of_bankers
+				duration = 7300
+			}
+		}
+	}
+
+	vu_itm_patrons_of_the_arts = {
+		icon = mission_early_modern_university
+		required_missions = { vu_itm_a_house_of_bankers }
+		position = 3
+		trigger = {
+			capital_scope = { development = 15 }
+			OR = {
+				has_institution = renaissance
+				artist = 2
+			}
+		}
+		effect = {
+			add_prestige = 10
+			add_country_modifier = {
+				name = vu_itm_patrons_of_the_arts
+				duration = 7300
+			}
+		}
+	}
+
+	vu_itm_a_fitting_capital = {
+		icon = mission_early_game_buildings
+		required_missions = {
+			vu_itm_patrons_of_the_arts
+			vu_itm_fortify_the_city
+		}
+		position = 4
+		provinces_to_highlight = {
+			owned_by = ROOT
+			is_capital = yes
+		}
+		trigger = {
+			capital_scope = { num_of_times_improved = 3 }
+		}
+		effect = {
+			add_years_of_income = 1
+			capital_scope = {
+				add_base_tax = 1
+				add_base_production = 1
+				add_province_modifier = {
+					name = vu_itm_fitting_capital
+					duration = -1
+				}
+			}
+		}
+	}
+
+	vu_itm_prosperita_e_ricchezza = {
+		icon = renaissance_city
+		required_missions = { vu_itm_a_fitting_capital }
+		position = 5
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 3
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			every_owned_province = {
+				limit = { is_prosperous = yes }
+				add_province_modifier = {
+					name = vu_itm_abbondanza
+					duration = 5475
+				}
+			}
+		}
+	}
+}
+##### 5 - POLITICS #####
+
+##### 5 - POLITICS #####
+vu_italian_minor_series_5 = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { NOT = { has_country_flag = vu_no_own_mission_tree } OR = { vu_uses_italian_minor_tree = yes vu_italy_from_small_state = yes } }
+	vu_itm_guelph_or_ghibelline = {
+		icon = sway_the_pope
+		required_missions = { }
+		position = 1
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = vu_itm_guelph_or_ghibelline_tt
+				OR = {
+					AND = {
+						religion = catholic
+						papal_influence = 30
+					}
+					any_country = {
+						is_emperor = yes
+						has_opinion = {
+							who = ROOT
+							value = 100
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					religion = catholic
+					papal_influence = 30
+				}
+				add_papal_influence = 25
+				add_country_modifier = {
+					name = vu_itm_guelph
+					duration = 5475
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = vu_itm_ghibelline
+					duration = 5475
+				}
+			}
+			capital_scope = {
+				area = {
+					limit = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	vu_itm_master_of_the_contado = {
+		icon = mission_unite_home_region
+		required_missions = { vu_itm_guelph_or_ghibelline }
+		position = 2
+		trigger = {
+			capital_scope = {
+				area_for_scope_province = {
+					type = all
+					owned_by = ROOT
+				}
+			}
+		}
+		effect = {
+			add_adm_power = 50
+			capital_scope = {
+				area = {
+					limit = { owned_by = ROOT }
+					add_prosperity = 25
+				}
+			}
+		}
+	}
+}
+
+vu_italian_minor_series_2_b = {
+
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { NOT = { has_country_flag = vu_no_own_mission_tree } OR = { vu_uses_italian_minor_tree = yes vu_italy_from_small_state = yes } }
+	vu_itm_commune_to_signoria = {
+		icon = mission_monarch_in_throne_room
+		required_missions = { vu_itm_statutes_of_the_commune }
+		position = 3
+		trigger = {
+			legitimacy_equivalent = 80
+			OR = {
+				ADM = 3
+				stability = 2
+			}
+		}
+		effect = {
+			add_prestige = 15
+			add_country_modifier = {
+				name = vu_itm_signoria
+				duration = 7300
+			}
+		}
+	}
+
+	vu_itm_hand_picked_bureaucrats = {
+		icon = hand-picked_bureaucrats
+		required_missions = { vu_itm_commune_to_signoria }
+		position = 4
+		trigger = {
+			if = {
+				limit = { has_estate = estate_nobles }
+				estate_loyalty = {
+					estate = estate_nobles
+					loyalty = 60
+				}
+			}
+			else = {
+				NOT = { average_unrest = 1 }
+			}
+			num_of_owned_provinces_with = {
+				value = 3
+				has_tax_building_trigger = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_hand_picked_bureaucrats
+				duration = 7300
+			}
+		}
+	}
+
+	vu_itm_immaculate_government = {
+		icon = immaculate_government
+		required_missions = { vu_itm_hand_picked_bureaucrats }
+		position = 5
+		trigger = {
+			NOT = { corruption = 1 }
+			stability = 2
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_immaculate_government
+				duration = -1
+			}
+		}
+	}
+}
+##### 3 - MILITARY #####
+
+vu_italian_minor_series_5_b = {
+
+	slot = 7
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { NOT = { has_country_flag = vu_no_own_mission_tree } OR = { vu_uses_italian_minor_tree = yes vu_italy_from_small_state = yes } }
+	vu_itm_a_league_of_communes = {
+		icon = mission_alliances
+		required_missions = { vu_itm_master_of_the_contado }
+		position = 3
+		trigger = {
+			OR = {
+				num_of_allies = 2
+				calc_true_if = {
+					amount = 2
+					all_country = {
+						is_italian_minor = yes
+						has_opinion = {
+							who = ROOT
+							value = 100
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_league_of_communes
+				duration = 7300
+			}
+		}
+	}
+
+	vu_itm_eclipse_a_rival = {
+		icon = rein_in_the_nobles
+		required_missions = { vu_itm_a_league_of_communes }
+		position = 4
+		trigger = {
+			OR = {
+				power_projection = 25
+				any_rival_country = {
+					NOT = { total_development = ROOT }
+				}
+			}
+		}
+		effect = {
+			add_prestige = 15
+			add_power_projection = {
+				type = eclipsed_rival
+				amount = 10
+			}
+		}
+	}
+
+	vu_itm_a_power_in_italy = {
+		icon = dreams_of_grandeur
+		required_missions = { vu_itm_eclipse_a_rival }
+		position = 5
+		trigger = {
+			total_development = 150
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_a_power_in_italy
+				duration = 9125
+			}
+			custom_tooltip = vu_itm_a_power_in_italy_claims_tt
+			hidden_effect = {
+				capital_scope = {
+					area = {
+						every_neighbor_province = {
+							limit = {
+								region = italy_region
+								NOT = { owned_by = ROOT }
+								NOT = { is_core = ROOT }
+							}
+							add_permanent_claim = ROOT
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+vu_italian_minor_series_1_b = {
+
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { NOT = { has_country_flag = vu_no_own_mission_tree } OR = { vu_uses_italian_minor_tree = yes vu_italy_from_small_state = yes } }
+	vu_itm_galleys_or_caravans = {
+		icon = expand_the_arsenal
+		required_missions = { vu_itm_home_market }
+		position = 4
+		trigger = {
+			if = {
+				limit = { any_owned_province = { has_port = yes } }
+				custom_trigger_tooltip = {
+					tooltip = vu_itm_galleys_or_caravans_sea_tt
+					navy_size = 10
+					num_of_admirals = 1
+				}
+			}
+			else = {
+				custom_trigger_tooltip = {
+					tooltip = vu_itm_galleys_or_caravans_land_tt
+					num_of_owned_provinces_with = {
+						value = 3
+						has_trade_building_trigger = yes
+					}
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { any_owned_province = { has_port = yes } }
+				add_country_modifier = {
+					name = vu_itm_galleys_of_the_republic
+					duration = 7300
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = vu_itm_overland_trade
+					duration = 7300
+				}
+			}
+		}
+	}
+
+	vu_itm_merchant_princes = {
+		icon = medici_bank_ledgers
+		required_missions = { vu_itm_galleys_or_caravans }
+		position = 5
+		trigger = {
+			trade_income_percentage = 0.33
+			mercantilism = 25
+		}
+		effect = {
+			add_mercantilism = 3
+			add_country_modifier = {
+				name = vu_itm_merchant_princes
+				duration = -1
+			}
+		}
+	}
+}
+##### 2 - GOVERNMENT #####
+
+vu_italian_minor_series_3_b = {
+
+	slot = 6
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { NOT = { has_country_flag = vu_no_own_mission_tree } OR = { vu_uses_italian_minor_tree = yes vu_italy_from_small_state = yes } }
+	vu_itm_the_italic_league = {
+		icon = the_italian_league
+		required_missions = { vu_itm_fortify_the_city }
+		position = 4
+		trigger = {
+			is_year = 1454
+			calc_true_if = {
+				amount = 2
+				all_ally = {
+					capital_scope = { region = italy_region }
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = vu_itm_italic_league
+				duration = 7300
+			}
+		}
+	}
+
+	vu_itm_a_standing_army = {
+		icon = mercenary_companies
+		required_missions = { vu_itm_the_italic_league }
+		position = 5
+		trigger = {
+			army_size_percentage = 1
+			num_of_generals = 1
+		}
+		effect = {
+			if = {
+				limit = { has_dlc = "Cradle of Civilization" }
+				add_army_professionalism = 0.05
+			}
+			else = {
+				add_army_tradition = 10
+			}
+			add_country_modifier = {
+				name = vu_itm_standing_army
+				duration = 7300
+			}
+		}
+	}
+}
+##### 4 - WEALTH & CULTURE #####

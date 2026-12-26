@@ -1,0 +1,100 @@
+#MGB - Burgau
+government = monarchy
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+religion = catholic
+primary_culture = swabian
+capital = 7600 #Burgau
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent Margraviate (Burgau)
+    # under the ancestral Counts of Berg-Burgau.
+    # Level 5 matches your Marquisate/Margraviate level system standard.
+    add_government_reform = vu_eue_marquisate_reform
+    government_rank = 5 # Margraviate Tier
+
+    historical_rival = WUR # Württemberg / Expansionist Swabian secular powerhouse threat contesting borders
+    historical_rival = AUG # Bishopric of Augsburg / Competitive neighboring regional ecclesiastical giant
+    historical_friend = HLR # Holy Roman Empire / Core imperial legal anchor and protective shield
+
+    monarch = {
+        name = "Heinrich"
+        monarch_name = "Heinrich I"
+        dynasty = "von Berg-Burgau" # Foundational ruling house of the margraviate
+        birth_date = 1175.1.1
+        adm = 4 # Capable manager who expanded local custom toll registries and forest laws
+        dip = 3
+        mil = 4 # Hardened marcher commander fortifying the Swabian border strongholds
+    }
+
+    # Heir slot left blank for the 1215 bookmark to prevent future birth date crash loops.
+
+    leader = {
+        name = "Swabian Border Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+#1222.1.1 = {
+#    # TIMELINE SEPARATION PASS: Instantiating the birth of the legitimate male heir.
+#    # The engine seamlessly introduces him to the national ledger at his exact birth timestamp.
+#    heir = {
+#        name = "Heinrich"
+#        monarch_name = "Heinrich II"
+#        dynasty = "von Berg-Burgau"
+#        birth_date = 1222.1.1
+#        death_date = 1281.1.1
+#        claim = 100
+#        adm = 3
+#        dip = 4
+#        mil = 3
+#    }
+#}
+
+#1301.1.1 = {
+#    # 1301 HISTORICAL CALIBRATION: Following the extinction of the line, the territory
+#    # reverted to the Crown as an imperial fief (Reichslehen) before falling to the Habsburgs.
+#    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+#    monarch = {
+#        name = "Reichslehen"
+#        adm = 1
+#        dip = 1
+#        mil = 1
+#        regent = yes
+#    }
+#}
+
+1444.1.1 = {
+    # 1444 GRAND CAMPAIGN START: Governed as a highly prestigious, strategic
+    # Swabian territory under the direct network of the Austrian Habsburg Crown.
+    historical_rival = WUR # Württemberg / Continuous intense border and trade toll disputes
+    historical_friend = HAB # Austria / Sibling dynastic protector and direct sovereign overlord
+
+    monarch = {
+        name = "Friedrich"
+        monarch_name = "Friedrich V" # Frederick III of Habsburg holding the regional dominion
+        dynasty = "Habsburg"
+        birth_date = 1415.9.21
+        adm = 4 # Astute domestic manager who organized extensive imperial and domain registers
+        dip = 4 # Shrewd court diplomat pulling complex pan-German dynastic balancing loops
+        mil = 3
+    }
+    heir = {
+        name = "Maximilian"
+        monarch_name = "Maximilian I"
+        dynasty = "Habsburg"
+        birth_date = 1444.1.1 # Newborn baseline placeholder to lock down lineage trees safely
+        claim = 95
+        adm = 4
+        dip = 4
+        mil = 5
+    }
+}
+
+

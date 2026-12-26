@@ -1,0 +1,58 @@
+spriteTypes = {
+	spriteType = {
+		name = "vu_rally_beys"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_beylik_rally.dds"
+	}
+	spriteType = {
+		name = "vu_bey_anatolia"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_beylik_anatolia.dds"
+	}
+	spriteType = {
+		name = "vu_bey_palace"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_beylik_palace.dds"
+	}
+	spriteType = {
+		name = "vu_bey_general"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_beylik_general.dds"
+	}
+	spriteType = {
+		name = "vu_kar_madrasa"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_kar_madrasa.dds"
+	}
+	spriteType = {
+		name = "vu_kar_buildings"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_kar_buildings.dds"
+	}
+	spriteType = {
+		name = "vu_ram_copt"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_ram_copt.dds"
+	}
+	spriteType = {
+		name = "vu_dul_archers"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_dul_archers.dds"
+	}
+	spriteType = {
+		name = "vu_bey_chios"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_ayd_sru_chios.dds"
+	}
+	spriteType = {
+		name = "vu_ayd_mosque"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_ayd_mosque.dds"
+	}
+	spriteType = {
+		name = "vu_bey_navy"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_bey_navy.dds"
+	}
+	spriteType = {
+		name = "vu_sru_mosque"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_sru_mosque.dds"
+	}
+	spriteType = {
+		name = "vu_cnd_book"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_cnd_book.dds"
+	}
+	spriteType = {
+		name = "vu_ere_tomb"
+		texturefile = "gfx//interface//missions//vu_missions//beyliks//mission_ere_tomb.dds"
+	}
+}

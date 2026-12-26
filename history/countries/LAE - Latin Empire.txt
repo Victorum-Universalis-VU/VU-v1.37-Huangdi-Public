@@ -1,0 +1,27 @@
+#LAE - Latin_Empire
+government = monarchy
+add_government_reform = vu_unlocked_eue_empire_reform
+government_rank = 9 #Empire
+primary_culture = cosmopolitan_french
+add_accepted_culture = greek
+religion = catholic
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+capital = 151	#Constantinople
+fixed_capital = 151 # Cannot move capital away from this province & no power cost to move to it
+
+#History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Henry I of Flanders"
+		dynasty = "de Flandre"
+		birth_date = 1174.1.1
+		death_date = 1216.6.11
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+	# Henry I of Flanders, Latin Emperor 1206-1216
+	# Consolidated the Latin Empire through military campaigns against Bulgaria and Nicea
+}

@@ -1,0 +1,41 @@
+#99 - Gelre
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Arnhem"
+is_city = yes
+
+#Province Culture
+culture = ger_guelders
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber		#Name of the province mean 'fallow lands', and it was mostly undeveloped marsh, swamp, and woodland, heath, and sandbanks in the early period... going with livestock as a generic poor good. Also Dutch are good with cattle, so it works.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEL
+controller = GEL
+add_core = GEL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 			#Not poor, but not exactly rich, either, at this point. Wasn't actually on the Rhine when founded, the course of the Rhine changed in the 16th century, before then, it was really a provincial HRE fringe
+base_production = 2 
+base_manpower = 2 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+	name = vu_potential_archaeological_dig
+	duration = -1
+}

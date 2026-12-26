@@ -1,0 +1,329 @@
+#The Signing of the Magna Carta by DM
+namespace = vu_magna_carta
+
+# The Signing of the Magna Carta / Treaty of Lambeth
+country_event = {
+    id = vu_magna_carta.1
+    title = vu_magna_carta.1.t
+    desc = vu_magna_carta.1.d
+    picture = VU_MAGNA_CARTA_SIGNING_eventPicture # Default engine asset or custom GFX
+
+    is_triggered_only = yes
+
+    # Trigger safely checks for England and their truce with the Barons post-peace
+    #VU 2026-10-31: was truce_with = EKT - Kent is not alive in 1215, so the event could never fire.
+    #The barons' war leader is Norfolk (ENL, history/wars/First_Barons_War.txt). Fires at ANY peace with
+    #the barons (on_peace_actor/recipient, and vu_barons_war_outcome.1) - once.
+    trigger = {
+        tag = ENG
+        truce_with = ENL
+        NOT = { has_country_flag = vu_treaty_of_lambeth_answered }
+    }
+
+    # Option A: Affix the royal seal. The Charter stands.
+    option = {
+        name = vu_magna_carta.1.a
+        ai_chance = {
+            factor = 90
+        }
+
+        add_stability = 1
+        add_legitimacy = -20
+        set_country_flag = vu_treaty_of_lambeth_answered
+
+        add_country_modifier = {
+            name = vu_baronial_council_authority
+            duration = 3650
+        }
+
+        # DYNAMIC WORKAROUND EFFECT: Manually strips all war occupations
+        hidden_effect = {
+            #VU 2026-10-31: only if ENG OWNS them - in 1215 London belongs to the City (LDN), and giving ENG
+            #control of a province it doesn't own left England occupying London in peacetime
+            236 = { if = { limit = { owned_by = ROOT } change_controller = ENG } } # Dynamically snaps London back
+            240 = { if = { limit = { owned_by = ROOT } change_controller = ENG } } # Dynamically snaps Kent/Rochester back
+
+            # Sweeps the entire map for any province owned by England but occupied by the enemy coalition
+            every_province = {
+                limit = {
+                    is_core = ROOT
+                    NOT = { controlled_by = ROOT } # Checks if it's occupied by ANYONE else
+
+                    # Ensures we only return land taken by the actual war participants or their subjects
+                    OR = {
+                        controlled_by = EKT
+                        controlled_by = ENL
+                        controlled_by = WNR
+                        controlled_by = GLR
+                        controlled_by = GND
+                        controlled_by = SCO
+                        controlled_by = FRA
+                        controlled_by = BR0
+
+                        # RECURSIVE CHECK: Instantly catches every custom French county, Scottish clan, or Welsh tag
+                        controller = {
+                            OR = {
+                                overlord = { tag = FRA }
+                                overlord = { tag = SCO }
+                                overlord = { tag = GND }
+                                overlord = { tag = EKT }
+                            }
+                        }
+                    }
+                }
+                change_controller = ENG # Force-clears the map for a clean peace
+            }
+        }
+    }
+
+
+    # Option B: Repudiate the document! The Crown answers to no baron!
+    option = {
+        name = vu_magna_carta.1.b
+        ai_chance = {
+            factor = 10
+        }
+
+        add_stability = -2
+        add_legitimacy = -30
+        change_government_reform_progress = -50
+        set_country_flag = vu_treaty_of_lambeth_answered
+
+        # Applies your isolation penalties to the Crown
+        add_country_modifier = {
+            name = vu_tyrannical_royal_isolation
+            duration = 1825
+        }
+
+        # DELAYED INTERDICT LOGIC TRIGGER:
+        # Fires the Papal Interdict event exactly 60 days after the King picks Option B
+        country_event = {
+            id = vu_papal_interdict.1
+            days = 60
+        }
+
+        # DYNAMIC SUBJECT REACTION:
+        # Loops through every subject country and filters for your custom peerages
+        every_subject_country = {
+            if = {
+                limit = {
+                    OR = {
+                        is_subject_of_type = vu_english_earldom
+                        is_subject_of_type = vu_english_lordship
+                    }
+                }
+                add_liberty_desire = 40
+                add_opinion = {
+                    who = ROOT
+                    modifier = vu_tyrant_king_outrage
+                }
+            }
+        }
+
+        # FUEL THE REBEL FACTIONS:
+        EKT = { add_country_modifier = { name = vu_baronial_zeal duration = 1825 } }
+        ENL = { add_country_modifier = { name = vu_baronial_zeal duration = 1825 } }
+        WNR = { add_country_modifier = { name = vu_baronial_zeal duration = 1825 } }
+        GLR = { add_country_modifier = { name = vu_baronial_zeal duration = 1825 } }
+        BR0 = { add_country_modifier = { name = vu_baronial_zeal duration = 1825 } }
+    }
+}
+
+
+#==========================================================
+# RUNNYMEDE, THE PAPAL ANNULMENT AND THE REISSUE (VU 2026-10-31, Modus: option B)
+#==========================================================
+# History: the barons renounced John in May 1215 and took London; with London lost John met them at
+# Runnymede and granted MAGNA CARTA (15 June 1215) - a peace treaty first. Clause 61 set up the COUNCIL OF 25
+# barons to enforce it. John asked Innocent III to quash it; the Pope annulled it on 24 August 1215 and the war
+# went on. After John's death William Marshal reissued the charter WITHOUT clause 61 (12 November 1216).
+# Lambeth (vu_magna_carta.1, above) is the END of the war in 1217 and is unchanged in purpose.
+#
+# .2 Runnymede        - scheduled from vu_barons_war_intro.1 (ENG), 43 days = 15 June 1215; only while London is
+#                       out of the Crown's hands (the charter was a concession by a king who was losing)
+# .5 Appeal to Rome   - PAP decides, 70 days after sealing = 24 August 1215: annul (-> .3 on ENG) or let it stand (-> .6)
+# .3 The Pope annuls  - ENG submits, or DEFIES (excommunication + vu_papal_interdict.1 60 days later)
+# .4 The Charter Reissued - scheduled from vu_barons_war_intro.1, 558 days = 12 November 1216 (EU4 has no leap years)
+# The Council of 25 is the country modifier vu_council_of_25; .3, .4, the Provisions of Oxford (vu_english_councils.4)
+# and the Council of 15 decision can each remove it.
+
+country_event = {
+    id = vu_magna_carta.2
+    title = vu_magna_carta.2.t
+    desc = vu_magna_carta.2.d
+    picture = VU_MAGNA_CARTA_SIGNING_eventPicture
+
+    is_triggered_only = yes
+
+    trigger = {
+        tag = ENG
+        has_country_flag = vu_barons_war_active
+        war_with = ENL
+        236 = { NOT = { controlled_by = ROOT } } # London in the barons' hands
+    }
+
+    # Seal the Great Charter: the Council of 25 is set over the Crown
+    option = {
+        name = vu_magna_carta.2.a
+        ai_chance = { factor = 90 }
+        set_country_flag = vu_runnymede_charter_sealed
+        add_war_exhaustion = -2
+        add_legitimacy = -10
+        add_country_modifier = {
+            name = vu_council_of_25
+            duration = -1
+        }
+        #John appeals to his overlord the Pope (vassal since 1213). Innocent III's bull came on 24 August 1215 = 70 days.
+        #No Papal States, no annulment: the charter stands until the 1216 reissue.
+        if = {
+            limit = { exists = PAP }
+            PAP = { country_event = { id = vu_magna_carta.5 days = 70 } }
+        }
+    }
+
+    # Refuse: the Crown answers to no committee of barons
+    option = {
+        name = vu_magna_carta.2.b
+        ai_chance = { factor = 10 }
+        add_legitimacy = 5
+        add_estate_loyalty = { estate = estate_nobles loyalty = -10 }
+        ENL = { add_country_modifier = { name = vu_baronial_zeal duration = 365 } }
+    }
+}
+
+country_event = {
+    id = vu_magna_carta.3
+    title = vu_magna_carta.3.t
+    desc = vu_magna_carta.3.d
+    picture = VU_PAPAL_INTERDICT_eventPicture #Modus's Innocent III art - the same Pope, another bull
+
+    is_triggered_only = yes
+
+    trigger = {
+        tag = ENG
+        has_country_modifier = vu_council_of_25
+    }
+
+    # Accept the bull: the charter is void and the Council of 25 with it - the barons take up arms again
+    option = {
+        name = vu_magna_carta.3.a
+        ai_chance = { factor = 90 }
+        remove_country_modifier = vu_council_of_25
+        add_legitimacy = 10
+        add_papal_influence = 10
+        add_estate_loyalty = { estate = estate_nobles loyalty = -10 }
+        if = {
+            limit = { exists = ENL }
+            ENL = { add_country_modifier = { name = vu_baronial_zeal duration = 365 } }
+        }
+    }
+
+    # Defy the Pope: keep faith with the charter, whatever Rome says - and pay for it
+    #(Modus 2026-10-31: 'an option for England to ignore the Pope but then it suffers a lot')
+    option = {
+        name = vu_magna_carta.3.b
+        ai_chance = { factor = 10 }
+        set_country_flag = vu_defied_papal_annulment
+        if = {
+            limit = { religion = catholic }
+            excommunicate = ROOT
+        }
+        add_stability = -2
+        add_legitimacy = -25
+        add_prestige = -25
+        add_papal_influence = -50
+        add_estate_loyalty = { estate = estate_church loyalty = -20 } #the English bishops side with Rome
+        add_estate_loyalty = { estate = estate_nobles loyalty = 10 }
+        if = {
+            limit = { exists = PAP }
+            PAP = { add_opinion = { who = ROOT modifier = vu_defied_the_holy_see } }
+        }
+        #Rome answers: the existing Interdict event (Modus's), with its own submit/defy choice
+        country_event = { id = vu_papal_interdict.1 days = 60 }
+    }
+}
+
+country_event = {
+    id = vu_magna_carta.4
+    title = vu_magna_carta.4.t
+    desc = vu_magna_carta.4.d
+    picture = vu_england_charter_reissued_eventPicture
+
+    is_triggered_only = yes
+
+    trigger = {
+        tag = ENG
+        has_country_flag = vu_runnymede_charter_sealed
+    }
+
+    # Reissue the charter, without the Council of 25
+    option = {
+        name = vu_magna_carta.4.a
+        if = {
+            limit = { has_country_modifier = vu_council_of_25 }
+            remove_country_modifier = vu_council_of_25
+        }
+        add_legitimacy = 10
+        add_estate_loyalty = { estate = estate_nobles loyalty = 5 }
+    }
+}
+
+#An Appeal from England - fired on the PAPAL STATES 70 days after the charter is sealed (24 August 1215).
+#AI: Innocent III annulled it (base 80%); a Pope at odds with England, or a non-Catholic England, lets it stand.
+country_event = {
+    id = vu_magna_carta.5
+    title = vu_magna_carta.5.t
+    desc = vu_magna_carta.5.d
+    picture = VU_PAPAL_INTERDICT_eventPicture
+
+    is_triggered_only = yes
+
+    trigger = {
+        tag = PAP
+        ENG = { has_country_modifier = vu_council_of_25 }
+    }
+
+    # Annul the charter - a shameful agreement forced on the king by violence and fear
+    option = {
+        name = vu_magna_carta.5.a
+        ai_chance = {
+            factor = 80
+            modifier = { factor = 0 ENG = { NOT = { religion = catholic } } }
+            modifier = { factor = 0 war_with = ENG }
+            modifier = { factor = 0.1 NOT = { has_opinion = { who = ENG value = -50 } } }
+            modifier = { factor = 1.5 ENG = { religion = catholic } has_opinion = { who = ENG value = 50 } }
+        }
+        ENG = {
+            add_opinion = { who = PAP modifier = vu_pope_annulled_the_charter }
+            country_event = { id = vu_magna_carta.3 }
+        }
+    }
+
+    # Let it stand - the barons' charter is no business of Rome's
+    option = {
+        name = vu_magna_carta.5.b
+        ai_chance = { factor = 20 }
+        ENG = {
+            add_opinion = { who = PAP modifier = vu_pope_upheld_the_charter }
+            country_event = { id = vu_magna_carta.6 }
+        }
+    }
+}
+
+#Rome Upholds the Charter - England's notice when the Pope lets Magna Carta stand. The Council of 25 stays.
+country_event = {
+    id = vu_magna_carta.6
+    title = vu_magna_carta.6.t
+    desc = vu_magna_carta.6.d
+    picture = VU_PAPAL_INTERDICT_eventPicture
+
+    is_triggered_only = yes
+
+    trigger = {
+        tag = ENG
+    }
+
+    option = {
+        name = vu_magna_carta.6.a
+    }
+}

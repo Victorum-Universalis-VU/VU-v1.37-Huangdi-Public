@@ -1,0 +1,34 @@
+#6184 - Wirangu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wurundjeri"
+
+#Province Culture
+culture = yura
+
+#Province Religion
+religion = dreamtime
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 1
+base_tax = 3 
+base_production = 3
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 1
+native_hostileness = 9

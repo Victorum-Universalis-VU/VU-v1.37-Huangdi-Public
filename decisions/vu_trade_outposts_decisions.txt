@@ -1,0 +1,573 @@
+country_decisions = {
+	release_trade_outpost_in_south_china = {
+		potential = {
+			OR = {
+				AND = {
+					NOT = { has_dlc = "Wealth of Nations" }
+					NOT = { has_dlc = "Dharma" }
+				}
+				ai = no
+			}
+			can_be_overlord = vu_trade_outpost
+			OR = {
+				guangdong_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				jiangsu_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				taiwan_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				zhejiang_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				hubei_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				fujian_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				jiangxi_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				hunan_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				guangxi_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				anhui_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				hainan_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+			}
+			NOT = { has_any_trade_outpost_region_or_area_selected = yes }
+			OR = {
+				REB = {
+					NOT = { check_variable = { which = num_of_autonomy_civil_wars value = 100 } }
+				}
+				OR = {
+					guangdong_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					jiangsu_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					taiwan_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					zhejiang_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					hubei_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					fujian_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					jiangxi_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					hunan_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					guangxi_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					anhui_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					hainan_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+				}
+			}
+		}
+		allow = {
+			is_at_war = no
+			treasury = 3000
+			OR = {
+				guangdong_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				jiangsu_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				taiwan_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				zhejiang_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				hubei_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				fujian_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				jiangxi_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				hunan_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				guangxi_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				anhui_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				hainan_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+			}
+		}
+		effect = {
+			set_selected_trade_outpost_region_or_area = { region = yes name = south_china_region }
+			country_event = { id = subjects_expanded_trade_outpost_events.1 days = 5 }
+		}
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 0
+				any_subject_country = {
+					is_subject_of_type = vu_trade_outpost
+					capital_scope = {
+						OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region }
+					}
+				}
+			}
+		}
+	}
+
+	release_trade_outpost_in_north_china = {
+		potential = {
+			OR = {
+				AND = {
+					NOT = { has_dlc = "Wealth of Nations" }
+					NOT = { has_dlc = "Dharma" }
+				}
+				ai = no
+			}
+			can_be_overlord = vu_trade_outpost
+			OR = {
+				shandong_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				hebei_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				henan_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				anhui_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				jiangsu_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				gansu_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				shanxi_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+				shaanxi_region = {
+					has_discovered = ROOT
+					range = ROOT
+				}
+			}
+			NOT = { has_any_trade_outpost_region_or_area_selected = yes }
+			OR = {
+				REB = {
+					NOT = { check_variable = { which = num_of_autonomy_civil_wars value = 100 } }
+				}
+				OR = {
+					shandong_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					hebei_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					henan_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					anhui_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					jiangsu_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					gansu_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					shanxi_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+					shaanxi_region = {
+						owned_by = ROOT
+						has_port = yes
+						development = 30
+						any_core_country = {
+							exists = no
+						}
+					}
+				}
+			}
+		}
+		allow = {
+			is_at_war = no
+			treasury = 3000
+			OR = {
+				shandong_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				hebei_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				henan_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				anhui_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				jiangsu_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				gansu_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				shanxi_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+				shaanxi_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+				}
+			}
+		}
+		effect = {
+			set_selected_trade_outpost_region_or_area = { region = yes name = north_china_region }
+			country_event = { id = subjects_expanded_trade_outpost_events.1 days = 5 }
+		}
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 0
+				any_subject_country = {
+					is_subject_of_type = vu_trade_outpost
+					capital_scope = {
+						OR = { region = shandong_region region = hebei_region region = henan_region region = anhui_region region = jiangsu_region region = gansu_region region = shanxi_region region = shaanxi_region }
+					}
+				}
+			}
+		}
+	}
+
+	release_trade_outpost_in_korea = {
+		potential = {
+			can_be_overlord = vu_trade_outpost
+			korea_region = {
+				has_discovered = ROOT
+				range = ROOT
+			}
+			NOT = { has_any_trade_outpost_region_or_area_selected = yes }
+			OR = {
+				REB = {
+					NOT = { check_variable = { which = num_of_autonomy_civil_wars value = 100 } }
+				}
+				korea_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+					any_core_country = {
+						exists = no
+					}
+				}
+			}
+		}
+		allow = {
+			is_at_war = no
+			treasury = 3000
+			korea_region = {
+				owned_by = ROOT
+				has_port = yes
+				development = 30
+			}
+		}
+		effect = {
+			set_selected_trade_outpost_region_or_area = { region = yes name = korea_region }
+			country_event = { id = subjects_expanded_trade_outpost_events.1 days = 5 }
+		}
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 0
+				any_subject_country = {
+					is_subject_of_type = vu_trade_outpost
+					capital_scope = {
+						region = korea_region
+					}
+				}
+			}
+		}
+	}
+
+	release_trade_outpost_in_japan = {
+		potential = {
+			can_be_overlord = vu_trade_outpost
+			japan_region = {
+				has_discovered = ROOT
+				range = ROOT
+			}
+			NOT = { has_any_trade_outpost_region_or_area_selected = yes }
+			OR = {
+				REB = {
+					NOT = { check_variable = { which = num_of_autonomy_civil_wars value = 100 } }
+				}
+				japan_region = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+					any_core_country = {
+						exists = no
+					}
+				}
+			}
+		}
+		allow = {
+			is_at_war = no
+			treasury = 3000
+			japan_region = {
+				owned_by = ROOT
+				has_port = yes
+				development = 30
+			}
+		}
+		effect = {
+			set_selected_trade_outpost_region_or_area = { region = yes name = japan_region }
+			country_event = { id = subjects_expanded_trade_outpost_events.1 days = 5 }
+		}
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 0
+				any_subject_country = {
+					is_subject_of_type = vu_trade_outpost
+					capital_scope = {
+						region = japan_region
+					}
+				}
+			}
+		}
+	}
+
+	release_trade_outpost_in_liaoning = {
+		potential = {
+			OR = {
+				AND = {
+					NOT = { has_dlc = "Wealth of Nations" }
+					NOT = { has_dlc = "Dharma" }
+				}
+				ai = no
+			}
+			can_be_overlord = vu_trade_outpost
+			liaoning_area = {
+				has_discovered = ROOT
+				range = ROOT
+			}
+			NOT = { has_any_trade_outpost_region_or_area_selected = yes }
+			OR = {
+				REB = {
+					NOT = { check_variable = { which = num_of_autonomy_civil_wars value = 100 } }
+				}
+				liaoning_area = {
+					owned_by = ROOT
+					has_port = yes
+					development = 30
+					any_core_country = {
+						exists = no
+					}
+				}
+			}
+		}
+		allow = {
+			is_at_war = no
+			treasury = 3000
+			liaoning_area = {
+				owned_by = ROOT
+				has_port = yes
+				development = 30
+			}
+		}
+		effect = {
+			set_selected_trade_outpost_region_or_area = { area = yes name = liaoning_area }
+			country_event = { id = subjects_expanded_trade_outpost_events.1 days = 5 }
+		}
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 0
+				any_subject_country = {
+					is_subject_of_type = vu_trade_outpost
+					capital_scope = {
+						area = liaoning_area
+					}
+				}
+			}
+		}
+	}
+}

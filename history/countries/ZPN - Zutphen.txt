@@ -1,0 +1,105 @@
+#ZPN - Zutphen
+government = monarchy
+add_government_reform = vu_unlocked_eue_county_reform
+government_rank = 4 #County
+primary_culture = ger_guelders
+add_accepted_culture = ger_dutch_saxon
+add_accepted_culture = ger_limburgish
+religion = catholic
+#technology_group = western
+technology_group = dutch_tech_group
+unit_type = western
+capital = 8032 	# Zutphen
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR COUNTY OF ZUTPHEN
+#==========================================================
+1202.1.1 = { #Brabantine expansion into the Lower Rhine and Utrecht
+    historical_rival = BRB #Duchy of Brabant
+}
+1203.11.4 = { #Outbreak of the Loon War / Coup against Ada of Holland
+    historical_rival = HOL #County of Holland
+}
+
+1215.5.3 = {
+	add_government_reform = vu_eue_marquisate_reform
+	government_rank = 5 #Marquisate_Reform
+    #Count Gerard III van Wassenberg (Count of Guelders & Zutphen)
+    monarch = {
+        name = "Gerard III"
+        dynasty = "van Wassenberg"
+        birth_date = 1185.1.1
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    #Margaretha van Brabant (Daughter of Duke Henry I of Brabant)
+    queen = {
+        country_of_origin = BRB
+        name = "Margaretha"
+        dynasty = "van Brabant" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1192.1.1
+        death_date = 1231.9.21
+        female = yes
+        adm = 3
+        dip = 4 #Served as a vital diplomatic conduit attempting to calm the regional border wars
+        mil = 1
+    }
+    #Otto van Wassenberg (The future Count Otto II 'The Lame')
+    heir = {
+        name = "Otto"
+        monarch_name = "Otto II"
+        dynasty = "van Wassenberg" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1215.1.1 #We have burger all - Prussia
+        death_date = 1271.1.10
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+}
+1423.7.11 = { #Second Guelders Succession War / Egmond Ascension
+    remove_historical_rival = BRB
+    remove_historical_rival = HOL
+    historical_rival = KLE #Duchy of Cleves
+}
+1425.4.15 = { #Burgundian Intervention and regional economic encirclement
+    historical_rival = BUR #Duchy of Burgundy
+}
+1444.1.1 = {
+	add_government_reform = vu_unlocked_eue_duchy_reform
+	government_rank = 6 #Duchy
+    #Duke Arnold of Egmond (Duke of Guelders & Count of Zutphen)
+    monarch = {
+        name = "Arnold"
+        dynasty = "van Egmond"
+        birth_date = 1410.7.14
+        adm = 2 #Weak administrator, buried the country in debt and mortgages
+        dip = 3
+        mil = 3
+    }
+    #Queen Consort: Katharina von Kleve (Daughter of Duke Adolf I of Cleves)
+    queen = {
+        country_of_origin = KLE
+        name = "Katharina"
+        dynasty = "von Mark" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1417.2.24
+        death_date = 1479.2.10
+        female = yes
+        adm = 4 #Fiercely capable political operative who famously backed her son against her husband
+        dip = 3
+        mil = 3
+    }
+    #Adolf of Egmond (The ambitious son who later overthrows his father)
+    heir = {
+        name = "Adolf"
+        monarch_name = "Adolf I"
+        dynasty = "van Egmond" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1438.2.12
+        death_date = 1477.6.27
+        claim = 95
+        adm = 3
+        dip = 2
+        mil = 5 #Brilliant, hyper-aggressive military commander
+    }
+}

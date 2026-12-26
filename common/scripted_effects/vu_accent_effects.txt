@@ -1,0 +1,486 @@
+##########################################################################################
+# VU 2026-10-29 (Modus: accents are province modifiers, not cultures - mod-wide). Generated from the accent registry.
+# Each accent modifier (vu_accent_<x>) belongs to ONE culture (English accents -> english, Dixie -> american, Andalusian -> castillian...).
+# Called from on_province_culture_converted and on_province_culture_changed (THIS = province).
+#  - province leaves that culture: the accent is removed and remembered (province flag vu_accent_<x>_lost)
+#  - province takes that culture again: the remembered accent returns
+#  - HOMELAND accents (Andalusian...): a homeland province that takes the culture for the first time gains the accent
+#    (e.g. Castile conquers and settles Almohad Seville in a 1215 game -> Andalusian-Spanish appears there)
+# Cheap exit: does nothing unless the province has/had an accent or is in an accent homeland. Last rebuilt 2026-10-30.
+##########################################################################################
+vu_accent_on_culture_change_effect = {
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = vu_accent_liverpudlian
+				has_province_modifier = vu_accent_mancunian
+				has_province_modifier = vu_accent_brummie
+				has_province_modifier = vu_accent_geordie
+				has_province_modifier = vu_accent_west_country
+				has_province_modifier = vu_accent_cockney
+				has_province_modifier = vu_accent_yorkshire
+				has_province_modifier = vu_accent_estuary_english
+				has_province_modifier = vu_accent_wessexian
+				has_province_modifier = vu_accent_east_anglian
+				has_province_modifier = vu_accent_midlander
+				has_province_modifier = vu_accent_chestarian
+				has_province_modifier = vu_accent_lancastrian
+				has_province_modifier = vu_accent_oxonian
+				has_province_modifier = vu_accent_berkshirite
+				has_province_modifier = vu_accent_lincolnite
+				has_province_modifier = vu_accent_lutonian
+				has_province_modifier = vu_accent_buckinghamite
+				has_province_modifier = vu_accent_bedfordian
+				has_province_modifier = vu_accent_cotswoldian
+				has_province_modifier = vu_accent_gloucesterians
+				has_province_modifier = vu_accent_northumbrian
+				has_province_modifier = vu_accent_cumbrian
+				has_province_modifier = vu_accent_dixie
+				has_province_modifier = vu_accent_pembrokeshire
+				has_province_modifier = vu_accent_andalucian
+				has_province_modifier = vu_accent_murcian
+				has_province_modifier = vu_accent_ilonggo
+				has_province_modifier = vu_accent_negrense
+				has_province_flag = vu_accent_liverpudlian_lost
+				has_province_flag = vu_accent_mancunian_lost
+				has_province_flag = vu_accent_brummie_lost
+				has_province_flag = vu_accent_geordie_lost
+				has_province_flag = vu_accent_west_country_lost
+				has_province_flag = vu_accent_cockney_lost
+				has_province_flag = vu_accent_yorkshire_lost
+				has_province_flag = vu_accent_estuary_english_lost
+				has_province_flag = vu_accent_wessexian_lost
+				has_province_flag = vu_accent_east_anglian_lost
+				has_province_flag = vu_accent_midlander_lost
+				has_province_flag = vu_accent_chestarian_lost
+				has_province_flag = vu_accent_lancastrian_lost
+				has_province_flag = vu_accent_oxonian_lost
+				has_province_flag = vu_accent_berkshirite_lost
+				has_province_flag = vu_accent_lincolnite_lost
+				has_province_flag = vu_accent_lutonian_lost
+				has_province_flag = vu_accent_buckinghamite_lost
+				has_province_flag = vu_accent_bedfordian_lost
+				has_province_flag = vu_accent_cotswoldian_lost
+				has_province_flag = vu_accent_gloucesterians_lost
+				has_province_flag = vu_accent_northumbrian_lost
+				has_province_flag = vu_accent_cumbrian_lost
+				has_province_flag = vu_accent_dixie_lost
+				has_province_flag = vu_accent_pembrokeshire_lost
+				has_province_flag = vu_accent_andalucian_lost
+				has_province_flag = vu_accent_murcian_lost
+				has_province_flag = vu_accent_ilonggo_lost
+				has_province_flag = vu_accent_negrense_lost
+				province_id = 222 #andalucian homeland
+				province_id = 223 #andalucian homeland
+				province_id = 224 #andalucian homeland
+				province_id = 225 #andalucian homeland
+				province_id = 226 #andalucian homeland
+				province_id = 1748 #andalucian homeland
+				province_id = 1749 #andalucian homeland
+				province_id = 3749 #andalucian homeland
+				province_id = 3750 #andalucian homeland
+				province_id = 3751 #andalucian homeland
+				province_id = 3752 #andalucian homeland
+				province_id = 3753 #andalucian homeland
+				province_id = 4546 #andalucian homeland
+				province_id = 4548 #andalucian homeland
+				province_id = 5571 #andalucian homeland
+				province_id = 7018 #andalucian homeland
+				province_id = 8069 #andalucian homeland
+				province_id = 8070 #andalucian homeland
+				province_id = 8071 #andalucian homeland
+				province_id = 8072 #andalucian homeland
+				province_id = 8073 #andalucian homeland
+				province_id = 8074 #andalucian homeland
+				province_id = 8075 #andalucian homeland
+				province_id = 8076 #andalucian homeland
+				province_id = 8077 #andalucian homeland
+				province_id = 8078 #andalucian homeland
+				province_id = 8079 #andalucian homeland
+				province_id = 8080 #andalucian homeland
+				province_id = 8081 #andalucian homeland
+				province_id = 8082 #andalucian homeland
+				province_id = 8083 #andalucian homeland
+				province_id = 8084 #andalucian homeland
+				province_id = 8085 #andalucian homeland
+				province_id = 8086 #andalucian homeland
+				province_id = 8087 #andalucian homeland
+				province_id = 221 #murcian homeland
+				province_id = 4547 #murcian homeland
+				province_id = 8065 #murcian homeland
+				province_id = 8066 #murcian homeland
+				province_id = 8067 #murcian homeland
+				province_id = 8068 #murcian homeland
+				province_id = 2700 #ilonggo homeland
+				province_id = 3541 #ilonggo homeland
+				province_id = 3542 #ilonggo homeland
+				province_id = 7184 #ilonggo homeland
+				province_id = 3543 #negrense homeland
+				province_id = 3544 #negrense homeland
+				province_id = 4351 #negrense homeland
+			}
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_liverpudlian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_liverpudlian
+			set_province_flag = vu_accent_liverpudlian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_liverpudlian_lost culture = english }
+			clr_province_flag = vu_accent_liverpudlian_lost
+			add_permanent_province_modifier = { name = vu_accent_liverpudlian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_mancunian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_mancunian
+			set_province_flag = vu_accent_mancunian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_mancunian_lost culture = english }
+			clr_province_flag = vu_accent_mancunian_lost
+			add_permanent_province_modifier = { name = vu_accent_mancunian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_brummie NOT = { culture = english } }
+			remove_province_modifier = vu_accent_brummie
+			set_province_flag = vu_accent_brummie_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_brummie_lost culture = english }
+			clr_province_flag = vu_accent_brummie_lost
+			add_permanent_province_modifier = { name = vu_accent_brummie duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_geordie NOT = { culture = english } }
+			remove_province_modifier = vu_accent_geordie
+			set_province_flag = vu_accent_geordie_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_geordie_lost culture = english }
+			clr_province_flag = vu_accent_geordie_lost
+			add_permanent_province_modifier = { name = vu_accent_geordie duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_west_country NOT = { culture = english } }
+			remove_province_modifier = vu_accent_west_country
+			set_province_flag = vu_accent_west_country_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_west_country_lost culture = english }
+			clr_province_flag = vu_accent_west_country_lost
+			add_permanent_province_modifier = { name = vu_accent_west_country duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_cockney NOT = { culture = english } }
+			remove_province_modifier = vu_accent_cockney
+			set_province_flag = vu_accent_cockney_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_cockney_lost culture = english }
+			clr_province_flag = vu_accent_cockney_lost
+			add_permanent_province_modifier = { name = vu_accent_cockney duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_yorkshire NOT = { culture = english } }
+			remove_province_modifier = vu_accent_yorkshire
+			set_province_flag = vu_accent_yorkshire_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_yorkshire_lost culture = english }
+			clr_province_flag = vu_accent_yorkshire_lost
+			add_permanent_province_modifier = { name = vu_accent_yorkshire duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_estuary_english NOT = { culture = english } }
+			remove_province_modifier = vu_accent_estuary_english
+			set_province_flag = vu_accent_estuary_english_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_estuary_english_lost culture = english }
+			clr_province_flag = vu_accent_estuary_english_lost
+			add_permanent_province_modifier = { name = vu_accent_estuary_english duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_wessexian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_wessexian
+			set_province_flag = vu_accent_wessexian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_wessexian_lost culture = english }
+			clr_province_flag = vu_accent_wessexian_lost
+			add_permanent_province_modifier = { name = vu_accent_wessexian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_east_anglian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_east_anglian
+			set_province_flag = vu_accent_east_anglian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_east_anglian_lost culture = english }
+			clr_province_flag = vu_accent_east_anglian_lost
+			add_permanent_province_modifier = { name = vu_accent_east_anglian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_midlander NOT = { culture = english } }
+			remove_province_modifier = vu_accent_midlander
+			set_province_flag = vu_accent_midlander_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_midlander_lost culture = english }
+			clr_province_flag = vu_accent_midlander_lost
+			add_permanent_province_modifier = { name = vu_accent_midlander duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_chestarian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_chestarian
+			set_province_flag = vu_accent_chestarian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_chestarian_lost culture = english }
+			clr_province_flag = vu_accent_chestarian_lost
+			add_permanent_province_modifier = { name = vu_accent_chestarian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_lancastrian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_lancastrian
+			set_province_flag = vu_accent_lancastrian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_lancastrian_lost culture = english }
+			clr_province_flag = vu_accent_lancastrian_lost
+			add_permanent_province_modifier = { name = vu_accent_lancastrian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_oxonian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_oxonian
+			set_province_flag = vu_accent_oxonian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_oxonian_lost culture = english }
+			clr_province_flag = vu_accent_oxonian_lost
+			add_permanent_province_modifier = { name = vu_accent_oxonian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_berkshirite NOT = { culture = english } }
+			remove_province_modifier = vu_accent_berkshirite
+			set_province_flag = vu_accent_berkshirite_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_berkshirite_lost culture = english }
+			clr_province_flag = vu_accent_berkshirite_lost
+			add_permanent_province_modifier = { name = vu_accent_berkshirite duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_lincolnite NOT = { culture = english } }
+			remove_province_modifier = vu_accent_lincolnite
+			set_province_flag = vu_accent_lincolnite_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_lincolnite_lost culture = english }
+			clr_province_flag = vu_accent_lincolnite_lost
+			add_permanent_province_modifier = { name = vu_accent_lincolnite duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_lutonian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_lutonian
+			set_province_flag = vu_accent_lutonian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_lutonian_lost culture = english }
+			clr_province_flag = vu_accent_lutonian_lost
+			add_permanent_province_modifier = { name = vu_accent_lutonian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_buckinghamite NOT = { culture = english } }
+			remove_province_modifier = vu_accent_buckinghamite
+			set_province_flag = vu_accent_buckinghamite_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_buckinghamite_lost culture = english }
+			clr_province_flag = vu_accent_buckinghamite_lost
+			add_permanent_province_modifier = { name = vu_accent_buckinghamite duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_bedfordian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_bedfordian
+			set_province_flag = vu_accent_bedfordian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_bedfordian_lost culture = english }
+			clr_province_flag = vu_accent_bedfordian_lost
+			add_permanent_province_modifier = { name = vu_accent_bedfordian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_cotswoldian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_cotswoldian
+			set_province_flag = vu_accent_cotswoldian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_cotswoldian_lost culture = english }
+			clr_province_flag = vu_accent_cotswoldian_lost
+			add_permanent_province_modifier = { name = vu_accent_cotswoldian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_gloucesterians NOT = { culture = english } }
+			remove_province_modifier = vu_accent_gloucesterians
+			set_province_flag = vu_accent_gloucesterians_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_gloucesterians_lost culture = english }
+			clr_province_flag = vu_accent_gloucesterians_lost
+			add_permanent_province_modifier = { name = vu_accent_gloucesterians duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_northumbrian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_northumbrian
+			set_province_flag = vu_accent_northumbrian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_northumbrian_lost culture = english }
+			clr_province_flag = vu_accent_northumbrian_lost
+			add_permanent_province_modifier = { name = vu_accent_northumbrian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_cumbrian NOT = { culture = english } }
+			remove_province_modifier = vu_accent_cumbrian
+			set_province_flag = vu_accent_cumbrian_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_cumbrian_lost culture = english }
+			clr_province_flag = vu_accent_cumbrian_lost
+			add_permanent_province_modifier = { name = vu_accent_cumbrian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_dixie NOT = { culture = american } }
+			remove_province_modifier = vu_accent_dixie
+			set_province_flag = vu_accent_dixie_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_dixie_lost culture = american }
+			clr_province_flag = vu_accent_dixie_lost
+			add_permanent_province_modifier = { name = vu_accent_dixie duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_pembrokeshire NOT = { culture = english } }
+			remove_province_modifier = vu_accent_pembrokeshire
+			set_province_flag = vu_accent_pembrokeshire_lost
+		}
+		else_if = {
+			limit = { has_province_flag = vu_accent_pembrokeshire_lost culture = english }
+			clr_province_flag = vu_accent_pembrokeshire_lost
+			add_permanent_province_modifier = { name = vu_accent_pembrokeshire duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_andalucian NOT = { culture = castillian } }
+			remove_province_modifier = vu_accent_andalucian
+			set_province_flag = vu_accent_andalucian_lost
+		}
+		else_if = {
+			limit = {
+				culture = castillian
+				NOT = { has_province_modifier = vu_accent_andalucian }
+				OR = {
+					has_province_flag = vu_accent_andalucian_lost
+					province_id = 222
+					province_id = 223
+					province_id = 224
+					province_id = 225
+					province_id = 226
+					province_id = 1748
+					province_id = 1749
+					province_id = 3749
+					province_id = 3750
+					province_id = 3751
+					province_id = 3752
+					province_id = 3753
+					province_id = 4546
+					province_id = 4548
+					province_id = 5571
+					province_id = 7018
+					province_id = 8069
+					province_id = 8070
+					province_id = 8071
+					province_id = 8072
+					province_id = 8073
+					province_id = 8074
+					province_id = 8075
+					province_id = 8076
+					province_id = 8077
+					province_id = 8078
+					province_id = 8079
+					province_id = 8080
+					province_id = 8081
+					province_id = 8082
+					province_id = 8083
+					province_id = 8084
+					province_id = 8085
+					province_id = 8086
+					province_id = 8087
+				}
+			}
+			clr_province_flag = vu_accent_andalucian_lost
+			add_permanent_province_modifier = { name = vu_accent_andalucian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_murcian NOT = { culture = castillian } }
+			remove_province_modifier = vu_accent_murcian
+			set_province_flag = vu_accent_murcian_lost
+		}
+		else_if = {
+			limit = {
+				culture = castillian
+				NOT = { has_province_modifier = vu_accent_murcian }
+				OR = {
+					has_province_flag = vu_accent_murcian_lost
+					province_id = 221
+					province_id = 4547
+					province_id = 8065
+					province_id = 8066
+					province_id = 8067
+					province_id = 8068
+				}
+			}
+			clr_province_flag = vu_accent_murcian_lost
+			add_permanent_province_modifier = { name = vu_accent_murcian duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_ilonggo NOT = { culture = illongo } }
+			remove_province_modifier = vu_accent_ilonggo
+			set_province_flag = vu_accent_ilonggo_lost
+		}
+		else_if = {
+			limit = {
+				culture = illongo
+				NOT = { has_province_modifier = vu_accent_ilonggo }
+				OR = {
+					has_province_flag = vu_accent_ilonggo_lost
+					province_id = 2700
+					province_id = 3541
+					province_id = 3542
+					province_id = 7184
+				}
+			}
+			clr_province_flag = vu_accent_ilonggo_lost
+			add_permanent_province_modifier = { name = vu_accent_ilonggo duration = -1 }
+		}
+		if = {
+			limit = { has_province_modifier = vu_accent_negrense NOT = { culture = illongo } }
+			remove_province_modifier = vu_accent_negrense
+			set_province_flag = vu_accent_negrense_lost
+		}
+		else_if = {
+			limit = {
+				culture = illongo
+				NOT = { has_province_modifier = vu_accent_negrense }
+				OR = {
+					has_province_flag = vu_accent_negrense_lost
+					province_id = 3543
+					province_id = 3544
+					province_id = 4351
+				}
+			}
+			clr_province_flag = vu_accent_negrense_lost
+			add_permanent_province_modifier = { name = vu_accent_negrense duration = -1 }
+		}
+	}
+}

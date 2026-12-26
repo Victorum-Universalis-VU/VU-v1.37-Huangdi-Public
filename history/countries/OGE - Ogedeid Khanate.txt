@@ -1,0 +1,10 @@
+#OGE - Ogedeid Khanate
+#VU 2026-11-01: Kaidu's ulus (house of Ogedei), Emil and the Tarbagatai. LANDLESS until events/vu_mongol_successors.txt .19
+#(1268) cedes it the north_zungaria area; no dated entries and no diplomacy links (phantom-tag CTD rule).
+government = tribal
+add_government_reform = steppe_horde
+government_rank = 6 #Steppe_Horde
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+primary_culture = mongol
+capital = 2119 # Chuguchak - Emil, the old seat of Ogedei's appanage

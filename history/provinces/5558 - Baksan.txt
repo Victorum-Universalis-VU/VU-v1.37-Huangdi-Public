@@ -1,0 +1,36 @@
+#5558 - Baksan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Anzorey"
+is_city = yes
+
+#Province Culture
+culture = kabardian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KBD
+controller = KBD
+add_core = KBD
+
+#Claimants
+add_core = CIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 

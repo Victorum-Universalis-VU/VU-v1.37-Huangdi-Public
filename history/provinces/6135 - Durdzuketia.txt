@@ -1,0 +1,42 @@
+#6135 - Durdzuketia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Solzh-Glala"
+is_city = yes
+
+#Province Culture
+culture = chechen
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = apiculture	#no particular reason
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = AVR
+add_core = DAG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 5
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = DRZ controller = DRZ add_core = DRZ add_local_autonomy = 60 }

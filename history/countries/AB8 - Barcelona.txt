@@ -1,0 +1,56 @@
+#AB8 - Barcelona
+government = theocracy
+primary_culture = catalan
+religion = catholic
+#technology_group = western
+technology_group = spanish_tech_group
+unit_type = western
+capital = 2988 #Barcelona
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Sovereign independent ecclesiastical territory.
+    # Prince-Archbishoprics map strictly to Marquisate/March level (Rank 5).
+    add_government_reform = church_of_spain_archbishopric_reform
+    government_rank = 5 # Prince-Archbishopric Tier
+
+    historical_rival = TOU # Toulouse / Intense competition over Occitan and Pyrenean border estates
+    historical_rival = GEN # Genoa / Aggressive maritime commercial rival contesting Western Mediterranean trade
+    historical_friend = ARA # Aragon / Core protective crown anchor and defensive ally
+
+    monarch = {
+        name = "Berenguer"
+        monarch_name = "Berenguer II"
+        dynasty = "de Palou" # Historically active Bishop of Barcelona in 1215
+        birth_date = 1175.1.1
+        adm = 4 # Shrewd administrative organizer who expanded the cathedral library and diocesan records
+        dip = 4 # Masterful diplomat who supported the Aragonese crown and fought at Las Navas de Tolosa
+        mil = 4 # Hardened crusader captain who heavily fortified coastal episcopal strongholds
+    }
+    leader = {
+        name = "Berenguer de Palou"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 # Renowned tactical crusader commander seasoned by frontline Iberian campaigns
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # No redundant reform or rank entries needed as they carry over from 1215.
+    historical_rival = GEN # Genoa
+    historical_friend = ARA # Aragon
+
+    # Active historical Bishop of Barcelona in November 1444: Jaume de Cardona i de Gandia
+    monarch = {
+        name = "Jaume"
+        monarch_name = "Jaume I"
+        dynasty = "de Cardona" # Sourced from the powerful noble Catalan House of Cardona
+        birth_date = 1405.1.1
+        adm = 4 # Astute domestic manager who stabilized local registries and cathedral finances
+        dip = 5 # Highly influential diplomat who served as a trusted advisor to the Crown of Aragon
+        mil = 2
+    }
+}
+

@@ -1,0 +1,39 @@
+#8466 - Dagsburg
+
+#Lichtenberg
+#8466 - Dagsburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lichtenberg"
+is_city = yes
+
+#Province Culture
+culture = alsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIC
+controller = LIC
+add_core = LIC
+
+#Claimants
+add_core = DSB
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 2

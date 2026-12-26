@@ -1,0 +1,81 @@
+#ACH - Principality of Achaia
+government = monarchy
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = western
+primary_culture = lombard
+religion = catholic
+capital = 1773	# Mystras
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Achaia stands as a highly prominent, independent
+    # Crusader state in the Peloponnese founded after the Fourth Crusade.
+    # Instantiating line 23 from your master reference matrix:
+    add_government_reform = vu_christian_crusader_principality_reform #VU 2026-10-16: vassal of the Latin Empire at 1215 -> SUBJECT Crusader Principality r7 (was independent eue)
+    government_rank = 7 # Principality Tier
+
+    historical_rival = EPI # Despotate of Epirus / Immediate Byzantine successor state threat contesting Greece
+    historical_rival = VEN # Republic of Venice / Assertive maritime trade giant holding local coastal forts
+    historical_friend = ATH # Duchy of Athens / Sibling independent Frankish Crusader state in Greece
+
+    monarch = {
+        name = "Geoffroi"
+        monarch_name = "Geoffrey I"
+        dynasty = "de Villehardouin" # Historically active Prince of Achaia in 1215
+        birth_date = 1167.1.1
+        adm = 4 # Capable administrator who effectively consolidated Frankish fiefs and legal assizes
+        dip = 4 # Shrewd high-stakes negotiator who maintained vital papal and Venetian diplomatic balancing loops
+        mil = 4 # Hardened knight veteran who heavily fortified Morean marcher bastions and castle networks
+    }
+    heir = {
+        name = "Geoffroi"
+        monarch_name = "Geoffrey II"
+        dynasty = "de Villehardouin"
+        birth_date = 1195.1.1
+        death_date = 1246.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    leader = {
+        name = "Morea Vanguard Knight"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 # Powerful heavy cavalry shock general trained to smash local Greek levies
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, the original Frankish Principality has been completely
+    # dismantled. The territory exists as a Byzantine subject appanage principality under the Palaiologos
+    # dynastic line (The Despotate of the Morea). Instantiating line 24 of your reference matrix:
+    add_government_reform = vu_eue_principality_reform
+    set_government_rank = 7 # Principality Tier
+
+    historical_rival = TUR # Ottomans / Existential Sunni Muslim superpower threat pressing Peloponnesian border walls
+    historical_friend = BYZ # Byzantine Empire / Direct sovereign crown anchor and legal protector block
+
+    monarch = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "Palaiologos" # Historically ruling the Achaian sector of the Peloponnese in late 1444
+        birth_date = 1409.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Experienced marcher commander who heavily fortified the Hexamilion wall against Turkish raids
+    }
+    heir = {
+        name = "Andreas"
+        monarch_name = "Andreas I"
+        dynasty = "Palaiologos"
+        birth_date = 1444.1.1 # Newborn infant heir placeholder to lock down historical lineage trees cleanly
+        claim = 90
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+}

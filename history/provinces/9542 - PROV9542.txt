@@ -1,0 +1,30 @@
+# 9542 - PROV9542
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2082; reverts to Sphinxy's 1444 data below.
+
+owner = RTT
+controller = RTT
+add_core = RTT
+culture = gondi
+religion = hinduism
+capital = ""
+trade_goods = tea
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+
+add_permanent_province_modifier = {
+	name = gondwana_highlands_modifier
+	duration = -1
+}
+
+1444.11.11 = {
+	add_core = KRG
+	remove_core = RTT
+	culture = chhattisgarhi
+	owner = GDW
+	controller = GDW
+	add_core = GDW
+	remove_core = KRG	# VU 2026-12: 1444 owner fix (later princely state)
+} # VU revert to 1444 (Sphinxy China)

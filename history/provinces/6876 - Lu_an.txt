@@ -1,0 +1,47 @@
+#6876 - Lu_an
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lu'an"
+is_city = yes
+
+#Province Culture
+culture = hubei
+
+#Province Religion
+religion = taoism
+
+#Province Trade Goods
+trade_goods = bamboo
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JIN
+controller = JIN
+add_core = JIN
+
+#Claimants
+add_core = CHC
+add_core = CXI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 6
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = JIN
+} # VU revert to 1444 - DM

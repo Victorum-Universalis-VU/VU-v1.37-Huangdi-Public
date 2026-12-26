@@ -1,0 +1,58 @@
+#651 - Sulu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Jolo"
+
+#Province Culture
+culture = tausug
+
+#Province Religion
+religion = animism #VU 2026-10-28: 1215 religion (1444: sunni)
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 50
+native_ferocity = 7
+native_hostileness = 9
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of the Philippines in 1215) =====
+1444.11.11 = {
+	religion = sunni #VU 2026-10-28: 1215 revert
+	
+	owner = SUL
+	controller = SUL
+	add_core = SUL
+	is_city = yes
+	trade_goods = gems #Pearls
+}

@@ -1,0 +1,36 @@
+#4040 - Kalonga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Manthimba"
+is_city = yes
+
+#Province Culture
+culture = nyasa
+
+#Province Religion
+religion = chiuta #Fetishism
+
+#Province Trade Goods
+trade_goods = tin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MRA
+controller = MRA
+add_core = MRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 8
+base_tax = 6
+base_production = 6
+
+#Commerce
+center_of_trade = 2

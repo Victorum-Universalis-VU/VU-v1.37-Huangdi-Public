@@ -1,0 +1,59 @@
+#215 - Valladolid
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Valladolid"
+is_city = yes
+
+#Province Culture
+culture = leonese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = herbs
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LON
+controller = LON
+add_core = LON
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 4
+
+#Commerce
+center_of_trade = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+road_system = yes
+town_hall = yes
+workshop = yes
+marketplace = yes
+cathedral = yes
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1350.1.1 = {
+    #culture = castillian
+    add_core = CAS
+}
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = CAS
+}

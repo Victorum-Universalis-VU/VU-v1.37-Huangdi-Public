@@ -1,0 +1,33 @@
+#2472 - Ouargla
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ouargla"
+is_city = yes
+
+#Province Culture
+culture = mozabite
+
+#Province Religion
+religion = ibadi
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OGL
+controller = OGL
+add_core = OGL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1  
+base_production = 1 
+base_manpower = 1 

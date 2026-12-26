@@ -1,0 +1,86 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CONTESTED HOLY SITE WAR GOALS
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+# Paired with the CBs in common/cb_types/vu_holy_war_cb.txt.
+# Righteous reconquest: low aggressive expansion, lets the
+# attacker demand the specific sacred provinces in the peace.
+#==========================================================
+
+# Christian reclamation of a Christian holy city from a Muslim usurper
+wg_vu_crusade_holy_site = {
+	type = take_province
+
+	attacker = {
+		badboy_factor = 0.25
+		prestige_factor = 2
+		peace_cost_factor = 0.75
+
+		allowed_provinces = {
+			OR = {
+				province_id = 151  # Constantinople
+				province_id = 118  # Rome
+				province_id = 2858 # Santiago de Compostela
+				province_id = 379  # Jerusalem
+				province_id = 225  # Córdoba
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+	}
+
+	defender = {
+		badboy_factor = 1
+		prestige_factor = 1
+		peace_cost_factor = 1
+
+		peace_options = {
+			po_demand_provinces
+		}
+	}
+
+	war_name = WAR_NAME_VU_CRUSADE_HOLY_SITE
+}
+
+# Muslim reclamation of an Islamic holy city from a non-Muslim usurper
+wg_vu_jihad_holy_site = {
+	type = take_province
+
+	attacker = {
+		badboy_factor = 0.25
+		prestige_factor = 2
+		peace_cost_factor = 0.75
+
+		allowed_provinces = {
+			OR = {
+				province_id = 385  # Mecca
+				province_id = 384  # Medina
+				province_id = 382  # Damascus
+				province_id = 410  # Baghdad
+				province_id = 361  # Cairo
+				province_id = 2454 # Kairouan
+				province_id = 6636 # Samarra
+				province_id = 379  # Jerusalem
+				province_id = 225  # Córdoba
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+	}
+
+	defender = {
+		badboy_factor = 1
+		prestige_factor = 1
+		peace_cost_factor = 1
+
+		peace_options = {
+			po_demand_provinces
+		}
+	}
+
+	war_name = WAR_NAME_VU_JIHAD_HOLY_SITE
+}

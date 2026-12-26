@@ -1,0 +1,33 @@
+#4085 - Yaka
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Yaka"
+is_city = yes
+
+#Province Culture
+culture = yaka
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = YAK
+controller = YAK
+add_core = YAK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 4
+base_manpower = 6

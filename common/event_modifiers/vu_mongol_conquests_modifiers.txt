@@ -1,0 +1,71 @@
+#VU 2026-10-31 (Modus) - modifiers of the Mongol conquests (events/vu_mongol_conquests.txt)
+
+#Koten's Cumans settled in Hungary (1239): horsemen for the king, trouble for his nobles. Removed if Hungary
+#hands them over to Batu or when Koten is murdered (vu_mongol_conquests.12 / .15).
+vu_cuman_settlers = {
+	picture = "vu_cuman_settlers" #Modus art (Modifier Icons/New Mongol Modifiers), 2026-10-31
+	cavalry_power = 0.10
+	land_forcelimit = 3
+	nobles_loyalty_modifier = -0.10
+	global_unrest = 1
+}
+
+#The Cumans burn their way out of Hungary after Koten's murder (1241).
+vu_cuman_revolt = {
+	picture = "vu_cuman_revolt" #Modus art (Modifier Icons/New Mongol Modifiers), 2026-10-31
+	global_unrest = 3
+	manpower_recovery_speed = -0.10
+}
+
+#Mongke Khan is dead (August 1259): the princes ride home for the kurultai; Hulagu leaves Kitbuqa a small army.
+vu_mongke_succession = {
+	picture = "vu_mongke_succession" #Modus art (Modifier Icons/New Mongol Modifiers), 2026-10-31
+	land_morale = -0.10
+	global_unrest = 2
+}
+
+#Ain Jalut (3 September 1260): the Mamluks break the legend of Mongol invincibility.
+vu_ain_jalut = {
+	picture = "vu_ain_jalut" #Modus art (Modifier Icons/New Mongol Modifiers), 2026-10-31
+	land_morale = 0.15
+	prestige = 1
+}
+
+#Xiangyang, 1272-73: Ismail and Ala al-Din, engineers sent by the Ilkhan Abaqa, build counterweight trebuchets.
+vu_counterweight_trebuchets = {
+	picture = "vu_counterweight_trebuchets" #Modus art (Modifier Icons/New Mongol Modifiers), 2026-10-31
+	siege_ability = 0.20
+	artillery_power = 0.10
+}
+
+#The Toluid civil war (1260-64): Kublai against Ariq Boke - a player who tries to hold the empire together (.40).
+vu_toluid_civil_war = {
+	picture = "vu_toluid_civil_war" #Modus art (Modifier Icons/New Mongol Modifiers), 2026-10-31
+	global_unrest = 5
+	stability_cost_modifier = 0.5
+	land_morale = -0.10
+	global_tax_modifier = -0.25
+}
+
+#The empire held together after 1260 (.42).
+vu_the_empire_endures = {
+	picture = "vu_the_empire_endures" #Modus art (Modifier Icons/New Mongol Modifiers), 2026-10-31
+	prestige = 1
+	global_unrest = -2
+	land_morale = 0.05
+	core_creation = -0.10
+}
+
+#Kili and after, 1299-1306: Alauddin Khalji throws back the Chagatai invasions (.62).
+vu_mongols_repulsed = {
+	picture = "vu_mongols_repulsed" #Modus art (Modifier Icons/New Mongol Modifiers), 2026-10-31
+	defensiveness = 0.20
+	land_morale = 0.10
+}
+
+#Bach Dang, 1288: the Yuan fleet impaled on the stakes of the Bach Dang river (.69).
+vu_bach_dang = {
+	picture = "vu_bach_dang" #Modus art (Modifier Icons/New Mongol Modifiers), 2026-10-31
+	land_morale = 0.15
+	naval_morale = 0.15
+}

@@ -1,0 +1,55 @@
+#7677 - Ost-Oberschlesien
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kattowitz"
+is_city = yes
+
+#Province Culture
+culture = schlesian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = zinc	    #Rich in lead+zinc ore
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OPL		        #Silesian duchy under Bohemian rule, giving temporarily to Rattibor to avoid creating new vassals
+controller = OPL
+add_core = OPL
+
+#Claimants
+add_core = POL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+#Resources
+#latent_trade_goods = { # Not much coal here, more deposits SW
+#	coal
+#}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = RAC
+	controller = RAC
+	remove_core = OPL
+	remove_core = POL
+	add_core = RAC
+}

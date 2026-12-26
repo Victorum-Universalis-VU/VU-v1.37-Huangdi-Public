@@ -1,0 +1,38 @@
+#7608 - Samso
+
+#Samsø
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Onsbjerg"
+is_city = yes
+
+#Province Culture
+culture = danish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = seafood			
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DAN
+controller = DAN
+add_core = DAN
+
+#Claimants
+add_core = JUT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2

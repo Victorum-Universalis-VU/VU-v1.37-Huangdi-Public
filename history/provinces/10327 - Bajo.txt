@@ -1,0 +1,42 @@
+#10327 - Bajo (split from 8722, Sphinxy's VU China Alpha)
+
+#Manggarai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bajo"
+is_city = yes
+
+#Province Culture
+culture = florense
+
+#Province Religion
+religion = marapu
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = BMA
+controller = BMA
+add_core = BMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+1444.11.11 = {
+	owner = FLR
+	controller = FLR
+	add_core = FLR
+	remove_core = BMA
+	culture = florense
+	religion = marapu
+} # Sphinxy's VU China Alpha

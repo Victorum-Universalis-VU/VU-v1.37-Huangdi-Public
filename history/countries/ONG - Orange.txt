@@ -1,0 +1,30 @@
+#ONG - Orange
+government = monarchy
+add_government_reform = vu_unlocked_eue_principality_reform
+government_rank = 7 #Principality
+primary_culture = aquitaine
+add_accepted_culture = occitain
+religion = catholic
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+capital = 7694 # Orange
+fixed_capital = 7694 # Cannot move capital away from this province & no power cost to move to it
+
+#History by DM
+1215.5.3 = {
+	# WILLIAM I OF BAUX (Guillaume des Baux), PRINCE OF ORANGE 1182-1218. Son of Bertrand I,
+	# the first prince, and the trobairitz Tibors de Sarenom -- a house of Occitan poets.
+	# In this very year, 1215, Frederick II granted him the vicariate of the whole Kingdom
+	# of Arles and Vienne at Metz. He is killed by the rebellious burghers of Avignon in 1218.
+	monarch = {
+		name = "Guillaume"
+		monarch_name = "Guillaume I"
+		dynasty = "de Baux"
+		birth_date = 1155.1.1
+		death_date = 1218.6.1
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+}

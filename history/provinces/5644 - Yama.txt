@@ -1,0 +1,44 @@
+#5644 - Ingermanland, incl. Ivangorod, Jama, and Kopore.
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Yama"
+is_city = yes
+
+#Province Culture
+culture = ingrian	#was karelian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = glass
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOV
+controller = NOV
+add_core = NOV
+
+#Claimants
+add_core = IGR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 3
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25
+
+#Buildings
+fort_15th = yes

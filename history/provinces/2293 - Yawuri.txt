@@ -1,0 +1,33 @@
+#2293 - Yawuri
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Birnin Yawuri"
+
+#Province Culture
+culture = hausa 
+
+#Province Religion
+religion = maguzanci #Fetishism
+
+#Province Trade Goods
+trade_goods = coffee #Kola nuts
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZZZ
+controller = ZZZ
+add_core = ZZZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 

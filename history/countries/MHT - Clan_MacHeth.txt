@@ -1,0 +1,38 @@
+#MHT - Clan MacHeth
+# The Meic Aeda: heirs of Aed, Mormaer of Moray, dispossessed when the crown broke the
+# old Moray line in 1130 and planted royal burghs on its ashes. Where the MacWilliams
+# claimed the kingdom, the MacHeths claimed Moray itself. Cinaed MacHeth sailed with
+# Domhnall Ban in 1215 to take back the mormaerdom of his fathers.
+government = monarchy
+add_government_reform = vu_unlocked_eue_county_reform
+government_rank = 4
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = gallgaidheil
+religion = catholic
+technology_group = english_tech_group
+unit_type = western
+capital = 3453 #Moray - the mormaerdom we claim
+
+#History by DM
+1215.1.1 = {
+    historical_rival = SCO # The crown that broke the House of Moray
+    historical_friend = MCW # Clan MacWilliam - the throne claimants, our sworn allies
+
+    monarch = {
+        name = "Cinaed"
+        monarch_name = "Cinaed I"
+        dynasty = "mac Aeda"
+        birth_date = 1183.1.1
+        adm = 2
+        dip = 2
+        mil = 4
+    }
+    leader = {
+        name = "Cinaed MacHeth"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}

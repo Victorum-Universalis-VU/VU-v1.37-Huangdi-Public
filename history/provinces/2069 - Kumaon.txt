@@ -1,0 +1,33 @@
+#2069 - Kumaon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Champawat"
+is_city = yes
+
+#Province Culture
+culture = kumauni
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = paper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KMN
+controller = KMN
+add_core = KMN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 8

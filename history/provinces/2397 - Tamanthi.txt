@@ -1,0 +1,36 @@
+#2397 - Tamanthi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tamanthi"
+is_city = yes
+
+#Province Culture
+culture = shan
+
+#Province Religion
+religion = nat_kadaw
+
+#Province Trade Goods
+trade_goods = tea
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MMA
+controller = MMA
+add_core = MMA
+
+#Claimants
+add_core = MYA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

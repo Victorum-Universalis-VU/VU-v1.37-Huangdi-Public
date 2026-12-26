@@ -1,0 +1,41 @@
+#1211 - Harer
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Harer"
+is_city = yes
+
+#Province Culture
+culture = harari
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = coffee
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ADA
+controller = ADA
+add_core = ADA
+
+#Claimants
+add_core = HAR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 4 
+base_production = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

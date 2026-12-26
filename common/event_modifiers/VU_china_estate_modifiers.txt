@@ -1,0 +1,175 @@
+#Monopolies
+
+estate_temple_monopoly_of_incense_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_temple_monopoly_of_jade_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_temple_monopoly_of_books_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_temple_monopoly_of_paper_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_aristocracy_monopoly_of_metals_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_aristocracy_monopoly_of_livestock_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_aristocracy_monopoly_of_gems_mod = {
+	local_production_efficiency = -10
+}
+
+estate_aristocracy_monopoly_of_grain_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_aristocracy_monopoly_of_lumber_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_artisans_monopoly_of_textiles_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_artisans_monopoly_of_dyes_mod = {
+	local_production_efficiency = -10
+}	
+	
+estate_artisans_monopoly_of_glass_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_artisans_monopoly_of_paper_mod = {
+	local_production_efficiency = -10
+}	
+
+estate_artisans_monopoly_of_metals_mod = {
+	local_production_efficiency = -10
+}	
+	
+estate_artisans_monopoly_of_gems_mod = {
+	local_production_efficiency = -10
+}	
+
+estate_artisans_monopoly_of_lumber_mod = {
+	local_production_efficiency = -10
+}
+
+estate_artisans_monopoly_of_diamonds_mod = {
+	local_production_efficiency = -10
+}	
+
+estate_merchants_monopoly_of_livestock_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_merchants_monopoly_of_gems_mod = {
+	local_production_efficiency = -10
+}
+
+estate_merchants_monopoly_of_grain_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_merchants_monopoly_of_lumber_mod = {
+	local_production_efficiency = -10
+}
+
+estate_merchants_monopoly_of_textiles_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_merchants_monopoly_of_dyes_mod = {
+	local_production_efficiency = -10
+}	
+	
+estate_merchants_monopoly_of_glass_mod = {
+	local_production_efficiency = -10
+}
+	
+estate_merchants_monopoly_of_paper_mod = {
+	local_production_efficiency = -10
+}	
+
+estate_merchants_monopoly_of_metals_mod = {
+	local_production_efficiency = -10
+}	
+	
+#VU 2026-12: identical second copy of estate_merchants_monopoly_of_gems_mod removed		
+	
+estate_merchants_monopoly_of_diamonds_mod = {
+	local_production_efficiency = -10
+}	
+	
+estate_merchants_monopoly_of_incense_mod = {
+	local_production_efficiency = -10
+}	
+
+estate_merchants_monopoly_of_jade_mod = {
+	local_production_efficiency = -10
+}	
+
+estate_merchants_monopoly_of_books_mod = {
+	local_production_efficiency = -10
+}	
+	
+#Privs
+	
+estate_artisans_economic_promote_carpentry_industry_mod	= {
+	trade_goods_size_modifier = 0.5 }
+
+estate_artisans_economic_promote_stonemasonry_industry_mod	= {
+    trade_goods_size_modifier = 0.5 }
+
+estate_artisans_economic_promote_textiles_industry_mod	= {
+    trade_goods_size_modifier = 0.5 }
+
+estate_artisans_economic_promote_metalworking_industry_mod	= {
+    trade_goods_size_modifier = 0.5 }		
+	
+estate_artisans_economic_promote_luxuries_industry_mod	= {
+    trade_goods_size_modifier = 0.5 }		
+	
+estate_artisans_social_sumptuary_laws_mod = {
+    local_production_efficiency = -0.10 }			
+
+estate_army_officers_logistics_arms_mass_production_mod = {
+    trade_goods_size_modifier = 0.5 }
+
+
+#Eunuchs
+
+estate_eunuchs_single_whip_law_mod = {
+    local_gold_depletion_chance_modifier = 0.15
+	trade_goods_size_modifier = 0.25 }	
+
+estate_eunuchs_restrict_luxury_goods_production_mod = {
+    local_production_efficiency = -0.20
+    trade_goods_size_modifier = -0.20 }	
+
+#Army Officers
+
+estate_army_officers_mongol_garrisons_mod = {
+    local_amount_of_banners = 0.1
+    local_defensiveness = 0.1
+    local_garrison_damage = 0.1
+    local_garrison_size = 0.1 }	
+
+estate_army_officers_mongol_banners_mod = {
+    local_production_efficiency = -0.25
+	local_tax_modifier = -0.25	
+	local_manpower_modifier = 1.0 }	
+	
+estate_army_officers_jurchen_banners_mod = {
+    local_production_efficiency = -0.25
+	local_tax_modifier = -0.25	
+	local_manpower_modifier = 1.0 }	

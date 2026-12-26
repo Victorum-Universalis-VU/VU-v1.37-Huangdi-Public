@@ -1,0 +1,44 @@
+#686 - Anqing
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Anqing"
+is_city = yes
+
+#Province Culture
+culture = jianghuai
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JIN
+controller = JIN
+add_core = JIN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 13
+base_production = 13
+base_manpower = 12
+center_of_trade = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = JIN
+} # VU revert to 1444 - DM

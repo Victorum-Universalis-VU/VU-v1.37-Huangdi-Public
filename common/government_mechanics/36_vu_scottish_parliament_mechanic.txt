@@ -1,0 +1,80 @@
+#VU - The Parliament of Scotland, the Three Estates (Darth Modus, 2026-10-30). Modelled on the
+# Justiciar's Council (30_vu_justiciars_council_mechanic.txt). Granted by vu_sco_three_estates_reform
+# (vu_parliament_reforms.txt) through the decision vu_sco_summon_the_three_estates (1293-1707).
+# SIMPLE VERSION (Modus, 2026-10-30: 'not as in-depth as England for now'): the buttons add a 10-year
+# session modifier only - no session events yet. AI never uses it (ai_chance factor 0).
+# One chamber of prelates, nobles and burgh commissioners: it granted Robert I the tenth penny at
+# Cambuskenneth (1326), stood behind the barons' letter to the Pope at Arbroath (1320) and ordered
+# the common army and its weapon-showings.
+
+vu_scottish_parliament_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 30 #VU 2026-10-30: own frame (Modus's art: saltire and lion rampant)
+
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		vu_three_estates_goodwill = {
+			max = 100
+			base_monthly_growth = 0.25
+			scaled_modifier = {
+				modifier = {
+					legitimacy = 0.5
+					nobles_loyalty_modifier = 0.05
+				}
+			}
+		}
+	}
+
+	interactions = {
+		vu_scottish_parliament_contribution_interaction = {
+			icon = GFX_vu_scottish_parliament_adm_button
+			cost_type = vu_three_estates_goodwill
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_scottish_parliament_contribution_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_scottish_parliament_contribution_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_scottish_parliament_letter_interaction = {
+			icon = GFX_vu_scottish_parliament_dip_button
+			cost_type = vu_three_estates_goodwill
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_scottish_parliament_letter_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_scottish_parliament_letter_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_scottish_parliament_army_interaction = {
+			icon = GFX_vu_scottish_parliament_mil_button
+			cost_type = vu_three_estates_goodwill
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_scottish_parliament_army_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_scottish_parliament_army_session
+					duration = 3650
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+	}
+}

@@ -1,0 +1,309 @@
+namespace = vu_prussia
+
+########################################################################################
+# THE PRUSSIAN CRUSADE (1226-1283)
+#
+# This is the chain that turns the pagan Prussia sitting in the 1215 bookmark into the
+# Teutonic state sitting in the 1444 one. Both ends already exist in the mod:
+#
+#   1215:  PR5 Prusija, PMS Pomesania, SGA Sambia, WRM Warmia, SKV Skalvia, NDR Nadruvia,
+#          BTA Bartia, GLN Galindia -- pagan tribal chiefdoms, baltic_pagan_reformed.
+#          TEU owns NOTHING: in 1215 the Order is in Burzenland, in Transylvania.
+#   1444:  every one of those provinces is TEU and catholic.
+#
+# The 1444.11.11 revert blocks do it silently. This is WHY.
+#
+#   .1  1226      KONRAD OF MASOVIA invites the Order, and the GOLDEN BULL OF RIMINI grants
+#                 it Prussia -- in the same year Andrew II throws it out of Transylvania.
+#   .2  1230      HERMANN BALK lands. Thorn 1231, Marienwerder 1232, Elbing and Christburg
+#                 1236. Not raids -- castles, in stone, provisioned from the river.
+#   .3  1237      After Saule the SWORD-BROTHERS are absorbed into the Order. (VU already
+#                 dates TEU-LIV to exactly 1237.1.1 in crusader_alliances.txt.)
+#   .4  1242-49   THE FIRST PRUSSIAN UPRISING -- and SWIETOPELK of Pomerelia, a Christian
+#                 duke, fights on the side of the pagans.
+#   .5  1249.2.7  THE TREATY OF CHRISTBURG. Freedom and rights for every convert. It is
+#                 broken within the year.
+#   .6  1260      DURBE -- the worst defeat the Order suffers in the whole century -- and
+#                 the GREAT PRUSSIAN UPRISING under HERKUS MONTE.
+#   .7  1274-83   The end. Herkus is hanged. Sudovia is the last to fall.
+########################################################################################
+
+# ---------------------------------------------------------------- 1226: Rimini
+country_event = {
+	id = vu_prussia.1
+	title = "vu_prussia.1.t"
+	desc = "vu_prussia.1.d"
+	picture = "vu_prussia_golden_bull_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = TEU
+		is_year = 1226
+		NOT = { is_year = 1230 }
+	}
+
+	option = {
+		# A land of our own, and a Bull from the Emperor saying so.
+		name = "vu_prussia.1.a"
+		add_prestige = 20
+		add_papal_influence = 25
+		add_army_tradition = 10
+		# CLAIMS ONLY. The Order has to take Prussia the way it actually took it.
+		1841 = { add_claim = TEU }   # Marienburg
+		2958 = { add_claim = TEU }   # Osterode
+		41   = { add_claim = TEU }   # Konigsberg
+		42   = { add_claim = TEU }   # Warmia
+		40   = { add_claim = TEU }   # Memel
+		7837 = { add_claim = TEU }   # Ragnit
+		3224 = { add_claim = TEU }   # Insterburg
+		7862 = { add_claim = TEU }   # Bartenstein
+		7835 = { add_claim = TEU }   # Angerburg
+		767  = { add_claim = TEU }   # Ortelsburg
+		7832 = { add_claim = TEU }   # Rhein
+		hidden_effect = {
+			set_global_flag = vu_golden_bull_of_rimini
+		}
+		ai_chance = { factor = 10 }
+	}
+	option = {
+		# We are a hospital order of the Holy Land. Prussia is not the Holy Land.
+		name = "vu_prussia.1.b"
+		add_prestige = -10
+		add_papal_influence = -25
+		add_adm_power = 100
+		hidden_effect = {
+			set_global_flag = vu_golden_bull_of_rimini
+			set_country_flag = vu_teu_refused_prussia
+		}
+		ai_chance = { factor = 0 }
+	}
+}
+
+# ---------------------------------------------------------------- 1230: Hermann Balk
+country_event = {
+	id = vu_prussia.2
+	title = "vu_prussia.2.t"
+	desc = "vu_prussia.2.d"
+	picture = "vu_prussia_hermann_balk_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = TEU
+		is_year = 1230
+		NOT = { is_year = 1237 }
+		has_global_flag = vu_golden_bull_of_rimini
+		NOT = { has_country_flag = vu_teu_refused_prussia }
+	}
+
+	option = {
+		# Build. In stone. On the river. And never leave.
+		name = "vu_prussia.2.a"
+		add_army_tradition = 15
+		add_mil_power = 100
+		add_country_modifier = {
+			name = vu_the_ordensstaat
+			duration = -1
+		}
+		hidden_effect = {
+			set_global_flag = vu_prussian_crusade_begun
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1237: the Sword-Brothers
+country_event = {
+	id = vu_prussia.3
+	title = "vu_prussia.3.t"
+	desc = "vu_prussia.3.d"
+	picture = "vu_prussia_swordbrothers_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = TEU
+		is_year = 1237
+		NOT = { is_year = 1242 }
+		has_global_flag = vu_prussian_crusade_begun
+		exists = LIV
+	}
+
+	option = {
+		# What is left of them is ours now.
+		name = "vu_prussia.3.a"
+		add_prestige = 15
+		add_army_tradition = 10
+		add_manpower = 5
+		hidden_effect = {
+			set_global_flag = vu_swordbrothers_absorbed
+			LIV = {
+				add_prestige = -20
+				add_army_tradition = -20
+			}
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1242: the First Uprising
+country_event = {
+	id = vu_prussia.4
+	title = "vu_prussia.4.t"
+	desc = "vu_prussia.4.d"
+	picture = "vu_prussia_first_uprising_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = TEU
+		is_year = 1242
+		NOT = { is_year = 1249 }
+		has_global_flag = vu_prussian_crusade_begun
+	}
+
+	option = {
+		# A Christian duke has taken the field beside the heathen. Burn his ports.
+		name = "vu_prussia.4.a"
+		add_war_exhaustion = 3
+		add_stability = -2
+		add_army_tradition = -10
+		add_country_modifier = {
+			name = vu_the_prussian_uprising
+			duration = 2555
+		}
+		hidden_effect = {
+			set_global_flag = vu_first_prussian_uprising
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1249: Christburg
+country_event = {
+	id = vu_prussia.5
+	title = "vu_prussia.5.t"
+	desc = "vu_prussia.5.d"
+	picture = "vu_prussia_christburg_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = TEU
+		is_year = 1249
+		NOT = { is_year = 1256 }
+		has_global_flag = vu_first_prussian_uprising
+	}
+
+	option = {
+		# Promise them everything. Sign it. We are not going to keep it.
+		name = "vu_prussia.5.a"
+		add_stability = 1
+		add_prestige = -10
+		add_papal_influence = 10
+		every_owned_province = {
+			limit = { religion = baltic_pagan_reformed }
+			add_province_modifier = {
+				name = vu_treaty_of_christburg
+				duration = -1
+			}
+		}
+		hidden_effect = {
+			set_global_flag = vu_treaty_of_christburg_signed
+		}
+		ai_chance = { factor = 10 }
+	}
+	option = {
+		# Keep it. A convert with rights is still a convert.
+		name = "vu_prussia.5.b"
+		add_stability = 2
+		add_prestige = 10
+		add_papal_influence = -20
+		add_legitimacy = 10
+		every_owned_province = {
+			limit = { religion = baltic_pagan_reformed }
+			add_local_autonomy = 25
+		}
+		hidden_effect = {
+			set_global_flag = vu_treaty_of_christburg_signed
+			set_country_flag = vu_kept_christburg
+		}
+		ai_chance = { factor = 0 }
+	}
+}
+
+# ---------------------------------------------------------------- 1260: Durbe and Herkus Monte
+country_event = {
+	id = vu_prussia.6
+	title = "vu_prussia.6.t"
+	desc = "vu_prussia.6.d"
+	picture = "vu_prussia_herkus_monte_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = TEU
+		is_year = 1260
+		NOT = { is_year = 1268 }
+		has_global_flag = vu_treaty_of_christburg_signed
+	}
+
+	option = {
+		# Durbe. And now the whole country is up, and they have a man who knows us.
+		name = "vu_prussia.6.a"
+		add_prestige = -25
+		add_army_tradition = -25
+		add_stability = -3
+		add_war_exhaustion = 5
+		add_manpower = -8
+		add_country_modifier = {
+			name = vu_the_great_prussian_uprising
+			duration = 5110
+		}
+		hidden_effect = {
+			set_global_flag = vu_great_prussian_uprising
+		}
+	}
+}
+
+# ---------------------------------------------------------------- 1274-83: the end
+country_event = {
+	id = vu_prussia.7
+	title = "vu_prussia.7.t"
+	desc = "vu_prussia.7.d"
+	picture = "vu_prussia_sudovia_eventPicture"
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 12 }
+
+	trigger = {
+		tag = TEU
+		is_year = 1274
+		NOT = { is_year = 1290 }
+		has_global_flag = vu_great_prussian_uprising
+	}
+
+	option = {
+		# It took fifty-seven years. Nail the country down and call it Prussia.
+		name = "vu_prussia.7.a"
+		add_prestige = 25
+		add_stability = 2
+		add_army_tradition = 15
+		add_country_modifier = {
+			name = vu_prussia_pacified
+			duration = -1
+		}
+		every_owned_province = {
+			limit = { religion = baltic_pagan_reformed }
+			change_religion = catholic
+			add_local_autonomy = 20
+		}
+		hidden_effect = {
+			set_global_flag = vu_prussia_is_conquered
+		}
+	}
+}

@@ -1,0 +1,33 @@
+#3388 - Sontra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sargens"
+is_city = yes
+
+#Province Culture
+culture = eastphalian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = gunpowder #Harz Mountains rich in saltpeter
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HES
+controller = HES
+add_core = HES
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

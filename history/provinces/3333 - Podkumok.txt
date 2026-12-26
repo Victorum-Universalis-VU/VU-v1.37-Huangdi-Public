@@ -1,0 +1,50 @@
+#3333 - Podkumok
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Georgievsk"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRB
+controller = TRB
+add_core = TRB
+
+#Claimants
+add_core = CIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = GOL
+	controller = GOL
+	add_core = GOL
+	remove_core = TRB
+	culture = astrakhani
+	#Claimants
+	add_core = AST
+	add_core = KBD
+} # VU revert to 1444 - DM

@@ -1,0 +1,44 @@
+#8249 - Swidnica
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Swidnica"
+is_city = yes
+
+#Province Culture
+culture = silesian_german
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JAW
+controller = JAW
+add_core = JAW
+
+#Claimants
+add_core = POL
+add_core = SWD
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	culture = silesian_german
+}

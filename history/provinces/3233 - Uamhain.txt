@@ -1,0 +1,46 @@
+#3233 - Uamhain
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Uamhain"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MTH
+controller = MTH
+add_core = MTH
+
+#Claimants
+add_core = ENG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = ANI controller = ANI add_core = ANI } #Reverted ownership to England on advice of Actually Prussia since Richard of York is no longer leader of WMC. By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ENG
+}

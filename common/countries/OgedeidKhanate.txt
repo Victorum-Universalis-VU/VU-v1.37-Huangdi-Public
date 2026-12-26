@@ -1,0 +1,67 @@
+#OGE - Ogedeid Khanate
+#VU 2026-11-01 (Modus: "we'll need a tag for Kaidu") - the ulus of the house of Ogedei under Kaidu (1268-1301) and
+#Chapar (1301-1306). Created by events/vu_mongol_successors.txt .19, absorbed by Chagatai in .35.
+
+graphical_culture = mongolgfx
+
+color = { 148 96 44 }
+
+revolutionary_colors = { 0 8 0 }
+
+historical_idea_groups = {
+	offensive_ideas
+	quantity_ideas
+	defensive_ideas
+	administrative_ideas
+	influence_ideas
+	diplomatic_ideas
+	economic_ideas
+	religious_ideas
+}
+
+historical_units = {
+	steppe_riders
+	steppe_lancers
+	steppe_mounted_raiders
+	steppe_cavalry
+	steppe_uhlans
+	steppe_raiders
+	steppe_footmen
+	steppe_musketeers
+	steppe_infantry
+	steppe_rifles
+	reformed_steppe_rifles
+}
+
+monarch_names = {
+	"Kaidu #0" = 40
+	"Chapar #0" = 40
+	"Orus #0" = 20
+	"Ogedei #1" = 20
+	"Guyuk #1" = 20
+	"Qashi #0" = 20
+	"Qadan #0" = 10
+	"Shiremun #0" = 10
+	"Qaidu #0" = 10
+	"Yesun Temur #0" = 10
+	"Sarban #0" = 10
+	"Qutlugh Khoja #0" = 10
+	"Khutulun #0" = -10
+	"Oljei #0" = -5
+}
+
+leader_names = {
+	Barlas Jalayir Kereit Naiman Merkit Oirat Tatar Onggirat Arulat Besut Suldus Manghit Baarin Uriankhai
+}
+
+ship_names = {
+	Emil Qobuq Talas Ili Altai Irtysh Tarbagatai Qayaliq Almaliq Zaysan
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

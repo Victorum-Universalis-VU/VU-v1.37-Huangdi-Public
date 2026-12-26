@@ -1,0 +1,89 @@
+#VU - The King's Council (Darth Modus, 2026-10-30). Modelled on the Baronial Council (29_vu_baronial_council_mechanic.txt).
+# Granted by vu_eng_kings_council_reform (vu_english_council_reforms.txt) - England's King's Council line, Magna Carta to the Privy Council (1215-1406+).
+# The power accrues monthly; each button spends 50 for a 10-year session modifier and a meeting event. AI never uses it.
+
+vu_kings_council_eng_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 26 #VU 2026-10-30: own frame (Modus's art: Great Seal - King's Council) - was 22 = Bohemian Council of Nobles
+
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		vu_royal_counsel = {
+			max = 100
+			base_monthly_growth = 0.25
+			scaled_modifier = {
+				modifier = {
+					legitimacy = 0.5
+					administrative_efficiency = 0.02
+					nobles_loyalty_modifier = 0.05
+				}
+			}
+		}
+	}
+
+	interactions = {
+		vu_kings_council_eng_exchequer_interaction = {
+			icon = GFX_vu_kings_council_eng_adm_button #art: Peter des Roches (Modus 2026-10-30)
+			cost_type = vu_royal_counsel
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_kings_council_eng_exchequer_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_kings_council_eng_exchequer_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_kings_council_eng.1
+					tooltip = vu_kings_council_eng_exchequer_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_kings_council_eng_letters_interaction = {
+			icon = GFX_vu_kings_council_eng_dip_button #art: Hubert de Burgh, new background (Modus 2026-10-30)
+			cost_type = vu_royal_counsel
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_kings_council_eng_letters_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_kings_council_eng_letters_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_kings_council_eng.2
+					tooltip = vu_kings_council_eng_letters_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_kings_council_eng_realm_interaction = {
+			icon = GFX_vu_kings_council_eng_mil_button #art: William Marshal - Modus's Baronial Council mil button image, reused (Modus 2026-10-30)
+			cost_type = vu_royal_counsel
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_kings_council_eng_realm_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_kings_council_eng_realm_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_kings_council_eng.3
+					tooltip = vu_kings_council_eng_realm_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+	}
+}

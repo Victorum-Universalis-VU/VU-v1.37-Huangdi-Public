@@ -1,0 +1,50 @@
+#7049 - Prato
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Prato"
+is_city = yes
+
+#Province Culture
+culture = tuscan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit # Prato is famous for Cantucci which contains the almond nut.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRA
+controller = PRA
+add_core = PRA
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = LAN controller = LAN add_core = LAN } # Florentine territorial lands - By San Felipe
+1326.1.1 = {
+	owner = NAP
+	controller = NAP
+	add_core = NAP
+} # Prato fully submits to Naples
+1354.1.1 = {
+  owner = LAN
+  controller = LAN
+  add_core = LAN
+  remove_core = NAP
+} # Naples sells Prato to Florence
+1444.11.11 = { owner = LAN controller = LAN add_core = LAN } # Prato territorial lands - By San Felipe

@@ -1,0 +1,37 @@
+#953 - Conoy
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Conoy"
+
+#Province Culture
+culture = powhatan
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 15
+native_ferocity = 2
+native_hostileness = 7

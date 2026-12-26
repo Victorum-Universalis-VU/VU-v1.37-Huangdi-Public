@@ -1,0 +1,23 @@
+# 9881 - PROV9881
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 566; reverts to Sphinxy's 1444 data below.
+
+owner = SDY
+controller = SDY
+add_core = SDY
+culture = assamese
+religion = hinduism
+capital = ""
+trade_goods = fruit 
+hre = no
+base_tax = 7
+base_production = 7
+base_manpower = 7
+is_city = yes
+
+1444.11.11 = {
+	owner = ASS
+	controller = ASS
+	add_core = ASS
+	remove_core = SDY
+	culture = naga
+} # VU revert to 1444 (Sphinxy China)

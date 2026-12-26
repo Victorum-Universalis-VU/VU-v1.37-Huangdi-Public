@@ -1,0 +1,43 @@
+#8082 - Alhama
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alhama"
+is_city = yes
+
+#Province Culture
+culture = andalusi_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = sugar
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AMD
+controller = AMD
+add_core = AMD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+    owner = GRA
+    controller = GRA
+    add_core = GRA
+    remove_core = AMD
+} # Granadan territorial lands - By San Felipe

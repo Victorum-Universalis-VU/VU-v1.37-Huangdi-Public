@@ -1,0 +1,43 @@
+#10196 - Tochigi (split from 5691, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tochigi"
+is_city = yes
+
+#Province Culture
+culture = kanto 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = rice
+
+#Default (1215.5.3: Hatta Tomoie, shugo of Hitachi - VU 2026-10-28)
+owner = HTA
+controller = HTA
+add_core = HTA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = ODA
+	controller = ODA
+	add_core = ODA
+	remove_core = STK
+	owner = STK
+	controller = STK
+	add_core = STK
+	remove_core = HTA
+}

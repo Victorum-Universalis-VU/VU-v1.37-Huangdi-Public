@@ -1,0 +1,20 @@
+#WGN - Abbacy of Weingarten
+government = monarchy
+add_government_reform = feudal_monarchy
+government_rank = 1
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = swabian
+capital = 1873
+
+1444.1.1 = {
+    monarch = {
+        name = "Placeholder"
+        dynasty = "Placeholder"
+        birth_date = 1400.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}

@@ -1,0 +1,49 @@
+#8398 - Eluru
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Eluru"
+is_city = yes
+
+#Province Culture
+culture = telegu
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = amber	#could be also gems
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Kakatiyas of Warangal (Ganapati) - VU 2026-10-28)
+owner = TLG
+controller = TLG
+add_core = TLG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 5
+base_manpower = 5
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = godavari_estuary_modifier
+	duration = -1
+}
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = YOR
+	controller = YOR
+	add_core = YOR
+	remove_core = TLG
+}

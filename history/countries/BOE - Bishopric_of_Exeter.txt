@@ -1,0 +1,119 @@
+#BOE - Bishopric_of_Exeter
+government = theocracy
+add_government_reform = church_of_england_bishopric_reform
+government_rank = 3 #Bishopric
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was west_country (accents are province modifiers now)
+add_accepted_culture = english
+religion = catholic
+capital = 4373	# Exeter
+fixed_capital = 4373
+
+#History by DM
+1201.1.1 = { #Constant coastal trade wars and privateering friction over Bristol Channel routes
+    historical_rival = BCC #City-State of Bristol
+}
+
+1212.5.15 = { #Border friction with the rival marcher houses of the south-west peninsula
+    historical_rival = CRN #Earldom of Cornwall
+}
+
+1215.5.3 = {
+    #---NOTE: AGNATIC FEUDAL IS CONFIGURED AS THE BASE REFORM AT THE TOP OF THE FILE---
+    government_rank = 7 #Principality / Marcher Earldom
+
+    #Active 1215 Timeline Diplomatic Links
+    #The Redvers line aligns deeply with the strategic cross-channel lords of the Channel Islands
+    historical_friend = JER #Jersey and Guernsey March
+
+    #Ruler: William de Redvers, 5th Earl of Devon (Lord of Exeter Castle)
+    monarch = {
+        name = "William I"
+        dynasty = "de Redvers"
+        birth_date = 1155.1.1
+        adm = 3 #Astute magnate who consolidated vast maritime holdings across Devon
+        dip = 4 #Shrewd survivor who maintained crown favor during massive political upheaval
+        mil = 3 #Focused on heavily fortifying Exeter Castle against regional insurrections
+    }
+
+    #Queen Consort: Mabira de Meulan (Countess of Devon)
+    queen = {
+        country_of_origin = FRA #---INTEGRATED MECHANICAL ORIGIN TOKEN (Normandy/France)---
+        name = "Mabira"
+        dynasty = "de Meulan" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1162.1.1
+        death_date = 1222.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Baldwin de Redvers (Grandson and future 6th Earl of Devon)
+    heir = {
+        name = "Baldwin"
+        monarch_name = "Baldwin I"
+        dynasty = "de Redvers" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1212.1.1 #We have burger all - Prussia
+        death_date = 1245.2.15
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Capable regional commander who later secured major marcher autonomy
+    }
+}
+
+1380.1.1 = { #Rise of the Courtenay line / Complete pivot toward cross-channel naval warfare
+    remove_historical_rival = BCC
+    historical_rival = FRA #Kingdom of France
+    historical_friend = COR #Old peninsular rivalries bury the hatchet to block French landings
+}
+
+1392.1.1 = { #Title compressed into a massive ducal marcher block
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 6 #Duchy
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    historical_rival = FRA
+    historical_friend = COR
+
+    #Ruler: Thomas Courtenay, 13th Earl of Devon (Master of the West Country)
+    monarch = {
+        name = "Thomas I"
+        dynasty = "Courtenay"
+        birth_date = 1414.1.1
+        adm = 3 #Struggled heavily to manage local tax revenue amidst deep regional blood feuds
+        dip = 2
+        mil = 5 #Highly aggressive marcher lord locked in a violent private war with Lord Bonville
+    }
+
+    #Queen Consort: Lady Margaret Beaufort (Countess of Devon)
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (England)---
+        name = "Margaret"
+        dynasty = "Beaufort" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1409.1.1
+        death_date = 1449.1.1
+        female = yes
+        adm = 4 #High-born noblewoman whose royal blood drastically elevated the family prestige
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: Thomas Courtenay Jr. (Fierce Lancastrian loyalist)
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas II"
+        dynasty = "Courtenay" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1432.1.1
+        death_date = 1461.4.3
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 4 #Fanatical battlefield commander later executed after the brutal Battle of Towton
+    }
+}

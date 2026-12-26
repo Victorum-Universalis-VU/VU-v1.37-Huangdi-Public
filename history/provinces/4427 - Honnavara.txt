@@ -1,0 +1,48 @@
+#4427 - Honnavara
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Honnavara"
+is_city = yes
+
+#Province Culture
+culture = tulu
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = saffron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Hoysalas (Veera Ballala II) - VU 2026-10-28)
+owner = HYS
+controller = HYS
+add_core = HYS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_brahmins_or_church_effect = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = VIJ
+	controller = VIJ
+	add_core = VIJ
+	remove_core = HYS	#VU 2026-10-28: 1215 revert
+	add_core = BAH }

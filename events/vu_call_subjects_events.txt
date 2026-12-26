@@ -1,0 +1,120 @@
+namespace = vu_call_subjects
+
+# Retain the old event ID to drain queued waves from older saves without recruiting.
+country_event = {
+	id = vu_call_subjects.1
+	title = vu_call_subjects.1.t
+	desc = vu_call_subjects.1.d
+	picture = DIPLOMACY_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		clr_country_flag = vu_calling_subjects
+		every_subject_country = { clr_country_flag = vu_call_tried }
+	}
+	option = { name = vu_call_subjects.1.a }
+}
+
+country_event = {
+	id = vu_call_subjects.2
+	title = vu_call_subjects.1.t
+	desc = vu_call_subjects.1.d
+	picture = DIPLOMACY_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		is_at_war = yes
+		vu_call_subject_wave_ready = yes
+		any_subject_country = { vu_call_subject_is_relevant = yes }
+	}
+	immediate = {
+		set_variable = { which = vu_wave_count value = 0 }
+		every_subject_country = {
+			clr_country_flag = vu_wave_selected
+			clr_country_flag = vu_wave_candidate
+			if = {
+				limit = { vu_call_subject_is_relevant = yes }
+				set_country_flag = vu_wave_candidate
+				set_variable = { which = vu_wave_distance value = 100000 }
+			}
+		}
+		# Score each candidate once per current opponent, not once per selection.
+		every_country = {
+			limit = { war_with = ROOT }
+			save_event_target_as = vu_wave_enemy
+			ROOT = {
+				every_subject_country = {
+					limit = { has_country_flag = vu_wave_candidate }
+					set_variable = { which = vu_wave_probe value = 100000 }
+					export_to_variable = {
+						which = vu_wave_probe
+						value = border_distance
+						who = event_target:vu_wave_enemy
+					}
+					if = {
+						limit = {
+							check_variable = { which = vu_wave_probe value = 0 }
+							NOT = { check_variable = { which = vu_wave_probe which = vu_wave_distance } }
+						}
+						set_variable = { which = vu_wave_distance which = vu_wave_probe }
+					}
+				}
+			}
+		}
+		# Select all places before changing war membership. Ties keep the first in engine order.
+		set_country_flag = vu_wave_more
+		while = {
+			limit = {
+				has_country_flag = vu_wave_more
+				NOT = { check_variable = { which = vu_wave_count value = 10 } }
+			}
+			clr_country_flag = vu_wave_more
+			set_variable = { which = vu_wave_best_distance value = 100000 }
+			every_subject_country = {
+				limit = {
+					has_country_flag = vu_wave_candidate
+					NOT = { has_country_flag = vu_wave_selected }
+					NOT = { check_variable = { which = vu_wave_distance value = 100000 } }
+				}
+				ROOT = {
+					set_variable = { which = vu_wave_distance which = PREV }
+					if = {
+						limit = {
+							NOT = { check_variable = { which = vu_wave_distance which = vu_wave_best_distance } }
+						}
+						set_variable = { which = vu_wave_best_distance which = vu_wave_distance }
+						set_country_flag = vu_wave_more
+						PREV = { save_event_target_as = vu_wave_best }
+					}
+				}
+			}
+			if = {
+				limit = { has_country_flag = vu_wave_more }
+				event_target:vu_wave_best = { set_country_flag = vu_wave_selected }
+				change_variable = { which = vu_wave_count value = 1 }
+			}
+		}
+		if = {
+			limit = { check_variable = { which = vu_wave_count value = 1 } }
+			clr_country_flag = vu_call_wave_cooldown
+			set_country_flag = vu_call_wave_cooldown
+			every_subject_country = {
+				limit = {
+					has_country_flag = vu_wave_selected
+					vu_call_subject_is_relevant = yes
+				}
+				join_all_defensive_wars_of = ROOT
+				if = {
+					limit = { ROOT = { is_in_war = { attackers = ROOT } } }
+					join_all_offensive_wars_of = ROOT
+				}
+			}
+		}
+		clr_country_flag = vu_wave_more
+		every_subject_country = {
+			clr_country_flag = vu_wave_candidate
+			clr_country_flag = vu_wave_selected
+		}
+	}
+	option = { name = vu_call_subjects.1.a }
+}

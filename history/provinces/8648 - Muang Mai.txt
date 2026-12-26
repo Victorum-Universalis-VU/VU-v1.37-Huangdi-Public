@@ -1,0 +1,45 @@
+#8648 - Muang Mai
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Muang Mai"
+is_city = yes
+
+#Province Culture
+culture = khmu
+
+#Province Religion
+religion = satsana_phi
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Tai principality of Muang Sua (Luang Prabang) - VU 2026-10-28)
+owner = MSU
+controller = MSU
+add_core = MSU
+
+#Claimants
+add_core = LUA
+add_core = SSC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 6
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = LXA
+	controller = LXA
+	add_core = LXA
+	remove_core = MSU
+}

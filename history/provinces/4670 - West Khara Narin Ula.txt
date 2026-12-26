@@ -1,0 +1,33 @@
+#4670 - West Khara Narin Ula
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Urad"
+is_city = yes
+
+#Province Culture
+culture = mongol
+
+#Province Religion
+religion = vajrayana
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6

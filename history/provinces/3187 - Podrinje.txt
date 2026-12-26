@@ -1,0 +1,36 @@
+#3187 - Podrinje
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Macva"			#Missing caron. Encoding doesn't seem to want to do it
+is_city = yes
+
+#Province Culture
+culture = serbian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SER
+controller = SER
+add_core = SER
+
+#Claimants
+add_core = BKV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 

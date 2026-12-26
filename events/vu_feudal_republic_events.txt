@@ -1,0 +1,56 @@
+namespace = vu_fdrep
+
+# vu_fdrep.1
+# Fires when a locked vu_feudal_republic gains independence via an independence war (on_war_won).
+# Replaces the locked reform with the unlocked version.
+country_event = {
+    id = vu_fdrep.1
+    title = vu_fdrep.1.t
+    desc = vu_fdrep.1.d
+    picture = DIPLOMACY_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+
+    trigger = {
+        has_reform = vu_feudal_republic_reform
+        is_subject = no
+    }
+
+    immediate = {
+        remove_government_reform = vu_feudal_republic_reform
+        add_government_reform = vu_unlocked_feudal_republic_reform
+    }
+
+    option = {
+        name = vu_fdrep.1.a
+    }
+}
+
+# vu_fdrep.2
+# Monthly pulse: catches diplomatic release, independence support, or any other
+# independence route not covered by on_war_won.
+country_event = {
+    id = vu_fdrep.2
+    title = vu_fdrep.1.t
+    desc = vu_fdrep.1.d
+    picture = DIPLOMACY_eventPicture
+    hidden = yes
+
+    trigger = {
+        has_reform = vu_feudal_republic_reform
+        is_subject = no
+    }
+
+    mean_time_to_happen = {
+        months = 1
+    }
+
+    immediate = {
+        remove_government_reform = vu_feudal_republic_reform
+        add_government_reform = vu_unlocked_feudal_republic_reform
+    }
+
+    option = {
+        name = vu_fdrep.1.a
+    }
+}

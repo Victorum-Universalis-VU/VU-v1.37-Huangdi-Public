@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = wuism
+primary_culture = miao
+capital = 2168
+
+# VU 2026-12: BOZ holds land at the 1215 start (vassal of SNG). Ruler: real: Yang Can, hereditary lord of Bozhou c.1200-1240.
+1210.1.1 = {
+	monarch = {
+		name = "Can"
+		dynasty = "Yang"
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}

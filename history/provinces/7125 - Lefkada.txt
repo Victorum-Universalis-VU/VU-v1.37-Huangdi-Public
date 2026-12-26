@@ -1,0 +1,33 @@
+#7125 - Lefkada
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lefkada"				#Tough call. This province is intentionally a mix of Lefkada, Preveza, and Vonitsa, as the 3 towns share quite a bit of history and are very near each other. Vonitsa or even Preveza would probably be a better choice but.... Islandism wins the day.
+is_city = yes
+
+#Province Culture
+culture = greek
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = olive_oil			#no real reason
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = EPI
+controller = EPI
+add_core = EPI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

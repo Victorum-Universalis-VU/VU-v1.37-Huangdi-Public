@@ -1,0 +1,576 @@
+##########################################################################################
+# VU 2026-10-28 - PHILIPPINES 1215: later polities are founded by event (Debatable Lands pattern).
+# .1 = notice to the new polity (visible). .2 = Sulu becomes a sultanate (1405). .10+ = hidden founding events,
+# scheduled once at a 1215 start by vu_schedule_philippine_polities. A founding only takes land that is still
+# EMPTY - provinces someone has colonised or conquered by then are left alone.
+##########################################################################################
+namespace = vu_ph_spawn
+
+country_event = {
+	id = vu_ph_spawn.1
+	title = vu_ph_spawn.1.t
+	desc = { trigger = { tag = SUL } desc = vu_ph_spawn.1.d_SUL }
+	desc = { trigger = { tag = MAS } desc = vu_ph_spawn.1.d_MAS }
+	desc = { trigger = { tag = CAI } desc = vu_ph_spawn.1.d_CAI }
+	desc = { trigger = { tag = KSG } desc = vu_ph_spawn.1.d_KSG }
+	desc = { trigger = { tag = P4R } desc = vu_ph_spawn.1.d_P4R }
+	desc = { trigger = { tag = LAW } desc = vu_ph_spawn.1.d_LAW }
+	desc = { trigger = { tag = MR3 } desc = vu_ph_spawn.1.d_MR3 }
+	desc = { trigger = { tag = PRH } desc = vu_ph_spawn.1.d_PRH }
+	desc = { trigger = { tag = TAY } desc = vu_ph_spawn.1.d_TAY }
+	desc = { trigger = { tag = SUR } desc = vu_ph_spawn.1.d_SUR }
+	desc = { trigger = { tag = RMB } desc = vu_ph_spawn.1.d_RMB }
+	desc = { trigger = { tag = DPT } desc = vu_ph_spawn.1.d_DPT }
+	desc = { trigger = { tag = CEB } desc = vu_ph_spawn.1.d_CEB }
+	desc = { trigger = { tag = IBL } desc = vu_ph_spawn.1.d_IBL }
+	desc = { trigger = { tag = MNA } desc = vu_ph_spawn.1.d_MNA }
+	desc = { trigger = { tag = MGD } desc = vu_ph_spawn.1.d_MGD }
+	picture = { trigger = { tag = SUL } picture = VU_PH_SUL_FOUNDED_eventPicture }
+	picture = { trigger = { tag = MAS } picture = VU_PH_MAS_FOUNDED_eventPicture }
+	picture = { trigger = { tag = CAI } picture = VU_PH_CAI_FOUNDED_eventPicture }
+	picture = { trigger = { tag = KSG } picture = VU_PH_KSG_FOUNDED_eventPicture }
+	picture = { trigger = { tag = P4R } picture = VU_PH_P4R_FOUNDED_eventPicture }
+	picture = { trigger = { tag = LAW } picture = VU_PH_LAW_FOUNDED_eventPicture }
+	picture = { trigger = { tag = MR3 } picture = VU_PH_MR3_FOUNDED_eventPicture }
+	picture = { trigger = { tag = PRH } picture = VU_PH_PRH_FOUNDED_eventPicture }
+	picture = { trigger = { tag = TAY } picture = VU_PH_TAY_FOUNDED_eventPicture }
+	picture = { trigger = { tag = SUR } picture = VU_PH_SUR_FOUNDED_eventPicture }
+	picture = { trigger = { tag = RMB } picture = VU_PH_RMB_FOUNDED_eventPicture }
+	picture = { trigger = { tag = DPT } picture = VU_PH_DPT_FOUNDED_eventPicture }
+	picture = { trigger = { tag = CEB } picture = VU_PH_CEB_FOUNDED_eventPicture }
+	picture = { trigger = { tag = IBL } picture = VU_PH_IBL_FOUNDED_eventPicture }
+	picture = { trigger = { tag = MNA } picture = VU_PH_MNA_FOUNDED_eventPicture }
+	picture = { trigger = { tag = MGD } picture = VU_PH_MGD_FOUNDED_eventPicture }
+	is_triggered_only = yes
+
+	option = {
+		name = vu_ph_spawn.1.a
+	}
+}
+
+province_event = {
+	id = vu_ph_spawn.2
+	title = vu_ph_spawn.2.t
+	desc = vu_ph_spawn.2.d
+	picture = VU_PH_SULU_SULTANATE_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		owner = { tag = SUL NOT = { religion = sunni } }
+	}
+
+	option = {
+		name = vu_ph_spawn.2.a
+		change_religion = sunni
+		owner = {
+			change_religion = sunni
+			add_government_reform = unlocked_islamic_sultanate_reform
+			set_government_rank = 6
+		}
+	}
+}
+
+province_event = { #SUL founded 1280.1.1
+	id = vu_ph_spawn.10
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = SUL }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 651 province_id = 8720 province_id = 8721 }
+			}
+			change_native_size = -100
+			add_core = SUL
+			cede_province = SUL
+		}
+		SUL = {
+			change_religion = hinduism #a Hindu-Buddhist rajahnate first; the sultanate comes in 1405 (vu_ph_spawn.2)
+			add_government_reform = rahanate_reform
+			set_government_rank = 4
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #MAS founded 1365.1.1
+	id = vu_ph_spawn.11
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = MAS }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 3539 province_id = 3540 province_id = 3541 province_id = 3542 province_id = 3543 province_id = 3544 province_id = 7184 province_id = 7185 province_id = 8291 province_id = 8293 province_id = 8297 }
+			}
+			change_native_size = -100
+			add_core = MAS
+			cede_province = MAS
+		}
+		MAS = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #CAI founded 1372.1.1
+	id = vu_ph_spawn.12
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = CAI }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 3537 }
+			}
+			change_native_size = -100
+			add_core = CAI
+			cede_province = CAI
+		}
+		CAI = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #KSG founded 1372.1.1
+	id = vu_ph_spawn.13
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = KSG }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 8711 }
+			}
+			change_native_size = -100
+			add_core = KSG
+			cede_province = KSG
+		}
+		KSG = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #P4R founded 1372.1.1
+	id = vu_ph_spawn.14
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = P4R }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 3549 }
+			}
+			change_native_size = -100
+			add_core = P4R
+			cede_province = P4R
+		}
+		P4R = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #LAW founded 1405.1.1
+	id = vu_ph_spawn.15
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = LAW }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 8294 }
+			}
+			change_native_size = -100
+			add_core = LAW
+			cede_province = LAW
+		}
+		LAW = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #MR3 founded 1405.1.1
+	id = vu_ph_spawn.16
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = MR3 }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 4353 province_id = 8296 }
+			}
+			change_native_size = -100
+			add_core = MR3
+			cede_province = MR3
+		}
+		MR3 = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #PRH founded 1405.1.1
+	id = vu_ph_spawn.17
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = PRH }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 7183 }
+			}
+			change_native_size = -100
+			add_core = PRH
+			cede_province = PRH
+		}
+		PRH = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #TAY founded 1405.1.1
+	id = vu_ph_spawn.18
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = TAY }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 4356 }
+			}
+			change_native_size = -100
+			add_core = TAY
+			cede_province = TAY
+		}
+		TAY = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #SUR founded 1405.1.1
+	id = vu_ph_spawn.19
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = SUR }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 3554 }
+			}
+			change_native_size = -100
+			add_core = SUR
+			cede_province = SUR
+		}
+		SUR = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #RMB founded 1405.1.1
+	id = vu_ph_spawn.20
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = RMB }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 8712 }
+			}
+			change_native_size = -100
+			add_core = RMB
+			cede_province = RMB
+		}
+		RMB = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #DPT founded 1430.1.1
+	id = vu_ph_spawn.21
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = DPT }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 3533 province_id = 8713 province_id = 8714 }
+			}
+			change_native_size = -100
+			add_core = DPT
+			cede_province = DPT
+		}
+		DPT = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #CEB founded 1440.1.1
+	id = vu_ph_spawn.22
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = CEB }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 3547 province_id = 3548 province_id = 4352 }
+			}
+			change_native_size = -100
+			add_core = CEB
+			cede_province = CEB
+		}
+		CEB = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #IBL founded 1444.1.1
+	id = vu_ph_spawn.23
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = IBL }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 8716 }
+			}
+			change_native_size = -100
+			add_core = IBL
+			cede_province = IBL
+		}
+		IBL = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+
+province_event = { #MNA founded 1500.1.1
+	id = vu_ph_spawn.25
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = MNA }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 656 province_id = 3538 province_id = 3553 province_id = 4349 province_id = 4350 province_id = 8280 province_id = 8281 province_id = 8282 province_id = 8283 province_id = 8290 }
+			}
+			change_native_size = -100
+			add_core = MNA
+			cede_province = MNA
+		}
+		MNA = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #MGD founded 1520.1.1
+	id = vu_ph_spawn.26
+	title = vu_ph_spawn.10.t
+	desc = vu_ph_spawn.10.d
+	picture = MALAYAN_PORT_eventPicture
+	is_triggered_only = yes
+	hidden = yes #fires on an empty province - the new polity gets vu_ph_spawn.1
+
+	trigger = {
+		NOT = { exists = MGD }
+		is_empty = yes
+	}
+
+	option = {
+		name = vu_ph_spawn.10.a
+		every_province = {
+			limit = {
+				is_empty = yes
+				OR = { province_id = 652 province_id = 653 province_id = 2701 province_id = 3534 province_id = 3535 province_id = 3555 province_id = 3556 province_id = 7168 province_id = 7171 province_id = 7172 province_id = 7173 province_id = 7174 province_id = 7177 province_id = 8715 }
+			}
+			change_native_size = -100
+			add_core = MGD
+			cede_province = MGD
+		}
+		MGD = {
+			country_event = { id = vu_ph_spawn.1 }
+		}
+	}
+}
+
+province_event = { #VU 2026-10-29: the Eskaya are founded in 1902 (game ends 1903.12.31) - Bohol is always owned by then, so its owner decides
+	id = vu_ph_spawn.3
+	title = vu_ph_spawn.3.t
+	desc = vu_ph_spawn.3.d
+	picture = VU_PH_ESKAYA_BIABAS_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { exists = ESK }
+		NOT = { is_empty = yes }
+	}
+
+	option = { #leave the highland community be (Modus 2026-10-29: the only outcome - no release)
+		name = vu_ph_spawn.3.a
+		add_province_modifier = {
+			name = vu_eskaya_highland_community
+			duration = -1
+		}
+	}
+}

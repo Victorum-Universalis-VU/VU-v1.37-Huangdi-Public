@@ -1,0 +1,33 @@
+#347 - Ifni
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tantan"
+is_city = yes
+
+#Province Culture
+culture = shilha
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SOS
+controller = SOS
+add_core = SOS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1 
+base_manpower = 1 

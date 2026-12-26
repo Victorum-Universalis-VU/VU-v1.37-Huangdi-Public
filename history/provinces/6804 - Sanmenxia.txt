@@ -1,0 +1,55 @@
+#6804 - Sanmenxia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sanmenxia"
+is_city = yes
+
+#Province Culture
+culture = guanzhong
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = horses
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JIN
+controller = JIN
+add_core = JIN
+
+#Claimants
+add_core = CSH
+add_core = QIN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 5
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #More than 1 Weisuo
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	add_core = SHG
+	remove_core = CSH
+	remove_core = JIN
+	remove_core = QIN
+} # VU revert to 1444 - DM

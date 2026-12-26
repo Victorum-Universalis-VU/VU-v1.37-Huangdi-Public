@@ -1,0 +1,46 @@
+#10153 - Matsuura (split from 6462, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Matsuura"
+is_city = yes
+
+#Province Culture
+culture = kyushuan
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = seafood
+
+#Default
+owner = OMR
+controller = OMR
+add_core = OMR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+#Commerce
+
+#Resources
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+1444.11.11 = {
+	owner = MUU
+	controller = MUU
+	add_core = MUU
+	remove_core = OMR
+} # Sphinxy's VU China Alpha

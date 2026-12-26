@@ -1,0 +1,35 @@
+#AGG - Attigneenongnahac
+government = native
+primary_culture = huron
+religion = totemism
+technology_group = north_american
+capital = 989
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent Iroquoian clan council
+    # structure mapped to your specified Lordship (Rank 1) layout standard.
+    # Instantiating your specified native core mechanics:
+    add_government_reform = native_clan_council_reform
+    add_government_reform = native_martial_tradition_reform
+    add_government_reform = native_settle_down_reform
+    government_rank = 1 # Lordship / Clan Council Tier
+
+    historical_rival = IRO # Iroquois / Existential confederacy threat contesting southern hunting grounds
+    historical_rival = ABE # Abenaki / Eastern tribal competitor contesting regional fur networks
+    historical_friend = ATT # Attawandaron / Sibling Iroquoian defensive alliance and trading network anchor
+
+    monarch = {
+        name = "Native Council"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}
+
+1444.11.11 = {
+    # Streamlined: The redundant rank, reform, and monarch strings are entirely omitted.
+    # Since nothing overrides them chronologically, the 1215 council regent configuration
+    # flows forward cleanly and effortlessly into your 1444 start date campaign matrix.
+}

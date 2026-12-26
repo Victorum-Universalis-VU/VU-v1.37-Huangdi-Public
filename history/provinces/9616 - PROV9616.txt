@@ -1,0 +1,22 @@
+# 9616 - PROV9616
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4480; reverts to Sphinxy's 1444 data below.
+
+owner = GUJ
+controller = GUJ
+add_core = GUJ
+culture = gujarati
+religion = hinduism
+capital = ""
+trade_goods = tea
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 4
+is_city = yes
+
+1444.11.11 = {
+	owner = IDR
+	controller = IDR
+	add_core = IDR
+	remove_core = GUJ
+} # VU revert to 1444 (Sphinxy China)

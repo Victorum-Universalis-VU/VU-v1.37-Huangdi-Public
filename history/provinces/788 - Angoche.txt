@@ -1,0 +1,38 @@
+#788 - Angoche
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Angoche"
+is_city = yes
+
+#Province Culture
+culture = swahili
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = cloves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZAN
+controller = ZAN
+add_core = ZAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 6
+base_production = 6
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

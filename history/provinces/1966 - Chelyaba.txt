@@ -1,0 +1,54 @@
+#1966 - Chelyaba
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Iske Sibai"
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OLB
+controller = OLB
+add_core = OLB
+
+#Claimants
+add_core = BSH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+unrest = 15
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = NOG
+	controller = NOG
+	add_core = NOG
+	remove_core = OLB
+	culture = khazak
+	#Claimants
+	add_core = SIB
+} # VU revert to 1444 - DM

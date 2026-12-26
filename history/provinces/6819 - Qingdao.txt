@@ -1,0 +1,61 @@
+#6819 - Qingdao
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Qingdao"
+is_city = yes
+
+#Province Culture
+culture = shandong_culture
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JIN
+controller = JIN
+add_core = JIN
+
+#Claimants
+add_core = QIC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 12
+base_production = 12
+base_manpower = 12
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+add_permanent_province_modifier = {
+	name = grand_canal_modifier
+	duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = JIN
+} # VU revert to 1444 - DM

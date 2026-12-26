@@ -1,0 +1,52 @@
+#7042 - Grosetto
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Grosetto"
+is_city = yes
+
+#Province Culture
+culture = tuscan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SIE
+controller = SIE
+add_core = SIE
+
+#Claimants
+add_core = GRO
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 6
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1310.1.1 = {
+ owner = GRO
+ controller = GRO
+ remove_core = SIE
+}
+1336.1.1 = {
+owner = SIE
+controller = SIE
+add_core = SIE
+}
+1399.1.1 = { unrest = 3 owner = MLO controller = MLO } # The city's seigniory given to Gian Galeazzo, Visconti of Milan
+1404.1.1 = { unrest = 0 owner = SIE controller = SIE } # Visconti is driven out

@@ -1,0 +1,19 @@
+#MUU - Matsuura
+# From Sphinxy's VU China Alpha.
+government = monarchy
+add_government_reform = daimyo
+government_rank = 1 #Daimyo_Lordship
+primary_culture = kyushuan
+religion = shinto
+technology_group = japanese
+capital = 10153
+
+1441.1.1 = {
+	monarch = {
+		name = "Noriyori" 
+		dynasty = "Matsuura"
+		adm = 2
+		dip = 2
+		mil = 2
+		}
+}

@@ -1,0 +1,28 @@
+#PAT - Pattani
+government = monarchy
+add_government_reform = unlocked_islamic_sultanate_reform
+government_rank = 6 #Sultanate
+technology_group = chinese
+religion = buddhism #VU 2026-10-28: 1215 religion
+primary_culture = malayan
+capital = 594	# Pattani
+fixed_capital = 594 # Cannot move capital away from this province & no power cost to move to it
+religious_school = maliki_school
+
+#History by DM
+#VU 2026-10-28 (Maritime SE Asia 1215):
+1444.1.1 = { religion = sunni } #VU 2026-10-28: 1444 religion
+
+1399.1.1 = {
+	add_piety = -0.1
+}
+
+1440.1.1 = {
+	monarch = {
+		name = "Raja Emas Kelantan" # Fictional
+		dynasty = "Inland"
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+}

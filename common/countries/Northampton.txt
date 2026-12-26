@@ -1,0 +1,60 @@
+#NPT - Northampton
+graphical_culture = westerngfx
+
+color = { 150  95  40 }
+
+historical_idea_groups = {
+	trade_ideas
+	economic_ideas
+	administrative_ideas
+	defensive_ideas
+	influence_ideas
+	expansion_ideas
+	quality_ideas
+	innovativeness_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"William #0" = 60 "John #0" = 50 "Richard #0" = 40 "Robert #0" = 40 "Henry #0" = 30
+	"Thomas #0" = 30 "Simon #0" = 20 "Walter #0" = 10 "Hugh #0" = 10 "Geoffrey #0" = 10
+	"Philip #0" = 10 "Roger #0" = 10 "Peter #0" = 10 "Alice #0" = -1 "Matilda #0" = -1
+}
+
+leader_names = {
+	Chamberlain 
+	Fitzwalter 
+	Clerk 
+	Draper 
+	Mercer 
+	Tanner 
+	Weaver 
+	Fuller 
+	Spicer 
+	Corviser
+}
+
+ship_names = {
+	Nene 
+	Northampton 
+	Delapre 
+	Hardingstone 
+	Rockingham
+	Chamberlain
+	Fitzwalter
+	Draper
+	Mercer
+	Tanner
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

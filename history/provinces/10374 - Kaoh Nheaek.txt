@@ -1,0 +1,42 @@
+#10374 - Kaoh Nheaek (split from 8682, Sphinxy's VU China Alpha)
+
+#Labansiek
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kaoh Nheaek"
+is_city = yes
+
+#Province Culture
+culture = north_bahnaric
+
+#Province Religion
+religion = khmer_loeu
+
+#Province Trade Goods
+trade_goods = tea
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = RNG
+	controller = RNG
+	add_core = RNG
+	remove_core = KHM
+	culture = north_bahnaric
+	religion = khmer_loeu
+} # Sphinxy's VU China Alpha

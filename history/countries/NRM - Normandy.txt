@@ -1,0 +1,13 @@
+#NRM - Normandy
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+primary_culture = normand
+add_accepted_culture = cosmopolitan_french
+religion = catholic
+capital = 168	# Caen
+historical_rival = BRI
+historical_rival = ANJ

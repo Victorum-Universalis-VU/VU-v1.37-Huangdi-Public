@@ -1,0 +1,37 @@
+#10313 - Sojol (split from 8704, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sojol"
+culture = north_sulawesi
+
+#Province Religion
+religion = masade
+
+#Province Trade Goods
+trade_goods = pearls
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 20
+native_ferocity = 2
+native_hostileness = 5
+
+1444.11.11 = {
+	owner = BWT
+	controller = BWT
+	add_core = BWT
+	religion = masade
+} # Sphinxy's VU China Alpha

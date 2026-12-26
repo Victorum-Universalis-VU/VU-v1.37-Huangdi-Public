@@ -1,0 +1,15 @@
+#TNA - TirnanGael
+government = monarchy
+add_government_reform = vu_irish_kingdom_reform
+government_rank = 8 #Kingdom
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = celtic_irish_culture
+add_accepted_culture = celtic_highland_scottish_culture
+add_accepted_culture = gallgaidheil
+#add_accepted_culture = manx
+capital = 373	# Dublin -Tara would actually be the best option, but there isn't a province for it. Located around the Dublin-Kildare border anyhow.
+
+#No real history, alternate history formable only

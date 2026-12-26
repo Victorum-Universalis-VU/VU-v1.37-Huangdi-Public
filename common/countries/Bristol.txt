@@ -1,0 +1,42 @@
+#BCC - Bristol
+graphical_culture = westerngfx
+
+color = { 120  30  45 }
+
+historical_idea_groups = {
+	trade_ideas
+	economic_ideas
+	administrative_ideas
+	maritime_ideas
+	influence_ideas
+	defensive_ideas
+	expansion_ideas
+	innovativeness_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"William #0" = 60 "John #0" = 50 "Robert #0" = 40 "Thomas #0" = 40 "Richard #0" = 30
+	"Henry #0" = 30 "Edward #0" = 20 "Walter #0" = 10 "Hugh #0" = 10 "Geoffrey #0" = 10
+	"Philip #0" = 10 "Roger #0" = 10 "Maurice #0" = 10 "Elizabeth #0" = -1 "Alice #0" = -1
+}
+
+leader_names = {
+	Canynges Shipward Sturmy Spicer Frome Yonge Cabot Thorne Jay Vyell
+}
+
+ship_names = {
+	Matthew Trinity "Mary Redcliffe" Gabriel Christopher "Mary and John" "Julian of Bristol" Bristol Avon Severn
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

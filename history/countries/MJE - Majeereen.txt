@@ -1,0 +1,21 @@
+#MJE - Majeereen
+government = monarchy
+add_government_reform = unlocked_islamic_sultanate_reform
+government_rank = 6 #Sultanate
+technology_group = east_african
+unit_type = sub_saharan
+religion = sunni
+primary_culture = somali
+capital = 2788 #Hafun
+religious_school = shafii_school
+
+#History by DM
+1444.1.1 = {
+	monarch = {
+		name= "Boqor"
+		dynasty = "Darod"
+		dip = 1
+		mil = 1
+		adm = 1
+	}
+}

@@ -1,0 +1,46 @@
+#4502 - Merta
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Merta"
+is_city = yes
+
+#Province Culture
+culture = rajput
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = zinc	# was livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Delhi Sultanate of Iltutmish (r. 1211-1236) - VU 2026-10-28)
+owner = DLH
+controller = DLH
+add_core = DLH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 7
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = NGA
+	controller = NGA
+	add_core = NGA
+	remove_core = DLH
+}

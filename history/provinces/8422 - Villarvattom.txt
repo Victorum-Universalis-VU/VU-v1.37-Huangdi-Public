@@ -1,0 +1,33 @@
+#8422 - Villarvattom
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Villarvattom"
+is_city = yes
+
+#Province Culture
+culture = malayalam
+
+#Province Religion
+religion = nestorian		#Live Christian community established by St. Thomas centuries ago
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VLV
+controller = VLV
+add_core = VLV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

@@ -1,0 +1,35 @@
+#4037 - Katsekera
+
+#Katsekera
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Katsekera"
+is_city = yes
+
+#Province Culture
+culture = nyasa
+
+#Province Religion
+religion = chiuta #Fetishism
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MRA
+controller = MRA
+add_core = MRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 4 
+base_production = 6

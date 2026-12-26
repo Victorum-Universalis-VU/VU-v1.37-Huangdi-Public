@@ -1,0 +1,33 @@
+#6522 - Olupitu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Katumbela"
+is_city = yes
+
+#Province Culture
+culture = ovimbundu
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = palm_oil
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MBE
+controller = MBE
+add_core = MBE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

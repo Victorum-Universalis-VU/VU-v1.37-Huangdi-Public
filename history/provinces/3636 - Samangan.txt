@@ -1,0 +1,41 @@
+#3636 - Samangan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Samangan"		#would later be known as Aybak
+is_city = yes
+
+#Province Culture
+culture = khorasani			#northern pashto
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = copper		#copper deposits around the town, could also be any type of silk road good
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = AFG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5
+base_manpower = 5
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

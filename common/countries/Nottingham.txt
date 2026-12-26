@@ -1,0 +1,43 @@
+#NTG - Nottingham
+#VU 2026-10-15 (Darth Modus): the shire of Nottingham under the King's sheriff (Sheriffdom reform).
+graphical_culture = westerngfx
+
+color = { 34  110  62 }
+
+historical_idea_groups = {
+	defensive_ideas
+	administrative_ideas
+	offensive_ideas
+	economic_ideas
+	quality_ideas
+	influence_ideas
+	trade_ideas
+	innovativeness_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"Philip #0" = 40 "Ralph #0" = 30 "William #0" = 40 "Robert #0" = 30 "Hugh #0" = 20
+	"Roger #0" = 20 "Walter #0" = 20 "Geoffrey #0" = 10 "Henry #0" = 20 "John #0" = 20
+	"Richard #0" = 20 "Thomas #0" = 10 "Matilda #0" = -1 "Isabel #0" = -1 "Joan #0" = -1
+}
+
+leader_names = {
+	Marc FitzNicholas Peverel Lexinton Briwerre Grey Lovetot Clifton Strelley Willoughby Markham Pierrepont Chaworth
+}
+
+ship_names = {
+	Trent "Saint Mary" "Saint Peter" "Saint Nicholas" Sherwood Nottingham Newark Southwell Retford Mansfield Clifton "Saint Wilfrid"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Trent Flotilla"
+}

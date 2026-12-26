@@ -1,0 +1,45 @@
+#1099 - Socotra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Suq"
+is_city = yes
+
+#Province Culture
+culture = soqotri 
+
+#Province Religion
+religion = coptic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SUQ
+controller = SUQ
+add_core = SUQ
+
+#Claimants
+add_core = MHR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MHR
+	controller = MHR
+	add_core = MHR
+}

@@ -1,0 +1,33 @@
+#5216 - Huye
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Huye"
+is_city = yes
+
+#Province Culture
+culture = rwandan
+
+#Province Religion
+religion = ggulu #Fetishism
+
+#Province Trade Goods
+trade_goods = zinc
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RWA
+controller = RWA
+add_core = RWA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

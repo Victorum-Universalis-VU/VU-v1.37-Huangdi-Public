@@ -1,0 +1,36 @@
+#1190 - Zumbo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Chikova"
+
+#Province Culture
+culture = shona
+
+#Province Religion
+religion = mhondoro
+
+#Province Trade Goods
+trade_goods = exotic_animals
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZIM
+controller = ZIM
+add_core = ZIM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1

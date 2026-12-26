@@ -1,0 +1,43 @@
+#7091 - Tolmino
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tolmino"
+is_city = yes
+
+#Province Culture
+culture = friulian_culture	#Appears borderline, but I think this is probably accurate enough
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron			#slovene wiki says one of the richest iron deposits in Europe. I'd take that with a grain of salt, but the TG seems justified
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AQU
+controller = AQU
+add_core = AQU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1433.1.1 = {
+	hre = no
+	owner = VEN
+	controller = VEN
+	add_core = VEN
+} 

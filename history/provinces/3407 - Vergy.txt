@@ -1,0 +1,38 @@
+#3407 - Vergy
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vergy"
+is_city = yes
+
+#Province Culture
+culture = burgundian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VGY
+controller = VGY
+add_core = VGY
+
+#Claimants
+add_core = FDB
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 5
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_16th = yes #Considered Impregnable at the time - Prussia

@@ -1,0 +1,37 @@
+spriteTypes = {
+	# Ming Agency (Sphinxy's China)
+	spriteType = {
+		name = "GFX_agency_first_button"
+		texturefile = "gfx/interface/government_mechanics/ming/mng_cabinet_debate.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_agency_second_button"
+		texturefile = "gfx/interface/government_mechanics/ming/mng_eunuch_whispers.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_agency_third_button"
+		texturefile = "gfx/interface/government_mechanics/ming/mng_inspect_production.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_agency_blue_background"
+		texturefile = "gfx/interface/government_mechanics/ming/ming_blue_background.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	
+	spriteType = {
+		name = "GFX_agency_blue_frame"
+		texturefile = "gfx/interface/government_mechanics/ming/mng_agency_bar_frame.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+}

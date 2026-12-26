@@ -1,0 +1,38 @@
+#3966 - Dersim
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dersim"
+is_city = yes
+
+#Province Culture
+culture = kurdish			#Mainly Kurds settled the area with some armenians living there before
+
+#Province Religion
+religion = shiite			#Alevi faith was common
+
+#Province Trade Goods
+trade_goods = livestock		#Generic farming region
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AKK controller = AKK add_core = AKK } # Aq Qoyunlu territorial lands - By San Felipe

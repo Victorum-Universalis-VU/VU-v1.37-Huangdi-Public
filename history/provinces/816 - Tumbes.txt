@@ -1,0 +1,38 @@
+#816 - Tumbes
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tumbes"
+is_city = yes
+
+#Province Culture
+culture = chimuan
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = potato
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CHM
+controller = CHM
+add_core = CHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

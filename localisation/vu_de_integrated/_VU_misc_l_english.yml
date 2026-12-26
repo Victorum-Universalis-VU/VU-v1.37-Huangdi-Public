@@ -1,0 +1,138 @@
+﻿#Used for anything that was forgotten, non-country-related locs, etc. Use sparingly.
+
+l_english:
+ #Tooltips:
+ HAS_NOT_USED_ALL_12_BUILDING_SLOTS: "Has at least §Y1§! unused building slot"
+ THIS_CAPITAL_IS_IN_EUROPE: "Has its capital on the continent §YEurope§!"
+ COUNTRY_IS_PRODUCTION_LEADER_OF_ANY_TRADE_GOOD: "§Y[This.GetName]§! is production leader of any trade good"
+
+ vu_playtester_feedback_requested: "§MPlaytester Note§! What is a good value for above? ^ "
+ 
+ 
+ CHANNEL_music_zzz_EE_music: "Europa Expanded Music"
+ thevoyage: "The Voyage - EUIV Main Theme"
+ 
+ #loc for decision to update missions
+ the_fix_title: "§YUpdate Missions§!"
+ the_fix_desc: "Click to reset your mission tree and to choose again between ME or VU/PDX missions. You can only click this twice."
+ the_fix_only_twice: "You can only click this twice"
+ vu_rename_title: "Restore Original Name"
+ vu_rename_desc: "If you wish to restore the original name of the country you are playing, click this button."
+
+ the_fix2_title: "§YUpdate Missions§!"
+ the_fix2_desc: "Click to reset your mission tree and to choose again between ME or VU/PDX missions. You can only click this once."
+ the_fix_only_once: "You can only click this once"
+
+ # ME custom loc:
+ string_vu_get_country_flag: "@[This.GetTag]"
+ vu_nothing: ""
+
+ vu_cb_20: "This §YCasus Belli§! lasts for §G20§! years."
+ vu_cb_15: "This §YCasus Belli§! lasts for §G15§! years."
+ vu_cb_10: "This §YCasus Belli§! lasts for §G10§! years."
+ vu_cb_25: "This §YCasus Belli§! lasts for §G25§! years."
+ vu_cb_30: "This §YCasus Belli§! lasts for §G30§! years."
+ vu_cb_5: "This §YCasus Belli§! lasts for §G5§! years."
+ vu_cb_40: "This §YCasus Belli§! lasts for §G40§! years."
+ 
+ vu_khalifah: "Claims the Title of Khalifa"
+ desc_vu_khalifah: ""
+ vu_devastated_army: "Devastated Army"
+ desc_vu_devastated_army: "Our army was overrun and shattered in the field. Reeling from the catastrophe, recruiting and maintaining regiments is far costlier until the realm recovers."
+ vu_if_caliphate_holder: "If Caliphate Holder (§Y[Root.VUGetCaliphateName]§!) is our §YRival§! or §YEnemy§!:"
+ vu_for_as_long_as_this_is_active: "For as long as the '§YEnforce Religious Unity§!' Modifier is active, converting provinces to §Y[Root.Religion.GetName]§! will push us §Y0.02§! towards §YLegalism§! for every point of §YDevelopment§! that we convert."
+ vu_if_we_own_410_no_cost: "If §Y[Root.GetName]§! or their non-sovereign subject holds §Y[410.GetName]§! then the §YAdministrative Cost§! of the Decision will be removed."
+ vu_denounced_sect_practices: "Denouncement of Sect Practices"
+ desc_vu_denounced_sect_practices: "Denounced Sect Practices"
+ vu_allowed_sect_practices: "Benign Neglect"
+ desc_vu_allowed_sect_practices: "Allowed Sect Practices"
+ vu_if_we_pick_benign_neglect: "Event Option for §MBenign Neglect§!:"
+ vu_if_we_pick_denouncement: "Event Option for §MDenouncement§!:"
+ vu_fed_gain_adm_power: "Gain §G[clan_province.vu_fed_clan_province_variable.GetValue]§! Administrative Power.\nThis is based on the §YDevelopment§! of §Y[clan_province.GetAreaName]§! Area."
+ vu_center_of_scholarly_dynamic_trigger: "If we have the '§YPatronage of Arts§!' Estate Privilege of the §YBurghers§!, the ducat cost of the §YDecision§! will be halved."
+ vu_venerate_wali_title: "£piety_text_icon£ Venerate a Wali"
+ vu_venerate_wali_desc: "Wali is a sufi saint. Venerating one of our recently perished sufi masters as a saint would have appease the population and woul push us further towards Mysticism."
+ vu_upkeep_of_holy_cities_cooldown: "Hidden modifier."
+ desc_vu_upkeep_of_holy_cities_cooldown: ""
+ 
+ vu_muslim_piety.2.a: "We are in need of educated scholars."
+ vu_muslim_piety.2.b: "One needs not be a legalist in order to be a scholar."
+ vu_muslim_piety.3.a: "Call on for support of other Sufi sects!"
+ vu_muslim_piety.4.a: "God is not just Good, the God is Great."
+ vu_this_is_enabled_by_harmony: "This event is available due to being between §Y-25.0§! towards Mysticism and §Y25.0§! towards Legalism."
+ vu_if_we_have_philosopher_advisor: "If we have a §YPhilosopher§! Advisor, the §YOption§! gain double the §YPiety§! impact."
+ vu_muslim_piety.6.a: "Why must we limit the Dhimmi?"
+ vu_no_more_dhimmi_requests: "For as long as §Y[Root.Monarch.GetName]§! remains in power, we will no longer get the '§YDhimmi Building Restrictions§!' event."
+ vu_muslim_piety.7.a: "What bribes? Give me some too!"
+ vu_muslim_piety.8.a: "Offer the Preachers our support."
+ vu_muslim_piety.10.a: "Reform the Tax Laws instead."
+ vu_muslim_piety.12.a: "Let us support those guilds."
+ vu_muslim_piety.13.a: "Perhaps we should abandon our ways and follow the Sufi Master."
+ vu_muslim_piety.14.a: "I sense an opportunity for an extra tax."
+ #vu_move_dev_towards_legalism: "Move §Y[new_province_development.GetValue].00§! towards Legalism"
+ #vu_move_dev_towards_mysticism: "Move §Y[new_province_development.GetValue].00§! towards Mysticism"
+ vu_muslim_piety.16.a: "Somehow, I don't feel impacted."
+
+ vu_Muslim_Events.1.t: "The Sect Practices"
+ vu_Muslim_Events.1.d: "Reports have come in of a sect in our lands whose followers visit the tombs of saints, sing and dance at their gatherings and, the ulema say, put their holy men above the law. The ulema want them denounced. Others at court say they do no harm and are best left alone."
+ vu_Muslim_Events.1.a: "Support the Ulema, denounce those practices."
+ vu_Muslim_Events.1.b: "Benign Neglect."
+ 
+ vu_ruler_favoring_sufis: "Favoring Sufis"
+ desc_vu_ruler_favoring_sufis: ""
+ 
+ vu_muslim_school_events.5.b: "More would flock to my banner naturally."
+ vu_muslim_school_events.7.c: "Let them join our court!"
+ vu_muslim_school_events.13.c: "Protests? Send in the military!"
+ vu_muslim_school_events.13.d: "Let us negotiate."
+ vu_muslim_school_events.14.c: "This seems more like an investment."
+ vu_muslim_school_events.14.d: "I couldn't care less. Tax them all, including the poor!"
+ vu_muslim_school_events.15.c: "Force the city dwellers to pay for it!"
+ vu_muslim_school_events.19.c: "Crack down on the corruption!"
+ vu_muslim_school_events.19.d: "Little do they know, my agents are on their way."
+ 
+ vu_distribute_development_muslim_schools_5: "Distribute §G5§! Base Production among our provinces."
+ vu_distribute_development_muslim_schools_4: "Distribute §G4§! Base Production among our provinces."
+ vu_distribute_development_muslim_schools_3: "Distribute §G3§! Base Production among our provinces."
+ 
+ vu_EST_crown_forced_us_to_pay: "Taxes for Holy Cities"
+ EST_turned_a_blind_eye: "Turned a Blind Way"
+ vu_EST_crackdown: "Crackdown on Corruption"
+ 
+ #vu_every_muslim_country: "Every country of §YMuslim§! Religious Group:"
+ #vu_promote_dhimmi_privilege: "Every country of §YMuslim§! Religious Group will see the '§YPromote Dhimmi Nobles§!' privilege §YLoyalty Equilibrium§! §RPenalty§! double."
+ vu_gain_less_corruption_if_we_have_2_stability_or_ruler_has_incorruptible_trait: "If we have at least §Y2§! Stability, we will gain §G-2.00§! Corruption instead."
+ vu_gain_less_corruption_if_we_have_2_stability_or_ruler_has_incorruptible_trait_2: "If we have at least §G2§! Stability, we will gain §G-4.00§! Corruption instead."
+ 
+ vu_Muslim_Events.2.t: "An Interest in Other Maddhabs"
+ vu_Muslim_Events.2.d: "Our scholars have been reading the works of the other schools of law. Each of the four great madhhabs has its own way of reading the Quran and the hadith, and our qadis argue that we could learn from them. Which school should we study?"
+ vu_Muslim_Events.2.aa: "There is only one right Maddhab, and it's ours!"
+ vu_Muslim_Events.2.a: "From Egypt, we shall explore the §YShafii§! Fiqh."
+ vu_Muslim_Events.2.b: "Let's read what the conservative §YHanbali§! think."
+ vu_Muslim_Events.2.c: "From the Maghreb, the §YMaliki§! surely have much to say."
+ vu_Muslim_Events.2.e: "The teachings of §YHanafi§! interest us."
+ vu_Muslim_Events.2.f: "The idea of Twelver Imams of §YJafari§! do sound interesting."
+ vu_Muslim_Events.2.g: "Only the §YZaidi§! recognize the correct line."
+ vu_Muslim_Events.2.h: "Let us adhere to the §YIsmaili§! beliefs."
+ 
+ vu_every_muslim_neighbor_country: "Every §YMuslim§! Neighbor Country:"
+ #vu_every_muslim_country: "Every §YMuslim§! Country:"
+ vu_every_province_not_muslim: "Every owned province that is not §YMuslim§! Religious Group:"
+ vu_mini_golden_age: "Mini Golden Age"
+ desc_vu_mini_golden_age: ""
+ 
+ vu_muslim_dlc.26.a: "Ignore him."
+ 
+ vu_golden_age_renewal_tt: "If we are in a §YGolden Age§!, extend it by §G50§! Years. If we have had §YGolden Age§! already, then §Yrestore§! it."
+ 
+ estate_privileges_and_agendas_events.3.vv: "Proposal of the Turkic Tribes"
+ estate_privileges_and_agendas_events.3.berbers: "Proposal of the Berber Tribes"
+ 
+ vu_HAS_RAZED_AT_LEAST_TT_PROVINCES: "[Root.num_of_provinces_razed_var.GetValue]"
+ vu_HAS_WON_AT_LEAST_TT_BATTLES: "[Root.num_of_battles_won_var.GetValue]"
+ vu_DEVELOPED_TAX_AT_LEAST_TT_PROVINCES: "[Root.num_of_adm_clicks.GetValue]"
+ vu_HAS_CONVERTED_AT_LEAST_TT_PROVINCES: "[Root.num_of_times_converted.GetValue]"
+ #vu_tim_defeated_tt_european_nations: "[Root.vu_tim_europe_victory.GetValue]"
+ #vu_tim_conquered_tt_provinces: "[Root.METimConquestHorde.GetValue]"
+ #vu_tim_razed_tt_arabian_provinces: "[Root.METimArabianProvincesRazed.GetValue]"
+ vu_has_developed_at_least_TT_provinces: "[Root.num_of_times_developed.GetValue]"

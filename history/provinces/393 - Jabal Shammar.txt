@@ -1,0 +1,38 @@
+#393 - Jabal Shammar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ha'il"
+is_city = yes
+
+#Province Culture
+culture = bedouin_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dates
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SHM
+controller = SHM
+add_core = SHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 1 
+
+# 1215 local representation, not a claim of fixed historical borders.
+1215.5.3 = { owner = X7G controller = X7G add_core = X7G remove_core = SHM }
+
+1444.11.11 = { owner = SHM controller = SHM remove_core = X7G add_core = SHM } # Restore the existing 1444 setup.

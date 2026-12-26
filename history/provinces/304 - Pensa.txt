@@ -1,0 +1,50 @@
+#304 - Pensa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Atemar"
+is_city = yes
+
+#Province Culture
+culture = vu_erzya
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool  
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ERZ
+controller = ERZ
+add_core = ERZ
+
+#Claimants
+add_core = MOK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 3 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = KAZ
+	controller = KAZ
+	add_core = KAZ
+	remove_core = ERZ
+	culture = vu_mordvinic
+} # VU revert to 1444 - DM

@@ -1,0 +1,41 @@
+#2066 - Nagaur
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nagaur"
+is_city = yes
+
+#Province Culture
+culture = rajput
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = saffron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Delhi Sultanate of Iltutmish (r. 1211-1236) - VU 2026-10-28)
+owner = DLH
+controller = DLH
+add_core = DLH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = NGA
+	controller = NGA
+	add_core = NGA
+	remove_core = DLH
+}

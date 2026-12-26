@@ -1,0 +1,267 @@
+﻿l_english:
+ #Missing ME country event option text - added by VU 1.37
+
+ #Hussite Events
+ imperial_hussite.1.a: "Continue."
+ imperial_hussite.2.t: "Hussite Unrest"
+ imperial_hussite.2.d: "The Hussite movement continues to stir unrest across the lands of the Empire. The question of how to respond to this challenge to the established faith can no longer be deferred."
+ imperial_hussite.2.a: "Maintain our position."
+ imperial_hussite.2.b: "Seek a compromise."
+ imperial_hussite.2.c: "Crush them utterly."
+
+ #VU Americas Events
+ vu_murica_events.16.a: "Continue."
+ vu_murica_events.20.a: "Continue."
+ vu_murica_events.210.a: "Continue."
+
+ #ME Austria Events
+ vu_Austria_Events.4.t: "Affairs of State"
+ vu_Austria_Events.4.d: "A matter of considerable importance has arisen in the Austrian lands that demands our immediate attention."
+ vu_Austria_Events.4.a: "Continue."
+ vu_Austria_Events.8.b: "Continue."
+ vu_Austria_Events.28.b: "Continue."
+ vu_Austria_Events.31.t: "An Austrian Opportunity"
+ vu_Austria_Events.31.d: "Circumstances in the Austrian lands have presented us with an important opportunity that we must not squander."
+ vu_Austria_Events.31.a: "Continue."
+ vu_Austria_Events.39.a: "Continue."
+ vu_Austria_Events.42.a: "Continue."
+ vu_Austria_Events.43.a: "Continue."
+ vu_Austria_Events.44.c: "Continue."
+ vu_Austria_Events.45.a: "Continue."
+ vu_Austria_Events.53.a: "Continue."
+ vu_Austria_Events.54.a: "Continue."
+ vu_Austria_Events.62.a: "Continue."
+ vu_Austria_Events.63.a: "Continue."
+ vu_Austria_Events.64.a: "Continue."
+ vu_Austria_Events.66.a: "Continue."
+ vu_Austria_Events.67.t: "The Imperial Court"
+ vu_Austria_Events.67.d: "Affairs at the imperial court have brought an important matter to our attention."
+ vu_Austria_Events.67.a: "Continue."
+ vu_Austria_Events.71.t: "A Habsburg Moment"
+ vu_Austria_Events.71.d: "An opportunity has arisen that could further strengthen the position of the House of Habsburg."
+ vu_Austria_Events.71.a: "Continue."
+ vu_habsburg_splendor_gain: "Habsburg Splendour"
+
+ #ME Avaria Events
+ vu_Avaria_Events1.EVTOPT1: "Continue."
+
+ #ME Barbary Pirates Events
+ vu_Barbary_Pirates_Events.3.a: "Continue."
+
+ #ME Bavaria Events
+ vu_Bavaria_Events1.EVTOPT1: "Continue."
+ vu_Bavaria_Events19.EVTOPT1: "Continue."
+
+ #ME Canada Events
+ vu_Canada_Events.100.OPT1: "Continue."
+ vu_Canada_Events.200.OPT1: "Continue."
+ vu_Canada_Events.300.OPT1: "Continue."
+ vu_Canada_Events.400.OPT1: "Continue."
+
+ #ME Cilli Events
+ vu_Cilli_Events.14.T: "A Matter of Cilli"
+ vu_Cilli_Events.14.D: "An important matter has arisen in the County of Cilli that demands our consideration."
+ vu_Cilli_Events.14.OPT1: "Continue."
+
+ #ME Cordoba Events
+ vu_Cordoba_Events.1.t: "Córdoba's Future"
+ vu_Cordoba_Events.1.d: "The fate of Córdoba and its proud Andalusian heritage hangs in the balance. A decision must be made."
+ vu_Cordoba_Events.1.a: "Continue."
+
+ #ME Daimyo Events
+ vu_Daimyo_Events.13.b: "Continue."
+ vu_Daimyo_Events.13.c: "Continue."
+
+ #ME Ducal Prussia Events
+ vu_Ducal_Prussia_Events.5.c: "Continue."
+
+ #ME England Events
+ vu_England_Events.6.a: "Continue."
+ vu_England_Events.8.t: "A Matter of English Policy"
+ vu_England_Events.8.d: "An important decision regarding English policy and its consequences for the realm must now be made."
+ vu_England_Events.8.a: "So be it."
+ vu_England_Events.8.b: "We shall not."
+
+ #ME France Events
+ vu_France_Events.59: "Continue."
+
+ #ME Franconia Events
+ vu_Franconia_Events.5.t: "A Franconian Dispute"
+ vu_Franconia_Events.5.d: "An important dispute in Franconia has flared up and requires a firm resolution from our court."
+ vu_Franconia_Events.5.a: "Continue."
+ vu_Franconia_Events.5.b: "Refuse."
+
+ #ME Gazikumukh Events
+ vu_Gazikimukh_Events.1.a: "Continue."
+ vu_Gazikumukh_Event.1.b: "Continue."
+
+ #ME Golden Horde Events
+ vu_Golden_Horde_Events.EVTNAME1: "Stirrings on the Steppe"
+ vu_Golden_Horde_Events.EVTDESC1: "The vast steppes of the Golden Horde have seen new movements of power and shifting allegiances that demand our attention."
+ vu_Golden_Horde_Events1.EVTOPT1: "Continue."
+ vu_Golden_Horde_Events1.EVTOPT2: "Refuse."
+ vu_Golden_Horde_Events1.EVTOPT3: "Proceed with caution."
+
+ #ME HRE Events
+ vu_HRE_CB_Events.1.OPT1: "Continue."
+
+ #ME Hesse Events
+ vu_Hesse_Events.6.a: "Continue."
+
+ #ME Hungary Events
+ vu_Hungary_Events.3_o1: "Continue."
+ vu_Hungary_Events.4_o1: "Continue."
+ vu_HUN_event7_o1: "Continue."
+ vu_HUN_event7_o2: "Refuse."
+
+ #ME ITA CB Events
+ vu_ITA_CB_Events.1.OPT1: "Continue."
+
+ #ME Inca Events
+ vu_Inca_Events.EVTOPT1: "Continue."
+
+ #ME Java Events
+ vu_Java_Events.2.t: "A Javanese Dilemma"
+ vu_Java_Events.2.d: "An important development in the Javanese lands demands our attention and a clear response."
+ vu_Java_Events.2.a: "Continue."
+
+ #ME Korea Events
+ vu_Korea_Events.100.a: "Continue."
+
+ #ME Lombardy-Venetia Events
+ vu_Lombardy_Venetia_Events.1.T: "The Lombard Question"
+ vu_Lombardy_Venetia_Events.1.D: "The governance of Lombardy and its relationship with the surrounding powers requires a decisive resolution."
+ vu_Lombardy_Venetia_Events.1.OPT1: "Continue."
+ vu_Lombardy_Venetia_Events.1.OPT2: "Refuse."
+ vu_Lombardy_Venetia_Events.2.T: "Venetian Relations"
+ vu_Lombardy_Venetia_Events.2.D: "The complex relationship between Lombardy and Venice has reached a point where it must be addressed directly."
+ vu_Lombardy_Venetia_Events.2.OPT1: "Continue."
+ vu_Lombardy_Venetia_Events.2.OPT2: "Refuse."
+ vu_Lombardy_Venetia_Events.2.OPT3: "Proceed with caution."
+ vu_Lombardy_Venetia_Events.2.OPT4: "A different approach."
+
+ #ME Hansa Events
+ vu_Hansa_Events.14.a: "Continue."
+ vu_Hansa_Events.18.a: "Continue."
+
+ #ME Mainz Events
+ vu_Mainz_Events.1.a: "Continue."
+ vu_Mainz_Events.5.a: "Continue."
+
+ #ME Majapahit Events
+ vu_Majapahit_Events.15.a: "Continue."
+
+ #ME Malaya Events
+ vu_Malaya_Events.55.a: "Continue."
+ vu_Malaya_Events.66.f: "Continue."
+ vu_Malaya_Events.80.a: "Continue."
+ vu_Malaya_Events.85.t: "A Malay Turning Point"
+ vu_Malaya_Events.85.d: "An important development in the Malay world has reached a critical juncture."
+
+ #ME Monuments Events
+ vu_monuments_hre.1.a: "Continue."
+ vu_monuments_hre.2.a: "Continue."
+
+ #ME Morocco Events
+ vu_Morocco_Events.4.b: "Continue."
+
+ #ME Nagpur Events
+ vu_Nagpur_Events.2.i: "Continue."
+
+ #ME Nitra Events
+ vu_nitra.2.a: "Continue."
+ vu_nitra.7.a: "Continue."
+ vu_nitra.8.a: "Continue."
+
+ #ME Nuremberg Events
+ vu_Nuremberg_Events.1.a: "Continue."
+
+ #ME Orang Laut Events
+ vu_Orang_Laut_Events.1.a: "Continue."
+
+ #ME Pasai-Aceh Events
+ vu_Pasai_Aceh_Events.2.t: "Pasai and Aceh"
+ vu_Pasai_Aceh_Events.2.d: "Relations between the ports of Pasai and Aceh have come to a head, demanding a decisive response from our court."
+ vu_Pasai_Aceh_Events.2.a: "Continue."
+ vu_Pasai_Aceh_Events.2.b: "Refuse."
+
+ #ME Persia Events
+ vu_Persia_Events.16.T: "Persian Affairs"
+ vu_Persia_Events.16.D: "Important matters in the Persian realm demand our immediate attention."
+ vu_Persia_Events.16.OPT1: "Continue."
+ vu_Persia_Events.16.OPT2: "Refuse."
+
+ #ME Poland Events
+ vu_Poland_Events.25.a: "Continue."
+ vu_Poland_Events.35.a: "Continue."
+
+ #ME Republics Reforms Events
+ vu_Republics_Reforms_Events.1.OPT1: "Continue."
+ vu_Republics_Reforms_Events.2.OPT1: "Continue."
+
+ #Estate Industrial Events
+ estate_industrial_events.4.a: "Continue."
+ estate_industrial_events.5.a: "Continue."
+
+ #ME Rome Events
+ vu_Rome_Events.1.a: "Continue."
+ vu_Rome_Events.2.a: "Continue."
+ vu_Rome_Events.3.a: "Continue."
+
+ #ME Sardinia-Piedmont Events
+ vu_Sardinia_Piedmont_Events.1.OPT1: "Continue."
+ vu_Sardinia_Piedmont_Events.1.OPT2: "Refuse."
+
+ #ME Savoy Events
+ vu_Savoy_Events.5.OPT1: "Continue."
+
+ #ME Sulawesi Events
+ vu_Sulawesi_Events.2.t: "Sulawesi Crossroads"
+ vu_Sulawesi_Events.2.d: "Affairs in Sulawesi have reached a decisive moment."
+ vu_Sulawesi_Events.2.a: "Continue."
+ vu_Sulawesi_Events.2.b: "Refuse."
+ vu_Sulawesi_Events.5.f: "Continue."
+
+ #ME Sweden Events
+ vu_Sweden_Events4.EVTOPT1: "Continue."
+
+ #ME Tribal Federation Events
+ vu_tribal_federation_events.1.t: "Tribal Federation"
+ vu_tribal_federation_events.1.d: "The tribal federation faces an important moment that will determine the direction of its future development."
+ vu_tribal_federation_events.1.a: "Continue."
+
+ #Misc VU Americas Flavor Events
+ vu_murica_flavor_event.18.t: "Americas Event"
+ vu_murica_flavor_event.18.d: "An event of note has unfolded in the Americas."
+ vu_murica_flavor_event.18.a: "Continue."
+ vu_murica_flavor_event.20.t: "Americas Event"
+ vu_murica_flavor_event.20.d: "A development of consequence has emerged in the Americas."
+ vu_murica_flavor_event.20.a: "Continue."
+ vu_murica_flavor_event.22.t: "Americas Event"
+ vu_murica_flavor_event.22.d: "The Americas continue to provide unexpected developments."
+ vu_murica_flavor_event.22.a: "Continue."
+
+ #VU Americas Hidden Events
+ vu_murica_hidden_events.1.a: "Continue."
+ vu_murica_hidden_events.2.a: "Continue."
+ vu_murica_hidden_events.3.a: "Continue."
+ vu_murica_hidden_events.4.a: "Continue."
+ vu_murica_hidden_events.42.a: "Continue."
+ vu_murica_hidden_events.5.a: "Continue."
+ vu_murica_hidden_events.6.a: "Continue."
+ vu_murica_hidden_events.7.a: "Continue."
+ vu_murica_hidden_events.8.a: "Continue."
+ vu_murica_hidden_events.9.a: "Continue."
+ vu_murica_hidden_events.10.a: "Continue."
+ vu_murica_hidden_events.11.a: "Continue."
+ vu_murica_hidden_events.12.a: "Continue."
+ vu_murica_hidden_events.13.a: "Continue."
+ vu_murica_hidden_events.14.a: "Continue."
+
+ #Miscellaneous event options
+ pirates.26.a: "So be it."
+ flavor_sco.EVTOPTB9: "For Scotland!"
+ THIS_OPTION_IS_AVAILABLE_BECAUSE: "This option is available because:"
+ muscovy_city_artillery_title: "City Artillery"
+
+ desc_vu_habsburg_splendor_gain: "The Habsburgs have accumulated great splendour through their Italian entanglements, gaining prestige at court and abroad."

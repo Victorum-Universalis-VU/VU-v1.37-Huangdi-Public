@@ -1,0 +1,75 @@
+#KSP - Kispoko
+#Were primarily a warrior/militaristic sept
+government = native
+add_government_reform = native_basic_reform
+government_rank = 1
+
+technology_group = north_american
+unit_type = north_american
+
+primary_culture = shawnee
+religion = totemism
+capital = 2526
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR KISPOKO
+#==========================================================
+1215.5.3 = {
+    add_government_reform = kispoko_sept_militaristic_native_chiefdom_reform #native_chiefdom_reform
+
+    # Intercepting regional blood ties and defensive pacts using correct tags
+    historical_friend = CLG # Chalahgawtha
+    historical_friend = HWK # Hathawekela
+
+    historical_rival = IRO # Iroquois Confederacy
+    historical_rival = CHE # Cherokee
+
+    # High Chieftain Era
+    monarch = {
+        name = "Puckshinwah"
+        monarch_name = "Puckshinwah I"
+        dynasty = "Kispoko"
+        birth_date = 1180.1.1
+        adm = 2
+        dip = 3
+        mil = 5
+    }
+    heir = {
+        name = "Chiksika"
+        monarch_name = "Chiksika I"
+        dynasty = "Kispoko"
+        birth_date = 1202.4.15
+        claim = 100
+        adm = 3
+        dip = 2
+        mil = 5
+    }
+}
+
+1444.1.1 = {
+    historical_friend = CLG
+    historical_friend = HWK
+    historical_rival = IRO
+    historical_rival = CHE
+
+    # Renaissance / Campaign Start Era
+    monarch = {
+        name = "Catecahassa"
+        monarch_name = "Catecahassa I"
+        dynasty = "Kispoko"
+        birth_date = 1410.1.1
+        adm = 3
+        dip = 3
+        mil = 5
+    }
+    heir = {
+        name = "Tecumseh"
+        monarch_name = "Tecumseh I"
+        dynasty = "Kispoko"
+        birth_date = 1432.3.10
+        claim = 100
+        adm = 4
+        dip = 4
+        mil = 6
+    }
+}

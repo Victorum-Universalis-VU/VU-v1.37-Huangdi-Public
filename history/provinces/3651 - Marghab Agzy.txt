@@ -1,0 +1,41 @@
+#3651 - Marghab Agzy (Marghab river mouth)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Khurmuzfarre"
+is_city = yes
+
+#Province Culture
+culture = turkmeni		#Probably; likely was still populated by iranian cultures in 1444
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = KHI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1409.5.13 = { owner = TRS controller = TRS add_core = TRS }

@@ -1,0 +1,76 @@
+#BR6 - Bergerac
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+technology_group = french_tech_group
+unit_type = western
+primary_culture = gascon
+religion = catholic
+capital = 7930	#Bergerac
+
+#History by DM
+1215.5.3 = {
+    # 1215 Alignment: Historically a subject county under the Duchy of Gascony / English Crown
+    # Using 'vu_eue_county_reform' (Subject) as specified in your top default header
+    historical_rival = PRE # County of Périgord / Encroaching northern competitor for regional hegemony
+    historical_rival = LMR # County of La Marche / Competitive northeastern border rival
+    historical_friend = ENG # Kingdom of England / Plantagenet sovereign overlord anchoring Gascon liberties
+
+    monarch = {
+        name = "Gerald V"
+        dynasty = "de Armagnac"
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    heir = {
+        name = "Pierre-Gerald"
+        birth_date = 1203.1.1
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+    leader = {
+        name = "Dordogne River Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 Alignment: Retains 'vu_eue_county_reform' and Rank 4 as an English subject bastion in Aquitaine
+    historical_rival = PRE # County of Périgord / Continuous territorial and custom friction
+    historical_friend = ENG # Kingdom of England / Direct alignment with the English crown forces
+
+    monarch = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "Beaufort"
+        birth_date = 1404.3.25
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Henry"
+        monarch_name = "Henry I"
+        dynasty = "Beaufort"
+        birth_date = 1436.1.26
+        death_date = 1464.5.15
+        claim = 95
+        adm = 2
+        dip = 3
+        mil = 5
+    }
+    leader = {
+        name = "John Beaufort"
+        type = general
+        manuever = 3
+        fire = 2
+        shock = 4
+        siege = 3
+    }
+}

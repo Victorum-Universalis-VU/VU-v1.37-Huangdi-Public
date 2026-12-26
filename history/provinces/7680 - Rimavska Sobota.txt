@@ -1,0 +1,37 @@
+#7680 - Rimavská Sobota
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rimavská Sobota"
+is_city = yes
+
+#Province Culture
+culture = slovak
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lead	# was gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN  
+add_core = HUN
+
+#Claimants
+add_core = SLO
+add_core = UHU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2 

@@ -1,0 +1,42 @@
+#1843 - Kozuke
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nitta"
+is_city = yes
+
+#Province Culture
+culture = kanto 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = books #Kzuke played a role in philosophy and scholarship. - SF
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Nitta estate (Kawachi Genji, Nitta Yoshishige line) - VU 2026-10-28)
+owner = NTA
+controller = NTA
+add_core = NTA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	capital = "Mayabashi"
+	owner = UES
+	controller = UES
+	add_core = UES
+	remove_core = NTA
+}

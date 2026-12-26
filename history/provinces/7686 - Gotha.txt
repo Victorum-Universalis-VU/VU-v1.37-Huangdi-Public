@@ -1,0 +1,46 @@
+#7686 - Gotha
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gotha"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MEI
+controller = MEI
+add_core = MEI
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = THU controller = THU add_core = THU } # Gotha under Landgrave Hermann I.
+1444.11.11 = {
+	owner = THU
+	controller =THU
+	add_core = THU
+}

@@ -1,0 +1,48 @@
+#IPS - Ipswich (Commercial Borough / Merchant Port of Gippeswic)
+government = republic
+add_government_reform = vu_rep_borough_reform
+government_rank = 4 #County Corporate
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was east_anglian (accents are province modifiers now)
+capital = 3028 #Ipswich (Suffolk)
+
+#History by DM
+1215.5.3 = {
+	historical_friend = ENG #Kingdom of England - royal charter grantor (Ipswich chartered by King John, 1200)
+
+	#Ruler: chief portman/bailiff of the borough of Ipswich
+	monarch = {
+		name = "John"
+		monarch_name = "John I"
+		dynasty = "Goodwin"
+		birth_date = 1170.1.1
+		adm = 4 #Steward of the Orwell wool & cloth trade
+		dip = 3
+		mil = 2
+	}
+	#Consort: mechanical null for the oligarchic merchant-borough block
+	queen = {
+		country_of_origin = IPS
+		name = "Agnes"
+		dynasty = "Merchant Guild"
+		birth_date = 1180.1.1
+		death_date = 1240.1.1
+		female = yes
+		adm = 2
+		dip = 2
+		mil = 1
+	}
+	heir = {
+		name = "William"
+		monarch_name = "William I"
+		dynasty = "Portman"
+		birth_date = 1195.1.1
+		death_date = 1250.1.1
+		claim = 100
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}

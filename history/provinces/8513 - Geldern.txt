@@ -1,0 +1,39 @@
+#8513 - Geldern
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mönchengladbach"
+is_city = yes
+
+#Province Culture
+culture = ger_limburgish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEL
+controller = GEL
+add_core = GEL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+#Documented 1270 AD
+1444.11.11 = { owner = GEL controller = GEL add_core = GEL }

@@ -1,0 +1,54 @@
+#2698 - Pangasinan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Binalatongan"
+is_city = yes
+
+#Province Culture
+culture = pangasinense
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = sake
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PGS
+controller = PGS
+add_core = PGS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 1
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+	add_permanent_province_modifier = {
+        name = chinese_minorities
+        duration = -1
+    }
+}

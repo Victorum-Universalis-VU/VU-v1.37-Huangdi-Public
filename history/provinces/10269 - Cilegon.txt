@@ -1,0 +1,49 @@
+#10269 - Cilegon (split from 624, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cilegon"
+is_city = yes
+
+#Province Culture
+culture = bantenese
+
+#Province Religion
+religion = hinduism #VU 2026-10-28: 1215 religion (1444: sunni)
+
+#Province Trade Goods
+trade_goods = incense
+
+#Default
+owner = SUN
+controller = SUN
+add_core = SUN
+
+#Claimants
+add_core = BAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Natural Wonders
+
+#Special Modifiers
+
+# ===== 1444 START (VU 2026-10-28: religions of maritime South-East Asia in 1215 - Islam arrives later) =====
+1444.11.11 = {
+	culture = bantenese
+	religion = mahayana
+	religion = sunni
+}

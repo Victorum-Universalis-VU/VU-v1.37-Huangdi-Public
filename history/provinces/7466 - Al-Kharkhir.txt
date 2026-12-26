@@ -1,0 +1,42 @@
+#7466 - Al-Kharkhir
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Al-Kharkhir"
+is_city = yes
+
+#Province Culture
+culture = yemeni_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = incense
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MHR
+controller = MHR
+add_core = MHR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1 
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = HDR 
+	controller = HDR 
+	add_core = HDR 
+} # Hadramut territorial lands - By San Felipe

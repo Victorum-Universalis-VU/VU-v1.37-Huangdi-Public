@@ -1,0 +1,33 @@
+# 10005 - PROV10005
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 6872; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+culture = wu
+religion = taoism
+capital = "Yixing"
+trade_goods = lacquerware
+hre = no
+base_tax = 12
+base_production = 12
+base_manpower = 8
+is_city = yes
+
+#1444.1.1 = { discovered_by = chinese }
+#discovered_by = chinese_tech_group
+
+1645.6.14 = {
+	owner = QNG
+	controller = QNG
+	add_core = QNG
+}
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	add_core = WUU
+	remove_core = SNG
+	culture = taihu
+} # VU revert to 1444 (Sphinxy China)

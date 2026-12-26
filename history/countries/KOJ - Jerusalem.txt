@@ -1,0 +1,38 @@
+#KOJ - Jerusalem
+government = monarchy
+add_government_reform = vu_unlocked_christian_crusader_kingdom_reform
+government_rank = 8 #Kingdom - the Kingdom of Jerusalem
+primary_culture = cosmopolitan_french
+religion = catholic
+#technology_group = eastern
+technology_group = french_tech_group
+capital = 379	# Jerusalem
+
+#History by DM
+1215.5.3 = {
+	capital = 1855 #Acre
+	monarch = {
+		name = "John"
+		#monarch_name = "John of Brienne"
+		dynasty = "de Brienne"
+		birth_date = 1170.1.1
+		death_date = 1237.3.23
+		adm = 2
+		dip = 3
+		mil = 4
+	}
+	heir = {
+		name = "Isabella"
+		monarch_name = "Isabella II"
+		dynasty = "de Brienne"
+		birth_date = 1212.1.1
+		death_date = 1228.4.25
+		claim = 95
+		adm = 1
+		dip = 2
+		mil = 1
+		female = yes
+	}
+	# John of Brienne, King of Jerusalem 1210-1225 (regent for his daughter Isabella II)
+	# His wife Queen Maria I died in 1212; he ruled in right of his daughter
+}

@@ -1,0 +1,36 @@
+#8595 - Semantan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kuala Semantan"
+is_city = yes
+
+#Province Culture
+culture = semelaic
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = tin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PAH
+controller = PAH
+add_core = PAH
+
+#Claimants
+add_core = JOH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

@@ -1,0 +1,33 @@
+#6557 - Kwango
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kwango"
+is_city = yes
+
+#Province Culture
+culture = mbangala
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KSJ
+controller = KSJ
+add_core = KSJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

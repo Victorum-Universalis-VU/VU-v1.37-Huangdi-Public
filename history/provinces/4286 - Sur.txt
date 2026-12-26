@@ -1,0 +1,38 @@
+#4286 - Sur
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Al Fugaira"
+is_city = yes
+
+#Province Culture
+culture = gulf_arabic
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = dates
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ORM
+controller = ORM
+add_core = ORM
+
+#Claimants
+add_core = ALH
+add_core = OMA
+add_core = SHR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 

@@ -1,0 +1,54 @@
+#3125 - Worthing
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Worthing"
+is_city = yes
+
+#Province Culture
+culture = english #VU 2026-10-29: was wessexian - accents are province modifiers now
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ADL
+controller = ADL
+add_core = ADL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = rich_black_soil
+    duration = -1
+}
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+#VU: Earldom of Sussex core (formed in the 1230s)
+1230.1.1 = { add_core = SSX }
+1444.11.11 = { owner = ENG controller = ENG add_core = ENG } #Bishopric of Chichester: core only in 1215 until it gets its own province (future task). ADL (Arundel) keeps Sussex.
+
+#VU 2026-10-29: accent (Wessex)
+add_permanent_province_modifier = {
+	name = vu_accent_wessexian
+	duration = -1
+}

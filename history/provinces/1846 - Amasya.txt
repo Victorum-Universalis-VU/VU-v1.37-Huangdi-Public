@@ -1,0 +1,39 @@
+#1846 - Amasya
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bayramli"
+is_city = yes
+
+#Province Culture
+culture = pontic_greek		#Coastline still dominated by Greeks
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = naval_supplies			#famous for hazelnuts, timber, and orchards
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CIK
+controller = CIK			#Very ambigious, 3 different sources all give different owners at this point. One says it was still under Empire of Trebizond, one says Turks had gotten control of the region by now, and other says region still under Canik.... Indirect sources 'suggest' this region was either extremely autonomous 
+add_core = CIK			#or independant from the Ottomans, and 'suggest' majority population was muslim Turks. Everyone does seem to seem to agree it was definitely under the Ottomans by the fall of Trebizond against Mehmed II in 1475
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = TRE controller = TRE add_core = TRE } # Trebizond territorial lands - By San Felipe
+1444.11.11 = { owner = CIK controller = CIK add_core = CIK } # Bafran territorial lands - By San Felipe

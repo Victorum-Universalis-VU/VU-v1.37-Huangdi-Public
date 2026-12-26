@@ -1,0 +1,26 @@
+# 9415 - PROV9415
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4424; reverts to Sphinxy's 1444 data below.
+
+owner = HYS
+controller = HYS
+add_core = HYS
+add_core = YOR
+culture = telegu
+religion = hinduism
+capital = ""
+trade_goods = fruit
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+is_city = yes
+
+1444.11.11 = {
+	add_core = RCR
+	add_core = VIJ
+	remove_core = HYS
+	remove_core = YOR
+	owner = VIJ
+	controller = VIJ
+	remove_core = RCR	# VU 2026-12: 1444 owner fix (Vijayanagara land in 1444)
+} # VU revert to 1444 (Sphinxy China)

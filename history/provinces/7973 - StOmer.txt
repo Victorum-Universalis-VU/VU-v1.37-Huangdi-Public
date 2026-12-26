@@ -1,0 +1,42 @@
+#7973 - StOmer
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "St. Omer"
+is_city = yes
+
+#Province Culture
+culture = ger_flemish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SPO
+controller = SPO
+add_core = SPO
+
+#Claimants
+add_core = ATS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = FLA controller = FLA add_core = FLA } # County of Flanders - By San Felipe
+1444.11.11 = { owner = SPO controller = SPO add_core = SPO } # Duchy of Saint Pol territorial lands - By San Felipe

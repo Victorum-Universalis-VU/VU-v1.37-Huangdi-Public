@@ -1,0 +1,47 @@
+#3314 - Qakh
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zaqatala"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = tsakhur
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = SHE
+add_core = TSK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 3 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = SHE 
+	controller = SHE 
+	add_core = SHE 
+	add_local_autonomy = 60 
+}

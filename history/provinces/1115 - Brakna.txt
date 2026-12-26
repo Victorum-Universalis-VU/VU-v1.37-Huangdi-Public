@@ -1,0 +1,33 @@
+#1115 - Brakna
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Aligh"
+
+#Province Culture
+culture = fulani
+
+#Province Religion
+religion = doondari #Fetishism
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JOL
+controller = JOL
+add_core = JOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2
+base_tax = 2 
+base_production = 2

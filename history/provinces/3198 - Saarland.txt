@@ -1,0 +1,38 @@
+#3198 - Saarland
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Saarbrücken"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SAA
+controller = SAA
+add_core = SAA
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 6			#Minor province, compared to its many lofty neighbours, but still a rich region of the France-Germany border
+base_manpower = 4 
+
+#Resources
+latent_trade_goods = {
+	coal
+}

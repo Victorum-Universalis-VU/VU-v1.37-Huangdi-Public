@@ -1,0 +1,48 @@
+#PND - Pandya
+#VU 2026-10-28 - India 1215 tag.
+
+graphical_culture = indiangfx
+
+color = { 40 120 150 }
+revolutionary_colors = { 0 13 0 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	administrative_ideas
+	religious_ideas
+	diplomatic_ideas
+	quality_ideas
+	trade_ideas
+	naval_ideas
+}
+
+historical_units = {
+	indian_footsoldier
+	indian_archers
+	indian_arquebusier
+	sikh_hit_and_run
+	indian_rifle
+	tipu_sultan_rocket
+}
+
+monarch_names = {
+	"Kulasekhara #0" = 40
+	"Sundara #0" = 40
+	"Vira #0" = 40
+	"Vikrama #0" = 20
+	"Parakrama #0" = 20
+	"Maravarman #0" = 20
+	"Jatavarman #0" = 20
+	"Srivallabha #0" = 20
+	"Rajasimha #0" = 20
+	"Varaguna #0" = 20
+}
+
+leader_names = {
+	Pandya Tennavan Maran Vira Sundara Kulasekhara Vikrama Parakrama Srivallabha Rajasimha Varaguna Kadungon Sendan Nedunjadaiyan Arikesari Kochadaiyan Seliyan Valudi Marayan Pallavarayan
+}
+
+ship_names = {
+	"Ganga" "Yamuna" "Narmada" "Godavari" "Krishna" "Kaveri" "Tapti" "Mahanadi" "Lakshmi" "Saraswati" "Durga" "Garuda" "Varuna" "Indra" "Surya" "Chandra" "Vishnu" "Shiva" "Kumari" "Nandi"
+}

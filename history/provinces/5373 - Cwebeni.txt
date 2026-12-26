@@ -1,0 +1,46 @@
+#5373 - Cwebeni
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cwebeni"
+is_city = yes
+
+#Province Culture
+culture = zulu
+
+#Province Religion
+religion = amadlozi
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZUL
+controller = ZUL
+add_core = ZUL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 1 
+base_tax = 1
+base_production = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = tugela_estuary_modifier
+	duration = -1
+}
+
+# 1215 local representation, not a claim of fixed historical borders.
+1215.5.3 = { owner = X7S controller = X7S add_core = X7S remove_core = ZUL }
+
+1444.11.11 = { owner = ZUL controller = ZUL remove_core = X7S add_core = ZUL } # Restore the existing 1444 setup.

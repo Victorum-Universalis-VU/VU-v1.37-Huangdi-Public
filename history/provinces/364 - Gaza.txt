@@ -1,0 +1,41 @@
+#364 - Gaza
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Arish"			#Largest city in Sinai today, but was it even founded by this time... I may have to redo provinces here and remove it at some point
+is_city = yes
+
+#Province Culture
+culture = al_misr_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = saffron		#Poor coastal desert, but had to put saffron somewhere.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AYY                 #Ayyubid Sultanate under al-Adil; Sinai/Gaza corridor firmly under Ayyubid control.
+controller = AYY
+add_core = AYY
+
+#Claimants
+add_core = PLE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MAM controller = MAM add_core = MAM }

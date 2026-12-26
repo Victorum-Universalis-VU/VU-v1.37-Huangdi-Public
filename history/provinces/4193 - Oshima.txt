@@ -1,0 +1,42 @@
+#4193 - Oshima
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Katsuyama"
+is_city = yes
+
+#Province Culture
+culture = hokkaido 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = ivory #Whaling
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: held by ANU - VU 2026-10-28)
+owner = ANU
+controller = ANU
+add_core = ANU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 4 
+base_manpower = 6
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = KKS
+	controller = KKS
+	add_core = KKS
+	remove_core = ANU
+	remove_core = AKT
+}

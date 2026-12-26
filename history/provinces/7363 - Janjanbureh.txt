@@ -1,0 +1,42 @@
+#7363 - Janjanbureh
+
+#Janjanbureh
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Janjanbureh"
+
+#Province Culture
+culture = senegambian 
+
+#Province Religion
+religion = doondari #Fetishism
+
+#Province Trade Goods
+trade_goods = elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JOL
+controller = JOL
+add_core = JOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 3
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 40
+native_ferocity = 4
+native_hostileness = 9

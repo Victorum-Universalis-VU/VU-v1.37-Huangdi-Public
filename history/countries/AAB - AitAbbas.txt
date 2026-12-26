@@ -1,0 +1,87 @@
+#AAB - AitAbbas
+government = tribal
+primary_culture = kabylian
+add_accepted_culture = tunisian
+religion = sunni
+technology_group = muslim
+capital = 5323
+religious_school = maliki_school
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Autonomous independent tribal confederacies.
+    add_government_reform = tribal_federation
+    government_rank = 1 # Tribal / Lordship Tier
+
+    historical_rival = TLC # Tlemcen / Synced to your active database tag
+    historical_rival = TUN # Tunis / Hafsid Eastern competitor pressing Kabyle mountain borders
+    historical_friend = MOR # Morocco / Synced to your active database tag
+
+    monarch = {
+        name = "Abbas"
+        monarch_name = "Abbas I"
+        dynasty = "Ait Abbas"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Kadi"
+        monarch_name = "Kadi I"
+        dynasty = "Ait Abbas"
+        birth_date = 1205.1.1
+        death_date = 1264.4.19
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Bibans Pass Warden"
+        type = general
+        manuever = 5
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Independent, high-prestige Islamic fortress realm.
+    add_government_reform = islamic_sultanate_reform
+    set_government_rank = 6 # Sultanate / Duchy Tier
+
+    historical_rival = TLC # Tlemcen / Synced to your active database tag
+    historical_rival = ALG # Algiers / Rising coastal competitive Berber power block
+    historical_friend = TUN # Tunis / Strategic eastern alliance partner balancing western expansions
+
+    monarch = {
+        name = "Ahmed"
+        monarch_name = "Ahmed I"
+        dynasty = "Ait Abbas"
+        birth_date = 1400.1.1
+        adm = 4
+        dip = 3
+        mil = 5
+    }
+    heir = {
+        name = "Abdelaziz"
+        monarch_name = "Abdelaziz I"
+        dynasty = "Ait Abbas"
+        birth_date = 1426.11.1
+        death_date = 1490.4.18
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Ahmed al-Kadi"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 5
+        siege = 2
+    }
+}

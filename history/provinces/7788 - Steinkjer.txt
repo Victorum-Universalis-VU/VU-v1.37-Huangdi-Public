@@ -1,0 +1,36 @@
+#7788 - Steinkjer
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Steinkjer"
+is_city = yes
+
+#Province Culture
+culture = norwegian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = naval_supplies			#could actually be one of Norway's very few grain provinces in Scandinavia, as well
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = NOR
+controller = NOR
+add_core = NOR
+
+#Claimants
+add_core = TRD
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

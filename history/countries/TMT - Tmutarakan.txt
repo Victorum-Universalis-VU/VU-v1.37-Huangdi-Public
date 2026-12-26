@@ -1,0 +1,86 @@
+#TMT - Tmutarakan
+government = monarchy
+primary_culture = crimean
+religion = orthodox
+technology_group = russian_tech_group
+unit_type = eastern
+capital = 287 #Tmutarakan
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initializing the independent marcher principality
+    # of Tmutarakan around the Taman Peninsula, matching your Principality tier (Rank 7).
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = vu_eue_principality_reform
+    government_rank = 7 # Principality Tier
+
+    historical_rival = CUM # Cumania / Aggressive neighboring steppe nomadic clan confederacy threat
+    historical_rival = GEO # Georgia / Powerhouse southern Christian kingdom contesting Black Sea ports
+    historical_friend = KIE # Kiev / Deep ancestral Rus dynastic, trade, and cultural network link
+
+    monarch = {
+        name = "Mstislav"
+        monarch_name = "Mstislav II"
+        dynasty = "Rurikovich" # High-prestige ancestral Rus line ruling the Black Sea outposts
+        birth_date = 1175.1.1
+        adm = 4 # Capable administrator who maintained vital maritime and local Azov custom registers
+        dip = 3
+        mil = 4 # Hardened frontier general safeguarding the critical strait checkpoints
+    }
+
+    # Heir slot left blank for the 1215 bookmark to prevent future birth date crash loops.
+
+    leader = {
+        name = "Kerch Strait Warden"
+        type = general
+        manuever = 4 # Superb operational navigation through local coastal wetlands, shoals, and steppes
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1222.1.1 = {
+    # TIMELINE SEPARATION PASS: Instantiating the birth of the legitimate male heir.
+    # The engine seamlessly introduces him to the national ledger at his exact birth timestamp.
+    heir = {
+        name = "Svyatoslav"
+        monarch_name = "Svyatoslav I"
+        dynasty = "Rurikovich"
+        birth_date = 1222.1.1
+        death_date = 1282.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: As an active late-medieval regional power block.
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = GEN # Genoa / Assertive maritime trade giant holding competitive local Black Sea forts
+    historical_rival = CRI # Crimea / Existential Sunni Tatar raider threat pressing its landward borders
+    historical_friend = GEO # Georgia / Strategic anti-Ottoman Christian alignment shield
+
+    monarch = {
+        name = "Yury"
+        monarch_name = "Yury III"
+        dynasty = "Rurikovich"
+        birth_date = 1395.1.1 # Hardcoded explicit birth date to prevent 'entry before birth' errors
+        adm = 4 # Astute domestic manager who organized extensive fortress and trade tax registries
+        dip = 3
+        mil = 4 # Experienced marcher commander veteran of major frontier defensive actions
+    }
+    heir = {
+        name = "Dmitry"
+        monarch_name = "Dmitry IV"
+        dynasty = "Rurikovich"
+        birth_date = 1422.1.1
+        death_date = 1481.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

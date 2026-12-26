@@ -1,0 +1,122 @@
+#CGR - Clan Graham
+government = monarchy
+add_government_reform = vu_lowland_clan_reform
+government_rank = 1 #Clan
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = lowland_scottish #VU 2026-10-30 (Modus): the Grahams were a Lowland family of Anglo-Norman origin - was celtic_highland_scottish_culture (clashed with vu_lowland_clan_reform)
+capital = 8149 #Strathearn (Kincardine Castle, Auchterarder - the Grahams' chief seat) - VU 2026-10-31: was 3019, which is Glasgow, never Graham land; landless at 1215 (Dalkeith/Abercorn were knights' manors, Dundaff came only in 1237)
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce competition over control of the critical strategic gateways to the Highlands
+    historical_rival = BRC #Clan Bruce / Lowland rival competing for central crown favor
+    historical_rival = CBE #Clan Campbell / VU 2026-10-30: the Campbell-Graham rivalry (Argyll v Montrose, 1640s and 1710s)
+    historical_rival = GWY #Clan Galloway / Competitive western Celtic lordship friction
+    historical_friend = SCO #Kingdom of Scotland / Direct royal dynastic alignment and liege
+
+    #Ruler: David I (Sir David de Graham of Dundaff, anchoring the early Stirlingshire estates)
+    monarch = {
+        name = "David"
+        monarch_name = "David I"
+        dynasty = "de Graham"
+        birth_date = 1180.1.1
+        adm = 3 #Focused on securing early land grants and trading rights near the Forth crossing
+        dip = 4 #Shrewd political player expanding the family's diplomatic clout at the royal court
+        mil = 3 #Capable march commander focused on guarding the approaches to the Lennox
+    }
+
+    #Queen Consort: Agnes (Ties to prominent local central Scottish land-owning gentry lines)
+    queen = {
+        country_of_origin = SCO
+        name = "Agnes"
+        dynasty = "de Graham"
+        birth_date = 1188.5.10
+        death_date = 1244.11.12
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+
+    #Heir: David (The future Sir David de Graham, a pivotal player in early comtal court arbitrations)
+    heir = {
+        name = "David"
+        monarch_name = "David II"
+        dynasty = "de Graham"
+        birth_date = 1205.3.15
+        death_date = 1272.4.1
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding family estate charters and boundaries
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #David de Graham personally commanding the central Scottish gateway defense forces
+    leader = {
+        name = "David de Graham"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by localized pass and hill skirmishing
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the explosive rise of the family's territorial power in Stirling and Strathearn
+    historical_rival = ENG #Kingdom of England / Hardline focus to block northern English advances
+    historical_friend = SCO #Kingdom of Scotland
+
+    #Ruler: Patrick I (Patrick Graham, 1st Lord Graham, powerhouse political and court magnate)
+    monarch = {
+        name = "Patrick"
+        monarch_name = "Patrick I"
+        dynasty = "Graham"
+        birth_date = 1400.4.12
+        adm = 4 #Astute financial lord who consolidated vast family estate lines and custom houses
+        dip = 4 #Shrewd negotiator who successfully navigated the complex court factions under James II
+        mil = 3 #Experienced soldier who heavily fortified the clan's core strongholds
+    }
+
+    #Queen Consort: Christian Erskine (Bringing massive political weight from local noble lines)
+    queen = {
+        country_of_origin = SCO
+        name = "Christian"
+        dynasty = "Erskine"
+        birth_date = 1410.8.20
+        death_date = 1466.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: William (The future 2nd Lord Graham, ensuring stable continuity over the vast estates)
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "Graham"
+        birth_date = 1432.11.1
+        death_date = 1472.2.1
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier kingdom legal arbitrations
+        mil = 4 #Capable young military commander veteran in leading elite frontline troops
+    }
+
+    #Leader Array: Elite Frontline Command
+    #The elite Clan Marshal commissioned to secure the critical Stirlingshire bottlenecks
+    leader = {
+        name = "Stirling Clan Captain"
+        type = general
+        manuever = 4 #Superb operational navigation through local dense woodlands, hills, and river passes
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

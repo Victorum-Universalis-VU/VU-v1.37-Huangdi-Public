@@ -1,0 +1,37 @@
+#3248 - Lazistan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rizaion"
+is_city = yes
+
+#Province Culture
+culture = laz_culture
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRE
+controller = TRE
+add_core = TRE
+
+#Claimants
+#Claiamants
+add_core = LAZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2 

@@ -1,0 +1,38 @@
+#7111 - Boeotia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Livadeia"
+is_city = yes
+
+#Province Culture
+culture = arvanite			#Exact timeline unclear, but this would become a center of the Arvanites in later years
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = marble
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ATH
+controller = ATH
+add_core = ATH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

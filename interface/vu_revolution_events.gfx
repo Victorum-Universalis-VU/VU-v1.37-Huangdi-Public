@@ -1,0 +1,15 @@
+spriteTypes = {
+    spriteType = {
+        name = "USA_TEA_PARTY_eventPicture"
+        texturefile = "gfx/event_pictures/vu_revolution_events/USA_TEA_PARTY_eventPicture.dds"
+    }
+    spriteType = {
+        name = "DECLARATION_INDEPENDENCE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_revolution_events/DECLARATION_INDEPENDENCE_eventPicture.dds"
+    }
+    #VU 2026-12: the older sprite name, used by other events, shares the same picture
+    spriteType = {
+        name = "TEA_PARTY_eventPicture"
+        texturefile = "gfx/event_pictures/vu_revolution_events/USA_TEA_PARTY_eventPicture.dds"
+    }
+}

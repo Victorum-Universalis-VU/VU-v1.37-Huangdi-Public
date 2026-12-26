@@ -1,0 +1,54 @@
+#376 - Galway
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gaillimh"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = seafood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GLW
+controller = GLW
+add_core = GLW
+
+#Claimants
+add_core = ANI
+add_core = ENG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 1
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { 
+	owner = ECO 
+	controller = ECO 
+	add_core = ECO 
+} # Connacht territory - By San Felipe
+1444.11.11 = { 
+	owner = GLW 
+	controller = GLW 
+	add_core = GLW 
+} # Clanricarde clan territory - By San Felipe

@@ -1,0 +1,44 @@
+#3667 - Torshiz
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bardaskan"
+is_city = yes
+
+#Province Culture
+culture = khorasani
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = wine		#Kashmar carpet AND massive raisin production, going for raisins since carpet was placed nearby
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = KHO
+
+#Imperial Status
+hre = no				#Among other goods are - saffron, dried fruits, grapes, dyes, cloth
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 7
+base_manpower = 3
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = TIM controller = TIM add_core = TIM }

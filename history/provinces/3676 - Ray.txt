@@ -1,0 +1,38 @@
+#3676 - Ray
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Shahr-e Ray"
+is_city = yes
+
+#Province Culture
+culture = persian
+
+#Province Religion
+religion = shiite
+
+#Province Trade Goods
+trade_goods = silk			#Center of silk-weaving since 12th century
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 8
+base_manpower = 8			#Still developed and recovering from Mongol Invasions but would become abandoned somewhere soon after 1444
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1442.1.1 = { owner = QOM controller = QOM add_core = QOM } #Death of Yusuf Khwaja, governor of Rayy. Appointment of Sultan Muhammad b. Baysunghur as governor of northern Iran.

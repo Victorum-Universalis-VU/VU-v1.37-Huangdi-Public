@@ -1,0 +1,84 @@
+#CCN - Cephalonia
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4 #County
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = eastern
+primary_culture = sicilian
+religion = catholic
+capital = 4698
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Subject county under the Kingdom of Sicily
+    # Matches 'vu_eue_county_reform' (Subject County / Rank 4)
+    historical_rival = VEN # Republic of Venice / Aggressive maritime power expanding in the Ionian Sea
+    historical_rival = EPI # Despotate of Epirus / Immediate mainland Greek Orthodox threat
+    historical_friend = SIC # Kingdom of Sicily / Ultimate geopolitical backing and dynastic protector
+
+    monarch = {
+        name = "Maio"
+        monarch_name = "Maio I"
+        dynasty = "Orsini"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Maio"
+        monarch_name = "Maio II"
+        dynasty = "Orsini"
+        birth_date = 1200.1.1
+        death_date = 1252.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Maio Orsini"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 Alignment: Subject county under the Kingdom of Naples (Angevins / Alfonsine Crown)
+    historical_rival = TUR # Ottoman Empire / Existential Islamic powerhouse threat pressing from the East
+    historical_rival = VEN # Republic of Venice / Direct maritime competitor for the Ionian islands
+    historical_friend = NAP # Kingdom of Naples / Core Italian dynastic shield and trade life support
+
+    monarch = {
+        name = "Carlo"
+        monarch_name = "Carlo II"
+        dynasty = "Tocco"
+        birth_date = 1400.1.1
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Leonardo"
+        monarch_name = "Leonardo III"
+        dynasty = "Tocco"
+        birth_date = 1422.1.1
+        death_date = 1479.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Carlo Tocco"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

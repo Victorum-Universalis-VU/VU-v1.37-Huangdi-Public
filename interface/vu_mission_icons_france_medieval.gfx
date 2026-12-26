@@ -1,0 +1,84 @@
+#VU 2026-11-02 (Modus: every mission we add gets its own icon) - own icons of the France 1215-1438 medieval missions (missions/DOM_French_Missions.txt).
+#PLACEHOLDERS: copies of the old icons - overwrite each file with Modus art (GFX to-do).
+spriteTypes = {
+	spriteType = {
+		name = "vu_mission_fra_med_the_royal_domain"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_the_royal_domain.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_saint_louis_justice"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_saint_louis_justice.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_the_royal_crusade"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_the_royal_crusade.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_treaty_of_paris_1229"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_treaty_of_paris_1229.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_after_bouvines"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_after_bouvines.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_peace_of_paris_1259"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_peace_of_paris_1259.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_du_guesclin"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_du_guesclin.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_the_maid_of_orleans"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_the_maid_of_orleans.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_flanders_bound"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_flanders_bound.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_avenge_courtrai"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_avenge_courtrai.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_take_the_cross"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_take_the_cross.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_louis_in_egypt"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_louis_in_egypt.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_philip_the_fair"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_philip_the_fair.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_the_capetians_endure"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_the_capetians_endure.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_the_toulouse_inheritance"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_the_toulouse_inheritance.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_the_dauphine"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_the_dauphine.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_the_burgundian_marriage"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_the_burgundian_marriage.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_flanders_annexed"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_flanders_annexed.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_the_avignon_papacy"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_the_avignon_papacy.dds"
+	}
+	spriteType = {
+		name = "vu_mission_fra_med_the_pragmatic_sanction"
+		texturefile = "gfx/interface/missions/vu_missions/france_medieval/vu_mission_fra_med_the_pragmatic_sanction.dds"
+	}
+}

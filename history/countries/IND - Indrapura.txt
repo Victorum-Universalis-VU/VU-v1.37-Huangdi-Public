@@ -1,0 +1,20 @@
+#IND - Indrapura
+government = monarchy
+add_government_reform = unlocked_islamic_sultanate_reform
+government_rank = 6 #Sultanate
+primary_culture = sumatran
+religion = hinduism
+technology_group = chinese
+capital = 4818
+religious_school = shafii_school
+
+#History by DM
+1444.1.1 = {
+	monarch = {
+		name = "Krisna"
+		dynasty = "Indrapura"
+		adm = 2
+		dip = 1
+		mil = 1
+	}
+}

@@ -1,0 +1,48 @@
+#3364 - Abrantes
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Abrantes"
+is_city = yes
+
+#Province Culture
+culture = portugese
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = POR
+controller = POR
+add_core = POR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 3
+
+#Commerce
+center_of_trade = 2 #Upgraded to level 2 - SF
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+cathedral = yes #One of the largest parishes in Medieval Portugal
+cinema = yes #King Manuel I used to frequent this place a lot wink!
+workshop = yes
+marketplace = yes
+custom_house = yes
+road_system = yes
+town_hall = yes
+dock = yes

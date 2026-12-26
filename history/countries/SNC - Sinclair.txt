@@ -1,0 +1,94 @@
+#SNC - Sinclair
+government = monarchy
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = lowland_scottish
+add_accepted_culture = gallgaidheil
+religion = catholic
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+historical_rival = CBE
+capital = 3447 #Wick
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this threshold, the Sinclairs held their primary seat
+    # as highly dependent, newly integrated Anglo-Norman marcher vassals under the Scottish crown sphere.
+    # Instantiating the subject clan format (Rank 1) as requested.
+    add_government_reform = vu_highland_clan_reform
+    government_rank = 1 # Clan / Lordship Tier
+
+    historical_rival = CT5 # Earldom of Caithness / Core local Norse-Gaelic territorial competitor
+    historical_rival = SUT # Earldom of Sutherland / Southern Highland border neighbor friction
+    historical_friend = SCO # Kingdom of Scotland / Direct sovereign crown anchor and liege
+
+    monarch = {
+        name = "Henry"
+        monarch_name = "Henry I"
+        dynasty = "Sinclair"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable marcher lord securing northern royal castle outposts
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "Sinclair"
+        birth_date = 1202.1.1
+        death_date = 1264.4.11
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Roslin Guard Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CORRECTION: By 1444, the Sinclair line has expanded dramatically, officially
+    # absorbing the supreme northern comtal titles of the region. William Sinclair sits as the formal
+    # Earl of Caithness and Prince of Orkney. To accurately represent this highly elevated peerage status
+    # while preserving their subject relationship to the crown, it upgrades to a Subject County/Earldom:
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County / Earldom Tier
+
+    historical_rival = RS5 # Ross / Competitive northern Highland regional clan powerhouse block
+    historical_friend = SCO # Kingdom of Scotland / High-tier crown favorite and royal councillor alignment
+
+    monarch = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "Sinclair"
+        birth_date = 1410.1.1
+        adm = 5 # Masterful statesman who founded Rosslyn Chapel and consolidated vast northern registries
+        dip = 4 # Shrewd high admiral and chancellor who masterfully brokered cross-channel royal treaties
+        mil = 4
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William III"
+        dynasty = "Sinclair"
+        birth_date = 1435.1.1
+        death_date = 1484.5.10
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4 # Experienced young field commander trained extensively in northern marcher warfare
+    }
+    leader = {
+        name = "William Sinclair"
+        type = general
+        manuever = 4 # Superb operational movement across rugged northern coastlines, cliffs, and kyles
+        fire = 1
+        shock = 4
+        siege = 3
+    }
+}

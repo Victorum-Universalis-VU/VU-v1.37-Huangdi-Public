@@ -1,0 +1,62 @@
+####################################################################################################
+# VU 2026-10-29 (Modus): THE TOP CROWN DECIDES. A vassal's titles and names follow the crown at the top of its chain:
+# a vassal of a Scotland that England rules takes England's; a vassal of an independent Scotland keeps its Celtic ones;
+# an England under a Scottish crown (and England's own vassals) takes Scotland's.
+# vu_crown_<x> = this country IS that crown's people.  vu_top_crown_<x> = the top of this country's chain (itself
+# if independent, else its overlord's overlord...; 4 levels) is that crown.
+####################################################################################################
+vu_crown_english = {
+	OR = { tag = ENG tag = GBR AND = { culture_group = british NOT = { primary_culture = lowland_scottish } } }
+}
+vu_crown_scottish = {
+	OR = { primary_culture = lowland_scottish primary_culture = celtic_highland_scottish_culture primary_culture = gallgaidheil }
+}
+vu_crown_irish = {
+	OR = { primary_culture = celtic_irish_culture }
+}
+vu_crown_welsh = {
+	OR = { primary_culture = celtic_welsh_culture }
+}
+vu_crown_celtic = {
+	OR = { culture_group = unified_celtic_group primary_culture = lowland_scottish }
+}
+vu_top_crown_english = {
+	OR = {
+		AND = { is_subject = no vu_crown_english = yes }
+		overlord = { is_subject = no vu_crown_english = yes }
+		overlord = { overlord = { is_subject = no vu_crown_english = yes } }
+		overlord = { overlord = { overlord = { is_subject = no vu_crown_english = yes } } }
+	}
+}
+vu_top_crown_scottish = {
+	OR = {
+		AND = { is_subject = no vu_crown_scottish = yes }
+		overlord = { is_subject = no vu_crown_scottish = yes }
+		overlord = { overlord = { is_subject = no vu_crown_scottish = yes } }
+		overlord = { overlord = { overlord = { is_subject = no vu_crown_scottish = yes } } }
+	}
+}
+vu_top_crown_irish = {
+	OR = {
+		AND = { is_subject = no vu_crown_irish = yes }
+		overlord = { is_subject = no vu_crown_irish = yes }
+		overlord = { overlord = { is_subject = no vu_crown_irish = yes } }
+		overlord = { overlord = { overlord = { is_subject = no vu_crown_irish = yes } } }
+	}
+}
+vu_top_crown_welsh = {
+	OR = {
+		AND = { is_subject = no vu_crown_welsh = yes }
+		overlord = { is_subject = no vu_crown_welsh = yes }
+		overlord = { overlord = { is_subject = no vu_crown_welsh = yes } }
+		overlord = { overlord = { overlord = { is_subject = no vu_crown_welsh = yes } } }
+	}
+}
+vu_top_crown_celtic = {
+	OR = {
+		AND = { is_subject = no vu_crown_celtic = yes }
+		overlord = { is_subject = no vu_crown_celtic = yes }
+		overlord = { overlord = { is_subject = no vu_crown_celtic = yes } }
+		overlord = { overlord = { overlord = { is_subject = no vu_crown_celtic = yes } } }
+	}
+}

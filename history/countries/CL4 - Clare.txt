@@ -1,0 +1,88 @@
+#CL4 - Clare
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = normand_UKS
+add_accepted_culture = english
+religion = catholic
+capital = 241	#Glamorgan
+
+#History by DM
+930.1.1 = { #Ancient native border wars over the Brecon Beacons
+    historical_rival = BR0 #Brycheiniog / Braose
+}
+942.1.1 = { #King Morgan Hen invades across the River Usk / Gwent Blood Feud
+    historical_rival = GWN #Gwent
+}
+1055.1.1 = { #Gruffydd ap Llywelyn's brutal northern invasion
+    historical_rival = GND #Gwynedd
+}
+1081.1.1 = { #Deheubarth forces kill the King of Morgannwg
+    historical_rival = DEH #Deheubarth
+}
+1138.1.1 = { #Deheubarth forces kill the King of Morgannwg
+    add_government_reform = vu_eng_earldom_reform
+    government_rank = 4 #Earldom
+}
+1210.12.31 = { #Bohun forest feuds / King John's heavy financial targeting
+    historical_rival = ENG #Kingdom of England
+}
+1211.1.1 = { #Bohun forest feuds / King John's heavy financial targeting
+    historical_rival = HFD #Bohun
+}
+1215.5.3 = {
+    #Richard de Clare, 3rd Earl of Hertford (Magna Carta Baronial Executor)
+    add_government_reform = vu_unlocked_eng_earldom_reform
+    government_rank = 4 #Earldom
+    monarch = {
+        name = "Richard I"
+        dynasty = "de Clare"
+        birth_date = 1153.1.1
+        adm = 4
+        dip = 3
+        mil = 4 #Veteran marcher baron who spearheaded the baronial rebellion
+    }
+    #Amice FitzRobert, Countess of Gloucester
+    queen = {
+        country_of_origin = ENG
+        name = "Amice"
+        dynasty = "FitzRobert" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1156.1.1
+        death_date = 1225.1.1
+        female = yes
+        adm = 3
+        dip = 4
+        mil = 2
+    }
+    #Gilbert de Clare (The future 4th Earl of Hertford & 1st Earl of Gloucester)
+    heir = {
+        name = "Gilbert"
+        monarch_name = "Gilbert I"
+        dynasty = "de Clare" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1180.1.1 #We have burger all - Prussia
+        death_date = 1230.10.25
+        claim = 100
+        adm = 4
+        dip = 4
+        mil = 4 #Fierce military field commander captured at the Battle of Lincoln
+    }
+}
+1217.9.12 = {
+    #Henry de Bohun, 1st Earl of Hereford (Magna Carta Baronial Executor)
+    add_government_reform = vu_eng_earldom_reform
+    government_rank = 4 #Earldom
+}
+1337.5.24 = {
+    #Outbreak of the Hundred Years' War / Clares reconcile with the crown to invade France
+    remove_historical_rival = BR0
+    remove_historical_rival = GWN
+    remove_historical_rival = GND
+    remove_historical_rival = DEH
+    remove_historical_rival = HFD
+    remove_historical_rival = ENG
+    historical_rival = FRA #Focus shifts completely to the French theater
+}
+#Extinct in 1444 through merger and aquisition by the English Crown - DM

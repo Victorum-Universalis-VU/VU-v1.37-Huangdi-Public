@@ -1,0 +1,47 @@
+#4204 - Anding
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Anding"
+is_city = yes
+
+#Province Culture
+culture = yugur
+
+#Province Religion
+religion = vajrayana
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = XIA
+controller = XIA
+add_core = XIA
+
+#Claimants
+add_core = CSH
+add_core = SYG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = YUG
+	controller = YUG
+	add_core = YUG
+	remove_core = SYG
+} # VU revert to 1444 - DM

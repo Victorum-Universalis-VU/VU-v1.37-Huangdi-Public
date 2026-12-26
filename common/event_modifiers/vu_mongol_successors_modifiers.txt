@@ -1,0 +1,85 @@
+#VU 2026-11-01 (Modus) - modifiers of the Mongol chain, part 5 (events/vu_mongol_successors.txt).
+#Icons: placeholders (copies of the part-1 Mongol icons) - GFX to-do.
+
+#The Horde's tribute, counted by its census-takers (1257-59).
+vu_tatar_tribute = {
+	picture = "vu_tatar_tribute"
+	global_tax_modifier = -0.10
+	global_unrest = 1
+}
+
+#Ivan Kalita collects the Horde's tribute for the Khan - and keeps some of it (1328).
+vu_kalita_yarlyk = {
+	picture = "vu_kalita_yarlyk"
+	global_tax_modifier = 0.10
+	diplomatic_reputation = 1
+	legitimacy = 1
+}
+
+#The Great Troubles in the Horde (1359-1381): more than twenty khans in twenty years.
+vu_great_troubles = {
+	picture = "vu_great_troubles"
+	global_unrest = 3
+	legitimacy = -1
+	land_morale = -0.10
+}
+
+#Kulikovo (1380): the Horde can be beaten.
+vu_kulikovo = {
+	picture = "vu_kulikovo"
+	land_morale = 0.10
+	prestige = 1
+}
+
+#The Divine Wind (1281): the gods defend the islands.
+vu_divine_wind = {
+	picture = "vu_divine_wind"
+	defensiveness = 0.10
+	land_morale = 0.05
+	prestige = 1
+}
+
+#The Genko Borui (1276): the stone wall along Hakata Bay. Province modifier.
+vu_genko_borui = {
+	picture = "vu_genko_borui"
+	local_defensiveness = 0.33
+	local_hostile_attrition = 1
+}
+
+#A player Ilkhan who held the realm together after Abu Sa'id (1335).
+vu_ilkhan_succession_crisis = {
+	picture = "vu_ilkhan_succession_crisis"
+	global_unrest = 3
+	legitimacy = -1
+}
+
+#The Chagatai realm splits between the emirs of Transoxiana and Moghulistan (1347).
+vu_chagatai_split = {
+	picture = "vu_chagatai_split"
+	global_unrest = 2
+	legitimacy = -1
+	land_morale = -0.05
+}
+
+#The Red Turbans (1351-68).
+vu_red_turbans = {
+	picture = "vu_red_turbans"
+	global_unrest = 4
+	global_tax_modifier = -0.15
+}
+
+#A player Yuan throws everything against the Red Turbans (vu_mongol_successors.32, one year).
+vu_yuan_restoration_crisis = {
+	picture = "vu_yuan_restoration_crisis"
+	global_unrest = 4
+	global_tax_modifier = -0.25
+	land_morale = -0.10
+}
+
+#The Yuan survived the Red Turbans (vu_mongol_successors.40).
+vu_yuan_restored = {
+	picture = "vu_yuan_restored"
+	stability_cost_modifier = -0.10
+	global_unrest = -1
+	legitimacy = 1
+}

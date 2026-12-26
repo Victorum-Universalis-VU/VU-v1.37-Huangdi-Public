@@ -1,0 +1,33 @@
+#3157 - Bacau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bacau"
+is_city = yes
+
+#Province Culture
+culture = romanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOL
+controller = MOL
+add_core = MOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 

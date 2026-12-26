@@ -1,0 +1,40 @@
+#6461 - Usuki
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kadokawa"
+is_city = yes
+
+#Province Culture
+culture = honichi 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = sake
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TSU
+controller = TSU
+add_core = TSU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 5
+
+1444.11.11 = {
+	owner = ITO
+	controller = ITO
+	add_core = ITO
+	remove_core = TSU
+}

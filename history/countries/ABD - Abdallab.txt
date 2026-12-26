@@ -1,0 +1,101 @@
+#ABD - Abdallab
+government = tribal
+primary_culture = rufaa_culture
+add_accepted_culture = nubian
+religion = sunni
+technology_group = east_african
+capital = 6581
+religious_school = shafii_school
+
+#Global Diplomatic Defaults
+historical_rival = ALO # Alodia / Historic southern Nubian Christian state target
+historical_rival = FNJ # Funj / Competitive rival expansionist power block in the Gezira region
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Before consolidation, the Rufa'a Arab clans
+    # operated as decentralized, highly mobile pastoralist tribes in the northern Sudan.
+    # Instantiating a baseline independent Clan Tier mapping to Rank 1:
+    add_government_reform = tribal_federation
+    government_rank = 1 # Clan Tier
+
+    historical_rival = EGY # Ayyubid Egypt / Overbearing northern neighbor contesting caravan routes
+
+    monarch = {
+        name = "Hamad"
+        monarch_name = "Hamad I"
+        dynasty = "Rufa'a"
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Idris"
+        monarch_name = "Idris I"
+        dynasty = "Rufa'a"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Desert Caravan Warden"
+        type = general
+        manuever = 5 # Elite operational mobility across shifting sands and arid river valleys
+        fire = 1
+        shock = 4 # High light cavalry shock modifier
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 Alignment: Restoring the independent, centralized petty kingdom structure
+    # as the Rufa'a tribal network consolidates around its core regional power.
+    # Instantiating line 20 from your master reference matrix:
+    add_government_reform = tribal_kingdom
+    set_government_rank = 6 # Petty Kingdom Tier
+
+    # Active historical ruler in 1444 leading up to the great 1480 transition
+    monarch = {
+        name = "Ajib"
+        monarch_name = "Ajib I"
+        dynasty = "Abdallab"
+        birth_date = 1395.1.1
+        adm = 4 # Shrewd administrative chieftain who heavily expanded trading outposts
+        dip = 3
+        mil = 4 # Hardened lancer general securing regional hegemony over local nomadic leagues
+    }
+    heir = {
+        name = "Abdallah"
+        monarch_name = "Abdallah Jamma"
+        dynasty = "Abdallab"
+        birth_date = 1430.1.1 # Ensures he is an active adult ready to take the throne in 1480
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+}
+
+1480.1.1 = {
+    # Streamlined: The redundant rank and reform entries are omitted as they carry forward from 1444.
+    # Splicing your explicit historical ruler shift right at the designated milestone date.
+    monarch = {
+        name = "Abdallah Jamma"
+        dynasty = "Abdallab"
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    leader = {
+        name = "Abdallah Jamma"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 5 # Celebrated conqueror who forged the unified federation
+        siege = 2
+    }
+}

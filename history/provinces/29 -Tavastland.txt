@@ -1,0 +1,41 @@
+#29 - Tavastehus.
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hämeenlinna"
+is_city = yes
+
+#Province Culture
+culture = finnish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SWE
+controller = SWE
+add_core = SWE
+
+#Claimants
+add_core = FIN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1  
+base_production = 2
+base_manpower = 1 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50

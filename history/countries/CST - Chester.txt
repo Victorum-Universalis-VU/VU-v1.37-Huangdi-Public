@@ -1,0 +1,102 @@
+#CST - Chester
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was chestarian (accents are province modifiers now)
+capital = 4375 #Cheshire, Chester
+
+#History by DM
+1191.1.1 = { #Whittington Castle dispute / Permanent border conflict with Powys Fadog
+    historical_rival = PWF #Powys Fadog
+}
+1194.1.1 = { #Llywelyn the Great takes Gwynedd / Existential northern Welsh threat
+    historical_rival = GND #Principality of Gwynedd
+}
+1200.1.1 = { #Lowland border tension over the Honour of Huntingdon inheritance
+    historical_rival = SCO #Kingdom of Scotland
+}
+1214.10.1 = { #Rejection of baronial conspiracy and anti-royalist treason
+    historical_rival = EKT #Earldom of Kent / Rebel Barons
+}
+1215.5.3 = {
+	historical_rival = NOL #Replace with your exact Northumberland tag (e.g., NTH or NMB)
+    #Ranulf de Blondeville, 6th Earl of Chester (Palatinate Royalist Shield)
+    monarch = {
+        name = "Ranulf"
+        dynasty = "de Blondeville"
+        birth_date = 1170.3.25
+        adm = 4
+        dip = 4
+        mil = 5 #Masterful military tactician who held the northern front intact
+    }
+    #Clemence de Fougères, Countess of Chester
+    queen = {
+        country_of_origin = FRA
+        name = "Clemence"
+        dynasty = "de Fougères"
+        birth_date = 1175.1.1
+        death_date = 1252.1.1
+        female = yes
+        adm = 3
+        dip = 4
+        mil = 2
+    }
+    #John the Scot, Earl of Huntingdon (Ranulf's nephew and hereditary successor)
+    heir = {
+        name = "John"
+        monarch_name = "John II"
+        dynasty = "of Scotland"
+        birth_date = 1206.1.1 #We have burger all - Prussia
+        death_date = 1237.6.6
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}
+1337.5.24 = {
+    #Outbreak of the Hundred Years' War / Earldom title passes to the Crown (Black Prince)
+    remove_historical_rival = PWF
+    remove_historical_rival = GND
+    remove_historical_rival = SCO
+    remove_historical_rival = EKT
+    historical_rival = FRA #Focus shifts completely to the French theater
+}
+1444.1.1 = {
+    #King Henry VI of Lancaster (Chester administered directly as a Royal Palatinate)
+    monarch = {
+        name = "Henry VI"
+        dynasty = "Lancaster"
+        birth_date = 1421.12.6
+        adm = 2 #Pious but severely weak administration, setting up the Wars of the Roses
+        dip = 2
+        mil = 1
+    }
+    queen = {
+        country_of_origin = FRA
+        name = "Marguerite"
+        dynasty = "d'Anjou"
+        birth_date = 1430.3.23
+        death_date = 1482.8.25
+        female = yes
+        adm = 4 #Aggressive, highly capable political manager of the Lancastrian faction
+        dip = 3
+        mil = 4
+    }
+    #Edward of Westminster, Prince of Wales & Earl of Chester
+    heir = {
+        name = "Edward"
+        monarch_name = "Edward IV" #Lancastrian title sequence tracking
+        dynasty = "Lancaster"
+        birth_date = 1444.1.1
+        death_date = 1471.5.4
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4 #Showed significant martial aggression before his death at Tewkesbury
+    }
+}

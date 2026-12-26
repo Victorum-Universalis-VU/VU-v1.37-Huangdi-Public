@@ -1,0 +1,73 @@
+#FIF - Clan MacDuff (Earls of Fife)
+
+graphical_culture = westerngfx
+
+color = { 196  168  74 }
+revolutionary_colors = { 13 11 5 }
+
+preferred_religion = reformed
+
+historical_idea_groups = {
+	aristocracy_ideas
+	defensive_ideas
+	administrative_ideas
+	offensive_ideas
+	quality_ideas
+	economic_ideas
+	diplomatic_ideas
+	religious_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	gaelic_galloglaigh
+	gaelic_mercenary
+	gaelic_free_shooter
+	irish_charge
+	scottish_highlander
+	british_redcoat
+	british_hussar
+	british_square
+}
+
+leader_names = {
+	Malcolm Duncan "Mael Coluim" Donnchadh Colban Macduff
+	"of Fife" Wemyss Abernethy Balfour Leslie Lindsay Bethune
+}
+
+monarch_names = {
+	"Malcolm #4" = 60
+	"Duncan #4" = 50
+	"Colban #1" = 20
+	"David #1" = 15
+	"Macduff #1" = 10
+	"Constantine #0" = 5
+	"Gillemichael #0" = 5
+	"Aedh #0" = 0
+	"Donnchadh #0" = 0
+	"Mael Coluim #0" = 0
+	"Mary #0" = -10
+	"Isabella #0" = -1
+	"Joanna #0" = -1
+}
+
+ship_names = {
+	Fife 
+	Falkland 
+	Cupar 
+	Dunfermline 
+	Wemyss 
+	"Saint Andrews" 
+	Crail 
+	Leven
+	Gillemichael
+	Macduff
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

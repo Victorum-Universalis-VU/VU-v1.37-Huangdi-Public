@@ -1,0 +1,43 @@
+#10226 - Rusu (split from 5690, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rusu"
+is_city = yes
+
+#Province Culture
+culture = togoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = rice
+
+#Default (1215.5.3: held by KSA - VU 2026-10-28)
+owner = KSA
+controller = KSA
+add_core = KSA
+
+#Claimants
+add_core = KSA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_manpower = 2
+base_production = 2
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = RSU
+	controller = RSU
+	add_core = RSU
+	remove_core = KSA
+	remove_core = OSK
+}

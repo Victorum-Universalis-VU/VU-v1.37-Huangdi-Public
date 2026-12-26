@@ -1,0 +1,127 @@
+#B0B - Bath
+government = theocracy
+add_government_reform = church_of_england_bishopric_reform
+government_rank = 3 #Bishopric
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was wessexian (accents are province modifiers now)
+capital = 7425 #Bath
+historical_rival = YRK
+historical_friend = LCA
+
+#History by DM
+1201.1.1 = { #Outbreak of local tithe and territorial disputes / Continuous friction with Bristol merchants
+    historical_rival = BCC #Merchant Republic / City of Bristol
+}
+
+1212.5.15 = { #Border garrison disputes along the Severn Estuary
+    historical_rival = GLR #Gloucestershire March
+}
+
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    #---NOTE: THEOCRATIC ELECTIVE IS CONFIGURED AS THE BASE REFORM AT THE TOP OF THE FILE---
+    government_rank = 6 #Bishopric / Monastic State
+
+    #Active 1215 Timeline Diplomatic Links
+    #Jocelin of Wells maintains close ties to the powerful Royalist Earldom of Salisbury
+    historical_friend = B0S
+
+    #Ruler: Jocelin of Wells, Bishop of Bath and Wells (Jocelin de Wells)
+    monarch = {
+        name = "Jocelin I"
+        dynasty = "Wells"
+        birth_date = 1172.1.1
+        adm = 5 #Master builder who began constructing the glorious Wells Cathedral
+        dip = 4 #Key royal counselor who stayed by King John's side at Runnymede
+        mil = 2 #Focused primarily on ecclesiastical fortresses rather than expansion
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH MONASTIC THEOCRACY]
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (Wessex/Somerset)---
+        name = "Agnes"
+        dynasty = "Local Abbey" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1185.1.1
+        death_date = 1235.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: William of Bitton (Eldest nephew and groomed ecclesiastical successor)
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "Bitton" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1198.1.1 #We have burger all - Prussia
+        death_date = 1264.4.3
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3 #Highly capable administrator who navigated post-Baron war reconstruction
+    }
+}
+
+
+#---LATER TIMELINE ADJUSTMENTS---
+
+1380.1.1 = { #The black death and economic shifts / Secularization of local power structures
+    remove_historical_rival = GLR
+    historical_rival = FRA #Kingdom of France
+    historical_friend = GLR #Former rival converted to a defensive buffer block against Wales
+}
+
+1392.1.1 = { #Title undergoes structural administrative streamlining
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 6 #Remains minor bishopric / Autonomous march
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    historical_rival = FRA
+    historical_friend = GLR
+
+    #Ruler: Thomas Beckington, Bishop of Bath and Wells (Famed statesman and architectural patron)
+    monarch = {
+        name = "Thomas I"
+        dynasty = "Beckington"
+        birth_date = 1390.1.1
+        adm = 5 #Brilliant builder who reconstructed the historic palace gates and conduits
+        dip = 4 #Former Secretary to King Henry VI and seasoned European diplomat
+        mil = 2 #Peace-minded prelate focused on education and canonical law
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR THEOCRATIC BLOCK]
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (England)---
+        name = "Joan"
+        dynasty = "Somerset" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1402.1.1
+        death_date = 1455.1.1
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Robert Stillington (Rising star clerk, future Chancellor of England)
+    heir = {
+        name = "Robert"
+        monarch_name = "Robert I"
+        dynasty = "Stillington" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1420.1.1
+        death_date = 1491.5.1
+        claim = 90
+        adm = 4
+        dip = 4 #A deeply strategic legal mastermind who later authored "Titulus Regius"
+        mil = 2
+    }
+}

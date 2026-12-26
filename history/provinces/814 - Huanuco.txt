@@ -1,0 +1,36 @@
+#814 - Huanuco
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Huanuco"
+is_city = yes
+
+#Province Culture
+culture = inca
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = llama
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HJA
+controller = HJA
+add_core = HJA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1

@@ -1,0 +1,38 @@
+#4049 - Ibo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ibo"
+is_city = yes
+
+#Province Culture
+culture = swahili
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZAN
+controller = ZAN
+add_core = ZAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 4  
+base_production = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

@@ -1,0 +1,655 @@
+# VU Black Death (the Great Mortality) - see events/vu_black_death.txt
+
+# Province: lose one point of development, never below 1 in any category
+vu_bd_lose_tax = {
+	if = { limit = { base_tax = 2 } add_base_tax = -1 }
+}
+vu_bd_lose_production = {
+	if = { limit = { base_production = 2 } add_base_production = -1 }
+}
+vu_bd_lose_manpower = {
+	if = { limit = { base_manpower = 2 } add_base_manpower = -1 }
+}
+
+# Province: the first wave kills about a third of the people
+vu_bd_dev_loss_great_mortality = {
+	if = {
+		limit = { development = 60 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 45 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 36 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 30 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+	}
+	else_if = {
+		limit = { development = 24 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 18 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 12 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+	}
+	else_if = {
+		limit = { development = 9 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 6 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 4 }
+		vu_bd_lose_tax = yes
+	}
+}
+
+# Province: the first wave with care or medicinal supply: about a quarter
+vu_bd_dev_loss_great_mortality_c1 = {
+	if = {
+		limit = { development = 60 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 45 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 36 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 30 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+	}
+	else_if = {
+		limit = { development = 24 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 18 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+	}
+	else_if = {
+		limit = { development = 12 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 9 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 6 }
+		vu_bd_lose_tax = yes
+	}
+	else_if = {
+		limit = { development = 4 }
+		vu_bd_lose_tax = yes
+	}
+}
+
+# Province: the first wave with care and medicinal supply: about a fifth
+vu_bd_dev_loss_great_mortality_c2 = {
+	if = {
+		limit = { development = 60 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 45 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 36 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+	}
+	else_if = {
+		limit = { development = 30 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 24 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 18 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+	}
+	else_if = {
+		limit = { development = 12 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 9 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 6 }
+		vu_bd_lose_tax = yes
+	}
+	else_if = {
+		limit = { development = 5 }
+		vu_bd_lose_tax = yes
+	}
+}
+
+# Province: a severe outbreak kills about a tenth
+vu_bd_dev_loss_recurrence = {
+	if = {
+		limit = { development = 40 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+		vu_bd_lose_tax = yes
+	}
+	else_if = {
+		limit = { development = 30 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+		vu_bd_lose_manpower = yes
+	}
+	else_if = {
+		limit = { development = 20 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 8 }
+		vu_bd_lose_tax = yes
+	}
+}
+
+# Province: a later outbreak only dents the larger towns
+vu_bd_dev_loss_minor = {
+	if = {
+		limit = { development = 40 }
+		vu_bd_lose_tax = yes
+		vu_bd_lose_production = yes
+	}
+	else_if = {
+		limit = { development = 20 }
+		vu_bd_lose_tax = yes
+	}
+}
+
+# Province: the plague takes hold here. The Black Death (first wave) is the deadliest; later outbreaks
+# weaken with each prevention milestone: severe until the Lazaretto, serious until On Contagion, then negligible
+# for owners who have embraced Medicine (serious for the rest).
+vu_bd_infect = {
+	if = {
+		limit = { has_global_flag = vu_bd_great_mortality }
+		add_province_modifier = { name = vu_black_death_province duration = 730 }
+		set_province_flag = vu_bd_great_mortality_here
+	}
+	else_if = {
+		limit = { NOT = { has_global_flag = vu_bd_resist_2 } }
+		add_province_modifier = { name = vu_plague_severe duration = 365 }
+		set_province_flag = vu_bd_severe_here
+	}
+	else_if = {
+		limit = {
+			OR = {
+				NOT = { has_global_flag = vu_bd_resist_4 }
+				owner = { NOT = { has_institution = medicine } }
+			}
+		}
+		add_province_modifier = { name = vu_plague_outbreak duration = 365 }
+		set_province_flag = vu_bd_outbreak_here
+	}
+	else = {
+		add_province_modifier = { name = vu_plague_minor duration = 180 }
+	}
+	province_event = { id = vu_black_death.2 days = 30 }
+	owner = {
+		if = {
+			limit = {
+				has_global_flag = vu_bd_great_mortality
+				NOT = { has_country_modifier = vu_great_mortality }
+			}
+			country_event = { id = vu_black_death.3 }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_global_flag = vu_bd_great_mortality }
+				OR = {
+					NOT = { has_global_flag = vu_bd_resist_4 }
+					NOT = { has_institution = medicine }
+				}
+				NOT = { has_country_modifier = vu_plague_returns }
+			}
+			country_event = { id = vu_black_death.10 }
+		}
+	}
+}
+
+# Province: exposed to the plague. Bath houses (sanitation), the prevention milestones (Boards of Health and the Cordon Sanitaire only for
+# owners who have embraced Medicine), lazarettos or sealed gates, doctors or the Enlightenment,
+# and the Quarantine age ability each give a chance to escape.
+vu_bd_catch = {
+	if = {
+		limit = {
+			has_global_flag = vu_bd_resist_5
+			owner = { has_institution = medicine }
+		}
+		random = { chance = 40 vu_bd_catch_1 = yes }
+	}
+	else_if = {
+		limit = {
+			has_global_flag = vu_bd_resist_3
+			owner = { has_institution = medicine }
+		}
+		random = { chance = 60 vu_bd_catch_1 = yes }
+	}
+	else_if = {
+		limit = { has_global_flag = vu_bd_resist_1 }
+		random = { chance = 80 vu_bd_catch_1 = yes }
+	}
+	else = { vu_bd_catch_1 = yes }
+}
+vu_bd_catch_1 = {
+	if = {
+		limit = { owner = { OR = { has_country_modifier = vu_bd_lazaretto has_country_modifier = vu_bd_sealed_gates } } }
+		random = { chance = 50 vu_bd_catch_2 = yes }
+	}
+	else = { vu_bd_catch_2 = yes }
+}
+vu_bd_catch_2 = {
+	if = {
+		limit = { owner = { OR = { has_country_flag = has_competent_doctors has_institution = enlightenment } } }
+		random = { chance = 50 vu_bd_catch_3 = yes }
+	}
+	else = { vu_bd_catch_3 = yes }
+}
+vu_bd_catch_3 = {
+	if = {
+		limit = { owner = { has_age_ability = ab_quarantine } }
+		random = { chance = 67 vu_bd_catch_4 = yes }
+	}
+	else = { vu_bd_catch_4 = yes }
+}
+vu_bd_catch_4 = {
+	if = {
+		limit = { vu_bd_has_sanitation = yes }
+		random = { chance = 75 vu_bd_infect = yes }
+	}
+	else = { vu_bd_infect = yes }
+}
+
+# Province: the plague has run its course here. Care (apothecary, hospital, medical facility) and
+# medicinal supply (herbs, medicaments) each lower the deaths by one step.
+vu_bd_aftermath = {
+	if = {
+		limit = { has_province_flag = vu_bd_great_mortality_here }
+		if = {
+			limit = {
+				vu_bd_has_care = yes
+				vu_bd_has_supply = yes
+			}
+			vu_bd_dev_loss_great_mortality_c2 = yes
+		}
+		else_if = {
+			limit = {
+				OR = {
+					vu_bd_has_care = yes
+					vu_bd_has_supply = yes
+				}
+			}
+			vu_bd_dev_loss_great_mortality_c1 = yes
+		}
+		else = {
+			vu_bd_dev_loss_great_mortality = yes
+		}
+		add_province_modifier = { name = vu_deserted_villages duration = 18250 }
+		clr_province_flag = vu_bd_great_mortality_here
+	}
+	else_if = {
+		limit = { has_province_flag = vu_bd_severe_here }
+		if = {
+			limit = {
+				vu_bd_has_care = no
+				vu_bd_has_supply = no
+			}
+			vu_bd_dev_loss_recurrence = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					vu_bd_has_care = yes
+					vu_bd_has_supply = yes
+				}
+			}
+			vu_bd_dev_loss_minor = yes
+		}
+		add_province_modifier = { name = vu_deserted_villages duration = 7300 }
+		clr_province_flag = vu_bd_severe_here
+	}
+	else_if = {
+		limit = { has_province_flag = vu_bd_outbreak_here }
+		if = {
+			limit = {
+				vu_bd_has_care = no
+				vu_bd_has_supply = no
+			}
+			vu_bd_dev_loss_minor = yes
+		}
+		clr_province_flag = vu_bd_outbreak_here
+	}
+	clr_province_flag = vu_bd_survived
+	set_province_flag = vu_bd_survived
+	owner = {
+		if = {
+			limit = {
+				has_country_modifier = vu_great_mortality
+				NOT = { any_owned_province = { vu_bd_is_infected = yes } }
+			}
+			country_event = { id = vu_black_death.4 }
+		}
+		else_if = {
+			limit = {
+				has_country_modifier = vu_plague_returns
+				NOT = { any_owned_province = { vu_bd_is_infected = yes } }
+			}
+			remove_country_modifier = vu_plague_returns
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = vu_bd_great_mortality
+			NOT = { any_province = { vu_bd_is_infected = yes } }
+		}
+		clr_global_flag = vu_bd_great_mortality
+		set_global_flag = vu_bd_black_death_over
+		every_country = {
+			limit = { has_country_flag = vu_bd_struck_great_mortality }
+			country_event = { id = vu_black_death.9 }
+		}
+	}
+}
+
+# Startup: a game starting after the first wave only gets the later outbreaks
+vu_black_death_setup = {
+	if = {
+		limit = { is_year = 1400 }
+		set_global_flag = vu_bd_began
+		set_global_flag = vu_bd_last_outbreak
+		set_global_flag = vu_bd_black_death_over
+		set_global_flag = vu_bd_resist_1
+		set_global_flag = vu_bd_resist_2
+	}
+}
+
+# Country (on_yearly_pulse_5): new outbreaks of plague until the Age of Revolutions,
+# and the prevention milestones that make each outbreak weaker and rarer. Each milestone comes decades after
+# the one before and needs the world to have reached an institution; a random country (1% a year each) triggers it,
+# and the medical ones need a learned country: 2 libraries (Boards of Health), 2 schools (On Contagion),
+# a university (Cordon Sanitaire).
+vu_black_death_yearly = {
+	if = {
+		limit = { vu_bd_recurrence_can_start = yes }
+		random = { chance = 1 country_event = { id = vu_black_death.8 } }
+	}
+	if = {
+		limit = {
+			has_global_flag = vu_bd_black_death_over
+			NOT = { has_global_flag = vu_bd_resist_1 }
+			had_global_flag = { flag = vu_bd_black_death_over days = 7300 }
+			vu_bd_plague_era = yes
+		}
+		random = {
+			chance = 1
+			set_global_flag = vu_bd_resist_1
+			every_country = {
+				limit = { capital_scope = { vu_bd_plague_lands = yes } }
+				country_event = { id = vu_black_death.11 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = vu_bd_resist_1
+			NOT = { has_global_flag = vu_bd_resist_2 }
+			had_global_flag = { flag = vu_bd_resist_1 days = 14600 }
+			vu_bd_plague_era = yes
+		}
+		random = {
+			chance = 1
+			set_global_flag = vu_bd_resist_2
+			every_country = {
+				limit = { capital_scope = { vu_bd_plague_lands = yes } }
+				country_event = { id = vu_black_death.12 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = vu_bd_resist_2
+			NOT = { has_global_flag = vu_bd_resist_3 }
+			had_global_flag = { flag = vu_bd_resist_2 days = 14600 }
+			vu_bd_plague_era = yes
+			is_institution_enabled = renaissance
+			num_of_owned_provinces_with = {
+				value = 2
+				has_building = library
+			}
+		}
+		random = {
+			chance = 1
+			set_global_flag = vu_bd_resist_3
+			every_country = {
+				limit = { capital_scope = { vu_bd_plague_lands = yes } }
+				country_event = { id = vu_black_death.13 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = vu_bd_resist_3
+			NOT = { has_global_flag = vu_bd_resist_4 }
+			had_global_flag = { flag = vu_bd_resist_3 days = 18250 }
+			vu_bd_plague_era = yes
+			is_institution_enabled = printing_press
+			num_of_owned_provinces_with = {
+				value = 2
+				has_building = school
+			}
+		}
+		random = {
+			chance = 1
+			set_global_flag = vu_bd_resist_4
+			every_country = {
+				limit = { capital_scope = { vu_bd_plague_lands = yes } }
+				country_event = { id = vu_black_death.14 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = vu_bd_resist_4
+			NOT = { has_global_flag = vu_bd_resist_5 }
+			had_global_flag = { flag = vu_bd_resist_4 days = 18250 }
+			vu_bd_plague_era = yes
+			is_institution_enabled = global_trade
+			num_of_owned_provinces_with = {
+				value = 1
+				has_building = university
+			}
+		}
+		random = {
+			chance = 1
+			set_global_flag = vu_bd_resist_5
+			every_country = {
+				limit = { capital_scope = { vu_bd_plague_lands = yes } }
+				country_event = { id = vu_black_death.15 }
+			}
+		}
+	}
+}

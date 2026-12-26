@@ -1,0 +1,30 @@
+#ZAH - Zahringen
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+primary_culture = swiss
+add_accepted_culture = swabian 
+religion = catholic
+technology_group = western
+unit_type = western
+capital = 165 # Bern -- founded by Berthold V himself in 1191
+
+#History by DM
+1215.5.3 = {
+	# BERTHOLD V, DUKE OF ZAHRINGEN 1186-1218 -- THE LAST OF THE LINE. He FOUNDED BERN in
+	# 1191 and his father founded Fribourg; he held the Rectorate of Burgundy and the
+	# imperial advocacy over Zurich, and he twice refused to be made King of the Romans.
+	# He dies on 18 February 1218 without an heir. His lands are divided between Kyburg
+	# and Urach -- and Bern and Zurich, with nobody above them any more, become FREE
+	# IMPERIAL CITIES. Everything that becomes Switzerland starts from that hole.
+	monarch = {
+		name = "Berthold"
+		monarch_name = "Berthold V"
+		dynasty = "von Zaehringen"
+		birth_date = 1160.1.1
+		death_date = 1218.2.18
+		adm = 4
+		dip = 4
+		mil = 4
+	}
+}

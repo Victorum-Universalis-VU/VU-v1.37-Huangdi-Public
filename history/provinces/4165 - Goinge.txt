@@ -1,0 +1,36 @@
+#4165 - Göinge
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Åhus"			#Gladsax in vanilla. Could also be Vä
+is_city = yes
+
+#Province Culture
+culture = danish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = amber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = DAN
+owner = DAN
+controller = DAN
+
+#Claimants
+add_core = SKN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2 

@@ -1,0 +1,75 @@
+#ADU - Andalusia
+government = monarchy
+primary_culture = andalusi_arabic #VU 2026-10-29: was andalucian - ADU is Sunni al-Andalus
+religion = sunni
+technology_group = muslim
+capital = 225	# Cordoba
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initialising the independent, high-prestige
+    # Islamic state of Al-Andalus, matching your Emirate Tier (Rank 5).
+    # Instantiating line 13 from your master reference matrix:
+    add_government_reform = unlocked_islamic_emirate_reform
+    government_rank = 5 # Emirate Tier
+
+    historical_rival = CAS # Castile / Existential northern Christian threat launching major Reconquista offensives
+    historical_rival = ARA # Aragon / Competitive eastern Christian crown pressing Iberian borders
+    historical_friend = MOR # Morocco / Crucial southern Islamic dynastic ally and protective naval shield
+
+    monarch = {
+        name = "Muhammad"
+        monarch_name = "Muhammad I"
+        dynasty = "al-Nasir" # Standing as the traditional Almohad regional branch baseline
+        birth_date = 1182.1.1
+        adm = 4 # Shrewd administrative supervisor who organized local tax, agricultural, and urban registers
+        dip = 3
+        mil = 4 # Hardened commander who heavily reinforced the stone walls and citadel complex of Cordoba
+    }
+    heir = {
+        name = "Yusuf"
+        monarch_name = "Yusuf II"
+        dynasty = "al-Nasir"
+        birth_date = 1203.1.1
+        death_date = 1224.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Guadalquivir Guard Captain"
+        type = general
+        manuever = 4 # Superb operational navigation through local river valleys, olive groves, and sierra passes
+        fire = 1
+        shock = 4 # Capable shock vanguard commander seasoned by heavy frontier skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Emirate setup carries over automatically into the 1444 campaign start date.
+    historical_rival = CAS # Castile / Continuous intense border skirmishes and existential crusading pressure
+
+    monarch = {
+        name = "Muhammad"
+        monarch_name = "Muhammad X"
+        dynasty = "Nasrid" # Reflecting the late-medieval shifting dynastic center of gravity in Andalusia
+        birth_date = 1415.1.1
+        adm = 4 # Astute domestic manager who successfully repaired defensive works and civic registers
+        dip = 4 # Shrewd negotiator balancing intricate diplomatic truces with neighboring Christian realms
+        mil = 3
+    }
+    heir = {
+        name = "Sa'd"
+        monarch_name = "Sa'd I"
+        dynasty = "Nasrid"
+        birth_date = 1435.1.1
+        death_date = 1465.1.1
+        claim = 90
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

@@ -1,0 +1,33 @@
+#4410 - Kumari
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kumari"
+is_city = yes
+
+#Province Culture
+culture = malayalam
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VND
+controller = VND
+add_core = VND
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 6
+base_manpower = 4

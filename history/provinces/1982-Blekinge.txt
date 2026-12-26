@@ -1,0 +1,44 @@
+#1982 - Blekinge
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ronneby"
+is_city = yes
+
+#Province Culture
+culture = danish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SWE
+controller = SWE
+add_core = SWE
+
+#Claimants
+add_core = DAN
+add_core = SKN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+# Blekinge was part of the medieval Danish kingdom.
+1215.5.3 = { owner = DAN controller = DAN add_core = DAN remove_core = SWE }
+1440.1.1 = { owner = DAN controller = DAN add_core = DAN add_core = SWE } # Danish territorial lands - By San Felipe

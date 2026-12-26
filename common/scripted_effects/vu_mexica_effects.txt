@@ -1,0 +1,80 @@
+# VU - the rise of the Mexica (events/vu_mexica_events.txt, decisions/vu_mexica_decisions.txt)
+
+# Country (the new Aztec Empire): bring Tlacopan and Texcoco in as Triple Alliance partners
+vu_mexica_make_partners = {
+	# Tlacopan - the Tepanec partner
+	if = {
+		limit = { owns = 4571 }
+		4571 = {
+			add_core = TLP
+			remove_core = AZC
+		}
+		release = TLP
+		create_subject = {
+			subject_type = vu_aztec_alliance_partner
+			subject = TLP
+		}
+	}
+	else_if = {
+		limit = {
+			exists = TLP
+			TLP = { is_subject_of = ROOT }
+		}
+		create_subject = {
+			subject_type = vu_aztec_alliance_partner
+			subject = TLP
+		}
+	}
+	else_if = {
+		limit = {
+			exists = AZC
+			AZC = { is_subject_of = ROOT }
+		}
+		create_subject = {
+			subject_type = vu_aztec_alliance_partner
+			subject = AZC
+		}
+	}
+	# Texcoco - the Acolhua partner
+	if = {
+		limit = { owns = 4570 }
+		4570 = {
+			add_core = TXC
+			remove_core = AZC
+		}
+		release = TXC
+		create_subject = {
+			subject_type = vu_aztec_alliance_partner
+			subject = TXC
+		}
+	}
+	else_if = {
+		limit = {
+			exists = TXC
+			TXC = {
+				OR = {
+					is_subject_of = ROOT
+					AND = {
+						is_subject = no
+						NOT = { war_with = ROOT }
+						ai = yes
+					}
+				}
+			}
+		}
+		create_subject = {
+			subject_type = vu_aztec_alliance_partner
+			subject = TXC
+		}
+	}
+}
+
+# Startup: a game starting after 1428 has the Triple Alliance in place already
+vu_mexica_setup = {
+	if = {
+		limit = { is_year = 1430 }
+		set_global_flag = vu_tenochtitlan_founded
+		set_global_flag = vu_mexica_kingdom
+		set_global_flag = vu_triple_alliance
+	}
+}

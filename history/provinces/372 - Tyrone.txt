@@ -1,0 +1,38 @@
+#372 - Tyrone
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dún Geanainn"
+is_city = yes
+
+#Province Culture
+culture = celtic_irish_culture #Was irish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TYR
+controller = TYR
+add_core = TYR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Dungannon, Geanann's fort. Castle on the hill, etc. etc. Tyrone is a major power in the region and so this place deserves a fort.

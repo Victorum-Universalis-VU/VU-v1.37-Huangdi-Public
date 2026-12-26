@@ -1,0 +1,26 @@
+#MVA - Moravia
+government = monarchy
+add_government_reform = vu_eue_principality_reform
+government_rank = 7 #Principality_Reform
+primary_culture = moravian
+religion = catholic
+capital = 4237 # Olomouc
+#technology_group = eastern
+technology_group = bohemian_tech_group
+unit_type = western
+
+#History by DM
+1215.5.3 = {
+	# VLADISLAUS HENRY, Margrave of Moravia 1197-1222 -- brother of Ottokar I of Bohemia, and
+	# the man who handed him the crown rather than fight him for it.
+	monarch = {
+		name = "Vladislav"
+		monarch_name = "Vladislaus Henry"
+		dynasty = "Premyslid"
+		birth_date = 1160.1.1
+		death_date = 1222.1.1
+		adm = 4
+		dip = 4
+		mil = 3
+	}
+}

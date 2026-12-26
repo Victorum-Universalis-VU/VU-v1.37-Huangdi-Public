@@ -1,0 +1,48 @@
+#Z3N - Zengids
+government = monarchy
+add_government_reform = islamic_sultanate_reform
+government_rank = 6
+primary_culture = al_suryah_arabic
+religion = sunni
+technology_group = persian_tech_group
+unit_type = muslim
+capital = 411 #Mosul
+add_army_professionalism = 0.05
+
+#History by DM
+1178.1.1 = { 
+    monarch = {
+        name = "Badr al-Din"  
+        dynasty = "Lu'lu'"
+        birth_date = 1178.1.1 #37 years old
+        regent = yes
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+	add_ruler_personality = vu_legendary_statesman_personality
+	add_ruler_personality = vu_megalomaniac_personality
+}
+
+1211.1.1 = {
+    heir = {
+        name = "Izz al-Din Mas'ud"
+        monarch_name = "Izz al-Din Mas'ud II"
+        dynasty = "Zengi"
+        birth_date = 1211.1.1 #Ascended the throne at the age of 10
+        death_date = 1218.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 3
+        leader = {	
+			name = "Nur ad-Din Zengi"	
+			type = general	
+			fire = 4	
+			shock = 2	
+			manuever = 3	
+			siege = 1 
+		}
+    }
+    add_heir_personality = vu_defender_personality
+}

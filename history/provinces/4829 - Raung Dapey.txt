@@ -1,0 +1,38 @@
+#4829 - Raung Dapey
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Raung Dapey"
+is_city = yes
+
+#Province Culture
+culture = koho
+
+#Province Religion
+religion = khmer_loeu
+
+#Province Trade Goods
+trade_goods = rice
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+#Resources
+latent_trade_goods = {
+	rubber
+}

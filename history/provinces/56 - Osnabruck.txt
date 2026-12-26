@@ -1,0 +1,33 @@
+#56 - Osnabrück
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Osnabrück"
+is_city = yes
+
+#Province Culture
+culture = hannoverian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OSN
+controller = OSN
+add_core = OSN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6			#Longtime member of the Hanseatic League and generally a bit richer than the surrounding area, but nothing spectacular
+base_manpower = 4 

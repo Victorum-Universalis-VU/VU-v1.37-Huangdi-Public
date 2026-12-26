@@ -1,0 +1,36 @@
+#1155 - Kano
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Kano"
+
+#Province Culture
+culture = hausa
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dyes
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KAN
+controller = KAN
+add_core = KAN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 10
+base_tax = 10 
+base_production = 10
+
+#Commerce
+center_of_trade = 3

@@ -1,0 +1,54 @@
+#2670 - Tkaronto
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Teiaiagon" #Name unknown now called the Mantle Site located in modern Whitchurch–Stouffville using later Iroquois name Teiaiagon instead
+
+#Province Culture
+culture = huron
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = grain #Maize evidence suggest early pre contact natives grew massive amounts and even traded it with neighbours VANILLA good is tobacco VANILLANOTE nearby Petuns were called the Tobacco indians
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TAH
+controller = TAH
+add_core = TAH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 6
+base_manpower = 3
+
+#Commerce
+center_of_trade = 2
+
+#Resources
+latent_trade_goods = {
+    oil
+}
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2

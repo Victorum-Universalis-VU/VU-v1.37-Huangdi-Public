@@ -1,0 +1,110 @@
+#PWF - Powys_Fadog
+government = monarchy
+add_government_reform = vu_unlocked_welsh_principality_reform
+government_rank = 1 #Lordship
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_welsh_culture #Was welsh
+#add_accepted_culture = english	#Welsh hate the English
+religion = catholic
+capital = 8140	#Llangollen
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR POWYS FADOG
+#==========================================================
+1160.1.1 = { #Dynastic partition of Powys / Unquenchable fraternal blood feud with the southern branch
+    historical_rival = PWY #Powys Wenwynwyn
+}
+1191.1.1 = { #Whittington Castle dispute / Permanent border conflict with the Palatinate Earls
+    historical_rival = CST #County Palatine of Chester
+}
+1194.1.1 = { #Llywelyn the Great takes Gwynedd / Northern Welsh hegemon expansion threat
+    historical_rival = GND #Principality of Gwynedd
+}
+1211.1.1 = { #Welsh Coalition unifies / Absolute defensive and cultural alliance with Llywelyn
+	remove_historical_rival = GND
+}
+1215.5.3 = {
+	add_government_reform = vu_welsh_principality_reform #VU 2026-10-15: subject of Gwynedd (vu_welsh_principality, British_alliances.txt) - Madog ap Gruffudd Maelor held under Llywelyn; the independent reform made the game ask to replace it
+	government_rank = 7 #Welsh Principality
+    #Madog ap Gruffydd Maelor, Prince of Powys Fadog (Welsh Coalition Anchor)
+    monarch = {
+        name = "Madog"
+        dynasty = "Mathrafal"
+        birth_date = 1170.1.1
+        adm = 3
+        dip = 4 #Shrewd regional diplomat who built Valle Crucis Abbey and managed alliances
+        mil = 4 #Capable field commander who successfully defended the Dee valley
+    }
+    #Gwladus ferch Ithel (Native North Welsh Noblewoman)
+    queen = {
+        country_of_origin = PWF
+        name = "Gwladus"
+        dynasty = "Mathrafal" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1175.1.1
+        death_date = 1236.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+    #Gruffydd Maelor II (Madog's eldest son and dedicated successor)
+    heir = {
+        name = "Gruffydd"
+        monarch_name = "Gruffydd II"
+        dynasty = "Mathrafal" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1198.1.1 #We have burger all - Prussia
+        death_date = 1269.12.7
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 4 #Veteran frontier commander who fiercely maintained the alliance with Gwynedd
+    }
+}
+1283.1.1 = { #Edwardian Conquest of Wales / Total dissolution of native sovereign titles
+    remove_historical_rival = CST
+    remove_historical_friend = GND
+}
+1337.5.24 = { #Outbreak of the Hundred Years' War / Welsh longbow divisions levied to fight France
+    historical_rival = FRA #Kingdom of France
+}
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = FRA
+
+    #Ruler: King Henry VI of Lancaster (Powys Fadog lands fully integrated into the English Crown)
+    monarch = {
+        name = "Henry VI"
+        dynasty = "Lancaster"
+        birth_date = 1421.12.6
+        adm = 2 #Pious but severely weak administration, setting up the Wars of the Roses
+        dip = 2
+        mil = 1
+    }
+    #Margaret of Anjou (The 'French She-Wolf')
+    queen = {
+        country_of_origin = FRA
+        name = "Marguerite"
+        dynasty = "d'Anjou" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1430.3.23
+        death_date = 1482.8.25
+        female = yes
+        adm = 4 #Aggressive, highly capable political manager of the Lancastrian faction
+        dip = 3
+        mil = 4
+    }
+    #Edward of Westminster, Prince of Wales
+    heir = {
+        name = "Edward"
+        monarch_name = "Edward IV"
+        dynasty = "Lancaster" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1444.1.1
+        death_date = 1471.5.4
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+

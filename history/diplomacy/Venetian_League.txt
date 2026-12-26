@@ -1,0 +1,61 @@
+# Venetian League Members
+
+# [VU rank-fix] REMOVED: VEN -> LAE. The Latin Empire is rank 9 (Empire), and NO EMPIRE MAY
+# EVER BE SUBJUGATED -- the highest subjugatable tier is 8 (Kingdom). It is also wrong
+# historically: Venice held "a quarter and half a quarter of Romania", but the Latin
+# Emperor was sovereign, not a Venetian vassal. Deleting this makes LAE's existing
+# vu_unlocked_eue_empire_reform (independent tier) correct.
+#dependency = {
+#    subject_type = vu_venetian_republic
+#	first = VEN
+#	second = LAE
+#	start_date = 1204.10.1
+#	end_date = 1261.1.1
+#}
+
+dependency = {
+    subject_type = vu_venetian_republic
+	first = VEN
+	second = CCN
+	start_date = 1209.1.1
+	end_date = 1216.1.1
+}
+
+dependency = {
+    subject_type = vu_venetian_republic
+	first = VEN
+	second = NRP
+	start_date = 1215.5.3
+	end_date = 1444.1.1
+}
+
+dependency = {
+    subject_type = vu_venetian_republic
+	first = VEN
+	second = NAX
+	start_date = 1207.1.1
+	end_date = 1444.1.1 # [VU fix] was 1579.1.1 -- Naxos had TWO live Venetian dependencies at 1444.
+}
+
+dependency = {
+    subject_type = vu_venetian_republic
+	first = VEN
+	second = CDA
+	start_date = 1205.1.1
+	end_date = 1444.1.1 # [VU fix] was 1667.1.1 -- Candia (Crete) had TWO live Venetian dependencies at 1444.
+}
+
+dependency = {
+    subject_type = vu_venetian_republic
+	first = VEN
+	second = NAX
+	start_date = 1444.1.1
+	end_date = 1566.6.1
+}
+
+guarantee = {
+	first = VEN
+	second = KNI
+	start_date = 1444.1.1
+	end_date = 1522.12.21
+}

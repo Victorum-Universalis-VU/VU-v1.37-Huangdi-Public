@@ -1,0 +1,83 @@
+#EPI - Despotate of Epirus 
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy tier - the Despotate
+#technology_group = western
+technology_group = italian_tech_group
+unit_type = western
+# NOTE: the undated block is the 1444 truth -- by then Epirus is the Tocco despotate,
+# Italian and Catholic. At 1215 it is a GREEK ORTHODOX Byzantine successor state, so the
+# 1215.5.3 block below sets greek/orthodox and the 1444.11.11 block reverts it.
+primary_culture = neapolitan
+add_accepted_culture = greek
+religion = catholic
+capital = 7125 # Until the mainland Greek holdings of the Despot were conquered in the SkanderWar against the Ottomans, he ruled from Lefkada. After that, from Kefallonia.
+
+#History by DM
+1215.5.3 = {
+	# Theodore Komnenos Doukas, ruler of Epirus 1215-1230. Succeeded his half-brother
+	# Michael I, assassinated 1214/15. Took Thessalonica in 1224.
+	primary_culture = greek
+	add_accepted_culture = neapolitan
+	religion = orthodox
+	monarch = {
+		name = "Theodore"
+		monarch_name = "Theodore I"
+		dynasty = "Komnenos Doukas"
+		birth_date = 1180.1.1
+		death_date = 1253.1.1
+		adm = 4
+		dip = 3
+		mil = 5
+	}
+}
+
+#History by DM
+1385.1.1 = {
+	monarch = {
+		name = "Esau I"
+		dynasty = "de Buondelmonti"
+		dip = 1
+		adm = 1
+		mil = 2
+	}
+}
+
+1411.2.6 = {
+	monarch = {
+		name = "Giorgio I"
+		dynasty = "de Buondelmonti"
+		dip = 0
+		adm = 0
+		mil = 0
+	}
+}
+
+1411.2.26 = {
+	monarch = {
+		name = "Carlo I"
+		dynasty = "Tocco"
+		dip = 4
+		adm = 4
+		mil = 3
+	}
+}
+
+1429.6.4 = {
+	monarch = {
+		name = "Carlo II"
+		dynasty = "Tocco"
+		dip = 0
+		adm = 1
+		mil = 3
+	}
+}
+
+1444.11.11 = {
+	# REVERT to the 1444 truth. The 1215.5.3 block sets greek/orthodox (the Byzantine
+	# successor state under Theodore Komnenos Doukas) and it ALSO fires at the 1444 start,
+	# so it must be undone here: by 1444 Epirus is the Tocco despotate, Italian and Catholic.
+	primary_culture = neapolitan
+	add_accepted_culture = greek
+	religion = catholic
+}

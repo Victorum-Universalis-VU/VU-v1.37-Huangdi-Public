@@ -1,0 +1,46 @@
+#7698 - Koerich
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Koerich"
+is_city = yes
+
+#Province Culture
+culture = luxembourgish
+
+#Province Religion
+religion = catholic 
+
+#Province Trade Goods
+trade_goods = livestock #I've changed this to livestock because of the latent buildings requirement and since you need this to make leather (By San Felipe).
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LUX
+controller = LUX
+add_core = LUX
+
+#Claimants
+add_core = BUR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 4
+base_manpower = 2
+
+#Resources
+latent_trade_goods = {
+	coal
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

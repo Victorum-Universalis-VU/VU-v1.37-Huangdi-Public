@@ -1,0 +1,153 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CALIPHATE PROVINCE TRIGGERED MODIFIERS
+#==========================================================
+# Rewritten for VU v1.37.* by Darth Modus
+# All vu_ event calls replaced with direct effects or VU scripted effects.
+# All vu_ trigger references replaced with VU equivalents.
+#==========================================================
+
+# Grants diplomatic bonuses to the province's owner when the Caliph resides here.
+vu_caliphate_baghdad_modifier = {
+    potential = {
+        always = yes
+    }
+
+    trigger = {
+        OR = {
+            has_province_modifier = Abbasid_Caliph_in_province
+            owner = {
+                vu_is_ToR_caliphate = yes
+                vu_caliphate_can_benefit = yes
+            }
+        }
+        owner = {
+            religion = sunni
+        }
+    }
+
+    unjustified_demands = -0.2
+    accept_vassalization_reasons = 5
+
+    on_activation = {
+    }
+
+    on_deactivation = {
+    }
+}
+
+# Hidden: fires when a foreign controller captures the Caliph's province.
+# Replaces vu_abbasid_events.3 / .22 with direct VU modifier application.
+ABA_check_if_occupied_by_muslim = {
+    potential = {
+        always = yes
+    }
+
+    hidden = yes
+
+    trigger = {
+        OR = {
+            NOT = { has_province_flag = vu_caliphate_just_captured }
+            had_province_flag = {
+                flag = vu_caliphate_just_captured
+                days = 180
+            }
+        }
+        NOT = { controlled_by = owner }
+        controller = {
+            OR = {
+                NOT = { has_country_flag = Abbasid_refused_to_take_caliph }
+                had_country_flag = {
+                    flag = Abbasid_refused_to_take_caliph
+                    days = 3650
+                }
+            }
+            capital_scope = {
+                controlled_by = owner
+                NOT = { has_siege = yes }
+            }
+        }
+    }
+
+    on_activation = {
+        clr_province_flag = vu_caliphate_just_captured
+        set_province_flag = vu_caliphate_just_captured
+        controller = {
+            if = {
+                limit = { religion = sunni }
+                add_country_modifier = {
+                    name = ABA_the_capturers_of_caliph
+                    duration = 1825
+                }
+            }
+            else = {
+                add_country_modifier = {
+                    name = ABA_humiliated_by_the_pope
+                    duration = 1095
+                }
+            }
+        }
+    }
+
+    on_deactivation = {
+    }
+}
+
+# Hidden: disables the Caliph-in-province benefit if the owner cannot benefit.
+ABA_grant_modifier_if_sunni = {
+    potential = {
+        always = yes
+    }
+
+    hidden = yes
+
+    trigger = {
+        owner = {
+            NOT = { vu_caliphate_can_benefit = yes }
+        }
+    }
+
+    on_activation = {
+        remove_province_modifier = Abbasid_Caliph_in_province
+        add_permanent_province_modifier = {
+            name = Abbasid_Caliph_in_province_disabled
+            duration = -1
+        }
+    }
+
+    on_deactivation = {
+        remove_province_modifier = Abbasid_Caliph_in_province_disabled
+        add_permanent_province_modifier = {
+            name = Abbasid_Caliph_in_province
+            duration = -1
+        }
+    }
+}
+
+# Hidden: bimonthly VU caliphate state check.
+# Replaces the ME bimonthly event system (vu_abbasid_events.20).
+ABA_do_bi_monthly_checks = {
+    potential = {
+        always = yes
+    }
+
+    hidden = yes
+
+    trigger = {
+        OR = {
+            NOT = { has_global_flag = vu_caliphate_bimonthly }
+            had_global_flag = {
+                flag = vu_caliphate_bimonthly
+                days = 61
+            }
+        }
+    }
+
+    on_activation = {
+        ROOT = { vu_caliphate_bimonthly_check = yes }
+        clr_global_flag = vu_caliphate_bimonthly
+        set_global_flag = vu_caliphate_bimonthly
+    }
+
+    on_deactivation = {
+    }
+}

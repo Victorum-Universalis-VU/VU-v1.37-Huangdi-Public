@@ -1,0 +1,33 @@
+#3057 - Michelstadt 
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Michelstadt"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ERB
+controller = ERB
+add_core = ERB
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2

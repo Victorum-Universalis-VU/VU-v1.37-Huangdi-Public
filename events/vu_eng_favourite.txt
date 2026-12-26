@@ -1,0 +1,305 @@
+#########################################################################################
+# VU ENGLAND - THE KING'S FAVOURITE  (VU 2026-10-23, Darth Modus)                        #
+#                                                                                       #
+# Edward II, Piers Gaveston, the Despensers and Isabella of France (1306-1327).         #
+# History: Edward I exiled Gaveston in Feb 1307; Edward II recalled him on his accession #
+# and made him Earl of Cornwall; the barons forced the Ordinances (1311) and killed      #
+# Gaveston (1312); the Despensers rose in his place; Queen Isabella, neglected, joined   #
+# Roger Mortimer and deposed the king (1326-27).                                         #
+# .1 1 June 1306 (scheduled once at the 1215 start, vu_schedule_eng_favourite):          #
+#    exile him (history) / throw him from the tower (Braveheart what-if) / let it pass.  #
+# .2 hidden yearly check (ENG only) until a new king reigns, then .3 or .7.             #
+# .3 the favourite returns: restrain (chain ends) / shower him with honours.            #
+# .4 the Ordinances: give in / defy the barons (noble rising).                          #
+# .5 the neglected queen: honour her / ignore her (France offended, cb_insult).          #
+# .6 the Despensers: restrain (ends) / favour them (-> .8 if the queen was neglected).   #
+# .7 a bitter king (tower path).                                                         #
+# .8 the downfall: the queen and her lover depose the king.                             #
+# The consequences are political - favouritism, the barons, the queen and France.        #
+#########################################################################################
+namespace = vu_eng_favourite
+
+# The Prince's Companion (June 1306)
+country_event = {
+	id = vu_eng_favourite.1
+	title = vu_eng_favourite.1.t
+	desc = vu_eng_favourite.1.d
+	picture = VU_ENG_FAVOURITE_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		tag = ENG
+		has_heir = yes
+		NOT = { has_country_flag = vu_eng_fav_started }
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = vu_eng_fav_started
+			set_ruler_flag = vu_eng_fav_old_king
+		}
+	}
+
+	option = { # Exile him from the realm (history)
+		name = vu_eng_favourite.1.a
+		ai_chance = { factor = 80 }
+		add_prestige = 5
+		set_country_flag = vu_eng_fav_exiled
+		hidden_effect = { country_event = { id = vu_eng_favourite.2 days = 365 } }
+	}
+
+	option = { # Throw him from the tower!
+		name = vu_eng_favourite.1.b
+		ai_chance = { factor = 5 }
+		add_prestige = 5
+		custom_tooltip = vu_eng_favourite.1.b_tt
+		set_country_flag = vu_eng_fav_tower
+		hidden_effect = { country_event = { id = vu_eng_favourite.2 days = 365 } }
+	}
+
+	option = { # Let it pass
+		name = vu_eng_favourite.1.c
+		ai_chance = { factor = 15 }
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		set_country_flag = vu_eng_fav_unchecked
+		hidden_effect = { country_event = { id = vu_eng_favourite.2 days = 365 } }
+	}
+}
+
+# Hidden: wait for the new king (checked once a year, England only)
+country_event = {
+	id = vu_eng_favourite.2
+	title = vu_eng_favourite.2.t
+	desc = vu_eng_favourite.2.d
+	picture = VU_ENG_FAVOURITE_eventPicture
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = vu_eng_favourite.2.a
+		if = {
+			limit = { is_year = 1340 }
+			# the moment has passed - the chain lapses
+			set_country_flag = vu_eng_fav_ended
+		}
+		else_if = {
+			limit = { has_ruler_flag = vu_eng_fav_old_king }
+			country_event = { id = vu_eng_favourite.2 days = 365 }
+		}
+		else_if = {
+			limit = { has_country_flag = vu_eng_fav_tower }
+			country_event = { id = vu_eng_favourite.7 }
+		}
+		else = {
+			country_event = { id = vu_eng_favourite.3 }
+		}
+	}
+}
+
+# The Favourite Returns (the new king's first days)
+country_event = {
+	id = vu_eng_favourite.3
+	title = vu_eng_favourite.3.t
+	desc = vu_eng_favourite.3.d
+	picture = VU_ENG_FAVOURITE_eventPicture
+	is_triggered_only = yes
+
+	option = { # Restrain him
+		name = vu_eng_favourite.3.a
+		ai_chance = { factor = 40 }
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		set_country_flag = vu_eng_fav_restrained
+		set_country_flag = vu_eng_fav_ended
+	}
+
+	option = { # Shower him with honours (history)
+		name = vu_eng_favourite.3.b
+		ai_chance = { factor = 60 }
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		set_country_flag = vu_eng_fav_showered
+		hidden_effect = {
+			if = {
+				limit = { has_country_flag = vu_eng_fav_unchecked }
+				country_event = { id = vu_eng_favourite.4 days = 730 }
+			}
+			else = {
+				country_event = { id = vu_eng_favourite.4 days = 1460 }
+			}
+			if = {
+				limit = { has_consort = yes }
+				country_event = { id = vu_eng_favourite.5 days = 365 }
+			}
+		}
+	}
+}
+
+# The Ordinances (the barons' answer)
+country_event = {
+	id = vu_eng_favourite.4
+	title = vu_eng_favourite.4.t
+	desc = vu_eng_favourite.4.d
+	picture = VU_ENG_ORDINANCES_eventPicture
+	is_triggered_only = yes
+
+	option = { # Give in to the barons (history: the Ordinances, Gaveston killed 1312)
+		name = vu_eng_favourite.4.a
+		ai_chance = { factor = 60 }
+		add_stability = -1
+		add_prestige = -10
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		hidden_effect = { country_event = { id = vu_eng_favourite.6 days = 2920 } }
+	}
+
+	option = { # Defy them
+		name = vu_eng_favourite.4.b
+		ai_chance = { factor = 40 }
+		add_stability = -2
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -20
+		}
+		capital_scope = {
+			spawn_rebels = {
+				type = noble_rebels
+				size = 2
+			}
+		}
+		hidden_effect = { country_event = { id = vu_eng_favourite.6 days = 1825 } }
+	}
+}
+
+# The Neglected Queen
+country_event = {
+	id = vu_eng_favourite.5
+	title = vu_eng_favourite.5.t
+	desc = vu_eng_favourite.5.d
+	picture = VU_ENG_NEGLECTED_QUEEN_eventPicture
+	is_triggered_only = yes
+
+	trigger = { has_consort = yes }
+
+	option = { # Honour the queen
+		name = vu_eng_favourite.5.a
+		ai_chance = { factor = 70 }
+		add_adm_power = -50
+		add_prestige = 10
+		set_country_flag = vu_eng_fav_queen_honoured
+	}
+
+	option = { # Ignore her
+		name = vu_eng_favourite.5.b
+		ai_chance = { factor = 30 }
+		set_country_flag = vu_eng_fav_queen_neglected
+		if = {
+			limit = { exists = FRA }
+			FRA = {
+				add_opinion = {
+					who = ROOT
+					modifier = vu_eng_fav_queen_slighted
+				}
+				add_casus_belli = {
+					target = ROOT
+					type = cb_insult
+					months = 120
+				}
+			}
+		}
+	}
+}
+
+# The Despensers (a new favourite)
+country_event = {
+	id = vu_eng_favourite.6
+	title = vu_eng_favourite.6.t
+	desc = vu_eng_favourite.6.d
+	picture = VU_ENG_FAVOURITE_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_country_flag = vu_eng_fav_ended }
+	}
+
+	option = { # Restrain them
+		name = vu_eng_favourite.6.a
+		ai_chance = { factor = 50 }
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		set_country_flag = vu_eng_fav_ended
+	}
+
+	option = { # Favour them (history)
+		name = vu_eng_favourite.6.b
+		ai_chance = { factor = 50 }
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		if = {
+			limit = { NOT = { has_country_flag = vu_eng_fav_queen_honoured } }
+			custom_tooltip = vu_eng_favourite.6.b_tt
+			hidden_effect = { country_event = { id = vu_eng_favourite.8 days = 730 } }
+		}
+		else = {
+			set_country_flag = vu_eng_fav_ended
+		}
+	}
+}
+
+# A Bitter King (the tower path)
+country_event = {
+	id = vu_eng_favourite.7
+	title = vu_eng_favourite.7.t
+	desc = vu_eng_favourite.7.d
+	picture = VU_ENG_FAVOURITE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = vu_eng_favourite.7.a
+		add_legitimacy = -20
+		add_country_modifier = {
+			name = vu_eng_fav_bitter_king
+			duration = 3650
+		}
+		hidden_effect = { country_event = { id = vu_eng_favourite.6 days = 4380 } }
+	}
+}
+
+# The Downfall (the queen and her lover depose the king)
+country_event = {
+	id = vu_eng_favourite.8
+	title = vu_eng_favourite.8.t
+	desc = vu_eng_favourite.8.d
+	picture = VU_ENG_DOWNFALL_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_country_flag = vu_eng_fav_ended }
+	}
+
+	option = {
+		name = vu_eng_favourite.8.a
+		add_stability = -2
+		add_prestige = -25
+		kill_ruler = yes
+		add_country_modifier = {
+			name = vu_eng_fav_deposition
+			duration = 3650
+		}
+		set_country_flag = vu_eng_fav_ended
+	}
+}

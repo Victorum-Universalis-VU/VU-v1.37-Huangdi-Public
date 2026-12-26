@@ -1,0 +1,33 @@
+#TRB - Terteroba (Kipchak Confederation head)
+government = monarchy
+add_government_reform = vu_kipchak_confederation_reform
+government_rank = 6
+technology_group = nomad_group
+primary_culture = cuman
+religion = tengri_pagan_reformed
+capital = 288
+
+#History by DM
+1215.5.3 = {
+	set_country_flag = vu_kipchak_confederation_unlocked
+	historical_rival = KHA #Mongol Khanate - the Kipchaks' great steppe rival
+	monarch = {
+		name = "Kotyan"
+		dynasty = "Terteroba"
+		birth_date = 1175.1.1
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+	heir = {
+		name = "Konchek"
+		monarch_name = "Konchek II"
+		dynasty = "Terteroba"
+		birth_date = 1200.1.1
+		death_date = 1255.1.1
+		claim = 90
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+}

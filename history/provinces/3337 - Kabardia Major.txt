@@ -1,0 +1,36 @@
+#3337 - Kabardia Major
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nalchik"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = kabardian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KBD
+controller = KBD
+add_core = KBD
+
+#Claimants
+add_core = CIR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 3 

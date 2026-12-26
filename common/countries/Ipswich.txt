@@ -1,0 +1,51 @@
+#IPS - Ipswich
+graphical_culture = westerngfx
+
+color = { 55  110  120 }
+
+historical_idea_groups = {
+	trade_ideas
+	economic_ideas
+	maritime_ideas
+	administrative_ideas
+	influence_ideas
+	defensive_ideas
+	expansion_ideas
+	innovativeness_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+}
+
+monarch_names = {
+	"John #0" = 60 "William #0" = 50 "Thomas #0" = 40 "Robert #0" = 40 "Richard #0" = 30
+	"Geoffrey #0" = 20 "Roger #0" = 20 "Walter #0" = 10 "Hugh #0" = 10 "Edmund #0" = 10
+	"Ralph #0" = 10 "Simon #0" = 10 "Peter #0" = 10 "Alice #0" = -1 "Margery #0" = -1
+}
+
+leader_names = {
+	Goodwin Portman Wolvard Leu Stace Baldry Sparrowe Daundy Caldwell Cobbold
+}
+
+ship_names = {
+	Orwell 
+	Gipping 
+	Ipswich 
+	Harwich 
+	Orford 
+	Deben 
+	Stour 
+	John
+	Geoffrey
+	Ralph
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

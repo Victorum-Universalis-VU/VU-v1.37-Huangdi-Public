@@ -1,0 +1,19 @@
+# 9491 - PROV9491
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 547; reverts to Sphinxy's 1444 data below.
+
+owner = BST
+controller = BST
+add_core = BST
+culture = gondi
+religion = hinduism
+capital = ""
+trade_goods = vegetables
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	culture = halbi
+} # VU revert to 1444 (Sphinxy China)

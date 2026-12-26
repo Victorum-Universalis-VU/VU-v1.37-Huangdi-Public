@@ -1,0 +1,111 @@
+#LEI - Leinster
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 # Lordship Tier
+
+primary_culture = celtic_irish_culture
+add_accepted_culture = anglo_irish
+religion = catholic
+technology_group = english_tech_group
+unit_type = western
+capital = 374	# Ferns (Liberty of Leinster)
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR LEINSTER
+#==========================================================
+1177.1.1 = { #John de Courcy's expansion triggers total defensive front against the northern Gaelic kingdoms
+    historical_rival = TYR #Kingdom of Tyrone
+}
+1189.8.29 = { #William Marshal marries Isabel de Clare / Elite integration into the royalist network
+    historical_friend = ENG #Kingdom of England
+}
+1202.1.1 = { #Outbreak of the Anglo-French war / Crown extraction of Leinster grain logistics
+    historical_rival = FRA #Kingdom of France
+}
+1215.5.3 = {
+    #William Marshal, 1st Earl of Pembroke (Lord of Leinster through marriage)
+    monarch = {
+        name = "William I"
+        dynasty = "Marshal"
+        birth_date = 1146.1.1
+        adm = 5
+        dip = 5
+        mil = 6 #Legendary military powerhouse and supreme chivalric field commander
+        leader = {
+            name = "William Marshal"
+            type = general
+            fire = 5
+            shock = 5
+            manuever = 5
+            siege = 2
+        }
+    }
+    add_ruler_personality = vu_defender_personality
+    add_ruler_personality = silver_tongue_personality
+    #Isabel de Clare, 4th Countess of Pembroke (Hereditary heiress of Leinster)
+    queen = {
+        country_of_origin = CL4
+        name = "Isabel"
+        dynasty = "de Clare" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1172.1.1
+        death_date = 1220.3.11
+        female = yes
+        adm = 4 #Highly capable dynastic administrator of the massive Irish and Welsh estates
+        dip = 4
+        mil = 2
+    }
+    #William Marshal, 2nd Earl of Pembroke (William's eldest son)
+    heir = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "Marshal" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1198.1.1 #We have burger all - Prussia
+        death_date = 1231.4.6
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 5 #Fierce military commander who later fought Llywelyn the Great
+    }
+}
+1315.5.26 = { #Edward Bruce lands in Ireland / Vicious Scottish devastation across Leinster opens
+    remove_historical_rival = TYR
+    remove_historical_rival = FRA
+    historical_rival = SCO #Kingdom of Scotland
+}
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = SCO
+    #James Butler, 4th Earl of Ormond (The 'White Earl' / Lord Lieutenant of Ireland)
+    monarch = {
+        name = "James IV"
+        dynasty = "Butler"
+        birth_date = 1392.5.23
+        adm = 4
+        dip = 4 #Master of court diplomacy and builder of the Butler legal codes
+        mil = 3
+    }
+    #Elizabeth Beauchamp (Daughter of the 1st Baron Bergavenny)
+    queen = {
+        country_of_origin = ENG
+        name = "Elizabeth"
+        dynasty = "Beauchamp" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1415.1.1
+        death_date = 1447.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+    #James Butler, 5th Earl of Ormond (Future Lancastrian Loyalist)
+    heir = {
+        name = "James"
+        monarch_name = "James V"
+        dynasty = "Butler" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1420.11.24
+        death_date = 1461.5.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

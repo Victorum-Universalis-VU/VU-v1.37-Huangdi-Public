@@ -1,0 +1,36 @@
+#1058 - Nerchinsky
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Onan Gol"
+is_city = yes
+
+#Province Culture
+culture = buryat
+
+#Province Religion
+religion = tengri_pagan_reformed
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = BRT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4

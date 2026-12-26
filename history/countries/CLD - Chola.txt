@@ -1,0 +1,29 @@
+#CLD - Chola
+#VU 2026-10-28: India 1215 tag
+government = monarchy
+add_government_reform = nayankara_reform
+government_rank = 6
+primary_culture = tamil
+religion = hinduism
+technology_group = indian
+capital = 2026
+
+#Kulottunga III (r. 1178-1218), last strong Chola emperor; the Pandyas sacked the Chola capital soon after his death (1219).
+1178.1.1 = {
+	monarch = {
+		name = "Kulottunga"
+		dynasty = "Chola"
+		adm = 4
+		dip = 3
+		mil = 4
+	}
+	heir = {
+		name = "Rajaraja"
+		monarch_name = "Rajaraja"
+		dynasty = "Chola"
+		claim = 90
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

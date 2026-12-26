@@ -1,0 +1,43 @@
+#10443 - Taunggoke (split from 579, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Taunggoke"
+is_city = yes
+
+#Province Culture
+culture = arakanese
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = ARK
+controller = ARK
+add_core = ARK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+}

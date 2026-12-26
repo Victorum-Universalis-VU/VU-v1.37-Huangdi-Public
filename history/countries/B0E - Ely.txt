@@ -1,0 +1,118 @@
+#B0E - Ely
+government = theocracy
+add_government_reform = church_of_england_bishopric_reform
+government_rank = 3 #Bishopric
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was west_country (accents are province modifiers now)
+add_accepted_culture = english
+religion = catholic
+capital = 4370	# Ely
+fixed_capital = 4370
+
+#History by DM
+1201.1.1 = { #Endless jurisdictional skirmishes and drainage disputes over the Great Fen margins
+    historical_rival = LNN #Bishopric / City of Lincoln
+}
+
+1212.5.15 = { #Friction with academic town guilds and border taxation disputes
+    historical_rival = CAM #University County of Cambridge
+}
+
+1215.5.3 = {
+    #---NOTE: THEOCRATIC ELECTIVE IS CONFIGURED AS THE BASE REFORM AT THE TOP OF THE FILE---
+    government_rank = 6 #Bishopric / Prince-Mitred Liberty
+
+    #Active 1215 Timeline Diplomatic Links
+    #Eustace of Ely maintains a strict canon-law defensive bloc with the Prince-Bishopric of Norwich
+    historical_friend = B0N
+
+    #Ruler: Eustace, Bishop of Ely (Former Lord Chancellor of England)
+    monarch = {
+        name = "Eustace I"
+        dynasty = "Eustace"
+        birth_date = 1165.1.1
+        adm = 5 #Masterful statesman who built the magnificent Early English Gothic Galilee Porch
+        dip = 4 #Shrewd diplomatic negotiator who fiercely opposed King John's overreach
+        mil = 2 #Relied heavily on the defensive natural water-barriers of the Isle of Ely
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR HIGH CELEBATE THEOCRACY]
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (East Anglia)---
+        name = "Atheldreda"
+        dynasty = "Monastic Guild" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1180.1.1
+        death_date = 1230.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: John de Fontibus (Groomed successor, Abbot of St Albans and future Bishop)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "Fontibus" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1195.1.1 #We have burger all - Prussia
+        death_date = 1225.5.6
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 2 #Ecclesiastical clerk focused on canon law and regional monastic consolidation
+    }
+}
+
+1380.1.1 = { #Post-Peasants' Revolt rebuilding / Realignment toward broader continental threats
+    remove_historical_rival = LNN
+    historical_rival = FRA #Kingdom of France
+    historical_friend = LON #The Liberty looks toward the mercantile capital for fiscal security
+}
+
+1392.1.1 = { #Secular liberties consolidated under highly centralized episcopal administration
+    #---FIXED: DROPS ONLY IN GOVERNMENT RANK INTEGER TO RETAIN SPECIAL REFORM BLOCK---
+    government_rank = 6 #Remains Prince-Bishopric / Palatine Liberty
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    historical_rival = FRA
+    historical_friend = LON
+
+    #Ruler: Thomas Bourchier, Bishop of Ely (Powerhouse political aristocrat and future Chancellor)
+    monarch = {
+        name = "Thomas I"
+        dynasty = "Bourchier"
+        birth_date = 1411.1.1
+        adm = 4 #Highly astute administrative titan from an incredibly influential noble house
+        dip = 5 #Masterful dynastic player who famously navigated the early Wars of the Roses
+        mil = 2 #Favored gold and backroom alliances over personal battlefield command
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR THEOCRATIC BLOCK]
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN (England)---
+        name = "Elizabeth"
+        dynasty = "Bourchier Clan" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1415.1.1
+        death_date = 1468.1.1
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: William Gray (Rising humanist scholar, apostolic notary, and future successor)
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "Gray"
+        birth_date = 1416.1.1
+        death_date = 1478.8.4
+        claim = 95
+        adm = 5 #Brilliant Renaissance mind who amassed an unparalleled personal library
+        dip = 4 #Served as the King's proctor in Rome; highly respected in continental circles
+        mil = 2
+    }
+}

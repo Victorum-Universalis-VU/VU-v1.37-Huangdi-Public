@@ -1,0 +1,52 @@
+#7919 - Comminges
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Muret"
+is_city = yes
+
+#Province Culture
+culture = gascon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = C0C
+controller = C0C
+add_core = C0C
+
+#Claimants
+add_core = FRA
+add_core = GUY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { 
+	owner = CMG 
+	controller = CMG 
+	add_core = CMG 
+} # Duchy of Armagnac territorial lands - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = C0C
+    remove_core = FRA
+}

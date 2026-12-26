@@ -1,0 +1,121 @@
+#KEN - Kent
+government = monarchy
+add_government_reform = vu_unlocked_eue_kingdom_reform
+government_rank = 8
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 235 #Kent
+
+#History of DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Frontline gateway handling intense English Channel trade competition and invasion routes
+    historical_rival = SUF #Duchy of Suffolk / Competitive northern East Anglian trade rival
+    historical_rival = DRS #Marquessate of Dorset / Southern coastal shipping competitor
+    historical_friend = ENG #Kingdom of England / The ultimate sovereign liege lord
+
+    #Ruler: Hubert I (Hubert de Burgh, Earl of Kent, Chief Justiciar and defender of Dover Castle)
+    monarch = {
+        name = "Hubert"
+        monarch_name = "Hubert I"
+        dynasty = "de Burgh"
+        birth_date = 1170.1.1
+        adm = 5 #Masterful administrator who stabilized the royal treasury and kingdom legal codes
+        dip = 4 #Shrewd high-stakes diplomat who managed volatile cross-channel continental ties
+        mil = 5 #Legendary operational defender who held Dover Castle against massive siege forces
+    }
+
+    #Queen Consort: Beatrice de Warenne (Bringing immense ancestral wealth and land rights)
+    queen = {
+        country_of_origin = ENG
+        name = "Beatrice"
+        dynasty = "de Warenne"
+        birth_date = 1182.3.15
+        death_date = 1214.12.12
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: John (Groomed successor trained in regional shire governance and garrison defense)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "de Burgh"
+        birth_date = 1205.1.1
+        death_date = 1248.3.4
+        claim = 100
+        adm = 3
+        dip = 4 #Capable negotiator expanding the family's influence across shipping guilds
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #The legendary Hubert de Burgh personally commanding the premier frontline channel shield
+    leader = {
+        name = "Hubert de Burgh"
+        type = general
+        manuever = 4 #Excellent navigation through coastal marshlands, sandbars, and high tides
+        fire = 1
+        shock = 5 #Unstoppable vanguard commander who broke enemy battle lines at Dover and Sandwich
+        siege = 4 #Peerless master of defensive fortification and structural siege logistics
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Deeply entrenched in high-stakes court politics and volatile cross-channel defenses
+    historical_rival = B0L #The Liberty of London / Competitive friction over Thames shipping dominance
+    historical_friend = ENG #Kingdom of England / Core Lancastrian royal favorite status
+
+    #Ruler: William I (William de la Pole, Earl of Kent properties, dominant political titan)
+    monarch = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "de la Pole"
+        birth_date = 1396.10.16
+        adm = 5 #Masterful court controller who completely managed the state council treasury
+        dip = 5 #Shrewd negotiator who brokered the King's marriage to Margaret of Anjou
+        mil = 3 #Experienced veteran of the French campaigns, favoring backroom political deals
+    }
+
+    #Queen Consort: Alice Chaucer (Granddaughter of Geoffrey Chaucer, bringing immense wealth and intellect)
+    queen = {
+        country_of_origin = ENG
+        name = "Alice"
+        dynasty = "Chaucer"
+        birth_date = 1404.1.1
+        death_date = 1475.5.20
+        female = yes
+        adm = 4 #Highly astute administrator who managed vast southeastern comtal estates
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: John (The rising young lineage successor, securing stable dynastic continuity)
+    heir = {
+        name = "John"
+        monarch_name = "John II"
+        dynasty = "de la Pole"
+        birth_date = 1442.9.27
+        death_date = 1492.5.20
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4 #Trained heavily to manage regional frontline troops against encroaching rivals
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced Channel fleet warden commissioned to safeguard the critical Dover straits
+    leader = {
+        name = "Kent Fleet Captain"
+        type = general
+        manuever = 4 #Superb operational navigation through tricky coastal waters and sandbars
+        fire = 2
+        shock = 4
+        siege = 2
+    }
+}

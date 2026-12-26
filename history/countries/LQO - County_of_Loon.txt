@@ -1,0 +1,11 @@
+government = monarchy
+add_government_reform = vu_eue_county_reform
+government_rank = 4
+primary_culture = ger_limburgish
+religion = catholic
+technology_group = dutch_tech_group
+unit_type = western
+capital = 2974
+fixed_capital = 2974
+
+1215.5.3 = { monarch = { name = "Louis II" dynasty = "van Loon" adm = 3 dip = 3 mil = 3 } }

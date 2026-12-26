@@ -1,0 +1,48 @@
+#8732 - Saybusch
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zywiec"
+is_city = yes
+
+#Province Culture
+culture = polish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = beer	#town mostly known for its Beer of the same name, first brewery opened in 1448
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OPL
+controller = OPL
+add_core = OPL
+
+#Claimants
+add_core = POL
+add_core = SWR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = POL
+	controller = POL
+	remove_core = OPL
+	add_core = POL
+	add_core = ASC
+}

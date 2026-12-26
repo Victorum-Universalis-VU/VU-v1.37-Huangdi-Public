@@ -1,0 +1,33 @@
+#3381 - Nidwalden
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nidwalden"
+is_city = yes
+
+#Province Culture
+culture = swiss
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = N1D
+controller = N1D
+add_core = N1D
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2

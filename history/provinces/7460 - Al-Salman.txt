@@ -1,0 +1,41 @@
+#7460 - Al-Salman
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Al-Salman"
+is_city = yes
+
+#Province Culture
+culture = al_iraqiya_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = dates
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ABA
+controller = ABA
+add_core = ABA
+
+#Claimants
+add_core = BSR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = MSY controller = MSY add_core = MSY }

@@ -1,0 +1,40 @@
+#7044 - MassaMarittima
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Massa Marittima"
+is_city = yes
+
+#Province Culture
+culture = tuscan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = olive_oil
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MSM
+controller = MSM
+add_core = MSM
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = SIE controller = SIE add_core = SIE } # Sienan territorial lands - By San Felipe
+1399.1.1 = { unrest = 3 owner = MLO controller = MLO } # The city's seigniory given to Gian Galeazzo, Visconti of Milan
+1444.11.11 = { owner = SIE controller = SIE add_core = SIE } # Massa Marittiman territorial lands - By San Felipe

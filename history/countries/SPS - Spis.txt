@@ -1,0 +1,42 @@
+#SPS - Spis
+government = monarchy
+primary_culture = transylvanian_saxons
+add_accepted_culture = slovak
+add_accepted_culture = hungarian
+religion = catholic
+technology_group = hungarian_tech_group
+unit_type = eastern
+capital = 1318 # Spis
+
+#History by DM
+1215.1.1 = {
+	# The Saxon townships of the Zips (Spis), settled by German miners under the Hungarian crown.
+	add_government_reform = vu_eue_barony_reform
+	government_rank = 2 # Barony Tier
+
+	historical_rival = TNC # Trencin / rival Upper Hungarian county across the Tatras
+	historical_rival = ADS # Andrassy / neighbouring Gemer barony
+	historical_friend = HUN # Hungary / sovereign crown that chartered the Zipser towns
+
+	monarch = {
+		name = "Stefan"
+		dynasty = "von Zips"
+		birth_date = 1180.1.1
+		adm = 3
+		dip = 4 # Burgher administrator of the mining towns and Carpathian trade
+		mil = 2
+	}
+}
+
+1444.1.1 = {
+	historical_friend = HUN
+
+	monarch = {
+		name = "Konrad"
+		dynasty = "von Zips"
+		birth_date = 1402.1.1
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+}

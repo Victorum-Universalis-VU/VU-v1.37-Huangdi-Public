@@ -1,0 +1,38 @@
+#1200 - Tanga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vumba Kuu"
+is_city = yes
+
+#Province Culture
+culture = swahili
+
+#Province Religion
+religion = kalenjin #Fetishism
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MBA
+controller = MBA
+add_core = MBA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 4 
+base_production = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 35

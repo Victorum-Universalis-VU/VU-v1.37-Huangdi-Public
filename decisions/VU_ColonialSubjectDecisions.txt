@@ -1,0 +1,55 @@
+# VU Colonial Subject Decisions by VU Team
+country_decisions = {
+
+	vu_appoint_canadian_governor = {
+		potential = {
+			has_subject_of_type = vu_canadian_province_subject
+			NOT = { has_country_flag = canadian_province_appointed_governor }
+		}
+		allow = {
+			is_at_war = no
+			adm_power = 50
+		}
+		effect = {
+			set_country_flag = canadian_province_appointed_governor
+			add_adm_power = -50
+			add_prestige = 5
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	vu_strengthen_commonwealth_ties = {
+		potential = {
+			has_subject_of_type = vu_commonwealth_subject
+			NOT = { has_country_flag = commonwealth_personal_union_ties }
+		}
+		allow = {
+			is_at_war = no
+			dip_power = 50
+			any_subject_country = {
+				is_subject_of_type = vu_commonwealth_subject
+				marriage_with = ROOT
+			}
+		}
+		effect = {
+			set_country_flag = commonwealth_personal_union_ties
+			add_dip_power = -50
+			add_prestige = 5
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					any_subject_country = {
+						is_subject_of_type = vu_commonwealth_subject
+						marriage_with = ROOT
+					}
+				}
+			}
+		}
+	}
+
+}

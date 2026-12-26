@@ -1,0 +1,38 @@
+#3204 - Hohenzollern
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hechingen"
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = oats
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HOH
+controller = HOH
+add_core = HOH
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 4 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+add_building = fort_15th

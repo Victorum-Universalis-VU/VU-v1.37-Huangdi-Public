@@ -1,0 +1,69 @@
+#M0R - Mortimer
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = english_tech_group
+unit_type = western
+primary_culture = normand_UKS
+add_accepted_culture = english
+religion = catholic
+capital = 3034	#Brecon
+
+#History by DM
+1194.1.1 = { #Llywelyn the Great takes Gwynedd / Northern Welsh expansion threat
+    historical_rival = GND #Gwynedd
+}
+1195.1.1 = { #Cymaron Castle flashpoint / Border feud with Brycheiniog
+    historical_rival = BR0 #Brycheiniog / Braose
+}
+1197.4.28 = { #Exploitation of Deheubarth's succession civil war
+    historical_rival = DEH #Deheubarth
+}
+1200.1.1 = { #Bohun land inheritance and political prestige clashes
+    historical_rival = HFD #Bohun
+}
+1215.5.3 = {
+    #Hugh de Mortimer, Lord of Wigmore (Hardline Royalist Loyalist Shield)
+    monarch = {
+        name = "Hugh I"
+        dynasty = "de Mortimer"
+        birth_date = 1185.1.1
+        adm = 3
+        dip = 3
+        mil = 4 #Fierce military field commander who anchored the central Marches
+    }
+    #Annora de Braose (Daughter of William de Braose)
+    queen = {
+        country_of_origin = BR0
+        name = "Annora"
+        dynasty = "de Braose" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1190.1.1
+        death_date = 1241.1.1
+        female = yes
+        adm = 3
+        dip = 4 #Crucial diplomatic bridge attempting to temper cross-border Marcher feuds
+        mil = 1
+    }
+    #Ralph de Mortimer (Hugh's loyal younger brother and ultimate successor)
+    heir = {
+        name = "Ralph"
+        monarch_name = "Ralph I"
+        dynasty = "de Mortimer" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1190.1.1 #We have burger all - Prussia
+        death_date = 1246.8.6
+        claim = 100
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+}
+1337.5.24 = {
+    #Outbreak of the Hundred Years' War / Mortimers lead royal vanguard hosts against France
+    remove_historical_rival = GND
+    remove_historical_rival = BR0
+    remove_historical_rival = DEH
+    remove_historical_rival = HFD
+    historical_rival = FRA #Focus shifts completely to the French theater
+}
+#Extinct in 1425 due to no male heirs - DM
+

@@ -1,0 +1,38 @@
+#4236 - Trencin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Trencín"
+is_city = yes
+
+#Province Culture
+culture = slovak
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HUN
+controller = HUN
+add_core = HUN
+
+#Claimants
+add_core = LHU
+add_core = SLO
+add_core = TNC
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1 

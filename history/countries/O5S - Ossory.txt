@@ -1,0 +1,80 @@
+#O5S - Ossory
+government = monarchy
+technology_group = english_tech_group
+unit_type = western
+primary_culture = celtic_irish_culture
+add_accepted_culture = gallgaidheil
+add_accepted_culture = anglo_irish
+religion = catholic
+capital = 4379	# Laois
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this date, Ossory operates as an
+    # independent, resilient Gaelic territory under the Mac Giolla Phádraig (FitzPatrick) line.
+    # Instantiating the Clan layout standard from your reference matrix:
+    add_government_reform = vu_irish_clan_reform
+    government_rank = 1 # Clan Tier
+
+    historical_rival = ACM # Clan O'More / Bitter northern neighbor and traditional territorial rival
+    historical_rival = LEI # Leinster / Encroaching Anglo-Norman marcher power block pressing boundaries
+    historical_friend = CNN # Connacht / Strategic western Gaelic ancestral ally network link
+
+    monarch = {
+        name = "Domhnall"
+        monarch_name = "Domhnall I"
+        dynasty = "Mac Giolla Phádraig"
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable commander securing the critical border passages and river marshes
+    }
+    heir = {
+        name = "Seán"
+        monarch_name = "Seán I"
+        dynasty = "Mac Giolla Phádraig"
+        birth_date = 1202.1.1
+        death_date = 1259.1.1
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Slieve Bloom Ranger"
+        type = general
+        manuever = 5 # Elite operational navigation through tricky peat bogs, thickets, and deep glens
+        fire = 1
+        shock = 4 # High light infantry shock modifier tracking sudden Gaelic ambush tactics
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Gaelic clan configuration carries over automatically to the 1444 start date.
+    historical_rival = ACM # Clan O'More / Continuous intense border feuds and resource clashes
+    historical_rival = KID # Kildare / Powerful competitive Anglo-Irish Fitzgerald Earls flanking the region
+    historical_friend = ORD # Ormonde / Strategic alignment with the Butler faction against common threats
+
+    monarch = {
+        name = "Fínghin"
+        monarch_name = "Fínghin I"
+        dynasty = "Mac Giolla Phádraig" # Sourced from the historical late-medieval lords of Upper Ossory
+        birth_date = 1395.1.1
+        adm = 4 # Astute domestic manager who preserved brehon customs and local cattle inventories
+        dip = 3 # Shrewd negotiator balancing relationships between rival clans and the Pale border
+        mil = 4 # Experienced marcher commander veteran of major frontier defensive skirmishes
+    }
+    heir = {
+        name = "Brian"
+        monarch_name = "Brian I"
+        dynasty = "Mac Giolla Phádraig"
+        birth_date = 1422.1.1
+        death_date = 1481.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

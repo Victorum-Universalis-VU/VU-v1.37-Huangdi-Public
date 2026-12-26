@@ -1,0 +1,47 @@
+#1972 - Udmurtia
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Malmyzh"
+is_city = yes
+
+#Province Culture
+culture = vu_udmurt
+
+#Province Religion
+religion = tengri_pagan_reformed
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = UDM
+controller = UDM
+add_core = UDM
+
+#Claimants
+add_core = UMA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = KAZ
+	controller = KAZ
+	add_core = KAZ
+	remove_core = UDM
+	culture = kazani
+} # VU revert to 1444 - DM

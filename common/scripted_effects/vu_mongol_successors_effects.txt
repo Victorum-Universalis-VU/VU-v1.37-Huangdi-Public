@@ -1,0 +1,160 @@
+#VU 2026-11-01 (Modus) - effects for events/vu_mongol_successors.txt (Mongol chain, part 5)
+
+#The storm of 15 August 1281 (vu_mongol_successors.26), in the Great Khan's scope: the fleet is lost, Japan's
+#defenders get 'The Divine Wind' (.27), and the war ends.
+vu_ms_koan_storm_effect = {
+	add_manpower = -15
+	add_prestige = -25
+	every_country = {
+		limit = {
+			OR = {
+				has_country_flag = vu_ms_japan_target
+				any_subject_country = { has_country_flag = vu_ms_japan_target }
+			}
+		}
+		country_event = { id = vu_mongol_successors.27 }
+	}
+	every_country = {
+		limit = {
+			war_with = ROOT
+			OR = {
+				has_country_flag = vu_ms_japan_target
+				any_subject_country = { has_country_flag = vu_ms_japan_target }
+			}
+		}
+		ROOT = { white_peace = PREV }
+	}
+	every_country = {
+		limit = { has_country_flag = vu_ms_japan_target }
+		clr_country_flag = vu_ms_japan_target
+	}
+}
+
+#The Ilkhanate breaks apart after Abu Sa'id (vu_mongol_successors.28), in ILK's scope. cede_province creates each
+#tag if it does not exist. Iraq -> the Jalayirids (JAL), Azerbaijan -> the Chobanids (CHB), Fars -> the Injuids (FRS),
+#Yazd + Kerman -> the Muzaffarids (YZD), Herat -> the Kartids (HER), western Khorasan -> the Sarbadars (KHO).
+#Rulers c. 1336-40 - VERIFY ages.
+vu_ms_ilkhanate_breakup_effect = {
+	set_global_flag = vu_ilkhanate_broken
+	every_owned_province = {
+		limit = { is_capital = no area = baghdad_area }
+		cede_province = JAL
+		add_core = JAL
+		remove_core = ROOT
+	}
+	every_owned_province = {
+		limit = { is_capital = no area = tabriz_area }
+		cede_province = CHB
+		add_core = CHB
+		remove_core = ROOT
+	}
+	every_owned_province = {
+		limit = { is_capital = no area = farsistan_area }
+		cede_province = FRS
+		add_core = FRS
+		remove_core = ROOT
+	}
+	every_owned_province = {
+		limit = { is_capital = no OR = { area = yazd_area area = kerman_area } }
+		cede_province = YZD
+		add_core = YZD
+		remove_core = ROOT
+	}
+	every_owned_province = {
+		limit = { is_capital = no area = herat_area }
+		cede_province = HER
+		add_core = HER
+		remove_core = ROOT
+	}
+	every_owned_province = {
+		limit = { is_capital = no area = mashhad_area }
+		cede_province = KHO
+		add_core = KHO
+		remove_core = ROOT
+	}
+	if = {
+		limit = { exists = JAL }
+		JAL = {
+			change_religion = sunni
+			define_ruler = { name = "Hasan Buzurg" dynasty = "Jalayirid" age = 40 adm = 4 dip = 5 mil = 4 }
+		}
+	}
+	if = {
+		limit = { exists = CHB }
+		CHB = { define_ruler = { name = "Hasan Kuchak" dynasty = "Chobanid" age = 19 adm = 2 dip = 3 mil = 4 } }
+	}
+	if = {
+		limit = { exists = FRS }
+		FRS = { define_ruler = { name = "Mas'ud Shah" dynasty = "Injuid" age = 30 adm = 3 dip = 3 mil = 3 } }
+	}
+	if = {
+		limit = { exists = YZD }
+		YZD = { define_ruler = { name = "Mubariz al-Din Muhammad" dynasty = "Muzaffarid" age = 35 adm = 3 dip = 2 mil = 6 } }
+	}
+	if = {
+		limit = { exists = HER }
+		HER = { define_ruler = { name = "Mu'izz al-Din Husayn" dynasty = "Kartid" age = 26 adm = 4 dip = 4 mil = 4 } }
+	}
+	if = {
+		limit = { exists = KHO }
+		KHO = { define_ruler = { name = "Abd al-Razzaq" dynasty = "Sarbadar" age = 30 adm = 2 dip = 2 mil = 5 } }
+	}
+}
+
+#Zhu Yuanzhang's state at Nanjing (vu_mongol_successors.32 / .41), in the Yuan's scope: the Nanjing area goes to MNG
+#(or, if the Yuan do not hold Nanjing, a random Yuan province in South China and its Yuan-held neighbours)
+#(created here) as a rival claimant in a divided China - the Mandate only with ALL of China (decisions/VU_China_Mandate.txt).
+vu_ms_ming_rising_effect = {
+	if = {
+		limit = { owns = 1821 } # Nanjing - the historical rising
+		every_owned_province = {
+			limit = {
+				is_capital = no
+				area = central_huainan_area
+			}
+			cede_province = MNG
+			add_core = MNG
+		}
+	}
+	else = { # Nanjing is not the Yuan's: the rising starts wherever they still rule the south
+		random_owned_province = {
+			limit = {
+				is_capital = no
+				OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region }
+			}
+			every_neighbor_province = {
+				limit = {
+					owned_by = ROOT
+					is_capital = no
+					OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region }
+				}
+				cede_province = MNG
+				add_core = MNG
+			}
+			cede_province = MNG
+			add_core = MNG
+		}
+	}
+	if = {
+		limit = { exists = MNG }
+		MNG = {
+			add_government_reform = vu_divided_chinese_empire_reform
+			define_ruler = { name = "Zhu Yuanzhang" dynasty = "Zhu" age = 28 adm = 6 dip = 5 mil = 6 }
+		}
+	}
+}
+
+#Red Turban rebels (vu_mongol_successors.31 / .32), in the Yuan's scope: at Nanjing if the Yuan hold it, otherwise in a
+#random Yuan province in South China.
+vu_ms_red_turban_rebels_effect = {
+	if = {
+		limit = { owns = 1821 }
+		1821 = { spawn_rebels = { type = anti_tax_rebels size = 2 } }
+	}
+	else = {
+		random_owned_province = {
+			limit = { OR = { region = guangdong_region region = jiangsu_region region = taiwan_region region = zhejiang_region region = hubei_region region = fujian_region region = jiangxi_region region = hunan_region region = guangxi_region region = anhui_region region = hainan_region } }
+			spawn_rebels = { type = anti_tax_rebels size = 2 }
+		}
+	}
+}

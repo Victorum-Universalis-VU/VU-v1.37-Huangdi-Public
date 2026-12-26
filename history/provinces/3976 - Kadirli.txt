@@ -1,0 +1,43 @@
+#3976 - Kadirli
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kadirli"
+is_city = yes
+
+#Province Culture
+culture = cilician
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = vegetables	#Nowdays produces 75% of Turkey's radishes, also rich soil but no big industry
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DUL
+controller = DUL
+add_core = DUL
+
+#Claimants
+add_core = CIL
+add_core = RAM			#Disputed borderlands
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = CIL controller = CIL add_core = CIL } # Cilicia territorial lands - By San Felipe
+1444.11.11 = { owner = DUL controller = DUL add_core = DUL } # Dulkadir territorial lands - By San Felipe

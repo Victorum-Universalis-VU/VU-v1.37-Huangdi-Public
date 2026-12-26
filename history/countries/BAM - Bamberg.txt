@@ -1,0 +1,47 @@
+#BAM - Bamberg
+government = theocracy
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+primary_culture = franconian
+religion = catholic
+capital = 66 #Bamberg 
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign independent Hochstift (Prince-Bishopric).
+    # Prince-Bishoprics are strictly assigned to County/Earldom level (Rank 4).
+    add_government_reform = church_of_germany_bishopric_reform
+    government_rank = 4 # Prince-Bishopric Tier
+
+    historical_rival = WBG # Prince-Bishopric of Würzburg / Immediate territorial neighbor and traditional regional rival
+    historical_rival = PAL # Palatinate / Encroaching competitive Rhenish-Franconian secular power block
+    historical_friend = HLR # Holy Roman Empire / Core imperial legal anchor and protective sovereign shield
+
+    monarch = {
+        name = "Ekbert"
+        monarch_name = "Ekbert I"
+        dynasty = "von Andechs-Meranien" # Historically active Prince-Bishop of Bamberg in 1215
+        birth_date = 1173.1.1
+        adm = 4 # Shrewd administrative builder who massively expanded the cathedral and diocesan registries
+        dip = 4 # Highly capable diplomat deeply involved in high-stakes imperial court politics
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    # No redundant reform or rank entries needed as they carry over smoothly from 1215.
+    historical_rival = WBG # Prince-Bishopric of Würzburg
+    historical_friend = HLR # Holy Roman Empire
+
+    # Active historical Prince-Bishop of Bamberg in November 1444: Anton von Rotenhan
+    monarch = {
+        name = "Anton"
+        monarch_name = "Anton I"
+        dynasty = "von Rotenhan" # Historically translated to the active 1444 prelate
+        birth_date = 1390.1.1
+        adm = 4 # Astute domestic manager who successfully stabilized the Hochstift's financial accounts
+        dip = 3
+        mil = 4 # Hardened military prince veteran who heavily fortified local ecclesiastical border strongholds
+    }
+}

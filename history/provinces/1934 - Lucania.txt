@@ -1,0 +1,38 @@
+#1934 - Lucania
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Potenza"
+is_city = yes 
+
+#Province Culture
+culture = neapolitan 
+
+#Province Religion
+religion = catholic 
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SIC
+controller = SIC
+add_core = SIC
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = NAP controller = NAP add_core = NAP } # Napolitan territorial lands - By San Felipe

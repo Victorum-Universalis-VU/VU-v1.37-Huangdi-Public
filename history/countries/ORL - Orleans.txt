@@ -1,0 +1,50 @@
+#ORL - Orleans
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+primary_culture = cosmopolitan_french
+religion = catholic
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+capital = 184	# Orléans
+
+#History by DM
+1215.1.1 = { 
+    capital = 184	# Orléans
+}
+
+1392.1.1 = {
+	monarch = {
+		name = "Louis I"
+		dynasty = "de Valois"
+		adm = 1
+		dip = 3
+		mil = 0
+	}
+}
+
+1394.11.24 = {
+	heir = {
+		name = "Charles"
+		monarch_name = "Charles I"
+		dynasty = "de Valois"
+		birth_date = 1394.11.24
+		death_date = 1465.1.5
+		claim = 95
+		adm = 1
+		dip = 3
+		mil = 0
+	}
+}
+
+1407.1.1 = {
+	monarch = {
+		name = "Charles I"
+		dynasty = "de Valois"
+		birth_date = 1394.11.24
+		adm = 1
+		dip = 3
+		mil = 0
+	}
+}

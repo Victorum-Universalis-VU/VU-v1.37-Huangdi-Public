@@ -1,0 +1,33 @@
+#7579 - Pfullendorf
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pfullendorf"
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PFU
+controller = PFU
+add_core = PFU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

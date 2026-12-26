@@ -1,0 +1,124 @@
+#BCC - Bristol (City / "County Corporate")
+government = republic
+add_government_reform = vu_rep_borough_reform
+government_rank = 4 #County Corporate
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was gloucesterians (accents are province modifiers now)
+capital = 239 #Bristol / Severn Estuary Mercantile Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR BCC
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce commercial friction over West Country shipping channels and customs dominance
+    historical_rival = DRS #Marquessate of Dorset / Agrarian coastal competitor to the south
+    historical_rival = EXE #Exeter / Channel trading and maritime port rival
+    historical_friend = ENG #Kingdom of England / Direct royal charter grantor and sovereign link
+
+    #Ruler: Roger I (First recorded Mayor of Bristol, stabilizing urban guild governance)
+    monarch = {
+        name = "Roger"
+        monarch_name = "Roger I"
+        dynasty = "Cordwainer"
+        birth_date = 1170.1.1
+        adm = 5 #Masterful urban organizer who rapidly expanded the 1188 municipal liberties
+        dip = 3 #Adept at purchasing economic exemptions and trading rights from the crown
+        mil = 2 #Relied on fortified harbor docks and the massive walls of Bristol Castle
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR OLIGARCHIC MERCHANT REPUBLIC BLOCK]
+    queen = {
+        country_of_origin = BCC
+        name = "Joan"
+        dynasty = "Merchant Guild"
+        birth_date = 1180.1.1
+        death_date = 1240.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: William (Groomed elite burgher councilman and guild master successor)
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "Clerk"
+        birth_date = 1195.1.1
+        death_date = 1245.5.10
+        claim = 100
+        adm = 4 #Capable trade administrator focused on Severn estuary shipping tolls
+        dip = 3
+        mil = 2
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #City Sheriff commanding the local urban militia and maritime crossbow contingents
+    leader = {
+        name = "Bristol Militia Warden"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 3 #Capably organized urban defense force trained to secure tight city walls
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned to handle intense commercial rivalries following the 1373 County Corporate status
+    historical_rival = LON #The Liberty of London / Intense friction over global shipping monopoly
+    historical_friend = ENG #Kingdom of England / Crucial domestic partner feeding the royal navy
+
+    #Ruler: William II (William Canynges, legendary merchant prince and multi-term Mayor)
+    monarch = {
+        name = "William"
+        monarch_name = "William II"
+        dynasty = "Canynges"
+        birth_date = 1399.4.15
+        adm = 5 #Financial genius who dominated the cloth export trade and funded massive public works
+        dip = 4 #Highly adept diplomat who successfully negotiated independent shipping treaties with Denmark
+        mil = 2 #Favored protective harbor chains and hired mercenary lookouts over active campaigns
+    }
+
+    #Queen Consort: [MECHANICAL NULL FOR RENAISSANCE REPUBLIC CONSTITUTION]
+    queen = {
+        country_of_origin = BCC
+        name = "Elizabeth"
+        dynasty = "Merchant Guild"
+        birth_date = 1410.1.1
+        death_date = 1470.1.1
+        female = yes
+        adm = 2
+        dip = 2
+        mil = 1
+    }
+
+    #Heir: Thomas (Prominent city alderman and merchant guild successor)
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "Shipward"
+        birth_date = 1420.8.12
+        death_date = 1482.11.3
+        claim = 95
+        adm = 4 #Astute civic administrator who expanded regional shipping dock capabilities
+        dip = 4
+        mil = 2
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Privateer fleet captain commissioned to keep the Bristol Channel clear of rivals
+    leader = {
+        name = "Bristol Fleet Master"
+        type = general
+        manuever = 4 #Excellent navigation through tricky coastal waters, sandbars, and high tides
+        fire = 2
+        shock = 3
+        siege = 1
+    }
+}

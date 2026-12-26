@@ -1,0 +1,53 @@
+#2954 - Djerba
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Djerba"			#Good enough.
+is_city = yes
+
+#Province Culture
+culture = libyan_berber_culture
+
+#Province Religion
+religion = ibadi
+
+#Province Trade Goods
+trade_goods = dyes			#I get the feeling the old murex dye trade wasn't what it used to be, but I'm not feeling too creative right now
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TUN
+controller = TUN 
+add_core = TUN
+
+#Claimants
+add_core = TRP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = gulf_of_gabes_estuary_modifier
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}

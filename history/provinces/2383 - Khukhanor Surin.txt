@@ -1,0 +1,45 @@
+#2383 - Khukhanor Surin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Khukhan"
+is_city = yes
+
+#Province Culture
+culture = khmer
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = elephants
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Khmer Empire of Jayavarman VII at its greatest extent (Lavo, Suvarnapura, Sukhothai, Phimai, Say Fong) - VU 2026-10-28)
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Claimants
+add_core = CHK
+add_core = VIE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	owner = LXA
+	controller = LXA
+	add_core = LXA
+	remove_core = KHM
+}

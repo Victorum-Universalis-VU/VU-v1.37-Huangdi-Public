@@ -1,0 +1,68 @@
+#ABA - Abbasids
+government = monarchy
+technology_group = muslim
+religion = sunni
+primary_culture = turkmeni
+add_accepted_culture = azerbaijani
+add_accepted_culture = al_iraqiya_arabic
+capital = 410
+religious_school = shafii_school
+
+historical_rival = AYY
+historical_rival = AMD
+historical_rival = K4W
+
+#History by DM & Prussia
+1178.1.1 = {
+    # 1178 Threshold Alignment: Chronologically placed at the absolute start of the script.
+    # Heir block initialized here ahead of the 1180 ruler activation to ensure flawless parsing loops.
+    heir = {
+        name = "Izz al-Din Mas'ud" #First Son
+        monarch_name = "al-Zahir bi-Amr Allah"
+        dynasty = "Abbas"
+        birth_date = 1178.1.1
+        death_date = 1218.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 5
+    }
+    add_heir_personality = vu_defender_personality
+}
+
+1180.3.28 = {
+    # 1180 Threshold Alignment: Instantiating line 29 of your master reference matrix.
+    # This officially establishes the supreme Rank 9 Caliphate tier right at the point of origin.
+    add_government_reform = caliphate_reform
+    government_rank = 9 # Caliphate Tier
+
+    monarch = {
+        name = "al-Nasir li-Din Allah"
+        dynasty = "Abbas"
+        birth_date = 1158.1.1
+        adm = 4
+        dip = 4
+        mil = 6
+        leader = {
+            name = "Malik al-Mu'azzam Abbas" #Second Son
+            type = general
+            fire = 4
+            shock = 4
+            manuever = 3
+            siege = 2
+        }
+    }
+    add_ruler_personality = vu_legendary_statesman_personality
+    add_ruler_personality = legendary_conqueror_personality
+    add_ruler_personality = careful_personality
+    add_mil_power = 200
+    add_army_tradition = 75
+}
+
+1215.5.3 = {
+    #---1215 FIRST BARONS' WAR / LEVANT SCENARIO TIMESTAMP---
+    # Both Caliph al-Nasir (died 1225) and his heir al-Zahir (died 1226) are alive.
+    # No redundant reform or rank lines are added as they flow seamlessly from 1180.
+    historical_rival = RUM # Sultanate of Rum / Encroaching Anatolian Seljuk expansionism
+    historical_friend = A2Q # Artuqids / Strategic Mesopotamian buffer ally against northern threats
+}

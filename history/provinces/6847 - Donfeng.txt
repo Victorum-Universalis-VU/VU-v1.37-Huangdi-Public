@@ -1,0 +1,48 @@
+#6847 - Donfeng
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Donfeng"
+is_city = yes
+
+#Province Culture
+culture = luo_song
+
+#Province Religion
+religion = confucianism
+
+#Province Trade Goods
+trade_goods = rice
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = JIN
+controller = JIN
+add_core = JIN
+
+#Claimants
+add_core = TNG
+add_core = LNG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 7
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = JIN
+	remove_core = LNG
+} # VU revert to 1444 - DM

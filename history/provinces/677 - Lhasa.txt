@@ -1,0 +1,54 @@
+#677 - Qamdo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lhasa"
+is_city = yes
+
+#Province Culture
+culture = tibetan
+
+#Province Religion
+religion = tantra	#Tibetan Buddhism
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Tsalpa Kagyu of Gungthang near Lhasa (and Karma Kagyu Tsurphu) - VU 2026-10-28)
+owner = TSL
+controller = TSL
+add_core = TSL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 5
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Triggered Modifiers
+
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of Tibet in 1215 (era of fragmentation)) =====
+1444.11.11 = {
+	owner = UTS
+	controller = UTS
+	add_core = UTS
+	remove_core = TSL
+}

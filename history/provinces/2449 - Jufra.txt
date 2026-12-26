@@ -1,0 +1,38 @@
+#2449 - Jufra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Waddan"			#Hun in vanilla, but Waddan is older an Hun didn't reallt become important until after the EU4 period under Italian administration.
+is_city = yes
+
+#Province Culture
+culture = libyan_berber_culture
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FZA
+controller = FZA 
+add_core = FZA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1  
+base_production = 1 
+base_manpower = 1 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 25

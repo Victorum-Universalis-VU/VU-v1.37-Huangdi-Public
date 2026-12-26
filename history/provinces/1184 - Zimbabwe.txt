@@ -1,0 +1,44 @@
+#1184 - Zimbabwe
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zimbabwe"
+is_city = yes
+
+#Province Culture
+culture = shona
+
+#Province Religion
+religion = mhondoro
+
+#Province Trade Goods
+trade_goods = gold
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZIM
+controller = ZIM
+add_core = ZIM
+
+#Claimants
+add_core = T5W
+add_core = KH1
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 5
+base_tax = 5
+base_production = 4
+
+#Commerce
+center_of_trade = 1
+
+# Great Zimbabwe predates the Mutapa state.
+1215.5.3 = { owner = GZI controller = GZI add_core = GZI remove_core = ZIM }
+1444.11.11 = { owner = ZIM controller = ZIM add_core = ZIM remove_core = GZI } # Preserve the existing late bookmark

@@ -1,0 +1,33 @@
+#1148 - Gobir
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Birnin Lalle"
+
+#Province Culture
+culture = hausa
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KTS
+controller = KTS
+add_core = KTS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 6
+base_tax = 6 
+base_production = 6

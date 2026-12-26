@@ -1,0 +1,48 @@
+#293 - Smolensk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Smolensk"
+is_city = yes
+
+#Province Culture
+culture = byelorussian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = cloth			#center of resin & tar trade. Also wax, honey, and fur... going with generic developed trade good
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SMO
+controller = SMO
+add_core = SMO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6	#By most accounts, by far the richest settlement in Lithuania at this time, even beyond Kiev and Vilna. Population estimates varry, but generally place it over 30k, well within the top 50 in all of Europe.
+base_production = 4
+base_manpower = 5
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1404.1.1 = { owner = LIT controller = LIT add_core = LIT } # Vytautas strikes back once more
+1440.1.1 = { unrest = 10 }			#Major rebellion lasting 1440-1442
+1442.1.1 = { unrest = 0 owner = SMO controller = SMO add_core = SMO remove_core = LIT }

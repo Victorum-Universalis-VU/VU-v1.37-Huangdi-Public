@@ -1,0 +1,833 @@
+# Islamic Subject & Vassalage System - Subject Types - Panthera
+# Coexists with Vanilla (00_subject_types.txt) and ToR (03_vu_islamic_subject_types.txt) - Panthera
+# Placeholder sprites reuse VU ToR GFX_icon_islamic_* assets - replace later - Panthera
+
+# Pre-declarations for copy_from inheritance - Panthera
+islamic_wilayah_r1 = {}
+islamic_wilayah_r2 = {}
+islamic_wilayah_r3 = {}
+islamic_wilayah_r4 = {}
+islamic_wilayah_r5 = {}
+islamic_wilayah_r6 = {}
+
+islamic_fief_r1 = {}
+islamic_fief_r2 = {}
+islamic_fief_r3 = {}
+islamic_fief_r4 = {}
+islamic_fief_r5 = {}
+islamic_fief_r6 = {}
+islamic_fief_r7 = {}
+
+islamic_march = {}
+
+islamic_trib_r1 = {}
+islamic_trib_r2 = {}
+islamic_trib_r3 = {}
+islamic_trib_r4 = {}
+islamic_trib_r5 = {}
+islamic_trib_r6 = {}
+islamic_trib_r7 = {}
+islamic_trib_r8 = {}
+
+islamic_dhimmi_kharaj_r1 = {}
+islamic_dhimmi_kharaj_r2 = {}
+islamic_dhimmi_kharaj_r3 = {}
+islamic_dhimmi_kharaj_r4 = {}
+islamic_dhimmi_vassal = {}
+islamic_sulh_tributary = {}
+islamic_ahd_tributary = {}
+
+islamic_protected_caliphate = {}
+islamic_dhimmi_papacy = {}
+islamic_tribal_confederacy = {}
+islamic_corsair_regency = {}
+
+# ==============================================================================
+# A1 - WILAYAH (Direct Muslim Administration, R1-R6) - Panthera
+# ==============================================================================
+islamic_wilayah_r1 = {
+	copy_from = vassal
+
+	sprite = GFX_icon_vu_islamic_governate # Placeholder icon - replace later - Panthera
+	diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_islamic_subjects
+	diplomacy_subject_sprite = GFX_icon_diplomacy_am_islamic_subjects
+
+	is_potential_overlord = { religion_group = muslim } # Controlled via scripted transitions & peace treaties - Panthera
+
+	max_government_rank = 1
+	takes_diplo_slot = no
+	joins_overlords_wars = no #VU 2026-12: joins only when near an enemy (vu_subject_war_call_effects.txt)
+	joins_colonial_wars = no
+	can_be_annexed = yes
+	annex_cost_per_development = 4
+	counts_for_borders = yes
+	extend_trading_range = yes
+	overlord_protects_external = yes
+	can_fight_independence_war = yes
+	is_voluntary = no
+	can_have_subjects_of_other_types = no
+	gets_help_with_rebels = yes
+	share_rebel_popup = yes
+	can_transfer_in_peace = yes
+	should_quit_wars_on_activation = yes
+	can_use_claims = yes
+	overlord_can_fabricate_for = yes
+	overlord_enforce_peace_attacking = yes
+	can_concentrate_development = yes
+	can_have_great_projects_moved_by_overlord = yes
+
+	can_fight = {}
+	can_rival = {}
+	can_ally = {}
+	can_marry = {}
+	can_gain_favors = no
+
+	relative_power_class = 1
+	liberty_desire_negative_prestige = 1.0
+	liberty_desire_same_dynasty = 0.0
+	military_focus = 1.00
+	trust_on_start = 35
+	opinion_on_subject_integration = 20
+	overlord_opinion_modifier = islamic_wilayah_ov_opinion
+	subject_opinion_modifier = islamic_wilayah_subj_opinion
+
+	pays_overlord = 1.10
+	forcelimit_to_overlord = 0.200
+	naval_forcelimit_to_overlord = 0.200
+	manpower_to_overlord = 0.300
+	sailors_to_overlord = 0.300
+	base_liberty_desire = 5.0
+	liberty_desire_development_ratio = 0.075
+
+	# Subject Interactions - Panthera
+	can_send_missionary_to_subject = yes
+	enforce_religion = yes
+	enforce_culture = yes
+	seize_territory = yes
+	divert_trade = yes
+	embargo_rivals = yes
+	placate_rulers = yes
+	support_loyalists = yes
+	subsidize_armies = yes
+	send_officers = no
+	fortify_march = no
+	is_march = no
+	grant_province = yes
+	grant_core_claim = yes
+	takeondebt = yes
+	knowledge_sharing = yes
+	place_relative_on_throne = yes
+	siphon_income = yes
+	bestow_gifts = yes
+	request_extra_levies = yes
+	press_sailors = yes
+	return_land = yes
+	conscript_general = yes
+	block_settlement_growth = yes
+	allow_settlement_growth = yes
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_subject = { modifier = subject_nation }
+	modifier_subject = { modifier = vu_islamic_wilayah_subj_mod }
+	modifier_overlord = { modifier = vu_islamic_wilayah_ov_mod }
+}
+
+islamic_wilayah_r2 = {
+	copy_from = islamic_wilayah_r1
+	max_government_rank = 2
+	pays_overlord = 1.20
+	forcelimit_to_overlord = 0.250
+	naval_forcelimit_to_overlord = 0.250
+	base_liberty_desire = 7.5
+	liberty_desire_development_ratio = 0.10
+}
+
+islamic_wilayah_r3 = {
+	copy_from = islamic_wilayah_r1
+	max_government_rank = 3
+	pays_overlord = 1.25
+	forcelimit_to_overlord = 0.300
+	naval_forcelimit_to_overlord = 0.300
+	base_liberty_desire = 10.0
+	liberty_desire_development_ratio = 0.12
+}
+
+islamic_wilayah_r4 = {
+	copy_from = islamic_wilayah_r1
+	max_government_rank = 4
+	pays_overlord = 1.30
+	forcelimit_to_overlord = 0.350
+	naval_forcelimit_to_overlord = 0.350
+	base_liberty_desire = 12.5
+	liberty_desire_development_ratio = 0.12
+}
+
+islamic_wilayah_r5 = {
+	copy_from = islamic_wilayah_r1
+	max_government_rank = 5
+	annex_cost_per_development = 5
+	pays_overlord = 1.00
+	forcelimit_to_overlord = 0.600
+	naval_forcelimit_to_overlord = 0.600
+	manpower_to_overlord = 0.600
+	military_focus = 1.25
+	base_liberty_desire = 15.0
+	liberty_desire_development_ratio = 0.14
+	modifier_overlord = clear
+	modifier_overlord = { modifier = vu_islamic_wilayah_high_ov_mod }
+}
+
+islamic_wilayah_r6 = {
+	copy_from = islamic_wilayah_r1
+	max_government_rank = 6
+	annex_cost_per_development = 5
+	pays_overlord = 1.50
+	forcelimit_to_overlord = 0.400
+	naval_forcelimit_to_overlord = 0.400
+	sailors_to_overlord = 0.300
+	base_liberty_desire = 12.5
+	liberty_desire_development_ratio = 0.14
+	modifier_overlord = clear
+	modifier_overlord = { modifier = vu_islamic_wilayah_high_ov_mod }
+}
+
+# ==============================================================================
+# A2 - IQTA (Conditional Muslim Tenure, R1-R7) - Panthera
+# ==============================================================================
+islamic_fief_r1 = {
+	copy_from = vassal
+
+	sprite = GFX_icon_vu_islamic_emirate # Placeholder icon - replace later - Panthera
+	diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_islamic_subjects
+	diplomacy_subject_sprite = GFX_icon_diplomacy_am_islamic_subjects
+
+	is_potential_overlord = { religion_group = muslim }
+
+	max_government_rank = 1
+	takes_diplo_slot = no
+	joins_overlords_wars = no #VU 2026-12: joins only when near an enemy (vu_subject_war_call_effects.txt)
+	joins_colonial_wars = no
+	can_be_annexed = yes
+	annex_cost_per_development = 6
+	counts_for_borders = yes
+	extend_trading_range = yes
+	overlord_protects_external = yes
+	can_fight_independence_war = yes
+	is_voluntary = no
+	can_have_subjects_of_other_types = no
+	gets_help_with_rebels = yes
+	share_rebel_popup = yes
+	can_transfer_in_peace = yes
+	should_quit_wars_on_activation = yes
+	can_use_claims = yes
+	overlord_can_fabricate_for = yes
+	overlord_enforce_peace_attacking = yes
+	can_concentrate_development = yes
+	can_have_great_projects_moved_by_overlord = yes
+
+	can_fight = {}
+	can_rival = {}
+	can_ally = {}
+	can_marry = {}
+	can_gain_favors = no
+
+	relative_power_class = 1
+	liberty_desire_negative_prestige = 1.5
+	liberty_desire_same_dynasty = -5.0
+	military_focus = 1.00
+	trust_on_start = 35
+	opinion_on_subject_integration = 30
+	overlord_opinion_modifier = islamic_fief_ov_opinion
+	subject_opinion_modifier = islamic_fief_subj_opinion
+
+	pays_overlord = 0.60
+	forcelimit_to_overlord = 0.100
+	naval_forcelimit_to_overlord = 0.050
+	manpower_to_overlord = 0.100
+	sailors_to_overlord = 0.050
+	base_liberty_desire = 7.5
+	liberty_desire_development_ratio = 0.15
+
+	# Subject Interactions - Panthera
+	can_send_missionary_to_subject = yes
+	enforce_religion = yes
+	enforce_culture = no
+	seize_territory = yes
+	divert_trade = yes
+	embargo_rivals = yes
+	placate_rulers = yes
+	support_loyalists = yes
+	subsidize_armies = yes
+	send_officers = no
+	fortify_march = no
+	is_march = no
+	grant_province = yes
+	grant_core_claim = yes
+	takeondebt = yes
+	knowledge_sharing = yes
+	place_relative_on_throne = yes
+	siphon_income = yes
+	bestow_gifts = yes
+	request_extra_levies = yes
+	press_sailors = no
+	return_land = yes
+	conscript_general = no
+	block_settlement_growth = yes
+	allow_settlement_growth = yes
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_subject = { modifier = subject_nation }
+	modifier_subject = { modifier = vu_islamic_fief_subj_mod }
+	modifier_overlord = { modifier = vu_islamic_fief_ov_mod }
+}
+
+islamic_fief_r2 = {
+	copy_from = islamic_fief_r1
+	max_government_rank = 2
+	pays_overlord = 0.70
+	forcelimit_to_overlord = 0.125
+	naval_forcelimit_to_overlord = 0.075
+	base_liberty_desire = 10.0
+	liberty_desire_development_ratio = 0.15
+}
+
+islamic_fief_r3 = {
+	copy_from = islamic_fief_r1
+	max_government_rank = 3
+	pays_overlord = 0.75
+	forcelimit_to_overlord = 0.150
+	naval_forcelimit_to_overlord = 0.100
+	sailors_to_overlord = 0.075
+	base_liberty_desire = 12.5
+	liberty_desire_development_ratio = 0.16
+}
+
+islamic_fief_r4 = {
+	copy_from = islamic_fief_r1
+	max_government_rank = 4
+	pays_overlord = 0.80
+	forcelimit_to_overlord = 0.150
+	naval_forcelimit_to_overlord = 0.125
+	sailors_to_overlord = 0.075
+	base_liberty_desire = 15.0
+	liberty_desire_development_ratio = 0.16
+}
+
+islamic_fief_r5 = {
+	copy_from = islamic_fief_r1
+	max_government_rank = 5
+	annex_cost_per_development = 7
+	relative_power_class = 2
+	pays_overlord = 0.50
+	forcelimit_to_overlord = 0.225
+	naval_forcelimit_to_overlord = 0.150
+	manpower_to_overlord = 0.150
+	sailors_to_overlord = 0.100
+	military_focus = 1.25
+	base_liberty_desire = 17.5
+	liberty_desire_development_ratio = 0.18
+}
+
+islamic_fief_r6 = {
+	copy_from = islamic_fief_r1
+	max_government_rank = 6
+	annex_cost_per_development = 7
+	relative_power_class = 2
+	pays_overlord = 0.95
+	forcelimit_to_overlord = 0.100
+	naval_forcelimit_to_overlord = 0.150
+	sailors_to_overlord = 0.100
+	base_liberty_desire = 15.0
+	liberty_desire_development_ratio = 0.18
+}
+
+islamic_fief_r7 = {
+	copy_from = islamic_fief_r1
+	max_government_rank = 7
+	annex_cost_per_development = 8
+	relative_power_class = 2
+	seize_territory = no
+	pays_overlord = 0.85
+	forcelimit_to_overlord = 0.150
+	naval_forcelimit_to_overlord = 0.150
+	sailors_to_overlord = 0.100
+	base_liberty_desire = 17.5
+	liberty_desire_development_ratio = 0.20
+}
+
+# ==============================================================================
+# A3 - FRONTIER GHAZI MARCH (R1-R8) - Panthera
+# ==============================================================================
+islamic_march = {
+	copy_from = march
+
+	sprite = GFX_icon_vu_islamic_sultanate # Placeholder icon - replace later - Panthera
+	diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_islamic_subjects
+	diplomacy_subject_sprite = GFX_icon_diplomacy_am_islamic_subjects
+
+	is_potential_overlord = { religion_group = muslim }
+
+	max_government_rank = 8
+	takes_diplo_slot = yes
+	joins_overlords_wars = no #VU 2026-12: joins only when near an enemy (vu_subject_war_call_effects.txt)
+	joins_colonial_wars = no
+	can_be_annexed = no
+	counts_for_borders = yes
+	extend_trading_range = no
+	overlord_protects_external = yes
+	can_fight_independence_war = yes
+	is_voluntary = no
+	can_have_subjects_of_other_types = no
+	gets_help_with_rebels = yes
+	share_rebel_popup = yes
+	can_transfer_in_peace = yes
+	should_quit_wars_on_activation = yes
+	can_use_claims = yes
+	overlord_can_fabricate_for = yes
+	overlord_enforce_peace_attacking = yes
+	can_concentrate_development = no
+	can_have_great_projects_moved_by_overlord = no
+
+	can_fight = {}
+	can_rival = {}
+	can_ally = {}
+	can_marry = {}
+	can_gain_favors = no
+
+	relative_power_class = 2
+	liberty_desire_negative_prestige = 1.0
+	liberty_desire_same_dynasty = -5.0
+	military_focus = 1.50
+	trust_on_start = 45
+	overlord_opinion_modifier = islamic_march_ov_opinion
+	subject_opinion_modifier = islamic_march_subj_opinion
+
+	pays_overlord = 0.0
+	forcelimit_to_overlord = 0.250
+	naval_forcelimit_to_overlord = 0.200
+	manpower_to_overlord = 0.200
+	sailors_to_overlord = 0.150
+	base_liberty_desire = -10.0
+	liberty_desire_development_ratio = 0.25
+
+	# Subject Interactions - Panthera
+	can_send_missionary_to_subject = yes
+	enforce_religion = yes
+	enforce_culture = no
+	seize_territory = no
+	divert_trade = no
+	embargo_rivals = yes
+	placate_rulers = yes
+	support_loyalists = yes
+	subsidize_armies = yes
+	send_officers = yes
+	fortify_march = yes
+	is_march = yes
+	grant_province = yes
+	grant_core_claim = yes
+	takeondebt = yes
+	knowledge_sharing = yes
+	place_relative_on_throne = yes
+	siphon_income = no
+	bestow_gifts = yes
+	request_extra_levies = no
+	press_sailors = no
+	return_land = yes
+	conscript_general = yes
+	block_settlement_growth = yes
+	allow_settlement_growth = yes
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_subject = { modifier = subject_nation }
+	modifier_subject = { modifier = vu_islamic_march_subj_mod }
+	modifier_overlord = { modifier = vu_islamic_march_ov_mod }
+}
+
+# ==============================================================================
+# A4 - MU'AHAD (Autonomous Muslim Treaty Tributary, R1-R8) - Panthera
+# ==============================================================================
+islamic_trib_r1 = {
+	copy_from = tributary_state
+
+	sprite = GFX_icon_vu_islamic_taifa # Placeholder icon - replace later - Panthera
+	diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_islamic_subjects
+	diplomacy_subject_sprite = GFX_icon_diplomacy_am_islamic_subjects
+
+	is_potential_overlord = { religion_group = muslim }
+
+	max_government_rank = 1
+	takes_diplo_slot = no
+	joins_overlords_wars = no
+	joins_colonial_wars = no
+	can_be_annexed = no
+	counts_for_borders = no
+	extend_trading_range = no
+	overlord_protects_external = yes
+	can_fight_independence_war = no
+	is_voluntary = yes
+	can_have_subjects_of_other_types = yes
+	gets_help_with_rebels = no
+	share_rebel_popup = no
+	can_transfer_in_peace = yes
+	should_quit_wars_on_activation = yes
+	can_use_claims = no
+	overlord_can_fabricate_for = no
+	overlord_enforce_peace_attacking = no
+	can_concentrate_development = no
+	can_have_great_projects_moved_by_overlord = no
+
+	can_fight = {
+		independent_nations = yes
+		other_overlord = all
+	}
+	can_rival = {
+		independent_nations = yes
+		other_overlord = all
+	}
+	can_ally = {
+		independent_nations = yes
+		other_overlord = all
+	}
+	can_marry = {
+		independent_nations = yes
+		other_overlord = all
+	}
+	can_gain_favors = yes
+
+	relative_power_class = 1
+	liberty_desire_negative_prestige = 2.0
+	liberty_desire_same_dynasty = -5.0
+	military_focus = 1.00
+	trust_on_start = 25
+	overlord_opinion_modifier = islamic_trib_ov_opinion
+	subject_opinion_modifier = islamic_trib_subj_opinion
+
+	pays_overlord = 0.50
+	forcelimit_to_overlord = 0.050
+	naval_forcelimit_to_overlord = 0.050
+	manpower_to_overlord = 0.000
+	sailors_to_overlord = 0.000
+	base_liberty_desire = 20.0
+	liberty_desire_development_ratio = 0.25
+
+	can_send_missionary_to_subject = no
+	enforce_religion = no
+	enforce_culture = no
+	seize_territory = no
+	divert_trade = no
+	embargo_rivals = no
+	placate_rulers = no
+	support_loyalists = no
+	subsidize_armies = no
+	send_officers = no
+	fortify_march = no
+	is_march = no
+	grant_province = no
+	grant_core_claim = no
+	takeondebt = no
+	knowledge_sharing = yes
+	place_relative_on_throne = no
+	siphon_income = no
+	bestow_gifts = no
+	request_extra_levies = no
+	press_sailors = no
+	return_land = no
+	conscript_general = no
+	block_settlement_growth = no
+	allow_settlement_growth = no
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_subject = { modifier = vu_islamic_trib_subj_mod }
+	modifier_overlord = { modifier = vu_islamic_trib_ov_mod }
+}
+
+islamic_trib_r2 = {
+	copy_from = islamic_trib_r1
+	max_government_rank = 2
+	base_liberty_desire = 21.5
+}
+
+islamic_trib_r3 = {
+	copy_from = islamic_trib_r1
+	max_government_rank = 3
+	base_liberty_desire = 23.0
+}
+
+islamic_trib_r4 = {
+	copy_from = islamic_trib_r1
+	max_government_rank = 4
+	base_liberty_desire = 25.0
+}
+
+islamic_trib_r5 = {
+	copy_from = islamic_trib_r1
+	max_government_rank = 5
+	pays_overlord = 0.35
+	base_liberty_desire = 27.5
+	liberty_desire_development_ratio = 0.30
+}
+
+islamic_trib_r6 = {
+	copy_from = islamic_trib_r1
+	max_government_rank = 6
+	pays_overlord = 0.35
+	base_liberty_desire = 30.0
+	liberty_desire_development_ratio = 0.30
+}
+
+islamic_trib_r7 = {
+	copy_from = islamic_trib_r1
+	max_government_rank = 7
+	pays_overlord = 0.35
+	base_liberty_desire = 32.5
+	liberty_desire_development_ratio = 0.30
+}
+
+islamic_trib_r8 = {
+	copy_from = islamic_trib_r1
+	max_government_rank = 8
+	pays_overlord = 0.35
+	base_liberty_desire = 35.0
+	liberty_desire_development_ratio = 0.30
+}
+
+# ==============================================================================
+# NON-MUSLIM / DHIMMI SUBJECT TRACKS - Panthera
+# ==============================================================================
+islamic_dhimmi_kharaj_r1 = {
+	copy_from = vassal
+
+	sprite = GFX_icon_vu_islamic_sheikdom # Placeholder icon - replace later - Panthera
+	diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_islamic_subjects
+	diplomacy_subject_sprite = GFX_icon_diplomacy_am_islamic_subjects
+
+	is_potential_overlord = { religion_group = muslim }
+
+	max_government_rank = 1
+	takes_diplo_slot = no
+	joins_overlords_wars = no
+	can_be_co_belligerented = yes
+	must_accept_cta_from_overlord = yes
+	joins_colonial_wars = no
+	can_be_annexed = yes
+	annex_cost_per_development = 12
+	counts_for_borders = yes
+	extend_trading_range = yes
+	overlord_protects_external = yes
+	can_fight_independence_war = yes
+	is_voluntary = no
+	can_have_subjects_of_other_types = no
+	gets_help_with_rebels = yes
+	share_rebel_popup = yes
+	can_transfer_in_peace = yes
+	should_quit_wars_on_activation = yes
+	can_use_claims = yes
+	overlord_can_fabricate_for = no
+	overlord_enforce_peace_attacking = yes
+	can_concentrate_development = yes
+	can_have_great_projects_moved_by_overlord = no
+
+	can_fight = {}
+	can_rival = {}
+	can_ally = {}
+	can_marry = {}
+	can_gain_favors = no
+
+	relative_power_class = 1
+	liberty_desire_negative_prestige = 1.0
+	liberty_desire_same_dynasty = 0.0
+	military_focus = 0.75
+	trust_on_start = 20
+	overlord_opinion_modifier = islamic_dhimmi_ov_opinion
+	subject_opinion_modifier = islamic_dhimmi_subj_opinion
+
+	pays_overlord = 1.25
+	forcelimit_to_overlord = 0.050
+	naval_forcelimit_to_overlord = 0.050
+	manpower_to_overlord = 0.000
+	sailors_to_overlord = 0.000
+	base_liberty_desire = 12.5
+	liberty_desire_development_ratio = 0.18
+
+	can_send_missionary_to_subject = no
+	enforce_religion = no
+	enforce_culture = no
+	seize_territory = yes
+	divert_trade = yes
+	embargo_rivals = yes
+	placate_rulers = yes
+	support_loyalists = no
+	subsidize_armies = no
+	send_officers = no
+	fortify_march = no
+	is_march = no
+	grant_province = yes
+	grant_core_claim = no
+	takeondebt = yes
+	knowledge_sharing = yes
+	place_relative_on_throne = no
+	siphon_income = yes
+	bestow_gifts = yes
+	request_extra_levies = no
+	press_sailors = no
+	return_land = yes
+	conscript_general = no
+	block_settlement_growth = yes
+	allow_settlement_growth = yes
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_subject = { modifier = subject_nation }
+	modifier_overlord = { modifier = vu_islamic_dhimmi_ov_mod }
+}
+
+islamic_dhimmi_kharaj_r2 = {
+	copy_from = islamic_dhimmi_kharaj_r1
+	max_government_rank = 2
+	pays_overlord = 1.35
+	base_liberty_desire = 15.0
+}
+
+islamic_dhimmi_kharaj_r3 = {
+	copy_from = islamic_dhimmi_kharaj_r1
+	max_government_rank = 3
+	pays_overlord = 1.45
+	base_liberty_desire = 17.5
+}
+
+islamic_dhimmi_kharaj_r4 = {
+	copy_from = islamic_dhimmi_kharaj_r1
+	max_government_rank = 4
+	pays_overlord = 1.50
+	base_liberty_desire = 20.0
+}
+
+islamic_dhimmi_vassal = {
+	copy_from = islamic_dhimmi_kharaj_r1
+
+	max_government_rank = 7
+	extend_trading_range = no
+	relative_power_class = 2
+	liberty_desire_negative_prestige = 1.5
+	trust_on_start = 30
+	pays_overlord = 1.15
+	forcelimit_to_overlord = 0.100
+	base_liberty_desire = 17.5
+	liberty_desire_development_ratio = 0.22
+
+	can_use_claims = no
+	overlord_enforce_peace_attacking = no
+	can_concentrate_development = no
+	seize_territory = no
+	divert_trade = no
+	return_land = no
+	siphon_income = no
+	block_settlement_growth = no
+	allow_settlement_growth = no
+}
+
+islamic_sulh_tributary = {
+	copy_from = islamic_trib_r1
+
+	sprite = GFX_icon_vu_islamic_taifa # Placeholder icon - replace later - Panthera
+	max_government_rank = 6
+	pays_overlord = 0.65
+	base_liberty_desire = 20.0
+	liberty_desire_development_ratio = 0.25
+	liberty_desire_same_dynasty = 0.0
+	knowledge_sharing = no
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_subject = { modifier = vu_islamic_sulh_subj_mod }
+	modifier_overlord = { modifier = vu_islamic_sulh_ov_mod }
+}
+
+islamic_ahd_tributary = {
+	copy_from = islamic_sulh_tributary
+	max_government_rank = 8
+	pays_overlord = 0.45
+	base_liberty_desire = 27.5
+	liberty_desire_development_ratio = 0.30
+}
+
+# ==============================================================================
+# SPECIAL ISLAMIC SUBJECTS (SECTION 15) - Panthera
+# ==============================================================================
+islamic_protected_caliphate = {
+	copy_from = islamic_fief_r6
+
+	sprite = GFX_icon_vu_islamic_imamate # Placeholder icon - replace later - Panthera
+	max_government_rank = 6
+	can_be_annexed = no
+	seize_territory = no
+	pays_overlord = 0.25
+	forcelimit_to_overlord = 0.050
+	base_liberty_desire = -25.0
+	overlord_opinion_modifier = islamic_caliphate_ov_opinion
+	subject_opinion_modifier = islamic_caliphate_subj_opinion
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_overlord = { modifier = vu_islamic_caliphate_ov_mod }
+}
+
+islamic_dhimmi_papacy = {
+	copy_from = islamic_dhimmi_vassal
+
+	sprite = GFX_icon_vu_islamic_grand_muftate # Placeholder icon - replace later - Panthera
+	max_government_rank = 6
+	pays_overlord = 1.50
+	forcelimit_to_overlord = 0.000
+	base_liberty_desire = 25.0
+	overlord_opinion_modifier = islamic_papacy_ov_opinion
+	subject_opinion_modifier = islamic_papacy_subj_opinion
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_subject = { modifier = subject_nation }
+	modifier_overlord = { modifier = vu_islamic_papacy_ov_mod }
+}
+
+islamic_tribal_confederacy = {
+	copy_from = islamic_fief_r5
+
+	sprite = GFX_icon_vu_islamic_emirate # Placeholder icon - replace later - Panthera
+	max_government_rank = 8
+	can_be_annexed = no
+	seize_territory = no
+	pays_overlord = 0.35
+	forcelimit_to_overlord = 0.200
+	manpower_to_overlord = 0.200
+	base_liberty_desire = 15.0
+	liberty_desire_development_ratio = 0.22
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_subject = { modifier = subject_nation }
+	modifier_overlord = { modifier = vu_islamic_tribal_ov_mod }
+}
+
+islamic_corsair_regency = {
+	copy_from = islamic_fief_r5
+
+	sprite = GFX_icon_vu_islamic_sultanate # Placeholder icon - replace later - Panthera
+	max_government_rank = 6
+	can_be_annexed = no
+	seize_territory = no
+	pays_overlord = 0.65
+	forcelimit_to_overlord = 0.100
+	naval_forcelimit_to_overlord = 0.300
+	sailors_to_overlord = 0.250
+	base_liberty_desire = 15.0
+	liberty_desire_development_ratio = 0.20
+
+	modifier_overlord = clear
+	modifier_subject = clear
+	modifier_subject = { modifier = subject_nation }
+	modifier_overlord = { modifier = vu_islamic_corsair_ov_mod }
+}

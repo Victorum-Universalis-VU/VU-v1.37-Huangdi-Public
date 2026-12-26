@@ -1,0 +1,36 @@
+#355 - Sirt
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sirte"			#Ben Jawad in vanilla, but Sirte is more recognisable. As far as I can tell, there weren't really any settlements or centers here until the late Ottoman era, and this was really just bandit country preying on the North African trade caravans.
+is_city = yes
+
+#Province Culture
+culture = tripolitanian
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BSM
+controller = BSM
+add_core = BSM
+
+#Claimants
+add_core = TRP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1 
+base_manpower = 1 

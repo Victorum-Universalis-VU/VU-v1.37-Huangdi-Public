@@ -1,0 +1,42 @@
+#5328 - El Bayadh
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "El Bayadh"			#Unclear just how far back this city dates, possible not to 15th century, but it is the best alternative I could find for the moment
+is_city = yes
+
+#Province Culture
+culture = algerian
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TLC
+controller = TLC
+add_core = TLC
+
+#Claimants
+add_core = WNS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = AMD controller = AMD add_core = AMD } # Alhomad territorial lands - By San Felipe
+1444.11.11 = { owner = TLC controller = TLC add_core = TLC remove_core = AMD } # Tlemcen territorial lands - By San Felipe

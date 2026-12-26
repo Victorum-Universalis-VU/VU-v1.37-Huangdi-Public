@@ -1,0 +1,33 @@
+#1857 - Lauenburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lauenburg"
+is_city = yes
+
+#Province Culture
+culture = holsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LAU
+controller = LAU
+add_core = LAU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2 

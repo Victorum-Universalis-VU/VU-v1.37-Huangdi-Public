@@ -1,0 +1,33 @@
+#4551 - Avila
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ávila"
+is_city = yes
+
+#Province Culture
+culture = castillian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = pottery 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CAS		#Juan II of Castile
+controller = CAS
+add_core = CAS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 2 

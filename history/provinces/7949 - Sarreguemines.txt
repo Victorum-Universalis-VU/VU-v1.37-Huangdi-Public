@@ -1,0 +1,33 @@
+#7949 - Sarreguemines
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sarreguemines"
+is_city = yes
+
+#Province Culture
+culture = alsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = tin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MTZ
+controller = MTZ
+add_core = MTZ
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2

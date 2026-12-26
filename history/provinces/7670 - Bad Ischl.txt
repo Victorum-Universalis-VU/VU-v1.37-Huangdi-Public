@@ -1,0 +1,33 @@
+#7670 - Bad Ischl
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bad Ischl" 
+is_city = yes
+
+#Province Culture
+culture = austrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SH1
+controller = SH1
+add_core = SH1
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1

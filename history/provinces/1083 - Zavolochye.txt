@@ -1,0 +1,36 @@
+#1083 - Zavolochye
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Varnavino"			#Would prefer a better settlement
+is_city = yes
+
+#Province Culture
+culture = vu_mari
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = UMA
+controller = UMA
+add_core = UMA
+
+#Claimants
+add_core = NZH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 

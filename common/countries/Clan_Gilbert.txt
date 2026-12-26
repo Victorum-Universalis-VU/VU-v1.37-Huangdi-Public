@@ -1,0 +1,80 @@
+#GLB - Clan Gilbert (Earls of Strathearn)
+
+graphical_culture = westerngfx
+
+color = { 86  124  74 }
+revolutionary_colors = { 7 9 3 }
+
+preferred_religion = reformed
+
+historical_idea_groups = {
+	defensive_ideas
+	quality_ideas
+	offensive_ideas
+	administrative_ideas
+	aristocracy_ideas
+	economic_ideas
+	quantity_ideas
+	religious_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	gaelic_galloglaigh
+	gaelic_mercenary
+	gaelic_free_shooter
+	irish_charge
+	scottish_highlander
+	british_redcoat
+	british_hussar
+	british_square
+}
+
+leader_names = {
+	Gilbert Malise Ferteth Robert
+	"of Strathearn" "of Crieff" "of Comrie" "of Madderty"
+	Murray Drummond Graham Oliphant Moncreiffe Toscach Maol Bridei Aedh
+}
+
+monarch_names = {
+	"Gilbert #1" = 60
+	"Malise #4" = 40
+	"Robert #1" = 30
+	"Ferteth #1" = 20
+	"Maol Iosa #0" = 10
+	"Aedh #0" = 5
+	"Bridei #0" = 5
+	"Domhnall #0" = 5
+	"Donnchadh #0" = 5
+	"Gille Brigte #0" = 5
+	"Muireadhach #0" = 5
+	"Eoghan #0" = 0
+	"Alexander #0" = 0
+	"David #0" = 0
+	"Patrick #0" = 0
+	"William #0" = 0
+	"Mary #0" = -10
+	"Matilda #0" = -1
+	"Marjory #0" = -1
+}
+
+ship_names = {
+	Strathearn 
+	Crieff 
+	Comrie 
+	Madderty 
+	Earn 
+	Auchterarder 
+	Dunning 
+	Muthill
+	Gilbert
+	"Gille Brigte"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

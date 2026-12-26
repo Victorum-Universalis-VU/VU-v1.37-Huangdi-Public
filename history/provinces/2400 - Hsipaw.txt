@@ -1,0 +1,33 @@
+#2400 - Hsipaw
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hsipaw"
+is_city = yes
+
+#Province Culture
+culture = palaung
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = rice
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HSI
+controller = HSI
+add_core = HSI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6

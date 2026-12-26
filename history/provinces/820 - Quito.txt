@@ -1,0 +1,36 @@
+#820 - Quito
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Quito"
+is_city = yes
+
+#Province Culture
+culture = cara
+
+#Province Religion
+religion = inti
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = QTO
+controller = QTO
+add_core = QTO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 12 
+base_production = 12
+base_manpower = 6
+
+#Commerce
+center_of_trade = 3

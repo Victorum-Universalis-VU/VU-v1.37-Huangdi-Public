@@ -1,0 +1,124 @@
+#BLS - Blois
+government = monarchy
+primary_culture = cosmopolitan_french
+religion = catholic
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+capital = 4776	# Blois
+fixed_capital = 4776 # Cannot move capital away from this province & no power cost to move to it
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR BLOIS
+#==========================================================
+
+#---PRE-1215 CHRONOLOGICAL RIVALRY LIFESPANS---
+
+1152.1.1 = {
+    historical_rival = CHA #County of Champagne
+}
+
+1202.1.1 = {
+    historical_rival = ENG #Kingdom of England
+}
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    add_government_reform = vu_eue_county_reform
+    government_rank = 4 #County
+
+    #Ruler: Count Walter I of Avesnes (Count of Blois through marriage)
+    monarch = {
+        name = "Gautier I"
+        dynasty = "d'Avesnes"
+        birth_date = 1170.1.1
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+
+    #Queen Consort: Countess Margaret of Blois (The true hereditary ruler of the domain)
+    queen = {
+        country_of_origin = FRA
+        name = "Marguerite"
+        dynasty = "de Blois" #Country of Origin: France / Blois - Italy
+        birth_date = 1170.1.1
+        death_date = 1230.7.12
+        female = yes
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+
+    #Heir: Mary of Avesnes (The hereditary heiress to the county)
+    heir = {
+        name = "Marie"
+        monarch_name = "Marie I"
+        dynasty = "d'Avesnes" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1200.1.1 #We have burger all - Prussia
+        death_date = 1241.4.15
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}
+
+
+#---POST-1215 CHRONOLOGICAL RIVALRY LIFESPANS---
+
+1341.4.15 = {
+    historical_rival = BRI #Duchy of Brittany
+}
+
+1407.11.23 = {
+    remove_historical_rival = CHA
+    historical_rival = BUR #Duchy of Burgundy
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #---REDUNDANT GOVERNMENT ENTRIES REMOVED---
+
+    remove_historical_rival = BRI
+    historical_rival = BUR
+
+    #Ruler: Charles I de Valois-Orléans (Poet Count of Blois and Valois)
+    monarch = {
+        name = "Charles I"
+        dynasty = "de Valois-Orléans"
+        birth_date = 1394.11.24
+        adm = 4
+        dip = 4
+        mil = 2
+    }
+
+    #Queen Consort: Maria of Cleves (Third wife of Charles, married in 1440)
+    queen = {
+        country_of_origin = KLE
+        name = "Marie"
+        dynasty = "von Mark" #Country of Origin: Holy Roman Empire / Cleves - Italy
+        birth_date = 1426.9.19
+        death_date = 1487.8.23
+        female = yes
+        adm = 3
+        dip = 4
+        mil = 2
+    }
+
+    #Heir: Louis de Valois-Orléans (The future King Louis XII of France)
+    heir = {
+        name = "Louis"
+        monarch_name = "Louis XII"
+        dynasty = "de Valois-Orléans" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1444.1.1
+        death_date = 1515.1.1
+        claim = 95
+        adm = 4
+        dip = 5
+        mil = 4
+    }
+}

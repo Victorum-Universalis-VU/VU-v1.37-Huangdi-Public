@@ -1,0 +1,121 @@
+#SAW - Duchy of Saxe-Wittenberg
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = saxon
+capital = 59 #Wittenberg / Elbe-Saxon Core
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce Ascanian dynastic and territorial friction along the middle Elbe
+    historical_rival = THU #Landgraviate of Thuringia / Direct expansionist western rival
+    historical_rival = MEI #Margraviate of Meissen / Competitive southern Wettin power bloc
+    historical_friend = ANH #Principality of Anhalt / Close ancestral Ascanian dynastic blood-link
+
+    #Ruler: Albrecht I (Albert I, Duke of Saxony, anchoring early Ascanian expansionism)
+    monarch = {
+        name = "Albrecht"
+        monarch_name = "Albrecht I"
+        dynasty = "Askanier"
+        birth_date = 1175.1.1
+        adm = 4 #Astute administrator who systematically expanded Elbe trading tolls and clearings
+        dip = 4 #Shrewd Hohenstaufen court player who successfully defended his electoral claims
+        mil = 3 #Capable military commander veteran who heavily fortified early stone wall rings
+    }
+
+    #Queen Consort: Agnes of Austria (Bringing immense wealth and high-tier Babenberg backing)
+    queen = {
+        country_of_origin = HAB
+        name = "Agnes"
+        dynasty = "Babenberg"
+        birth_date = 1184.5.10
+        death_date = 1242.11.24
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Johann (The future Johann I, who later managed the family's shared dynastic holdings)
+    heir = {
+        name = "Johann"
+        monarch_name = "Johann I"
+        dynasty = "Askanier"
+        birth_date = 1210.1.1
+        death_date = 1285.5.3
+        claim = 100
+        adm = 3
+        dip = 4 #Capable negotiator trained in high-tier imperial jurisprudence courts
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Albrecht I personally commanding the strategic Elbe border vanguard shield forces
+    leader = {
+        name = "Albrecht Askanier"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by extensive northern marcher campaigns
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the volatile late-medieval transition following the Ascanian line collapse
+    historical_rival = BZN #Lordship of Bilzingsleben / Continuous territorial and custom friction
+    historical_friend = SAX #Electorate of Saxony / Ultimate sovereign dynastic branch anchor
+
+    #Ruler: Friedrich I (Friedrich the Peaceable, Margrave of Meissen and Duke of Saxe-Wittenberg remnants)
+    monarch = {
+        name = "Friedrich"
+        monarch_name = "Friedrich I"
+        dynasty = "von Wettin"
+        birth_date = 1412.3.15
+        adm = 4 #Astute financial manager who masterfully repaired and consolidated state registries
+        dip = 4 #Shrewd court player who successfully bound the duchy to the main electoral grid
+        mil = 2 #Favored gold, architectural patronage, and defensive stability over the sword
+    }
+
+    #Queen Consort: Margaret of Austria (Bringing immense prestige and high-tier Habsburg connection lines)
+    queen = {
+        country_of_origin = HAB
+        name = "Margarethe"
+        dynasty = "Habsburg"
+        birth_date = 1416.5.10
+        death_date = 1486.2.12
+        female = yes
+        adm = 4 #Highly competent manager who expertly ran the vast comtal estates during military campaigns
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Ernst (The future Elector Ernst of Saxony, launching the famous Ernestine branch line)
+    heir = {
+        name = "Ernst"
+        monarch_name = "Ernst I"
+        dynasty = "von Wettin"
+        birth_date = 1441.3.24
+        death_date = 1486.8.26
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in regional circle law boards
+        dip = 4
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced local marcher captain commissioned to safeguard the critical Elbe crossing checkpoints
+    leader = {
+        name = "Elbe March Warden"
+        type = general
+        manuever = 4 #Excellent operational navigation through local dense woodlands and river valleys
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}

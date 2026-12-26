@@ -1,0 +1,50 @@
+###############################################################
+####################   CRUSADER STATES   ######################
+###############################################################
+
+dependency = { #VU 2026-10-16: crusader subject type (was vanilla vassal)
+	subject_type = vu_crusader_principality_2
+	first = LAE
+	second = ACH
+	start_date = 1205.1.1
+	end_date = 1430.1.1
+}
+
+vassal = {
+	first = LAE
+	second = THE
+	start_date = 1204.1.1
+	end_date = 1387.1.1
+}
+
+dependency = { #VU 2026-10-16: crusader subject type (was vanilla vassal)
+	subject_type = vu_crusader_principality_1
+	first = LAE
+	second = PLS
+	start_date = 1204.1.1
+	end_date = 1237.1.1
+}
+
+alliance = {
+	first = TEU
+	second = LIV
+	start_date = 1237.1.1
+	end_date = 1561.1.1
+}
+
+#Antioch Vassal
+dependency = {
+    subject_type = vu_french_crown_PU
+    first = A9T
+    second = T3P
+    start_date = 1187.1.1
+    end_date = 1289.1.1
+}
+#VU 2026-10-16 (Modus): Bodonitsa held of the Kingdom of Thessalonica until Thessalonica fell to Epirus (Dec 1224)
+dependency = {
+	subject_type = vu_crusader_march
+	first = THE
+	second = BNA
+	start_date = 1204.1.1
+	end_date = 1224.12.1
+}

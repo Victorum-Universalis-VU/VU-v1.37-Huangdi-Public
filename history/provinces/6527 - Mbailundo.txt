@@ -1,0 +1,33 @@
+#6527 - Wambu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Halam-Vala"
+is_city = yes
+
+#Province Culture
+culture = ovimbundu
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MBB
+controller = MBB
+add_core = MBB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

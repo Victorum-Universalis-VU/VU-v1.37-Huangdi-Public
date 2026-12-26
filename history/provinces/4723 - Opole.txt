@@ -1,0 +1,49 @@
+#4723 - Opole
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Opole"
+is_city = yes
+
+#Province Culture
+culture = schlesian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = glass	#was wine, silesia was quite developed region at the time, Opole being prominent town, glass making was present as part of iustrial and mining region of Silesia. Also there's too much cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OPL
+controller = OPL
+add_core = OPL
+
+#Claimants
+add_core = POL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3 
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1343.1.1 = { remove_core = POL }

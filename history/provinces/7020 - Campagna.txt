@@ -1,0 +1,44 @@
+#7020 - Campagna
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alatri"	#Much more important than modern Frosinone
+is_city = yes
+
+#Province Culture
+culture = umbrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit #rich agriculturally, but mostly a placeholder for Olives
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALR
+controller = ALR
+add_core = ALR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 4
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe
+1444.11.11 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe

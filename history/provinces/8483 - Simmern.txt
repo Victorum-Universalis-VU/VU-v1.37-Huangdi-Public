@@ -1,0 +1,35 @@
+#8483 - Simmern
+
+#Simmern
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Simmern"
+is_city = yes
+
+#Province Culture
+culture = hessian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = RHE
+controller = RHE
+add_core = RHE 
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

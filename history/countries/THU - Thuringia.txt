@@ -1,0 +1,102 @@
+#THU - Thuringia
+government = monarchy
+primary_culture = saxon
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 4743	#Weimar
+
+#History by DM
+1215.5.3 = {
+	capital = 7686
+	monarch = { name = "Hermann I" dynasty = "Ludowinger" adm = 3 dip = 4 mil = 3 }
+	add_government_reform = vu_unlocked_eue_marquisate_reform
+	government_rank = 5 #Marquisate
+}
+
+1349.1.1 = {
+	monarch = {
+		name = "Balthasar I"
+		dynasty = "von Wettin"
+		birth_date = 1336.12.21
+		dip = 3
+		adm = 0
+		mil = 2
+	}
+}
+
+1384.11.30 = {
+	heir = {
+		name = "Friedrich"
+		monarch_name = "Friedrich IV"
+		dynasty = "von Wettin"
+		birth_date = 1384.11.30
+		death_date = 1440.5.7
+		claim = 95
+		adm = 2
+		dip = 1
+		mil = 1
+	}
+}
+
+1406.5.18 = {
+	monarch = {
+		name = "Friedrich IV"
+		dynasty = "von Wettin"
+		birth_date = 1384.11.30
+		dip = 1
+		adm = 2
+		mil = 1
+	}
+}
+
+1412.8.22 = {
+	heir = {
+		name = "Friedrich"
+		monarch_name = "Friedrich V"
+		dynasty = "von Wettin"
+		birth_date = 1412.8.22
+		death_date = 1464.9.7
+		claim = 95
+		adm = 4
+		dip = 3
+		mil = 0
+	}
+}
+
+# Do not confuse the guy above with Friedrich IV of Meissen and Sachsen
+
+1440.5.7 = {
+	monarch = {
+		name = "Friedrich V"
+		dynasty = "von Wettin"
+		birth_date = 1412.8.22
+		dip = 3
+		adm = 4
+		mil = 0
+	}
+}
+
+# Same as Friedrich II of Saxony.
+# Union with Saxony ends with the Altenburger Teilung 1445.
+
+1440.5.7 = {
+	heir = {
+		name = "Wilhelm"
+		monarch_name = "Wilhelm III"
+		dynasty = "von Wettin"
+		birth_date = 1425.4.30
+		death_date = 1482.9.17
+		claim = 95
+		dip = 3
+		adm = 1
+		mil = 3
+	}
+}
+
+1444.1.1 = {
+	add_government_reform = vu_unlocked_eue_duchy_reform
+	government_rank = 6 #Duchy
+}
+1444.11.11 = { capital = 4743 } # Preserve the pre-existing 1444 capital.

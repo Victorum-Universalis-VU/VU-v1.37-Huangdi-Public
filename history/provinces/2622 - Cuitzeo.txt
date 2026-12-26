@@ -1,0 +1,40 @@
+#2622 - Cuitzeo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Zinapecuaro"
+
+#Province Culture
+culture = purepecha
+
+#Province Religion
+religion = nahuatl
+
+#Province Trade Goods
+trade_goods = potato
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TAR
+controller = TAR
+add_core = TAR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6 
+base_production = 6
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2

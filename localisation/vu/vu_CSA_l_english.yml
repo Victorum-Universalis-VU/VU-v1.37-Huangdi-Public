@@ -1,0 +1,33 @@
+﻿l_english:
+ #CSA - Confederate States of America
+ #All CSA-related localisation: ideas, modifiers, events
+
+ #Ideas
+ CSA_ideas: "Confederate National Ideas"
+ CSA_ideas_start: "Confederate Traditions"
+ CSA_ideas_bonus: "Confederate Ambition"
+ CSA_idea_1: "Secessionist Spirit"
+ CSA_idea_1_desc: "The spirit of secession runs deep in our people. Our soldiers fight with an unshakeable discipline born of defending their homes and way of life against those who would impose a foreign will upon them."
+ CSA_idea_2: "Culture of Generals"
+ CSA_idea_2_desc: "The Confederate officer class breeds exceptional commanders. Our generals learn from hard experience and earn their ranks through merit, building an army tradition forged in battle that rivals any in the world."
+ CSA_idea_3: "Southern Hospitality"
+ CSA_idea_3_desc: "The Confederate South is bound by strong community ties and a shared culture of honour and hospitality. These deep social bonds keep our people content and reduce the unrest that tears lesser nations apart."
+ CSA_idea_4: "Scorched Earth Tactic"
+ CSA_idea_4_desc: "Rather than leave resources for an advancing enemy, our forces apply the scorched earth doctrine ruthlessly. Invaders will find only ash and ruin as they march through Confederate territory, and every mile will cost them dearly."
+ CSA_idea_5: "Low Centralization"
+ CSA_idea_5_desc: "Confederate governance rests on the rights of its member states, resisting the centralising tendencies that drag other nations into costly wars. Our decentralised administration keeps war exhaustion costs manageable and popular support intact."
+ CSA_idea_6: "Productive Ports"
+ CSA_idea_6_desc: "The ports of Charleston, Savannah, and New Orleans channel the agricultural wealth of the Confederate interior to markets across the world. Our merchants are skilled and our trade networks deep, generating revenue that sustains the war effort."
+ CSA_idea_7: "Equestrian Society"
+ CSA_idea_7_desc: "The Confederate gentry has bred and ridden horses for generations. This culture of horsemanship produces skilled cavalry troopers and excellent officers who know instinctively how to use mounted forces to maximum effect."
+
+ #Modifiers
+ csa_civil_war_modifier: "Confederate Civil War"
+ desc_csa_civil_war_modifier: "The ravages of civil war have disrupted Confederate society and placed tremendous strain on our resources."
+ csa_civil_war_modifier_2: "Confederate Reconstruction"
+ desc_csa_civil_war_modifier_2: "The aftermath of civil war demands a careful programme of reconstruction to restore order and productivity."
+ desc_reconstuction_modifier_1: "Early reconstruction efforts have begun to restore order and economic activity to war-torn territories."
+ desc_reconstuction_modifier_2: "Reconstruction is well underway, rebuilding the institutions and infrastructure lost to the war."
+ desc_abolish_slavery_modifier_1: "The first steps toward abolition have been taken, beginning a profound transformation of our labour economy."
+ desc_abolish_slavery_modifier_2: "The abolition of slavery proceeds, reshaping our economy and social order in fundamental ways."
+ desc_abolish_slavery_modifier_3: "Slavery has been fully abolished, completing a transformation that has redefined the foundations of our realm."

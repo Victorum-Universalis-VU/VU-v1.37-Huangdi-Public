@@ -1,0 +1,40 @@
+#10339 - Dalat (split from 8629, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dalat"
+is_city = yes
+
+#Province Culture
+culture = koho
+
+#Province Religion
+religion = khmer_loeu
+
+#Province Trade Goods
+trade_goods = silk
+
+#Default
+owner = KOH
+controller = KOH
+add_core = KOH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+1444.11.11 = {
+	owner = LTT
+	controller = LTT
+	add_core = LTT
+	remove_core = KOH
+	culture = koho
+	religion = khmer_loeu
+} # Sphinxy's VU China Alpha

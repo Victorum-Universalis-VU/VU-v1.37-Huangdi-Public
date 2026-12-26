@@ -1,0 +1,46 @@
+#1147 - Benin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oredo"
+is_city = yes
+
+#Province Culture
+culture = yorumba
+
+#Province Religion
+religion = isese #Fetishism
+
+#Province Trade Goods
+trade_goods = ivory #note - Benin not major slaving center until rise of Lagos trade in 1750s
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BEN
+controller = BEN
+add_core = BEN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 6
+base_tax = 8 
+base_production = 8
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = niger_estuary_modifier
+	duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

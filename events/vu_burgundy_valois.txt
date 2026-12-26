@@ -1,0 +1,56 @@
+namespace = vu_burgundy_valois
+
+########################################################################################
+# VU - THE VALOIS INHERITANCE (Darth Modus, 2026-10-31)
+#
+# In 1215 the Duchy of Burgundy is FDB (the Capetian dukes, Eudes III, a French duchy - history/diplomacy/
+# French_alliances.txt). The 1444 tag BUR is VALOIS Burgundy, and nothing turned one into the other, so a
+# 1215 Burgundy could never reach BUR's mission tree or its 1444 history. History: the last Capetian duke,
+# Philip of Rouvres, died on 21 November 1361; the duchy reverted to King John II, who granted it to his
+# youngest son Philip the Bold on 6 September 1363 (confirmed by Charles V in 1364).
+#
+# .1 1363 'The Valois Inheritance' (FDB): become BUR under Philip the Bold (historical; the AI always does),
+#    or - a what-if for a player - keep the old ducal house. change_tag keeps the vu_french_duchy subject link.
+########################################################################################
+
+country_event = {
+	id = vu_burgundy_valois.1
+	title = vu_burgundy_valois.1.t
+	desc = vu_burgundy_valois.1.d
+	picture = vu_burgundy_valois_inheritance_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = FDB
+		is_year = 1363
+		NOT = { is_year = 1444 }
+		NOT = { exists = BUR }
+	}
+
+	option = { # The duchy passes to Philip the Bold (historical)
+		name = vu_burgundy_valois.1.a
+		ai_chance = {
+			factor = 100
+			modifier = { factor = 0 has_country_flag = vu_fdb_capetians_endure } # mission vu_fdb_med_capetians_endure
+		}
+		change_tag = BUR
+		define_ruler = {
+			name = "Philippe II"
+			dynasty = "de Valois"
+			age = 21
+			adm = 5
+			dip = 6
+			mil = 4
+		}
+		add_prestige = 10
+	}
+	option = { # A cousin of the old house claims the duchy (what-if)
+		name = vu_burgundy_valois.1.b
+		ai_chance = { factor = 1 }
+		add_legitimacy = -20
+		add_prestige = -10
+		add_stability = -1
+	}
+}

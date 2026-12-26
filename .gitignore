@@ -24,3 +24,11 @@ Desktop.ini
 /launcher-v2.sqlite-wal
 /settings.txt
 /gameplaysettings.txt
+
+# Local EU4 mod descriptor
+/descriptor.mod
+
+# Personal editor and tool files: never commit (project rule)
+.cwtools/
+.editorconfig
+desktop.ini

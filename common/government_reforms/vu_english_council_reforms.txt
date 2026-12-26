@@ -1,0 +1,149 @@
+#VU - England's COUNCILS (Darth Modus, 2026-10-30; ONE CHAIN since 2026-10-31).
+#
+# Modus 2026-10-31: England shows ONE council at a time - three buttons, never six. Every council is a
+# reform in TIER 2 (hereditary_vs_nobility) and each DECISION replaces the one before it:
+#
+#   1 vu_eng_kings_council_reform      King's Council (Curia Regis)      1215 start (ENG history)
+#   2 vu_eng_baronial_council_reform   Council of 15                     decision 1258-1340 (Provisions of Oxford)
+#   3 vu_eng_parliament_reform         Parliament                        decision 1265-1340 (vu_parliament_reforms.txt)
+#   4 vu_privy_council_england_reform  Privy Council (01_..._monarchies) decision 1406-1540 / 1444 history
+#   5 vu_gbr_cabinet_council_reform    Cabinet Council                   decision, Great Britain, 1688-1800
+#   6 vu_unk_cabinet_reform            Cabinet                           decision, United Kingdom, 1721-1900
+#
+# The Council of 25 (Magna Carta clause 61, 1215) is NOT a council here but a country modifier
+# (vu_council_of_25) from sealing the charter at Runnymede (vu_magna_carta.2); the papal annulment,
+# the 1216 reissue or the Council of 15 removes it.
+# Stages 4-6 keep the Parliament's seats (has_parliament): the Parliament did not end when the council changed.
+#
+# DON'T RAILROAD (Modus): advisory events only inform; the DECISIONS (decisions/vu_english_council_decisions.txt,
+# decisions/vu_parliament_decisions.txt) change the council, inside their historical windows.
+# Each potential shows ONLY the current stage (its flag set, the next one's not), so the reform screen can't
+# skip ahead or go back.
+
+vu_eng_kings_council_reform = {
+	#The Curia Regis: the justiciar, the chancellor, the treasurer and the household - in 1215 Peter des
+	#Roches and Hubert de Burgh, and from 1216 William Marshal as regent for the boy Henry III.
+	#Replaced by the Council of 15 (decision vu_english_form_council_of_15, 1258).
+	icon = england_curia_regis #VU 2026-10-30: the Curia Regis art (british/england_curia_regis.dds) of the old hidden curia_regis_reform this replaces
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no #potential/trigger check flags - keep out of the (scope-less) nation designer
+	potential = {
+		OR = {
+			has_reform = vu_eng_kings_council_reform
+			AND = {
+				OR = { tag = ENG tag = GBR tag = UNK was_tag = ENG }
+				NOT = { has_country_flag = vu_eng_council_of_15_formed }
+				NOT = { has_country_flag = vu_has_own_parliament }
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_eng_kings_council_reform
+			AND = {
+				OR = { tag = ENG tag = GBR tag = UNK was_tag = ENG }
+				NOT = { has_country_flag = vu_eng_council_of_15_formed }
+				NOT = { has_country_flag = vu_has_own_parliament }
+			}
+		}
+	}
+	government_abilities = {
+		vu_kings_council_eng_mechanic #32_vu_kings_council_mechanic.txt - Audit the Exchequer / Seal the King's Letters / Defend the Realm
+	}
+	modifiers = {
+		legitimacy = 0.5
+		state_maintenance_modifier = -0.05
+		max_absolutism = 5
+	}
+	ai = {
+		factor = 1000
+	}
+}
+
+vu_gbr_cabinet_council_reform = {
+	#The Cabinet Council of William III and Anne: the Lord Treasurer and the Secretaries of State meeting
+	#with the sovereign - Godolphin paying for Marlborough's war, St John (Bolingbroke) making the peace of Utrecht.
+	icon = vu_gbr_cabinet_council_reform #VU 2026-10-30: Modus's art (british/vu_gbr_cabinet_council_reform.dds)
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			has_reform = vu_gbr_cabinet_council_reform
+			AND = {
+				OR = { tag = GBR tag = UNK has_country_flag = formed_great_britain_flag }
+				has_country_flag = vu_gbr_cabinet_council_formed
+				NOT = { has_country_flag = vu_unk_cabinet_formed }
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_gbr_cabinet_council_reform
+			AND = {
+				OR = { tag = GBR tag = UNK has_country_flag = formed_great_britain_flag }
+				has_country_flag = vu_gbr_cabinet_council_formed
+				NOT = { has_country_flag = vu_unk_cabinet_formed }
+			}
+		}
+	}
+	government_abilities = {
+		vu_cabinet_council_gbr_mechanic #33_vu_cabinet_council_mechanic.txt - Fund the War / Negotiate the Peace / Command the Allied Army
+	}
+	modifiers = {
+		global_tax_modifier = 0.05
+		diplomatic_reputation = 1
+		max_absolutism = -5
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Common Sense"
+		}
+		has_parliament = yes #VU 2026-10-31: the Parliament sits on beside this council
+	}
+	ai = {
+		factor = 1000
+	}
+}
+
+vu_unk_cabinet_reform = {
+	#The Cabinet: from Walpole (First Lord of the Treasury, 3 April 1721) a body of ministers answerable to
+	#Parliament and led by a Prime Minister.
+	icon = vu_unk_cabinet_reform #VU 2026-10-30: Modus's art (british/vu_unk_cabinet_reform.dds)
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			has_reform = vu_unk_cabinet_reform
+			AND = {
+				OR = { tag = UNK has_country_flag = formed_united_kingdom_flag }
+				has_country_flag = vu_unk_cabinet_formed
+			}
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = vu_unk_cabinet_reform
+			AND = {
+				OR = { tag = UNK has_country_flag = formed_united_kingdom_flag }
+				has_country_flag = vu_unk_cabinet_formed
+			}
+		}
+	}
+	government_abilities = {
+		vu_cabinet_unk_mechanic #34_vu_cabinet_mechanic.txt - Manage the Treasury / Concert of Europe / Direct the War
+	}
+	modifiers = {
+		administrative_efficiency = 0.05
+		stability_cost_modifier = -0.10
+		max_absolutism = -10
+	}
+	conditional = {
+		allow = {
+			has_dlc = "Common Sense"
+		}
+		has_parliament = yes #VU 2026-10-31: the Parliament sits on beside this council
+	}
+	ai = {
+		factor = 1000
+	}
+}

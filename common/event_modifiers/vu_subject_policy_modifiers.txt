@@ -1,0 +1,29 @@
+# Subject Policy Modifiers (evacuated from 00_triggered_modifiers.txt to static event_modifiers) - Panthera
+# Applied/removed directly by vu_panthera_subject_policies.txt on_accept (zero monthly CPU) - Panthera
+
+# Prevents subject from sending colonists - Panthera
+disallowed_to_colonize = {
+	can_not_build_colonies = yes
+	liberty_desire = 15
+}
+
+# Makes culture conversion prohibitively expensive/slow for subject - Panthera
+disallowed_to_convert_culture = {
+	culture_conversion_cost = 500
+	culture_conversion_time = 500
+	liberty_desire = 5
+}
+
+# Prevents autonomous/colonial/tributary subject from declaring independent wars - Panthera
+disallowed_to_declaring_war = {
+	can_not_declare_war = yes
+	liberty_desire = 5
+}
+
+# 3-yr window marker for repeated subject land purchases - Panthera
+vu_friction_buy_land_3yr = { }
+
+# Extra liberty desire penalty when repeating land purchases within 3 years - Panthera
+vu_policy_extra_ld_10 = {
+	liberty_desire = 10
+}

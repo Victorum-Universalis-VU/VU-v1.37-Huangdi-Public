@@ -1,0 +1,77 @@
+#ADL - Arundel
+government = monarchy
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was west_country (accents are province modifiers now)
+capital = 4371 #Chichester
+
+#Global Diplomatic Defaults
+historical_rival = A8Y # York / Traditional northern competitive powerhouse rival block
+historical_friend = LCA # Lancaster / Core southern royalist dynastic alignment partner
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: At this threshold, the Earldom of Arundel operates
+    # as a premier, highly autonomous Anglo-Norman marcher honor under the d'Aubigny line.
+    # Instantiating line 12 of your master reference matrix:
+    add_government_reform = vu_eng_earldom_reform
+    government_rank = 4 # Earldom Tier
+
+    historical_rival = B0L # London / Resistance against overbearing royal administrative centralization
+    historical_friend = ENG # Kingdom of England / Strategic crown anchor defense layer
+
+    monarch = {
+        name = "William"
+        monarch_name = "William III"
+        dynasty = "d'Aubigny" # Historically the prominent 3rd Earl of Arundel who witnessed Magna Carta
+        birth_date = 1174.1.1
+        adm = 4 # Capable administrator who expanded comtal manor estates and custom tolls
+        dip = 4 # Shrewd negotiator who successfully balanced baronial rights with crown loyalty
+        mil = 3 # Fortified the massive stone keep of Arundel Castle against domestic unrest
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William IV"
+        dynasty = "d'Aubigny"
+        birth_date = 1200.1.1
+        death_date = 1224.8.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "South Coast Warden"
+        type = general
+        manuever = 4 # Exceptional navigation through local channel marshlands and coastal ports
+        fire = 1
+        shock = 4 # Hardened heavy cavalry shock general veteran of continental campaigns
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted. Since nothing overrides them chronologically,
+    # the 1215 Earldom configuration carries over automatically to the 1444 start date.
+
+    monarch = {
+        name = "William"
+        monarch_name = "William IX"
+        dynasty = "FitzAlan" # Historically the prominent 15th-century Earl of Arundel (William FitzAlan)
+        birth_date = 1417.11.23
+        adm = 4 # Astute domestic manager who organized extensive southern coastal defense registries
+        dip = 4 # Shrewd high court diplomat closely aligned with the inner Lancastrian councils
+        mil = 3 # Maintained high fortress readiness on the Channel coast lines
+    }
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas II"
+        dynasty = "FitzAlan"
+        birth_date = 1444.1.1 # Newborn infant heir placeholder to lock down historical lineage trees cleanly
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 3
+    }
+}

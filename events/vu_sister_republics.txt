@@ -1,0 +1,355 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - THE SISTER REPUBLICS (republiques soeurs)
+#==========================================================
+# France did not annex them. She made republics in her own image and called them sisters:
+#   the Batavian     (NED, 19 Jan 1795)
+#   the Ligurian     (GEN, 14 Jun 1797)
+#   the Cisalpine    (LOM, 29 Jun 1797)
+#   the Roman        (RMR, 15 Feb 1798) - Pius VI deposed and carried off to die at Valence
+#   the Helvetic     (SWI, 12 Apr 1798)
+#   the Parthenopean (NAP, 23 Jan 1799) - drowned in blood by Cardinal Ruffo's Sanfedisti
+#
+# Each fires on its historical year for a revolutionary France, and binds the target as a
+# vu_sister_republic. That subject type is gated to the SISTER cultures (dutch, ligurian,
+# lombard, umbrian, swiss, neapolitan) and never to the French - a Frenchman under France is
+# not a sister, he is a citizen. For French-culture satellites, see vu_revolution_subject.
+namespace = vu_sister_republics
+
+#The Batavian Republic - 1795
+country_event = {
+    id = vu_sister_republics.1
+    title = vu_sister_republics.1.t
+    desc = vu_sister_republics.1.desc
+    picture = COURT_eventPicture
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = FRA
+        is_year = 1795
+        NOT = { is_year = 1806 }
+        OR = {
+            has_reform = revolutionary_republic_reform
+            has_reform = revolutionary_empire_reform
+        }
+        exists = NED
+        NED = {
+            is_subject = no
+            NOT = { alliance_with = ROOT }
+        }
+    }
+
+    mean_time_to_happen = {
+        months = 6
+    }
+
+    option = {
+        name = vu_sister_republics.1.a
+        ai_chance = { factor = 90 }
+
+        add_prestige = 10
+        NED = {
+            change_government = republic
+            add_government_reform = revolutionary_republic_reform
+        }
+        create_subject = {
+            subject = NED
+            subject_type = vu_sister_republic
+        }
+    }
+
+    option = {
+        name = vu_sister_republics.1.b
+        ai_chance = { factor = 10 }
+
+        add_prestige = -5
+        reverse_add_opinion = {
+            who = NED
+            modifier = vu_spared_the_republic
+        }
+    }
+}
+
+#The Ligurian Republic - 1797
+country_event = {
+    id = vu_sister_republics.2
+    title = vu_sister_republics.2.t
+    desc = vu_sister_republics.2.desc
+    picture = COURT_eventPicture
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = FRA
+        is_year = 1797
+        NOT = { is_year = 1806 }
+        OR = {
+            has_reform = revolutionary_republic_reform
+            has_reform = revolutionary_empire_reform
+        }
+        exists = GEN
+        GEN = {
+            is_subject = no
+            NOT = { alliance_with = ROOT }
+        }
+    }
+
+    mean_time_to_happen = {
+        months = 6
+    }
+
+    option = {
+        name = vu_sister_republics.2.a
+        ai_chance = { factor = 90 }
+
+        add_prestige = 10
+        GEN = {
+            change_government = republic
+            add_government_reform = revolutionary_republic_reform
+        }
+        create_subject = {
+            subject = GEN
+            subject_type = vu_sister_republic
+        }
+    }
+
+    option = {
+        name = vu_sister_republics.2.b
+        ai_chance = { factor = 10 }
+
+        add_prestige = -5
+        reverse_add_opinion = {
+            who = GEN
+            modifier = vu_spared_the_republic
+        }
+    }
+}
+
+#The Cisalpine Republic - 1797
+country_event = {
+    id = vu_sister_republics.3
+    title = vu_sister_republics.3.t
+    desc = vu_sister_republics.3.desc
+    picture = COURT_eventPicture
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = FRA
+        is_year = 1797
+        NOT = { is_year = 1806 }
+        OR = {
+            has_reform = revolutionary_republic_reform
+            has_reform = revolutionary_empire_reform
+        }
+        exists = LOM
+        LOM = {
+            is_subject = no
+            NOT = { alliance_with = ROOT }
+        }
+    }
+
+    mean_time_to_happen = {
+        months = 6
+    }
+
+    option = {
+        name = vu_sister_republics.3.a
+        ai_chance = { factor = 90 }
+
+        add_prestige = 10
+        LOM = {
+            change_government = republic
+            add_government_reform = revolutionary_republic_reform
+        }
+        create_subject = {
+            subject = LOM
+            subject_type = vu_sister_republic
+        }
+    }
+
+    option = {
+        name = vu_sister_republics.3.b
+        ai_chance = { factor = 10 }
+
+        add_prestige = -5
+        reverse_add_opinion = {
+            who = LOM
+            modifier = vu_spared_the_republic
+        }
+    }
+}
+
+#The Helvetic Republic - 1798
+country_event = {
+    id = vu_sister_republics.5
+    title = vu_sister_republics.5.t
+    desc = vu_sister_republics.5.desc
+    picture = COURT_eventPicture
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = FRA
+        is_year = 1798
+        NOT = { is_year = 1806 }
+        OR = {
+            has_reform = revolutionary_republic_reform
+            has_reform = revolutionary_empire_reform
+        }
+        exists = SWI
+        SWI = {
+            is_subject = no
+            NOT = { alliance_with = ROOT }
+        }
+    }
+
+    mean_time_to_happen = {
+        months = 6
+    }
+
+    option = {
+        name = vu_sister_republics.5.a
+        ai_chance = { factor = 90 }
+
+        add_prestige = 10
+        SWI = {
+            change_government = republic
+            add_government_reform = revolutionary_republic_reform
+        }
+        create_subject = {
+            subject = SWI
+            subject_type = vu_sister_republic
+        }
+    }
+
+    option = {
+        name = vu_sister_republics.5.b
+        ai_chance = { factor = 10 }
+
+        add_prestige = -5
+        reverse_add_opinion = {
+            who = SWI
+            modifier = vu_spared_the_republic
+        }
+    }
+}
+
+#The Parthenopean Republic - 1799
+country_event = {
+    id = vu_sister_republics.6
+    title = vu_sister_republics.6.t
+    desc = vu_sister_republics.6.desc
+    picture = COURT_eventPicture
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = FRA
+        is_year = 1799
+        NOT = { is_year = 1806 }
+        OR = {
+            has_reform = revolutionary_republic_reform
+            has_reform = revolutionary_empire_reform
+        }
+        exists = NAP
+        NAP = {
+            is_subject = no
+            NOT = { alliance_with = ROOT }
+        }
+    }
+
+    mean_time_to_happen = {
+        months = 6
+    }
+
+    option = {
+        name = vu_sister_republics.6.a
+        ai_chance = { factor = 90 }
+
+        add_prestige = 10
+        NAP = {
+            change_government = republic
+            add_government_reform = revolutionary_republic_reform
+        }
+        create_subject = {
+            subject = NAP
+            subject_type = vu_sister_republic
+        }
+    }
+
+    option = {
+        name = vu_sister_republics.6.b
+        ai_chance = { factor = 10 }
+
+        add_prestige = -5
+        reverse_add_opinion = {
+            who = NAP
+            modifier = vu_spared_the_republic
+        }
+    }
+}
+
+#The Roman Republic - 15 February 1798. Berthier takes Rome; Pius VI is deposed and carried off.
+country_event = {
+    id = vu_sister_republics.4
+    title = vu_sister_republics.4.t
+    desc = vu_sister_republics.4.desc
+    picture = COURT_eventPicture
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = FRA
+        is_year = 1798
+        NOT = { is_year = 1806 }
+        OR = {
+            has_reform = revolutionary_republic_reform
+            has_reform = revolutionary_empire_reform
+        }
+        exists = PAP
+        PAP = {
+            owns = 118 #Roma
+        }
+        NOT = { exists = RMR }
+    }
+
+    mean_time_to_happen = {
+        months = 6
+    }
+
+    option = {
+        name = vu_sister_republics.4.a
+        ai_chance = { factor = 90 }
+
+        add_prestige = 15
+        add_papal_influence = -50
+
+        #The Pope loses Rome, not the Papacy. He is deposed as a temporal prince and dies in
+        #French custody at Valence; the Church endures. Ceding 118 to a tag that does not yet
+        #exist brings the Republic into being.
+        hidden_effect = {
+            118 = {
+                cede_province = RMR
+                add_core = RMR
+                remove_core = PAP
+            }
+        }
+        create_subject = {
+            subject = RMR
+            subject_type = vu_sister_republic
+        }
+        PAP = {
+            add_prestige = -25
+            add_stability = -2
+        }
+    }
+
+    option = {
+        name = vu_sister_republics.4.b
+        ai_chance = { factor = 10 }
+
+        add_prestige = -5
+        add_papal_influence = 25
+    }
+}

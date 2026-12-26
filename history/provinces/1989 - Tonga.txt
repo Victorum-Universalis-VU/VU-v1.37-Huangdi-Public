@@ -1,0 +1,33 @@
+#1989 - Tonga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mu'a"
+is_city = yes
+
+#Province Culture
+culture = polynesian
+
+#Province Religion
+religion = manaist
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = TOG
+owner = TOG
+controller = TOG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3
+base_manpower = 2

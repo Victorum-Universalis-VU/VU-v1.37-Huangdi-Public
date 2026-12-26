@@ -1,0 +1,36 @@
+#7840 - Kandau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kandava"
+is_city = yes
+
+#Province Culture
+culture = livonian #Was estonian but changed by San Felipe on advice of Morsmessor
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = amber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIV
+controller = LIV
+add_core = LIV
+
+#Claimants
+add_core = LVA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1

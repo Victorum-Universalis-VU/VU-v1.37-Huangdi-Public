@@ -1,0 +1,49 @@
+#7026 - Camerino
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Camerino"
+is_city = yes
+
+#Province Culture
+culture = umbrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine # need to represent wine production in Marche
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CMR
+controller = CMR
+add_core = CMR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PAP controller = PAP add_core = PAP } # Papal territorial lands - By San Felipe
+1444.11.11 = { owner = CMR controller = CMR add_core = CMR } # Camerino territorial lands - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = PAP
+}

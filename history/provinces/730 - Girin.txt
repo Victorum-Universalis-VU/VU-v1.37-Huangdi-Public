@@ -1,0 +1,50 @@
+#730 - Girin
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Girin"
+is_city = yes
+
+#Province Culture
+culture = manchu
+
+#Province Religion
+religion = saman
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = JIN
+add_core = NHX
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 10
+
+#Commerce
+center_of_trade = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = NHX
+	controller = NHX
+	remove_core = JIN
+	remove_core = KHA
+} # VU revert to 1444 - DM

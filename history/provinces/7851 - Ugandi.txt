@@ -1,0 +1,38 @@
+#7851 - Ugandi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vastseliina"			#DE Neuhausen
+is_city = yes
+
+#Province Culture
+culture = estonian
+
+#Province Religion
+religion = baltic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DRP
+controller = DRP
+add_core = DRP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { religion = catholic } # Christianised by the Northern Crusades

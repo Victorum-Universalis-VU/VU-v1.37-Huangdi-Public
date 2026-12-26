@@ -1,0 +1,48 @@
+#ABU - Buchau
+government = theocracy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = swabian
+capital = 3433 #Buchau / Federsee Insular Core
+
+#History by DM
+1215.1.1 = {
+    # 1215 Alignment: Sovereign independent imperial theocratic monastery.
+    # Instantiating line 2 of your master blueprint sheet (Independent Abbacy / Rank 1).
+    add_government_reform = church_of_germany_abbacy_reform
+    government_rank = 1 # Abbacy Tier
+
+    historical_rival = WUR # Württemberg / Expansionist Swabian secular powerhouse threat contesting borders
+    historical_rival = ULM # Ulm / Aggressive imperial city merchant competitor pressing regional markets
+    historical_friend = HLR # Holy Roman Empire / Core protective imperial legal shield and sovereign liege anchor
+
+    monarch = {
+        name = "Lukardis"
+        monarch_name = "Lukardis I"
+        dynasty = "von Buchau" # Historically verified 13th-century Prince-Abbess of the Federsee core
+        birth_date = 1180.1.1
+        female = yes
+        adm = 4 # Capable administrator who heavily fortified the insular wetland perimeter of the abbey
+        dip = 3
+        mil = 3
+    }
+}
+
+1444.1.1 = {
+    # No redundant reform or rank entries needed as they carry over smoothly from 1215.
+    historical_rival = WUR # Württemberg
+    historical_friend = HLR # Holy Roman Empire
+
+    # Active historical Prince-Abbess of Buchau in November 1444: Margarethe von Sayn-Wittgenstein
+    monarch = {
+        name = "Margarethe"
+        monarch_name = "Margarethe I"
+        dynasty = "von Sayn-Wittgenstein" # High noble dynastic line governing the Swabian monastery
+        birth_date = 1402.3.15
+        female = yes
+        adm = 4 # Astute domestic manager who successfully reorganized the abbey's complex island registries
+        dip = 4 # Shrewd court diplomat deeply active within the Swabian League and Imperial Circles
+        mil = 2
+    }
+}

@@ -1,0 +1,38 @@
+#7836 - Georgenburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Georgenburg"
+is_city = yes
+
+#Province Culture
+culture = pruthenian #Was latvian but changed due to morsmessor's advice.
+
+#Province Religion
+religion = baltic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SGA
+controller = SGA
+add_core = SGA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { religion = catholic } # Christianised by the Prussian Crusade (1230-1283)

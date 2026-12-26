@@ -1,0 +1,35 @@
+namespace = vu_german_formation
+
+########################################################################################
+# Pop-up flavour events fired when the two German formation DECISIONS are taken.
+#   .1  fired by the North German Confederation formation decision
+#   .2  fired by the German Empire (vu_german_empire) formation decision
+# (Everything else in the unification story is an event chain; these two remain decisions
+#  per design, and simply announce themselves when the player forms them.)
+########################################################################################
+
+country_event = {
+	id = vu_german_formation.1
+	title = "vu_german_formation.1.t"
+	desc = "vu_german_formation.1.d"
+	picture = vu_ngc_formation_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = "vu_german_formation.1.a"
+	}
+}
+
+country_event = {
+	id = vu_german_formation.2
+	title = "vu_german_formation.2.t"
+	desc = "vu_german_formation.2.d"
+	picture = vu_german_empire_formation_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = "vu_german_formation.2.a"
+	}
+}

@@ -1,0 +1,38 @@
+#8562 - Song
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Song"
+is_city = yes
+
+#Province Culture
+culture = bornean
+
+#Province Religion
+religion = hinduism #VU 2026-10-28: 1215 religion (1444: sunni)
+
+#Province Trade Goods
+trade_goods = ebony
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BEI
+controller = BEI
+add_core = BEI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6
+
+# ===== 1444 START (VU 2026-10-28: religions of maritime South-East Asia in 1215 - Islam arrives later) =====
+1444.11.11 = {
+	religion = sunni
+}

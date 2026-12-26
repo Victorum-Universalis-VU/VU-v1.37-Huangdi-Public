@@ -1,0 +1,33 @@
+#3943 - Biraq
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Biraq"
+is_city = yes
+
+#Province Culture
+culture = fezzan_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = glass
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FZA
+controller = FZA 
+add_core = FZA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 1
+base_manpower = 1

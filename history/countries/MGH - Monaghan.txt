@@ -1,0 +1,38 @@
+#MGH - Monaghan
+government = monarchy
+add_government_reform = vu_irish_clan_reform
+government_rank = 1 #Clan
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = celtic_irish_culture #Was irish
+add_accepted_culture = gallgaidheil			#The distinction between Gallgael and Gael was minimal by the 15th century, if not much sooner, but Ive already recieved multiple requests for this subculture, so give the people that for which they clamour...
+capital = 8157 #Monaghan, Monaghan
+
+#History by DM
+1215.5.3 = {
+	# The Ua Cearbhaill (O'Carroll) were the kings of Airgialla (Oriel). The MAC MATHGHAMHNA /
+	# MAC ARDGHAIL line -- which this file uses from the 1420s -- only took Oriel in 1243, so a
+	# MacMahon chief at 1215 is a generation early. The dynasty here is the correct one for the
+	# date; the given name is a common Ua Cearbhaill name and is not individually attested.
+	monarch = {
+		name = "Murchadh"
+		dynasty = "Ua Cearbhaill"
+		birth_date = 1180.1.1
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
+1442.1.1 = {
+	monarch = {
+		name = "Ruaidhri"
+		dynasty = "Mac Ardghail"
+		birth_date = 1423.1.1
+		adm = 4
+		dip = 1
+		mil = 2
+	}
+}

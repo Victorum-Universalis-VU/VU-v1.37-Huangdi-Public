@@ -1,0 +1,61 @@
+#45 - Lübeck
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lübeck"
+is_city = yes
+
+#Province Culture
+culture = holsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HSA
+controller = HSA
+add_core = HSA
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 14
+base_production = 14
+base_manpower = 6
+
+#Commerce
+center_of_trade = 4
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = trave_estuary_modifier
+	duration = -1
+}
+
+#Monuments
+#add_permanent_province_modifier = {
+#	name = vu_queen_of_the_hansa
+#	duration = -1
+#}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_4
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

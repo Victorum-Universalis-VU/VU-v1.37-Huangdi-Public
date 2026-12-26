@@ -1,0 +1,33 @@
+#8484 - Bopard
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bopard"
+is_city = yes
+
+#Province Culture
+culture = hessian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = vegetables
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SPN
+controller = SPN
+add_core = SPN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2

@@ -1,0 +1,38 @@
+#7994 - Vitré
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Vitré"
+is_city = yes
+
+#Province Culture
+culture = celtic_breton_culture #Was breton
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRI
+controller = BRI
+add_core = BRI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

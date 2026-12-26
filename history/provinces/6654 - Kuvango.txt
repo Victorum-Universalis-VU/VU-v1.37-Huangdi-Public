@@ -1,0 +1,33 @@
+#6654 - Kuvango
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kuvango"
+is_city = yes
+
+#Province Culture
+culture = nyaneka_humbe
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MWI
+controller = MWI
+add_core = MWI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 2

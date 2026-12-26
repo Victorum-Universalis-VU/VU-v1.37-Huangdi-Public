@@ -1,0 +1,36 @@
+#8511 - Liège
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hasselt"
+is_city = yes
+
+#Province Culture
+culture = ger_limburgish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LIE
+controller = LIE
+add_core = LIE
+
+#Claimants
+add_core = BUR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1

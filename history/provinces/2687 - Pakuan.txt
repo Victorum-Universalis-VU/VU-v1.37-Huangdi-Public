@@ -1,0 +1,33 @@
+#2687 - Pakuan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pakuan"
+is_city = yes
+
+#Province Culture
+culture = sundanese
+
+#Province Religion
+religion = kejawen
+
+#Province Trade Goods
+trade_goods = palm_oil
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SUN
+controller = SUN
+add_core = SUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 5

@@ -1,0 +1,27 @@
+# 10113 - PROV10113
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 680; reverts to Sphinxy's 1444 data below.
+
+owner = YOU
+controller = YOU
+add_core = YOU # VU 2026-12: YOU holds it in 1215
+add_core = CXI
+add_core = SHU
+culture = tujia
+religion = confucianism
+capital = "Youyang"
+trade_goods = copper
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+1444.11.11 = {
+	owner = YOU
+	controller = YOU
+	add_core = YOU
+	remove_core = CXI
+	remove_core = SHU
+	remove_core = SNG
+	culture = tujia
+	religion = wuism
+} # VU revert to 1444 (Sphinxy China)

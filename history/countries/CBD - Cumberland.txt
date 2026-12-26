@@ -1,0 +1,124 @@
+#CBD - Cumberland
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 247 #Cumberland / Anglo-Scottish West March Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR CBD
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Aggressive frontline friction along the Western Marches over Solway border claims
+    historical_rival = BRC #Clan Bruce / Primary Scottish Lowland competitor across the border
+    historical_rival = GWY #Clan Galloway / Western Celtic-Gaelic border rival
+    historical_friend = ENG #Kingdom of England / The ultimate sovereign liege lord
+
+    #Ruler: Ranulf I (Ranulf de Meschines lineage, anchoring the West March fortress lines)
+    monarch = {
+        name = "Ranulf"
+        monarch_name = "Ranulf I"
+        dynasty = "de Meschines"
+        birth_date = 1170.1.1
+        adm = 3 #Focused on establishing cattle-rearing law systems and deep border wardens
+        dip = 3 #Maintained close administrative ties with the Plantagenet crown to secure grants
+        mil = 4 #Hardened marcher lord veteran in defensive stone gate and keep construction
+    }
+
+    #Queen Consort: Lucy of Bolingbroke (Bringing extensive northern English land rights and wealth)
+    queen = {
+        country_of_origin = ENG
+        name = "Lucy"
+        dynasty = "de Meschines"
+        birth_date = 1178.4.15
+        death_date = 1236.9.12
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: William (Groomed successor trained in regional shire court and frontier logistics)
+    heir = {
+        name = "William"
+        monarch_name = "William I"
+        dynasty = "de Meschines"
+        birth_date = 1196.8.20
+        death_date = 1251.4.11
+        claim = 100
+        adm = 4 #Strong legalistic manager expanding early Carlisle municipal liberties
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Ranulf de Meschines personally commanding the border garrison shield forces
+    leader = {
+        name = "Ranulf de Meschines"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician expert in rapid, localized marshland skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the late-medieval border wars and early pre-Roses faction shifts
+    historical_rival = BRC #Clan Bruce / Continuous high friction over Solway Firth channels
+    historical_friend = ENG #Kingdom of England
+
+    #Ruler: Richard I (Richard Neville, Earl of Salisbury and Lord of Cumberland, powerhouse political titan)
+    monarch = {
+        name = "Richard"
+        monarch_name = "Richard I"
+        dynasty = "Neville"
+        birth_date = 1400.1.1
+        adm = 5 #Masterful administrative lord who consolidated massive northern estate registries
+        dip = 4 #Shrewd high-stakes court diplomat who heavily influenced the royal council chambers
+        mil = 4 #Highly experienced March Warden seasoned by extensive Anglo-Scottish border warfare
+    }
+
+    #Queen Consort: Alice Montagu (Bringing the immense wealth and prestige of the Earldom of Salisbury)
+    queen = {
+        country_of_origin = ENG
+        name = "Alice"
+        dynasty = "Montagu"
+        birth_date = 1407.1.1
+        death_date = 1462.12.9
+        female = yes
+        adm = 4 #Highly competent manager who expertly ran the vast comtal estates during military campaigns
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Richard (The future legendary "Kingmaker" Earl of Warwick, an absolute political powerhouse)
+    heir = {
+        name = "Richard"
+        monarch_name = "Richard II"
+        dynasty = "Neville"
+        birth_date = 1428.11.22
+        death_date = 1471.4.14
+        claim = 95
+        adm = 4
+        dip = 5 #Famed Machiavellian political strategist who completely rewrote the royal succession lines
+        mil = 5 #Elite operational field commander expert in high-stakes vanguard shock warfare
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Richard Neville active in the field as one of Northern England's premier military Wardens
+    leader = {
+        name = "Richard Neville"
+        type = general
+        manuever = 4 #Superb operational navigation through tricky border bogs and rugged hill lines
+        fire = 2
+        shock = 4
+        siege = 3
+    }
+}

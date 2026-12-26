@@ -1,0 +1,33 @@
+#10276 - Mekarsari (split from 625, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mekarsari"
+is_city = yes
+
+#Province Culture
+culture = sundanese
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = GLU
+controller = GLU
+add_core = GLU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Resources

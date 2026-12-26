@@ -1,0 +1,42 @@
+#3070 - Laon
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Laon"
+is_city = yes
+
+#Province Culture
+culture = cosmopolitan_french
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = books
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LAO
+controller = LAO
+add_core = LAO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1429.1.1 = { 
+	owner = FRA 
+	controller = FRA 
+	add_core = FRA
+} # Retaken by the French

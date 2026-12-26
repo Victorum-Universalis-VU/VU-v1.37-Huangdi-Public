@@ -1,0 +1,14 @@
+# Bage lordship during the 1215 scenario.
+government = monarchy
+add_government_reform = vu_unlocked_eue_lordship_reform
+government_rank = 1
+primary_culture = arpitan
+religion = catholic
+technology_group = western
+unit_type = western
+capital = 4719
+fixed_capital = 4719
+
+1215.5.3 = {
+    monarch = { name = "Ulrich" dynasty = "de Bage" adm = 3 dip = 3 mil = 3 }
+}

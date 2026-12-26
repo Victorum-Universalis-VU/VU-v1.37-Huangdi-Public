@@ -1,0 +1,21 @@
+#PWR - Worms
+government = monarchy
+add_government_reform = church_of_germany_bishopric_reform
+government_rank = 4 #Prince-Bishopric
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = franconian
+capital = 1876
+
+#History by DM
+1444.1.1 = {
+    monarch = {
+        name = "Placeholder"
+        dynasty = "Placeholder"
+        birth_date = 1400.1.1
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}

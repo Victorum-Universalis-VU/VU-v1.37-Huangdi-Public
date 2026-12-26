@@ -1,0 +1,28 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CALIPHAL RIVALRY CASUS BELLI
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+# A standing CB between rival claimants to the caliphal title:
+# each may war the others to assert supremacy over the Ummah.
+# (To seize the actual Caliphate from its current holder, the
+# existing cb_take_caliphate still applies.)
+#==========================================================
+
+cb_vu_caliphal_claim = {
+	valid_for_subject = no
+
+	prerequisites = {
+		is_subject = no
+		religion_group = muslim
+		vu_is_caliphal_claimant = yes
+		FROM = {
+			religion_group = muslim
+			vu_is_caliphal_claimant = yes
+			NOT = { tag = ROOT }
+			NOT = { truce_with = ROOT }
+			NOT = { is_subject_of = ROOT }
+		}
+	}
+
+	war_goal = vu_wg_caliphal_supremacy
+}

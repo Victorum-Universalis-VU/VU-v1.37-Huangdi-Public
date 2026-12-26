@@ -1,0 +1,47 @@
+country_decisions = {
+	the_fix = {
+		potential = {
+			ai = no
+			has_global_flag = paradox_or_mod_missions_events_flag
+			vu_mission_choice_pending = yes #VU 2026-10-23: only tags that still choose (unrewritten minor group trees) can re-open the choice
+			NOT = { is_year = 1445 }
+			NOT = { has_country_flag = vu_or_vu_missions }
+		}
+
+		allow = {
+			always = yes
+		}
+
+		effect = {
+			set_country_flag = vu_or_vu_missions
+			custom_tooltip = the_fix_only_twice
+			country_event = { 
+   				id = paradox_or_mod_missions_events.3
+			}
+		}
+	}
+
+	#Gives ability to turn back to original missions
+	the_fix2 = {
+		potential = {
+			ai = no
+			has_global_flag = paradox_or_mod_missions_events_flag
+			vu_mission_choice_pending = yes #VU 2026-10-23
+			NOT = { is_year = 1445 }
+			has_country_flag = vu_or_vu_missions
+			NOT = { has_country_flag = vu_or_vu_missions2 } 
+		}
+
+		allow = {
+			always = yes
+		}
+
+		effect = {
+			set_country_flag = vu_or_vu_missions2
+			custom_tooltip = the_fix_only_once
+			country_event = { 
+   				id = paradox_or_mod_missions_events.3
+			}
+		}
+	}
+}

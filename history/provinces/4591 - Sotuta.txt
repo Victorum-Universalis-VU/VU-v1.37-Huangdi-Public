@@ -1,0 +1,33 @@
+#4591 - Sotuta
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chikinchel" 
+is_city = yes
+
+#Province Culture
+culture = yucatec
+
+#Province Religion
+religion = mesoamerican_religion
+
+#Province Trade Goods
+trade_goods = cocoa 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = COC 
+controller = COC
+add_core = COC
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8 
+base_production = 8 
+base_manpower = 2 

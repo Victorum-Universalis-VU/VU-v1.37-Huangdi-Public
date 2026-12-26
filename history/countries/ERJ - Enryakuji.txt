@@ -1,0 +1,20 @@
+#ERJ - Enryaku-ji
+#VU 2026-10-28: 1215 Japan tag (see vu_dev_notes / memory project_japan_1215)
+government = theocracy
+add_government_reform = leading_clergy_reform
+primary_culture = kinki
+religion = mahayana
+technology_group = japanese
+capital = 6467
+
+#Jien (1155-1225), four times Tendai zasu (head of Enryaku-ji), author of the Gukansho (1220). The office changed between Jien, Koen and Joen in 1213-1217 - VERIFY the 1215 holder.
+1214.1.1 = {
+	monarch = {
+		name = "Jien"
+		dynasty = "Fujiwara"
+		birth_date = 1155.5.17
+		adm = 4
+		dip = 3
+		mil = 1
+	}
+}

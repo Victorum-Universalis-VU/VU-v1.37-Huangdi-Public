@@ -1,0 +1,33 @@
+#4082 - Kasanje
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kasanje"
+is_city = yes
+
+#Province Culture
+culture = mbangala
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KSJ
+controller = KSJ
+add_core = KSJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 4

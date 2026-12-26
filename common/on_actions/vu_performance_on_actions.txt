@@ -1,0 +1,9 @@
+# VU 2026-12: marks games started with the flags that let some hidden events skip world-wide searches
+# (reform_vu_events.116 and .300, subjects_expanded_trade_outpost_events.5).
+# Older saves never get this flag, so in those the events keep searching as before.
+on_startup = {
+	if = {
+		limit = { NOT = { has_global_flag = vu_tracks_world_search_flags } }
+		set_global_flag = vu_tracks_world_search_flags
+	}
+}

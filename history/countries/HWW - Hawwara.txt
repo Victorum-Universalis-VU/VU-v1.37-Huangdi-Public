@@ -1,0 +1,26 @@
+#HWW - Hawwara
+government = tribal
+add_government_reform = tribal_federation
+government_rank = 6
+primary_culture = libyan_berber_culture
+religion = sunni
+technology_group = muslim
+unit_type = sub_saharan
+add_accepted_culture = nubian
+add_accepted_culture = beja
+capital = 2452
+historical_friend = MAM
+historical_rival = ABB
+religious_school = shafii_school
+
+#History by DM
+1444.11.11 = {
+	monarch = {
+		name = "Muhammad I"
+		dynasty = "al-Hawwari"
+		birth_date = 1419.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}

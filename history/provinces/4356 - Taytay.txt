@@ -1,0 +1,52 @@
+#4356 - Taytay
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Taytay"
+
+#Province Culture
+culture = cuyonon
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = copra
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: uncolonised - no polity is recorded here yet; its later state is founded by event - VU 2026-10-28)
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 1
+
+#Commerce
+center_of_trade = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+#Native Inhabitants (VU 2026-10-28: 1215 - stateless barangays)
+native_size = 20
+native_ferocity = 2
+native_hostileness = 4
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of the Philippines in 1215) =====
+1444.11.11 = {
+	add_core = TAY
+	owner = TAY
+	controller = TAY
+}

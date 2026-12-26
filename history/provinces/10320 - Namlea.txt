@@ -1,0 +1,38 @@
+#10320 - Namlea (split from 645, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Namlea"
+culture = ambonese
+
+#Province Religion
+religion = pasawari
+
+#Province Trade Goods
+trade_goods = cloves
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 20
+native_ferocity = 2
+native_hostileness = 2
+
+1444.11.11 = {
+	owner = KDL
+	controller = KDL
+	add_core = KDL
+	culture = ambonese
+	religion = pasawari
+} # Sphinxy's VU China Alpha

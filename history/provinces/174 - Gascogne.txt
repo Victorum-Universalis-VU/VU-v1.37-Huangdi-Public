@@ -1,0 +1,75 @@
+#174 - Gascogne
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bordeaux"
+is_city = yes
+
+#Province Culture
+culture = gascon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ABX
+controller = ABX
+add_core = ABX
+
+#Claimants
+add_core = FRA
+add_core = GUY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 5
+
+#Commerce
+center_of_trade = 2
+
+#Resources
+add_permanent_province_modifier = {
+	name = vu_wines_of_bordeaux
+	duration = -1
+}
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = gironde_estuary_modifier
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+	name = vu_potential_archaeological_dig
+	duration = -1
+}
+add_permanent_province_modifier = {
+    name = navalbase_modifier_3
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Minority Groups
+add_permanent_province_modifier = {
+    name = jewish_population 
+    duration = -1
+}
+
+#Buildings
+fort_15th = yes

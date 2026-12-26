@@ -1,0 +1,38 @@
+#1170 - Kongo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "M'banza Kongo"
+is_city = yes
+
+#Province Culture
+culture = kongolese
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KON
+controller = KON
+add_core = KON 
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8 
+base_production = 8
+base_manpower = 4
+
+# 1215 local representation, not a claim of fixed historical borders.
+1215.5.3 = { owner = X7O controller = X7O add_core = X7O remove_core = KON }
+
+1444.11.11 = { owner = KON controller = KON remove_core = X7O add_core = KON } # Restore the existing 1444 setup.

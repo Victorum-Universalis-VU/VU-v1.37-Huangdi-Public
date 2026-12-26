@@ -1,0 +1,15 @@
+#SKV - Skalvia
+government = monarchy
+add_government_reform = vu_unlocked_baltic_pagan_chiefdom_reform
+government_rank = 1 #Lordship - a pagan tribal chiefdom
+primary_culture = sklavian
+add_accepted_culture = prussian
+religion = baltic_pagan_reformed
+technology_group = eastern
+unit_type = western
+capital = 7837 # Ragnit
+
+# NO monarch block on purpose. No Prussian chieftain is attested by name before the 1230s --
+# Herkus Monte, Diwanus, Glappo and the rest belong to the uprisings of 1242-1274. EU4 will
+# generate a ruler from monarch_names, which are real attested Baltic names. Inventing a
+# named 1215 chieftain would be fabrication.

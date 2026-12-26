@@ -1,0 +1,36 @@
+#3307 - Lazica
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Batumi"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = laz_culture
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TRE
+controller = TRE
+add_core = TRE
+
+#Claimants
+add_core = LAZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

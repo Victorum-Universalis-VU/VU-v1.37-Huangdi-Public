@@ -1,0 +1,24 @@
+# 9884 - PROV9884
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 570; reverts to Sphinxy's 1444 data below.
+
+owner = KAC
+controller = KAC
+add_core = KAC
+culture = chin
+religion = hinduism
+capital = ""
+trade_goods = opium
+hre = no
+base_tax = 2
+base_production = 3
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	owner = KTI
+	controller = KTI
+	add_core = KTI
+	remove_core = KAC
+	culture = khamti
+	religion = buddhism
+} # VU revert to 1444 (Sphinxy China)

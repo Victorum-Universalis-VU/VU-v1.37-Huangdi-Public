@@ -1,0 +1,33 @@
+#5119 - Gouda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gouda"
+is_city = yes
+
+#Province Culture
+culture = ger_dutch
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese #Famous for Gouda cheese (by San Felipe).
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HOL
+controller = HOL
+add_core = HOL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 1

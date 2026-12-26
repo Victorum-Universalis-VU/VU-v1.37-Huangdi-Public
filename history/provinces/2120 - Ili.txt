@@ -1,0 +1,46 @@
+#2120 - Ili
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ili"
+is_city = yes
+
+#Province Culture
+culture = uyghur
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = zinc
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KNL
+controller = KNL
+add_core = KNL
+
+#Claimants
+add_core = ZUN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4  
+base_production = 4
+base_manpower = 6
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = CHG
+	controller = CHG
+	add_core = CHG
+	remove_core = KNL
+} # VU revert to 1444 - DM

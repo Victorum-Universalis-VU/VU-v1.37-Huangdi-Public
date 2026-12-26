@@ -1,0 +1,78 @@
+#S4L - Salamanca
+government = monarchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = castillian
+capital = 216 #Salamanca
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Operating as a prominent independent municipal council/lordship tier
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = vu_rep_borough_reform
+    government_rank = 4 #County Corporate
+
+    historical_rival = ABL # Alba / Immediate localized municipal and judicial rival across the Tormes river
+    historical_rival = LON # León / Intensely competitive neighboring regional entity contesting estate jurisdictions
+    historical_friend = CAS # Castile / Core protective crown anchor and sovereign dynastic ally
+
+    monarch = {
+        name = "Bermudo"
+        monarch_name = "Bermudo I"
+        dynasty = "de Salamanca"
+        birth_date = 1175.1.1
+        adm = 4 # Capable urban manager who expanded the city's early studium general infrastructure
+        dip = 3
+        mil = 3
+    }
+    heir = {
+        name = "Alfonso"
+        monarch_name = "Alfonso I"
+        dynasty = "de Salamanca"
+        birth_date = 1200.1.1
+        death_date = 1258.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Tormes Frontier Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 # High shock vanguard officer seasoned by border actions against Leonese outposts
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Salamanca functions as a critical municipal hub heavily
+    # integrated under the Castilian crown, operating under a high subject noble/comtal tier.
+    # Instantiating line 12 of your master reference matrix:
+
+    historical_rival = LON # León / Continuous localized municipal and jurisdictional competition
+    historical_friend = CAS # Castile / Deep strategic alignment with the core crown assets
+
+    monarch = {
+        name = "Alfonso"
+        monarch_name = "Alfonso V"
+        dynasty = "de Fonseca" # Sourced from the highly influential clerical and noble family of Salamanca
+        birth_date = 1400.1.1
+        adm = 5 # Masterful administrative developer who heavily expanded the university and local archives
+        dip = 4 # Shrewd high-stakes negotiator deeply active in Castilian royal court politics
+        mil = 2
+    }
+    heir = {
+        name = "Luis"
+        monarch_name = "Luis I"
+        dynasty = "de Fonseca"
+        birth_date = 1425.1.1
+        death_date = 1480.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+}

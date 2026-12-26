@@ -1,0 +1,127 @@
+# VU 2026-12: Celtic (CEL) mission tree icons and the Norse leidang icon
+spriteTypes = {
+	spriteType = {
+		name = "VU_mission_celtic_approach"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_approach.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_atlantic"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_atlantic.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_bards"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_bards.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_brittany"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_brittany.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_charge"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_charge.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_colonies"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_colonies.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_cornwall"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_cornwall.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_empire"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_empire.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_england"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_england.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_fleet"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_fleet.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_galicia"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_galicia.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_galleys"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_galleys.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_highlands"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_highlands.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_host"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_host.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_ireland"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_ireland.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_isles"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_isles.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_language"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_language.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_london"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_london.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_lowlands"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_lowlands.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_manuscripts"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_manuscripts.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_marches"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_marches.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_midlands"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_midlands.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_monastery"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_monastery.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_muster"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_muster.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_renaissance"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_renaissance.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_sea"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_sea.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_sword"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_sword.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_trade"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_trade.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_union"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_union.dds"
+	}
+	spriteType = {
+		name = "VU_mission_celtic_wales"
+		texturefile = "gfx/interface/missions/VU_CEL_gfx/VU_mission_celtic_wales.dds"
+	}
+	spriteType = {
+		name = "vu_mission_leidang"
+		texturefile = "gfx/interface/missions/vu_missions/norway/vu_mission_leidang.dds"
+	}
+}

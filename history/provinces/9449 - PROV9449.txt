@@ -1,0 +1,26 @@
+# 9449 - PROV9449
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 2034; reverts to Sphinxy's 1444 data below.
+
+owner = YDV
+controller = YDV
+add_core = YDV
+add_core = AHM
+add_core = MAR
+culture = marathi
+religion = hinduism
+capital = ""
+trade_goods = cinnamon
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 4
+is_city = yes
+
+1444.11.11 = {
+	owner = PHL
+	controller = PHL
+	add_core = PHL
+	remove_core = AHM
+	remove_core = MAR
+	remove_core = YDV
+} # VU revert to 1444 (Sphinxy China)

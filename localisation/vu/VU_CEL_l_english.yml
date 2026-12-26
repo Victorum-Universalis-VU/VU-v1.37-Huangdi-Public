@@ -1,0 +1,672 @@
+﻿l_english:
+ # Subject types ending _1/_2/_3 are ONE type split per Table-of-Ranks rung - same text on purpose. See the header of common/subject_types/vu_celtic_subjects.txt
+
+ ###############################################
+ # COUNTRY NAME
+ ###############################################
+ CEL_ADJ: "Celtigh"
+ CEL_ADJ2: "Celtigh"
+
+ ###############################################
+ # FORMATION DECISION
+ ###############################################
+ VU_celtic_nation: "Form Tir na Celtigh"
+ VU_celtic_nation_desc: "The Celtic peoples have long been split between kingdoms, clans and foreign crowns. Unite Ireland, Scotland, Wales, Cornwall, Brittany and Galicia under a single High King, and the western seas will have a Celtic realm the equal of any in Europe."
+
+ form_celtic_nation_tooltip: "§YBecome Tir na Celtigh§! and unite all Celtic peoples under one banner."
+ celtic_nation_formed_tt: "You will become §YTir na Celtigh§! and gain permanent claims on all Celtic homelands."
+
+ ###############################################
+ # GOVERNMENT REFORM
+ ###############################################
+ VU_CEL_high_kingship_of_the_celts: "High Kingship of the Celts"
+ VU_CEL_high_kingship_of_the_celts_desc: "The ancient High Kingship is reborn. The Celtic peoples, once scattered and divided, now stand united beneath a single crown. The High King commands loyalty from the clans, respect from the kingdoms, and fear from the seas."
+
+ ###############################################
+ # NATIONAL IDEAS
+ ###############################################
+ VU_CEL_ideas: "Celtic National Ideas"
+ VU_CEL_ideas_start: "Celtic Traditions"
+ VU_CEL_ideas_bonus: "Celtic Ambition"
+
+ VU_CEL_high_kingship: "The High King's Mandate"
+ VU_CEL_high_kingship_desc: "The ancient authority of the Ard Rí is restored. With a single High King guiding the Six Nations, legitimacy flows from tradition and diplomacy from unity."
+
+ VU_CEL_clan_muster: "Clan Muster System"
+ VU_CEL_clan_muster_desc: "The clans of the Isles answer the call to arms with unmatched speed. Every hearth and hall stands ready to defend the Celtic realm when the banners are raised."
+
+ VU_CEL_bardic_colleges: "Bardic Colleges Restored"
+ VU_CEL_bardic_colleges_desc: "The revival of bardic schools brings forth poets, scholars, and advisors whose wisdom strengthens both court and culture, preserving our stories for generations to come."
+
+ VU_CEL_warriors_of_the_isles: "Warriors of the Isles"
+ VU_CEL_warriors_of_the_isles_desc: "From the Hebrides to Munster, the warrior traditions of the Isles endure. Hardened by sea winds and clan feuds, these soldiers form the disciplined core of our armies."
+
+ VU_CEL_maritime_dominion: "Celtic Maritime Dominion"
+ VU_CEL_maritime_dominion_desc: "The Celtic Sea is our shield and our highway. Mastery of its waters ensures our fleets strike swiftly, protect our coasts, and secure the trade that sustains our realm."
+
+ VU_CEL_six_nations_united: "The Six Nations United"
+ VU_CEL_six_nations_united_desc: "Ireland, Scotland, Wales, Cornwall, Brittany, and Galicia—united at last. A shared Celtic identity eases the burdens of governance and binds distant shores to a single crown."
+
+ VU_CEL_green_atlantic_empire: "The Green Atlantic Empire"
+ VU_CEL_green_atlantic_empire_desc: "With the Celtic world united, our gaze turns westward. Trade winds and ocean currents carry our merchants and settlers to new horizons across the Atlantic."
+
+ ###############################################
+ # MISSION TREE TITLE
+ ###############################################
+ VU_CEL_missions: "Celtic Destiny"
+
+ ###############################################
+ # SIX NATIONS BRANCH
+ ###############################################
+ VU_CEL_ireland_united: "Unite Ireland"
+ VU_CEL_ireland_united_desc: "The first step toward a true Celtic realm is the unification of Ireland. Only when the island speaks with one voice can we look beyond its shores."
+
+ VU_CEL_highlands_united: "Secure the Highlands"
+ VU_CEL_highlands_united_desc: "The Highlands and the Isles are home to fierce clans whose loyalty must be won or broken. Bringing them under firm rule will give us warriors and strongholds alike."
+
+ VU_CEL_lowlands_united: "Pacify the Lowlands"
+ VU_CEL_lowlands_united_desc: "The Lowlands are rich in fields, burghs, and trade. Securing this region ensures a stable base of wealth and manpower for our growing kingdom."
+
+ VU_CEL_wales_united: "Bring Wales into the Fold"
+ VU_CEL_wales_united_desc: "The Welsh hills and valleys have long resisted foreign rule. By integrating Wales into our realm, we strengthen the Celtic cause on the western marches."
+
+ VU_CEL_cornwall_united: "Reclaim Kernow"
+ VU_CEL_cornwall_united_desc: "Cornwall, the last remnant of the old Britons in England, must be brought back into the Celtic embrace and shielded from Saxon influence."
+
+ VU_CEL_brittany_united: "Restore Breton Ties"
+ VU_CEL_brittany_united_desc: "Across the Channel, Brittany preserves an ancient kinship with the Isles. Reuniting our peoples will bind the western coasts into a single cultural sphere."
+
+ VU_CEL_galicia_united: "Secure Galicia"
+ VU_CEL_galicia_united_desc: "In distant Galicia, echoes of Celtic heritage linger in stone and song. Bringing this land under our rule completes the circle of the Six Nations."
+
+ VU_CEL_six_nations_united_mission: "The Six Nations United"
+ VU_CEL_six_nations_united_mission_desc: "Every Celtic homeland is now united under the High King, the heir of the old tribes."
+
+ ###############################################
+ # BREAK THE SAXON YOKE BRANCH
+ ###############################################
+ VU_CEL_saxon_frontier: "Fortify the Saxon Frontier"
+ VU_CEL_saxon_frontier_desc: "The borderlands with the Saxon kingdoms are a constant source of raids and wars. Fortifying this frontier will shield our heartlands and prepare us for future offensives."
+
+ VU_CEL_heart_of_england: "Seize England's Heart"
+ VU_CEL_heart_of_england_desc: "The Midlands and surrounding shires form the core of English power. By conquering these lands, we break the spine of Saxon resistance."
+
+ VU_CEL_thames_valley: "Take the Thames Valley"
+ VU_CEL_thames_valley_desc: "The Thames is the artery of English commerce and rule. Controlling London and its river will turn their wealth into our strength."
+
+ VU_CEL_saxon_kingdoms_subdued: "Subdue the Saxon Kingdoms"
+ VU_CEL_saxon_kingdoms_subdued_desc: "With England fully under our control, the Saxon kingdoms are no more. Their lands, once instruments of conquest, now serve a Celtic crown."
+
+ VU_CEL_celtic_sea_empire: "Rule the Celtic Sea"
+ VU_CEL_celtic_sea_empire_desc: "From the Channel to the Irish Sea, our fleets must dominate every wave. Whoever rules these waters rules the western approaches of Europe."
+
+ VU_CEL_isles_reborn: "Isles Reborn"
+ VU_CEL_isles_reborn_desc: "The British Isles, once divided between Celt and Saxon, now stand united under a Celtic High King. A new order rises from the old."
+
+ ###############################################
+ # CELTIC MILITARY TRADITION BRANCH
+ ###############################################
+ VU_CEL_clan_muster_mission: "Raise the Clan Muster"
+ VU_CEL_clan_muster_mission_desc: "By calling upon every clan and sept, we can raise an army that dwarfs our foes. The muster of the clans will echo across the hills."
+
+ VU_CEL_highland_charge_mission: "Perfect the Highland Charge"
+ VU_CEL_highland_charge_mission_desc: "The ferocious Highland charge, refined and disciplined, can shatter enemy lines before they can react. We must drill our warriors to unleash it at will."
+
+ VU_CEL_warriors_of_the_isles_mission: "Warriors of the Isles"
+ VU_CEL_warriors_of_the_isles_mission_desc: "Our island warriors are as comfortable at sea as on land. By building a strong galley fleet, we can project their strength across every strait."
+
+ VU_CEL_celtic_host: "The Celtic Host"
+ VU_CEL_celtic_host_desc: "A vast, professional host bearing Celtic banners will ensure that no neighbour dares challenge our rule. Our armies must be the terror of the west."
+
+ VU_CEL_great_celtic_fleet: "The Great Celtic Fleet"
+ VU_CEL_great_celtic_fleet_desc: "Heavy ships and proud flagships will carry our authority across the oceans. A great fleet will guard our trade and our shores alike."
+
+ VU_CEL_sword_and_harp: "Sword and Harp"
+ VU_CEL_sword_and_harp_desc: "In our realm, the sword and the harp stand side by side. Military glory and cultural prestige reinforce one another, inspiring both soldier and bard."
+
+ ###############################################
+ # CELTIC RENAISSANCE BRANCH
+ ###############################################
+ VU_CEL_monastic_schools_mission: "Revive Monastic Schools"
+ VU_CEL_monastic_schools_mission_desc: "The old monasteries once shone as beacons of learning. Restoring and expanding them will make our lands a centre of scholarship once more."
+
+ VU_CEL_bardic_colleges_mission: "Found Bardic Colleges"
+ VU_CEL_bardic_colleges_mission_desc: "By patronising bardic colleges, we ensure that our history, laws, and legends are preserved and celebrated. Our prestige will grow with every song."
+
+ VU_CEL_illuminated_manuscripts_mission: "Illuminated Manuscripts"
+ VU_CEL_illuminated_manuscripts_mission_desc: "Lavishly illustrated manuscripts, copied by skilled hands, spread our learning and piety. Their beauty inspires both faith and respect abroad."
+
+ VU_CEL_celtic_tongues: "Guard the Celtic Tongues"
+ VU_CEL_celtic_tongues_desc: "Our languages are the soul of our people. By promoting and protecting them, we resist assimilation and strengthen our shared identity."
+
+ VU_CEL_celtic_renaissance: "Celtic Renaissance"
+ VU_CEL_celtic_renaissance_desc: "Art, learning, and faith flourish together in a new Celtic golden age. Our realm becomes a model of culture as well as power."
+
+ ###############################################
+ # CELTIC EMPIRE BRANCH
+ ###############################################
+ VU_CEL_western_approaches: "Control the Western Approaches"
+ VU_CEL_western_approaches_desc: "The western coasts and islands are the gateway to the Atlantic. Fortifying and developing them will prepare us for ventures beyond the horizon."
+
+ VU_CEL_celtic_atlantic: "The Celtic Atlantic"
+ VU_CEL_celtic_atlantic_desc: "By securing key stepping stones in the Atlantic, we can guide ships safely to new lands and claim the routes for ourselves."
+
+ VU_CEL_celtic_colonies: "Celtic Colonies"
+ VU_CEL_celtic_colonies_desc: "Our settlers carve out new homes across the seas, carrying Celtic customs and faith with them. These colonies will one day rival the old world."
+
+ VU_CEL_trade_network: "Celtic Trade Network"
+ VU_CEL_trade_network_desc: "From the Channel to the New World, our merchants weave a web of trade. Goods and gold flow through our ports, enriching the High King's coffers."
+
+ VU_CEL_celtic_empire: "The Celtic Empire"
+ VU_CEL_celtic_empire_desc: "Our realm now reaches across seas and continents. The Celtic Empire is a great power in its own right, no longer in the shadow of Saxon or Latin crowns."
+
+ ###############################################
+ # MODIFIERS — SIX NATIONS BRANCH
+ ###############################################
+ VU_CEL_mod_irish_unity: "Irish Unity"
+ VU_CEL_mod_irish_unity_desc: "Ireland stands united under a single banner, providing a deeper pool of men and a more resolute defence of the homeland."
+
+ VU_CEL_mod_highland_fervor: "Highland Fervour"
+ VU_CEL_mod_highland_fervor_desc: "The Highland clans fight with fierce determination, making every step into their lands costly for invaders."
+
+ VU_CEL_mod_lowland_industry: "Lowland Industry"
+ VU_CEL_mod_lowland_industry_desc: "Workshops and burghs in the Lowlands hum with activity, increasing the output of goods and wealth."
+
+ VU_CEL_mod_welsh_diplomacy: "Welsh Diplomacy"
+ VU_CEL_mod_welsh_diplomacy_desc: "Welsh lords and scholars lend their talents to our court, smoothing relations with neighbours and allies."
+
+ VU_CEL_mod_cornish_trade: "Cornish Trade"
+ VU_CEL_mod_cornish_trade_desc: "Cornwall's ports and mines feed a growing trade network, strengthening our grip on regional commerce."
+
+ VU_CEL_mod_breton_heritage: "Breton Heritage"
+ VU_CEL_mod_breton_heritage_desc: "The union with Brittany reinforces our shared heritage, bolstering both prestige and dynastic authority."
+
+ VU_CEL_mod_galician_faith: "Galician Faith"
+ VU_CEL_mod_galician_faith_desc: "Pilgrimage routes and local piety in Galicia strengthen religious devotion throughout our realm."
+
+ VU_CEL_mod_six_nations: "The Six Nations"
+ VU_CEL_mod_six_nations_desc: "The Six Celtic Nations stand united, easing the burdens of administration and calming unrest across our diverse lands."
+
+ ###############################################
+ # MODIFIERS — BREAK THE SAXON YOKE
+ ###############################################
+ VU_CEL_mod_frontier_forts: "Frontier Forts"
+ VU_CEL_mod_frontier_forts_desc: "A chain of strongholds guards the frontier with the former Saxon realms, slowing any attempt at reconquest."
+
+ VU_CEL_mod_midlands_supply: "Midlands Supply Lines"
+ VU_CEL_mod_midlands_supply_desc: "Control of the Midlands has given us better supply routes and mustering grounds for our armies."
+
+ VU_CEL_mod_thames_trade: "Thames Trade"
+ VU_CEL_mod_thames_trade_desc: "Dominance over the Thames has turned its bustling commerce into a source of wealth for our crown."
+
+ VU_CEL_mod_saxon_subjugation: "Saxon Subjugation"
+ VU_CEL_mod_saxon_subjugation_desc: "The Saxon kingdoms have been broken and folded into our realm, boosting the confidence and ferocity of our troops."
+
+ VU_CEL_mod_sea_morale: "Celtic Sea Supremacy"
+ VU_CEL_mod_sea_morale_desc: "Our sailors are accustomed to the rough western seas and fight with unmatched resolve upon the waves."
+
+ VU_CEL_mod_high_kingship: "High Kingship Confirmed"
+ VU_CEL_mod_high_kingship_desc: "The conquest of the Isles has silenced all rivals. The High King's authority is now beyond dispute at home and respected abroad."
+
+ ###############################################
+ # MODIFIERS — CELTIC MILITARY TRADITION
+ ###############################################
+ VU_CEL_mod_clan_muster: "Clan Muster"
+ VU_CEL_mod_clan_muster_desc: "The clans stand ready to answer the call, providing a steady stream of recruits for our armies."
+
+ VU_CEL_mod_highland_charge: "Highland Charge"
+ VU_CEL_mod_highland_charge_desc: "Our warriors have perfected a devastating shock assault that can break enemy lines in moments."
+
+ VU_CEL_mod_isles_warriors: "Warriors of the Isles"
+ VU_CEL_mod_isles_warriors_desc: "Island warriors and mariners fight side by side, making our galley fleets deadly in coastal waters."
+
+ VU_CEL_mod_celtic_host: "The Celtic Host"
+ VU_CEL_mod_celtic_host_desc: "A vast, disciplined host marches under our banners, supported by an expanded military infrastructure."
+
+ VU_CEL_mod_great_fleet: "Great Celtic Fleet"
+ VU_CEL_mod_great_fleet_desc: "Our heavy ships and escorts form a formidable fleet, capable of challenging any rival at sea."
+
+ VU_CEL_mod_sword_and_harp: "Sword and Harp"
+ VU_CEL_mod_sword_and_harp_desc: "Military victories and cultural achievements reinforce one another, preserving both martial and naval traditions."
+
+ ###############################################
+ # MODIFIERS — CELTIC RENAISSANCE
+ ###############################################
+ VU_CEL_mod_monastic_learning: "Monastic Learning"
+ VU_CEL_mod_monastic_learning_desc: "Monastic schools and scriptoria foster a climate of study, easing the spread of new ideas and institutions."
+
+ VU_CEL_mod_bardic_prestige: "Bardic Prestige"
+ VU_CEL_mod_bardic_prestige_desc: "Bards sing of our victories and virtues, enhancing our reputation and attracting talented advisors to our court."
+
+ VU_CEL_mod_advisor_cost: "Scholarly Administration"
+ VU_CEL_mod_advisor_cost_desc: "A culture of learning and debate has made it easier to find capable advisors at reasonable cost."
+
+ VU_CEL_mod_culture_cost: "Guardians of the Tongue"
+ VU_CEL_mod_culture_cost_desc: "Deliberate efforts to promote Celtic languages and customs make it easier to integrate new provinces into our cultural sphere."
+
+ VU_CEL_mod_golden_age: "Celtic Golden Age"
+ VU_CEL_mod_golden_age_desc: "Trade, production, and taxation all flourish in a time of prosperity and cultural brilliance."
+
+ ###############################################
+ # MODIFIERS — CELTIC EMPIRE
+ ###############################################
+ VU_CEL_mod_colonist_boost: "Atlantic Ventures"
+ VU_CEL_mod_colonist_boost_desc: "Our ports and pilots are focused on westward exploration, making it easier to establish new colonies."
+
+ VU_CEL_mod_trade_efficiency: "Atlantic Trade Hegemony"
+ VU_CEL_mod_trade_efficiency_desc: "Dominance over Atlantic trade routes strengthens our merchants and enriches the High King's coffers."
+
+ VU_CEL_mod_empire: "Celtic Imperial Administration"
+ VU_CEL_mod_empire_desc: "Our institutions have adapted to rule a far-flung empire, improving our capacity to govern and to draw upon its manpower and trade."
+
+ ###############################################
+ # EVENTS
+ ###############################################
+ VU_CEL_brittany_fate_title: "The Fate of Brittany"
+ VU_CEL_brittany_fate_desc: "With Brittany brought to heel, we must decide its place in the new Celtic order."
+ VU_CEL_brittany_fate_annex: "Incorporate Brittany into our realm."
+ VU_CEL_brittany_fate_subject: "Let Brittany endure as a petty kingdom under our crown."
+
+ VU_CEL_galicia_fate_title: "The Fate of Galicia"
+ VU_CEL_galicia_fate_desc: "The Galician lands stand at a crossroads between Iberia and the Celtic world."
+ VU_CEL_galicia_fate_annex: "Bind Galicia directly to the High King's domain."
+ VU_CEL_galicia_fate_subject: "Rule Galicia through a loyal Celtic petty king."
+
+ VU_CEL_wales_fate_title: "The Fate of Wales"
+ VU_CEL_wales_fate_desc: "The princes of Wales bow before our banners. Their future is ours to decide."
+ VU_CEL_wales_fate_annex: "Fold Wales into the heart of the Celtic Empire."
+ VU_CEL_wales_fate_subject: "Let a Welsh petty king rule under our authority."
+
+ VU_CEL_scotland_fate_title: "The Fate of Scotland"
+ VU_CEL_scotland_fate_desc: "Highlands and Lowlands alike now answer to us. Scotland awaits its judgment."
+ VU_CEL_scotland_fate_annex: "Make Scotland an integral part of our realm."
+ VU_CEL_scotland_fate_subject: "Crown a Scottish petty king beneath the High King."
+
+ VU_CEL_cornwall_fate_title: "The Fate of Cornwall"
+ VU_CEL_cornwall_fate_desc: "The last Cornish lords stand before us, their ancient tongue still echoing in the hills."
+ VU_CEL_cornwall_fate_annex: "Absorb Cornwall into our dominions."
+ VU_CEL_cornwall_fate_subject: "Allow a Cornish petty king to rule in our name."
+
+ VU_CEL_coronation_title: "The Coronation of the High King"
+ VU_CEL_coronation_desc: "No Celtic crown stands apart and no rival king remains. From the isles to the western seas, every Celtic realm now looks to a single sovereign. Be crowned Ard Rí of all the Celts."
+ VU_CEL_coronation_option: "Let all the Celtic peoples unite under one High King."
+
+ ###############################################
+ # OPINION MODIFIERS
+ ###############################################
+ VU_CEL_annexed_brittany_opinion: "Annexed Brittany"
+ VU_CEL_subject_brittany_opinion: "Subjugated Brittany"
+ VU_CEL_annexed_galicia_opinion: "Annexed Galicia"
+ VU_CEL_subject_galicia_opinion: "Subjugated Galicia"
+ VU_CEL_annexed_wales_opinion: "Annexed Wales"
+ VU_CEL_subject_wales_opinion: "Subjugated Wales"
+ VU_CEL_annexed_scotland_opinion: "Annexed Scotland"
+ VU_CEL_subject_scotland_opinion: "Subjugated Scotland"
+ VU_CEL_annexed_cornwall_opinion: "Annexed Cornwall"
+ VU_CEL_subject_cornwall_opinion: "Subjugated Cornwall"
+ VU_CEL_subject_grateful_opinion: "Grateful Celtic Petty Kingdom"
+
+ ###############################################
+ # PERMANENT MODIFIERS
+ ###############################################
+ VU_CEL_celtic_unity_modifier: "Celtic Unity"
+ VU_CEL_celtic_unity_modifier_desc: "The Celtic realms have been bound together under a single High King, their rival crowns set aside in favour of a shared destiny."
+
+ VU_CEL_petty_kingdom_subject_modifier: "Celtic Petty Kingdom"
+ VU_CEL_petty_kingdom_subject_modifier_desc: "This realm is ruled by a petty king who swears fealty to the High King of the Celts."
+
+ ###############################################
+ # TOOLTIP STRINGS — ANNEX / SUBJECT CHOICES
+ ###############################################
+ VU_CEL_tt_annex_brittany: "§YAnnex Brittany§! into your realm.\n§RFrance, England, and Castile will be angered.§!"
+ VU_CEL_tt_subject_brittany: "§YSubjugate Brittany§! as a §GCeltic Petty Kingdom§!.\n§GThis causes far less diplomatic backlash.§!"
+
+ VU_CEL_tt_annex_galicia: "§YAnnex Galicia§! into your realm.\n§RCastile and Portugal will be angered.§!"
+ VU_CEL_tt_subject_galicia: "§YSubjugate Galicia§! as a §GCeltic Petty Kingdom§!.\n§GThis causes far less diplomatic backlash.§!"
+
+ VU_CEL_tt_annex_wales: "§YAnnex Wales§! into your realm.\n§REngland and France will be angered.§!"
+ VU_CEL_tt_subject_wales: "§YSubjugate Wales§! as a §GCeltic Petty Kingdom§!.\n§GThis causes far less diplomatic backlash.§!"
+
+ VU_CEL_tt_annex_scotland: "§YAnnex Scotland§! into your realm.\n§REngland and France will be angered.§!"
+ VU_CEL_tt_subject_scotland: "§YSubjugate Scotland§! as a §GCeltic Petty Kingdom§!.\n§GThis causes far less diplomatic backlash.§!"
+
+ VU_CEL_tt_annex_cornwall: "§YAnnex Cornwall§! into your realm.\n§REngland will be angered.§!"
+ VU_CEL_tt_subject_cornwall: "§YSubjugate Cornwall§! as a §GCeltic Petty Kingdom§!.\n§GThis causes far less diplomatic backlash.§!"
+
+ ###############################################
+ # AE & OPINION TOOLTIP STRINGS
+ ###############################################
+ VU_CEL_tt_ae_brittany: "§RAggressive Expansion§! with nearby powers will increase."
+ VU_CEL_tt_ae_galicia: "§RAggressive Expansion§! with Iberian powers will increase."
+ VU_CEL_tt_ae_wales: "§RAggressive Expansion§! with England and France will increase."
+ VU_CEL_tt_ae_scotland: "§RAggressive Expansion§! with England and France will increase."
+ VU_CEL_tt_ae_cornwall: "§RAggressive Expansion§! with England will increase."
+
+ VU_CEL_tt_opinion_hit: "§RNearby powers will suffer an opinion penalty.§!"
+ VU_CEL_tt_opinion_small: "§GNearby powers will suffer a smaller opinion penalty.§!"
+
+ ###############################################
+ # CORONATION REQUIREMENTS TOOLTIP
+ ###############################################
+ VU_CEL_tt_coronation_requirements: "§YRequirements for Coronation:§!\n• All §GSix Celtic Nations§! united (Ireland, Scotland, Wales, Cornwall, Brittany, Galicia)\n• No independent Celtic tags remain\n• All Celtic subjects have §G190+§! opinion of you\n• You are a §YTier 9 Empire§!"
+
+ ###############################################
+ # CELTIC UNITY MODIFIER TOOLTIP
+ ###############################################
+ VU_CEL_tt_celtic_unity: "§YUnlocks the permanent modifier:§! §GCeltic Unity§!\n• +15% Manpower\n• +10% Morale of Armies\n• -1 National Unrest\n• +1 Prestige\n• +1 Legitimacy\n• +10% Governing Capacity"
+
+ ###############################################
+ # DYNAMIC CAPITAL TOOLTIP TEXT
+ ###############################################
+ celtic_capital_dublin_tt: "The capital will be moved to §YDublin§!."
+ celtic_capital_perth_tt: "The capital will be moved to §YPerth§!."
+ celtic_capital_gwynedd_tt: "The capital will be moved to §YGwynedd§!."
+ celtic_capital_cornwall_tt: "The capital will be moved to §YCornwall§!."
+ celtic_capital_rennes_tt: "The capital will be moved to §YRennes§!."
+ celtic_capital_santiago_tt: "The capital will be moved to §YSantiago de Compostela§!."
+ celtic_capital_london_tt: "The capital will be moved to §YLondon§!."
+
+ ###############################################
+ # BRETON SUBJECTS
+ ###############################################
+ vu_breton_seigneurie: "Seigneurie"
+ vu_breton_seigneurie_title: "Seigneurie"
+ vu_breton_seigneurie_long_desc: "A local lordship governed by a minor noble family, forming the foundation of regional authority."
+ is_breton_seigneurie_subject: "Seigneurie"
+ 
+ vu_breton_baroniezh: "Baroniezh"
+ vu_breton_baroniezh_title: "Barony"
+ vu_breton_baroniezh_long_desc: "A baronial holding with modest territorial influence and limited judicial authority."
+ is_breton_baroniezh_subject: "Barony"
+ 
+ vu_breton_vicompte: "Vicompte"
+ vu_breton_vicompte_title: "Viscounty"
+ vu_breton_vicompte_long_desc: "A viscounty ruled by a noble with expanded responsibilities in governance and defence."
+ is_breton_vicompte_subject: "Viscounty"
+ 
+ vu_breton_comptes: "Comptes"
+ vu_breton_comptes_title: "County"
+ vu_breton_comptes_long_desc: "A county-level domain with significant administrative and military obligations."
+ is_breton_comptes_subject: "County"
+ 
+ vu_breton_estates: "Estates"
+ vu_breton_estates_title: "Marcher Estates"
+ vu_breton_estates_long_desc: "A marcher authority tasked with defending frontier lands and exercising enhanced autonomy."
+ is_breton_estates_subject: "Marcher Estates"
+ 
+ # split by rank 2026-10-15 - numbered copies share one text, see vu_celtic_subjects.txt header
+ vu_breton_dugelezh_1: "Dugelezh"
+ vu_breton_dugelezh_2: "Dugelezh"
+ vu_breton_dugelezh_3: "Dugelezh"
+ vu_breton_dugelezh_1_title: "Duchy"
+ vu_breton_dugelezh_2_title: "Duchy"
+ vu_breton_dugelezh_3_title: "Duchy"
+ vu_breton_dugelezh_1_long_desc: "A ducal polity representing the highest tier of noble governance short of full sovereignty."
+ vu_breton_dugelezh_2_long_desc: "A ducal polity representing the highest tier of noble governance short of full sovereignty."
+ vu_breton_dugelezh_3_long_desc: "A ducal polity representing the highest tier of noble governance short of full sovereignty."
+ is_breton_dugelezh_subject: "Duchy"
+
+ ###############################################
+ # CORNISH SUBJECTS
+ ###############################################
+ # split by rank 2026-10-15 - numbered copies share one text, see vu_celtic_subjects.txt header
+ vu_cornish_cenedl_1: "Cenedl"
+ vu_cornish_cenedl_2: "Cenedl"
+ vu_cornish_cenedl_1_title: "Kin-Group"
+ vu_cornish_cenedl_2_title: "Kin-Group"
+ vu_cornish_cenedl_1_long_desc: "A kin-based community forming the basic social and territorial unit of local governance."
+ vu_cornish_cenedl_2_long_desc: "A kin-based community forming the basic social and territorial unit of local governance."
+ is_cornish_cenedl_subject: "Kin-Group"
+ 
+ vu_cornish_plw: "Plw"
+ vu_cornish_plw_title: "Viscounty"
+ vu_cornish_plw_long_desc: "A territorial viscounty governed by a local noble with judicial and military duties."
+ is_cornish_plw_subject: "Viscounty"
+ 
+ vu_cornish_plou: "Plou"
+ vu_cornish_plou_title: "County"
+ vu_cornish_plou_long_desc: "A county-level jurisdiction with established noble authority and administrative reach."
+ is_cornish_plou_subject: "County"
+ 
+ vu_cornish_mach: "Mach"
+ vu_cornish_mach_title: "March"
+ vu_cornish_mach_long_desc: "A marcher lordship responsible for frontier defence and granted expanded autonomy."
+ is_cornish_mach_subject: "March"
+ 
+ vu_cornish_kernow: "Kernow"
+ vu_cornish_kernow_title: "Duchy"
+ vu_cornish_kernow_long_desc: "A ducal authority representing the upper tier of regional noble governance."
+ is_cornish_kernow_subject: "Duchy"
+ 
+ vu_cornish_pow: "Pow"
+ vu_cornish_pow_title: "Kingdom"
+ vu_cornish_pow_long_desc: "A sovereign kingdom ruled by a crowned monarch with full regal authority."
+ is_cornish_pow_subject: "Kingdom"
+
+ ###############################################
+ # GALICIAN SUBJECTS
+ ###############################################
+ vu_galician_solar: "Solar"
+ vu_galician_solar_title: "Manor"
+ vu_galician_solar_long_desc: "A manorial estate forming the basic unit of rural governance."
+ is_galician_solar_subject: "Manor"
+ 
+ vu_galician_pazo: "Pazo"
+ vu_galician_pazo_title: "Fortified Manor"
+ vu_galician_pazo_long_desc: "A fortified manor house serving as the seat of a minor noble family."
+ is_galician_pazo_subject: "Fortified Manor"
+ 
+ vu_galician_alfoces: "Alfoces"
+ vu_galician_alfoces_title: "District"
+ vu_galician_alfoces_long_desc: "A territorial district with administrative and defensive responsibilities."
+ is_galician_alfoces_subject: "District"
+ 
+ vu_galician_comes: "Comes"
+ vu_galician_comes_title: "County"
+ vu_galician_comes_long_desc: "A county-level noble jurisdiction with expanded authority."
+ is_galician_comes_subject: "County"
+ 
+ vu_galician_concejos: "Concejos"
+ vu_galician_concejos_title: "Council Territory"
+ vu_galician_concejos_long_desc: "A semi-autonomous council territory with communal governance traditions."
+ is_galician_concejos_subject: "Council Territory"
+ 
+ vu_galician_honorias: "Honorias"
+ vu_galician_honorias_title: "March"
+ vu_galician_honorias_long_desc: "A frontier march tasked with defence and granted special privileges."
+ is_galician_honorias_subject: "March"
+ 
+ # split by rank 2026-10-15 - numbered copies share one text, see vu_celtic_subjects.txt header
+ vu_galician_reyno_1: "Reyno"
+ vu_galician_reyno_2: "Reyno"
+ vu_galician_reyno_1_title: "Kingdom"
+ vu_galician_reyno_2_title: "Kingdom"
+ vu_galician_reyno_1_long_desc: "A kingdom ruled by a monarch with broad territorial authority."
+ vu_galician_reyno_2_long_desc: "A kingdom ruled by a monarch with broad territorial authority."
+ is_galician_reyno_subject: "Kingdom"
+
+ ###############################################
+ # HIGHLAND SCOTTISH SUBJECTS
+ ###############################################
+ vu_highland_clann: "Clann"
+ vu_highland_clann_title: "Clan"
+ vu_highland_clann_long_desc: "A kin-based Highland community led by a chieftain and bound by clan loyalty."
+ is_highland_clann_subject: "Clan"
+
+ vu_highland_toiseachd: "Toiseachd"
+ vu_highland_toiseachd_title: "Toiseachd"
+ vu_highland_toiseachd_long_desc: "A territorial leadership unit headed by a toiseach, representing elevated clan authority."
+ is_highland_toiseachd_subject: "Toiseachd"
+
+ # split by rank 2026-10-15 - numbered copies share one text, see vu_celtic_subjects.txt header
+ vu_highland_mormaerachd_1: "Mormaerachd"
+ vu_highland_mormaerachd_2: "Mormaerachd"
+ vu_highland_mormaerachd_1_title: "Mormaerdom"
+ vu_highland_mormaerachd_2_title: "Mormaerdom"
+ vu_highland_mormaerachd_1_long_desc: "A traditional Highland mormaerdom with significant regional influence, equivalent to an earldom."
+ vu_highland_mormaerachd_2_long_desc: "A traditional Highland mormaerdom with significant regional influence, equivalent to an earldom."
+ is_highland_mormaerachd_subject: "Mormaerdom"
+
+ vu_highland_mor_mormaerachd: "Mòr Mormaerachd"
+ vu_highland_mor_mormaerachd_title: "Great Mormaerdom"
+ vu_highland_mor_mormaerachd_long_desc: "A great mormaerdom holding sway over several lesser mormaers and their lands."
+ is_highland_mor_mormaerachd_subject: "Great Mormaerdom"
+
+ vu_highland_rioghachd_bhig: "Rìoghachd Bhig"
+ vu_highland_rioghachd_bhig_title: "Petty Kingdom"
+ vu_highland_rioghachd_bhig_long_desc: "A small Highland kingdom ruled by a regional monarch."
+ is_highland_rioghachd_bhig_subject: "Petty Kingdom"
+
+ vu_highland_ard_rioghachd: "Àrd Rìoghachd"
+ vu_highland_ard_rioghachd_title: "High Kingdom"
+ vu_highland_ard_rioghachd_long_desc: "An over-kingdom uniting multiple petty kingdoms beneath a high king."
+ is_highland_ard_rioghachd_subject: "High Kingdom"
+
+ vu_highland_rioghachd: "Rìoghachd"
+ vu_highland_rioghachd_title: "Kingdom"
+ vu_highland_rioghachd_long_desc: "A sovereign kingdom representing the highest form of Gaelic Highland rulership."
+ is_highland_rioghachd_subject: "Kingdom"
+
+ ###############################################
+ # IRISH SUBJECTS
+ ###############################################
+ vu_irish_tuath: "Tuath"
+ vu_irish_tuath_title: "Tuath"
+ vu_irish_tuath_long_desc: "A local kin-based territory forming the basic unit of governance."
+ is_irish_tuath_subject: "Tuath"
+ 
+ vu_irish_mor_tuath: "Mór Tuath"
+ vu_irish_mor_tuath_title: "Great Tuath"
+ vu_irish_mor_tuath_long_desc: "A larger tribal federation uniting several tuatha under shared leadership."
+ is_irish_mor_tuath_subject: "Great Tuath"
+ 
+ vu_irish_tricha_cet: "Trícha Cét"
+ vu_irish_tricha_cet_title: "Territorial Hundred"
+ vu_irish_tricha_cet_long_desc: "A territorial hundred with judicial and military responsibilities."
+ is_irish_tricha_cet_subject: "Territorial Hundred"
+ 
+ vu_irish_cuige: "Cúige"
+ vu_irish_cuige_title: "Province"
+ vu_irish_cuige_long_desc: "A provincial kingdom representing one of the traditional Irish fifths."
+ is_irish_cuige_subject: "Province"
+ 
+ vu_irish_forbhais: "Forbhais"
+ vu_irish_forbhais_title: "March"
+ vu_irish_forbhais_long_desc: "A frontier march tasked with defence and granted special autonomy."
+ is_irish_forbhais_subject: "March"
+ 
+ vu_irish_ri_tuaithe: "Rí Tuaithe"
+ vu_irish_ri_tuaithe_title: "Petty King"
+ vu_irish_ri_tuaithe_long_desc: "A petty king ruling a small kingdom with local authority."
+ is_irish_ri_tuaithe_subject: "Petty King"
+ 
+ vu_irish_ri_ruirech: "Rí Ruirech"
+ vu_irish_ri_ruirech_title: "Overking"
+ vu_irish_ri_ruirech_long_desc: "An overking exercising authority over multiple subordinate rulers."
+ is_irish_ri_ruirech_subject: "Overking"
+ 
+ vu_irish_ard_ri: "Ard Rí"
+ vu_irish_ard_ri_title: "High King"
+ vu_irish_ard_ri_long_desc: "The High King, representing the pinnacle of Gaelic sovereignty."
+ is_irish_ard_ri_subject: "High King"
+
+ ###############################################
+ # LOWLAND SCOTTISH SUBJECTS
+ ###############################################
+ vu_lowland_lairdship: "Lairdship"
+ vu_lowland_lairdship_title: "Lairdship"
+ vu_lowland_lairdship_long_desc: "A landed estate governed by a laird, forming the base of Lowland society."
+ is_lowland_lairdship_subject: "Lairdship"
+ 
+ vu_lowland_barony: "Barony"
+ vu_lowland_barony_title: "Barony"
+ vu_lowland_barony_long_desc: "A baronial holding with judicial and military responsibilities."
+ is_lowland_barony_subject: "Barony"
+
+ vu_lowland_sheriffdom: "Sheriffdom"
+ vu_lowland_sheriffdom_title: "Sheriffdom"
+ vu_lowland_sheriffdom_long_desc: "A royal administrative district overseen by a sheriff."
+ is_lowland_sheriffdom_subject: "Sheriffdom"
+ 
+ vu_lowland_earldom: "Earldom"
+ vu_lowland_earldom_title: "Earldom"
+ vu_lowland_earldom_long_desc: "A major noble jurisdiction with significant regional authority."
+ is_lowland_earldom_subject: "Earldom"
+ 
+ vu_lowland_marcher_lordship: "Marcher Lordship"
+ vu_lowland_marcher_lordship_title: "March"
+ vu_lowland_marcher_lordship_long_desc: "A frontier lordship tasked with defending the borderlands."
+ is_lowland_marcher_lordship_subject: "March"
+ 
+ vu_lowland_mormaerdom: "Mormaerdom"
+ vu_lowland_mormaerdom_title: "Mormaerdom"
+ vu_lowland_mormaerdom_long_desc: "A traditional Scottish noble rank with deep historical roots."
+ is_lowland_mormaerdom_subject: "Mormaerdom"
+ 
+ vu_lowland_high_mormaerdom: "High Mormaerdom"
+ vu_lowland_high_mormaerdom_title: "High Mormaerdom"
+ vu_lowland_high_mormaerdom_long_desc: "An elevated mormaerdom with broad territorial influence."
+ is_lowland_high_mormaerdom_subject: "High Mormaerdom"
+ 
+ vu_lowland_kingdom: "Kingdom"
+ vu_lowland_kingdom_title: "Kingdom"
+ vu_lowland_kingdom_long_desc: "A sovereign kingdom ruled by a crowned monarch."
+ is_lowland_kingdom_subject: "Kingdom"
+
+ ###############################################
+ # WELSH SUBJECTS
+ ###############################################
+ vu_welsh_clan: "Llwyth"
+ vu_welsh_clan_title: "Llwyth"
+ vu_welsh_clan_long_desc: "A Clan or “Llwyth” kin-based tribal community forming the foundation of local governance."
+ is_welsh_clan_subject: "Llwyth"
+ 
+ # split by rank 2026-10-15 - numbered copies share one text, see vu_celtic_subjects.txt header
+ vu_welsh_high_clan_1: "Ciwdod"
+ vu_welsh_high_clan_2: "Ciwdod"
+ vu_welsh_high_clan_1_title: "Ciwdod"
+ vu_welsh_high_clan_2_title: "Ciwdod"
+ vu_welsh_high_clan_1_long_desc: "A High-Clan or “Ciwdod” is a kin-group with authority over a large community."
+ vu_welsh_high_clan_2_long_desc: "A High-Clan or “Ciwdod” is a kin-group with authority over a large community."
+ is_welsh_high_clan_subject: "Ciwdod"
+ 
+ vu_welsh_arglwyddiaeth: "Arglwyddiaeth"
+ vu_welsh_arglwyddiaeth_title: "Arglwyddiaeth"
+ vu_welsh_arglwyddiaeth_long_desc: "A Lordship or “Arglwyddiaeth” is overned by a noble with judicial authority."
+ is_welsh_arglwyddiaeth_subject: "Lordship"
+ 
+ vu_welsh_marcher_lordship: "Arglwyddiaeth y Mers"
+ vu_welsh_marcher_lordship_title: "Arglwyddiaeth y Mers"
+ vu_welsh_marcher_lordship_long_desc: "A Marquisate or “Arglwyddiaeth y Mers” is frontier March responsible for defending the borderlands."
+ is_welsh_marcher_lordship_subject: "Arglwyddiaeth y Mers"
+ 
+ vu_welsh_petty_kingdom: "Teyrnas Fach"
+ vu_welsh_petty_kingdom_title: "Teyrnas Fach"
+ vu_welsh_petty_kingdom_long_desc: "A Petty Kingdom or “Teyrnas Fach” is a small kingdom ruled by a regional monarch known as a “Petty King”."
+ is_welsh_petty_kingdom_subject: "Teyrnas Fach"
+ 
+ vu_welsh_principality: "Tywysogaeth Gymreig"
+ vu_welsh_principality_title: "Tywysogaeth Gymreig"
+ vu_welsh_principality_long_desc: "A “Tywysogaeth Gymreig” or Principality subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Principality subjects can no longer fight each other."
+ is_welsh_principality_subject: "Tywysogaeth Gymreig"
+ 
+ vu_welsh_kingdom: "Teyrnas"
+ vu_welsh_kingdom_title: "Teyrnas"
+ vu_welsh_kingdom_long_desc: "A Kingdom or “Teyrnas” is sovereign kingdom ruled by a King."
+ is_welsh_kingdom_subject: "Teyrnas"
+
+ #Welsh Subjects
+ welsh_lordship_title_plural: "Lordships"
+ welsh_lordship_overlord: "Lordship Overlord"
+ welsh_lordship_subject: "Lordship Subject"
+ welsh_lordship_is_our: "§Y$NAME$§! is our Lordship."
+
+ #vu_welsh_principality: "Tywysogaeth Gymreig"
+ #vu_welsh_principality_long_desc: "A “Tywysogaeth Gymreig” or Principality subject must follow their overlord to war, cannot make any independent diplomatic actions and will pay a fraction of their income to their overlord. Principality subjects can no longer fight each other."
+ #vu_welsh_principality_title: "Tywysogaeth Gymreig"
+ vu_welsh_principality_title_plural: "Tywysogaethau Cymreig"
+ vu_welsh_principality_overlord: "Tywysogaeth Gymreig Overlord"
+ vu_welsh_principality_subject: "Tywysogaeth Gymreig Subject"
+ vu_welsh_principality_is_our: "§Y$NAME$§! is our Tywysogaeth Gymreig."
+
+

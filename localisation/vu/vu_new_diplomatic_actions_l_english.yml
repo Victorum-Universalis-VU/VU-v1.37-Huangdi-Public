@@ -1,0 +1,162 @@
+﻿l_english:
+ #New VU 1.37.* Merchantlist Republic by SF
+ vu_make_merchantlist_republic: "Repubblica Mercantile"
+ establish_merchantlist_republic_title: "Establish Repubblica Mercantile"
+ establish_merchantlist_republic_dialog: "Let's establish a Repubblica Mercantile"
+ establish_merchantlist_republic_alert_tooltip: "Let's establish a Repubblica Mercantile"
+ establish_merchantlist_republic_desc: "Make your vassal [From.GetName] to a §YRepubblica Mercantile§!. \n[vu_merchantlist_republic_desc]"
+ establish_merchantlist_republic_tooltip: "Make your vassal [From.GetName] to a §YRepubblica Mercantile§!.\n"
+
+ ask_to_become_merchantlist_republic_title: "Request Repubblica Mercantile"
+ ask_to_become_merchantlist_republic_desc: "Do you want to offer §Y[From.GetName]§! that we become their Repubblica Mercantile? \n[vu_merchantlist_republic_desc]"
+ ask_to_become_merchantlist_republic_tooltip: "Ask §Y[From.GetName]§! to make §Y[Root.GetName]§! to a [From.GetAdjective] §YRepubblica Mercantile§!.\n"
+ ask_to_become_merchantlist_republic_alert_tooltip: "Request Repubblica Mercantile"
+ ask_to_become_merchantlist_republic_dialog: "§Y[This.GetName]§! offers us that they become our §YRepubblica Mercantile§!. \n[vu_merchantlist_republic_desc] \n\nDo you want to accept?"
+
+ enable_merchantlist_republic_seize_merchant_fleets_title: "Enable Seize Merchant Fleets"
+ enable_merchantlist_republic_seize_merchant_fleets_desc: "Start seizing some merchant fleets from your Repubblica Mercantile §Y[From.GetName]§!. This will change their liberty desire by §R+10%§! until we disable it again. \n\nWhile it is enabled and §Y[From.GetName]§! has less than §Y50%§! liberty desire, we will receive the following effects: \n [naval_forcelimit]: §G+5§! \n   [sailors_recovery_speed]: §G+5.0%§! \n [ship_power_propagation]: §G+10.0%§!"
+ enable_merchantlist_republic_seize_merchant_fleets_tooltip: "Enable Seize Merchant Fleets from §Y[From.GetName]§!, which grants us naval forcelimit, sailor recovery speed and ship tradepower propagation in exchange for an increased liberty desire.\n"
+
+ disable_merchantlist_republic_seize_merchant_fleets_title: "Disable Seize Merchant Fleets"
+ disable_merchantlist_republic_seize_merchant_fleets_desc: "Stop seizing some merchant fleets from your Repubblica Mercantile §Y[From.GetName]§!. This will remove the bonuses on naval forcelimit, sailor recovery speed and ship tradepower propagation and their malus on liberty desire."
+ disable_merchantlist_republic_seize_merchant_fleets_tooltip: "Disable Seize Merchant Fleets from §Y[From.GetName]§!.\n"
+
+ #New VU 1.37.* Venetian Republic by SF
+ vu_make_venetian_republic: "Stato da Màr"
+ vu_make_venetian_republic_desc: "They will be forcefully made into a Stato da Màr and part of our commercial empire!"
+ establish_venetian_republic_dialog: "Let's establish a Stato da Màr"
+ establish_venetian_republic_alert_tooltip: "Let's establish a Stato da Màr"
+
+ establish_venetian_republic_title: "Establish Stato da Màr"
+ establish_venetian_republic_desc: "Make your vassal [From.GetName] to a §YStato da Màr§!. \n[vu_venetian_republic_desc]"
+ establish_venetian_republic_tooltip: "Make your vassal [From.GetName] to a §YStato da Màr§!.\n"
+
+ ask_to_become_venetian_republic_title: "Request Stato da Màr"
+ ask_to_become_venetian_republic_desc: "Do you want to offer §Y[From.GetName]§! that we become their Stato da Màr? \n[vu_venetian_republic_desc]"
+ ask_to_become_venetian_republic_tooltip: "Ask §Y[From.GetName]§! to make §Y[Root.GetName]§! to a [From.GetAdjective] §YStato da Màr§!.\n"
+ ask_to_become_venetian_republic_alert_tooltip: "Request Stato da Màr"
+ ask_to_become_venetian_republic_dialog: "§Y[This.GetName]§! offers us that they become our §YStato da Màr§!. \n[vu_venetian_republic_desc] \n\nDo you want to accept?"
+ 
+ enable_venetian_republic_seize_merchant_fleets_title: "Enable Seize Merchant Fleets"
+ enable_venetian_republic_seize_merchant_fleets_desc: "Start seizing some merchant fleets from your Stato da Màr §Y[From.GetName]§!. This will change their liberty desire by §R+10%§! until we disable it again. \n\nWhile it is enabled and §Y[From.GetName]§! has less than §Y50%§! liberty desire, we will receive the following effects: \n   [naval_forcelimit]: §G+5§! \n   [sailors_recovery_speed]: §G+5.0%§! \n   [ship_power_propagation]: §G+10.0%§!"
+ enable_venetian_republic_seize_merchant_fleets_tooltip: "Enable Seize Merchant Fleets from §Y[From.GetName]§!, which grants us naval forcelimit, sailor recovery speed and ship tradepower propagation in exchange for an increased liberty desire.\n"
+
+ disable_venetian_republic_seize_merchant_fleets_title: "Disable Seize Merchant Fleets"
+ disable_venetian_republic_seize_merchant_fleets_fleets_desc: "Stop seizing some merchant fleets from your Stato da Màr §Y[From.GetName]§!. This will remove the bonuses on naval forcelimit, sailor recovery speed and ship tradepower propagation and their malus on liberty desire."
+ disable_venetian_republic_seize_merchant_fleets_fleets_tooltip: "Disable Seize Merchant Fleets from §Y[From.GetName]§!.\n"
+
+ #New VU 1.37.* Genoese Commercial Republic by SF & Prussia
+ vu_make_genoese_commercial_republic: "Stato do Mâ"
+ vu_make_genoese_commercial_republic_desc: "They will be forcefully made into a Stato do Mâ and part of our commercial empire!"
+ establish_genoese_commercial_republic_dialog: "Let's establish a Stato do Mâ"
+ establish_genoese_commercial_republic_alert_tooltip: "Let's establish a Stato do Mâ"
+
+ establish_genoese_commercial_republic_title: "Establish Stato do Mâ"
+ establish_genoese_commercial_republic_desc: "Make your vassal [From.GetName] to a §YStato do Mâ§!. \n[vu_genoese_commercial_republic_desc]"
+ establish_genoese_commercial_republic_tooltip: "Make your vassal [From.GetName] to a §YStato do Mâ§!.\n"
+
+ ask_to_become_genoese_commercial_republic_title: "Request Stato do Mâ"
+ ask_to_become_genoese_commercial_republic_desc: "Do you want to offer §Y[From.GetName]§! that we become their Stato do Mâ? \n[vu_genoese_commercial_republic_desc]"
+ ask_to_become_genoese_commercial_republic_tooltip: "Ask §Y[From.GetName]§! to make §Y[Root.GetName]§! to a [From.GetAdjective] §YStato do Mâ§!.\n"
+ ask_to_become_genoese_commercial_republic_alert_tooltip: "Request Stato do Mâ"
+ ask_to_become_genoese_commercial_republic_dialog: "§Y[This.GetName]§! offers us that they become our §YStato do Mâ§!. \n[vu_genoese_commercial_republic_desc] \n\nDo you want to accept?"
+ 
+ enable_genoese_commercial_republic_seize_merchant_fleets_title: "Enable Seize Merchant Fleets"
+ enable_genoese_commercial_republic_seize_merchant_fleets_desc: "Start seizing some merchant fleets from your Stato do Mâ §Y[From.GetName]§!. This will change their liberty desire by §R+10%§! until we disable it again. \n\nWhile it is enabled and §Y[From.GetName]§! has less than §Y50%§! liberty desire, we will receive the following effects: \n   [naval_forcelimit]: §G+5§! \n   [sailors_recovery_speed]: §G+5.0%§! \n   [ship_power_propagation]: §G+10.0%§!"
+ enable_genoese_commercial_republic_seize_merchant_fleets_tooltip: "Enable Seize Merchant Fleets from §Y[From.GetName]§!, which grants us naval forcelimit, sailor recovery speed and ship tradepower propagation in exchange for an increased liberty desire.\n"
+
+ disable_genoese_commercial_republic_seize_merchant_fleets_title: "Disable Seize Merchant Fleets"
+ disable_genoese_commercial_republic_seize_merchant_fleets_fleets_desc: "Stop seizing some merchant fleets from your Stato do Mâ §Y[From.GetName]§!. This will remove the bonuses on naval forcelimit, sailor recovery speed and ship tradepower propagation and their malus on liberty desire."
+ disable_genoese_commercial_republic_seize_merchant_fleets_fleets_tooltip: "Disable Seize Merchant Fleets from §Y[From.GetName]§!.\n"
+
+ #==========================================================
+ # VU CALIPHATE DIPLOMATIC ACTIONS - Created by Darth Modus for VU v1.37.*
+ #==========================================================
+
+ vu_caliphate_denounce_title: "Denounce [From.GetAdjective] Actions"
+ vu_caliphate_denounce_tooltip: "Force the Caliphate to issue a formal condemnation of §Y[From.GetName]§!."
+ vu_caliphate_denounce_desc: "Do you wish to denounce the actions of §Y[From.GetName]§!? This action can only be performed §Yonce every 10 years§!.\n\nCosts §R50§! §YDiplomatic Power§!.\nGains §G10§! §YPower Projection§!.\n\n§Y[From.GetName]§! receives §RDenounced by the Caliph§! for §R10 years§!, reducing their §RTolerance of the True Faith§! and §RDiplomatic Reputation§! by §R1§!.\n§Y[From.GetAdjective]§! opinion of §Y[Root.GetName]§! drops by §R-100§!.\nNeighbouring §Y[Root.Religion.GetName]§! nations lose §R-50§! opinion of §Y[From.GetName]§!."
+ vu_caliphate_denounce_cooldown_tt: "The Caliphate has not issued a formal denunciation within the last 10 years."
+
+ vu_caliphate_call_jihad_title: "Call Jihad"
+ vu_caliphate_call_jihad_tooltip: "Issue a Caliphal decree calling all Muslims to holy war against the infidel §Y[From.GetName]§!."
+ vu_caliphate_call_jihad_desc: "Do you wish to call Jihad against §Y[From.GetName]§!? This can only be done §Yonce every 25 years§!.\n\nCosts §R100§! §YDiplomatic Power§!.\nGrants the §Y'Caliph Mandated Jihad'§! casus belli against §Y[From.GetName]§! for §Y60 months§!.\n§Y[From.GetAdjective]§! opinion of §Y[Root.GetName]§! drops by §R-100§!."
+ vu_caliphate_call_jihad_cooldown_tt: "The Caliphate has not called a Jihad within the last 25 years."
+
+ vu_caliphate_give_praise_title: "Grant Caliphal Praise"
+ vu_caliphate_give_praise_tooltip: "Issue a public caliphal endorsement of §Y[From.GetName]§!."
+ vu_caliphate_give_praise_desc: "Do you wish to publicly praise §Y[From.GetName]§!? This can only be done §Yonce every 5 years§!.\n\n§Y[From.GetAdjective]§! opinion of §Y[Root.GetName]§! rises by §G+50§!.\nBoth nations gain §G+5§! mutual §YTrust§!."
+ vu_caliphate_give_praise_cooldown_tt: "The Caliphate has not granted praise within the last 5 years."
+
+ vu_caliphate_recruit_scholar_title: "Recruit Foreign Scholar"
+ vu_caliphate_recruit_scholar_tooltip: "Invite a renowned scholar from §Y[From.GetName]§! to enrich the Caliphal court."
+ vu_caliphate_recruit_scholar_desc: "Do you wish to recruit a scholar from §Y[From.GetName]§!? This can only be done §Yonce every 20 years§!.\n\nGrants §Y'Scholar in Residence'§! for §Y5 years§!, reducing §YAdvisor Hire Cost§! by §G15%§! and boosting §YInnovativeness Gain§!.\nCost reduction scales with §Y[From.GetAdjective]§! opinion (up to §G+30%§! at 150 opinion) and Innovativeness (up to §G+25%§! at 50 Innovativeness).\n\n§RA-Historical Risk§!: If FROM follows an unorthodox legal school, there is a §R25%§! chance of heterodox ideas spreading through the court."
+ vu_caliphate_recruit_scholar_cooldown_tt: "The Caliphate has not recruited a scholar within the last 20 years."
+
+ vu_caliphate_defend_faith_title: "Defend the Faith"
+ vu_caliphate_defend_faith_tooltip: "Send caliphal military resources to support §Y[From.GetName]§! in their religious war."
+ vu_caliphate_defend_faith_desc: "Do you wish to send military aid to §Y[From.GetName]§!? This can only be done §Yonce every 30 years§!.\n\nCosts §R50§! §YMilitary Power§!.\n§Y[From.GetName]§! receives §Y'Help from the Caliph'§! for §Y15 years§!, granting:\n   §GArmy Morale: +15%§!\n   §GManpower Recovery Speed: +10%§!\n§Y[From.GetAdjective]§! opinion of §Y[Root.GetName]§! rises by §G+100§!."
+ vu_caliphate_defend_faith_cooldown_tt: "The Caliphate has not sent military aid within the last 30 years."
+
+ vu_caliphate_collect_zakat_title: "Collect the Zakat"
+ vu_caliphate_collect_zakat_tooltip: "Demand the obligatory alms-tithe owed to the Caliphate from §Y[From.GetName]§!."
+ vu_caliphate_collect_zakat_desc: "Do you wish to collect Zakat from §Y[From.GetName]§!? This can only be done §Yonce every 10 years§!.\n\n§Y[From.GetName]§! pays §Yhalf their yearly income§! to §Y[Root.GetName]§!.\n§Y[From.GetName]§! gains §G+1 Stability§! in recognition of their piety."
+ vu_caliphate_collect_zakat_cooldown_tt: "The Caliphate has not collected Zakat within the last 10 years."
+ vu_caliphate_ransom_cooldown_tt: "The Caliphate has not ransomed a captured Caliph within the last 10 years."
+ vu_caliphate_collect_zakat_dialog: "§Y[This.GetName]§! calls upon us to fulfil the §YZakat§!, the obligatory alms-tithe owed to the §YCaliphate§!.\n\nIn return, we shall receive §G+1 Stability§! in recognition of our piety.\n\nDo you wish to accept?"
+
+ vu_caliphate_ransom_caliph_title: "Ransom the Caliph"
+ vu_caliphate_ransom_caliph_tooltip: "Offer to transfer custody of the §YAbbasid Caliph§! to §Y[From.GetName]§! in exchange for one year of their income."
+ vu_caliphate_ransom_caliph_desc: "Do you wish to ransom the §YAbbasid Caliph§! to §Y[From.GetName]§!? If they accept:\n\n§Y[From.GetName]§! pays §Y1 year of their income§! to §Y[Root.GetName]§!.\nThe §YAbbasid Caliph§! is relocated to §Y[From.Capital.GetName]§!.\n§Y[From.GetName]§! gains §G+10 Legitimacy§!, §G+10 Prestige§! and §Y'Supremacy over the Caliph'§! for 10 years.\n\n§RA-Historical Route§!: If §Y[From.GetName]§! is not Sunni, a §YPuppet Caliph§! modifier will be applied, risking §RInstability§! and §RUnrest§!."
+ vu_caliphate_ransom_caliph_dialog: "§Y[This.GetName]§! offers to transfer the §YAbbasid Caliph§! to our court in exchange for §Yone year of our income§!.\n\nIf we accept, the §YCaliph§! will reside in §Y[This.Capital.GetName]§!, granting our realm prestige and legitimacy.\n\nDo you wish to accept?"
+
+ # New Modifier Names
+ vu_caliphate_scholar_in_residence: "Scholar in Residence"
+ vu_caliphate_scholar_in_residence_desc: "A distinguished scholar from a fellow Muslim court enriches the Caliphal court with knowledge and ideas."
+ vu_caliphate_heterodox_ideas: "Heterodox Ideas in Court"
+ vu_caliphate_heterodox_ideas_desc: "A scholar of unorthodox theological background has introduced controversial ideas to the court, unsettling conservative clerics."
+ vu_caliphate_puppet_caliph: "Puppet Caliph"
+ vu_caliphate_puppet_caliph_desc: "The Abbasid Caliph residing here is widely seen as a puppet of an illegitimate or heterodox power, undermining his authority and causing unrest among the faithful."
+
+ #==========================================================
+ # VU CALIPHATE SCRIPTED TRIGGER TOOLTIPS
+ #==========================================================
+
+ vu_caliphate_holds_shadow_caliph_tt: "§Y[Root.GetName]§! currently holds the §YAbbasid Shadow-Caliph§! within their territory, granting the potential to use §YCaliphal Diplomatic Actions§!."
+ vu_caliphate_already_taken_tt: "§RA Caliphate is already active§! - another nation has formally established the Caliphate and holds its reforms. The shadow-Caliph cannot be held by another power simultaneously."
+ vu_caliphate_no_caliph_tt: "§RNo Abbasid Caliph currently exists§! - the shadow-Caliph mechanic is not active. The Caliph must be captured or established through decisions before these actions become available."
+ vu_caliphate_captured_caliph_tt: "§Y[Root.GetName]§! has held the §YAbbasid Caliph§! captive at some point in history, enabling this path even after the Caliph has moved on."
+
+ #==========================================================
+ # VU CALIPHATE PROVINCE TRIGGERED MODIFIER
+ #==========================================================
+
+ vu_caliphate_baghdad_modifier: "Seat of the Caliph"
+ vu_caliphate_baghdad_modifier_desc: "The province hosts the Abbasid Shadow-Caliph, granting diplomatic prestige and easing the path to vassalisation of fellow Sunni rulers."
+
+ #==========================================================
+ # VU CALIPHATE CB TYPE
+ #==========================================================
+
+ vu_cb_caliphate_jihad: "Caliph-Mandated Jihad"
+ vu_cb_caliphate_jihad_desc: "The Caliph has declared a holy war against this infidel power. The armies of Islam are called to march."
+ FIRST_BARONS_WAR_NAME: "First Barons' War"
+ cb_first_barons_war: "Revolt of the Barons"
+ take_capital_barons_war: "Force the Charter"
+ take_capital_barons_war_desc: "The rebel barons march on the royal capital to compel the Crown to honour the Great Charter and restore their liberties."
+
+ #==========================================================
+ # VU CALIPHATE BECOME EFFECT TOOLTIPS
+ #==========================================================
+
+ vu_caliphate_become_tooltip: "§YThis nation has risen as the formal Caliphate§!, claiming the spiritual leadership of all Islam. The shadow-Caliph system is superseded."
+ vu_caliphate_actions_available_tt: "As the Caliphate, you may use §YCaliphal Diplomatic Actions§! from the diplomatic screen against fellow Muslim rulers and infidel enemies."
+
+ #==========================================================
+ # VU CALIPHATE DISASTER TOOLTIP
+ #==========================================================
+
+ # NOTE: The disaster's display name (bare key ABB_abbasid_caliph_revolt) is defined in the
+ # shared ME Abbasid loc file. Only the description is added here to fill the gap.
+ ABB_abbasid_caliph_revolt_desc: "The Abbasid shadow-Caliph, weary of captivity, has inspired a religious revolt across the realm. The faithful demand the restoration of the rightful Caliphate."
+ 

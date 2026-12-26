@@ -1,0 +1,33 @@
+#2440 - Kagyrgyn
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kagyrgyn"
+is_city = yes
+
+#Province Culture
+culture = kamchatkan
+
+#Province Religion
+religion = siberian
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CHU
+controller = CHU
+add_core = CHU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1 
+base_manpower = 1

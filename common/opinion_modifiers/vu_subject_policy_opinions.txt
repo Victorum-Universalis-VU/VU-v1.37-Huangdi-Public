@@ -1,0 +1,36 @@
+# Subject Policy Opinion Modifiers - Panthera
+
+# Applied when overlord restricts subject autonomy (colonization, culture conversion, war, or nation formation) - Panthera
+vu_op_policy_restricted = {
+	opinion = -15
+	yearly_decay = 1
+	min = -45
+}
+
+# Applied when overlord seizes finished colonial-region provinces upon forbidding colonization - Panthera
+vu_op_seized_subject_colonies = {
+	opinion = -25
+	yearly_decay = 1
+	min = -100
+}
+
+# Applied when overlord grants royal permission to form a new nation - Panthera
+vu_op_policy_granted = {
+	opinion = 15
+	yearly_decay = 1
+	max = 15
+}
+
+# Applied when overlord purchases a non-capital province from a subject - Panthera
+vu_op_buy_subject_land = {
+	opinion = -15
+	yearly_decay = 2
+	min = -60
+}
+
+# Applied when overlord purchases a subject's capital province - Panthera
+vu_op_buy_subject_capital = {
+	opinion = -30
+	yearly_decay = 2
+	min = -100
+}

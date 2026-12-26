@@ -1,0 +1,29 @@
+# 9017 - Tangyuan
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4660; reverts to Sphinxy's 1444 data below.
+
+owner = KHA
+controller = KHA
+add_core = KHA
+add_core = NHX
+add_core = JIN
+culture = manchu
+religion = tengri_pagan_reformed
+capital = "Tangyuan"
+trade_goods = horses
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = ULC
+	controller = ULC
+	add_core = ULC
+	remove_core = JIN
+	remove_core = KHA
+	remove_core = NHX
+	religion = saman
+} # VU revert to 1444 (Sphinxy China)

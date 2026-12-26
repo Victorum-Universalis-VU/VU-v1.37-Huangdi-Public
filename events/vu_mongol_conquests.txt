@@ -1,0 +1,2432 @@
+namespace = vu_mongol_conquests
+
+########################################################################################
+# VU - THE MONGOL CONQUESTS, 1216-1260 (Darth Modus, 2026-10-31)
+#
+# Modus's chain for the 1215 start (memory: project_mongol_conquest_events). KHA = the Mongol Empire.
+# Every war uses the event-only CB vu_cb_mongol_conquest (common/cb_types/vu_cb_types.txt). Targets are
+# found by the OWNER of a historical province, so the events still work if the map has shifted.
+# The player always chooses; the AI follows history through ai_chance.
+#
+#  .1  1216 Irghiz - the Merkits flee to the Kipchaks: KHA's war on Terteroba (TRB)
+#  .2  hidden: KHA keeps re-declaring on the Kipchaks after each truce until TRB is gone (to 1300)
+#  .3  1218 The Mongol Envoys (Khwarezm): behead the envoy -> .4 war / hand over Inalchuq -> .5
+#  .6  1221 A Prince at the Indus (owner of Delhi): shelter Jalal ad-Din or not
+#  .7  1223 The Cumans' Plea (owner of Kiev): ride with the Cumans -> the Kalka
+#  .8  1236 Batu: Volga Bulgaria   .9 1237 Ryazan + Vladimir   .10 1240 Kiev
+#  .11 1239 Koten's Asylum (owner of Pest)  .12 Batu's Letter (real text)  .13 KHA: into Hungary + Poland
+#  .14 Ugrin's Folly  .15 Koten's Murder  .16 The Camp on the Sajo (Mohi)  .17 The Duke's Ransom (Austria)
+#  .18 1242 The Death of Ogedei - withdrawal from Europe
+#  .19 1257 The Road to Baghdad   .20 The Sack of Baghdad (the Caliph put to death)
+#  .21 1259 Mongke is Dead   .22 Ain Jalut (owner of Cairo)
+########################################################################################
+
+#==========================================================
+# THE KIPCHAKS
+#==========================================================
+
+#Irghiz, 1216: Jochi and Subutai, hunting the last Merkits, find them sheltered by the Kipchaks.
+country_event = {
+	id = vu_mongol_conquests.1
+	title = vu_mongol_conquests.1.t
+	desc = vu_mongol_conquests.1.d
+	picture = vu_mongols_irghiz_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1216
+		NOT = { is_year = 1226 }
+		exists = TRB
+		TRB = {
+			NOT = { is_subject_of = ROOT }
+			NOT = { war_with = ROOT }
+		}
+	}
+
+	option = { # Pursue them into the steppe
+		name = vu_mongol_conquests.1.a
+		ai_chance = { factor = 100 }
+		set_country_flag = vu_mc_kipchak_war
+		declare_war_with_cb = { who = TRB casus_belli = vu_cb_mongol_conquest }
+	}
+	option = { # Let the Merkits go
+		name = vu_mongol_conquests.1.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Hidden: the Mongols do not forget. After every truce the war on the Kipchaks begins again, until the
+#Confederation is destroyed (historically by 1241).
+country_event = {
+	id = vu_mongol_conquests.2
+	title = vu_mongol_conquests.2.t
+	desc = vu_mongol_conquests.2.d
+	picture = vu_mongols_irghiz_eventPicture
+	hidden = yes
+
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = KHA
+		has_country_flag = vu_mc_kipchak_war
+		NOT = { is_year = 1300 }
+		exists = TRB
+		TRB = {
+			NOT = { is_subject_of = ROOT }
+			NOT = { war_with = ROOT }
+			NOT = { truce_with = ROOT }
+		}
+	}
+
+	option = {
+		name = "OK"
+		declare_war_with_cb = { who = TRB casus_belli = vu_cb_mongol_conquest }
+	}
+}
+
+#==========================================================
+# KHWAREZM AND THE INDUS
+#==========================================================
+
+#Otrar, 1218: the governor Inalchuq massacres a Mongol caravan; Genghis sends envoys to the Shah.
+country_event = {
+	id = vu_mongol_conquests.3
+	title = vu_mongol_conquests.3.t
+	desc = vu_mongol_conquests.3.d
+	picture = vu_khwarezm_otrar_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		tag = K4W
+		is_year = 1218
+		NOT = { is_year = 1230 }
+		exists = KHA
+		NOT = { war_with = KHA }
+		NOT = { is_subject_of = KHA }
+	}
+
+	option = { # Behead the envoy (historical)
+		name = vu_mongol_conquests.3.a
+		ai_chance = { factor = 95 }
+		add_prestige = 5
+		KHA = { country_event = { id = vu_mongol_conquests.4 days = 30 } }
+	}
+	option = { # Hand over Inalchuq
+		name = vu_mongol_conquests.3.b
+		ai_chance = { factor = 5 }
+		add_prestige = -25
+		add_legitimacy = -10
+		KHA = { country_event = { id = vu_mongol_conquests.5 days = 30 } }
+	}
+}
+
+#Vengeance for Otrar: the Shah has killed the Khan's envoy.
+country_event = {
+	id = vu_mongol_conquests.4
+	title = vu_mongol_conquests.4.t
+	desc = vu_mongol_conquests.4.d
+	picture = vu_khwarezm_otrar_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = KHA
+		exists = K4W
+		NOT = { war_with = K4W }
+	}
+
+	option = { # War on Khwarezm
+		name = vu_mongol_conquests.4.a
+		ai_chance = { factor = 100 }
+		declare_war_with_cb = { who = K4W casus_belli = vu_cb_mongol_conquest }
+	}
+	option = { # Swallow the insult
+		name = vu_mongol_conquests.4.b
+		ai_chance = { factor = 0 }
+		add_prestige = -25
+	}
+}
+
+#The Shah's Justice: Inalchuq has been handed over.
+country_event = {
+	id = vu_mongol_conquests.5
+	title = vu_mongol_conquests.5.t
+	desc = vu_mongol_conquests.5.d
+	picture = vu_khwarezm_otrar_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = KHA
+	}
+
+	option = {
+		name = vu_mongol_conquests.5.a
+		add_prestige = 10
+	}
+}
+
+#The Indus, 1221: Jalal ad-Din, the Shah's son, swims the Indus and asks Iltutmish of Delhi for shelter.
+country_event = {
+	id = vu_mongol_conquests.6
+	title = vu_mongol_conquests.6.t
+	desc = vu_mongol_conquests.6.d
+	picture = vu_delhi_jalal_ad_din_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		owns = 522 # Delhi
+		is_year = 1221
+		NOT = { is_year = 1235 }
+		exists = KHA
+		NOT = { tag = KHA }
+		NOT = { war_with = KHA }
+		OR = {
+			NOT = { exists = K4W }
+			K4W = { war_with = KHA }
+		}
+	}
+
+	option = { # Turn him away (historical)
+		name = vu_mongol_conquests.6.a
+		ai_chance = { factor = 90 }
+		add_prestige = -5
+	}
+	option = { # Shelter the prince - and the Mongols with him
+		name = vu_mongol_conquests.6.b
+		ai_chance = { factor = 10 }
+		add_prestige = 15
+		KHA = { declare_war_with_cb = { who = ROOT casus_belli = vu_cb_mongol_conquest } }
+	}
+}
+
+#==========================================================
+# THE RUS
+#==========================================================
+
+#The Kalka, 1223: Koten's Cumans ask the princes of the Rus to stand with them against Subutai and Jebe.
+country_event = {
+	id = vu_mongol_conquests.7
+	title = vu_mongol_conquests.7.t
+	desc = vu_mongol_conquests.7.d
+	picture = vu_rus_kalka_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		owns = 280 # Kiev
+		is_year = 1223
+		NOT = { is_year = 1236 }
+		exists = KHA
+		NOT = { tag = KHA }
+		NOT = { war_with = KHA }
+		NOT = { is_subject_of = KHA }
+		KHA = { has_country_flag = vu_mc_kipchak_war }
+	}
+
+	option = { # Ride with the Cumans (historical)
+		name = vu_mongol_conquests.7.a
+		ai_chance = { factor = 80 }
+		add_prestige = 5
+		KHA = { declare_war_with_cb = { who = ROOT casus_belli = vu_cb_mongol_conquest } }
+	}
+	option = { # The steppe is not our quarrel
+		name = vu_mongol_conquests.7.b
+		ai_chance = { factor = 20 }
+		add_prestige = -10
+	}
+}
+
+#Batu's western campaign I, 1236: Volga Bulgaria.
+country_event = {
+	id = vu_mongol_conquests.8
+	title = vu_mongol_conquests.8.t
+	desc = vu_mongol_conquests.8.d
+	picture = vu_mongols_batu_campaign_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1236
+		NOT = { is_year = 1250 }
+		4267 = { # Bolgar
+			NOT = { owned_by = ROOT }
+			owner = {
+				NOT = { is_subject_of = ROOT }
+				NOT = { war_with = ROOT }
+				NOT = { truce_with = ROOT }
+			}
+		}
+	}
+
+	option = { # Ride for the Volga
+		name = vu_mongol_conquests.8.a
+		ai_chance = { factor = 100 }
+		4267 = { owner = { ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = { # Not yet
+		name = vu_mongol_conquests.8.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Batu's western campaign II, winter 1237-38: Ryazan and Vladimir.
+country_event = {
+	id = vu_mongol_conquests.9
+	title = vu_mongol_conquests.9.t
+	desc = vu_mongol_conquests.9.d
+	picture = vu_mongols_batu_campaign_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1237
+		NOT = { is_year = 1250 }
+		OR = {
+			301 = { # Ryazan
+				NOT = { owned_by = ROOT }
+				owner = { NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+			}
+			307 = { # Vladimir
+				NOT = { owned_by = ROOT }
+				owner = { NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+			}
+		}
+	}
+
+	option = { # The winter roads are frozen hard - ride
+		name = vu_mongol_conquests.9.a
+		ai_chance = { factor = 100 }
+		301 = {
+			owner = {
+				if = {
+					limit = { NOT = { tag = ROOT } NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+					ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+				}
+			}
+		}
+		307 = {
+			owner = {
+				if = {
+					limit = { NOT = { tag = ROOT } NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+					ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+				}
+			}
+		}
+	}
+	option = { # Not yet
+		name = vu_mongol_conquests.9.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Batu's western campaign III, 1240: Kiev.
+country_event = {
+	id = vu_mongol_conquests.10
+	title = vu_mongol_conquests.10.t
+	desc = vu_mongol_conquests.10.d
+	picture = vu_mongols_batu_campaign_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1240
+		NOT = { is_year = 1250 }
+		280 = { # Kiev
+			NOT = { owned_by = ROOT }
+			owner = { NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # To the golden domes of Kiev
+		name = vu_mongol_conquests.10.a
+		ai_chance = { factor = 100 }
+		280 = { owner = { ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = { # Not yet
+		name = vu_mongol_conquests.10.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#==========================================================
+# HUNGARY AND POLAND
+#==========================================================
+
+#Koten's asylum, 1239: some 20,000 Cuman families at the Hungarian border.
+country_event = {
+	id = vu_mongol_conquests.11
+	title = vu_mongol_conquests.11.t
+	desc = vu_mongol_conquests.11.d
+	picture = vu_hungary_koten_asylum_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		owns = 153 # Pest
+		is_year = 1239
+		NOT = { is_year = 1250 }
+		exists = KHA
+		NOT = { tag = KHA }
+		NOT = { war_with = KHA }
+		NOT = { is_subject_of = KHA }
+		OR = {
+			NOT = { exists = TRB }
+			TRB = { war_with = KHA }
+		}
+	}
+
+	option = { # Take them in - they will be baptised and ride for the king (historical)
+		name = vu_mongol_conquests.11.a
+		ai_chance = { factor = 90 }
+		set_country_flag = vu_mc_cumans_in_hungary
+		add_country_modifier = { name = vu_cuman_settlers duration = -1 }
+		country_event = { id = vu_mongol_conquests.12 days = 365 }
+	}
+	option = { # Turn them away
+		name = vu_mongol_conquests.11.b
+		ai_chance = { factor = 10 }
+		add_prestige = -5
+	}
+}
+
+#Batu's letter, c.1240 - the khan's own words, as carried by Friar Julian (text in the loc, Modus 2026-10-31).
+country_event = {
+	id = vu_mongol_conquests.12
+	title = vu_mongol_conquests.12.t
+	desc = vu_mongol_conquests.12.d
+	picture = vu_hungary_batus_letter_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = vu_mc_cumans_in_hungary
+		exists = KHA
+		NOT = { war_with = KHA }
+	}
+
+	option = { # Make no answer (historical)
+		name = vu_mongol_conquests.12.a
+		ai_chance = { factor = 90 }
+		KHA = { country_event = { id = vu_mongol_conquests.13 days = 180 } }
+	}
+	option = { # Give the Khan his Cumans
+		name = vu_mongol_conquests.12.b
+		ai_chance = { factor = 10 }
+		add_prestige = -25
+		clr_country_flag = vu_mc_cumans_in_hungary
+		remove_country_modifier = vu_cuman_settlers
+	}
+}
+
+#The King of Hungary has not answered. Batu divides his army: Hungary, and a diversion into Poland.
+country_event = {
+	id = vu_mongol_conquests.13
+	title = vu_mongol_conquests.13.t
+	desc = vu_mongol_conquests.13.d
+	picture = vu_mongols_invasion_of_europe_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = KHA
+		153 = {
+			NOT = { owned_by = ROOT }
+			owner = { NOT = { war_with = ROOT } NOT = { is_subject_of = ROOT } }
+		}
+	}
+
+	option = { # Into Hungary - and send Baidar and Orda into Poland
+		name = vu_mongol_conquests.13.a
+		ai_chance = { factor = 100 }
+		153 = { # Hungary
+			owner = {
+				set_country_flag = vu_mc_european_target
+				ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+				country_event = { id = vu_mongol_conquests.14 days = 30 }
+				country_event = { id = vu_mongol_conquests.15 days = 40 }
+				country_event = { id = vu_mongol_conquests.16 days = 60 }
+				country_event = { id = vu_mongol_conquests.17 days = 90 }
+			}
+		}
+		262 = { # Krakow
+			owner = {
+				if = {
+					limit = { NOT = { tag = ROOT } NOT = { war_with = ROOT } NOT = { is_subject_of = ROOT } NOT = { has_country_flag = vu_mc_european_target } }
+					set_country_flag = vu_mc_european_target
+					ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+				}
+			}
+		}
+		264 = { # Breslau - Henry the Pious, who fell at Legnica (9 April 1241)
+			owner = {
+				if = {
+					limit = { NOT = { tag = ROOT } NOT = { war_with = ROOT } NOT = { is_subject_of = ROOT } NOT = { has_country_flag = vu_mc_european_target } }
+					set_country_flag = vu_mc_european_target
+					ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+				}
+			}
+		}
+	}
+	option = { # Leave the Hungarians to their king
+		name = vu_mongol_conquests.13.b
+		ai_chance = { factor = 0 }
+		add_prestige = -15
+	}
+}
+
+#Ugrin's folly, 17 March 1241.
+country_event = {
+	id = vu_mongol_conquests.14
+	title = vu_mongol_conquests.14.t
+	desc = vu_mongol_conquests.14.d
+	picture = vu_hungary_ugrin_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		war_with = KHA
+	}
+
+	option = {
+		name = vu_mongol_conquests.14.a
+		add_manpower = -3
+		add_prestige = -5
+	}
+}
+
+#Koten's murder, March 1241.
+country_event = {
+	id = vu_mongol_conquests.15
+	title = vu_mongol_conquests.15.t
+	desc = vu_mongol_conquests.15.d
+	picture = vu_hungary_koten_murder_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		war_with = KHA
+		has_country_flag = vu_mc_cumans_in_hungary
+	}
+
+	option = { # The mob will have its way (historical)
+		name = vu_mongol_conquests.15.a
+		ai_chance = { factor = 80 }
+		clr_country_flag = vu_mc_cumans_in_hungary
+		remove_country_modifier = vu_cuman_settlers
+		add_country_modifier = { name = vu_cuman_revolt duration = 365 }
+		add_manpower = -5
+	}
+	option = { # Protect Koten, whatever the nobles say
+		name = vu_mongol_conquests.15.b
+		ai_chance = { factor = 20 }
+		add_estate_loyalty = { estate = estate_nobles loyalty = -15 }
+		add_legitimacy = -10
+	}
+}
+
+#The camp on the Sajo - Mohi, 10-11 April 1241.
+country_event = {
+	id = vu_mongol_conquests.16
+	title = vu_mongol_conquests.16.t
+	desc = vu_mongol_conquests.16.d
+	picture = vu_hungary_mohi_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		war_with = KHA
+	}
+
+	option = {
+		name = vu_mongol_conquests.16.a
+		add_manpower = -20
+		add_war_exhaustion = 5
+		add_prestige = -25
+		add_army_tradition = -15
+	}
+}
+
+#The Duke's ransom: Frederick of Austria takes the fleeing king, his treasury and three counties.
+country_event = {
+	id = vu_mongol_conquests.17
+	title = vu_mongol_conquests.17.t
+	desc = vu_mongol_conquests.17.d
+	picture = vu_hungary_frederick_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		war_with = KHA
+		134 = { # Vienna
+			NOT = { owned_by = ROOT }
+			owner = { NOT = { war_with = ROOT } NOT = { is_subject_of = ROOT } }
+		}
+	}
+
+	option = { # Pay what the Duke asks (historical)
+		name = vu_mongol_conquests.17.a
+		ai_chance = { factor = 80 }
+		add_years_of_income = -0.5
+		add_prestige = -10
+		134 = { owner = { add_treasury = 100 add_prestige = 10 } }
+	}
+	option = { # A king does not pay ransom to a duke
+		name = vu_mongol_conquests.17.b
+		ai_chance = { factor = 20 }
+		add_legitimacy = -15
+	}
+}
+
+#The death of Ogedei (11 December 1241) - spring 1242, the Mongols ride east again.
+country_event = {
+	id = vu_mongol_conquests.18
+	title = vu_mongol_conquests.18.t
+	desc = vu_mongol_conquests.18.d
+	picture = vu_mongols_withdrawal_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1242
+		NOT = { is_year = 1250 }
+		any_country = {
+			has_country_flag = vu_mc_european_target
+			war_with = ROOT
+		}
+	}
+
+	option = { # Ride home for the kurultai (historical)
+		name = vu_mongol_conquests.18.a
+		ai_chance = { factor = 100 }
+		every_country = {
+			limit = {
+				has_country_flag = vu_mc_european_target
+				war_with = ROOT
+			}
+			white_peace = ROOT
+			clr_country_flag = vu_mc_european_target
+		}
+	}
+	option = { # Press on to the Ocean
+		name = vu_mongol_conquests.18.b
+		ai_chance = { factor = 0 }
+		add_prestige = -25
+		add_stability = -1
+	}
+}
+
+#==========================================================
+# BAGHDAD AND AIN JALUT
+#==========================================================
+
+#The road to Baghdad, 1257: Hulagu summons the Caliph to submit.
+country_event = {
+	id = vu_mongol_conquests.19
+	title = vu_mongol_conquests.19.t
+	desc = vu_mongol_conquests.19.d
+	picture = vu_mongols_baghdad_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1257
+		NOT = { is_year = 1270 }
+		410 = { # Baghdad
+			NOT = { owned_by = ROOT }
+			owner = {
+				is_neighbor_of = ROOT
+				NOT = { is_subject_of = ROOT }
+				NOT = { war_with = ROOT }
+				NOT = { truce_with = ROOT }
+			}
+		}
+	}
+
+	option = { # March on Baghdad
+		name = vu_mongol_conquests.19.a
+		ai_chance = { factor = 100 }
+		410 = {
+			owner = {
+				set_country_flag = vu_mc_baghdad_target
+				ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+			}
+		}
+	}
+	option = { # Leave the Caliph in peace
+		name = vu_mongol_conquests.19.b
+		ai_chance = { factor = 0 }
+		add_prestige = -15
+	}
+}
+
+#The sack of Baghdad, February 1258.
+country_event = {
+	id = vu_mongol_conquests.20
+	title = vu_mongol_conquests.20.t
+	desc = vu_mongol_conquests.20.d
+	picture = vu_mongols_baghdad_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { days = 10 }
+
+	trigger = {
+		tag = KHA
+		410 = {
+			controlled_by = ROOT
+			NOT = { owned_by = ROOT }
+			owner = {
+				has_country_flag = vu_mc_baghdad_target
+				war_with = ROOT
+			}
+		}
+	}
+
+	option = { # Sack the city (historical)
+		name = vu_mongol_conquests.20.a
+		ai_chance = { factor = 95 }
+		add_prestige = 15
+		410 = {
+			add_devastation = 50
+			add_base_tax = -1
+			add_base_production = -1
+			owner = {
+				if = {
+					limit = { tag = ABA } # the Abbasid Caliph al-Musta'sim, rolled in a carpet and trampled
+					kill_ruler = yes
+				}
+			}
+		}
+	}
+	option = { # Spare the city of the caliphs
+		name = vu_mongol_conquests.20.b
+		ai_chance = { factor = 5 }
+		add_prestige = -5
+	}
+}
+
+#Mongke is dead (11 August 1259): Hulagu turns back with most of his army.
+country_event = {
+	id = vu_mongol_conquests.21
+	title = vu_mongol_conquests.21.t
+	desc = vu_mongol_conquests.21.d
+	picture = vu_mongols_withdrawal_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1259
+		NOT = { is_year = 1265 }
+	}
+
+	option = {
+		name = vu_mongol_conquests.21.a
+		add_country_modifier = { name = vu_mongke_succession duration = 1825 }
+		if = { #VU 2026-10-31: the kurultai of 1260 - Kublai (Ariq Boke is proclaimed at Karakorum too: the modifier is their civil war)
+			limit = { has_ruler = "Möngke" }
+			define_ruler = {
+				name = "Kublai"
+				dynasty = "Borjigin"
+				age = 44
+				adm = 6
+				dip = 6
+				mil = 6
+			}
+		}
+	}
+}
+
+#Ain Jalut, 3 September 1260: Qutuz and Baybars meet Kitbuqa in the Jezreel valley.
+country_event = {
+	id = vu_mongol_conquests.22
+	title = vu_mongol_conquests.22.t
+	desc = vu_mongol_conquests.22.d
+	picture = vu_egypt_ain_jalut_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		owns = 361 # Cairo
+		is_year = 1259
+		NOT = { is_year = 1280 }
+		any_country = { #VU 2026-10-31: the Ilkhanate after the division, or the united empire
+			OR = { tag = KHA tag = ILK }
+			war_with = ROOT
+		}
+	}
+
+	option = {
+		name = vu_mongol_conquests.22.a
+		add_country_modifier = { name = vu_ain_jalut duration = 3650 }
+		add_prestige = 25
+	}
+}
+
+#==========================================================
+# THE JIN, WESTERN XIA AND THE GREAT KHANS (VU 2026-10-31, Modus: 'What about their war against the Jin and the Song?')
+#==========================================================
+# .23 hidden: KHA re-declares on the Jin after truces (flag vu_mc_jin_war from the 1206 history block) until 1300
+# .24 1226 Western Xia's defiance   .25 1227 the death of Genghis Khan (Ogedei succeeds)
+# .26 Dec 1241 Ogedei dies - Toregene's regency   .27 1246 Guyuk   .28 1248 Guyuk dies - Oghul Qaimish
+# .29 1251 Mongke   (.21 Mongke's death now makes Kublai khan)
+# .30 1233 the Song alliance   .31 the fall of Caizhou   .32 1235 the three capitals   .33 hidden Song loop
+# .34 1272 the Persian engineers (Xiangyang)   .35 the fall of Lin'an
+# .36 1253 Dali   .37 1231 Goryeo   .38 1259 Goryeo submits   .39 1271 the Great Yuan
+
+country_event = {
+	id = vu_mongol_conquests.23
+	title = vu_mongol_conquests.23.t
+	desc = vu_mongol_conquests.23.d
+	picture = vu_mongols_batu_campaign_eventPicture
+	hidden = yes
+
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = KHA
+		has_country_flag = vu_mc_jin_war
+		NOT = { is_year = 1300 }
+		exists = JIN
+		JIN = {
+			NOT = { is_subject_of = ROOT }
+			NOT = { war_with = ROOT }
+			NOT = { truce_with = ROOT }
+		}
+	}
+
+	option = {
+		name = "OK"
+		declare_war_with_cb = { who = JIN casus_belli = vu_cb_mongol_conquest }
+	}
+}
+
+#Western Xia's defiance, 1226: the Tangut refused troops for the war on Khwarezm and sheltered the Khan's enemies.
+country_event = {
+	id = vu_mongol_conquests.24
+	title = vu_mongol_conquests.24.t
+	desc = vu_mongol_conquests.24.d
+	picture = vu_mongols_xia_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1226
+		NOT = { is_year = 1240 }
+		exists = XIA
+		XIA = { is_subject_of = ROOT }
+	}
+
+	option = { # Destroy the Tangut kingdom (historical)
+		name = vu_mongol_conquests.24.a
+		ai_chance = { factor = 100 }
+		XIA = { grant_independence = yes }
+		declare_war_with_cb = { who = XIA casus_belli = vu_cb_mongol_conquest }
+	}
+	option = { # Forgive them
+		name = vu_mongol_conquests.24.b
+		ai_chance = { factor = 0 }
+		add_prestige = -15
+	}
+}
+
+#The death of Genghis Khan, 18 August 1227 - in camp, during the siege of the Tangut capital.
+country_event = {
+	id = vu_mongol_conquests.25
+	title = vu_mongol_conquests.25.t
+	desc = vu_mongol_conquests.25.d
+	picture = vu_mongols_genghis_death_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1227
+		has_ruler = "Genghis"
+	}
+
+	option = {
+		name = vu_mongol_conquests.25.a
+		kill_ruler = yes
+		add_prestige = 10
+		country_event = { id = vu_mongol_conquests.26 days = 5225 } # 11 December 1241
+	}
+}
+
+#Ogedei dies, 11 December 1241: his widow Toregene rules as regent while the princes quarrel.
+country_event = {
+	id = vu_mongol_conquests.26
+	title = vu_mongol_conquests.26.t
+	desc = vu_mongol_conquests.26.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = KHA
+		has_ruler = "Ögedei"
+	}
+
+	option = {
+		name = vu_mongol_conquests.26.a
+		define_ruler = {
+			name = "Töregene"
+			dynasty = "Borjigin"
+			female = yes
+			age = 50
+			adm = 4
+			dip = 4
+			mil = 2
+		}
+		define_heir = {
+			name = "Güyük"
+			monarch_name = "Güyük"
+			dynasty = "Borjigin"
+			age = 35
+			claim = 90
+			adm = 3
+			dip = 3
+			mil = 4
+		}
+		country_event = { id = vu_mongol_conquests.27 days = 1716 } # 24 August 1246
+	}
+}
+
+#The kurultai of 1246 enthrones Guyuk.
+country_event = {
+	id = vu_mongol_conquests.27
+	title = vu_mongol_conquests.27.t
+	desc = vu_mongol_conquests.27.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = KHA
+		has_ruler = "Töregene"
+	}
+
+	option = {
+		name = vu_mongol_conquests.27.a
+		kill_ruler = yes
+		country_event = { id = vu_mongol_conquests.28 days = 604 } # 20 April 1248
+	}
+}
+
+#Guyuk dies on the march west, 20 April 1248: his widow Oghul Qaimish is regent.
+country_event = {
+	id = vu_mongol_conquests.28
+	title = vu_mongol_conquests.28.t
+	desc = vu_mongol_conquests.28.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = KHA
+		has_ruler = "Güyük"
+	}
+
+	option = {
+		name = vu_mongol_conquests.28.a
+		define_ruler = {
+			name = "Oghul Qaimish"
+			dynasty = "Borjigin"
+			female = yes
+			age = 40
+			adm = 2
+			dip = 3
+			mil = 2
+		}
+		define_heir = {
+			name = "Möngke"
+			monarch_name = "Möngke"
+			dynasty = "Borjigin"
+			age = 39
+			claim = 90
+			adm = 5
+			dip = 4
+			mil = 5
+		}
+		country_event = { id = vu_mongol_conquests.29 days = 1167 } # 1 July 1251
+	}
+}
+
+#The kurultai of 1251 elects Mongke - the throne passes to the house of Tolui.
+country_event = {
+	id = vu_mongol_conquests.29
+	title = vu_mongol_conquests.29.t
+	desc = vu_mongol_conquests.29.d
+	picture = vu_mongols_kurultai_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = KHA
+		has_ruler = "Oghul Qaimish"
+	}
+
+	option = {
+		name = vu_mongol_conquests.29.a
+		kill_ruler = yes
+		add_legitimacy = 10
+	}
+}
+
+#==========================================================
+# THE SONG
+#==========================================================
+
+#1233: the Mongols offer the Song an alliance against the Jin - and Henan as the price.
+country_event = {
+	id = vu_mongol_conquests.30
+	title = vu_mongol_conquests.30.t
+	desc = vu_mongol_conquests.30.d
+	picture = vu_song_alliance_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		tag = SNG
+		is_year = 1233
+		NOT = { is_year = 1240 }
+		exists = JIN
+		exists = KHA
+		JIN = { war_with = KHA }
+		NOT = { war_with = JIN }
+		NOT = { war_with = KHA }
+	}
+
+	option = { # Join the Mongols against our old enemy (historical)
+		name = vu_mongol_conquests.30.a
+		ai_chance = { factor = 85 }
+		set_country_flag = vu_mc_song_joined_mongols
+		create_alliance = KHA
+		declare_war_with_cb = { who = JIN casus_belli = vu_cb_song_northern_recovery }
+	}
+	option = { # Keep out of the northerners' war
+		name = vu_mongol_conquests.30.b
+		ai_chance = { factor = 15 }
+		add_prestige = -10
+	}
+}
+
+#The fall of Caizhou, February 1234: Emperor Aizong hands the throne to Mozong and hangs himself.
+country_event = {
+	id = vu_mongol_conquests.31
+	title = vu_mongol_conquests.31.t
+	desc = vu_mongol_conquests.31.d
+	picture = vu_jin_caizhou_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { days = 15 }
+
+	trigger = {
+		tag = JIN
+		is_year = 1230
+		war_with = KHA
+		capital_scope = {
+			controller = { war_with = ROOT }
+		}
+	}
+
+	option = {
+		name = vu_mongol_conquests.31.a
+		kill_ruler = yes
+		add_stability = -3
+		add_prestige = -50
+	}
+}
+
+#The three capitals, 1234-35: with the Jin gone the Song march to retake Kaifeng, Luoyang and Shangqiu.
+country_event = {
+	id = vu_mongol_conquests.32
+	title = vu_mongol_conquests.32.t
+	desc = vu_mongol_conquests.32.d
+	picture = vu_song_three_capitals_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		tag = SNG
+		is_year = 1234
+		NOT = { is_year = 1250 }
+		exists = KHA
+		NOT = { war_with = KHA }
+		NOT = { is_subject_of = KHA }
+		OR = {
+			NOT = { exists = JIN }
+			has_country_flag = vu_mc_song_joined_mongols
+		}
+	}
+
+	option = { # Recover the three capitals (historical)
+		name = vu_mongol_conquests.32.a
+		ai_chance = { factor = 75 }
+		if = {
+			limit = { alliance_with = KHA }
+			break_alliance = KHA
+		}
+		add_prestige = 10
+		KHA = {
+			set_country_flag = vu_mc_song_war
+			declare_war_with_cb = { who = ROOT casus_belli = vu_cb_mongol_conquest }
+		}
+	}
+	option = { # Do not provoke the Mongols
+		name = vu_mongol_conquests.32.b
+		ai_chance = { factor = 25 }
+		add_prestige = -10
+		KHA = { set_country_flag = vu_mc_song_war_1258 } # they come anyway - with Mongke's own campaign (1258)
+	}
+}
+
+#Hidden: the Mongols (and the Yuan) keep coming until the Song are gone (Lin'an 1276, Yamen 1279).
+country_event = {
+	id = vu_mongol_conquests.33
+	title = vu_mongol_conquests.33.t
+	desc = vu_mongol_conquests.33.d
+	picture = vu_song_three_capitals_eventPicture
+	hidden = yes
+
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		OR = { tag = KHA tag = YUA }
+		OR = {
+			has_country_flag = vu_mc_song_war
+			AND = {
+				has_country_flag = vu_mc_song_war_1258
+				is_year = 1258
+			}
+		}
+		NOT = { is_year = 1320 }
+		exists = SNG
+		SNG = {
+			NOT = { is_subject_of = ROOT }
+			NOT = { war_with = ROOT }
+			NOT = { truce_with = ROOT }
+		}
+	}
+
+	option = {
+		name = "OK"
+		declare_war_with_cb = { who = SNG casus_belli = vu_cb_mongol_conquest }
+	}
+}
+
+#Xiangyang, 1272: after five years before its walls, Kublai sends to Abaqa for Persian engineers and their counterweight trebuchets.
+country_event = {
+	id = vu_mongol_conquests.34
+	title = vu_mongol_conquests.34.t
+	desc = vu_mongol_conquests.34.d
+	picture = vu_mongols_xiangyang_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = KHA tag = YUA }
+		is_year = 1272
+		NOT = { is_year = 1300 }
+		war_with = SNG
+	}
+
+	option = {
+		name = vu_mongol_conquests.34.a
+		add_country_modifier = { name = vu_counterweight_trebuchets duration = 3650 }
+	}
+}
+
+#The fall of Lin'an, 1276: the Grand Empress Dowager Xie surrenders the boy emperor and the seal of state.
+country_event = {
+	id = vu_mongol_conquests.35
+	title = vu_mongol_conquests.35.t
+	desc = vu_mongol_conquests.35.d
+	picture = vu_song_linan_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { days = 15 }
+
+	trigger = {
+		tag = SNG
+		is_year = 1250
+		capital_scope = {
+			controller = {
+				OR = { tag = KHA tag = YUA }
+				war_with = ROOT
+			}
+		}
+	}
+
+	option = {
+		name = vu_mongol_conquests.35.a
+		kill_ruler = yes
+		add_stability = -2
+		add_prestige = -50
+	}
+}
+
+#==========================================================
+# DALI, GORYEO AND THE GREAT YUAN
+#==========================================================
+
+#Dali, 1253: Kublai leads the army through the mountains to outflank the Song.
+country_event = {
+	id = vu_mongol_conquests.36
+	title = vu_mongol_conquests.36.t
+	desc = vu_mongol_conquests.36.d
+	picture = vu_mongols_dali_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1253
+		NOT = { is_year = 1270 }
+		661 = { # Dali
+			NOT = { owned_by = ROOT }
+			owner = {
+				is_neighbor_of = ROOT
+				NOT = { is_subject_of = ROOT }
+				NOT = { war_with = ROOT }
+				NOT = { truce_with = ROOT }
+			}
+		}
+	}
+
+	option = { # Through the mountains to Dali
+		name = vu_mongol_conquests.36.a
+		ai_chance = { factor = 100 }
+		661 = { owner = { ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = { # Not yet
+		name = vu_mongol_conquests.36.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Goryeo, 1231: the Mongol envoy Chu-ku-yu has been murdered on his way home; Saritai crosses the Yalu.
+country_event = {
+	id = vu_mongol_conquests.37
+	title = vu_mongol_conquests.37.t
+	desc = vu_mongol_conquests.37.d
+	picture = vu_korea_goryeo_invasion_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1231
+		NOT = { is_year = 1260 }
+		6486 = { # Kaesong
+			NOT = { owned_by = ROOT }
+			owner = {
+				is_neighbor_of = ROOT
+				NOT = { is_subject_of = ROOT }
+				NOT = { war_with = ROOT }
+				NOT = { truce_with = ROOT }
+			}
+		}
+	}
+
+	option = { # Across the Yalu
+		name = vu_mongol_conquests.37.a
+		ai_chance = { factor = 100 }
+		6486 = {
+			owner = {
+				set_country_flag = vu_mc_goryeo_target
+				ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+			}
+		}
+	}
+	option = { # Not yet
+		name = vu_mongol_conquests.37.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Goryeo submits, 1259: after nearly thirty years on Ganghwa island the court sends the crown prince to the Mongols.
+country_event = {
+	id = vu_mongol_conquests.38
+	title = vu_mongol_conquests.38.t
+	desc = vu_mongol_conquests.38.d
+	picture = vu_korea_goryeo_submits_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		has_country_flag = vu_mc_goryeo_target
+		is_year = 1258
+		NOT = { is_year = 1300 }
+		exists = KHA
+		war_with = KHA
+		is_subject = no
+	}
+
+	option = { # Send the crown prince - submit (historical)
+		name = vu_mongol_conquests.38.a
+		ai_chance = { factor = 80 }
+		white_peace = KHA
+		KHA = { create_subject = { subject_type = vu_mongolian_vassal who = ROOT } }
+		add_prestige = -25
+	}
+	option = { # Fight on from the islands
+		name = vu_mongol_conquests.38.b
+		ai_chance = { factor = 20 }
+		add_war_exhaustion = 3
+		add_prestige = 10
+	}
+}
+
+#The Great Yuan, 18 December 1271: Kublai takes a Chinese dynastic name from the Book of Changes - Da Yuan.
+country_event = {
+	id = vu_mongol_conquests.39
+	title = vu_mongol_conquests.39.t
+	desc = vu_mongol_conquests.39.d
+	picture = vu_mongols_yuan_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1271
+		NOT = { is_year = 1320 }
+		NOT = { exists = YUA }
+		NOT = { has_country_flag = formed_yuan_flag }
+		owns = 1816 # Beijing
+	}
+
+	option = { # Proclaim the Great Yuan - the key effects of the form_great_yuan decision
+		name = vu_mongol_conquests.39.a
+		ai_chance = { factor = 100 }
+		1816 = {
+			change_province_name = Khanbaliq
+			rename_capital = Khanbaliq
+			move_capital_effect = yes
+		}
+		change_tag = YUA
+		china_superregion = {
+			limit = { NOT = { owned_by = ROOT } }
+			add_permanent_claim = YUA
+		}
+		add_prestige = 20
+		set_country_flag = formed_yuan_flag
+	}
+	option = { # Remain the Great Mongol State
+		name = vu_mongol_conquests.39.b
+		ai_chance = { factor = 0 }
+		add_prestige = 5
+	}
+}
+
+#==========================================================
+# THE DIVISION OF THE EMPIRE, 1260 (VU 2026-10-31, Modus: 'when the AI play as the Mongols, they will always
+# collapse. If the player plays as the Mongols and they're good, there is a chance they can prevent the collapse.
+# However, it will have to be very challenging.')
+#==========================================================
+# .40 The Division of the Empire: the AI always divides. A PLAYER who meets every condition may instead fight
+#     the Toluid civil war (Ariq Boke): one year of heavy maluses and pretender rebels, then .41 rolls the outcome
+#     (base 30% - better with stability and horde unity, worse with rebels and war exhaustion): .42 held / .43 divided.
+# The division itself: common/scripted_effects/vu_mongol_conquests_effects.txt (vu_mongol_division_effect).
+
+country_event = {
+	id = vu_mongol_conquests.40
+	title = vu_mongol_conquests.40.t
+	desc = vu_mongol_conquests.40.d
+	picture = vu_mongols_division_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1260
+		NOT = { is_year = 1300 }
+		NOT = { has_global_flag = vu_mongol_empire_divided }
+		NOT = { has_global_flag = vu_mongol_empire_held }
+		OR = {
+			has_country_modifier = vu_mongke_succession
+			is_year = 1262
+		}
+		any_owned_province = {
+			OR = {
+				region = persia_region
+				region = khorasan_region
+				region = mashriq_region
+				region = south_caucasia_region
+				region = anatolia_region
+				region = volga_river_region
+				region = ural_region
+				region = crimea_region
+				region = ruthenia_region
+				region = russia_region
+				region = caucasia_region
+				region = west_siberia_region
+				region = central_asia_region
+			}
+		}
+	}
+
+	option = { # Let each ulus go its own way (historical - the AI always takes this)
+		name = vu_mongol_conquests.40.a
+		ai_chance = { factor = 100 }
+		vu_mongol_division_effect = yes
+	}
+	option = { # Hold the empire together - only a khan at the height of his power may try
+		name = vu_mongol_conquests.40.b
+		trigger = {
+			ai = no
+			stability = 3
+			prestige = 80
+			OR = {
+				horde_unity = 90
+				legitimacy = 90
+			}
+			NOT = { war_exhaustion = 2 }
+			NOT = { overextension_percentage = 0.01 }
+			NOT = { num_of_rebel_armies = 1 }
+			manpower_percentage = 0.75
+			army_size_percentage = 0.9
+			treasury = 500
+			owns_core_province = 2190 # Qaraqorum
+			owns_core_province = 1816 # Beijing
+			owns_core_province = 442 # Bukhara
+			owns_core_province = 416 # Tabriz
+			owns_core_province = 466 # Sarai
+		}
+		ai_chance = { factor = 0 }
+		add_stability = -1
+		add_country_modifier = { name = vu_toluid_civil_war duration = 365 }
+		capital_scope = {
+			spawn_rebels = { type = pretender_rebels size = 3 } # Ariq Boke, proclaimed at Karakorum
+		}
+		country_event = { id = vu_mongol_conquests.41 days = 365 }
+	}
+}
+
+#Hidden: the year of civil war is over - does the empire hold?
+country_event = {
+	id = vu_mongol_conquests.41
+	title = vu_mongol_conquests.41.t
+	desc = vu_mongol_conquests.41.d
+	picture = vu_mongols_division_eventPicture
+	hidden = yes
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = KHA
+	}
+
+	option = {
+		name = "OK"
+		random_list = {
+			30 = {
+				modifier = { factor = 1.5 stability = 2 }
+				modifier = { factor = 1.5 horde_unity = 80 }
+				modifier = { factor = 1.25 prestige = 75 }
+				modifier = { factor = 0.5 num_of_rebel_armies = 1 }
+				modifier = { factor = 0.5 war_exhaustion = 5 }
+				modifier = { factor = 0.5 NOT = { owns_core_province = 2190 } }
+				country_event = { id = vu_mongol_conquests.42 }
+			}
+			70 = {
+				country_event = { id = vu_mongol_conquests.43 }
+			}
+		}
+	}
+}
+
+#The empire holds.
+country_event = {
+	id = vu_mongol_conquests.42
+	title = vu_mongol_conquests.42.t
+	desc = vu_mongol_conquests.42.d
+	picture = vu_mongols_civil_war_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_mongol_conquests.42.a
+		set_global_flag = vu_mongol_empire_held
+		remove_country_modifier = vu_toluid_civil_war
+		add_country_modifier = { name = vu_the_empire_endures duration = 7300 }
+		add_prestige = 50
+	}
+}
+
+#The empire breaks apart after all.
+country_event = {
+	id = vu_mongol_conquests.43
+	title = vu_mongol_conquests.43.t
+	desc = vu_mongol_conquests.43.d
+	picture = vu_mongols_division_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = vu_mongol_conquests.43.a
+		remove_country_modifier = vu_toluid_civil_war
+		vu_mongol_division_effect = yes
+		add_prestige = -25
+	}
+}
+
+#==========================================================
+# THE MIDDLE EAST, INDIA AND INDOCHINA (VU 2026-10-31, Modus: 'Then there's the Mongol conquests of the Middle East,
+# India and Indochina' - list approved)
+#==========================================================
+# After the 1260 division the Ilkhanate (ILK) leads in the Middle East, the Chagatai Khanate (CHG) in India and the
+# Yuan in Indochina; if a player held the empire together, KHA does it all. Target events find 'the Mongol at war
+# with us' with random_country.
+#  MIDDLE EAST .44 1221 Khunan (Georgia)  .45 1231 Jalal ad-Din's end  .46 1236 war on Georgia  .47 Rusudan submits
+#              .48 1243 war on Rum  .49 Kose Dag  .50 1247 Cilicia submits  .51 1256 Alamut  .52 1259 Syria
+#              .53 Hulagu's ultimatum to Egypt  .54 1281 Abaqa's invasion  .55 Homs  .56 1295 Ghazan's conversion
+#              .57 1299 Ghazan's invasion  .58 Wadi al-Khaznadar
+#  INDIA       .59 1241 the sack of Lahore  .60 1257 the Multan raids  .61 1297 the Chagatai invasion  .62 Kili
+#  INDOCHINA   .63 1257 Dai Viet  .64 Thang Long abandoned  .65 1277 Pagan  .66 the fall of Pagan  .67 1282 Champa
+#              .68 1284 Dai Viet again  .69 Bach Dang  .70 1292 Java  .71 Raden Wijaya (Majapahit)
+
+#--- MIDDLE EAST ---
+
+#Khunan, 1221: Jebe and Subutai, hunting the Shah, ride through Georgia and destroy King George IV Lasha's army.
+country_event = {
+	id = vu_mongol_conquests.44
+	title = vu_mongol_conquests.44.t
+	desc = vu_mongol_conquests.44.d
+	picture = vu_georgia_khunan_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		tag = GEO
+		is_year = 1221
+		NOT = { is_year = 1230 }
+		exists = KHA
+		OR = {
+			NOT = { exists = K4W }
+			K4W = { war_with = KHA }
+		}
+	}
+
+	option = {
+		name = vu_mongol_conquests.44.a
+		add_manpower = -5
+		add_prestige = -10
+		add_army_tradition = -5
+	}
+}
+
+#Jalal ad-Din's end, 1231: the last Khwarazmshah, beaten again, is murdered by a Kurdish peasant in the mountains.
+country_event = {
+	id = vu_mongol_conquests.45
+	title = vu_mongol_conquests.45.t
+	desc = vu_mongol_conquests.45.d
+	picture = vu_khwarezm_jalal_end_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		tag = K4W
+		is_year = 1231
+		NOT = { is_year = 1245 }
+		war_with = KHA
+	}
+
+	option = {
+		name = vu_mongol_conquests.45.a
+		kill_ruler = yes
+		add_stability = -2
+	}
+}
+
+#Chormaqan in the Caucasus, 1236.
+country_event = {
+	id = vu_mongol_conquests.46
+	title = vu_mongol_conquests.46.t
+	desc = vu_mongol_conquests.46.d
+	picture = vu_georgia_rusudan_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1236
+		NOT = { is_year = 1260 }
+		4301 = { # Kartli
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Into the Caucasus
+		name = vu_mongol_conquests.46.a
+		ai_chance = { factor = 100 }
+		4301 = { owner = { set_country_flag = vu_mc_georgia_target ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.46.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Queen Rusudan submits, 1243.
+country_event = {
+	id = vu_mongol_conquests.47
+	title = vu_mongol_conquests.47.t
+	desc = vu_mongol_conquests.47.d
+	picture = vu_georgia_rusudan_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 6 }
+
+	trigger = {
+		has_country_flag = vu_mc_georgia_target
+		is_year = 1239
+		NOT = { is_year = 1300 }
+		war_with = KHA
+		is_subject = no
+	}
+
+	option = { # Submit and pay tribute (historical)
+		name = vu_mongol_conquests.47.a
+		ai_chance = { factor = 80 }
+		add_prestige = -25
+		KHA = {
+			ROOT = { white_peace = PREV }
+			create_subject = { subject_type = vu_mongolian_vassal who = ROOT }
+		}
+	}
+	option = { # Fight on from the mountains
+		name = vu_mongol_conquests.47.b
+		ai_chance = { factor = 20 }
+		add_war_exhaustion = 3
+		add_prestige = 10
+	}
+}
+
+#Baiju against the Seljuks of Rum, 1243.
+country_event = {
+	id = vu_mongol_conquests.48
+	title = vu_mongol_conquests.48.t
+	desc = vu_mongol_conquests.48.d
+	picture = vu_rum_kose_dag_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		tag = KHA
+		is_year = 1243
+		NOT = { is_year = 1260 }
+		323 = { # Konya
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Into Anatolia
+		name = vu_mongol_conquests.48.a
+		ai_chance = { factor = 100 }
+		323 = { owner = { set_country_flag = vu_mc_rum_target ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.48.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Kose Dag, 26 June 1243.
+country_event = {
+	id = vu_mongol_conquests.49
+	title = vu_mongol_conquests.49.t
+	desc = vu_mongol_conquests.49.d
+	picture = vu_rum_kose_dag_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		has_country_flag = vu_mc_rum_target
+		war_with = KHA
+		is_subject = no
+	}
+
+	option = { # Submit to the Khan (historical)
+		name = vu_mongol_conquests.49.a
+		ai_chance = { factor = 85 }
+		add_manpower = -15
+		add_prestige = -25
+		KHA = {
+			ROOT = { white_peace = PREV }
+			create_subject = { subject_type = vu_mongolian_vassal who = ROOT }
+		}
+	}
+	option = { # Raise another army
+		name = vu_mongol_conquests.49.b
+		ai_chance = { factor = 15 }
+		add_manpower = -15
+		add_prestige = -25
+		add_war_exhaustion = 3
+	}
+}
+
+#Hethum of Cilicia submits of his own will, 1247.
+country_event = {
+	id = vu_mongol_conquests.50
+	title = vu_mongol_conquests.50.t
+	desc = vu_mongol_conquests.50.d
+	picture = vu_cilicia_hethum_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		owns = 5154 # Sis
+		is_year = 1247
+		NOT = { is_year = 1260 }
+		exists = KHA
+		NOT = { tag = KHA }
+		is_subject = no
+		NOT = { war_with = KHA }
+	}
+
+	option = { # Send the Constable Sempad to the Khan (historical)
+		name = vu_mongol_conquests.50.a
+		ai_chance = { factor = 85 }
+		add_prestige = 5
+		KHA = { create_subject = { subject_type = vu_mongolian_vassal who = ROOT } }
+	}
+	option = { # Cilicia bows to no khan
+		name = vu_mongol_conquests.50.b
+		ai_chance = { factor = 15 }
+		add_prestige = 10
+	}
+}
+
+#Alamut, 1256: Hulagu against the Nizari castles.
+country_event = {
+	id = vu_mongol_conquests.51
+	title = vu_mongol_conquests.51.t
+	desc = vu_mongol_conquests.51.d
+	picture = vu_mongols_alamut_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = ILK AND = { tag = KHA NOT = { exists = ILK } } }
+		is_year = 1256
+		NOT = { is_year = 1280 }
+		3688 = { # Alamut
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Pull down the Eagle's Nest
+		name = vu_mongol_conquests.51.a
+		ai_chance = { factor = 100 }
+		3688 = { owner = { ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.51.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Hulagu in Syria, 1259-60: Aleppo, then Damascus.
+country_event = {
+	id = vu_mongol_conquests.52
+	title = vu_mongol_conquests.52.t
+	desc = vu_mongol_conquests.52.d
+	picture = vu_mongols_syria_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = ILK AND = { tag = KHA NOT = { exists = ILK } } }
+		is_year = 1259
+		NOT = { is_year = 1280 }
+		377 = { # Aleppo
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Into Syria
+		name = vu_mongol_conquests.52.a
+		ai_chance = { factor = 100 }
+		377 = { owner = { ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+		382 = { # Damascus
+			owner = {
+				if = {
+					limit = { NOT = { tag = ROOT } NOT = { war_with = ROOT } NOT = { is_subject_of = ROOT } }
+					ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } }
+				}
+			}
+		}
+		361 = { # Cairo - Hulagu's ultimatum
+			owner = {
+				if = {
+					limit = { NOT = { tag = ROOT } NOT = { war_with = ROOT } NOT = { is_subject_of = ROOT } }
+					country_event = { id = vu_mongol_conquests.53 days = 90 }
+				}
+			}
+		}
+	}
+	option = {
+		name = vu_mongol_conquests.52.b
+		ai_chance = { factor = 0 }
+		add_prestige = -15
+	}
+}
+
+#Hulagu's ultimatum to Egypt, 1260 (FROM = the Mongols).
+country_event = {
+	id = vu_mongol_conquests.53
+	title = vu_mongol_conquests.53.t
+	desc = vu_mongol_conquests.53.d
+	picture = vu_egypt_hulagu_ultimatum_eventPicture
+
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { war_with = FROM }
+	}
+
+	option = { # Behead the envoys and march out (historical)
+		name = vu_mongol_conquests.53.a
+		ai_chance = { factor = 90 }
+		add_prestige = 10
+		FROM = { declare_war_with_cb = { who = ROOT casus_belli = vu_cb_mongol_conquest } }
+	}
+	option = { # Submit to the Khan
+		name = vu_mongol_conquests.53.b
+		ai_chance = { factor = 10 }
+		add_prestige = -50
+		FROM = { create_subject = { subject_type = vu_mongolian_vassal who = ROOT } }
+	}
+}
+
+#Abaqa's invasion of Syria, 1281.
+country_event = {
+	id = vu_mongol_conquests.54
+	title = vu_mongol_conquests.54.t
+	desc = vu_mongol_conquests.54.d
+	picture = vu_mongols_syria_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = ILK AND = { tag = KHA NOT = { exists = ILK } } }
+		is_year = 1281
+		NOT = { is_year = 1295 }
+		361 = {
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Into Syria once more
+		name = vu_mongol_conquests.54.a
+		ai_chance = { factor = 100 }
+		361 = { owner = { ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.54.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Homs, 29 October 1281: Qalawun beats Mongke Temur.
+country_event = {
+	id = vu_mongol_conquests.55
+	title = vu_mongol_conquests.55.t
+	desc = vu_mongol_conquests.55.d
+	picture = vu_egypt_homs_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		owns = 361
+		is_year = 1281
+		NOT = { is_year = 1295 }
+		any_country = {
+			OR = { tag = ILK tag = KHA }
+			war_with = ROOT
+		}
+	}
+
+	option = {
+		name = vu_mongol_conquests.55.a
+		add_prestige = 20
+		add_army_tradition = 10
+	}
+}
+
+#Ghazan becomes a Muslim, June 1295.
+country_event = {
+	id = vu_mongol_conquests.56
+	title = vu_mongol_conquests.56.t
+	desc = vu_mongol_conquests.56.d
+	picture = vu_ilkhanate_ghazan_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		tag = ILK
+		is_year = 1295
+		NOT = { is_year = 1320 }
+		NOT = { religion_group = muslim }
+	}
+
+	option = { # Embrace Islam (historical)
+		name = vu_mongol_conquests.56.a
+		ai_chance = { factor = 90 }
+		change_religion = sunni
+		add_stability = 1
+	}
+	option = { # Keep the faith of the steppe
+		name = vu_mongol_conquests.56.b
+		ai_chance = { factor = 10 }
+		add_prestige = 5
+		add_stability = -1
+	}
+}
+
+#Ghazan's invasion of Syria, 1299.
+country_event = {
+	id = vu_mongol_conquests.57
+	title = vu_mongol_conquests.57.t
+	desc = vu_mongol_conquests.57.d
+	picture = vu_mongols_syria_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = ILK AND = { tag = KHA NOT = { exists = ILK } } }
+		is_year = 1299
+		NOT = { is_year = 1310 }
+		361 = {
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # March on Damascus
+		name = vu_mongol_conquests.57.a
+		ai_chance = { factor = 100 }
+		361 = { owner = { ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.57.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Wadi al-Khaznadar, 22 December 1299: Ghazan beats the Mamluks and takes Damascus.
+country_event = {
+	id = vu_mongol_conquests.58
+	title = vu_mongol_conquests.58.t
+	desc = vu_mongol_conquests.58.d
+	picture = vu_ilkhanate_wadi_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = ILK tag = KHA }
+		is_year = 1299
+		NOT = { is_year = 1310 }
+		361 = { owner = { war_with = ROOT } }
+	}
+
+	option = {
+		name = vu_mongol_conquests.58.a
+		add_prestige = 20
+		add_army_tradition = 10
+		361 = { owner = { add_manpower = -10 } }
+	}
+}
+
+#--- INDIA ---
+
+#The sack of Lahore, December 1241.
+country_event = {
+	id = vu_mongol_conquests.59
+	title = vu_mongol_conquests.59.t
+	desc = vu_mongol_conquests.59.d
+	picture = vu_india_lahore_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		owns = 507 # Lahore
+		is_year = 1241
+		NOT = { is_year = 1250 }
+		exists = KHA
+		NOT = { tag = KHA }
+		KHA = { is_neighbor_of = ROOT }
+	}
+
+	option = {
+		name = vu_mongol_conquests.59.a
+		add_prestige = -10
+		507 = { add_devastation = 60 add_base_production = -1 }
+	}
+}
+
+#Sali Noyan's raids on Multan and Sindh, 1257.
+country_event = {
+	id = vu_mongol_conquests.60
+	title = vu_mongol_conquests.60.t
+	desc = vu_mongol_conquests.60.d
+	picture = vu_india_lahore_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		owns = 506 # Multan
+		is_year = 1257
+		NOT = { is_year = 1270 }
+		any_country = {
+			OR = { tag = KHA tag = ILK tag = CHG }
+			is_neighbor_of = ROOT
+		}
+		NOT = { tag = KHA }
+		NOT = { tag = ILK }
+		NOT = { tag = CHG }
+	}
+
+	option = {
+		name = vu_mongol_conquests.60.a
+		add_prestige = -10
+		506 = { add_devastation = 40 }
+	}
+}
+
+#The Chagatai invasions of Delhi, 1297-1306.
+country_event = {
+	id = vu_mongol_conquests.61
+	title = vu_mongol_conquests.61.t
+	desc = vu_mongol_conquests.61.d
+	picture = vu_india_kili_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = CHG AND = { tag = KHA NOT = { exists = CHG } } }
+		is_year = 1297
+		NOT = { is_year = 1310 }
+		522 = { # Delhi
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Ride for Delhi
+		name = vu_mongol_conquests.61.a
+		ai_chance = { factor = 100 }
+		522 = { owner = { set_country_flag = vu_mc_delhi_target ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.61.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Kili, 1299: Alauddin Khalji marches out to meet Qutlugh Khwaja before Delhi.
+country_event = {
+	id = vu_mongol_conquests.62
+	title = vu_mongol_conquests.62.t
+	desc = vu_mongol_conquests.62.d
+	picture = vu_india_kili_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		has_country_flag = vu_mc_delhi_target
+		any_country = {
+			OR = { tag = CHG tag = KHA }
+			war_with = ROOT
+		}
+	}
+
+	option = { # March out and meet them (historical)
+		name = vu_mongol_conquests.62.a
+		add_prestige = 20
+		add_country_modifier = { name = vu_mongols_repulsed duration = 7300 }
+		random_country = {
+			limit = { OR = { tag = CHG tag = KHA } war_with = ROOT }
+			ROOT = { white_peace = PREV }
+		}
+	}
+}
+
+#--- INDOCHINA ---
+
+#Uriyangkhadai's invasion of Dai Viet, 1257-58.
+country_event = {
+	id = vu_mongol_conquests.63
+	title = vu_mongol_conquests.63.t
+	desc = vu_mongol_conquests.63.d
+	picture = vu_daiviet_thang_long_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = KHA tag = YUA }
+		is_year = 1257
+		NOT = { is_year = 1270 }
+		613 = { # Thang Long
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Down the Red River
+		name = vu_mongol_conquests.63.a
+		ai_chance = { factor = 100 }
+		613 = { owner = { set_country_flag = vu_mc_daiviet_target ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.63.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Thang Long abandoned, 1258: the Tran court empties the capital and waits for the heat and the fevers.
+country_event = {
+	id = vu_mongol_conquests.64
+	title = vu_mongol_conquests.64.t
+	desc = vu_mongol_conquests.64.d
+	picture = vu_daiviet_thang_long_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		has_country_flag = vu_mc_daiviet_target
+		NOT = { is_year = 1270 }
+		any_country = {
+			OR = { tag = KHA tag = YUA }
+			war_with = ROOT
+		}
+	}
+
+	option = { # Send a token tribute and let them go home (historical)
+		name = vu_mongol_conquests.64.a
+		ai_chance = { factor = 80 }
+		add_prestige = -5
+		random_country = {
+			limit = { OR = { tag = KHA tag = YUA } war_with = ROOT }
+			ROOT = { white_peace = PREV }
+		}
+	}
+	option = { # Fight on
+		name = vu_mongol_conquests.64.b
+		ai_chance = { factor = 20 }
+		add_prestige = 10
+		add_war_exhaustion = 2
+	}
+}
+
+#Ngasaunggyan, 1277: the war with Pagan begins.
+country_event = {
+	id = vu_mongol_conquests.65
+	title = vu_mongol_conquests.65.t
+	desc = vu_mongol_conquests.65.d
+	picture = vu_pagan_fall_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = KHA tag = YUA }
+		is_year = 1277
+		NOT = { is_year = 1300 }
+		2399 = { # Pagan
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Punish the king of Pagan
+		name = vu_mongol_conquests.65.a
+		ai_chance = { factor = 100 }
+		2399 = { owner = { set_country_flag = vu_mc_pagan_target ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.65.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#The fall of Pagan, 1287: Narathihapate - 'the king who fled from the Chinese' - is poisoned by his son.
+country_event = {
+	id = vu_mongol_conquests.66
+	title = vu_mongol_conquests.66.t
+	desc = vu_mongol_conquests.66.d
+	picture = vu_pagan_fall_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 1 }
+
+	trigger = {
+		has_country_flag = vu_mc_pagan_target
+		capital_scope = {
+			controller = { war_with = ROOT }
+		}
+		any_country = {
+			OR = { tag = KHA tag = YUA }
+			war_with = ROOT
+		}
+	}
+
+	option = { # Submit to the Khan (historical)
+		name = vu_mongol_conquests.66.a
+		ai_chance = { factor = 80 }
+		kill_ruler = yes
+		add_stability = -3
+		random_country = {
+			limit = { OR = { tag = KHA tag = YUA } war_with = ROOT }
+			ROOT = { white_peace = PREV }
+			create_subject = { subject_type = vu_mongolian_vassal who = ROOT }
+		}
+	}
+	option = { # Fight on
+		name = vu_mongol_conquests.66.b
+		ai_chance = { factor = 20 }
+		kill_ruler = yes
+		add_stability = -3
+		add_war_exhaustion = 3
+	}
+}
+
+#Sogetu's expedition to Champa, 1282.
+country_event = {
+	id = vu_mongol_conquests.67
+	title = vu_mongol_conquests.67.t
+	desc = vu_mongol_conquests.67.d
+	picture = vu_champa_sogetu_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = KHA tag = YUA }
+		is_year = 1282
+		NOT = { is_year = 1300 }
+		607 = { # Vijaya
+			NOT = { owned_by = ROOT }
+			owner = { NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Send the fleet to Champa
+		name = vu_mongol_conquests.67.a
+		ai_chance = { factor = 100 }
+		607 = { owner = { ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.67.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Toghon's invasions of Dai Viet, 1285 and 1287-88.
+country_event = {
+	id = vu_mongol_conquests.68
+	title = vu_mongol_conquests.68.t
+	desc = vu_mongol_conquests.68.d
+	picture = vu_daiviet_bach_dang_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = KHA tag = YUA }
+		is_year = 1284
+		NOT = { is_year = 1300 }
+		613 = {
+			NOT = { owned_by = ROOT }
+			owner = { is_neighbor_of = ROOT NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Toghon will take Dai Viet on the road to Champa
+		name = vu_mongol_conquests.68.a
+		ai_chance = { factor = 100 }
+		613 = { owner = { set_country_flag = vu_mc_daiviet_target_2 ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.68.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Bach Dang, 9 April 1288: Tran Hung Dao's stakes in the river.
+country_event = {
+	id = vu_mongol_conquests.69
+	title = vu_mongol_conquests.69.t
+	desc = vu_mongol_conquests.69.d
+	picture = vu_daiviet_bach_dang_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 3 }
+
+	trigger = {
+		has_country_flag = vu_mc_daiviet_target_2
+		any_country = {
+			OR = { tag = KHA tag = YUA }
+			war_with = ROOT
+		}
+	}
+
+	option = {
+		name = vu_mongol_conquests.69.a
+		add_prestige = 25
+		add_country_modifier = { name = vu_bach_dang duration = 7300 }
+	}
+}
+
+#Java, 1292: Kertanegara has branded the face of the Khan's envoy Meng Qi.
+country_event = {
+	id = vu_mongol_conquests.70
+	title = vu_mongol_conquests.70.t
+	desc = vu_mongol_conquests.70.d
+	picture = vu_java_majapahit_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		OR = { tag = KHA tag = YUA }
+		is_year = 1292
+		NOT = { is_year = 1310 }
+		2691 = { # Kediri
+			NOT = { owned_by = ROOT }
+			owner = { NOT = { is_subject_of = ROOT } NOT = { war_with = ROOT } NOT = { truce_with = ROOT } }
+		}
+	}
+
+	option = { # Send the fleet to Java
+		name = vu_mongol_conquests.70.a
+		ai_chance = { factor = 100 }
+		2691 = { owner = { set_country_flag = vu_mc_java_target ROOT = { declare_war_with_cb = { who = PREV casus_belli = vu_cb_mongol_conquest } } } }
+	}
+	option = {
+		name = vu_mongol_conquests.70.b
+		ai_chance = { factor = 0 }
+		add_prestige = -10
+	}
+}
+
+#Raden Wijaya, 1293: he guides the Yuan army against Jayakatwang of Kediri - then turns on it. Majapahit is born.
+country_event = {
+	id = vu_mongol_conquests.71
+	title = vu_mongol_conquests.71.t
+	desc = vu_mongol_conquests.71.d
+	picture = vu_java_majapahit_eventPicture
+
+	fire_only_once = yes
+	mean_time_to_happen = { months = 2 }
+
+	trigger = {
+		has_country_flag = vu_mc_java_target
+		any_country = {
+			OR = { tag = KHA tag = YUA }
+			war_with = ROOT
+		}
+	}
+
+	option = { # Use the Yuan army - then turn on it (historical)
+		name = vu_mongol_conquests.71.a
+		ai_chance = { factor = 90 }
+		add_prestige = 25
+		random_country = {
+			limit = { OR = { tag = KHA tag = YUA } war_with = ROOT }
+			ROOT = { white_peace = PREV }
+			add_manpower = -5
+		}
+		if = {
+			limit = {
+				NOT = { exists = MAJ }
+				NOT = { tag = MAJ }
+			}
+			change_tag = MAJ
+		}
+		define_ruler = { name = "Kertarajasa Jayawardhana" dynasty = "Rajasa" age = 30 adm = 5 dip = 5 mil = 5 }
+	}
+	option = { # Submit to the Khan
+		name = vu_mongol_conquests.71.b
+		ai_chance = { factor = 10 }
+		add_prestige = -25
+		random_country = {
+			limit = { OR = { tag = KHA tag = YUA } war_with = ROOT }
+			ROOT = { white_peace = PREV }
+			create_subject = { subject_type = vu_mongolian_vassal who = ROOT }
+		}
+	}
+}

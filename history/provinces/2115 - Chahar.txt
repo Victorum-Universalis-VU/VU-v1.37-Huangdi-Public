@@ -1,0 +1,36 @@
+#2115 - Chahar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chahar"
+is_city = yes
+
+#Province Culture
+culture = mongol
+
+#Province Religion
+religion = vajrayana
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = CHH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 10
+base_production = 10
+base_manpower = 10

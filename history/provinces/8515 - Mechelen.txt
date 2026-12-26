@@ -1,0 +1,36 @@
+#8515 - Mechelen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Mechelen"
+
+#Province Culture
+culture = ger_brabantian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BRB
+controller = BRB
+add_core = BRB
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2
+
+1215.5.3 = { owner = MQL controller = MQL add_core = MQL } # Berthout lordship holding under the bishop of Liege.
+1444.11.11 = { owner = BRB controller = BRB remove_core = MQL }

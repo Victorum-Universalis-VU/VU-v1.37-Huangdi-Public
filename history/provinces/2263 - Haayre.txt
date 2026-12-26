@@ -1,0 +1,36 @@
+#2263 - Haayre
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Douentza"
+
+#Province Culture
+culture = bozo 
+
+#Province Religion
+religion = maa_ngala #Fetishism
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MSI
+controller = MSI
+add_core = MSI
+
+#Claimants
+add_core = YAT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2  
+base_production = 2 
+base_manpower = 2 

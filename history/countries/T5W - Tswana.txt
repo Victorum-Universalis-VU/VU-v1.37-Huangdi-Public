@@ -1,0 +1,84 @@
+#T5W - Tswana
+government = tribal
+primary_culture = shona
+religion = mhondoro
+technology_group = central_african
+unit_type = sub_saharan
+capital = 1184	#Tswana
+unlock_cult = mwari_cult
+unlock_cult = central_african_ancestor_cult
+unlock_cult = cwezi_cult
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Before consolidation into a petty kingdom, the Tswana and
+    # Sotho-Tswana networks operated as a decentralized collection of pastoralist clans.
+    # Instantiating a baseline independent Clan Tier mapping to Rank 1:
+    add_government_reform = tribal_federation
+    government_rank = 1 # Clan Tier
+
+    historical_rival = AMK # Amkoe / Sibling regional competitor contesting local grazing lands
+    historical_rival = KH1 # Khami / Early Southwestern regional stone-walled complex rival
+    historical_friend = ZIM # Mutapa / Major northern Shona trading kingdom anchor
+
+    monarch = {
+        name = "Masilo"
+        monarch_name = "Masilo I"
+        dynasty = "Tswana" # Ancestral ruler proto-lineage from early Sotho-Tswana oral records
+        birth_date = 1180.1.1
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    heir = {
+        name = "Malope"
+        monarch_name = "Malope I"
+        dynasty = "Tswana"
+        birth_date = 1205.1.1
+        death_date = 1265.1.1
+        claim = 100
+        adm = 3
+        dip = 4
+        mil = 3
+    }
+    leader = {
+        name = "Highveld Cattle Warden"
+        type = general
+        manuever = 4 # Capable operational mobility across the open highveld plateau and scrub corridors
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: Upgrading to your requested independent Petty Kingdom standard
+    # as the consolidated clans formalize their decentralized state apparatus.
+    # Instantiating line 20 from your master reference matrix:
+    add_government_reform = tribal_kingdom
+    set_government_rank = 6 # Petty Kingdom Tier
+
+    historical_rival = AMK # Amkoe / Persistent coastal and border territorial friction
+    historical_friend = ZIM # Mutapa / Core regional political and trade alliance network preserved
+
+    monarch = {
+        name = "Mokgatle"
+        monarch_name = "Mokgatle I"
+        dynasty = "Tswana"
+        birth_date = 1395.1.1
+        adm = 4 # Shrewd administrative chieftain who expanded regional trade and livestock courts
+        dip = 3
+        mil = 4 # Hardened commander securing regional hegemony over local nomadic leagues
+    }
+    heir = {
+        name = "Kgaswane"
+        monarch_name = "Kgaswane I"
+        dynasty = "Tswana"
+        birth_date = 1422.1.1
+        death_date = 1480.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

@@ -1,0 +1,42 @@
+#8029 - Pontarlier
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pontarlier"
+is_city = yes
+
+#Province Culture
+culture = burgundian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = apiculture
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FCM
+controller = FCM
+add_core = FCM
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+    owner = BUR
+    controller = BUR
+    add_core = BUR
+}

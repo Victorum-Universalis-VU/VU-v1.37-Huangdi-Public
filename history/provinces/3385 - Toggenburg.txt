@@ -1,0 +1,44 @@
+#3385 - Toggenburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Toggenburg"
+is_city = yes
+
+#Province Culture
+culture = swiss
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cheese   #Goat's cheese - SF 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ST6
+controller = ST6
+add_core = ST6
+
+#Claimants
+add_claim = ZUR
+add_claim = SW1
+add_claim = SHM #Don't question it - Don
+add_core = TU6
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 4
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { controller = ZUR } #Toggenburg is currently in a war vs Zurich.

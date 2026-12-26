@@ -1,0 +1,41 @@
+#7894 - Arles
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Arles"
+is_city = yes
+
+#Province Culture
+culture = aquitaine
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = salt			#Per Niki, the area has large salt pans... good enough. Nice rich good for the important city.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRO
+controller = PRO
+add_core = PRO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = rhone_estuary_modifier
+	duration = -1
+}

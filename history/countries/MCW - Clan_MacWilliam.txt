@@ -1,0 +1,40 @@
+#MCW - Clan MacWilliam
+# The Meic Uilleim: descendants of William fitz Duncan, grandson of King Duncan II.
+# For three generations they pressed the senior claim to the Scottish throne against the
+# House of Dunkeld, rising again and again out of Moray and Ross. In 1215, within months
+# of Alexander II's coronation, Domhnall Ban mac Uilleim crossed from the Hebrides with
+# Cinaed MacHeth and the son of an Irish king, and raised the north one last time.
+government = monarchy
+add_government_reform = vu_unlocked_eue_county_reform
+government_rank = 4
+primary_culture = celtic_highland_scottish_culture
+add_accepted_culture = gallgaidheil
+religion = catholic
+technology_group = english_tech_group
+unit_type = western
+capital = 3453 #Moray
+
+#History by DM
+1215.1.1 = {
+    historical_rival = SCO # The House of Dunkeld - the usurpers of our grandfather's crown
+    historical_rival = RS5 # Ferchar mac in t-Sagairt - the king's Gaelic hound
+    historical_friend = MHT # Clan MacHeth - the Moray claimants, our sworn allies in the rising
+
+    monarch = {
+        name = "Domhnall Ban"
+        monarch_name = "Domhnall Ban I"
+        dynasty = "mac Uilleim"
+        birth_date = 1180.1.1
+        adm = 2
+        dip = 3
+        mil = 4 # A hardened raider bred on Hebridean galleys and Irish exile
+    }
+    leader = {
+        name = "Domhnall Ban mac Uilleim"
+        type = general
+        manuever = 4 # Master of the sea-road between Ulster, the Isles and the Ross coast
+        fire = 1
+        shock = 4
+        siege = 1
+    }
+}

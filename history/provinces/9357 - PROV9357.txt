@@ -1,0 +1,26 @@
+# 9357 - PROV9357
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 1947; reverts to Sphinxy's 1444 data below.
+
+owner = CLD
+controller = CLD
+add_core = CLD
+add_core = KRK
+add_core = GNG
+culture = tamil
+religion = hinduism
+capital = ""
+trade_goods = rice
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+
+1444.11.11 = {
+	owner = VIJ
+	controller = VIJ
+	add_core = VIJ
+	remove_core = CLD
+	remove_core = GNG
+	remove_core = KRK
+} # VU revert to 1444 (Sphinxy China)

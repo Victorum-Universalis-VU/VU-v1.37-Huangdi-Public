@@ -1,0 +1,50 @@
+#10434 - Shwesettaw (split from 8679, Sphinxy's VU China Alpha)
+
+#Myede
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Shwesettaw"
+is_city = yes
+
+#Province Culture
+culture = burmese
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+#Default (1215.5.3: the Pagan Empire (Htilominlo) - VU 2026-10-28)
+owner = PGN
+controller = PGN
+add_core = PGN
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	culture = mizo
+	religion = nat_kadaw
+	owner = HWE
+	controller = HWE
+	add_core = HWE
+	remove_core = PGN
+	remove_core = BPR
+}

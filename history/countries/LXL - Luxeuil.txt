@@ -1,0 +1,47 @@
+#LXL - Luxeuil
+government = theocracy
+#technology_group = western
+technology_group = dutch_tech_group
+unit_type = western
+primary_culture = burgundian
+religion = catholic
+capital = 8030
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Sovereign Imperial Abbey of Luxeuil.
+    # ENFORCING EXPLICIT EU4 COMPILER ENGINE SYNTAX:
+    add_government_reform = church_of_france_abbacy_reform
+    government_rank = 1 # Abbacy Tier / Rank 1
+
+    historical_rival = BUR # Burgundy / Encroaching secular ducal powerhouse threat
+    #historical_rival = MS2 # Montbéliard / Competitive neighbouring regional secular marcher lordship
+    historical_friend = HLR # Holy Roman Empire / Core protective imperial legal anchor and shield
+
+    monarch = {
+        name = "Hugues"
+        monarch_name = "Hugh II"
+        dynasty = "de Luxeuil" # Historically calibrated to the active early 13th-century abbatial registries
+        birth_date = 1175.1.1
+        adm = 4 # Shrewd high administrator who expanded the abbey's complex scriptorium works
+        dip = 3
+        mil = 3 # Heavily fortified monastic granaries against local frontier raiding parties
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted as they carry forward seamlessly from 1215.
+    historical_rival = BUR # Burgundy / Continuous intense territorial compression from the Valois-Burgundy expansion
+    historical_friend = HLR # Holy Roman Empire / Core imperial baseline alignment status preserved
+
+    # Active historical Abbot of Luxeuil in November 1444: Jean de Gigny
+    monarch = {
+        name = "Jean"
+        monarch_name = "Jean III"
+        dynasty = "de Gigny" # Historically translated to the active 1444 prelate
+        birth_date = 1398.1.1
+        adm = 4 # Astute domestic manager who successfully defended the abbey's charters and land registers
+        dip = 4 # Shrewd court diplomat active within the complex Burgundian and Franche-Comté circles
+        mil = 2
+    }
+}

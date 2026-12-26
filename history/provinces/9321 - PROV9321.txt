@@ -1,0 +1,27 @@
+# 9321 - PROV9321
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 662; reverts to Sphinxy's 1444 data below.
+
+owner = CDL
+controller = CDL
+add_core = CDL
+culture = bai
+religion = buddhism
+capital = "Huize"
+trade_goods = livestock
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 4
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = indian
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = AOA
+	controller = AOA
+	add_core = AOA
+	culture = yi
+	religion = bimoism
+} # VU revert to 1444 (Sphinxy China)

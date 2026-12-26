@@ -1,0 +1,27 @@
+#WIR - Wiradjuri
+government = native
+primary_culture = gamilaraay
+religion = dreamtime
+technology_group = aboriginal_tech
+capital = 1089
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initialising the independent inland clan council
+    # structure mapped to your specified Lordship (Rank 1) layout standard.
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = native_clan_council_reform
+    government_rank = 1 # Lordship / Clan Council Tier
+
+    historical_rival = ADN # Adnyamathanha / Synced to your active database tag
+    historical_rival = GMI # Gamilaraay / Powerful neighboring eastern woodland tribal competitor
+    historical_friend = KAU # Kaurna / Strategic southern trading and kinship network link
+
+    monarch = {
+        name = "Native Council"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}

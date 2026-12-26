@@ -1,0 +1,139 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - CONTESTED HOLY SITE COUNTRY MODIFIERS
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+# Applied/removed by the province_triggered_modifiers in
+# vu_holy_sites.txt via on_activation / on_deactivation.
+# Values are deliberately modest and historically themed.
+#==========================================================
+
+#----------------------------------------------------------
+# ISLAMIC SITES — Muslim holder bonuses
+#----------------------------------------------------------
+
+# Mecca — the supreme pilgrimage, the Haramayn
+vu_holy_mecca = {
+	prestige = 1
+	tolerance_own = 1
+	global_missionary_strength = 0.01
+	# picture: VU Islamic holy-site icon pending — do NOT use ME art
+}
+
+# Medina — the Prophet's city, seat of early scholarship
+vu_holy_medina = {
+	prestige = 0.5
+	tolerance_own = 1
+	advisor_cost = -0.05
+	# picture: VU Islamic holy-site icon pending — do NOT use ME art
+}
+
+# Damascus — Umayyad grandeur and caravan trade
+vu_holy_damascus = {
+	prestige = 0.5
+	trade_efficiency = 0.05
+	# picture: VU Islamic holy-site icon pending — do NOT use ME art
+}
+
+# Baghdad — the House of Wisdom, the Abbasid intellect
+vu_holy_baghdad = {
+	advisor_pool = 1
+	idea_cost = -0.05
+	# picture: VU Islamic holy-site icon pending — do NOT use ME art
+}
+
+# Cairo — al-Azhar and the Nile entrepôt
+vu_holy_cairo = {
+	advisor_pool = 1
+	trade_efficiency = 0.05
+	# picture: VU Islamic holy-site icon pending — do NOT use ME art
+}
+
+# Kairouan — the gateway of Islam into the Maghreb
+vu_holy_kairouan = {
+	tolerance_own = 1
+	global_missionary_strength = 0.02
+	# picture: VU Islamic holy-site icon pending — do NOT use ME art
+}
+
+# Samarra — the Abbasid garrison-capital
+vu_holy_samarra = {
+	land_morale = 0.05
+	# picture: VU Islamic holy-site icon pending — do NOT use ME art
+}
+
+# Jerusalem (Islamic claim) — the third holiest, al-Aqsa
+vu_holy_jerusalem_islam = {
+	prestige = 1
+	tolerance_own = 1
+	global_missionary_strength = 0.01
+	# picture: VU Islamic holy-site icon pending — do NOT use ME art
+}
+
+# Córdoba (Islamic claim) — the Western Caliphate, convivencia
+vu_holy_cordoba_islam = {
+	development_cost = -0.05
+	tolerance_heathen = 1
+	# picture: VU Islamic holy-site icon pending — do NOT use ME art
+}
+
+#----------------------------------------------------------
+# CHRISTIAN SITES — Christian holder bonuses
+#----------------------------------------------------------
+
+# Jerusalem (Christian claim) — the Holy Sepulchre, crusading zeal
+vu_holy_jerusalem_christ = {
+	prestige = 1
+	papal_influence = 1
+	land_morale = 0.05
+	picture = "modifier_center_of_reformation"
+}
+
+# Constantinople — the Second Rome, the Hagia Sophia
+vu_holy_constantinople_christ = {
+	prestige = 1
+	tolerance_own = 1
+	trade_efficiency = 0.05
+	picture = "modifier_center_of_reformation"
+}
+
+# Rome — the See of Saint Peter
+vu_holy_rome_catholic = {
+	papal_influence = 2
+	prestige = 1
+	picture = "modifier_center_of_reformation"
+}
+
+# Santiago de Compostela — the crusading pilgrimage of the Reconquista
+vu_holy_santiago_catholic = {
+	land_morale = 0.05
+	global_missionary_strength = 0.02
+	picture = "modifier_center_of_reformation"
+}
+
+# Córdoba (Christian claim) — the jewel of the Reconquista
+vu_holy_cordoba_christ = {
+	prestige = 1
+	core_creation = -0.1
+	picture = "modifier_center_of_reformation"
+}
+
+#----------------------------------------------------------
+# USURPER MALUSES — wrong faith holds a contested site
+# These paint a target; the CB / fervor / coalition layer
+# (Chunks C & D) keys off the flags set on_activation.
+#----------------------------------------------------------
+
+# A non-Muslim power holding an Islamic holy city
+vu_islamic_site_usurper = {
+	global_unrest = 2
+	tolerance_own = -1
+	picture = "modifier_revolt_risk_in_province"
+}
+
+# A Muslim power holding a Christian holy city
+vu_christian_site_usurper = {
+	global_unrest = 2
+	tolerance_heretic = -1
+	tolerance_heathen = -1
+	picture = "modifier_revolt_risk_in_province"
+}

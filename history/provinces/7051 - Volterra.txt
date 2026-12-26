@@ -1,0 +1,52 @@
+#7051 - Volterra
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Volterra"
+is_city = yes
+
+#Province Culture
+culture = tuscan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = pottery			#Changed to pottery (by San Felipe). Famous alum mines also located here. Nikicaga recommends stone trade good for Alabaster as well as alum.
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VLR
+controller = VLR
+add_core = VLR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1291.5.24 = { #VictorumUniversalis batch edit shortcut first performance start begins
+	owner = LAN
+	controller = LAN
+	add_core = LAN
+}
+1291.5.26 = { #VictorumUniversalis batch edit shortcut first performance start ends
+	owner = VLR
+	controller = VLR
+	remove_core = LAN
+}

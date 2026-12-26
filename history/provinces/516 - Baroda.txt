@@ -1,0 +1,33 @@
+#516 - Baroda (Baroda)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Baroda"
+is_city = yes
+
+#Province Culture
+culture = bhili
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = dyes
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GUJ
+controller = GUJ
+add_core = GUJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 2

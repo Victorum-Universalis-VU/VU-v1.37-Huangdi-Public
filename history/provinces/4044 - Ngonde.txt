@@ -1,0 +1,35 @@
+#4044 - Ngonde
+
+#Ngonde
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Chilumba"
+is_city = yes
+
+#Province Culture
+culture = nyasa
+
+#Province Religion
+religion = chiuta #Fetishism
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = TBK
+controller = TBK
+add_core = TBK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 4 
+base_production = 4

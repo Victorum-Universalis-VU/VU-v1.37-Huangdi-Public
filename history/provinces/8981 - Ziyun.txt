@@ -1,0 +1,32 @@
+# 8981 - Ziyun
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 674; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+add_core = CDL
+add_core = CYI
+culture = yi
+religion = animism
+capital = "Ziyun"
+trade_goods = zinc
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = ZIY
+	controller = ZIY
+	add_core = ZIY
+	add_core = CMI
+	remove_core = CDL
+	remove_core = CYI
+	remove_core = SNG
+	culture = miao
+	religion = wuism
+} # VU revert to 1444 (Sphinxy China)

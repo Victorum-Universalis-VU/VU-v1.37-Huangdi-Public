@@ -1,0 +1,51 @@
+#A9T - Antioch
+government = monarchy
+primary_culture = cosmopolitan_french
+religion = catholic
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+capital = 2313 #Antioch
+national_focus = DIP
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Antioch stands as a preeminent Crusader State.
+    # It functions as a sovereign Principality, matching your master sheet standard.
+    # Instantiating the Independent Crusader State reform tier:
+    add_government_reform = vu_unlocked_christian_crusader_principality_reform
+    government_rank = 7 #Principality - the Principality of Antioch
+
+    historical_rival = A1P # Aleppo / Wealthy, immediate neighboring Ayyubid Emirate competitor
+    historical_rival = T3P # County of Tripoli / Synced to your active database tag
+    historical_friend = KOJ # Kingdom of Jerusalem / Core Crusader crown ally and spiritual brother-state
+
+    monarch = {
+        name = "Bohemond"
+        monarch_name = "Bohemond IV"
+        dynasty = "of Antioch"
+        birth_date = 1172.1.1
+        adm = 4
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Bohemond"
+        monarch_name = "Bohemond V"
+        dynasty = "of Antioch"
+        birth_date = 1199.1.1
+        death_date = 1252.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Bohemond the One-Eyed"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4
+        siege = 3
+    }
+}

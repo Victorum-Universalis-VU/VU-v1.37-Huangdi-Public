@@ -1,0 +1,33 @@
+#7596 - Legau
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Legau"
+is_city = yes
+
+#Province Culture
+culture = bavarian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth	#fustians
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ST6
+controller = ST6
+add_core = ST6
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 2

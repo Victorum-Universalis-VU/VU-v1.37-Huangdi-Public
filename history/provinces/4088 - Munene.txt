@@ -1,0 +1,36 @@
+#4088 - Munene
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mai Munene"
+is_city = yes
+
+#Province Culture
+culture = kuba
+
+#Province Religion
+religion = kabezya_mpungu #Fetishism
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KUB
+controller = KUB
+add_core = KUB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 4
+
+#Commerce
+center_of_trade = 1

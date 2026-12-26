@@ -1,0 +1,5028 @@
+# Forward declaring all subject types so they can refer to each other in triggers etc. By Altan
+
+#########################################################################################
+# WHY SOME TYPES END IN _1 / _2 / _3  (VU 2026-10-15, Modus)                            #
+#                                                                                       #
+# The Table of Ranks needs ONE subject type per rung. A type listed in two rank         #
+# triggers (is_vu_ToR_<rank>_subject_type) gives an ambiguous rank, so its government   #
+# name and its rein-in step become unreliable. These Celtic types were each used at     #
+# more than one rung, so each was split into numbered copies, ONE PER RUNG:             #
+#                                                                                       #
+#   vu_cornish_cenedl_1       Lordship (1)      vu_cornish_cenedl_2       Barony (2)    #
+#   vu_welsh_high_clan_1      Barony (2)        vu_welsh_high_clan_2      Viscounty (3) #
+#   vu_highland_mormaerachd_1 Viscounty (3)     vu_highland_mormaerachd_2 Earldom (4)   #
+#   vu_galician_reyno_1       Principality (7)  vu_galician_reyno_2       Kingdom (8)   #
+#   vu_breton_dugelezh_1 Duchy (6)  _2 Principality (7)  _3 Kingdom (8)                 #
+#                                                                                       #
+# The copies are IDENTICAL in game: same body, same sprite (no new art), and the same   #
+# loc text (VU_CEL_l_english.yml) - only the rung differs. A historical mormaer is an   #
+# earl, so history/events that CREATE a Mormaerachd use _2.                             #
+#                                                                                       #
+# If you add a rung or a new Celtic type: never reuse one type at two ranks - add a     #
+# numbered copy, and update ALL of: the forward declaration below, the definition,      #
+# the matching vu_create_ToR_<rank> effect, the rank trigger, the loc keys (name,       #
+# _title, _long_desc) and every is_subject_of_type list that names the type.            #
+# Also: Celtic reforms have no fixed_rank, so their create branches must set            #
+# set_government_rank explicitly, or rein-in can never move the subject up.             #
+#########################################################################################
+
+#BRETON SUBJECTS
+vu_breton_seigneurie = {}
+vu_breton_baroniezh = {}
+vu_breton_vicompte = {}
+vu_breton_comptes = {}
+vu_breton_estates = {}
+vu_breton_dugelezh_1 = {}
+vu_breton_dugelezh_2 = {}
+vu_breton_dugelezh_3 = {}
+#CORNISH SUBJECTS
+vu_cornish_cenedl_1 = {}
+vu_cornish_cenedl_2 = {}
+vu_cornish_plw = {}
+vu_cornish_plou = {}
+vu_cornish_mach = {}
+vu_cornish_kernow = {}
+vu_cornish_pow = {}
+#GALICIAN SUBJECTS
+vu_galician_solar = {}
+vu_galician_pazo = {}
+vu_galician_alfoces = {}
+vu_galician_comes = {}
+vu_galician_concejos = {}
+vu_galician_honorias = {}
+vu_galician_reyno_1 = {}
+vu_galician_reyno_2 = {}
+#HIGHLAND SCOTTISH SUBJECTS
+vu_highland_clann = {}
+vu_highland_toiseachd = {}
+vu_highland_mormaerachd_1 = {}
+vu_highland_mormaerachd_2 = {}
+vu_highland_mor_mormaerachd = {}
+vu_highland_rioghachd_bhig = {}
+vu_highland_ard_rioghachd = {}
+vu_highland_rioghachd = {}
+#IRISH SUBJECTS
+vu_irish_tuath = {}
+vu_irish_mor_tuath = {}
+vu_irish_tricha_cet = {}
+vu_irish_cuige = {}
+vu_irish_forbhais = {}
+vu_irish_ri_tuaithe = {}
+vu_irish_ri_ruirech = {}
+vu_irish_ard_ri = {}
+#LOWLAND SCOTTISH SUBJECTS
+vu_lowland_lairdship = {}
+vu_lowland_barony = {}
+vu_lowland_sheriffdom = {}
+vu_lowland_earldom = {}
+vu_lowland_marcher_lordship = {}
+vu_lowland_mormaerdom = {}
+vu_lowland_high_mormaerdom = {}
+vu_lowland_kingdom = {}
+#WELSH SUBJECTS
+vu_welsh_clan = {}
+vu_welsh_high_clan_1 = {}
+vu_welsh_high_clan_2 = {}
+vu_welsh_arglwyddiaeth = {}
+vu_welsh_marcher_lordship = {}
+vu_welsh_petty_kingdom = {}
+vu_welsh_principality = {}
+vu_welsh_kingdom = {}
+
+#############################################################################################
+
+vu_breton_seigneurie = {
+    # Breton Seigneurie Tier 1 (Lordship)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_breton_seigneurie
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_breton_seigneurie
+    diplomacy_subject_sprite  = GFX_diplomacy_am_breton_seigneurie
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Added global rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 40
+    base_liberty_desire = 5
+    liberty_desire_development_ratio = 0.10
+
+    pays_overlord = 0.15
+    forcelimit_to_overlord = 0.0333
+    manpower_to_overlord = 0.0333
+    sailors_to_overlord = 0.10
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_lordship_overlord
+    }
+    overlord_opinion_modifier = is_lordship
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_lordship_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_lordship
+
+
+}
+
+vu_breton_baroniezh = {
+    # Breton Baroniezh Tier 2 (Barony)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_breton_baroniezh
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_breton_baroniezh
+    diplomacy_subject_sprite  = GFX_diplomacy_am_breton_baroniezh
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+
+    # Added global rules
+    gets_help_with_rebels = yes
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 45
+    base_liberty_desire = 10
+
+    pays_overlord = 0.20
+    forcelimit_to_overlord = 0.04
+    manpower_to_overlord = 0.04
+    sailors_to_overlord = 0.12
+
+    relative_power_class = 2
+    diplomacy_view_class = 2
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_baronial_overlord
+    }
+    overlord_opinion_modifier = is_barony
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_baronial_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_barony
+
+
+}
+
+vu_breton_vicompte = {
+    # Breton Vicompte Tier 3 (Viscounty)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_breton_vicompte
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_breton_vicompte
+    diplomacy_subject_sprite  = GFX_diplomacy_am_breton_vicompte
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Added global rules
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 50
+    base_liberty_desire = 12
+
+    pays_overlord = 0.22
+    forcelimit_to_overlord = 0.0467
+    manpower_to_overlord = 0.0467
+    sailors_to_overlord = 0.14
+
+    relative_power_class = 3
+    diplomacy_view_class = 3
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_viscounty_overlord
+    }
+    overlord_opinion_modifier = is_viscounty
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_viscounty_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_viscounty
+
+
+}
+
+vu_breton_comptes = {
+    # Breton Comptes Tier 4 (County)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_breton_comptes
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_breton_comptes
+    diplomacy_subject_sprite  = GFX_diplomacy_am_breton_comptes
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Added global rules
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 55
+    base_liberty_desire = 15
+
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0533
+    manpower_to_overlord = 0.0533
+    sailors_to_overlord = 0.16
+
+    relative_power_class = 4
+    diplomacy_view_class = 4
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_county_overlord
+    }
+    overlord_opinion_modifier = is_county
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_county_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_county
+
+
+}
+
+vu_breton_estates = {
+    # Breton Estates Tier 5 (The Nine Principal Magnates or "Neuf Baronnies")
+    # This is the Breton march-tier
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_breton_estates
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_breton_estates
+    diplomacy_subject_sprite  = GFX_diplomacy_am_breton_estates
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Added global rules
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 60
+    base_liberty_desire = 20
+
+    pays_overlord = 0.30
+    forcelimit_to_overlord = 0.06
+    manpower_to_overlord = 0.06
+    sailors_to_overlord = 0.18
+
+    relative_power_class = 5
+    diplomacy_view_class = 5
+
+	#March behaviour
+    is_march = yes
+
+    scutage = yes
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = no
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_marquisate #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_marquisate_overlord
+    }
+    overlord_opinion_modifier = is_marquisate
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_marquisate_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_marquisate
+
+
+}
+
+vu_breton_dugelezh_1 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Breton Dugelezh Tier 6-8 (Duchy of Brittany)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_breton_dugelezh
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_breton_dugelezh
+    diplomacy_subject_sprite  = GFX_diplomacy_am_breton_dugelezh
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Added global rules
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 70
+    base_liberty_desire = 30
+
+    pays_overlord = 0.40
+    forcelimit_to_overlord = 0.0733
+    manpower_to_overlord = 0.0733
+    sailors_to_overlord = 0.22
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_duchy #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_duchy_overlord
+    }
+    overlord_opinion_modifier = is_duchy
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_duchy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_duchy
+
+
+}
+
+vu_breton_dugelezh_2 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Breton Dugelezh Tier 6-8 (Duchy of Brittany)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_breton_dugelezh
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_breton_dugelezh
+    diplomacy_subject_sprite  = GFX_diplomacy_am_breton_dugelezh
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Added global rules
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 70
+    base_liberty_desire = 30
+
+    pays_overlord = 0.40
+    forcelimit_to_overlord = 0.0733
+    manpower_to_overlord = 0.0733
+    sailors_to_overlord = 0.22
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_duchy #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_duchy_overlord
+    }
+    overlord_opinion_modifier = is_duchy
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_duchy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_duchy
+
+
+}
+
+vu_breton_dugelezh_3 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Breton Dugelezh Tier 6-8 (Duchy of Brittany)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_breton_dugelezh
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_breton_dugelezh
+    diplomacy_subject_sprite  = GFX_diplomacy_am_breton_dugelezh
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Added global rules
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 70
+    base_liberty_desire = 30
+
+    pays_overlord = 0.40
+    forcelimit_to_overlord = 0.0733
+    manpower_to_overlord = 0.0733
+    sailors_to_overlord = 0.22
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_duchy #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_duchy_overlord
+    }
+    overlord_opinion_modifier = is_duchy
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_duchy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_duchy
+
+
+}
+
+#############################################################################################
+
+vu_cornish_cenedl_1 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Cornish Cenedl Tier 1-2 (Lordship / Kin-Group)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_cornish_cenedl
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_cornish_cenedl
+    diplomacy_subject_sprite  = GFX_diplomacy_am_cornish_cenedl
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 40
+    base_liberty_desire = 5
+    liberty_desire_development_ratio = 0.10
+
+    pays_overlord = 0.15
+    forcelimit_to_overlord = 0.0333
+    manpower_to_overlord = 0.0333
+    sailors_to_overlord = 0.10
+
+    relative_power_class = 2
+    diplomacy_view_class = 2
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_lordship_overlord
+    }
+    overlord_opinion_modifier = is_lordship
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_lordship_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_lordship
+
+
+}
+
+vu_cornish_cenedl_2 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Cornish Cenedl Tier 1-2 (Lordship / Kin-Group)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_cornish_cenedl
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_cornish_cenedl
+    diplomacy_subject_sprite  = GFX_diplomacy_am_cornish_cenedl
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 40
+    base_liberty_desire = 5
+    liberty_desire_development_ratio = 0.10
+
+    pays_overlord = 0.15
+    forcelimit_to_overlord = 0.0333
+    manpower_to_overlord = 0.0333
+    sailors_to_overlord = 0.10
+
+    relative_power_class = 2
+    diplomacy_view_class = 2
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_lordship_overlord
+    }
+    overlord_opinion_modifier = is_lordship
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_lordship_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_lordship
+
+
+}
+
+vu_cornish_plw = {
+    # Cornish Plw Tier 3 (Viscounty)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_cornish_plw
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_cornish_plw
+    diplomacy_subject_sprite  = GFX_diplomacy_am_cornish_plw
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 50
+    base_liberty_desire = 12
+
+    pays_overlord = 0.22
+    forcelimit_to_overlord = 0.0467
+    manpower_to_overlord = 0.0467
+    sailors_to_overlord = 0.14
+
+    relative_power_class = 3
+    diplomacy_view_class = 3
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_viscounty_overlord
+    }
+    overlord_opinion_modifier = is_viscounty
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_viscounty_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_viscounty
+
+
+}
+
+vu_cornish_plou = {
+    # Cornish Plou Tier 4 (Earldom)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_cornish_plou
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_cornish_plou
+    diplomacy_subject_sprite  = GFX_diplomacy_am_cornish_plou
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 55
+    base_liberty_desire = 15
+
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0533
+    manpower_to_overlord = 0.0533
+    sailors_to_overlord = 0.16
+
+    relative_power_class = 4
+    diplomacy_view_class = 4
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_county_overlord
+    }
+    overlord_opinion_modifier = is_county
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_county_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_county
+
+
+}
+
+vu_cornish_mach = {
+    # Cornish Mach Tier 5 (Marcher Marquisate ruled by a Machtiern)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_cornish_mach
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_cornish_mach
+    diplomacy_subject_sprite  = GFX_diplomacy_am_cornish_mach
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 60
+    base_liberty_desire = 20
+
+    pays_overlord = 0.30
+    forcelimit_to_overlord = 0.06
+    manpower_to_overlord = 0.06
+    sailors_to_overlord = 0.18
+
+    relative_power_class = 5
+    diplomacy_view_class = 5
+
+	#March behaviour
+    is_march = yes
+
+    scutage = yes
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = no
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_marquisate #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_marquisate_overlord
+    }
+    overlord_opinion_modifier = is_marquisate
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_marquisate_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_marquisate
+
+
+}
+
+vu_cornish_kernow = {
+    # Cornish Kernow Tier 6-7 (Duchy of Cornwall)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_cornish_kernow
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_cornish_kernow
+    diplomacy_subject_sprite  = GFX_diplomacy_am_cornish_kernow
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 65
+    base_liberty_desire = 25
+
+    pays_overlord = 0.35
+    forcelimit_to_overlord = 0.0667
+    manpower_to_overlord = 0.0667
+    sailors_to_overlord = 0.20
+
+    relative_power_class = 7
+    diplomacy_view_class = 7
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_duchy #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_duchy_overlord
+    }
+    overlord_opinion_modifier = is_duchy
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_duchy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_duchy
+
+
+}
+
+vu_cornish_pow = {
+    # Cornish Pow Tier 8 (Kingdom of Cornwall)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_cornish_pow
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_cornish_pow
+    diplomacy_subject_sprite  = GFX_diplomacy_am_cornish_pow
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = yes
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    # No marriages for T8
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 75
+    base_liberty_desire = 30
+
+    pays_overlord = 0.40
+    forcelimit_to_overlord = 0.0733
+    manpower_to_overlord = 0.0733
+    sailors_to_overlord = 0.22
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+
+	#Not a March
+    is_march = no
+
+    scutage = no
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = no
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_kingdom #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_kingdom_overlord
+    }
+    overlord_opinion_modifier = is_kingdom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_kingdom_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier = is_kingdom
+
+
+}
+
+#############################################################################################
+
+vu_galician_solar = {
+    # Galician Solar Tier 1 (Lordship / Manor)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_galician_solar
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_galician_solar
+    diplomacy_subject_sprite  = GFX_diplomacy_am_galician_solar
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 40
+    base_liberty_desire = 5
+    liberty_desire_development_ratio = 0.10
+
+    pays_overlord = 0.15
+    forcelimit_to_overlord = 0.0333
+    manpower_to_overlord = 0.0333
+    sailors_to_overlord = 0.10
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_lordship_overlord
+    }
+    overlord_opinion_modifier = is_lordship
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_lordship_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_lordship
+
+
+}
+
+vu_galician_pazo = {
+    # Galician Pazo Tier 2 (Barony / Fortified Manor House)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_galician_pazo
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_galician_pazo
+    diplomacy_subject_sprite  = GFX_diplomacy_am_galician_pazo
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 45
+    base_liberty_desire = 10
+
+    pays_overlord = 0.20
+    forcelimit_to_overlord = 0.04
+    manpower_to_overlord = 0.04
+    sailors_to_overlord = 0.12
+
+    relative_power_class = 2
+    diplomacy_view_class = 2
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_baronial_overlord
+    }
+    overlord_opinion_modifier = is_barony
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_baronial_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_barony
+
+
+}
+
+vu_galician_alfoces = {
+    # Galician Alfoces Tier 3 (Viscounty / Municipal Farmlands)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_galician_alfoces
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_galician_alfoces
+    diplomacy_subject_sprite  = GFX_diplomacy_am_galician_alfoces
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 50
+    base_liberty_desire = 12
+
+    pays_overlord = 0.22
+    forcelimit_to_overlord = 0.0467
+    manpower_to_overlord = 0.0467
+    sailors_to_overlord = 0.14
+
+    relative_power_class = 3
+    diplomacy_view_class = 3
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_viscounty_overlord
+    }
+    overlord_opinion_modifier = is_viscounty
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_viscounty_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_viscounty
+
+
+}
+
+vu_galician_comes = {
+    # Galician Comes Tier 4 (County)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_galician_comes
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_galician_comes
+    diplomacy_subject_sprite  = GFX_diplomacy_am_galician_comes
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 55
+    base_liberty_desire = 15
+
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0533
+    manpower_to_overlord = 0.0533
+    sailors_to_overlord = 0.16
+
+    relative_power_class = 4
+    diplomacy_view_class = 4
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_county_overlord
+    }
+    overlord_opinion_modifier = is_county
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_county_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_county
+
+
+}
+
+vu_galician_concejos = {
+    # Galician Concejos Tier 5 (Magnates / Councils ruled by Caballeros)
+    # This is the Galician march-tier
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_galician_concejos
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_galician_concejos
+    diplomacy_subject_sprite  = GFX_diplomacy_am_galician_concejos
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 60
+    base_liberty_desire = 20
+
+    pays_overlord = 0.30
+    forcelimit_to_overlord = 0.06
+    manpower_to_overlord = 0.06
+    sailors_to_overlord = 0.18
+
+    relative_power_class = 5
+    diplomacy_view_class = 5
+
+	#March behaviour
+    is_march = yes
+
+    scutage = yes
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = no
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_marquisate #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_marquisate_overlord
+    }
+    overlord_opinion_modifier = is_marquisate
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_marquisate_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_marquisate
+
+
+}
+
+vu_galician_honorias = {
+    # Galician Honorias Tier 6-7 (Duchy / Lords of Galicia)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_galician_honorias
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_galician_honorias
+    diplomacy_subject_sprite  = GFX_diplomacy_am_galician_honorias
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 65
+    base_liberty_desire = 25
+
+    pays_overlord = 0.35
+    forcelimit_to_overlord = 0.0667
+    manpower_to_overlord = 0.0667
+    sailors_to_overlord = 0.20
+
+    relative_power_class = 7
+    diplomacy_view_class = 7
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_duchy #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_duchy_overlord
+    }
+    overlord_opinion_modifier = is_duchy
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_duchy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_duchy
+
+
+}
+
+vu_galician_reyno_1 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Galician Reyno Tier 8 (Kingdom of Galicia)
+    # Medieval Portuguese-influenced spelling used by Galicians c.1215
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_galician_reyno
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_galician_reyno
+    diplomacy_subject_sprite  = GFX_diplomacy_am_galician_reyno
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules (Dominion tier)
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = yes
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 75
+    base_liberty_desire = 30
+
+    pays_overlord = 0.40
+    forcelimit_to_overlord = 0.0733
+    manpower_to_overlord = 0.0733
+    sailors_to_overlord = 0.22
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+
+    #Not a March
+    is_march = no
+
+    scutage = no
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = no
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_kingdom #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_kingdom_overlord
+    }
+    overlord_opinion_modifier = is_kingdom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_kingdom_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier = is_kingdom
+
+
+}
+
+vu_galician_reyno_2 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Galician Reyno Tier 8 (Kingdom of Galicia)
+    # Medieval Portuguese-influenced spelling used by Galicians c.1215
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_galician_reyno
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_galician_reyno
+    diplomacy_subject_sprite  = GFX_diplomacy_am_galician_reyno
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules (Dominion tier)
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = yes
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 75
+    base_liberty_desire = 30
+
+    pays_overlord = 0.40
+    forcelimit_to_overlord = 0.0733
+    manpower_to_overlord = 0.0733
+    sailors_to_overlord = 0.22
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+
+    #Not a March
+    is_march = no
+
+    scutage = no
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = no
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_kingdom #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_kingdom_overlord
+    }
+    overlord_opinion_modifier = is_kingdom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_kingdom_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier = is_kingdom
+
+
+}
+
+#############################################################################################
+
+vu_highland_clann = {
+    # Highland Clann Tier 1 (Clan)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_highland_clann
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_highland_clann
+    diplomacy_subject_sprite  = GFX_diplomacy_am_highland_clann
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 40
+    base_liberty_desire = 5
+    liberty_desire_development_ratio = 0.10
+
+    pays_overlord = 0.15
+    forcelimit_to_overlord = 0.0333
+    manpower_to_overlord = 0.0333
+    sailors_to_overlord = 0.10
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+    military_focus = 1
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_lordship_overlord
+    }
+    overlord_opinion_modifier = is_lordship
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_lordship_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_lordship
+
+
+}
+
+vu_highland_toiseachd = {
+    # Highland Toiseachd Tier 2 (Barony)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_highland_toiseachd
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_highland_toiseachd
+    diplomacy_subject_sprite  = GFX_diplomacy_am_highland_toiseachd
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 50
+    base_liberty_desire = 10
+    liberty_desire_development_ratio = 0.12
+
+    pays_overlord = 0.20
+    forcelimit_to_overlord = 0.04
+    manpower_to_overlord = 0.04
+    sailors_to_overlord = 0.12
+
+    relative_power_class = 2
+    diplomacy_view_class = 2
+    military_focus = 1
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_baronial_overlord
+    }
+    overlord_opinion_modifier = is_barony
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_baronial_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_barony
+
+
+}
+
+vu_highland_mormaerachd_1 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Highland Mormaerachd Tier 3-4 (Viscounty / Earldom)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_highland_mormaerachd
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_highland_mormaerachd
+    diplomacy_subject_sprite  = GFX_diplomacy_am_highland_mormaerachd
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 55
+    base_liberty_desire = 15
+    liberty_desire_development_ratio = 0.14
+
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0467
+    manpower_to_overlord = 0.0467
+    sailors_to_overlord = 0.14
+
+    relative_power_class = 3
+    diplomacy_view_class = 3
+    military_focus = 1
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_viscounty_overlord
+    }
+    overlord_opinion_modifier = is_viscounty
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_viscounty_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_viscounty
+
+
+}
+
+vu_highland_mormaerachd_2 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Highland Mormaerachd Tier 3-4 (Viscounty / Earldom)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_highland_mormaerachd
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_highland_mormaerachd
+    diplomacy_subject_sprite  = GFX_diplomacy_am_highland_mormaerachd
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 55
+    base_liberty_desire = 15
+    liberty_desire_development_ratio = 0.14
+
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0467
+    manpower_to_overlord = 0.0467
+    sailors_to_overlord = 0.14
+
+    relative_power_class = 3
+    diplomacy_view_class = 3
+    military_focus = 1
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_viscounty_overlord
+    }
+    overlord_opinion_modifier = is_viscounty
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_viscounty_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_viscounty
+
+
+}
+
+vu_highland_mor_mormaerachd = {
+    # Highland Mor Mormaerachd Tier 5 (March-like)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_highland_mor_mormaerachd
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_highland_mor_mormaerachd
+    diplomacy_subject_sprite  = GFX_diplomacy_am_highland_mor_mormaerachd
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 60
+    base_liberty_desire = 20
+    liberty_desire_development_ratio = 0.16
+
+    pays_overlord = 0.30
+    forcelimit_to_overlord = 0.0533
+    manpower_to_overlord = 0.0533
+    sailors_to_overlord = 0.16
+
+    relative_power_class = 5
+    diplomacy_view_class = 5
+    military_focus = 2
+
+	#March behaviour
+    is_march = yes
+
+    scutage = yes
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = no
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_marquisate #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_marquisate_overlord
+    }
+    overlord_opinion_modifier = is_marquisate
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_marquisate_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_marquisate
+
+
+}
+
+vu_highland_rioghachd_bhig = {
+    # Highland Rioghachd Bhig Tier 6 (Little Kingdom)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_highland_rioghachd_bhig
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_highland_rioghachd_bhig
+    diplomacy_subject_sprite  = GFX_diplomacy_am_highland_rioghachd_bhig
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 65
+    base_liberty_desire = 25
+    liberty_desire_development_ratio = 0.18
+
+    pays_overlord = 0.32
+    forcelimit_to_overlord = 0.06
+    manpower_to_overlord = 0.06
+    sailors_to_overlord = 0.18
+
+    relative_power_class = 6
+    diplomacy_view_class = 6
+    military_focus = 2
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_duchy #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_duchy_overlord
+    }
+    overlord_opinion_modifier = is_duchy
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_duchy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_duchy
+
+
+}
+
+vu_highland_ard_rioghachd = {
+    # Highland Ard-Rioghachd Tier 7 (Overkingdom / Dominion)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_highland_ard_rioghachd
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_highland_ard_rioghachd
+    diplomacy_subject_sprite  = GFX_diplomacy_am_highland_ard_rioghachd
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules (Dominion tier)
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = yes
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 70
+    base_liberty_desire = 30
+    liberty_desire_development_ratio = 0.20
+
+    pays_overlord = 0.35
+    forcelimit_to_overlord = 0.0667
+    manpower_to_overlord = 0.0667
+    sailors_to_overlord = 0.20
+
+    relative_power_class = 7
+    diplomacy_view_class = 7
+    military_focus = 3
+
+	#Not a March
+    is_march = no
+
+    scutage = no
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = no
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_principality
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_principality_overlord
+    }
+    overlord_opinion_modifier = is_principality
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_principality_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_principality
+
+
+}
+
+vu_highland_rioghachd = {
+    # Highland Rioghachd Tier 8 (Kingdom)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_highland_rioghachd
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_highland_rioghachd
+    diplomacy_subject_sprite  = GFX_diplomacy_am_highland_rioghachd
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules (Dominion tier)
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = yes
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 75
+    base_liberty_desire = 30
+    liberty_desire_development_ratio = 0.22
+
+    pays_overlord = 0.38
+    forcelimit_to_overlord = 0.0733
+    manpower_to_overlord = 0.0733
+    sailors_to_overlord = 0.22
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+    military_focus = 3
+
+    #Not a March
+    is_march = no
+
+    scutage = no
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = no
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_kingdom #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_kingdom_overlord
+    }
+    overlord_opinion_modifier = is_kingdom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_kingdom_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier = is_kingdom
+
+
+}
+
+#############################################################################################
+
+vu_lowland_lairdship = {
+    # Lowland Lairdship Tier 1 (Lordship)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_lowland_lairdship
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_lowland_lairdship
+    diplomacy_subject_sprite  = GFX_diplomacy_am_lowland_lairdship
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 40
+    base_liberty_desire = 5
+    liberty_desire_development_ratio = 0.10
+
+    pays_overlord = 0.15
+    forcelimit_to_overlord = 0.0333
+    manpower_to_overlord = 0.0333
+    sailors_to_overlord = 0.10
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+	#Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_lordship_overlord
+    }
+    overlord_opinion_modifier = is_lordship
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_lordship_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_lordship
+
+
+}
+
+vu_lowland_barony = {
+    # Lowland Barony Tier 2 (Barony)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_lowland_barony
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_lowland_barony
+    diplomacy_subject_sprite  = GFX_diplomacy_am_lowland_barony
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 45
+    base_liberty_desire = 10
+    liberty_desire_development_ratio = 0.12
+
+    pays_overlord = 0.20
+    forcelimit_to_overlord = 0.04
+    manpower_to_overlord = 0.04
+    sailors_to_overlord = 0.12
+
+    relative_power_class = 2
+    diplomacy_view_class = 2
+
+	#Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_baronial_overlord
+    }
+    overlord_opinion_modifier = is_barony
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_baronial_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_barony
+
+
+}
+
+vu_lowland_sheriffdom = {
+    # Lowland Sheriffdom Tier 3 (Viscounty)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_lowland_sheriffdom
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_lowland_sheriffdom
+    diplomacy_subject_sprite  = GFX_diplomacy_am_lowland_sheriffdom
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 50
+    base_liberty_desire = 12
+    liberty_desire_development_ratio = 0.14
+
+    pays_overlord = 0.22
+    forcelimit_to_overlord = 0.0467
+    manpower_to_overlord = 0.0467
+    sailors_to_overlord = 0.14
+
+    relative_power_class = 3
+    diplomacy_view_class = 3
+
+	#Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_viscounty_overlord
+    }
+    overlord_opinion_modifier = is_viscounty
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_viscounty_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_viscounty
+
+
+}
+
+vu_lowland_earldom = {
+    # Lowland Earldom Tier 4 (County / Earldom)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_lowland_earldom
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_lowland_earldom
+    diplomacy_subject_sprite  = GFX_diplomacy_am_lowland_earldom
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 55
+    base_liberty_desire = 15
+    liberty_desire_development_ratio = 0.16
+
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0533
+    manpower_to_overlord = 0.0533
+    sailors_to_overlord = 0.16
+
+    relative_power_class = 4
+    diplomacy_view_class = 4
+
+	#Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_earldom_overlord
+    }
+    overlord_opinion_modifier = is_earldom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_earldom_subject
+    }
+    modifier_subject = {
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_earldom
+
+
+}
+
+vu_lowland_marcher_lordship = {
+    # Lowland Marcher Lordship Tier 5 (March)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_lowland_marcher_lordship
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_lowland_marcher_lordship
+    diplomacy_subject_sprite  = GFX_diplomacy_am_lowland_marcher_lordship
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 60
+    base_liberty_desire = 20
+    liberty_desire_development_ratio = 0.18
+
+    pays_overlord = 0.30
+    forcelimit_to_overlord = 0.06
+    manpower_to_overlord = 0.06
+    sailors_to_overlord = 0.18
+
+    relative_power_class = 5
+    diplomacy_view_class = 5
+
+	#March behaviour
+    is_march = yes
+
+    scutage = yes
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = no
+    seize_court_resources = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_marquisate #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_marquisate_overlord
+    }
+    overlord_opinion_modifier = is_marquisate
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_marquisate_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_marquisate
+
+
+}
+
+vu_lowland_mormaerdom = {
+    # Lowland Mormaerdom Tier 6 (Duchy)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_lowland_mormaerdom
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_lowland_mormaerdom
+    diplomacy_subject_sprite  = GFX_diplomacy_am_lowland_mormaerdom
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 65
+    base_liberty_desire = 25
+    liberty_desire_development_ratio = 0.20
+
+    pays_overlord = 0.32
+    forcelimit_to_overlord = 0.0667
+    manpower_to_overlord = 0.0667
+    sailors_to_overlord = 0.20
+
+    relative_power_class = 6
+    diplomacy_view_class = 6
+
+	#Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_duchy #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_duchy_overlord
+    }
+    overlord_opinion_modifier = is_duchy
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_duchy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_duchy
+
+
+}
+
+vu_lowland_high_mormaerdom = {
+    # Lowland High Mormaerdom Tier 7 (Principality)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_lowland_high_mormaerdom
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_lowland_high_mormaerdom
+    diplomacy_subject_sprite  = GFX_diplomacy_am_lowland_high_mormaerdom
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 70
+    base_liberty_desire = 30
+    liberty_desire_development_ratio = 0.22
+
+    pays_overlord = 0.38
+    forcelimit_to_overlord = 0.0733
+    manpower_to_overlord = 0.0733
+    sailors_to_overlord = 0.22
+
+    relative_power_class = 7
+    diplomacy_view_class = 7
+
+	#Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_principality
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_principality_overlord
+    }
+    overlord_opinion_modifier = is_principality
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_principality_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_principality
+
+
+}
+
+vu_lowland_kingdom = {
+    # Lowland Kingdom Tier 8 (Kingdom)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_lowland_kingdom
+    diplomacy_overlord_sprite = GFX_diplomacy_lead_lowland_kingdom
+    diplomacy_subject_sprite  = GFX_diplomacy_am_lowland_kingdom
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Dominion-tier systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = yes
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 75
+    base_liberty_desire = 35
+    liberty_desire_development_ratio = 0.24
+
+    pays_overlord = 0.42
+    forcelimit_to_overlord = 0.08
+    manpower_to_overlord = 0.08
+    sailors_to_overlord = 0.24
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+
+	#Not March
+    is_march = no
+
+    scutage = no
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = no
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+    conscript_general = no
+
+    modifier_subject = clear
+    modifier_subject = {
+    }
+
+    #CB's
+    restoration_cb = cb_disloyal_kingdom #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_kingdom_overlord
+    }
+    overlord_opinion_modifier = is_kingdom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_kingdom_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier = is_kingdom
+
+
+}
+
+#############################################################################################
+
+vu_irish_tuath = {
+    # Irish Tuath Tier 1 (Tribal Territory / Local Kin-Group)
+
+    copy_from = default
+
+    sprite = GFX_icon_irish_clan
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_irish_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_irish_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+    extend_trading_range = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 40
+    base_liberty_desire = 5
+    liberty_desire_development_ratio = 0.10
+
+    pays_overlord = 0.15
+    forcelimit_to_overlord = 0.0333
+    manpower_to_overlord = 0.0333
+    sailors_to_overlord = 0.10
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+
+    #Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_lordship_overlord
+    }
+    overlord_opinion_modifier = is_lordship
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_lordship_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_lordship
+
+
+}
+
+vu_irish_mor_tuath = {
+    # Irish Mor-Tuath Tier 2 (Great Tribal Federation)
+
+    copy_from = default
+
+    sprite = GFX_icon_irish_high_clan
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_irish_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_irish_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 45
+    base_liberty_desire = 10
+
+    pays_overlord = 0.20
+    forcelimit_to_overlord = 0.04
+    manpower_to_overlord = 0.04
+    sailors_to_overlord = 0.12
+
+    relative_power_class = 2
+    diplomacy_view_class = 2
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_baronial_overlord
+    }
+    overlord_opinion_modifier = is_barony
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_baronial_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_barony
+
+
+}
+
+vu_irish_tricha_cet = {
+    # Irish Tricha Cet Tier 3 (Territorial Hundred / Viscounty)
+
+    copy_from = default
+
+    sprite = GFX_icon_irish_high_clan
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_irish_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_irish_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 50
+    base_liberty_desire = 12
+
+    pays_overlord = 0.22
+    forcelimit_to_overlord = 0.0467
+    manpower_to_overlord = 0.0467
+    sailors_to_overlord = 0.14
+
+    relative_power_class = 3
+    diplomacy_view_class = 3
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_viscounty_overlord
+    }
+    overlord_opinion_modifier = is_viscounty
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_viscounty_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_viscounty
+
+
+}
+
+vu_irish_cuige = {
+    # Irish Cuige Tier 4 (Provincial Kingdom / Fifth)
+
+    copy_from = default
+
+    sprite = GFX_icon_irish_earldom
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_irish_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_irish_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 55
+    base_liberty_desire = 15
+
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0533
+    manpower_to_overlord = 0.0533
+    sailors_to_overlord = 0.16
+
+    relative_power_class = 4
+    diplomacy_view_class = 4
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_earldom_overlord
+    }
+    overlord_opinion_modifier = is_earldom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_earldom_subject
+    }
+    modifier_subject = {
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_earldom
+
+
+}
+
+vu_irish_forbhais = {
+    # Irish Forbhais Tier 5 (Frontier March / Border Lordship)
+
+    copy_from = default
+
+    sprite = GFX_icon_irish_march
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_irish_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_irish_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 60
+    base_liberty_desire = 20
+
+    pays_overlord = 0.30
+    forcelimit_to_overlord = 0.06
+    manpower_to_overlord = 0.06
+    sailors_to_overlord = 0.18
+
+    relative_power_class = 5
+    diplomacy_view_class = 5
+
+	#March behaviour
+    is_march = yes
+
+    scutage = yes
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = no
+    seize_court_resources = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_marquisate #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_marquisate_overlord
+    }
+    overlord_opinion_modifier = is_marquisate
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_marquisate_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_marquisate
+
+
+}
+
+vu_irish_ri_tuaithe = {
+    # Irish Ri Tuaithe Tier 6 (Petty King)
+
+    copy_from = default
+
+    sprite = GFX_icon_irish_petty_kingdom
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_irish_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_irish_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = no
+    can_be_annexed = yes
+
+    trust_on_start = 65
+    base_liberty_desire = 25
+
+    pays_overlord = 0.35
+    forcelimit_to_overlord = 0.0667
+    manpower_to_overlord = 0.0667
+    sailors_to_overlord = 0.20
+
+    relative_power_class = 6
+    diplomacy_view_class = 6
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_duchy #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_duchy_overlord
+    }
+    overlord_opinion_modifier = is_duchy
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_duchy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_duchy
+
+
+}
+
+vu_irish_ri_ruirech = {
+    #Irish Ri Ruirech Tier 7 (Overking / Provincial High King)
+
+    copy_from = default
+
+    sprite = GFX_icon_irish_petty_kingdom
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_irish_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_irish_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+
+    #Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 70
+    base_liberty_desire = 30
+
+    pays_overlord = 0.40
+    forcelimit_to_overlord = 0.0733
+    manpower_to_overlord = 0.0733
+    sailors_to_overlord = 0.22
+
+    relative_power_class = 7
+    diplomacy_view_class = 7
+
+	#Not a March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_principality
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_principality_overlord
+    }
+    overlord_opinion_modifier = is_principality
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_principality_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_principality
+
+
+}
+
+vu_irish_ard_ri = {
+    #Irish Ard Ri Tier 8 (High King of Ireland)
+
+    copy_from = default
+
+    sprite = GFX_icon_irish_kingdom
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_irish_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_irish_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    #Dominion-tier systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = yes
+
+    can_fight = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 75
+    base_liberty_desire = 35
+
+    pays_overlord = 0.45
+    forcelimit_to_overlord = 0.0833
+    manpower_to_overlord = 0.0833
+    sailors_to_overlord = 0.25
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+
+	#Not a March
+    is_march = no
+
+    scutage = no
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = no
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_kingdom #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_kingdom_overlord
+    }
+    overlord_opinion_modifier = is_kingdom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_kingdom_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier = is_kingdom
+
+
+}
+
+#############################################################################################
+
+vu_welsh_clan = {
+    # Welsh Clan Tier 1 (Clan)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_welsh_clan
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_welsh_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_welsh_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_annexed = yes
+    can_be_integrated = no
+
+    trust_on_start = 35
+    base_liberty_desire = 5
+    liberty_desire_development_ratio = 0.10
+
+    pays_overlord = 0.12
+    forcelimit_to_overlord = 0.0267
+    manpower_to_overlord = 0.0267
+    sailors_to_overlord = 0.08
+
+    relative_power_class = 1
+    diplomacy_view_class = 1
+    military_focus = 0
+
+    #Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_lordship_overlord
+    }
+    overlord_opinion_modifier = is_lordship
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_lordship_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_lordship
+
+
+}
+
+vu_welsh_high_clan_1 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Welsh High Clan Tier 2-3 (High Clan / High Kin-Group)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_welsh_clan
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_welsh_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_welsh_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_annexed = yes
+    can_be_integrated = no
+
+    trust_on_start = 45
+    base_liberty_desire = 10
+    liberty_desire_development_ratio = 0.12
+
+    pays_overlord = 0.15
+    forcelimit_to_overlord = 0.0333
+    manpower_to_overlord = 0.0333
+    sailors_to_overlord = 0.10
+
+    relative_power_class = 2
+    diplomacy_view_class = 2
+    military_focus = 0
+
+    #Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_baronial_overlord
+    }
+    overlord_opinion_modifier = is_barony
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_baronial_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_barony
+
+
+}
+
+vu_welsh_high_clan_2 = { #VU 2026-10-15: split by rank (one subject type per rung - Modus)
+    # Welsh High Clan Tier 2-3 (High Clan / High Kin-Group)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_welsh_clan
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_welsh_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_welsh_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_annexed = yes
+    can_be_integrated = no
+
+    trust_on_start = 45
+    base_liberty_desire = 10
+    liberty_desire_development_ratio = 0.12
+
+    pays_overlord = 0.15
+    forcelimit_to_overlord = 0.0333
+    manpower_to_overlord = 0.0333
+    sailors_to_overlord = 0.10
+
+    relative_power_class = 2
+    diplomacy_view_class = 2
+    military_focus = 0
+
+    #Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_baronial_overlord
+    }
+    overlord_opinion_modifier = is_barony
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_baronial_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_barony
+
+
+}
+
+vu_welsh_arglwyddiaeth = {
+    # Welsh Tier 4 (Earldom)
+
+    copy_from = default
+
+    sprite = GFX_icon_welsh_lordship
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_welsh_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_welsh_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_annexed = yes
+    can_be_integrated = no
+
+    trust_on_start = 55
+    base_liberty_desire = 15
+    liberty_desire_development_ratio = 0.14
+
+    pays_overlord = 0.22
+    forcelimit_to_overlord = 0.04
+    manpower_to_overlord = 0.04
+    sailors_to_overlord = 0.12
+
+    relative_power_class = 4
+    diplomacy_view_class = 4
+    military_focus = 1
+
+    #Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+    conscript_general = yes
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_earldom_overlord
+    }
+    overlord_opinion_modifier = is_earldom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_earldom_subject
+    }
+    modifier_subject = {
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    subject_opinion_modifier = is_earldom
+
+
+}
+
+vu_welsh_marcher_lordship = {
+    # Welsh Marcher Lordship Tier 5 (March)
+
+    copy_from = default
+
+    sprite = GFX_icon_welsh_march
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_welsh_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_welsh_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    # Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_annexed = yes
+    can_be_integrated = no
+
+    trust_on_start = 60
+    base_liberty_desire = 18
+    liberty_desire_development_ratio = 0.16
+
+    pays_overlord = 0.25
+    forcelimit_to_overlord = 0.0533
+    manpower_to_overlord = 0.0533
+    sailors_to_overlord = 0.16
+
+    relative_power_class = 5
+    diplomacy_view_class = 5
+    military_focus = 2
+
+    #March Behaviour
+    is_march = yes
+
+    scutage = yes
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = no
+    seize_court_resources = yes
+    conscript_general = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_marquisate #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_marquisate_overlord
+    }
+    overlord_opinion_modifier = is_marquisate
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_marquisate_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_marquisate
+
+
+}
+
+vu_welsh_petty_kingdom = {
+    #Welsh Petty Kingdom Tier 6 (Petty Kingdom)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_welsh_principality
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_welsh_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_welsh_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    #Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_annexed = yes
+    can_be_integrated = no
+
+    trust_on_start = 65
+    base_liberty_desire = 22
+    liberty_desire_development_ratio = 0.18
+
+    pays_overlord = 0.30
+    forcelimit_to_overlord = 0.06
+    manpower_to_overlord = 0.06
+    sailors_to_overlord = 0.18
+
+    relative_power_class = 6
+    diplomacy_view_class = 6
+    military_focus = 1
+
+    #Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+    conscript_general = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_duchy #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_duchy_overlord
+    }
+    overlord_opinion_modifier = is_duchy
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_duchy_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_duchy
+
+
+}
+
+vu_welsh_principality = {
+    # Welsh Principality Tier 7 (Principality)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_welsh_principality
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_welsh_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_welsh_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    #Global systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = no
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+    can_marry = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 65
+    base_liberty_desire = 25
+    liberty_desire_development_ratio = 0.20
+
+    pays_overlord = 0.34
+    forcelimit_to_overlord = 0.0667
+    manpower_to_overlord = 0.0667
+    sailors_to_overlord = 0.20
+
+    relative_power_class = 7
+    diplomacy_view_class = 7
+    military_focus = 1
+
+    #Not March
+    is_march = no
+
+    scutage = yes
+    seize_territory = yes
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = yes
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+    conscript_general = yes
+
+    #CB's
+    restoration_cb = cb_disloyal_principality
+
+    #Overlord Interactions:
+    #Modifiers:
+    modifier_overlord = {
+        modifier = vu_principality_overlord
+    }
+    overlord_opinion_modifier = is_principality
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_principality_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier  = is_principality
+
+
+}
+
+vu_welsh_kingdom = {
+    #Welsh Kingdom Tier 8 (Kingdom)
+
+    copy_from = default
+
+    sprite = GFX_icon_vu_welsh_kingdom
+    diplomacy_overlord_sprite = GFX_icon_diplomacy_lead_welsh_aristocracy
+    diplomacy_subject_sprite  = GFX_icon_diplomacy_am_welsh_aristocracy
+
+    is_potential_overlord = { is_subject = no }
+
+    transfer_trade_power = yes
+    takes_diplo_slot = no
+    has_power_projection = yes
+    gets_help_with_rebels = yes
+
+    #Dominion-tier systemic rules
+    can_be_co_belligerented = yes
+    separatists_become_subjects = no
+    should_quit_wars_on_activation = no
+    embargo_rivals = yes
+    can_concentrate_development = yes
+
+    can_fight = { same_overlord = yes }
+    can_rival = { same_overlord = yes }
+    can_ally  = { same_overlord = yes }
+
+    can_be_integrated = yes
+    can_be_annexed = no
+
+    trust_on_start = 75
+    base_liberty_desire = 35
+    liberty_desire_development_ratio = 0.24
+
+    pays_overlord = 0.40
+    forcelimit_to_overlord = 0.08
+    manpower_to_overlord = 0.08
+    sailors_to_overlord = 0.24
+
+    relative_power_class = 8
+    diplomacy_view_class = 8
+    military_focus = 1
+
+    #Not March
+    is_march = no
+
+    scutage = no
+    seize_territory = no
+    grant_core_claim = yes
+    grant_province = yes
+    return_land = yes
+    enforce_religion = yes
+    enforce_culture = no
+
+    request_extra_levies = yes
+    seize_court_resources = yes
+    conscript_general = no
+
+    #CB's
+    restoration_cb = cb_disloyal_kingdom #Was cb_disloyal_eyalet
+
+    #Overlord Interactions:
+    #Modifiers
+    modifier_overlord = {
+        modifier = vu_kingdom_overlord
+    }
+    overlord_opinion_modifier = is_kingdom
+
+    #Subject Interactions:
+    #Modifiers:
+    modifier_subject = {
+        modifier = vu_kingdom_subject
+    }
+    modifier_subject = {
+        modifier = subject_tax_modifier
+        trigger = {
+            overlord = {
+                has_government_attribute = subject_tax_modifier_25
+            }
+        }
+    }
+    modifier_subject = {
+        modifier = same_religion_subject_bonus_mod
+        trigger = {
+            overlord = {
+                has_government_attribute = same_religion_subject_bonus
+                religion = PREV
+            }
+        }
+    }
+    subject_opinion_modifier = is_kingdom
+
+
+}
+#CELTIC CROWN UNION - a crown personal union usable only by Celtic (Gaelic + Brythonic) realms. By VU
+vu_celtic_crown_PU = {
+	copy_from = personal_union
+
+	# Celtic-only: both realms must belong to a Celtic culture group.
+	is_potential_overlord = {
+		is_subject = no
+		OR = { culture_group = unified_celtic_group primary_culture = lowland_scottish } #VU 2026-10-29: Lowland Scots keep the Celtic crown union #VU 2026-10-29: VU Celtic tags use unified_celtic_group
+	}
+
+	# Graphics (reuse the generic union icons):
+	sprite = GFX_court_union
+	diplomacy_overlord_sprite = GFX_diplomacy_leadunions
+	diplomacy_subject_sprite = GFX_diplomacy_inunion
+
+	# Properties:
+	has_overlords_ruler = yes
+	can_be_integrated = yes
+	overlord_can_attack = no
+	has_power_projection = no
+	gets_help_with_rebels = yes
+	can_have_subjects_of_other_types = yes
+	can_union_break = no
+	takes_diplo_slot = no
+	transfer_subjects_when_made = yes
+	can_concentrate_development = no
+	extend_trading_range = yes
+	joins_overlords_wars = no
+	can_be_co_belligerented = yes
+	must_accept_cta_from_overlord = yes
+	can_use_claims = yes
+
+	liberty_desire_negative_prestige = 1.0
+	military_focus = 0.66
+
+	relative_power_class = 1
+	should_quit_wars_on_activation = yes
+
+	restoration_cb = cb_restore_personal_union
+
+	# Subject Interactions:
+	placate_rulers = no
+	enforce_culture = yes
+	siphon_income = yes
+	support_loyalists = yes
+
+	# Modifiers:
+	modifier_overlord = {
+		modifier = vu_union_subject
+	}
+
+	overlord_opinion_modifier = in_union
+	subject_opinion_modifier = in_union
+}
+

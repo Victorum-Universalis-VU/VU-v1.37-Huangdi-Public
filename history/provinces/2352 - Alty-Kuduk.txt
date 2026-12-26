@@ -1,0 +1,49 @@
+#2352 - Alty-Kuduk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Alty-Kuduk"
+is_city = yes
+
+#Province Culture
+culture = cuman
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KGL
+controller = KGL
+add_core = KGL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Commerce
+center_of_trade = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = SHY
+	controller = SHY
+	add_core = SHY
+	remove_core = KGL
+	culture = khazak
+	#Claimants
+	add_core = KZH
+} # VU revert to 1444 - DM

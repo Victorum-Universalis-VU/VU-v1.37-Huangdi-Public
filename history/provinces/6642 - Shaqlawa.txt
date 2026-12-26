@@ -1,0 +1,51 @@
+#6642 - Shaqlawa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Shaqlawa"
+is_city = yes
+
+#Province Culture
+culture = kurdish
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = Z3N
+controller = Z3N
+add_core = Z3N
+
+#Claimants
+add_core = ASR
+add_core = BHT
+add_core = IRQ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1405.1.1 = { owner = QAR controller = QAR add_core = QAR } # The Qara Koyunlu
+1440.1.1 = {
+    revolt = {
+        type = noble_rebels
+        size = 0.25
+    }
+    unrest = 5
+    controller = REB
+}

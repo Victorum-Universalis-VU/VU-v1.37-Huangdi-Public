@@ -1,0 +1,35 @@
+#4074 - Pubungo
+
+#Pubungo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pubungo"
+is_city = yes
+
+#Province Culture
+culture = acholi
+
+#Province Religion
+religion = ggulu #Fetishism
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BNY
+controller = BNY
+add_core = BNY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 4

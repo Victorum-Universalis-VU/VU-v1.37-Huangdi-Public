@@ -1,0 +1,66 @@
+#VU 2026-10-16 (Modus/Don): rewards of Don's Bohemian missions (missions/WoC_Bohemian_Missions.txt). Draft values - Don reviews.
+#All keys are standard EU4 modifier keys already used in VU.
+
+vu_boh_hereditary_crown = {
+	legitimacy = 1
+}
+vu_boh_iron_and_gold = {
+	cavalry_power = 0.1
+}
+vu_boh_wagon_fort = {
+	shock_damage_received = -0.1
+}
+vu_boh_pistala = {
+	artillery_power = 0.1
+}
+vu_boh_future_of_warfare = {
+	discipline = 0.025
+}
+vu_boh_arch_cupbearer = {
+	diplomatic_reputation = 1
+}
+vu_boh_an_equal = {
+	diplomats = 1
+	improve_relation_modifier = 0.15
+}
+vu_boh_kingdom_of_the_czechs = {
+	legitimacy = 1
+	global_unrest = -1
+}
+vu_boh_bethlehem_chapel = {
+	tolerance_own = 1
+}
+vu_boh_compacts_of_basel = {
+	stability_cost_modifier = -0.1
+}
+vu_boh_crusades_beaten = {
+	land_morale = 0.1
+}
+vu_boh_church_of_the_chalice = {
+	global_missionary_strength = 0.01
+	tolerance_own = 1
+}
+vu_boh_bohemian_cardinals = {
+	diplomatic_reputation = 1
+}
+vu_boh_glorious_rides = {
+	loot_amount = 0.1
+}
+vu_boh_old_friendships = {
+	improve_relation_modifier = 0.2
+}
+vu_boh_byzantine_ties = {
+	diplomats = 1
+}
+vu_boh_cyril_and_methodius = {
+	tolerance_own = 1
+}
+
+#################### province modifiers
+vu_boh_decree_of_kutna_hora = {
+	local_development_cost = -0.1
+}
+vu_boh_emmaus_glagolitic = {
+	local_development_cost = -0.1
+	local_unrest = -1
+}

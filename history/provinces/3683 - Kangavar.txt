@@ -1,0 +1,42 @@
+#3683 - Kangavar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kangavar"
+is_city = yes
+
+#Province Culture
+culture = luri
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = silk		#Part of the silk road
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = LRI
+add_core = M3D
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1442.1.1 = { owner = QOM controller = QOM add_core = QOM } #Death of Yusuf Khwaja, governor of Rayy. Appointment of Sultan Muhammad b. Baysunghur as governor of northern Iran.

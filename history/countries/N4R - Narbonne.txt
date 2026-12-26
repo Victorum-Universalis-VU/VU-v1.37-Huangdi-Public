@@ -1,0 +1,47 @@
+#N4R - Narbonne
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+primary_culture = cosmopolitan_french
+religion = catholic
+#technology_group = western
+technology_group = french_tech_group
+unit_type = western
+capital = 2753	# Narbonne
+fixed_capital = 2753 # Cannot move capital away from this province & no power cost to move to it
+
+#History by DM
+1209.1.1 = {
+    monarch = {
+        name = "Simon V"
+        dynasty = "de Montfort"
+        birth_date = 1175.1.1
+        death_date = 1218.6.25
+        adm = 3
+        dip = 3
+        mil = 5
+    }
+    add_ruler_personality = bold_fighter_personality
+    queen = {
+        country_of_origin = FRA
+        name = "Alice"
+        dynasty = "de Montmorency"
+        birth_date = 1180.1.1
+        death_date = 1221.1.1
+        female = yes
+        adm = 4
+        dip = 3
+        mil = 1
+    }
+    heir = {
+        name = "Amaury"
+        monarch_name = "Amaury VI"
+        dynasty = "de Montfort"
+        birth_date = 1192.1.1
+        death_date = 1241.1.1
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 3
+    }
+}

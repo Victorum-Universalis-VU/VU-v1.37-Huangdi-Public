@@ -1,0 +1,34 @@
+#PSA - Pasai
+government = monarchy
+add_government_reform = unlocked_islamic_sultanate_reform
+government_rank = 6 #Sultanate
+primary_culture = acehnese
+religion = sunni
+technology_group = chinese
+capital = 2673	# Pasai
+religious_school = shafii_school
+
+#History by DM
+1412.1.1 = {
+	monarch = {
+		name = "Abu Zaid Malik az-Zahir"
+		dynasty = "Pasai"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1412.1.1 = {
+	heir = {
+		name = "Mahmud Malik az-Zahir"
+		monarch_name = "Mahmud Malik az-Zahir II"
+		dynasty = "Pasai"
+		birth_date = 1410.1.1
+		death_date = 1477.1.1
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}

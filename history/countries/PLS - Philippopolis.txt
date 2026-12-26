@@ -1,0 +1,24 @@
+#PLS - Philippopolis
+government = monarchy
+add_government_reform = vu_christian_crusader_principality_reform #VU 2026-10-16: Latin Duchy of Philippopolis, vassal of the Latin Empire 1204-1237 -> SUBJECT Crusader Principality r6 (was independent Crusader State)
+government_rank = 6 #Crusader_State
+#technology_group = eastern
+technology_group = hungarian_tech_group
+unit_type = eastern
+primary_culture = bulgarian
+add_accepted_culture = greek
+religion = orthodox
+capital = 2750
+
+#History by DM
+1208.1.1 = {
+	monarch = {
+		name = "Gerard"
+		dynasty = "de Estreux"
+		birth_date = 1208.1.1
+		death_date = 1229.1.1
+		dip = 1
+		adm = 1
+		mil = 2
+	}
+}

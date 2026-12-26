@@ -1,0 +1,38 @@
+#3299 - Torhout
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Torhout"
+is_city = yes
+
+#Province Culture
+culture = ger_flemish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FLA
+controller = FLA
+add_core = FLA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

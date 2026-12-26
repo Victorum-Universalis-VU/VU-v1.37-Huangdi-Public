@@ -1,0 +1,145 @@
+# Mass State Building Scripted Triggers - Panthera
+
+# Province where $building$ can be started now: stated core of its owner, not built, nothing under construction
+# Cheap checks come first, because this runs for every building and province in the menu
+vu_mb_is_eligible_province = {
+	is_state = yes
+	is_core = owner
+	NOT = {
+		has_construction = building
+		has_building = $building$
+	}
+	can_build = $building$
+}
+
+# Shared trigger for demolition decisions (avoids duplicating 70+ building checks)
+vu_has_any_removable_building = {
+	OR = {
+		has_building = apothecary
+		has_building = barber
+		has_building = cesspit
+		has_building = bath_house
+		has_building = sewer_system
+		has_building = latrines
+		has_building = wrestling
+		has_building = theatrics
+		has_building = operatics
+		has_building = cinema
+		has_building = custom_house
+		has_building = stamp_office
+		has_building = naval_base
+		has_building = naval_arsenal
+		has_building = coastal_artillery
+		has_building = wharf
+		has_building = weapons
+		has_building = textile
+		has_building = plantations
+		has_building = tradecompany
+		has_building = farm_estate
+		has_building = mills
+		has_building = furnace
+		has_building = soldier_households
+		has_building = ramparts
+		has_building = impressment_offices
+		has_building = state_house
+		has_building = barracks
+		has_building = training_fields
+		has_building = regimental_camp
+		has_building = conscription_center
+		has_building = shipyard
+		has_building = grand_shipyard
+		has_building = dock
+		has_building = drydock
+		has_building = temple
+		has_building = cathedral
+		has_building = grand_cathedral
+		has_building = workshop
+		has_building = counting_house
+		has_building = factory
+		has_building = marketplace
+		has_building = trade_depot
+		has_building = corporative_headquarters
+		has_building = park
+		has_building = road_system
+		has_building = canal_system
+		has_building = railway_system
+		has_building = well
+		has_building = aqueduct
+		has_building = distillery
+		has_building = pump_house
+		has_building = hall
+		has_building = town_hall
+		has_building = city_hall
+		has_building = courthouse
+		has_building = pigeon_shed
+		has_building = relay_stations
+		has_building = telephone_exchange
+		has_building = fire_office
+		has_building = guard_house
+		has_building = library
+		has_building = school
+		has_building = university
+	}
+}
+
+# Matches provinces belonging to the currently selected demolition scope on ROOT
+vu_is_demolish_scope = {
+	OR = {
+		AND = {
+			ROOT = { has_country_flag = vu_mb_demolish_frontier }
+			is_territory = yes
+			is_territorial_core = ROOT
+			is_owned_by_trade_company = no
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_mb_demolish_conquered }
+			NOT = { is_core = ROOT }
+		}
+		AND = {
+			ROOT = { has_country_flag = vu_mb_demolish_stated }
+			is_state = yes
+			is_core = ROOT
+		}
+	}
+}
+
+# Checks if any province in the selected demolition scope has $building$
+vu_can_mass_demolish_building = {
+	any_owned_province = {
+		vu_is_demolish_scope = yes
+		has_building = $building$
+	}
+}
+
+# Tributaries are left out of the "All Subjects" target, but can still be picked one by one
+vu_mb_is_tributary_subject = {
+	OR = {
+		vu_is_voluntary_tributary_subject = yes
+		is_subject_of_type = vu_islamic_tributary_vassal
+		is_subject_of_type = nahuatl_tributary
+	}
+}
+
+# Checks if $building$ can be built in the currently active target scope (self, single subject, or all subjects)
+vu_can_mass_build_allow_active = {
+	OR = {
+		AND = {
+			NOT = { has_country_flag = vu_mb_mode_single_subject }
+			NOT = { has_country_flag = vu_mb_mode_all_subjects }
+			any_owned_province = { vu_mb_is_eligible_province = { building = $building$ } }
+		}
+		AND = {
+			has_country_flag = vu_mb_mode_single_subject
+			event_target:vu_mb_target_subject = {
+				any_owned_province = { vu_mb_is_eligible_province = { building = $building$ } }
+			}
+		}
+		AND = {
+			has_country_flag = vu_mb_mode_all_subjects
+			any_subject_country = {
+				NOT = { vu_mb_is_tributary_subject = yes }
+				any_owned_province = { vu_mb_is_eligible_province = { building = $building$ } }
+			}
+		}
+	}
+}

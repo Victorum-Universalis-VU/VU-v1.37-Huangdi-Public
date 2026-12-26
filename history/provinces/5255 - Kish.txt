@@ -1,0 +1,36 @@
+#5255 - Kish
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kish"
+is_city = yes
+
+#Province Culture
+culture = gulf_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALH
+controller = ALH
+add_core = ALH
+
+#Claimants
+add_core = ORM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1 

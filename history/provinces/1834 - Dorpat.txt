@@ -1,0 +1,41 @@
+#1834 - Dorpat
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Dorpat"
+is_city = yes
+
+#Province Culture
+culture = baltic_german 
+
+#Province Religion
+religion = baltic_pagan_reformed
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = DRP
+controller = DRP
+add_core = DRP
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+#Commerce
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { religion = catholic } # Christianised by the Northern Crusades

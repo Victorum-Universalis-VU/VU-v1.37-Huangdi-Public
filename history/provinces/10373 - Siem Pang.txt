@@ -1,0 +1,46 @@
+#10373 - Siem Pang (split from 1823, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Siem Pang"
+is_city = yes
+
+#Province Culture
+culture = khmer
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = vegetables
+
+#Default
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+1444.11.11 = {
+	owner = URW
+	controller = URW
+	add_core = URW
+	remove_core = KHM
+	culture = bru
+	religion = dao_luong
+} # Sphinxy's VU China Alpha

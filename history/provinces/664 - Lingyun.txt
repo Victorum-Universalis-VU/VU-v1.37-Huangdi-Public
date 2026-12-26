@@ -1,0 +1,46 @@
+#664 - Lingyun
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Lingyun"
+is_city = yes
+
+#Province Culture
+culture = zhuang
+
+#Province Religion
+religion = shigongism
+
+#Province Trade Goods
+trade_goods = tea
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Claimants
+add_core = CGS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 4
+base_manpower = 5
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = SIH
+	controller = SIH
+	add_core = SIH
+	remove_core = SNG
+} # VU revert to 1444 - DM

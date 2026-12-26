@@ -1,0 +1,33 @@
+#1041 - Gizhiga
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gizhiga"
+is_city = yes
+
+#Province Culture
+culture = kamchatkan
+
+#Province Religion
+religion = siberian
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CHV
+controller = CHV
+add_core = CHV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1 
+base_manpower = 1

@@ -1,0 +1,78 @@
+#B0W - Worcester
+government = theocracy
+add_government_reform = church_of_england_bishopric_reform
+government_rank = 3 #Bishopric
+religion = catholic
+technology_group = english_tech_group
+unit_type = western
+primary_culture = english #VU 2026-10-29: was midlander (accents are province modifiers now)
+capital = 4372 #Worcester
+
+#History by DM
+1194.1.1 = { #Llywelyn the Great takes Gwynedd / Existential threat to the Severn valley
+    historical_rival = GND #Principality of Gwynedd
+}
+1208.4.15 = { # King John's purge of the Braose family / Worcester becomes a royal staging ground
+    historical_rival = BR0 #Brycheiniog / Braose
+}
+1211.1.1 = { #Bohun land encroachments / Total political polarization between Gray and Hereford
+    historical_rival = HFD #House of Bohun
+}
+1212.8.16 = { #Northern baronial conspiracy leaks / Worcester mobilises against radical northern lords
+    historical_rival = NOL #Northumberland
+}
+1215.5.3 = {
+    #Bishop Walter de Gray (Prince-Bishop of Worcester & Lord Chancellor of England)
+    #Ecclesiastical State: Monks/Bishops are celibate, so there is NO QUEEN in 1215
+    monarch = {
+        name = "Walter"
+        dynasty = "de Gray"
+        birth_date = 1180.1.1
+        adm = 5 #Master administrator and long-serving royal chancellor
+        dip = 4
+        mil = 3
+    }
+    #Canonical Ecclesiastical Chapter Successor Pointer
+    heir = {
+        name = "Silvester"
+        monarch_name = "Silvester I"
+        dynasty = "of Evesham" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1185.1.1 #We have burger all - Prussia
+        death_date = 1218.7.16
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+}
+1337.5.24 = {
+    # Outbreak of the Hundred Years' War / Local Marcher feuds drop to focus on France
+    remove_historical_rival = GND
+    remove_historical_rival = BR0
+    remove_historical_rival = HFD
+    historical_rival = FRA # Focus shifts completely to the French theater
+}
+1444.1.1 = {
+    #Bishop Thomas Bourchier (Prince-Bishop of Worcester & future Archbishop of Canterbury)
+    #Bishops remain celibate, so there is NO QUEEN in 1444
+    monarch = {
+        name = "Thomas I"
+        dynasty = "Bourchier"
+        birth_date = 1411.1.1
+        adm = 4
+        dip = 5 #Master diplomat who later mediated between Lancaster and York
+        mil = 2
+    }
+    #John Carpenter (The designated historical successor to the Worcester see)
+    heir = {
+        name = "John"
+        monarch_name = "John III"
+        dynasty = "Carpenter" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1399.1.1
+        death_date = 1476.2.20
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 2
+    }
+}

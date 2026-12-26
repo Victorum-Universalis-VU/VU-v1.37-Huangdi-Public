@@ -1,0 +1,38 @@
+#7927 - Bazas
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Bazas"
+is_city = yes
+
+#Province Culture
+culture = gascon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock #Specific breed of hardy cattle and every year they have a "fat Oxen" festival - Prussia
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GUY
+controller = GUY
+add_core = GUY
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 3
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = FRA controller = FRA add_core = FRA } # Part of the Royal French Domain - By San Felipe

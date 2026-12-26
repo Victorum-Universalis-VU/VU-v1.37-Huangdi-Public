@@ -1,0 +1,41 @@
+#1766 - Kosovo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Novo Brdo"
+is_city = yes
+
+#Province Culture
+culture = serbian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = gold #Silver, Novo Brdo and other Silver mines in this area
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SER
+controller = SER
+add_core = SER
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 4
+base_manpower = 2 
+
+#Commerce
+center_of_trade = 1
+
+#Resources
+latent_trade_goods = {
+	coal
+}

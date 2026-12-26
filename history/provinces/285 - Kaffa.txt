@@ -1,0 +1,54 @@
+#285 - Kaffa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kaffa"
+is_city = yes
+
+#Province Culture
+culture = pontic_greek #VU 2026-10-23: Greek Theodosia in 1215; Ligurian from 1444.11.11
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = slaves
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ULA
+controller = ULA
+add_core = ULA #VU 2026-10-23: Cuman land in 1215 (the Genoese colony dates from 1266); Gazaria does not exist in 1215
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 4
+base_manpower = 2
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = GZR controller = GZR add_core = GZR remove_core = ULA culture = ligurian religion = catholic add_core = GEN add_core = BYZ } #Making it Genoese core due to being only prov with genoese culture out there, probably more loyal to its roots

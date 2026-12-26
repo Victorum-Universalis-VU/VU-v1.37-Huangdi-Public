@@ -1,0 +1,82 @@
+#ABR - Abruzzo
+government = monarchy
+technology_group = italian_tech_group
+unit_type = western
+primary_culture = neapolitan
+religion = catholic
+capital = 120
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Abruzzo acts as an independent comtal marcher tier
+    # Instantiating your requested layout block corresponding to line 15 of your master sheet:
+    add_government_reform = vu_unlocked_eue_county_reform
+    government_rank = 4 # County Tier
+
+    historical_rival = PAP # Papal States / Encroaching northern ecclesiastical giant contesting frontier boundaries
+    historical_rival = CCN # County of Cephalonia / Competitive maritime Ionian trade network rival
+    historical_friend = SIC # Kingdom of Sicily / Strategic southern dynastic shield and ancestral protector
+
+    monarch = {
+        name = "Rainaldo"
+        monarch_name = "Rainaldo I"
+        dynasty = "Acquaviva" # Historic high-ranking family lines establishing regional roots
+        birth_date = 1175.1.1
+        adm = 3
+        dip = 3
+        mil = 4 # Capable marcher lord securing the high mountain fortress passes against Papal incursions
+    }
+    heir = {
+        name = "Gualtiero"
+        monarch_name = "Gualtiero I"
+        dynasty = "Acquaviva"
+        birth_date = 1202.1.1
+        death_date = 1260.4.15
+        claim = 100
+        adm = 4
+        dip = 3
+        mil = 3
+    }
+    leader = {
+        name = "Apennine Pass Warden"
+        type = general
+        manuever = 4 # Exceptional navigation through local high rocky crags, gorges, and mountain tracks
+        fire = 1
+        shock = 4 # High shock vanguard combat trained to hold narrow highland valley bottlenecks
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # 1444 HISTORICAL CALIBRATION: By 1444, Abruzzo operates as a highly integrated,
+    # dependent frontier province under the direct sovereign network of the Kingdom of Naples.
+    # Instantiating the subject comtal peerage matrix layer from line 12 of your master blueprint:
+    add_government_reform = vu_eue_county_reform
+    set_government_rank = 4 # County Tier
+
+    historical_rival = PAP # Papal States / Continuous intense border custom toll disputes and friction
+    historical_friend = NAP # Kingdom of Naples / Core Italian dynastic shield and direct sovereign overlord
+
+    monarch = {
+        name = "Giosia"
+        monarch_name = "Giosia I"
+        dynasty = "Acquaviva" # Historically the celebrated 6th Duke of Atri / Count of San Flaviano in Abruzzo
+        birth_date = 1399.1.1
+        adm = 4 # Astute domestic manager who expanded agricultural terrace registries and municipal courts
+        dip = 4 # Shrewd high-stakes negotiator deeply active within volatile Neapolitan succession politics
+        mil = 3
+    }
+    heir = {
+        name = "Giulio"
+        monarch_name = "Giulio Antonio I"
+        dynasty = "Acquaviva"
+        birth_date = 1425.1.1
+        death_date = 1481.1.1
+        claim = 95
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+}
+
+

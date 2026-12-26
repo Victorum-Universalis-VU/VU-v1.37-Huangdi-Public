@@ -1,0 +1,328 @@
+country_decisions = {
+
+    # ============================================================
+    # Become Pirates
+    # ============================================================
+    become_pirates_decision = {
+        major = yes
+
+        potential = {
+
+            is_emperor = no
+
+            # Two possible paths: independent or subject allowed by overlord
+            OR = {
+
+                # ------------------------------------------------------------
+                # Path 1 — Independent nation becoming pirates
+                # ------------------------------------------------------------
+                AND = {
+
+                    is_subject = no
+
+                    OR = {
+                        government = monarchy
+                        government = republic
+                    }
+
+                    NOT = { num_of_cities = 7 }
+
+                    # Correct NOR block — blocks ANY of these reforms
+                    NOT = {
+                        OR = {
+                            has_reform = pirate_republic_reform
+                            has_reform = merchants_reform
+                        }
+                    }
+
+                    NOT = { has_reform = veche_republic }
+                    NOT = { has_reform = venice_merchants_reform }
+
+                    # Must own at least one valid port province
+                    NOT = {
+                        any_owned_province = {
+                            NOT = {
+                                AND = {
+                                    has_port = yes
+                                    OR = {
+                                        region = maghreb_region
+                                        province_is_on_an_island = yes
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                # ------------------------------------------------------------
+                # Path 2 — Subject allowed by overlord
+                # ------------------------------------------------------------
+                AND = {
+                    NOT = { has_reform = pirate_republic_reform }
+                    overlord = {
+                        has_government_attribute = vassals_can_hoist_the_black_flag
+                    }
+                }
+            }
+
+            # ------------------------------------------------------------
+            # Global exclusions
+            # ------------------------------------------------------------
+            NOT = { has_government_attribute = has_dutch_election }
+            NOT = { has_reform = colonial_government }
+            NOT = { has_reform = shogunate }
+            NOT = { has_reform = elective_monarchy }
+            NOT = { has_reform = vu_phoenician_elective_monarchical_republic }
+            NOT = { has_reform = vu_tyrian_suffete_monarchy }
+            NOT = { has_reform = celestial_empire }
+
+            # Daimyo chain
+            NOT = { has_reform = daimyo }
+            NOT = { has_reform = daimyo_barony_reform }
+            NOT = { has_reform = daimyo_viscounty_reform }
+            NOT = { has_reform = daimyo_county_reform }
+            NOT = { has_reform = daimyo_marquisate_reform }
+            NOT = { has_reform = daimyo_duchy_reform }
+            NOT = { has_reform = daimyo_principality_reform }
+            NOT = { has_reform = revolutionary_empire_reform }
+
+            # Misc exclusions
+            NOT = { has_reform = continental_congress }
+            NOT = { has_reform = trading_city }
+            NOT = { has_reform = free_city }
+
+            # DLC requirement
+            OR = {
+                has_dlc = "Golden Century"
+                has_dlc = "Lions of the North"
+            }
+
+            # Revolutionary exclusions
+            NOT = { is_revolutionary_republic_trigger = yes }
+            NOT = { tag = PAP } # just no
+        }
+
+        allow = {
+
+            # Subject logic
+            if = {
+                limit = {
+                    OR = {
+                        is_subject = no
+                        overlord = {
+                            NOT = { has_government_attribute = vassals_can_hoist_the_black_flag }
+                        }
+                    }
+                }
+
+                stability = 2
+
+                home_trade_node = {
+                    privateer_power = {
+                        country = ROOT
+                        share = 10
+                    }
+                }
+
+                navy_size_percentage = 0.9
+                NOT = { num_of_subjects = 1 }
+                NOT = { num_of_cities = 7 }
+            }
+
+            is_bankrupt = no
+            is_at_war = no
+        }
+
+        effect = {
+            add_stability = -2
+            change_government_to_republic = yes
+            add_government_reform = pirate_republic_reform
+            add_republican_tradition = 20
+
+            # Western sprite pack
+            if = {
+                limit = {
+                    OR = {
+                        technology_group = western
+                        technology_group = dutch_tech_group
+                        technology_group = english_tech_group
+                        technology_group = french_tech_group
+                        technology_group = german_tech_group
+                        technology_group = italian_tech_group
+                        technology_group = portuguese_tech_group
+                        technology_group = roman_tech_group
+                        technology_group = scandinavian_tech_group
+                        technology_group = spanish_tech_group
+                        technology_group = swiss_tech_group
+                        technology_group = eastern
+                        technology_group = bohemian_tech_group
+                        technology_group = byzantine_tech_group
+                        technology_group = hungarian_tech_group
+                        technology_group = polish_tech_group
+                        technology_group = russian_tech_group
+                        technology_group = bulgarian_tech_group
+                    }
+                }
+                apply_sprite_pack = dlc098_nss_sprite_pack
+            }
+
+            # Muslim sprite pack
+            if = {
+                limit = {
+                    OR = {
+                        technology_group = muslim
+                        technology_group = ottoman
+                        technology_group = persian_tech_group
+                    }
+                }
+                apply_sprite_pack = dlc098_sle_sprite_pack
+            }
+        }
+
+        ai_will_do = {
+            factor = 100
+            modifier = {
+                factor = 0
+                is_subject = no
+            }
+        }
+    }
+
+    # ============================================================
+    # Pirate King
+    # ============================================================
+    pirate_king_decision = {
+        major = yes
+
+        potential = {
+            always = no
+            has_reform = pirate_republic_reform
+            NOT = { has_dlc = "Dharma" }
+            NOT = { has_dlc = "Emperor" }
+        }
+
+        allow = {
+            adm_tech = 29
+            stability = 1
+
+            custom_trigger_tooltip = {
+                tooltip = recently_changed_government_flag_tooltip
+                OR = {
+                    NOT = { has_country_flag = recently_changed_government_flag }
+                    had_country_flag = { flag = recently_changed_government_flag days = 9125 }
+                }
+            }
+        }
+
+        effect = {
+            add_stability = -1
+            set_country_flag = recently_changed_government_flag
+        }
+
+        ai_will_do = { factor = 1 }
+    }
+
+    # ============================================================
+    # Black Market Consortium
+    # ============================================================
+    black_market_consortium_decision = {
+        major = yes
+
+        potential = {
+            always = no
+            has_reform = pirate_republic_reform
+            NOT = { has_dlc = "Dharma" }
+            NOT = { has_dlc = "Emperor" }
+        }
+
+        allow = {
+            adm_tech = 29
+            full_idea_group = trade_ideas
+            stability = 1
+
+            custom_trigger_tooltip = {
+                tooltip = recently_changed_government_flag_tooltip
+                OR = {
+                    NOT = { has_country_flag = recently_changed_government_flag }
+                    had_country_flag = { flag = recently_changed_government_flag days = 9125 }
+                }
+            }
+        }
+
+        effect = {
+            add_stability = -1
+            set_country_flag = recently_changed_government_flag
+        }
+
+        ai_will_do = { factor = 0 }
+    }
+
+    # ============================================================
+    # War Against the World
+    # ============================================================
+    war_against_the_world_decision = {
+        major = yes
+
+        potential = {
+            always = no
+            has_reform = pirate_republic_reform
+            NOT = { has_dlc = "Dharma" }
+            NOT = { has_dlc = "Emperor" }
+        }
+
+        allow = {
+            adm_tech = 29
+            republican_tradition = 90
+            stability = 1
+
+            custom_trigger_tooltip = {
+                tooltip = recently_changed_government_flag_tooltip
+                OR = {
+                    NOT = { has_country_flag = recently_changed_government_flag }
+                    had_country_flag = { flag = recently_changed_government_flag days = 9125 }
+                }
+            }
+        }
+
+        effect = {
+            add_stability = -1
+            abolish_slavery_effect = yes
+            set_country_flag = recently_changed_government_flag
+        }
+
+        ai_will_do = { factor = 0 }
+    }
+
+    # ============================================================
+    # Lower the Black Flag
+    # ============================================================
+    lower_black_flag_decision = {
+        major = yes
+
+        potential = {
+            always = no
+            has_reform = pirate_republic_reform
+            NOT = { has_dlc = "Dharma" }
+            NOT = { has_dlc = "Emperor" }
+        }
+
+        allow = {
+            stability = 1
+
+            custom_trigger_tooltip = {
+                tooltip = recently_changed_government_flag_tooltip
+                OR = {
+                    NOT = { has_country_flag = recently_changed_government_flag }
+                    had_country_flag = { flag = recently_changed_government_flag days = 9125 }
+                }
+            }
+        }
+
+        effect = {
+            add_stability = -1
+            set_country_flag = recently_changed_government_flag
+        }
+
+        ai_will_do = { factor = 0 }
+    }
+}

@@ -1,0 +1,44 @@
+#3156 - Suceava
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Suceava"
+is_city = yes
+
+#Province Culture
+culture = romanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = wool
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MOL
+controller = MOL
+add_core = MOL
+
+#Claimants
+add_core = SCV
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 2
+
+#Commerce
+center_of_trade = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

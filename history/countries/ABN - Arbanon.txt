@@ -1,0 +1,50 @@
+#ABN - Arbanon
+government = monarchy
+primary_culture = albanian
+add_accepted_culture = greek
+religion = catholic
+technology_group = byzantine_tech_group
+unit_type = eastern
+capital = 4175
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Arbanon stands as a prestigious sovereign
+    # Albanian state under Demetrio Progoni. It functions as an independent
+    # Principality, perfectly matching line 23 of your master blueprint matrix.
+    add_government_reform = vu_unlocked_eue_principality_reform
+    government_rank = 7 # Principality Tier
+
+    historical_rival = EPI # Despotate of Epirus / Immediate aggressive southern neighbor contesting Epirus-Albanian borders
+    historical_rival = VEN # Republic of Venice / Encroaching maritime trade threat seizing local coastal ports
+    historical_friend = SER # Serbia / Synced to your active database tag
+
+    monarch = {
+        name = "Demetrio"
+        monarch_name = "Demetrio I"
+        dynasty = "Progoni"
+        birth_date = 1180.1.1
+        adm = 4
+        dip = 4
+        mil = 4
+    }
+    heir = {
+        name = "Gjin"
+        monarch_name = "Gjin I"
+        dynasty = "Progoni"
+        birth_date = 1205.1.1
+        death_date = 1255.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Demetrio Progoni"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

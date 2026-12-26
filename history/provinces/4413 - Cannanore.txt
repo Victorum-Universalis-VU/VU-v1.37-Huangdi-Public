@@ -1,0 +1,33 @@
+#4413 - Cannanore
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Cannanore"
+is_city = yes
+
+#Province Culture
+culture = malayalam
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KLT
+controller = KLT
+add_core = KLT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 8

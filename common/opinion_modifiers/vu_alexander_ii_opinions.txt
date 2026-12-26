@@ -1,0 +1,21 @@
+# VU - opinions for the risings against Alexander II (events/vu_alexander_ii_risings.txt), Darth Modus 2026-10-30.
+
+vu_left_the_west_alone = {
+	opinion = 25
+	yearly_decay = 1
+}
+
+vu_hanged_our_farmers = {
+	opinion = -50
+	yearly_decay = 2
+}
+
+vu_let_the_burning_pass = {
+	opinion = 20
+	yearly_decay = 1
+}
+
+vu_recognised_our_lord = {
+	opinion = 50
+	yearly_decay = 1
+}

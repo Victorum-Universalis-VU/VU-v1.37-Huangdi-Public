@@ -1,0 +1,227 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - THE RISINGS AGAINST ALEXANDER II, 1221-1236
+#==========================================================
+#(Darth Modus, 2026-10-30) The sequel to the Northern Rebellion of 1215 (vu_northern_rebellion.txt).
+#Alexander II spent the rest of his reign bringing the Gaelic west, the Norse north and the
+#old lordships under the Crown. Each event fires for Scotland inside its historical window
+#and gives the player the king's choice:
+#  .1 1221-1225  The expedition into Argyll (Clann Somhairle; Ruaidhri driven out of Kintyre)
+#  .2 1222-1224  The burning of Bishop Adam of Caithness at Halkirk
+#  .3 1229-1232  The last rising of the Meic Uilleim (Gilleasbuig)
+#  .4            -> Forfar: the last of the line (Modus 2026-10-30: player choice)
+#  .5 1234-1236  The Galloway succession (Alan dies without a lawful son; the Gaels rise for Thomas)
+#Sources: Oram, Alexander II (2005); Wikipedia: Scottish expedition into Argyll (1221-1222),
+#MacWilliam pretenders, Galloway revolt of 1234-1235.
+namespace = vu_alexander_ii_risings
+
+#------------------------------------------------------------
+# EVENT 1: THE EXPEDITION INTO ARGYLL (1221-1225)
+#------------------------------------------------------------
+#Shortly after his wedding to Joan of England (21 June 1221), Alexander took a fleet and an army
+#into Argyll against Clann Somhairle. Argyll, Cowal, Knapdale and Kintyre were brought under the
+#Crown, and Ruaidhri mac Raghnaill was driven from Kintyre in favour of his brother Domhnall.
+country_event = {
+    id = vu_alexander_ii_risings.1
+    title = vu_alexander_ii_risings.1.t
+    desc = vu_alexander_ii_risings.1.desc
+    picture = vu_scotland_argyll_expedition_eventPicture
+
+    fire_only_once = yes
+    mean_time_to_happen = { months = 12 }
+
+    trigger = {
+        tag = SCO
+        is_year = 1221
+        NOT = { is_year = 1226 }
+        exists = CBE
+        CBE = { NOT = { is_subject_of = ROOT } }
+        NOT = { war_with = CBE }
+    }
+
+    option = {
+        #Take the fleet into Argyll
+        name = vu_alexander_ii_risings.1.a
+        ai_chance = { factor = 80 }
+        add_army_tradition = 5
+        add_casus_belli = {
+            target = CBE
+            type = cb_vassalize_mission
+            months = 120
+        }
+    }
+    option = {
+        #Leave the west to its own lords
+        name = vu_alexander_ii_risings.1.b
+        ai_chance = { factor = 20 }
+        add_prestige = -10
+        CBE = { add_opinion = { who = ROOT modifier = vu_left_the_west_alone } }
+    }
+}
+
+#------------------------------------------------------------
+# EVENT 2: THE BURNING OF BISHOP ADAM (1222-1224)
+#------------------------------------------------------------
+#In 1222 the farmers of Caithness, angered by Bishop Adam's tithes, burned him in his hall at
+#Halkirk - at the instigation, it was said, of the Earl, Jon Haraldsson. The king came north,
+#hanged most of the burners and mutilated the rest, and the Earl paid for it with his lands.
+country_event = {
+    id = vu_alexander_ii_risings.2
+    title = vu_alexander_ii_risings.2.t
+    desc = vu_alexander_ii_risings.2.desc
+    picture = vu_scotland_bishop_adam_eventPicture
+
+    fire_only_once = yes
+    mean_time_to_happen = { months = 6 }
+
+    trigger = {
+        tag = SCO
+        is_year = 1222
+        NOT = { is_year = 1225 }
+        exists = CT5
+    }
+
+    option = {
+        #Ride north and hang the burners
+        name = vu_alexander_ii_risings.2.a
+        ai_chance = { factor = 80 }
+        add_prestige = 10
+        add_legitimacy = 5
+        add_treasury = 25 #the Earl's fine
+        CT5 = { add_opinion = { who = ROOT modifier = vu_hanged_our_farmers } }
+    }
+    option = {
+        #Leave it to the Earl and the Pope
+        name = vu_alexander_ii_risings.2.b
+        ai_chance = { factor = 20 }
+        add_prestige = -15
+        CT5 = { add_opinion = { who = ROOT modifier = vu_let_the_burning_pass } }
+    }
+}
+
+#------------------------------------------------------------
+# EVENT 3: THE LAST RISING OF THE MEIC UILLEIM (1229-1232)
+#------------------------------------------------------------
+#Gilleasbuig mac Uilleim and his sons rose in the north once more and were run down by the king's
+#men. Only fires once the MacWilliams' own lordship (MCW) is gone - if they still hold Moray as a
+#state, the 1215 rising has not ended and this one has no place.
+country_event = {
+    id = vu_alexander_ii_risings.3
+    title = vu_alexander_ii_risings.3.t
+    desc = vu_alexander_ii_risings.3.desc
+    picture = vu_scotland_meic_uilleim_eventPicture
+
+    fire_only_once = yes
+    mean_time_to_happen = { months = 12 }
+
+    trigger = {
+        tag = SCO
+        is_year = 1229
+        NOT = { is_year = 1233 }
+        NOT = { exists = MCW }
+        owns = 3453 #Moray
+        is_at_war = no
+    }
+
+    option = {
+        #Send the earls north
+        name = vu_alexander_ii_risings.3.a
+        3453 = {
+            spawn_rebels = {
+                type = pretender_rebels
+                size = 2
+                leader = "Gilleasbuig mac Uilleim"
+            }
+        }
+        hidden_effect = {
+            country_event = { id = vu_alexander_ii_risings.4 days = 120 }
+        }
+    }
+}
+
+#------------------------------------------------------------
+# EVENT 4: FORFAR - THE LAST OF THE LINE
+#------------------------------------------------------------
+#When the rising was over, the last of the Meic Uilleim - an infant girl - was put to death in the
+#market place of Forfar, in sight of the people; the English Lanercost chronicle recorded it with
+#horror. The player may follow history, or spare her and leave a claimant in the world.
+country_event = {
+    id = vu_alexander_ii_risings.4
+    title = vu_alexander_ii_risings.4.t
+    desc = vu_alexander_ii_risings.4.desc
+    picture = vu_scotland_forfar_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        #The line ends at Forfar
+        name = vu_alexander_ii_risings.4.a
+        ai_chance = { factor = 70 }
+        add_legitimacy = 10
+        add_prestige = -10
+        set_global_flag = vu_meic_uilleim_line_ended
+    }
+    option = {
+        #Spare the child
+        name = vu_alexander_ii_risings.4.b
+        ai_chance = { factor = 30 }
+        add_prestige = 5
+        add_legitimacy = -10
+        custom_tooltip = vu_meic_uilleim_spared_tt
+        set_global_flag = vu_meic_uilleim_child_spared #a living MacWilliam claimant - for future content
+    }
+}
+
+#------------------------------------------------------------
+# EVENT 5: THE GALLOWAY SUCCESSION (1234-1236)
+#------------------------------------------------------------
+#Alan of Galloway died in 1234 leaving three daughters and an illegitimate son, Thomas. Alexander
+#divided the lordship between the daughters' husbands by feudal law; the Gaels of Galloway, holding
+#to their own custom, rose for Thomas. Ferchar of Ross saved the royal army, Walter Comyn was driven
+#out, and the Earl of Dunbar ended the revolt in 1235.
+country_event = {
+    id = vu_alexander_ii_risings.5
+    title = vu_alexander_ii_risings.5.t
+    desc = vu_alexander_ii_risings.5.desc
+    picture = vu_scotland_galloway_succession_eventPicture
+
+    fire_only_once = yes
+    mean_time_to_happen = { months = 6 }
+
+    trigger = {
+        tag = SCO
+        is_year = 1234
+        NOT = { is_year = 1237 }
+        exists = GWY
+        GWY = { is_subject_of = ROOT }
+        is_at_war = no
+    }
+
+    option = {
+        #Divide Galloway among the heiresses
+        name = vu_alexander_ii_risings.5.a
+        ai_chance = { factor = 70 }
+        inherit = GWY
+        add_legitimacy = 5
+        3008 = { #Galloway
+            spawn_rebels = {
+                type = pretender_rebels
+                size = 2
+                leader = "Thomas of Galloway"
+            }
+        }
+    }
+    option = {
+        #Let the Gaels have their lord
+        name = vu_alexander_ii_risings.5.b
+        ai_chance = { factor = 30 }
+        add_legitimacy = -5
+        GWY = {
+            define_ruler = {
+                name = "Thomas"
+                dynasty = "de Galloway"
+            }
+            add_opinion = { who = ROOT modifier = vu_recognised_our_lord }
+        }
+    }
+}

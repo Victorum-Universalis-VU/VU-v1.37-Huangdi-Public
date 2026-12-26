@@ -1,0 +1,33 @@
+#3583 - Gleisdorf
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Erbersdorf"
+is_city = yes
+
+#Province Culture
+culture = austrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = herbs 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = STY
+controller = STY
+add_core = STY
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 3

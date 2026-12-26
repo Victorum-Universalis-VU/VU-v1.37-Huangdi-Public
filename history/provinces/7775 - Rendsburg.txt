@@ -1,0 +1,33 @@
+#7775 - Rendsburg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rendsburg"
+is_city = yes
+
+#Province Culture
+culture = holsatian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SHL
+controller = SHL
+add_core = SHL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3 
+base_production = 3 
+base_manpower = 2 

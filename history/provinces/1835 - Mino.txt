@@ -1,0 +1,46 @@
+#1835 - Mino
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Inabayama"
+is_city = yes
+
+#Province Culture
+culture = tokai 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = paper #Mino washi
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Ouchi (Hiraga) Koreyoshi - shugo of Mino, Iga, Ise, Echizen - VU 2026-10-28)
+owner = HRG
+controller = HRG
+add_core = HRG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_manpower = 1
+base_production = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Inabayama Castle
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = TKI
+	controller = TKI
+	add_core = TKI
+	remove_core = HRG
+}

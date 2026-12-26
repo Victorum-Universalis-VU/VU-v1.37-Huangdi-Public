@@ -1,0 +1,45 @@
+#10131 - Suixi (split from 2159, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Suixi"
+is_city = yes
+
+#Province Culture
+culture = qiong_lei
+
+#Province Religion
+religion = taoism
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Claimants
+add_core = YUE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = SNG
+	remove_core = YUE
+} # VU revert to 1444 - DM

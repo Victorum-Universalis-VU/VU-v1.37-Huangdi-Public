@@ -1,0 +1,96 @@
+#VU 2026-10-31 (Modus): RE-PURPOSED as the COUNCIL OF FIFTEEN (Provisions of Oxford, 1258) - one council at a time,
+# see common/government_reforms/vu_english_council_reforms.txt. Buttons (Modus's art): adm Richard de Clare,
+# dip Walter de Cantilupe, mil Roger Bigod (Earl Marshal). Identifiers keep the old vu_baronial_council_ names.
+#VU - The Baronial Council of England (Darth Modus, 2026-10-14). Modelled on the Council of Nobles
+# (27_council_of_nobles_mechanic.txt, Bohemia) and the Privy Council (28_privy_council_mechanic.txt).
+# Granted by vu_eng_baronial_council_reform (vu_parliament_reforms.txt) - England's tier-2 reform in
+# 1215, replaced by the Parliament of England in 1265 (vu_english_parliament.1).
+# The Great Council (Magnum Concilium) of earls, barons and bishops: it grants the king his aids
+# (Magna Carta cl.12/14), holds him to the Charter, and answers his summons to the feudal host.
+# The mechanic accrues "Baronial Consensus"; the Crown spends it to convene the council, which adds a
+# 10-year session modifier and fires a meeting event. AI never uses it (ai_chance factor 0).
+
+vu_baronial_council_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 23 #VU 2026-10-30: own frame (Modus's art: Magna Carta with seal - Baronial Council) - was 22 = Bohemian Council of Nobles
+
+	available = {
+		has_dlc = "Domination"
+	}
+
+	powers = {
+		vu_baronial_consensus = {
+			max = 100
+			base_monthly_growth = 0.25
+			scaled_modifier = {
+				modifier = {
+					legitimacy = 0.5
+					nobles_loyalty_modifier = 0.10
+					vassal_income = 0.10
+				}
+			}
+		}
+	}
+
+	interactions = {
+		vu_baronial_council_aid_interaction = {
+			icon = GFX_vu_baronial_council_adm_button
+			cost_type = vu_baronial_consensus
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_baronial_council_aid_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_baronial_council_aid_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_baronial_council.1
+					tooltip = vu_baronial_council_aid_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_baronial_council_charter_interaction = {
+			icon = GFX_vu_baronial_council_dip_button
+			cost_type = vu_baronial_consensus
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_baronial_council_charter_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_baronial_council_charter_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_baronial_council.2
+					tooltip = vu_baronial_council_charter_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+
+		vu_baronial_council_host_interaction = {
+			icon = GFX_vu_baronial_council_mil_button
+			cost_type = vu_baronial_consensus
+			cost = 50
+			trigger = {
+				NOT = { has_country_modifier = vu_baronial_council_host_session }
+			}
+			effect = {
+				add_country_modifier = {
+					name = vu_baronial_council_host_session
+					duration = 3650
+				}
+				country_event = {
+					id = vu_baronial_council.3
+					tooltip = vu_baronial_council_host_interaction_tooltip
+				}
+			}
+			ai_chance = { factor = 0 }
+		}
+	}
+}

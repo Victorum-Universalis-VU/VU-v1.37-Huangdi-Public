@@ -1,0 +1,1184 @@
+country_decisions = {	
+	estate_bureaucrats_encourage_fisheries = {
+		color = { 195 160 20 }
+		potential = {
+			has_estate = estate_bureaucrats
+			num_of_ports = 1
+			has_enabled_estate_action = {
+				estate_action = EXPAND_FISHERIES
+			}
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_bureaucrats
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = EXPAND_FISHERIES
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = EXPAND_FISHERIES
+			}
+			estate_action = {
+				estate_action = EXPAND_FISHERIES
+			}
+			increase_estate_action_counter = {
+				estate = estate_bureaucrats
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_bureaucrats
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+	estate_bureaucrats_encourage_growth_cities = {
+		color = { 195 160 20 }
+		potential = {
+			has_estate = estate_bureaucrats
+			num_of_ports = 1
+			has_enabled_estate_action = {
+				estate_action = GROW_CITIES
+			}
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_bureaucrats
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = GROW_CITIES
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = GROW_CITIES
+			}
+			estate_action = {
+				estate_action = GROW_CITIES
+			}
+			increase_estate_action_counter = {
+				estate = estate_bureaucrats
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_bureaucrats
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+	estate_bureaucrats_encourage_commercial_activity = {
+		color = { 195 160 20 }
+		potential = {
+			has_estate = estate_bureaucrats
+			num_of_ports = 1
+			has_enabled_estate_action = {
+				estate_action = PROMOTE_COMMERCE
+			}
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_bureaucrats
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = PROMOTE_COMMERCE
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = PROMOTE_COMMERCE
+			}
+			estate_action = {
+				estate_action = PROMOTE_COMMERCE
+			}
+			increase_estate_action_counter = {
+				estate = estate_bureaucrats
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_bureaucrats
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+	estate_bureaucrats_expand_mining_industry = {
+		color = { 195 160 20 }
+		potential = {
+			has_estate = estate_bureaucrats
+			num_of_ports = 1
+			has_enabled_estate_action = {
+				estate_action = EXPAND_MINING
+			}
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_bureaucrats
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = EXPAND_MINING
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = EXPAND_MINING
+			}
+			estate_action = {
+				estate_action = EXPAND_MINING
+			}
+			increase_estate_action_counter = {
+				estate = estate_bureaucrats
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_bureaucrats
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+	estate_bureaucrats_encourage_urban_industry = {
+		color = { 195 160 20 }
+		potential = {
+			has_estate = estate_bureaucrats
+			num_of_ports = 1
+			has_enabled_estate_action = {
+				estate_action = PROMOTE_URBAN_INDUSTRY
+			}
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_bureaucrats
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = PROMOTE_URBAN_INDUSTRY
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = PROMOTE_URBAN_INDUSTRY
+			}
+			estate_action = {
+				estate_action = PROMOTE_URBAN_INDUSTRY
+			}
+			increase_estate_action_counter = {
+				estate = estate_bureaucrats
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_bureaucrats
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+	estate_bureaucrats_encourage_rural_development = {
+		color = { 195 160 20 }
+		potential = {
+			has_estate = estate_bureaucrats
+			num_of_ports = 1
+			has_enabled_estate_action = {
+				estate_action = PROMOTE_RURAL_DEVELOPMENT
+			}
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_bureaucrats
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = PROMOTE_RURAL_DEVELOPMENT
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = PROMOTE_RURAL_DEVELOPMENT
+			}
+			estate_action = {
+				estate_action = PROMOTE_RURAL_DEVELOPMENT
+			}
+			increase_estate_action_counter = {
+				estate = estate_bureaucrats
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_bureaucrats
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_aristocracy_holdings_restrict_property = {
+		color = { 125 40 175 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = ARISTOCRATIC_PROPERTY
+			}
+			has_estate = estate_aristocracy
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_aristocracy
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = ARISTOCRATIC_PROPERTY
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = ARISTOCRATIC_PROPERTY
+			}
+			estate_action = {
+				estate_action = ARISTOCRATIC_PROPERTY
+			}
+			increase_estate_action_counter = {
+				estate = estate_aristocracy
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_aristocracy
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_aristocracy_organisation_expand_fiefdoms = {
+		color = { 125 40 175 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = EXPAND_FIEFDOMS
+			}
+			has_estate = estate_aristocracy
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_aristocracy
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = EXPAND_FIEFDOMS
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = EXPAND_FIEFDOMS
+			}
+			estate_action = {
+				estate_action = EXPAND_FIEFDOMS
+			}
+			increase_estate_action_counter = {
+				estate = estate_aristocracy
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_aristocracy
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_aristocracy_organisation_abolish_peerage = {
+		color = { 125 40 175 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = ABOLISH_PEERAGE
+			}
+			has_estate = estate_aristocracy
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_aristocracy
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = ABOLISH_PEERAGE
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = ABOLISH_PEERAGE
+			}
+			estate_action = {
+				estate_action = ABOLISH_PEERAGE
+			}
+			increase_estate_action_counter = {
+				estate = estate_aristocracy
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_aristocracy
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_army_officers_social_military_colonies = {
+		color = { 240 25 50 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = MILITARY_COLONIES
+			}
+			has_estate = estate_army_officers
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_army_officers
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = MILITARY_COLONIES
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = MILITARY_COLONIES
+			}
+			estate_action = {
+				estate_action = MILITARY_COLONIES
+			}
+			increase_estate_action_counter = {
+				estate = estate_army_officers
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_army_officers
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_army_officers_manpower_muster = {
+		color = { 240 25 50 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = MANPOWER_MUSTER
+			}
+			has_estate = estate_army_officers
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_army_officers
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = MANPOWER_MUSTER
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = MANPOWER_MUSTER
+			}
+			estate_action = {
+				estate_action = MANPOWER_MUSTER
+			}
+			increase_estate_action_counter = {
+				estate = estate_army_officers
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_army_officers
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_army_officers_promote_mongol_officers = {
+		color = { 240 25 50 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = PROMOTE_MONGOL_GENERAL
+			}
+			has_estate = estate_army_officers
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_army_officers
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = PROMOTE_MONGOL_GENERAL
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = PROMOTE_MONGOL_GENERAL
+			}
+			estate_action = {
+				estate_action = PROMOTE_MONGOL_GENERAL
+			}
+			increase_estate_action_counter = {
+				estate = estate_army_officers
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_army_officers
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}	
+    estate_army_officers_inspect_provincial_garrisons = {
+		color = { 240 25 50 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = INSPECT_PROVINCIAL_GARRISON
+			}
+			has_estate = estate_army_officers
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_army_officers
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = INSPECT_PROVINCIAL_GARRISON
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = INSPECT_PROVINCIAL_GARRISON
+			}
+			estate_action = {
+				estate_action = INSPECT_PROVINCIAL_GARRISON
+			}
+			increase_estate_action_counter = {
+				estate = estate_army_officers
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_army_officers
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}	
+    estate_merchants_fiscal_silver_standard = {
+		color = { 11 142 24 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = SILVER_STANDARD
+			}
+			has_estate = estate_merchants
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_merchants
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = SILVER_STANDARD
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = SILVER_STANDARD
+			}
+			estate_action = {
+				estate_action = SILVER_STANDARD
+			}
+			increase_estate_action_counter = {
+				estate = estate_merchants
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_merchants
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_artisans_economic_grant_urban_tax_exemptions = {
+		color = { 56 185 255 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = URBAN_TAX_EXEMPTIONS
+			}
+			has_estate = estate_artisans
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_artisans
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = URBAN_TAX_EXEMPTIONS
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = URBAN_TAX_EXEMPTIONS
+			}
+			estate_action = {
+				estate_action = URBAN_TAX_EXEMPTIONS
+			}
+			increase_estate_action_counter = {
+				estate = estate_artisans
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_artisans
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_temple_administration_religious_donation = {
+		color = { 255 122 188 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = RELIGIOUS_DONATION
+			}
+			has_estate = estate_temple
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_temple
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = RELIGIOUS_DONATION
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = RELIGIOUS_DONATION
+			}
+			estate_action = {
+				estate_action = RELIGIOUS_DONATION
+			}
+			increase_estate_action_counter = {
+				estate = estate_temple
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_temple
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_eunuchs_grant_personal_estate = {
+		color = { 124 43 78 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = GRANT_EUNUCH_ESTATE
+			}
+			has_estate = estate_eunuchs
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_eunuchs
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = GRANT_EUNUCH_ESTATE
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = GRANT_EUNUCH_ESTATE
+			}
+			estate_action = {
+				estate_action = GRANT_EUNUCH_ESTATE
+			}
+			increase_estate_action_counter = {
+				estate = estate_eunuchs
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_eunuchs
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+	estate_eunuchs_dispatch_eunuch_envoys  = {
+		color = { 124 43 78 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = DISPATCH_EUNUCH_ENVOYS
+			}
+			has_estate = estate_eunuchs
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_eunuchs
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = DISPATCH_EUNUCH_ENVOYS
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = DISPATCH_EUNUCH_ENVOYS
+			}
+			estate_action = {
+				estate_action = DISPATCH_EUNUCH_ENVOYS
+			}
+			increase_estate_action_counter = {
+				estate = estate_eunuchs
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_eunuchs
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_eunuchs_placate_subjects = {
+		color = { 124 43 78 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = PLACATE_EUNUCH_SUBJECTS
+			}
+			has_estate = estate_eunuchs
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_eunuchs
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = PLACATE_EUNUCH_SUBJECTS
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = PLACATE_EUNUCH_SUBJECTS
+			}
+			estate_action = {
+				estate_action = PLACATE_EUNUCH_SUBJECTS
+			}
+			increase_estate_action_counter = {
+				estate = estate_eunuchs
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_eunuchs
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_eunuchs_investigate_court  = {
+		color = { 124 43 78 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = INVESTIGATE_EUNUCH_COURT
+			}
+			has_estate = estate_eunuchs
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_eunuchs
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = INVESTIGATE_EUNUCH_COURT
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = INVESTIGATE_EUNUCH_COURT
+			}
+			estate_action = {
+				estate_action = INVESTIGATE_EUNUCH_COURT
+			}
+			increase_estate_action_counter = {
+				estate = estate_eunuchs
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_eunuchs
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+	
+    estate_eunuchs_theologian = {
+		color = { 124 43 78 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = RECRUIT_EUNUCH_THEOLOGIAN
+			}
+			has_estate = estate_eunuchs
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_eunuchs
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = RECRUIT_EUNUCH_THEOLOGIAN
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = RECRUIT_EUNUCH_THEOLOGIAN
+			}
+			estate_action = {
+				estate_action = RECRUIT_EUNUCH_THEOLOGIAN
+			}
+			increase_estate_action_counter = {
+				estate = estate_eunuchs
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_eunuchs
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_eunuchs_statesman  = {
+		color = { 124 43 78 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = RECRUIT_EUNUCH_STATESMAN
+			}
+			has_estate = estate_eunuchs
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_eunuchs
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = RECRUIT_EUNUCH_STATESMAN
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = RECRUIT_EUNUCH_STATESMAN
+			}
+			estate_action = {
+				estate_action = RECRUIT_EUNUCH_STATESMAN
+			}
+			increase_estate_action_counter = {
+				estate = estate_eunuchs
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_eunuchs
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_eunuchs_administrator  = {
+		color = { 124 43 78 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = RECRUIT_EUNUCH_ADMINISTRATOR
+			}
+			has_estate = estate_eunuchs
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_eunuchs
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = RECRUIT_EUNUCH_ADMINISTRATOR
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = RECRUIT_EUNUCH_ADMINISTRATOR
+			}
+			estate_action = {
+				estate_action = RECRUIT_EUNUCH_ADMINISTRATOR
+			}
+			increase_estate_action_counter = {
+				estate = estate_eunuchs
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_eunuchs
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+    estate_eunuchs_investigate_corruption = {
+		color = { 124 43 78 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = EUNUCH_ANTI_CORRUPTION
+			}
+			has_estate = estate_eunuchs
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_eunuchs
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = EUNUCH_ANTI_CORRUPTION
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = EUNUCH_ANTI_CORRUPTION
+			}
+			estate_action = {
+				estate_action = EUNUCH_ANTI_CORRUPTION
+			}
+			increase_estate_action_counter = {
+				estate = estate_eunuchs
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_eunuchs
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}	
+    estate_eunuchs_provincial_inspection = {
+		color = { 124 43 78 }
+		potential = {
+			has_enabled_estate_action = {
+				estate_action = PROVINCIAL_INSPECTION
+			}
+			has_estate = estate_eunuchs
+		}
+		allow = {
+			has_not_any_estate_disaster_active = yes
+			estate_loyalty = {
+				estate = estate_eunuchs
+				loyalty = 30
+			}
+			estate_action_off_cooldown = {
+				estate_action = PROVINCIAL_INSPECTION
+				days = 3650
+			}
+		}
+		effect = {
+			set_estate_action_cooldown = {
+				estate_action = PROVINCIAL_INSPECTION
+			}
+			estate_action = {
+				estate_action = PROVINCIAL_INSPECTION
+			}
+			increase_estate_action_counter = {
+				estate = estate_eunuchs
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					estate_loyalty = {
+						estate = estate_eunuchs
+						loyalty = 50
+					}	
+				}
+			}
+			modifier = {
+				factor = 0
+				treasury = 1
+			}
+		}
+	}
+}

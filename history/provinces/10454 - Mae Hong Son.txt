@@ -1,0 +1,43 @@
+#10454 - Mae Hong Son
+# Central Thailand from Sphinxy's VU China Alpha (his 10418); 1215 state follows our 8640.
+
+#Tak
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mae Hong Son"
+is_city = yes
+
+#Province Culture
+culture = central_thai
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = silver
+
+#Default (1215.5.3: the Khmer Empire of Jayavarman VII at its greatest extent (Lavo, Suvarnapura, Sukhothai, Phimai, Say Fong) - VU 2026-10-28)
+owner = KHM
+controller = KHM
+add_core = KHM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	culture = miao
+	owner = SUK
+	controller = SUK
+	add_core = SUK
+	remove_core = KHM
+}

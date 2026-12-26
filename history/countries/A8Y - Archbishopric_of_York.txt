@@ -1,0 +1,73 @@
+#ADL - Arundel
+government = monarchy
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was west_country (accents are province modifiers now)
+capital = 4371 #Chichester
+
+#Global Diplomatic Defaults
+historical_rival = A8Y # York / Synced to your active database tag
+historical_friend = LCA # Lancaster / Synced to your active database tag
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Autonomous Anglo-Norman marcher honor under the d'Aubigny line.
+    add_government_reform = vu_eng_earldom_reform
+    government_rank = 4 # Earldom Tier
+
+    historical_rival = B0L # London / Synced to your active database tag
+    historical_friend = ENG # Kingdom of England / Strategic crown anchor defense layer
+
+    monarch = {
+        name = "William"
+        monarch_name = "William III"
+        dynasty = "d'Aubigny"
+        birth_date = 1174.1.1
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "William"
+        monarch_name = "William IV"
+        dynasty = "d'Aubigny"
+        birth_date = 1200.1.1
+        death_date = 1224.8.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "South Coast Warden"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    # Redundant reform and rank strings omitted.
+    monarch = {
+        name = "William"
+        monarch_name = "William IX"
+        dynasty = "FitzAlan"
+        birth_date = 1417.11.23
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas II"
+        dynasty = "FitzAlan"
+        birth_date = 1444.1.1
+        claim = 95
+        adm = 2
+        dip = 2
+        mil = 3
+    }
+}

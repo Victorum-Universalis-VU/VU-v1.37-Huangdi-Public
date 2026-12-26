@@ -1,0 +1,62 @@
+#248 - Lothian
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Edinburgh"
+is_city = yes
+
+#Province Culture
+culture = lowland_scottish #Was scottish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SCO
+controller = SCO
+add_core = SCO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 4
+base_manpower = 5
+
+#Commerce
+center_of_trade = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+	name = forth_estuary_modifier
+	duration = -1
+}
+
+#Special Modifiers
+add_permanent_province_modifier = {
+    name = navalbase_modifier_2
+    duration = -1
+}
+
+#VU 2026-10-31 (Modus): the Grahams' lands before Clan Graham exists as a country - Dalkeith, granted to William de Graham by David I (c.1127), resigned to William Douglas in 1342.
+#Display only; removed by vu_graham_lands.1 once CGR exists (released, or the 1444 start).
+add_permanent_province_modifier = {
+    name = vu_graham_lands
+    duration = -1
+}
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+#fort_15th = yes

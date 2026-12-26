@@ -1,0 +1,41 @@
+#4255 - Pronsk
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Pronsk"
+is_city = yes
+
+#Province Culture
+culture = ryazanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = iron   
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PRS
+controller = PRS
+add_core = PRS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 4 
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

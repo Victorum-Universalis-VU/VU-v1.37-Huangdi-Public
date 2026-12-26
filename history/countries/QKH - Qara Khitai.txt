@@ -1,0 +1,30 @@
+#QKH - Qara Khitai (Kara-Khitan Khanate / Western Liao)
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 4
+technology_group = chinese
+religion = mahayana
+primary_culture = uyghur
+capital = 739 #Kashgar
+
+#History by DM
+1215.5.3 = {
+	# Kara-Khitan Khanate under the Naiman usurper Kuchlug (seized the gurkhan throne 1211, ruled until the Mongol conquest 1218)
+	monarch = {
+		name = "Kuchlug"
+		monarch_name = "Kuchlug"
+		dynasty = "Naiman"
+		birth_date = 1180.1.1
+		adm = 2
+		dip = 1
+		mil = 4
+	}
+	leader = {
+		name = "Kuchlug"
+		type = general
+		fire = 2
+		shock = 4
+		manuever = 4
+		siege = 1
+	}
+}

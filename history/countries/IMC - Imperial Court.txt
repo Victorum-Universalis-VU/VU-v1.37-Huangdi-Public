@@ -1,0 +1,21 @@
+#IMC - Imperial Court
+#VU 2026-10-28: 1215 Japan tag (see vu_dev_notes / memory project_japan_1215)
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 9
+primary_culture = kinki
+religion = shinto
+technology_group = japanese
+capital = 1020
+
+#Emperor Juntoku (r. 1210-1221), son of Retired Emperor Go-Toba, who ruled from the cloister (insei) and plotted against Kamakura - the Jokyu War of 1221.
+1210.12.12 = {
+	monarch = {
+		name = "Juntoku"
+		dynasty = "Yamato"
+		birth_date = 1197.10.22
+		adm = 3
+		dip = 4
+		mil = 2
+	}
+}

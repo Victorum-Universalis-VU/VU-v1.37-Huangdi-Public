@@ -1,0 +1,128 @@
+estate_bureaucrats = {
+	icon = 8
+	
+	trigger = {
+		vu_has_chinese_estates = yes	#VU 2026-12: Korea uses its own estates
+	}
+	
+	# These scale with loyalty & power
+	country_modifier_happy = {
+		development_cost = -0.10	
+        state_maintenance_modifier = -0.20		
+		governing_capacity_modifier = 0.10
+        global_autonomy = -0.05		
+		build_cost = -0.15
+		yearly_corruption = 0.05
+		meritocracy = 0.25
+		imperial_mandate = 0.01
+		eunuchs_loyalty_modifier = -0.10
+	}
+	country_modifier_neutral = {
+	    development_cost = -0.05
+		state_maintenance_modifier = -0.10
+        build_cost = -0.10		
+		global_autonomy = 0.010
+		yearly_corruption = 0.10
+		meritocracy = 0.125
+		eunuchs_loyalty_modifier = -0.05
+	}	
+	country_modifier_angry = {
+		development_cost = 0.10
+        state_maintenance_modifier = 0.25	
+		governing_capacity_modifier = -0.20	
+		global_autonomy = 0.15
+		build_cost = 0.25		
+		meritocracy = -0.25
+		imperial_mandate = -0.02
+		yearly_corruption = 0.20
+	}
+
+	land_ownership_modifier = {
+		
+	}
+	
+	province_independence_weight = {
+		factor = 1
+	}
+
+	# Influence modifiers
+	base_influence = 10
+
+	influence_modifier = {
+		desc = EST_VAL_OTHER_ESTATE_IN_POWER
+		trigger = {
+			OR = {
+				has_disaster = estate_nobility_disaster
+				has_disaster = estate_church_disaster
+				has_disaster = estate_brahmins_disaster
+				has_disaster = estate_jains_disaster
+			}
+		}	
+		influence = -40
+	}
+	
+	privileges = {
+	    estate_bureaucrats_development_public_works
+		estate_bureaucrats_development_encourage_rural_development
+		estate_bureaucrats_development_encourage_urban_industries
+		estate_bureaucrats_development_encourage_mining_industry
+		estate_bureaucrats_development_encourage_fisheries
+		estate_bureaucrats_development_encourage_growth_cities
+		estate_bureaucrats_development_encourage_commercial_activity
+		estate_bureaucrats_administration_imperial_examination
+		estate_bureaucrats_administration_provincal_taxation
+		estate_bureaucrats_administration_provincal_overseers
+		estate_bureaucrats_administration_provincal_government
+		estate_bureaucrats_administration_prefectural_government
+		estate_bureaucrats_administration_subprefectural_government
+		estate_bureaucrats_administration_six_ministries
+		estate_bureaucrats_diplomacy_establish_protectorates
+		estate_bureaucrats_diplomacy_expand_protectorates
+		estate_bureaucrats_economic_prohibit_speculation
+		estate_bureaucrats_economic_encourage_land_sales
+		estate_bureaucrats_economic_prohibit_land_sales
+		estate_bureaucrats_economic_increased_minting
+		estate_bureaucrats_economic_foreign_merchant_crackdown
+		estate_bureaucrats_governance_guidance
+		estate_bureaucrats_governance_anti_coruption_campaign
+		estate_bureaucrats_governance_merit_requirements_positions
+		#estate_bureaucrats_governance_military_standardisation
+		estate_bureaucrats_governance_judicial_reorganisation
+		estate_bureaucrats_governance_centralisation
+		estate_bureaucrats_governance_decentralisation
+		estate_bureaucrats_religious_regulation_taoist_ceremonies
+		estate_bureaucrats_religious_regulation_buddhist_ceremonies
+		estate_bureaucrats_religious_regulation_confucian_ceremonies
+		estate_bureaucrats_warfare_terms_of_service
+		estate_bureaucrats_warfare_organised_policing
+		estate_bureaucrats_warfare_meritocratic_recruitment
+		estate_bureaucrats_warfare_military_mobilisation
+		estate_bureaucrats_kaifeng_jews
+		estate_bureaucrats_hui_muslims
+		estate_bureaucrats_tibetans
+		estate_bureaucrats_jurchens		
+		estate_bureaucrats_british_extraterritoriality_rights
+		estate_bureaucrats_french_extraterritoriality_rights 
+		estate_bureaucrats_german_extraterritoriality_rights
+		estate_bureaucrats_russian_extraterritoriality_rights
+		estate_bureaucrats_american_extraterritoriality_rights
+		estate_bureaucrats_japanese_extraterritoriality_rights
+		estate_bureaucrats_austrian_extraterritoriality_rights
+		estate_bureaucrats_italian_extraterritoriality_rights		
+		estate_bureaucrats_portuguese_extraterritoriality_rights
+		estate_bureaucrats_spanish_extraterritoriality_rights
+		estate_bureaucrats_dutch_extraterritoriality_rights
+		estate_bureaucrats_ottoman_extraterritoriality_rights
+		estate_bureaucrats_swedish_extraterritoriality_rights
+		estate_bureaucrats_danish_extraterritoriality_rights
+		estate_bureaucrats_belgian_extraterritoriality_rights	
+	}
+	
+	agendas = {
+		#estate_bureaucrats_build_temple_in_y
+	}
+
+	color = { 93 84 207	}
+	
+	influence_from_dev_modifier = 1.0
+}

@@ -1,0 +1,47 @@
+#1213 - Shoa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Badeqe"
+is_city = yes
+
+#Province Culture
+culture = amhara 
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ETH
+controller = ETH
+add_core = ETH
+
+#Claimants
+add_core = SOA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 6
+base_tax = 6
+base_production = 6
+
+#Commerce
+center_of_trade = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+#Buildings
+fort_15th = yes

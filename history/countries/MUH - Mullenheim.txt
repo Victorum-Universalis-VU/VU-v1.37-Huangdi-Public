@@ -1,0 +1,121 @@
+#MUH - Mullenheim
+government = monarchy
+add_government_reform = vu_unlocked_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = alsatian
+capital = 3444 #Mullenheim
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Intense patrician and comtal friction over Rhenish transit routes and urban jurisdiction
+    historical_rival = ALS #Strasbourg / Encroaching municipal merchant center and episcopal power
+    historical_rival = DSB #Dagsburg / Competitive neighboring Vosges mountain comtal rival
+    historical_friend = HAB #House of Habsburg / Austria / Strategic protector and traditional imperial shield
+
+    #Ruler: Volmar I (Volmar von Müllenheim, foundational noble anchoring the early Rhenish estates)
+    monarch = {
+        name = "Volmar"
+        monarch_name = "Volmar I"
+        dynasty = "von Mullenheim"
+        birth_date = 1172.4.15
+        adm = 4 #Astute management of early agricultural river domains and Rhenish timber transit tithes
+        dip = 3 #Maintained close legal channels within the Hohenstaufen courts to protect immediacy
+        mil = 3 #Relied on fortified stone manor compounds and tactical local water-marsh checkpoints
+    }
+
+    #Queen Consort: Doña Agnes (Ties to prominent local land-owning Alsatian gentry lineages)
+    queen = {
+        country_of_origin = MUH
+        name = "Agnes"
+        dynasty = "von Mullenheim"
+        birth_date = 1180.9.12
+        death_date = 1240.11.20
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Walter (Walter von Müllenheim, groomed successor trained in regional imperial law)
+    heir = {
+        name = "Walter"
+        monarch_name = "Walter I"
+        dynasty = "von Mullenheim"
+        birth_date = 1198.1.1
+        death_date = 1254.5.14
+        claim = 100
+        adm = 4 #Strong administrative mind expanding family estate charters and valley custom rules
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Volmar von Müllenheim personally commanding local river valley vanguard defensive guards
+    leader = {
+        name = "Volmar von Mullenheim"
+        type = general
+        manuever = 4 #Superb movement through Rhenish sandbars, marshy river beds, and dense thickets
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the explosive patrician-guild factional wars for Alsatian dominance
+    historical_rival = ALS #Strasbourg / Arch-rival city-state center; scene of intense political feuds
+    historical_friend = HAB #House of Habsburg / Austria / Crucial imperial sovereign anchor block
+
+    #Ruler: Bilger I (Bilger von Müllenheim, powerful knightly leader of the patrician faction)
+    monarch = {
+        name = "Bilger"
+        monarch_name = "Bilger I"
+        dynasty = "von Mullenheim"
+        birth_date = 1402.3.12
+        adm = 4 #Astute financial lord who masterfully managed vast rural registries and family banks
+        dip = 3 #Resilient negotiator navigating the volatile, factionalized urban politics of Alsace
+        mil = 4 #Experienced Rhenish frontier marshal who heavily modernized the family castle walls
+    }
+
+    #Queen Consort: Elsa von Andlau (Strategic dynastic link to powerful regional high noble lines)
+    queen = {
+        country_of_origin = ALS
+        name = "Elsa"
+        dynasty = "von Andlau"
+        birth_date = 1410.7.19
+        death_date = 1468.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Hans (The future celebrated city magistrate and family lineage successor)
+    heir = {
+        name = "Hans"
+        monarch_name = "Hans I"
+        dynasty = "von Mullenheim"
+        birth_date = 1428.11.1
+        death_date = 1489.4.18
+        claim = 95
+        adm = 4 #Highly disciplined administrator trained extensively in Rhenish circle legal boards
+        dip = 4
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Patrician field captain commissioned to safeguard the family's critical river path corridors
+    leader = {
+        name = "Rhine Guard Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Capable vanguard officer trained to handle sudden urban ambush and field skirmishes
+        siege = 2
+    }
+}

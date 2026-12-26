@@ -1,0 +1,40 @@
+# 10057 - PROV10057
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 6777; reverts to Sphinxy's 1444 data below.
+
+owner = KHA
+controller = KHA
+add_core = KHA
+add_core = JIN
+add_core = YAN
+culture = chihan
+religion = confucianism
+capital = "Yanqizhen"
+trade_goods = gunpowder
+hre = no
+base_tax = 8
+base_production = 8
+base_manpower = 8
+is_city = yes
+
+add_permanent_province_modifier = {
+	name = great_wall_modifier 
+	duration = -1
+}
+
+add_permanent_province_modifier = {
+	name = ming_fiefdom_modifier
+	duration = -1
+}
+
+add_permanent_province_modifier = {
+	name = grand_canal_modifier
+	duration = -1
+}
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = JIN
+	remove_core = KHA
+} # VU revert to 1444 (Sphinxy China)

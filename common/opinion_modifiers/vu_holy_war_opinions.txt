@@ -1,0 +1,20 @@
+#==========================================================
+#VICTORUM UNIVERSALIS - HOLY WAR OPINION MODIFIERS
+#==========================================================
+# Original VU content by Darth Modus for VU v1.37.*
+#==========================================================
+
+# The opposite faith's outrage toward a power that holds one of
+# their sacred cities. Drives organic ganging-up (the AI dislikes
+# the usurper, on top of the standing crusade/jihad CB).
+vu_holy_site_outrage = {
+	opinion = -50
+	yearly_decay = 10
+}
+
+# A defender of the faith's gratitude toward a great power that
+# rallies to their aid.
+vu_holy_war_ally_gratitude = {
+	opinion = 50
+	yearly_decay = 5
+}

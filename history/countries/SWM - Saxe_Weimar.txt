@@ -1,0 +1,121 @@
+#SWM - Duchy of Saxe-Weimar
+government = monarchy
+add_government_reform = vu_unlocked_eue_duchy_reform
+government_rank = 6 #Duchy
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = saxon
+capital = 4743 #Weimar / Thuringian-Saxon Core Base
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce territorial compression over the Ilm valley and central Thuringian estates
+    historical_rival = ERF #Erfurt / Encroaching independent powerful merchant-urban center
+    historical_rival = BZN #Lordship of Bilzingsleben / Competitive neighboring local marcher rival
+    historical_friend = THU #Landgraviate of Thuringia / Direct regional sovereign anchor and protector
+
+    #Ruler: Hermann I (Hermann von Weimar-Orlamünde lineage baseline anchoring early holds)
+    monarch = {
+        name = "Hermann"
+        monarch_name = "Hermann I"
+        dynasty = "von Orlamunde"
+        birth_date = 1175.1.1
+        adm = 4 #Astute management of early agricultural valley domains and woodland clearance
+        dip = 3 #Maintained close legal channels within the Landgravial court to protect rights
+        mil = 4 #Hardened frontier marcher commander veteran in early stone keep construction
+    }
+
+    #Queen Consort: Doña Beatrix (Ties to prominent regional northern Saxon high noble lines)
+    queen = {
+        country_of_origin = THU
+        name = "Beatrix"
+        dynasty = "von Orlamunde"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Otto (Otto III von Weimar-Orlamünde, groomed lineage successor managing local records)
+    heir = {
+        name = "Otto"
+        monarch_name = "Otto I"
+        dynasty = "von Orlamunde"
+        birth_date = 1202.10.15
+        death_date = 1260.4.11
+        claim = 100
+        adm = 3
+        dip = 4 #Capable negotiator who successfully expanded regional comtal boundaries
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Hermann personally commanding the regional Ilm valley vanguard defense host
+    leader = {
+        name = "Hermann von Orlamunde"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by extensive central marcher skirmishing
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the volatile late-medieval transition following the Wettin family allocations
+    historical_rival = ERF #Erfurt / Continuous high friction over local trading road monopolies
+    historical_friend = SAX #Electorate of Saxony / Ultimate sovereign dynastic branch anchor
+
+    #Ruler: Wilhelm I (Wilhelm the Brave, Duke of Luxembourg and Landgrave of Thuringia remnants)
+    monarch = {
+        name = "Wilhelm"
+        monarch_name = "Wilhelm I"
+        dynasty = "von Wettin"
+        birth_date = 1425.4.30
+        adm = 4 #Astute domestic manager who successfully repaired and consolidated state registries
+        dip = 3 #Capable court negotiator navigating complex royal council internal family fractions
+        mil = 4 #Experienced military commander veteran who heavily modernized the city's defenses
+    }
+
+    #Queen Consort: Anna of Austria (Bringing immense wealth and high-tier imperial Habsburg backing)
+    queen = {
+        country_of_origin = HAB
+        name = "Anna"
+        dynasty = "Habsburg"
+        birth_date = 1432.4.12
+        death_date = 1462.11.14
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Council (Programmatic system holder handling the temporary Wettin branch lines)
+    heir = {
+        name = "Council"
+        monarch_name = "Wilhelm"
+        dynasty = "von Wettin"
+        birth_date = 1420.1.1
+        death_date = 1480.1.1
+        claim = 95
+        adm = 4 #Highly streamlined administrative pool executing local territorial codes
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Wilhelm von Wettin active in the field as an experienced regional field general
+    leader = {
+        name = "Wilhelm von Wettin"
+        type = general
+        manuever = 4 #Excellent operational navigation through local dense woodlands and river valleys
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

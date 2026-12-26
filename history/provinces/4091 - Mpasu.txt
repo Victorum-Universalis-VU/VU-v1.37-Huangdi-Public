@@ -1,0 +1,33 @@
+#4091 - Mpasu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mpasu"
+is_city = yes
+
+#Province Culture
+culture = lunda
+
+#Province Religion
+religion = nyambe #Fetishism
+
+#Province Trade Goods
+trade_goods = diamonds
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LND
+controller = LND
+add_core = LND
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4
+base_manpower = 4

@@ -1,0 +1,34 @@
+#5800 - Modoc
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Wachamshwash" 			#On the Lost River. Or Agaweshon on he Lower Klamath lake, Kumbat or Pashha on Tule Lake, or Nushalt-Hagak-ni on the Lost River
+
+#Province Culture
+culture = klamath_culture
+
+#Province Religion
+religion = totemism 
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 			#Population estimates Mooney - 400, Koreber 500 in 1770, and Stern 500. These all seem accurate for late 1700s, but rather low pre-epidemics of the 17th and 18th centuries. 
+base_production = 1 			#A presumed overestimation names 600 warriors (suggestion over 1000 population) early on, and they still numbered well over 200 during the Modoc War of 1872-1873,
+base_manpower = 1 			#when other tribes of over 5,000 pre-contact had been reduced to considerably less by this point. Regardless, not the absolute richest tribe in any case.
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 1 
+native_hostileness = 3 

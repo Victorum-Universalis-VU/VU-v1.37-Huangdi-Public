@@ -1,0 +1,38 @@
+#2474 - Tajhari (Idehan Murzuq)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Murzuq"
+is_city = yes
+
+#Province Culture
+culture = fezzan_arabic
+
+#Province Religion
+religion = sunni
+
+#Province Trade Goods
+trade_goods = ivory
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FZA
+controller = FZA 
+add_core = FZA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3  
+base_production = 3 
+base_manpower = 2 
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes

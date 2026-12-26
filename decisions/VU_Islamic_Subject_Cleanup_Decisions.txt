@@ -1,0 +1,42 @@
+# Temporary save-compatibility cleanup decision for moved Islamic subject modifiers - Panthera
+country_decisions = {
+	vu_cleanup_legacy_islamic_subject_modifiers = {
+		major = yes
+		potential = {
+			ai = no
+			any_country = {
+				OR = {
+					has_country_modifier = vu_islamic_dhimmi_subj_mod
+					has_country_modifier = vu_islamic_caliphate_subj_mod
+					has_country_modifier = vu_islamic_papacy_subj_mod
+					has_country_modifier = vu_islamic_tribal_subj_mod
+					has_country_modifier = vu_islamic_corsair_subj_mod
+				}
+			}
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			every_country = {
+				limit = {
+					OR = {
+						has_country_modifier = vu_islamic_dhimmi_subj_mod
+						has_country_modifier = vu_islamic_caliphate_subj_mod
+						has_country_modifier = vu_islamic_papacy_subj_mod
+						has_country_modifier = vu_islamic_tribal_subj_mod
+						has_country_modifier = vu_islamic_corsair_subj_mod
+					}
+				}
+				remove_country_modifier = vu_islamic_dhimmi_subj_mod
+				remove_country_modifier = vu_islamic_caliphate_subj_mod
+				remove_country_modifier = vu_islamic_papacy_subj_mod
+				remove_country_modifier = vu_islamic_tribal_subj_mod
+				remove_country_modifier = vu_islamic_corsair_subj_mod
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

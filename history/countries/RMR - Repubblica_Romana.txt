@@ -1,0 +1,12 @@
+#RMR - Repubblica Romana
+# DORMANT. This tag holds no land and has no start-date presence. It is brought into being only
+# by vu_sister_republics.4 on 1798.2.15, when the French depose Pius VI and proclaim the republic.
+# Deliberately NOT wired into any dated alliance, war or dependency - a landless tag in a dated
+# relationship is the phantom-tag crash.
+government = republic
+add_government_reform = revolutionary_republic_reform
+government_rank = 3
+primary_culture = umbrian
+religion = catholic
+technology_group = western
+capital = 118 #Roma

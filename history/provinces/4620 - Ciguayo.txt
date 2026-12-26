@@ -1,0 +1,40 @@
+#4620 - Ciguayo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Magua"
+
+#Province Culture
+culture = ciguayo
+
+#Province Religion
+religion = animism
+
+#Province Trade Goods
+trade_goods = gold 
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MGU
+controller = MGU
+add_core = MGU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 4
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 40			#Approx. 750k over 12 provinces
+native_ferocity = 3
+native_hostileness = 7

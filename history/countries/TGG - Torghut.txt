@@ -1,0 +1,11 @@
+government = tribal
+add_government_reform = steppe_horde
+government_rank = 1
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana
+primary_culture = oirats
+capital = 2119
+1444.11.11 = {
+	capital = 10092		#VU merge: capital moved to an owned province (was 2119, held by OIR)
+}

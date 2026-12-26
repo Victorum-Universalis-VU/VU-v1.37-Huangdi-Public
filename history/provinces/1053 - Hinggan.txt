@@ -1,0 +1,47 @@
+#1053 - Hinggan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hinggan"
+is_city = yes
+
+#Province Culture
+culture = oroqen
+
+#Province Religion
+religion = saman
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = KHA
+controller = KHA
+add_core = KHA
+
+#Claimants
+add_core = SOL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 6
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = ORO
+	controller = ORO
+	add_core = ORO
+	remove_core = KHA
+	remove_core = SOL
+} # VU revert to 1444 - DM

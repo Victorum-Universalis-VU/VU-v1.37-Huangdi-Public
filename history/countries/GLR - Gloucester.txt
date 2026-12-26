@@ -1,0 +1,62 @@
+#GLR - Gloucester
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was gloucesterians (accents are province modifiers now)
+add_accepted_culture = anglo_irish
+capital = 3158 #Gloucester
+
+#History by DM
+1215.5.3 = {
+	#Geoffrey de Mandeville, Earl of Gloucester & Essex (Magna Carta surety / rebel; d. 1216)
+	monarch = {
+		name = "Geoffrey"
+		dynasty = "de Mandeville"
+		adm = 2
+		dip = 2
+		mil = 3
+		birth_date = 1191.1.1
+		death_date = 1216.2.23
+	}
+}
+1216.2.24 = {
+	#Gilbert de Clare, Earl of Gloucester & Hertford (succeeded jure matris; rebel)
+	monarch = {
+		name = "Gilbert"
+		dynasty = "de Clare"
+		adm = 3
+		dip = 3
+		mil = 4
+		birth_date = 1180.1.1
+		death_date = 1230.10.25
+	}
+}
+
+1414.5.16 = {
+	monarch = {
+		name = "Humphrey"
+		dynasty = "Plantagenet"
+		adm = 1
+		dip = 1
+		mil = 1
+		birth_date = 1390.10.3
+		death_date = 1447.2.23
+	}
+}
+1424.1.1 = {
+	heir = {
+		name = "Arthur"
+		monarch_name = "Arthur"
+		dynasty = "Plantagenet"
+		adm = 1
+		dip = 1
+		mil = 1
+		claim = 100
+		birth_date = 1424.1.1
+		death_date = 1459.1.1 #Not accurate but if we consider that the average man lived for 30 40 years of age, then this date is ok to use.
+	}
+}

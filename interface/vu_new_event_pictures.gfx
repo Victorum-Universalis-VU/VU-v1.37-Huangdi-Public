@@ -1,0 +1,158 @@
+spriteTypes = {
+    spriteType = {
+        name = "3_SONS_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/3_SONS_eventPicture.dds"
+    }
+    spriteType = {
+        name = "BABBLING_BAFFOON_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/BABBLING_BAFFOON_eventPicture.dds"
+    }
+    spriteType = {
+        name = "BANKRUPCY_eventPicture"
+        texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BANKRUPTCY_eventPicture.dds"
+    }
+    spriteType = {
+        name = "BYZ_ADVISOR_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/BYZ_ADVISOR_eventPicture.dds"
+    }
+    spriteType = {
+        name = "BYZ_JERUSALEM_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/BYZ_JERUSALEM_eventPicture.dds"
+    }
+    spriteType = {
+        name = "CONQUERER_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/CONQUERER_eventPicture.dds"
+    }
+    spriteType = {
+        name = "CONSORT_DOING_BADLY_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/CONSORT_DOING_BADLY_eventPicture.dds"
+    }
+    spriteType = {
+        name = "COURT_INTRIGUE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/COURT_INTRIGUE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "DIPLOMACY"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/DIPLOMACY.dds"
+    }
+    spriteType = {
+        name = "ECONOMICALLY_TALLANTED_RULER_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/ECONOMICALLY_TALLANTED_RULER_eventPicture.dds"
+    }
+    spriteType = {
+        name = "FETISHIST_FIRE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/FETISHIST_FIRE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "FREE_CITY_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/FREE_CITY_eventPicture.dds"
+    }
+    spriteType = {
+        name = "GREAT_MAN_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/GREAT_MAN_eventPicture.dds"
+    }
+    spriteType = {
+        name = "HABSBURG_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/HABSBURG_eventPicture.dds"
+    }
+    spriteType = {
+        name = "INDIAN_WARS_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/INDIAN_WARS_eventPicture.dds"
+    }
+    spriteType = {
+        name = "JERUSALEM_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/JERUSALEM_eventPicture.dds"
+    }
+    spriteType = {
+        name = "KING_CHOICE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/KING_CHOICE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "KING_DOING_GREAT_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/KING_DOING_GREAT_eventPicture.dds"
+    }
+    spriteType = {
+        name = "MERCHANT_TALKING_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/MERCHANT_TALKING_eventPicture.dds"
+    }
+    spriteType = {
+        name = "MILITARISTICALLY_TALENTED_RULER_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/MILITARISTICALLY_TALENTED_RULER_eventPicture.dds"
+    }
+    spriteType = {
+        name = "MOSQUE_HAGA_SOPHIA_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/MOSQUE_HAGA_SOPHIA_eventPicture.dds"
+    }
+    spriteType = {
+        name = "MUSLIM_ANIMIST_DISPUTE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/MUSLIM_ANIMIST_DISPUTE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "muslimgfx_BORDER_TENSION_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_BORDER_TENSION_eventPicture.dds"
+    }
+    spriteType = {
+        name = "muslimgfx_LIBERUM_VETO_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_LIBERUM_VETO_eventPicture.dds"
+    }
+    spriteType = {
+        name = "muslimgfx_PILGRIMAGE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_PILGRIMAGE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "muslimgfx_RAMADAN_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_RAMADAN_eventPicture.dds"
+    }
+    spriteType = {
+        name = "NATIVE_AMERICANS_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/NATIVE_AMERICANS_eventPicture.dds"
+    }
+    spriteType = {
+        name = "PARLIAMENT_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/PARLIAMENT_eventPicture.dds"
+    }
+    spriteType = {
+        name = "PIETY_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/PIETY_eventPicture.dds"
+    }
+    spriteType = {
+        name = "PILGRIMAGE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/PILGRIMAGE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "PROTESTANT_GREAT_REFORMER_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/PROTESTANT_GREAT_REFORMER_eventPicture.dds"
+    }
+    spriteType = {
+        name = "PROTESTANT_RELIGIOUS_TENSIONS_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/PROTESTANT_RELIGIOUS_TENSIONS_eventPicture.dds"
+    }
+    spriteType = {
+        name = "STATUE_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/STATUE_eventPicture.dds"
+    }
+    spriteType = {
+        name = "TUAREG_OTTOMAN_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/TUAREG_OTTOMAN_eventPicture.dds"
+    }
+    spriteType = {
+        name = "wihgfx_FEMALE_GENERAL_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/wihgfx_FEMALE_GENERAL_eventPicture.dds"
+    }
+    spriteType = {
+        name = "wihgfx_FEMALE_RULER_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/wihgfx_FEMALE_RULER_eventPicture.dds"
+    }
+    spriteType = {
+        name = "wihgfx_FEMALE_SCHOLAR_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/wihgfx_FEMALE_SCHOLAR_eventPicture.dds"
+    }
+    spriteType = {
+        name = "wihgfx_FEMALES_eventPicture"
+        texturefile = "gfx/event_pictures/vu_new_event_pictures/wihgfx_FEMALES_eventPicture.dds"
+    }
+    spriteType = {
+        name = "WOUNDED_SOLDIER_eventPicture"
+        texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/WOUNDED_SOLDIERS_eventPicture.dds"
+    }
+}

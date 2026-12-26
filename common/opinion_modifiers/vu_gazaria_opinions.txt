@@ -1,0 +1,5 @@
+#VU 2026-10-23: Genoa's opinion of a ruler who refused it a colony at Caffa (events/vu_gazaria.txt)
+vu_gaz_caffa_refused = {
+	opinion = -50
+	yearly_decay = 5
+}

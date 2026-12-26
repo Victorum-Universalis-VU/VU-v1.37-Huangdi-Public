@@ -1,0 +1,33 @@
+#8543 - Rottach
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rottach"
+is_city = yes
+
+#Province Culture
+culture = austrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = beer
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CR1
+controller = CR1
+add_core = CR1
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

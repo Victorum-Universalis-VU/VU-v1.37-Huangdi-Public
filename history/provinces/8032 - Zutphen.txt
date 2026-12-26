@@ -1,0 +1,38 @@
+#8032 - Zutphen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Zutphen"
+is_city = yes
+
+#Province Culture
+culture = ger_guelders
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = cloth
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZPN
+controller = ZPN
+add_core = ZPN
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = GEL controller = GEL add_core = GEL } # Countship of Gelders territorial lands - By San Felipe

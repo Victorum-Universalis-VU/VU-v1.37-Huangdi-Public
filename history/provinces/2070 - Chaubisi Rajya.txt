@@ -1,0 +1,41 @@
+#2070 - Chaubisi Rayja
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ghurka"
+is_city = yes
+
+#Province Culture
+culture = nepali
+
+#Province Religion
+religion = bon
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the early Mallas of Nepal - VU 2026-10-28)
+owner = KTU
+controller = KTU
+add_core = KTU
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	owner = GRK
+	controller = GRK
+	add_core = GRK
+	remove_core = KTU
+}

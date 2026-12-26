@@ -1,0 +1,42 @@
+#3740 - Egil
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Egil"
+is_city = yes
+
+#Province Culture
+culture = kurdish
+
+#Province Religion
+religion = yazidi				#old kurdish beliefs
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = A2Q
+controller = A2Q
+add_core = A2Q
+
+#Claimants
+add_core = EGI 					#Principality of Egil - core city
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 3
+base_manpower = 3
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1402.1.1 = { owner = AKK controller = AKK add_core = AKK } #Aq Qoyunlu granted land in 1402 by Tamerlane
+1435.1.1 = { unrest = 10 } #Ak Koyunlu Civil War

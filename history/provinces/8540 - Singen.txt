@@ -1,0 +1,33 @@
+#8540 - Singen
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Singen"
+is_city = yes
+
+#Province Culture
+culture = swabian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FR1
+controller = FR1
+add_core = FR1
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 2
+base_manpower = 2

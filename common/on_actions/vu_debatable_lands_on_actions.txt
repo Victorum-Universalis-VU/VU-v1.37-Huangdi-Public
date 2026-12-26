@@ -1,0 +1,25 @@
+#VU 2026-10-16 (Modus): Debatable Lands scripted election - every new captain comes from the riding surnames
+#(Johnnie Armstrong in 1494 is one of them, so the rule holds for the whole life of DBT). Exits at once for every other country.
+on_new_monarch = {
+	if = {
+		limit = {
+			tag = DBT
+			NOT = { vu_dbt_has_riding_name = yes }
+		}
+		vu_dbt_elect_riding_captain = yes
+	}
+}
+
+#VU 2026-10-16 (Modus): Reiver Country (hostile attrition) on the Debatable Land is removed only once the Debatable Lands have
+#formed AND someone else takes the province from them. ROOT = province, FROM = old owner. Exits at once for every other province.
+on_province_owner_change = {
+	if = {
+		limit = {
+			province_id = 5865
+			has_global_flag = vu_debatable_lands_formed
+			NOT = { owned_by = DBT }
+			has_province_modifier = vu_debatable_land_reivers
+		}
+		remove_province_modifier = vu_debatable_land_reivers
+	}
+}

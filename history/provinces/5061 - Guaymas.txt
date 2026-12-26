@@ -1,0 +1,46 @@
+#5061 - Guaymas
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Guaymas"			#No good name of a settlement found, going with prov name
+
+#Province Culture
+culture = cahita
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = fish
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = YAQ
+controller = YAQ
+add_core = YAQ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = vu_sonoran 
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 1
+native_hostileness = 3

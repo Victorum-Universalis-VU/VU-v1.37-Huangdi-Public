@@ -1,0 +1,50 @@
+#3169 - Boruy
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Boruy"			#modern Stara Zagora
+is_city = yes
+
+#Province Culture
+culture = bulgarian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = copper
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BUL
+controller = BUL
+add_core = BUL
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = PLS controller = PLS add_core = PLS } # Philippopolis territorial lands - By San Felipe
+1371.1.1 = {
+	owner = TUR
+	controller = TUR
+	add_core = TUR
+}	#taken by Turkey, devastated
+1404.1.1 = { revolt = { type = pretender_rebels size = 0 } controller = REB }
+1413.1.1 = { revolt = {} controller = TUR }

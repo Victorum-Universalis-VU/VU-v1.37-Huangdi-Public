@@ -1,0 +1,27 @@
+#M1K - Micmac
+government = native
+primary_culture = mikmaq
+religion = totemism
+technology_group = north_american
+capital = 985	# Micmac (Mi'kma'ki)
+
+#History by DM
+1215.1.1 = {
+	# Independent Mi'kmaq Grand Council (Sante' Mawio'mi), Rank 2 clan-council tier
+	add_government_reform = native_clan_council_reform
+	government_rank = 2 # Barony / Clan Council Tier
+
+	historical_rival = IRO # Iroquois confederacy to the west
+	historical_rival = ABE # Abenaki / Wabanaki neighbour (mutual rivalry)
+
+	monarch = {
+		name = "Native Council"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}
+
+1444.11.11 = {
+}

@@ -1,0 +1,36 @@
+#7320 - Henneberg
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Henneberg"
+is_city = yes
+
+#Province Culture
+culture = franconian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = dyes #Woad
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HEN
+controller = HEN
+add_core = HEN
+
+#Claimants
+add_core = THU
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1

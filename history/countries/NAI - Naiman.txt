@@ -1,0 +1,10 @@
+government = tribal
+add_government_reform = steppe_horde
+government_rank = 1
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+primary_culture = chakhar
+capital = 8856
+1444.11.11 = {
+	capital = 9022		#VU merge: capital moved to an owned province (was 8856, held by None)
+}

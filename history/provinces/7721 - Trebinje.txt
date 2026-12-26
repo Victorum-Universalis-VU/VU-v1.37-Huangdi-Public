@@ -1,0 +1,39 @@
+#7721 - Trebinje
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Trebinje"
+is_city = yes
+
+#Province Culture
+culture = serbian
+
+#Province Religion
+religion = bogomilist_new	#was orthodox, regions of Bosnia and Hum were last places of Bogomilist heresy until Ottoman conquest
+
+#Province Trade Goods
+trade_goods = wine
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HRZ
+controller = HRZ
+add_core = HRZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 
+base_production = 4 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = SER controller = SER add_core = SER } # Serbian territorial lands - By San Felipe
+1444.11.11 = { owner = HRZ controller = HRZ add_core = HRZ } # Herzegovina territorial lands - By San Felipe

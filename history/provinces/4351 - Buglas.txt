@@ -1,0 +1,55 @@
+#4351 - Buglas
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Carobcob"
+
+#Province Culture
+culture = illongo
+add_permanent_province_modifier = { name = vu_accent_negrense duration = -1 } #VU 2026-10-30: the Negrense accent of Hiligaynon (Modus)
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Natural Wonders
+add_permanent_province_modifier = {
+	name = mt_canlaon_modifier
+	duration = -1
+}
+
+#Native Inhabitants
+native_size = 50
+native_ferocity = 3
+native_hostileness = 9
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+	add_permanent_province_modifier = {
+        name = chinese_minorities
+        duration = -1
+    }
+    add_permanent_province_modifier = {
+        name = indian_minorities
+        duration = -1
+    }
+}

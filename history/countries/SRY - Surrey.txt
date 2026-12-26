@@ -1,0 +1,120 @@
+#SRY - Surrey
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = english #VU 2026-10-29: was west_country (accents are province modifiers now)
+capital = 8123 #Surrey
+historical_rival = YRK
+historical_friend = LCA
+
+#History by DM
+1202.1.1 = { #Outbreak of the Anglo-French wars / Southern defensive preparations open
+    historical_rival = FRA #Kingdom of France
+}
+
+1214.10.1 = { #Post-Bouvines baronial conspiracy / Defending the Crown against radical rebel networks
+    historical_rival = EKT #Earldom of Kent / Rebel Barons
+}
+
+#---1215 FIRST BARONS' WAR START DATE SCENARIO---
+
+1215.5.3 = {
+    #---FIXED: DUPLICATE REFORMS STRIPPED CLEAN BECAUSE PEERAGE LIVES AT THE TOP---
+    #Ruler: William de Warrenne, 5th Earl of Surrey (Royalist Advisor & Moderate Powerhouse)
+    monarch = {
+        name = "William I"
+        dynasty = "de Warrenne"
+        birth_date = 1166.1.1
+        adm = 4
+        dip = 4
+        mil = 4
+    }
+
+    #Queen Consort: Maud Marshal (Eldest daughter of William Marshal, the Regent of England)
+    queen = {
+        country_of_origin = PEM #---INTEGRATED MECHANICAL ORIGIN TOKEN---
+        name = "Maud"
+        dynasty = "Marshal" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1192.1.1
+        death_date = 1248.3.27
+        female = yes
+        adm = 3
+        dip = 4
+        mil = 1
+    }
+
+    #Heir: John de Warrenne (The future 6th Earl of Surrey)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "de Warrenne" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1215.5.3
+        death_date = 1304.9.27
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}
+
+
+#---LATER TIMELINE ADJUSTMENTS---
+
+1216.6.14 = { #Prince Louis captures London / Surrey defects to the rebels out of survival
+    remove_historical_rival = EKT
+}
+
+1296.3.1 = { #Outbreak of the Wars of Scottish Independence / Warenne appointed Warden of Scotland
+    remove_historical_rival = FRA
+    historical_rival = SCO #Kingdom of Scotland
+}
+
+
+#---1444 MOD BASE START DATE SCENARIO---
+
+1444.1.1 = {
+    #---FIXED: DUPLICATE REFORMS STRIPPED CLEAN BECAUSE PEERAGE LIVES AT THE TOP---
+
+    #Active 1444 Timeline Rivalries
+    historical_rival = SCO
+
+    #Ruler: John Mowbray, 3rd Duke of Norfolk & Earl of Surrey (Hereditary Successor)
+    monarch = {
+        name = "John II"
+        dynasty = "Mowbray"
+        birth_date = 1415.9.12
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+
+    #Queen Consort: Eleanor Bourchier (Daughter of William Bourchier, Count of Eu)
+    queen = {
+        country_of_origin = ENG #---INTEGRATED MECHANICAL ORIGIN TOKEN---
+        name = "Eleanor"
+        dynasty = "Bourchier" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1417.1.1
+        death_date = 1474.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: John Mowbray, 4th Duke of Norfolk & Earl of Surrey (William's eldest son)
+    heir = {
+        name = "John"
+        monarch_name = "John III"
+        dynasty = "Mowbray" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1444.1.1
+        death_date = 1476.1.14
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 3
+    }
+}

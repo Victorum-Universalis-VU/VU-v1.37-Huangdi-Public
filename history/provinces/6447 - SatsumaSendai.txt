@@ -1,0 +1,33 @@
+#6447 - Satsuma
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Sendai"
+is_city = yes
+
+#Province Culture
+culture = satsugu 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SMZ
+controller = SMZ
+add_core = SMZ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 8

@@ -1,0 +1,49 @@
+#7983 - Falaise
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Falaise"
+is_city = yes
+
+#Province Culture
+culture = normand
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = livestock
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ALE
+controller = ALE
+add_core = ALE
+
+#Claimants
+add_core = ENG
+add_core = FRA
+add_core = NRM
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = FRA controller = FRA add_core = FRA } # Part of French Royal Domain - By San Felipe
+1444.11.11 = { owner = ALE controller = ALE add_core = ALE } # House of Alencon rule as part of the English alliance - By San Felipe
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = ENG
+}

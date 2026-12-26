@@ -1,0 +1,49 @@
+﻿l_english:
+  #Personalities
+  vu_piety_pious_personality: "Pious"
+  desc_vu_piety_pious_personality: "Guided by unshakeable faith and deep devotion, this ruler places the spiritual well-being of the realm above all worldly concerns. Their decisions are heavily influenced by religious doctrine and the counsel of the clergy."
+  vu_piety_pious_personality_die_desc: "The realm mourns the deeply devout [Root.Monarch.GetName], whose faith was an example to the whole nation."
+  #
+  vu_patron_of_arts_personality: "Patron of the Arts"
+  desc_vu_patron_of_arts_personality: "This ruler possesses a profound appreciation for high culture, philosophy, and beauty. By funding grand architectural projects and welcoming brilliant minds to the court, they ensure their capital becomes a radiant center of human achievement."
+  vu_patron_of_arts_personality_die_desc: "The studios and salons fall quiet with the death of [Root.Monarch.GetName], whose patronage did so much for the arts in our realm."
+  #
+  vu_maximilian_personality: "The Last Knight"
+  desc_vu_maximilian_personality: "Embodying the fading ideals of chivalry, romance, and martial honor, this ruler belongs to a bygone era. They lead from the front, deeply dedicated to the traditions of the tournament, the crusader spirit, and the defense of the realm's glory."
+  vu_maximilian_personality_die_desc: "An era truly comes to an end as [Root.Monarch.GetName], the Last Knight, falls. The chivalric code has lost its greatest champion, and the court is left to weep for a passing age."
+  #
+  vu_enlightened_despot_personality: "Enlightened Despot"
+  desc_vu_enlightened_despot_personality: "Rule through reason, not just birthright. This sovereign exercises absolute power but wields it to modernize the state, reform the legal system, and promote education, firmly believing that an authoritarian hand is required to push society forward."
+  vu_enlightened_despot_personality_die_desc: "The great administrative machine pauses to honor its architect as [Root.Monarch.GetName] passes away, leaving behind a fundamentally reshaped and thoroughly modernized state."
+  #
+  vu_defender_personality: "Defensive Strategist"
+  desc_vu_defender_personality: "This ruler holds an unyielding commitment to local security, heavily prioritizing fortified strongholds and structural protection over active expansion."
+  vu_defender_personality_die_desc: "Our enemies will surely be relieved at [Root.Monarch.GetHerHis] demise, knowing our border fortresses will no longer be so impassable."
+  #
+  vu_legendary_defender_personality: "Legendary Shield"
+  desc_vu_legendary_defender_personality: "This ruler's masterful understanding of logistics, fortification networks, and defensive maneuvers has made our nation an impenetrable bastion that breaks the waves of any foreign invasion."
+  vu_legendary_defender_personality_die_desc: "[Root.Monarch.GetHerHisCap] unyielding defence made our nation an impenetrable bastion. Our walls endure long after [Root.Monarch.GetHerHis] passing."
+  vu_legendary_defender_flag: "Legendary Shield"
+  vu_legendary_defender_modifier: "Legendary Defenders"
+  desc_vu_legendary_defender_modifier: "We are a nation of legendary defenders, our fortresses will stand as unbreakable bastions against any who dare cross our borders."
+  vu_legendary_defender_tt: "§YRulers§!, §YConsorts§! and §YHeirs§! may now get the §YLegendary Defender§! Trait, which gives the following modifiers:\n Fort Defense: §G+25.0%§!\n Hostile Attrition: §G+1.50§!"
+  vu_legendary_defender_trait: "Our heir will receive the '§YLegendary Defender§!' heir trait"
+  vu_bribed_the_legat_tt: "\nThis choice will impact the reward in the '§YBribed the Legate§!' event"
+  #
+  glory_seeker_personality: "Glory Seeker"
+  desc_glory_seeker_personality: "This leader thirsts for personal renown above all else, driving their troops to feats of daring in pursuit of battlefield glory."
+  glory_seeker_personality_die_desc: "The realm mourns the passing of one who sought glory wherever battle could be found."
+  #
+  vu_megalomaniac_personality: "Megalomaniac"
+  desc_vu_megalomaniac_personality: "This ruler is consumed by an unquenchable thirst for personal glory and grand dominion. Blind to their own limitations and the caution of advisors, they see the entire world merely as a stage for their ultimate triumph."
+  vu_megalomaniac_personality_die_desc: "The world breathes a sigh of relief as the grand, reckless ambitions of [Root.Monarch.GetName] finally come to an end with [Root.Monarch.GetHerHis] passing."
+  #
+  vu_condescending_personality: "Condescending"
+  desc_vu_condescending_personality: "Convinced of their own absolute superiority, this ruler treats foreign dignitaries and subjects alike with insufferable disdain. To them, diplomacy is not a negotiation among equals, but a lesson delivered to children."
+  vu_condescending_personality_die_desc: "With the death of [Root.Monarch.GetName], diplomats across the known world rejoice at no longer having to endure [Root.Monarch.GetHerHis] insufferable arrogance." 
+  #
+  vu_vainglorious_personality: "Vainglorious"
+  desc_vu_vainglorious_personality: "This ruler is utterly obsessed with public adulation, magnificent pageantry, and the hollow symbols of majesty. They care far less for the practical realities of governance than they do for ensuring their name is carved  into every monument and sung by every choir."
+  vu_vainglorious_personality_die_desc: "The extravagant court pageants fall silent and the monument builders pause their chisels as [Root.Monarch.GetName] passes away, leaving behind a legacy defined more by pomp than substance."
+
+

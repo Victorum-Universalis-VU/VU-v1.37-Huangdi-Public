@@ -1,0 +1,121 @@
+#MDS - Medina Sidonia
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = castillian #VU 2026-10-29: was andalucian (Andalusian-Spanish is an accent modifier now)
+capital = 8078 #Medina Sidonia
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce Andalusian border struggles against remaining Almohad strongholds
+    historical_rival = GRA #Emirate of Granada / Primary regional Muslim military adversary
+    historical_rival = CEU #Ceuta / Competitive North African maritime choke point rival
+    historical_friend = CAS #Kingdom of Castile / Major regional protector and sovereign liege
+
+    #Ruler: Alonso I (Alonso Pérez de Guzmán lineage baseline anchoring early frontier holds)
+    monarch = {
+        name = "Alonso"
+        monarch_name = "Alonso I"
+        dynasty = "de Guzman"
+        birth_date = 1172.4.15
+        adm = 3 #Focused on military settlement charters and managing early frontier fortress tracks
+        dip = 3 #Maintained close compliance pathways with the Castilian crown to secure holdings
+        mil = 4 #Hardened marcher commander veteran in heavy coastal stone keep engineering
+    }
+
+    #Queen Consort: Doña Maria (Allied to regional northern Castilian military lineages)
+    queen = {
+        country_of_origin = CAS
+        name = "Maria"
+        dynasty = "de Coronal"
+        birth_date = 1180.9.12
+        death_date = 1240.11.20
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+
+    #Heir: Juan (Groomed successor trained specifically in southern garrison logistics)
+    heir = {
+        name = "Juan"
+        monarch_name = "Juan I"
+        dynasty = "de Guzman"
+        birth_date = 1198.1.1
+        death_date = 1254.5.14
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding early village settlement boundaries
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Alonso Pérez de Guzmán personally commanding southern marcher vanguard forces
+    leader = {
+        name = "Alonso de Guzman"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician seasoned by intense, localized frontier actions
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #The premium frontline powerhouse noble domain dominating southwestern Andalusia
+    historical_rival = GRA #Emirate of Granada / Direct southern Crusade target and active military focus
+    historical_friend = CAS #Kingdom of Castile / Ancestral sovereign anchor and protector
+
+    #Ruler: Juan II (Juan Alonso Pérez de Guzmán, legendary 1st Duke of Medina Sidonia)
+    monarch = {
+        name = "Juan"
+        monarch_name = "Juan II"
+        dynasty = "de Guzman"
+        birth_date = 1410.1.1
+        adm = 4 #Astute financial lord who turned the estate into a massive maritime trade center
+        dip = 4 #Shrewd negotiator who masterfully navigated high-tier Castilian court faction wars
+        mil = 5 #Legendary operational tactical genius who heavily fortified the Gibraltar approaches
+    }
+
+    #Queen Consort: María de la Cerda (Bringing immense wealth and high-tier royal lineage backing)
+    queen = {
+        country_of_origin = CAS
+        name = "Maria"
+        dynasty = "de la Cerda"
+        birth_date = 1415.5.10
+        death_date = 1468.10.25
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Enrique (The future Enrique Pérez de Guzmán, 2nd Duke, a rising military titan)
+    heir = {
+        name = "Enrique"
+        monarch_name = "Enrique I"
+        dynasty = "de Guzman"
+        birth_date = 1433.2.20
+        death_date = 1492.8.25
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 5 #Fierce and unrelenting tactical commander veteran of the final Andalusian campaigns
+    }
+
+    #Leader Array: Elite Frontline Command
+    #The elite Juan Alonso Pérez de Guzmán active in the field as a premier regional general
+    leader = {
+        name = "Juan de Medina Sidonia"
+        type = general
+        manuever = 4 #Excellent operational navigation through local rolling hills, marshes, and coastlines
+        fire = 1
+        shock = 5 #Fearsome shock leader who completely shattered massed battlefield cavalry arrays
+        siege = 3
+    }
+}

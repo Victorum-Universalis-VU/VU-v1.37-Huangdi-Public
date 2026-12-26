@@ -1,0 +1,40 @@
+#10424 - Mong Sit (split from 588, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mong Sit"
+is_city = yes
+
+#Province Culture
+culture = shan
+
+#Province Religion
+religion = satsana_phi
+
+#Province Trade Goods
+trade_goods = opium
+
+#Default
+owner = MNI
+controller = MNI
+add_core = MNI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2
+base_manpower = 1
+
+#Commerce
+
+1444.11.11 = {
+	owner = SIT
+	controller = SIT
+	add_core = SIT
+	remove_core = MNI
+} # Sphinxy's VU China Alpha

@@ -1,0 +1,27 @@
+#PTJ - Pitjantjatjara
+government = native
+primary_culture = gunwinyguan
+religion = dreamtime
+technology_group = aboriginal_tech
+capital = 6188
+
+#History by DM
+1215.1.1 = {
+    # 1215 Historical Calibration: Initialising the independent western desert clan council
+    # structure mapped to your specified Lordship (Rank 1) layout standard.
+    # Instantiating line 2 of your master reference matrix:
+    add_government_reform = native_clan_council_reform
+    government_rank = 1 # Lordship / Clan Council Tier
+
+    historical_rival = ADN # Adnyamathanha / Synchronised to your active database tag
+    historical_rival = DIU # Diyari / Synchronised to your active database tag
+    historical_friend = WIR # Wiradjuri / Synchronised to your active database tag
+
+    monarch = {
+        name = "Native Council"
+        adm = 3
+        dip = 3
+        mil = 3
+        regent = yes
+    }
+}

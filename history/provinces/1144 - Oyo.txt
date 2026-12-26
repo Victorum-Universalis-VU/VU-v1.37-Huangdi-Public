@@ -1,0 +1,33 @@
+#1144 - Oyo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Oyo"
+is_city = yes
+
+#Province Culture
+culture = yorumba 
+
+#Province Religion
+religion = isese #Fetishism
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = OYO 
+controller = OYO
+add_core = OYO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 2 
+base_tax = 6 
+base_production = 6

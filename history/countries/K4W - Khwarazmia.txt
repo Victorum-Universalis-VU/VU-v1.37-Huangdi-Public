@@ -1,0 +1,62 @@
+#K4W - Khwarazmia 
+government = monarchy
+add_government_reform = caliphate_reform
+government_rank = 9 #Empire
+primary_culture = persian
+add_accepted_culture = turkmeni
+religion = sunni
+#technology_group = muslim
+technology_group = persian_tech_group
+unit_type = muslim
+capital = 454 #Gurganj
+
+#History by DM & Prussia
+1200.8.3 = {
+    monarch = {
+        name = "Muhammad II"
+        dynasty = "Anushtegin"
+        birth_date = 1169.1.1
+        adm = 2
+        dip = 2
+        mil = 2
+    }
+    leader = {
+        name = "Inalchuq" #Pretty Incompetent
+        type = general
+        fire = 2
+        shock = 2
+        manuever = 2
+        siege = 1
+    }
+    leader = {
+        name = "Timur Malik" #Died a brave Timur
+        type = general
+        fire = 3
+        shock = 4
+        manuever = 3
+        siege = 2
+    }
+    add_ruler_personality = vu_vainglorious_personality
+    add_ruler_personality = vu_megalomaniac_personality
+}
+
+1199.1.1 = {
+    heir = {
+        name = "Jalal al-Din"
+        monarch_name = "Jalal al-Din I"
+        dynasty = "Abbas"
+        birth_date = 1199.1.1
+        death_date = 1231.1.1
+        claim = 95
+        adm = 3
+        dip = 3
+        mil = 5
+    }
+    define_heir_to_general = {
+        fire = 3
+        shock = 3
+        manuever = 5 #Put up a good fight
+        siege = 1
+    }
+    add_heir_personality = vu_defender_personality
+}

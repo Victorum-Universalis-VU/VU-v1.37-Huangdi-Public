@@ -1,0 +1,16 @@
+# 9856 - PROV9856
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4494; reverts to Sphinxy's 1444 data below.
+
+culture = avadhi
+religion = hinduism
+capital = ""
+#trade_goods = 
+hre = no
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+
+1444.11.11 = {
+	culture = bhojpuri
+} # VU revert to 1444 (Sphinxy China)

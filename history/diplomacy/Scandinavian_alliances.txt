@@ -1,0 +1,251 @@
+################################################################
+##################### Denmark (VU) ######################
+################################################################
+
+###########
+# Vassals #
+###########
+
+dependency = {
+	subject_type = vu_norwegian_duchy
+	first = NOR
+	second = ICE
+	start_date = 1264.1.1	#VU: Old Covenant 1262-64 (was 1444.1.1)
+	end_date = 1444.11.16 #VictorumUniversalis batch edit shortcut second performance start begins
+}
+
+dependency = {
+	subject_type = vu_norwegian_duchy
+	first = NOR
+	second = ICE
+	start_date = 1444.11.18 #VictorumUniversalis batch edit shortcut second performance start ends
+	end_date = 1536.1.1
+}
+
+##########
+# Unions #
+##########
+
+# Kalmar Union
+dependency = {
+	subject_type = vu_danish_crown_PU
+	first = DAN
+	second = SWE
+	#start_date = 1397.6.17
+	start_date = 1444.1.1
+	end_date = 1448.6.20
+}
+
+# Denmark-Norway
+dependency = {
+	subject_type = vu_danish_crown_PU
+	first = DAN
+	second = NOR
+	#start_date = 1397.6.17
+	start_date = 1444.1.1
+	end_date = 1449.11.20
+}
+
+################################################################
+###################### Sweden (VU) ######################
+################################################################
+
+###########
+# Vassals #
+###########
+
+# Danish vassal, Holstein
+dependency = {
+	subject_type = vu_danish_duchy
+	first = DAN
+	second = SHL
+	start_date = 1444.1.1
+	end_date = 1460.3.6
+}
+
+################################################################
+###################### Norway (VU) ######################
+################################################################
+
+###########
+# Vassals #
+###########
+
+# Norwegian vassal, Orkney
+dependency = {
+    subject_type = vu_norwegian_jarldom
+    first = NOR
+    second = ORK
+    start_date = 1215.5.3
+    end_date = 1472.2.20 #Orkney pledged/annexed to Scotland 1468-1472; ORK passes to SCO as a subject via the flavor_nor Orkney events
+}
+
+# Norwegian vassal, MacDonald
+dependency = {
+    subject_type = vu_norwegian_scat
+    first = NOR
+    second = MDD
+    start_date = 1215.5.3
+    end_date = 1266.1.1
+}
+
+# Norwegian vassal, MacLeod
+dependency = {
+    subject_type = vu_norwegian_scat
+    first = NOR
+    second = MCD
+    start_date = 1215.5.3
+    end_date = 1266.1.1
+}
+
+# Norwegian vassal, MacNeil
+dependency = {
+    subject_type = vu_norwegian_scat
+    first = NOR
+    second = MCN
+    start_date = 1215.5.3
+    end_date = 1266.1.1
+}
+
+# Norwegian vassal, Isles of Mann
+dependency = {
+    subject_type = vu_norwegian_scat
+    first = NOR
+    second = KOI
+    start_date = 1215.5.3
+    end_date = 1266.1.1
+}
+
+# Norwegian vassal, Jarldom of Caithness
+dependency = {
+    subject_type = vu_norwegian_jarldom
+    first = NOR
+    second = CT5
+    start_date = 1215.5.3
+    end_date = 1444.1.1
+}
+
+# The BAGLER. At the settlement of KVITSOY (autumn 1208) Philip Simonsson gave up the title
+# of KING and recognised Inge II as his overlord, in return for keeping the eastern third of
+# Norway -- so at the 1215 bookmark the Bagler are NOT independent and NOT at war. Both Inge
+# and Philip die in 1217, both parties accept Haakon IV, and the civil war era ends: hence
+# the end_date. See events/vu_norway.txt.
+dependency = {
+	subject_type = vu_norwegian_jarldom
+	first = NOR
+	second = BGR
+	start_date = 1215.5.3 # the Kvitsoy settlement is 1208
+	end_date = 1217.4.23 # Inge II dies; Haakon IV is taken by Bagler and Birkebeiner alike
+}
+
+# HOLSTEIN under Denmark. Valdemar II broke Adolf III in 1201 and held Holstein until he
+# lost it at the BATTLE OF BORNHOVED on 22 July 1227 -- which is the end of the Danish
+# north-German empire. Frederick II confirmed Danish rule north of the Elbe and Elde in the
+# Golden Bull of Metz (1214), the year before this bookmark. Denmark held it; VU did not.
+dependency = {
+	subject_type = vu_danish_duchy
+	first = DAN
+	second = SHL
+	start_date = 1215.5.3 # Valdemar II has held Holstein since 1201
+	end_date = 1227.7.22 # Bornhoved -- Denmark loses Holstein and the north German lands
+}
+
+#################################################################
+###################### Royal Marriages (VU) #####################
+#################################################################
+
+# Erik X Knutsson of Sweden married RIKISSA OF DENMARK in 1210 -- daughter of Valdemar I,
+# half-sister of Valdemar II. Scandinavia had NO alliances, marriages or guarantees at all
+# at the 1215 bookmark, which for three kingdoms this entangled is not credible.
+# Erik dies in 1216; Rikissa outlives him and their posthumous son becomes Erik XI.
+royal_marriage = {
+	first = DAN
+	second = SWE
+	start_date = 1215.5.3 # married 1210
+	end_date = 1216.4.10 # Erik X dies
+}
+
+#################################################################
+################ Crown lands (VU) -- 1215 overlay ###############
+#################################################################
+# These five owned land at the 1215 bookmark as INDEPENDENT states. None of them were.
+
+# HALLAND was DANISH -- and stayed Danish until 1645. It had no business being an independent
+# county at the 1215 bookmark.
+dependency = {
+	subject_type = vu_danish_jarldom
+	first = DAN
+	second = HLL
+	start_date = 1215.5.3
+	end_date = 1444.1.1
+}
+
+# JAMTLAND was a self-governing peasant community that paid SKATT to the Norwegian crown from
+# 1178 -- exactly the relationship VU already models for the Hebrides and Man, so it gets the
+# same subject type.
+dependency = {
+	subject_type = vu_norwegian_scat
+	first = NOR
+	second = JMT
+	start_date = 1215.5.3
+	end_date = 1444.1.1
+}
+
+# HALSINGLAND / ANGERMANLAND / MEDELPAD -- Swedish Norrland.
+dependency = {
+	subject_type = vu_swedish_jarldom
+	first = SWE
+	second = GHL
+	start_date = 1215.5.3
+	end_date = 1444.1.1
+}
+
+# VARMLAND -- Swedish.
+dependency = {
+	subject_type = vu_swedish_lordship
+	first = SWE
+	second = WRD
+	start_date = 1215.5.3
+	end_date = 1444.1.1
+}
+
+# BIRKALAND -- the Birkarls, the crown's tax-farmers in the north. Swedish.
+dependency = {
+	subject_type = vu_swedish_duchy
+	first = SWE
+	second = BRK
+	start_date = 1215.5.3
+	end_date = 1444.1.1
+}
+
+#################################################################
+###################### Gotland (VU) #############################
+#################################################################
+
+# GOTLAND. Per the GUTASAGA the Gotlanders came to terms with the Swedish king "of their
+# own free will": a fixed 60 MARKS OF SILVER a year -- 40 to the king and 20 to the jarl --
+# plus customary dues, in return for free trade in Sweden and the protection of the realm.
+# They kept their own law (Gutalagen) and their own thing, and were never administered from
+# Stockholm. That is a tributary, and a tributary is a subject. They were NOT independent.
+# Ends when Valdemar Atterdag of Denmark takes the island by storm at the BATTLE OF VISBY,
+# 27 July 1361 -- the grave pits are still there.
+dependency = {
+	subject_type = vu_gutasaga_subject
+	first = SWE
+	second = GOT
+	start_date = 1215.5.3
+	end_date = 1361.7.27 # Valdemar Atterdag storms the island
+}
+
+# VISBY. In 1215 the town is ON Gotland and OF Gotland -- the German merchants (the
+# Gotlandfahrer, one of the seeds of the Hansa) hold their privileges FROM the Gotlandic
+# commune, not from a king. Town and countryside do not formally split until the civil war
+# of 1288, after which the Swedish crown steps in directly. So Visby hangs off GOT, and GOT
+# hangs off Sweden.
+dependency = {
+	subject_type = vu_commercial_town_subject
+	first = GOT
+	second = VIS
+	start_date = 1215.5.3
+	end_date = 1288.1.1 # the Gotland civil war -- town against countryside
+}

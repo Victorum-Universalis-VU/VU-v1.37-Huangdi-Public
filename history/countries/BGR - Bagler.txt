@@ -1,0 +1,32 @@
+#BGR - Bagler
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+primary_culture = norwegian
+add_accepted_culture = icelandic
+add_accepted_culture = faroese
+religion = catholic
+#technology_group = western
+technology_group = scandinavian_tech_group
+unit_type = western
+capital = 17 #Akershus
+
+1196.1.1 = {
+	monarch = {
+		# Filippus (Philip) Simonsson, Bagler pretender 1207-1217. At the settlement of
+		# KVITSOY in the autumn of 1208 he GAVE UP THE TITLE OF KING and recognised Inge II
+		# as his overlord, keeping the eastern third of Norway and marrying King Sverre's
+		# daughter Kristin to seal it. He died in 1217, in the same year as Inge -- and with
+		# both of them gone, the Bagler and the Birkebeiner both took Haakon IV, and the
+		# civil war era ended. Was a PLACEHOLDER: name = "Bagler", 1/1/1, regent = yes.
+		name = "Filippus"
+		monarch_name = "Filippus Simonsson"
+		dynasty = "Simonsson"
+		birth_date = 1185.1.1
+		death_date = 1217.1.1
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+	capital = 17	# Oslo
+}

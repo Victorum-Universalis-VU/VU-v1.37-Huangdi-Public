@@ -1,0 +1,33 @@
+#3312 - Pshavi
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tskhinavali"	#Uncertain
+is_city = yes
+
+#Province Culture
+culture = georgian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 2 

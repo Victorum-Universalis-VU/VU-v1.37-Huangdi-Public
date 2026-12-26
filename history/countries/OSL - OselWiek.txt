@@ -1,0 +1,40 @@
+#OSL - OselWiek
+government = theocracy
+add_government_reform = church_of_baltics_bishopric_reform
+government_rank = 3 #Bishopric
+primary_culture = baltic_german
+add_accepted_culture = estonian
+religion = catholic
+#technology_group = western
+technology_group = german_tech_group
+unit_type = western
+capital = 3230
+
+
+#History by DM
+1215.5.3 = {
+	# Saaremaa -- the last Estonians to fall, not conquered until 1227.
+	# The undated block above is the 1444 truth and is restored below.
+	government = monarchy
+	add_government_reform = vu_unlocked_baltic_pagan_chiefdom_reform
+	government_rank = 1 #Lordship - a pagan tribal chiefdom
+	religion = baltic_pagan_reformed
+}
+
+1444.11.11 = {
+	# Restore the 1444 truth.
+	government = theocracy
+	add_government_reform = church_of_baltics_bishopric_reform
+	set_government_rank = 3
+	religion = catholic
+}
+
+1439.1.1 = {
+	monarch = {
+		name = "Ludolf Grove"
+		birth_date = 1389.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

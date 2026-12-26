@@ -1,0 +1,46 @@
+#2517 - Mdewakanton
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Kaposia"
+
+#Province Culture
+culture = dakota
+
+#Province Religion
+religion = totemism
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SIO
+controller = SIO
+add_core = SIO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = vu_superior_forest 
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 1
+native_hostileness = 3

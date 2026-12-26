@@ -1,0 +1,28 @@
+# 8912 - Zhuxi
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 4211; reverts to Sphinxy's 1444 data below.
+
+owner = JIN
+controller = JIN
+add_core = JIN
+add_core = CXI
+add_core = SHU
+culture = sichuanese
+religion = taoism
+capital = "Zhuxi"
+trade_goods = lumber
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = CXI
+	remove_core = JIN
+	remove_core = SHU
+	religion = confucianism
+} # VU revert to 1444 (Sphinxy China)

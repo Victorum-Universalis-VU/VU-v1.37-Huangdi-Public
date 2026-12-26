@@ -1,0 +1,41 @@
+#6143 - Kavir
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hoseynabad"		#Namak is a giant salt lake but there's literally nothing else there. Closest one would be Garmsar but it's too close to Teheran in my opinion.
+is_city = yes
+
+#Province Culture
+culture = persian
+
+#Province Religion
+religion = zoroastrian		#Represents scattered zoroastrian communities in Persia. Scarsely populated desert seems like a good spot for them to hide.
+
+#Province Trade Goods
+trade_goods = camel		#It's mostly desert and that's it
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = KHO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1442.1.1 = { owner = QOM controller = QOM add_core = QOM } #Death of Yusuf Khwaja, governor of Rayy. Appointment of Sultan Muhammad b. Baysunghur as governor of northern Iran.

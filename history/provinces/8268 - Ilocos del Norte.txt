@@ -1,0 +1,35 @@
+#8268 - Ilocos del Norte
+
+#Ilocos del Norte
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ilocos"
+is_city = yes
+
+#Province Culture
+culture = ilocano
+
+#Province Religion
+religion = anito
+
+#Province Trade Goods
+trade_goods = copra
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ILO
+controller = ILO
+add_core = ILO
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6

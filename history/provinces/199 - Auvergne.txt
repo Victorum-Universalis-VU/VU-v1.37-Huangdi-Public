@@ -1,0 +1,46 @@
+#199 - Auvergne
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Clermont"
+is_city = yes
+
+#Province Culture
+culture = auvergnat_culture
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = silver
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = AUV
+controller = AUV
+add_core = AUV
+
+#Claimants
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+bath_house = yes
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = FRA
+}

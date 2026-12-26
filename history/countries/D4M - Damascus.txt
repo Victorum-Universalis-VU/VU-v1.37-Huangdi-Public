@@ -1,0 +1,34 @@
+#D4M - Damascus
+government = monarchy
+add_government_reform = unlocked_islamic_emirate_reform
+government_rank = 5
+primary_culture = al_suryah_arabic
+religion = sunni
+technology_group = muslim
+capital = 382 #Damascus
+
+#History by DM
+1215.5.3= {
+	monarch = {
+		name = "Al-Mu'azzam"
+		#monarch_name = "Al-Mu'azzam Isa"
+		dynasty = "Ayyubid"
+		birth_date = 1176.1.1
+		death_date = 1227.11.11
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+	# Al-Mu'azzam Isa, Ayyubid governor of Damascus under his father al-Adil
+	# Became independent emir of Damascus in 1218 after al-Adil's death
+}
+
+#1441.11.01 = {
+#	monarch = {
+#		name = "Regency"
+#		adm = 0
+#		dip = 0
+#		mil = 0
+#		regent = yes
+#	}
+#}

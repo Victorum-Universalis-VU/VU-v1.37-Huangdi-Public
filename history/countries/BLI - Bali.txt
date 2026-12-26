@@ -1,0 +1,34 @@
+#BLI - Bali
+government = monarchy
+add_government_reform = vu_divine_monarchy_reform
+government_rank = 6
+primary_culture = javanese
+technology_group = chinese
+add_accepted_culture = nusa_tenggara
+religion = hinduism
+capital = 631 #Bali
+
+#History by DM
+1429.1.1 = {
+	monarch = {
+		name = "Dalem Ketut Ngelesir"
+		dynasty = "Gelgel"
+		adm = 3
+		dip = 1
+		mil = 2
+	}
+}
+
+1429.1.1 = {
+	heir = {
+		name = "Dalem Baturenggong"
+		monarch_name ="Dalem Baturenggong"
+		dynasty = "Gelgel"
+		birth_date = 1420.1.1
+		death_Date = 1451.1.1
+		claim = 95
+		adm = 0
+		dip = 0
+		mil = 2
+	}
+}

@@ -1,0 +1,33 @@
+#1214 - Wollo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hayq"
+is_city = yes
+
+#Province Culture
+culture = amhara
+
+#Province Religion
+religion = coptic
+
+#Province Trade Goods
+trade_goods = fruit
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ETH
+controller = ETH
+add_core = ETH
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 4  
+base_production = 4

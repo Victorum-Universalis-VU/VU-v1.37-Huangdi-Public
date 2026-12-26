@@ -1,0 +1,52 @@
+#10353 - Kiou (split from 613, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kiou"
+is_city = yes
+
+#Province Culture
+culture = vietnamese
+
+#Province Religion
+religion = mahayana
+
+#Province Trade Goods
+trade_goods = silk
+
+#Default
+owner = DAI
+controller = DAI
+add_core = DAI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4
+base_production = 4
+base_manpower = 4
+
+#Commerce
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Special Modifiers
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1400.1.1 = {
+}
+
+1444.11.11 = {
+	culture = tai
+	religion = satsana_phi
+} # Sphinxy's VU China Alpha

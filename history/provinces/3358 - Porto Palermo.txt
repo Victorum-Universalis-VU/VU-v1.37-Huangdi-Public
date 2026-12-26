@@ -1,0 +1,50 @@
+#3358 - Porto Palermo
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Berat"
+is_city = yes
+
+#Province Culture
+culture = albanian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = cheese
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = ZHR
+controller = ZHR
+add_core = ZHR
+
+#Claimants
+add_core = ALB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 2
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 10
+
+#Buildings
+fort_15th = yes
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = EPI controller = EPI add_core = EPI } # Epirian territorial lands - By San Felipe
+1444.11.11 = { owner = ZHR controller = ZHR add_core = ZHR add_claim = TUR } # Albanian territorial lands - By Quonton

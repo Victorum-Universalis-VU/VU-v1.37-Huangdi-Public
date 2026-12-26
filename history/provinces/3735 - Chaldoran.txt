@@ -1,0 +1,46 @@
+#3735 - Chaldoran
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Siah Cheshmeh"
+is_city = yes
+
+#Province Culture
+culture = kurdish		#Jalai tribes, some even suggest they are Kurdicized Armenians
+
+#Province Religion
+religion = yazidi		#Not fully Yazidi. It was original faith of the Kurds but at this point some would already convert to Islam
+
+#Province Trade Goods
+trade_goods = pottery	#Animal grazing and small crafts
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = K4W
+controller = K4W
+add_core = K4W
+
+#Claimants
+add_core = ILK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50	#Jalai tribes, should be separate vassal tag honestly
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = QAR controller = QAR add_core = QAR }

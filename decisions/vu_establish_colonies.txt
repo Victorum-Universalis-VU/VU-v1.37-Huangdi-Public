@@ -1,0 +1,2072 @@
+#By VU
+country_decisions = {
+	#Complete list of all colonial regions
+	#colonial_alaska
+	#colonial_canada
+	#colonial_eastern_america
+	#colonial_louisiana
+	#colonial_california
+	#colonial_mexico
+	#colonial_the_carribean
+	#colonial_colombia
+	#colonial_peru
+	#colonial_la_plata 
+	#colonial_brazil
+	#colonial_australia
+	#colonial_cascadia
+	#colonial_northwest_territories
+	#colonial_hudson_bay
+	#colonial_newfoundland
+	#colonial_acadia
+	#colonial_cuba
+	#colonial_hispaniola
+	#colonial_polynesia
+	#colonial_cape
+	#colonial_greenland
+	#colonial_great_lakes
+	#colonial_florida
+	#colonial_mississippi
+	#colonial_papua
+	#colonial_solomons
+	#colonial_vanuatu
+	#colonial_new_caledonia
+	#cnum_of_colonists = 1
+	#colonial_guyana
+	#colonial_ecuador
+	#colonial_venezuela
+	#colonial_bolivia
+	#colonial_chile
+	#colonial_texas
+	#colonial_central_america
+	#vu_establish_the_colonial_venture_act
+	#vu_abolish_the__colonial_venture_act
+	vu_allow_colony_in_colonial_alaska = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_alaska
+			any_owned_province = {
+				colonial_region = colonial_alaska
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_alaska
+			}
+			clr_country_flag = no_cn_in_colonial_alaska #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_alaska = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_alaska
+			}
+			any_owned_province = {
+				colonial_region = colonial_alaska
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_alaska
+			}
+			set_country_flag = no_cn_in_colonial_alaska #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_canada = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_canada
+			any_owned_province = {
+				colonial_region = colonial_canada
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_canada
+			}
+			clr_country_flag = no_cn_in_colonial_canada #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_canada = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_canada
+			}
+			any_owned_province = {
+				colonial_region = colonial_canada
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_canada
+			}
+			set_country_flag = no_cn_in_colonial_canada #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_eastern_america = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_eastern_america
+			any_owned_province = {
+				colonial_region = colonial_eastern_america
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_eastern_america
+			}
+			clr_country_flag = no_cn_in_colonial_eastern_america #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_eastern_america = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_eastern_america
+			}
+			any_owned_province = {
+				colonial_region = colonial_eastern_america
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_eastern_america
+			}
+			set_country_flag = no_cn_in_colonial_eastern_america #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_louisiana = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_louisiana
+			any_owned_province = {
+				colonial_region = colonial_louisiana
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_louisiana
+			}
+			clr_country_flag = no_cn_in_colonial_louisiana #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_louisiana = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_louisiana
+			}
+			any_owned_province = {
+				colonial_region = colonial_louisiana
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_louisiana
+			}
+			set_country_flag = no_cn_in_colonial_louisiana #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_california = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_california
+			any_owned_province = {
+				colonial_region = colonial_california
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_california
+			}
+			clr_country_flag = no_cn_in_colonial_california #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_california = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_california
+			}
+			any_owned_province = {
+				colonial_region = colonial_california
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_california
+			}
+			set_country_flag = no_cn_in_colonial_california #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_mexico = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_mexico
+			any_owned_province = {
+				colonial_region = colonial_mexico
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_mexico
+			}
+			clr_country_flag = no_cn_in_colonial_mexico #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_mexico = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_mexico
+			}
+			any_owned_province = {
+				colonial_region = colonial_mexico
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_mexico
+			}
+			set_country_flag = no_cn_in_colonial_mexico #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_the_carribean = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_the_carribean
+			any_owned_province = {
+				colonial_region = colonial_the_carribean
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_the_carribean
+			}
+			clr_country_flag = no_cn_in_colonial_the_carribean #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_the_carribean = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_the_carribean
+			}
+			any_owned_province = {
+				colonial_region = colonial_the_carribean
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_the_carribean
+			}
+			set_country_flag = no_cn_in_colonial_the_carribean #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_colombia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_colombia
+			any_owned_province = {
+				colonial_region = colonial_colombia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_colombia
+			}
+			clr_country_flag = no_cn_in_colonial_colombia #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_colombia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_colombia
+			}
+			any_owned_province = {
+				colonial_region = colonial_colombia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_colombia
+			}
+			set_country_flag = no_cn_in_colonial_colombia #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_peru = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_peru
+			any_owned_province = {
+				colonial_region = colonial_peru
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_peru
+			}
+			clr_country_flag = no_cn_in_colonial_peru #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_peru = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_peru
+			}
+			any_owned_province = {
+				colonial_region = colonial_peru
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_peru
+			}
+			set_country_flag = no_cn_in_colonial_peru #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_la_plata = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_la_plata
+			any_owned_province = {
+				colonial_region = colonial_la_plata
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_la_plata
+			}
+			clr_country_flag = no_cn_in_colonial_la_plata #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_la_plata = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_la_plata
+			}
+			any_owned_province = {
+				colonial_region = colonial_la_plata
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_la_plata
+			}
+			set_country_flag = no_cn_in_colonial_la_plata #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_brazil = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_brazil
+			any_owned_province = {
+				colonial_region = colonial_brazil
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_brazil
+			}
+			clr_country_flag = no_cn_in_colonial_brazil #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_brazil = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_brazil
+			}
+			any_owned_province = {
+				colonial_region = colonial_brazil
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_brazil
+			}
+			set_country_flag = no_cn_in_colonial_brazil #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_australia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_australia
+			any_owned_province = {
+				colonial_region = colonial_australia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_australia
+			}
+			clr_country_flag = no_cn_in_colonial_australia #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_australia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_australia
+			}
+			any_owned_province = {
+				colonial_region = colonial_australia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_australia
+			}
+			set_country_flag = no_cn_in_colonial_australia #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_cascadia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_cascadia
+			any_owned_province = {
+				colonial_region = colonial_cascadia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_cascadia
+			}
+			clr_country_flag = no_cn_in_colonial_cascadia #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_cascadia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_cascadia
+			}
+			any_owned_province = {
+				colonial_region = colonial_cascadia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_cascadia
+			}
+			set_country_flag = no_cn_in_colonial_cascadia #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_northwest_territories = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_northwest_territories
+			any_owned_province = {
+				colonial_region = colonial_northwest_territories
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_northwest_territories
+			}
+			clr_country_flag = no_cn_in_colonial_northwest_territories #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_northwest_territories = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_northwest_territories
+			}
+			any_owned_province = {
+				colonial_region = colonial_northwest_territories
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_northwest_territories
+			}
+			set_country_flag = no_cn_in_colonial_northwest_territories #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_hudson_bay = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_hudson_bay
+			any_owned_province = {
+				colonial_region = colonial_hudson_bay
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_hudson_bay
+			}
+			clr_country_flag = no_cn_in_colonial_hudson_bay #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_hudson_bay = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_hudson_bay
+			}
+			any_owned_province = {
+				colonial_region = colonial_hudson_bay
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_hudson_bay
+			}
+			set_country_flag = no_cn_in_colonial_hudson_bay #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_newfoundland = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_newfoundland
+			any_owned_province = {
+				colonial_region = colonial_newfoundland
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_newfoundland
+			}
+			clr_country_flag = no_cn_in_colonial_newfoundland #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_newfoundland = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_newfoundland
+			}
+			any_owned_province = {
+				colonial_region = colonial_newfoundland
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_newfoundland
+			}
+			set_country_flag = no_cn_in_colonial_newfoundland #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_acadia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_acadia
+			any_owned_province = {
+				colonial_region = colonial_acadia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_acadia
+			}
+			clr_country_flag = no_cn_in_colonial_acadia #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_acadia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_acadia
+			}
+			any_owned_province = {
+				colonial_region = colonial_acadia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_acadia
+			}
+			set_country_flag = no_cn_in_colonial_acadia #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_cuba = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_cuba
+			any_owned_province = {
+				colonial_region = colonial_cuba
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_cuba
+			}
+			clr_country_flag = no_cn_in_colonial_cuba #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_cuba = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_cuba
+			}
+			any_owned_province = {
+				colonial_region = colonial_cuba
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_cuba
+			}
+			set_country_flag = no_cn_in_colonial_cuba #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_hispaniola = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_hispaniola
+			any_owned_province = {
+				colonial_region = colonial_hispaniola
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_hispaniola
+			}
+			clr_country_flag = no_cn_in_colonial_hispaniola #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_hispaniola = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_hispaniola
+			}
+			any_owned_province = {
+				colonial_region = colonial_hispaniola
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_hispaniola
+			}
+			set_country_flag = no_cn_in_colonial_hispaniola #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_polynesia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_polynesia
+			any_owned_province = {
+				colonial_region = colonial_polynesia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_polynesia
+			}
+			clr_country_flag = no_cn_in_colonial_polynesia #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_polynesia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_polynesia
+			}
+			any_owned_province = {
+				colonial_region = colonial_polynesia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_polynesia
+			}
+			set_country_flag = no_cn_in_colonial_polynesia #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_cape = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_cape
+			any_owned_province = {
+				colonial_region = colonial_cape
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_cape
+			}
+			clr_country_flag = no_cn_in_colonial_cape #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_cape = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_cape
+			}
+			any_owned_province = {
+				colonial_region = colonial_cape
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_cape
+			}
+			set_country_flag = no_cn_in_colonial_cape #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_greenland = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_greenland
+			any_owned_province = {
+				colonial_region = colonial_greenland
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_greenland
+			}
+			clr_country_flag = no_cn_in_colonial_greenland #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_greenland = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_greenland
+			}
+			any_owned_province = {
+				colonial_region = colonial_greenland
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_greenland
+			}
+			set_country_flag = no_cn_in_colonial_greenland #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_great_lakes = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_great_lakes
+			any_owned_province = {
+				colonial_region = colonial_great_lakes
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_great_lakes
+			}
+			clr_country_flag = no_cn_in_colonial_great_lakes #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_great_lakes = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_great_lakes
+			}
+			any_owned_province = {
+				colonial_region = colonial_great_lakes
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_great_lakes
+			}
+			set_country_flag = no_cn_in_colonial_great_lakes #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_florida = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_florida
+			any_owned_province = {
+				colonial_region = colonial_florida
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_florida
+			}
+			clr_country_flag = no_cn_in_colonial_florida #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_florida = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_florida
+			}
+			any_owned_province = {
+				colonial_region = colonial_florida
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_florida
+			}
+			set_country_flag = no_cn_in_colonial_florida #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_mississippi = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_mississippi
+			any_owned_province = {
+				colonial_region = colonial_mississippi
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_mississippi
+			}
+			clr_country_flag = no_cn_in_colonial_mississippi #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_mississippi = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_mississippi
+			}
+			any_owned_province = {
+				colonial_region = colonial_mississippi
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_mississippi
+			}
+			set_country_flag = no_cn_in_colonial_mississippi #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_papua = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_papua
+			any_owned_province = {
+				colonial_region = colonial_papua
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_papua
+			}
+			clr_country_flag = no_cn_in_colonial_papua #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_papua = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_papua
+			}
+			any_owned_province = {
+				colonial_region = colonial_papua
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_papua
+			}
+			set_country_flag = no_cn_in_colonial_papua #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_solomons = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_solomons
+			any_owned_province = {
+				colonial_region = colonial_solomons
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_solomons
+			}
+			clr_country_flag = no_cn_in_colonial_solomons #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_solomons = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_solomons
+			}
+			any_owned_province = {
+				colonial_region = colonial_solomons
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_solomons
+			}
+			set_country_flag = no_cn_in_colonial_solomons #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_vanuatu = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_vanuatu
+			any_owned_province = {
+				colonial_region = colonial_vanuatu
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_vanuatu
+			}
+			clr_country_flag = no_cn_in_colonial_vanuatu #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_vanuatu = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_vanuatu
+			}
+			any_owned_province = {
+				colonial_region = colonial_vanuatu
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_vanuatu
+			}
+			set_country_flag = no_cn_in_colonial_vanuatu #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_new_caledonia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_new_caledonia
+			any_owned_province = {
+				colonial_region = colonial_new_caledonia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_new_caledonia
+			}
+			clr_country_flag = no_cn_in_colonial_new_caledonia #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_new_caledonia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_new_caledonia
+			}
+			any_owned_province = {
+				colonial_region = colonial_new_caledonia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_new_caledonia
+			}
+			set_country_flag = no_cn_in_colonial_new_caledonia #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_fiji = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_fiji
+			any_owned_province = {
+				colonial_region = colonial_fiji
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_fiji
+			}
+			clr_country_flag = no_cn_in_colonial_fiji #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_fiji = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_fiji
+			}
+			any_owned_province = {
+				colonial_region = colonial_fiji
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_fiji
+			}
+			set_country_flag = no_cn_in_colonial_fiji #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_guyana = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_guyana
+			any_owned_province = {
+				colonial_region = colonial_guyana
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_guyana
+			}
+			clr_country_flag = no_cn_in_colonial_guyana #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_guyana = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_guyana
+			}
+			any_owned_province = {
+				colonial_region = colonial_guyana
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_guyana
+			}
+			set_country_flag = no_cn_in_colonial_guyana #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_ecuador = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_ecuador
+			any_owned_province = {
+				colonial_region = colonial_ecuador
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_ecuador
+			}
+			clr_country_flag = no_cn_in_colonial_ecuador #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_ecuador = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_ecuador
+			}
+			any_owned_province = {
+				colonial_region = colonial_ecuador
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_ecuador
+			}
+			set_country_flag = no_cn_in_colonial_ecuador #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_venezuela = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_venezuela
+			any_owned_province = {
+				colonial_region = colonial_venezuela
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_venezuela
+			}
+			clr_country_flag = no_cn_in_colonial_venezuela #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_venezuela = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_venezuela
+			}
+			any_owned_province = {
+				colonial_region = colonial_venezuela
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_venezuela
+			}
+			set_country_flag = no_cn_in_colonial_venezuela #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_bolivia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_bolivia
+			any_owned_province = {
+				colonial_region = colonial_bolivia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_bolivia
+			}
+			clr_country_flag = no_cn_in_colonial_bolivia #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_bolivia = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_bolivia
+			}
+			any_owned_province = {
+				colonial_region = colonial_bolivia
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_bolivia
+			}
+			set_country_flag = no_cn_in_colonial_bolivia #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_chile = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_chile
+			any_owned_province = {
+				colonial_region = colonial_chile
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_chile
+			}
+			clr_country_flag = no_cn_in_colonial_chile #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_chile = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_chile
+			}
+			any_owned_province = {
+				colonial_region = colonial_chile
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_chile
+			}
+			set_country_flag = no_cn_in_colonial_chile #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_texas = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_texas
+			any_owned_province = {
+				colonial_region = colonial_texas
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_texas
+			}
+			clr_country_flag = no_cn_in_colonial_texas #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_texas = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_texas
+			}
+			any_owned_province = {
+				colonial_region = colonial_texas
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_texas
+			}
+			set_country_flag = no_cn_in_colonial_texas #VU: flip to the Allow decision
+		}
+	}
+	vu_allow_colony_in_colonial_central_america = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			has_country_flag = no_cn_in_colonial_central_america
+			any_owned_province = {
+				colonial_region = colonial_central_america
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			unset_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_central_america
+			}
+			clr_country_flag = no_cn_in_colonial_central_america #VU: flip to the Disallow decision
+		}
+	}
+	vu_disallow_colony_in_colonial_central_america = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			NOT = {
+				has_country_flag = no_cn_in_colonial_central_america
+			}
+			any_owned_province = {
+				colonial_region = colonial_central_america
+				is_overseas = yes #VU: CNs only form overseas; hides these for e.g. the Inca
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			num_of_colonists = 1
+		}
+		effect = {
+			set_disabled_colonial_nation_spawning_for_region = {
+				colonial_region = colonial_central_america
+			}
+			set_country_flag = no_cn_in_colonial_central_america #VU: flip to the Allow decision
+		}
+	}
+	vu_disallow_all_colonies = {
+		potential = {
+			ai = no
+			num_of_ports = 20
+			num_of_colonists = 1
+			NOT = {
+				has_country_flag = no_cn_in_colonial_alaska
+				has_country_flag = no_cn_in_colonial_canada
+				has_country_flag = no_cn_in_colonial_eastern_america
+				has_country_flag = no_cn_in_colonial_louisiana
+				has_country_flag = no_cn_in_colonial_california
+				has_country_flag = no_cn_in_colonial_mexico
+				has_country_flag = no_cn_in_colonial_the_carribean
+				has_country_flag = no_cn_in_colonial_colombia
+				has_country_flag = no_cn_in_colonial_peru
+				has_country_flag = no_cn_in_colonial_la_plata
+				has_country_flag = no_cn_in_colonial_brazil
+				has_country_flag = no_cn_in_colonial_australia
+				has_country_flag = no_cn_in_colonial_cascadia
+				has_country_flag = no_cn_in_colonial_northwest_territories
+				has_country_flag = no_cn_in_colonial_hudson_bay
+				has_country_flag = no_cn_in_colonial_newfoundland
+				has_country_flag = no_cn_in_colonial_acadia
+				has_country_flag = no_cn_in_colonial_cuba
+				has_country_flag = no_cn_in_colonial_hispaniola
+				has_country_flag = no_cn_in_colonial_polynesia
+				has_country_flag = no_cn_in_colonial_cape
+				has_country_flag = no_cn_in_colonial_greenland
+				has_country_flag = no_cn_in_colonial_great_lakes
+				has_country_flag = no_cn_in_colonial_florida
+				has_country_flag = no_cn_in_colonial_mississippi
+				has_country_flag = no_cn_in_colonial_papua
+				has_country_flag = no_cn_in_colonial_solomons
+				has_country_flag = no_cn_in_colonial_vanuatu
+				has_country_flag = no_cn_in_colonial_new_caledonia
+				has_country_flag = no_cn_in_colonial_fiji
+				has_country_flag = no_cn_in_colonial_guyana
+				has_country_flag = no_cn_in_colonial_ecuador
+				has_country_flag = no_cn_in_colonial_venezuela
+				has_country_flag = no_cn_in_colonial_bolivia
+				has_country_flag = no_cn_in_colonial_chile
+				has_country_flag = no_cn_in_colonial_texas
+				has_country_flag = no_cn_in_colonial_central_america
+			}
+		}
+		color = {
+			255
+			215
+			0
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			vu_set_disable_releasing_of_colonies_ROOT = yes
+		}
+	}
+	vu_establish_the_colonial_venture_act = {
+		potential = {
+			has_idea_group = exploration_ideas
+			has_idea_group = expansion_ideas
+			ai = no
+			NOT = {
+				has_country_modifier = colonial_venture_act_modifier
+			}
+		}
+		allow = {
+			full_idea_group = exploration_ideas
+			full_idea_group = expansion_ideas
+		}
+		effect = {
+			add_adm_power = -50
+			add_dip_power = -50
+			add_mil_power = -50
+			add_treasury = -150
+			add_country_modifier = {
+				name = colonial_venture_act_modifier
+				duration = -1
+			}
+			add_country_modifier = {
+				name = colonial_buffs_1
+				duration = -1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	vu_abolish_the__colonial_venture_act = {
+		potential = {
+			has_country_modifier = colonial_venture_act_modifier
+			ai = no
+		}
+		allow = {
+			has_country_modifier = colonial_venture_act_modifier
+		}
+		effect = {
+			remove_country_modifier = colonial_venture_act_modifier
+			remove_country_modifier = colonial_buffs_1
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

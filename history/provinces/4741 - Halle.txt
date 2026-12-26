@@ -1,0 +1,48 @@
+#4741 - Halle
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Halle"
+is_city = yes
+
+#Province Culture
+culture = saxon
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = salt #The name "Halle" apparently might even derive from the Indo-Germanic word for salt
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SOR
+controller = SOR
+add_core = SOR
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 3
+
+#Commerce
+center_of_trade = 2
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1215.5.3 = { owner = MAG controller = MAG add_core = MAG } # Halle under the Archbishopric of Magdeburg.
+1444.11.11 = {
+	remove_core = MAG
+	owner = BHS
+	controller = BHS
+	add_core = BHS
+	remove_core = SOR
+}

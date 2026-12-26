@@ -1,0 +1,36 @@
+#7892 - Bercelonette
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Barcelonette"
+is_city = yes
+
+#Province Culture
+culture = aquitaine
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = tin	#The only place anywhere near Italy that would produce tin
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SAV
+controller = SAV
+add_core = SAV
+
+#Claimants
+add_core = PRO
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 2
+base_manpower = 1

@@ -1,0 +1,46 @@
+#4461 - Ujjain
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Ujjain"
+is_city = yes
+
+#Province Culture
+culture = malvi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = spices
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MLW
+controller = MLW
+add_core = MLW
+
+#Claimants
+add_core = INR
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 8
+base_production = 8
+base_manpower = 6
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+#Effects
+add_brahmins_or_church_effect = yes
+
+1444.11.11 = {
+	remove_core = INR
+} # VU revert to 1444 (Sphinxy China)

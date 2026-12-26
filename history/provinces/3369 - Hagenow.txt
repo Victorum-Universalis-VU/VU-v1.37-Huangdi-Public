@@ -1,0 +1,33 @@
+#3369 - Hagenow
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Hagenow"
+is_city = yes
+
+#Province Culture
+culture = pommeranian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lumber
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = M5H
+controller = M5H
+add_core = M5H
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 1 

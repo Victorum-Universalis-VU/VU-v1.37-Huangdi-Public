@@ -1,0 +1,41 @@
+#1820 - Awa
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Tokushima"
+is_city = yes
+
+#Province Culture
+culture = shikoku
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = whaling
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: Sasaki shugo (Hirotsuna Nagato, Sadatsuna Iwami, Masayoshi Izumo, Takatsuna Bizen, Tsunetaka Awaji/Awa/Tosa) - VU 2026-10-28)
+owner = SSK
+controller = SSK
+add_core = SSK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 3
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the Kamakura-era map) =====
+1444.11.11 = {
+	owner = HSK
+	controller = HSK
+	add_core = HSK
+	remove_core = SSK
+}

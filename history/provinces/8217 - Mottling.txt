@@ -1,0 +1,36 @@
+#8217 - Möttling
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Möttling"
+is_city = yes
+
+#Province Culture
+culture = slovene
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = CLI
+controller = CLI
+add_core = CLI
+
+#Claimants
+add_core = CNL
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 1

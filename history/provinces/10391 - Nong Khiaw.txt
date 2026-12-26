@@ -1,0 +1,46 @@
+#10391 - Nong Khiaw (split from 615, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Nong Khiaw"
+is_city = yes
+
+#Province Culture
+culture = lao
+
+#Province Religion
+religion = buddhism
+
+#Province Trade Goods
+trade_goods = vegetables
+
+#Default (1215.5.3: the Tai principality of Muang Sua (Luang Prabang) - VU 2026-10-28)
+owner = MSU
+controller = MSU
+add_core = MSU
+
+#Claimants
+add_core = LUA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 2
+
+#Commerce
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of mainland South-East Asia in 1215) =====
+1444.11.11 = {
+	religion = satsana_phi
+	capital = "Xieng Tong"
+	owner = LXA
+	controller = LXA
+	add_core = LXA
+	remove_core = MSU
+}

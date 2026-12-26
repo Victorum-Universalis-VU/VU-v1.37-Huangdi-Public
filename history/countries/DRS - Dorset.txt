@@ -1,0 +1,125 @@
+#DRS - Marquessate of Dorset
+government = monarchy
+add_government_reform = vu_eue_marquisate_reform
+government_rank = 5 #Marquisate
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 4374 #Dorset / Wessex Coastal Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR DRS
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Local disputes over West Country shipping, channel ports, and royal forest rights
+    historical_rival = EXE #Exeter / Competitive western maritime port rival
+    historical_rival = BCC #Bristol / Northwestern mercantile estuary rival
+    historical_friend = ENG #Kingdom of England / The ultimate sovereign liege lord
+
+    #Ruler: John I (Early local baron anchoring the family's southern maritime estates)
+    monarch = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "Beaufort"
+        birth_date = 1172.5.15
+        adm = 3 #Focused on developing channel wool ports and deep-water dockyards
+        dip = 3 #Maintained strict compliance with Plantagenet royal forestry laws
+        mil = 4 #Capable march commander experienced in managing fortified coastal keeps
+    }
+
+    #Queen Consort: Margaret (Ties to prominent West Country land-owning gentry lines)
+    queen = {
+        country_of_origin = DRS
+        name = "Margaret"
+        dynasty = "Beaufort"
+        birth_date = 1179.11.1
+        death_date = 1238.4.12
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+
+    #Heir: Edmund (Groomed successor handling coastal defenses and shire court logistics)
+    heir = {
+        name = "Edmund"
+        monarch_name = "Edmund I"
+        dynasty = "Beaufort"
+        birth_date = 1198.2.20
+        death_date = 1252.9.14
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding market town charters
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #John Beaufort personally organizing regional coastal defense lines against Channel raiding parties
+    leader = {
+        name = "John Beaufort"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician well-versed in local rolling hill skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #At the dead center of the Lancastrian court faction and early pre-Roses rivalries
+    historical_rival = B0L #The Liberty of London / Competitive friction over state council dominance
+    historical_friend = ENG #Kingdom of England / Hardline Lancastrian crown loyalists
+
+    #Ruler: Edmund II (Edmund Beaufort, 2nd Marquess of Dorset, powerhouse political and military figure)
+    monarch = {
+        name = "Edmund"
+        monarch_name = "Edmund II"
+        dynasty = "Beaufort"
+        birth_date = 1406.1.1
+        adm = 4 #Astute court manager who secured massive royal grants and regional estates
+        dip = 5 #Masterful dynastic player and core advisor to King Henry VI
+        mil = 4 #High-ranking commander in the French campaigns, specializing in large-scale operations
+    }
+
+    #Queen Consort: Eleanor Beauchamp (Bringing immense wealth and high-tier Earl of Warwick lineage)
+    queen = {
+        country_of_origin = ENG
+        name = "Eleanor"
+        dynasty = "Beauchamp"
+        birth_date = 1408.9.15
+        death_date = 1467.3.6
+        female = yes
+        adm = 4 #Highly competent administrator who expertly ran the vast southern comtal estates
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Henry (The future 3rd Duke of Somerset and Marquess of Dorset, a highly aggressive young warrior)
+    heir = {
+        name = "Henry"
+        monarch_name = "Henry I"
+        dynasty = "Beaufort"
+        birth_date = 1436.1.26
+        death_date = 1464.5.15
+        claim = 95
+        adm = 2
+        dip = 3
+        mil = 5 #Fierce and unrelenting tactical commander who led the vanguard in early battles
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Edmund Beaufort commissioned directly as a premier general to command major crown hosts
+    leader = {
+        name = "Edmund Beaufort"
+        type = general
+        manuever = 4
+        fire = 2
+        shock = 4 #Experienced operational commander seasoned by difficult campaigns in France
+        siege = 3
+    }
+}
+

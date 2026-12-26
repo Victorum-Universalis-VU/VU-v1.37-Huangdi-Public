@@ -1,0 +1,488 @@
+############################################
+# VICTORUM UNIVERSALIS – CELTIC MISSION TREE
+# Updated for VU v1.37.*
+# Created by Darth Modus
+############################################
+
+############################################
+# BRANCH 1 – THE SIX NATIONS UNITED
+############################################
+
+VU_CEL_missions_1 = {
+    slot = 1
+    generic = no
+    ai = yes
+    potential = { tag = CEL }
+    has_country_shield = yes
+
+    VU_CEL_ireland_united = {
+        icon = VU_mission_celtic_ireland
+        required_missions = { }
+        trigger = { owns_all_provinces = { region = ireland_region } }
+        effect = {
+            set_country_flag = VU_CEL_ireland_united_flag
+            country_event = { id = VU_CEL.101 days = 1 }
+            add_country_modifier = {
+                name = VU_CEL_mod_irish_unity
+                duration = 3650
+            }
+            custom_tooltip = VU_CEL_tt_ireland_united
+        }
+    }
+
+    VU_CEL_highlands_united = {
+        icon = VU_mission_celtic_highlands
+        required_missions = { VU_CEL_ireland_united }
+        trigger = {
+            owns_all_provinces = { area = highlands_area }
+            owns_all_provinces = { area = kingdom_of_the_isles_area }
+        }
+        effect = {
+            set_country_flag = VU_CEL_highlands_united_flag
+            add_country_modifier = {
+                name = VU_CEL_mod_highland_fervor
+                duration = 3650
+            }
+            custom_tooltip = VU_CEL_tt_highlands_united
+        }
+    }
+
+    VU_CEL_lowlands_united = {
+        icon = VU_mission_celtic_lowlands
+        required_missions = { VU_CEL_highlands_united }
+        trigger = {
+            owns_all_provinces = { area = lowlands_area }
+            owns_all_provinces = { area = scottish_marches_area }
+        }
+        effect = {
+            set_country_flag = VU_CEL_lowlands_united_flag
+            set_country_flag = VU_CEL_scotland_united_flag	# highlands (prereq) + lowlands = all Scotland united; fixes the dead scotland_fate event gate
+            add_country_modifier = {
+                name = VU_CEL_mod_lowland_industry
+                duration = 3650
+            }
+            custom_tooltip = VU_CEL_tt_lowlands_united
+        }
+    }
+
+    VU_CEL_wales_united = {
+        icon = VU_mission_celtic_wales
+        required_missions = { VU_CEL_lowlands_united }
+        trigger = {
+            owns_all_provinces = { area = powys_area }
+            owns_all_provinces = { area = wales_area }
+        }
+        effect = {
+            set_country_flag = VU_CEL_wales_united_flag
+            country_event = { id = VU_CEL.103 days = 1 }
+            add_country_modifier = {
+                name = VU_CEL_mod_welsh_diplomacy
+                duration = 3650
+            }
+            custom_tooltip = VU_CEL_tt_wales_united
+        }
+    }
+
+    VU_CEL_cornwall_united = {
+        icon = VU_mission_celtic_cornwall
+        required_missions = { VU_CEL_wales_united }
+        trigger = {
+            owns_all_provinces = {
+                OR = { province_id = 233 province_id = 8122 province_id = 4373 }
+            }
+        }
+        effect = {
+            set_country_flag = VU_CEL_cornwall_united_flag
+            country_event = { id = VU_CEL.105 days = 1 }
+            add_country_modifier = {
+                name = VU_CEL_mod_cornish_trade
+                duration = 3650
+            }
+            custom_tooltip = VU_CEL_tt_cornwall_united
+        }
+    }
+
+    VU_CEL_brittany_united = {
+        icon = VU_mission_celtic_brittany
+        required_missions = { VU_CEL_cornwall_united }
+        trigger = {
+            owns_all_provinces = { area = brittany_area }
+            owns_all_provinces = { area = lower_brittany_area }
+        }
+        effect = {
+            set_country_flag = VU_CEL_brittany_united_flag
+            country_event = { id = VU_CEL.101 days = 1 }
+            add_country_modifier = {
+                name = VU_CEL_mod_breton_heritage
+                duration = 3650
+            }
+            custom_tooltip = VU_CEL_tt_brittany_united
+        }
+    }
+
+    VU_CEL_galicia_united = {
+        icon = VU_mission_celtic_galicia
+        required_missions = { VU_CEL_brittany_united }
+        trigger = { owns_all_provinces = { area = galicia_area } }
+        effect = {
+            set_country_flag = VU_CEL_galicia_united_flag
+            country_event = { id = VU_CEL.102 days = 1 }
+            add_country_modifier = {
+                name = VU_CEL_mod_galician_faith
+                duration = 3650
+            }
+            custom_tooltip = VU_CEL_tt_galicia_united
+        }
+    }
+
+    VU_CEL_six_nations_united = {
+        icon = VU_mission_celtic_union
+        required_missions = { VU_CEL_galicia_united }
+        trigger = { always = yes }
+        effect = {
+            set_country_flag = VU_CEL_six_nations_united_flag
+            add_country_modifier = {
+                name = VU_CEL_mod_six_nations
+                duration = -1
+            }
+            add_country_modifier = {
+                name = VU_CEL_celtic_unity_modifier
+                duration = -1
+            }
+            custom_tooltip = VU_CEL_tt_six_nations_united
+        }
+    }
+}
+
+############################################
+# BRANCH 2 – BREAK THE SAXON YOKE
+############################################
+
+VU_CEL_missions_2 = {
+    slot = 2
+    generic = no
+    ai = yes
+    potential = { tag = CEL }
+    has_country_shield = yes
+
+    VU_CEL_saxon_frontier = {
+        icon = VU_mission_celtic_marches
+        required_missions = { }
+        trigger = { owns_all_provinces = { area = northern_england_area } }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_frontier_forts
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_heart_of_england = {
+        icon = VU_mission_celtic_midlands
+        required_missions = { VU_CEL_saxon_frontier }
+        trigger = {
+            owns_all_provinces = { area = east_midlands_area }
+            owns_all_provinces = { area = west_midlands_area }
+            owns_all_provinces = { area = east_anglia_area }
+        }
+        effect = {
+            add_mil_power = 100
+            add_country_modifier = {
+                name = VU_CEL_mod_midlands_supply
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_thames_valley = {
+        icon = VU_mission_celtic_london
+        required_missions = { VU_CEL_heart_of_england }
+        trigger = { owns = 236 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_thames_trade
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_saxon_kingdoms_subdued = {
+        icon = VU_mission_celtic_england
+        required_missions = { VU_CEL_thames_valley }
+        trigger = {
+            owns_all_provinces = { area = east_midlands_area }
+            owns_all_provinces = { area = west_midlands_area }
+            owns_all_provinces = { area = east_anglia_area }
+            owns_all_provinces = { area = yorkshire_area }
+            owns_all_provinces = { area = lancashire_area }
+            owns_all_provinces = { area = northern_england_area }
+            owns_all_provinces = { area = greater_london_area }
+            owns_all_provinces = { area = south_east_area }
+        }
+        effect = {
+            add_prestige = 15
+            add_country_modifier = {
+                name = VU_CEL_mod_saxon_subjugation
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_celtic_sea_empire = {
+        icon = VU_mission_celtic_sea
+        required_missions = { VU_CEL_saxon_kingdoms_subdued }
+        trigger = { owns_all_provinces = { region = british_isles_region } }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_sea_morale
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_isles_reborn = {
+        icon = VU_mission_celtic_isles
+        required_missions = { VU_CEL_celtic_sea_empire }
+        trigger = { always = yes }
+        effect = {
+            add_legitimacy = 10
+            add_country_modifier = {
+                name = VU_CEL_mod_high_kingship
+                duration = -1
+            }
+            add_country_modifier = {
+                name = VU_CEL_high_kingship_restored
+                duration = -1
+            }
+        }
+    }
+}
+
+############################################
+# BRANCH 3 – CELTIC MILITARY TRADITION
+############################################
+
+VU_CEL_missions_3 = {
+    slot = 3
+    generic = no
+    ai = yes
+    potential = { tag = CEL }
+    has_country_shield = yes
+
+    VU_CEL_clan_muster = {
+        icon = VU_mission_celtic_muster
+        required_missions = { }
+        trigger = { army_size = 50000 }
+        effect = {
+            add_manpower = 20000
+            add_country_modifier = {
+                name = VU_CEL_mod_clan_muster
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_highland_charge = {
+        icon = VU_mission_celtic_charge
+        required_missions = { VU_CEL_clan_muster }
+        trigger = { army_tradition = 50 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_highland_charge
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_warriors_of_the_isles = {
+        icon = VU_mission_celtic_galleys
+        required_missions = { VU_CEL_highland_charge }
+        trigger = { num_of_galley = 60 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_isles_warriors
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_celtic_host = {
+        icon = VU_mission_celtic_host
+        required_missions = { VU_CEL_warriors_of_the_isles }
+        trigger = { army_size = 100000 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_celtic_host
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_great_celtic_fleet = {
+        icon = VU_mission_celtic_fleet
+        required_missions = { VU_CEL_celtic_host }
+        trigger = { num_of_heavy_ship = 80 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_great_fleet
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_sword_and_harp = {
+        icon = VU_mission_celtic_sword
+        required_missions = { VU_CEL_great_celtic_fleet }
+        trigger = { always = yes }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_sword_and_harp
+                duration = -1
+            }
+        }
+    }
+}
+
+############################################
+# BRANCH 4 – CELTIC RENAISSANCE
+############################################
+
+VU_CEL_missions_4 = {
+    slot = 4
+    generic = no
+    ai = yes
+    potential = { tag = CEL }
+    has_country_shield = yes
+
+    VU_CEL_monastic_schools = {
+        icon = VU_mission_celtic_monastery
+        required_missions = { }
+        trigger = { innovativeness = 20 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_monastic_learning
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_bardic_colleges = {
+        icon = VU_mission_celtic_bards
+        required_missions = { VU_CEL_monastic_schools }
+        trigger = { prestige = 80 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_bardic_prestige
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_illuminated_manuscripts = {
+        icon = VU_mission_celtic_manuscripts
+        required_missions = { VU_CEL_bardic_colleges }
+        trigger = { adm = 5 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_advisor_cost
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_celtic_tongues = {
+        icon = VU_mission_celtic_language
+        required_missions = { VU_CEL_illuminated_manuscripts }
+        trigger = { num_accepted_cultures = 3 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_culture_cost
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_celtic_renaissance = {
+        icon = VU_mission_celtic_renaissance
+        required_missions = { VU_CEL_celtic_tongues }
+        trigger = { always = yes }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_golden_age
+                duration = -1
+            }
+        }
+    }
+}
+
+############################################
+# BRANCH 5 – THE CELTIC EMPIRE
+############################################
+
+VU_CEL_missions_5 = {
+    slot = 5
+    generic = no
+    ai = yes
+    potential = { tag = CEL }
+    has_country_shield = yes
+
+    VU_CEL_western_approaches = {
+        icon = VU_mission_celtic_approach
+        required_missions = { }
+        trigger = { OR = { owns = 370 owns = 258 } }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_colonist_boost
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_celtic_atlantic = {
+        icon = VU_mission_celtic_atlantic
+        required_missions = { VU_CEL_western_approaches }
+        trigger = { OR = { owns = 259 owns = 487 } }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_settler_growth
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_celtic_colonies = {
+        icon = VU_mission_celtic_colonies
+        required_missions = { VU_CEL_celtic_atlantic }
+        trigger = { num_of_colonies = 3 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_trade_power
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_trade_network = {
+        icon = VU_mission_celtic_trade
+        required_missions = { VU_CEL_celtic_colonies }
+        trigger = { trade_efficiency = 1.10 }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_trade_efficiency
+                duration = 3650
+            }
+        }
+    }
+
+    VU_CEL_celtic_empire = {
+        icon = VU_mission_celtic_empire
+        required_missions = { VU_CEL_trade_network }
+        trigger = { always = yes }
+        effect = {
+            add_country_modifier = {
+                name = VU_CEL_mod_empire
+                duration = -1
+            }
+        }
+    }
+}

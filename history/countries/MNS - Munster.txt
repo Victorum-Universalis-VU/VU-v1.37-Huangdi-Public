@@ -1,0 +1,96 @@
+#MNS - Munster
+government = monarchy
+add_government_reform = vu_irish_clan_reform
+government_rank = 1 #Clan
+#technology_group = western
+technology_group = english_tech_group
+unit_type = western
+religion = catholic
+primary_culture = celtic_irish_culture
+capital = 375	# Limerick
+
+#==========================================================
+#VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR MUNSTER
+#==========================================================
+1185.4.1 = { #King John lands in Ireland / Royalist fortresses aggressively choke Munster borders
+    historical_rival = ENG #Kingdom of England / Lordship of Ireland
+}
+1201.5.15 = { #Battle of the Shannon pasture boundaries / Cross-river cattle warfare with O'Connor
+    historical_rival = ECO #Kingdom of Connacht
+}
+1215.5.3 = {
+    #Donnchadh Cairbreach O'Brien, King of Thomond and Munster
+    monarch = {
+        name = "Donnchadh Cairbrech"
+        dynasty = "Ó Brien"
+        birth_date = 1175.1.1
+        adm = 4 #Capable ruler who built Clonroad Palace and shrewdly navigated treaties
+        dip = 3
+        mil = 4 #Aggressive field commander who successfully defended the Shannon line
+    }
+    #Sadhbh Ní Cinnéide (Princess of Ormond)
+    queen = {
+        country_of_origin = MUN
+        name = "Sadhbh"
+        dynasty = "O'Kennedy" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1180.1.1
+        death_date = 1240.1.1
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 2
+    }
+    #Conchobhar Ruadh O'Brien (The future King Conor 'of the Road of Roe')
+    heir = {
+        name = "Conchobhar"
+        monarch_name = "Conchobhar I"
+        dynasty = "Ó Brien" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1202.1.1 #We have burger all - Prussia
+        death_date = 1268.1.1
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Veteran frontier commander who heavily targeted local Anglo-Norman settlements
+    }
+}
+1361.1.1 = { #Lionel of Antwerp lands in Dublin / Outbreak of total Gaelic Resurgence wars
+    remove_historical_rival = ECO
+    historical_rival = IRE #Anglo-Ireland / The Dublin Pale
+}
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries
+    historical_rival = IRE
+    #Toirdhealbhach Bóg O'Brien, King of Munster (Terence 'The Soft')
+    monarch = {
+        name = "Toirdhealbhach"
+        dynasty = "Ó Brien"
+        birth_date = 1395.1.1
+        adm = 3
+        dip = 3
+        mil = 3 #Maintained a highly independent Gaelic state blocking English expansions
+    }
+    #Catherine de Burgh (Daughter of the Lord of Clanricarde)
+    queen = {
+        country_of_origin = CLR
+        name = "Catherine"
+        dynasty = "Burke" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1408.1.1
+        death_date = 1465.1.1
+        female = yes
+        adm = 3
+        dip = 4 #Forged an essential inter-provincial western alliance against the Dublin crown
+        mil = 2
+    }
+    #Tadhg An Chomhaid O'Brien (The aggressive successor who forced the English to pay him black rent)
+    heir = {
+        name = "Tadhg"
+        monarch_name = "Tadhg I"
+        dynasty = "Ó Brien" #"Where do you think they get virgin olive oil from?" - Italy
+        birth_date = 1420.1.1
+        death_date = 1466.1.1
+        claim = 95
+        adm = 4
+        dip = 3
+        mil = 5 #Brilliant military mastermind who completely subdued the Earl of Desmond
+    }
+}

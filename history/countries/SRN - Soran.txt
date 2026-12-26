@@ -1,0 +1,20 @@
+#SRN - Soran
+government = monarchy
+add_government_reform = unlocked_islamic_emirate_reform
+government_rank = 5 #Emirate
+technology_group = eastern
+religion = nestorian
+primary_culture = assyrian
+add_accepted_culture = kurdish
+capital = 6642
+
+#History by DM
+1444.1.1 = {
+	monarch = {
+		name = "Ismael"
+		dynasty = "Bet Polous"
+		adm = 4
+		dip = 1
+		mil = 3
+	}
+}

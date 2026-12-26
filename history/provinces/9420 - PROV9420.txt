@@ -1,0 +1,24 @@
+# 9420 - PROV9420
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 8132; reverts to Sphinxy's 1444 data below.
+
+owner = TLG
+controller = TLG
+add_core = TLG
+add_core = TLG
+culture = telegu
+religion = hinduism
+capital = ""
+trade_goods = vegetables
+hre = no
+base_tax = 7
+base_production = 5
+base_manpower = 5
+is_city = yes
+
+1444.11.11 = {
+	owner = BAH
+	controller = BAH
+	add_core = BAH
+	remove_core = TLG
+	culture = kannada
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,29 @@
+# 9019 - Linkou
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 731; reverts to Sphinxy's 1444 data below.
+
+owner = KHA
+controller = KHA
+add_core = KHA
+add_core = JIN
+add_core = NHX
+culture = manchu
+religion = tengri_pagan_reformed
+capital = "Linkou"
+trade_goods = naval_supplies
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+#discovered_by = chinese
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = BAA
+	controller = BAA
+	add_core = BAA
+	remove_core = JIN
+	remove_core = KHA
+	remove_core = NHX
+	religion = saman
+} # VU revert to 1444 (Sphinxy China)

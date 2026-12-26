@@ -1,0 +1,41 @@
+#551 - Mandla
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Mandla"
+is_city = yes
+
+#Province Culture
+culture = gondi
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GDW
+controller = GDW # Mandla
+add_core = GDW
+
+#Claimants
+add_core = RTT
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 5
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#Buildings
+fort_15th = yes #Mandla fort + lots of minor forts

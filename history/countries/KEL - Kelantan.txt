@@ -1,0 +1,32 @@
+#KEL - Kelantan
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 6
+primary_culture = malayan
+religion = mahayana #VU 2026-10-28: 1215 religion
+technology_group = chinese
+capital = 599
+religious_school = shafii_school
+#VU 2026-10-28 (Maritime SE Asia 1215):
+1444.1.1 = { religion = sunni } #VU 2026-10-28: 1444 religion
+
+
+1444.1.1 = {
+	monarch = {
+		name = "Iskandar Shah"
+		dynasty = "Jambi"
+		adm = 1
+		dip = 4
+		mil = 2
+	}
+}
+
+1480.1.1 = {
+	monarch = {
+		name = "Kesultanan"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}

@@ -1,0 +1,41 @@
+#4777 - Forez
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Feurs"
+is_city = yes
+
+#Province Culture
+culture = arpitan
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FOR
+controller = FOR
+add_core = FOR
+
+#Claimants
+add_core = FRA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 
+base_production = 2 
+base_manpower = 2 
+
+#Core removal for slower integration - Panthera
+1444.11.11 = {
+    remove_core = FRA
+}

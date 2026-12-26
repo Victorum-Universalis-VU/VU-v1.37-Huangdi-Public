@@ -1,0 +1,33 @@
+#3281 - Khlynov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Khlynov"
+is_city = yes
+
+#Province Culture
+culture = muscovite
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = VYA
+controller = VYA
+add_core = VYA
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3 
+base_manpower = 2 

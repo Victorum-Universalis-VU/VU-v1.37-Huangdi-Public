@@ -1,0 +1,41 @@
+#2305 - Erzincan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Erzincan"
+is_city = yes
+
+#Province Culture
+culture = armenian			#Marco Polo, who wrote about his visit to Erzincan, said that the "people of the country are Armenians" and that Erzincan was the "noblest of cities" which contained the See of an Archbishop.
+
+#Province Religion
+religion = miaphysite
+
+#Province Trade Goods
+trade_goods = iron			#Rich iron strips, some copper in antiquity but nothing else
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = GEO
+controller = GEO
+add_core = GEO
+
+#Claimants
+add_core = ERE
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 4 			#Dev so low because of matching dev with vanilla levels, might have to revisit in the future because Armenian territory seems to really get nothing in base game.
+base_production = 4 
+base_manpower = 2 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = { owner = AKK controller = AKK add_core = AKK } # Aq Qoyunlu territorial lands - By San Felipe

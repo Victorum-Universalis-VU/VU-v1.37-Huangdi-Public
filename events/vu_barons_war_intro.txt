@@ -1,0 +1,227 @@
+#Victorum Universalis: Baron's War created by Darth Modus for VU v1.37.*
+namespace = vu_barons_war_intro
+
+#The Outbreak of the First Barons' War - Introduction Event
+country_event = {
+    id = vu_barons_war_intro.1
+    title = vu_barons_war_intro.1.t
+    desc = vu_barons_war_intro.1.desc
+    picture = VU_BARONS_WAR_INTRO_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        is_year = 1215
+        NOT = { is_year = 1217 }
+
+        OR = {
+            tag = ENG
+            tag = ENL
+            tag = GND
+            tag = SCO
+            tag = CST
+            tag = PEM
+            tag = BR0
+        }
+    }
+
+    #Dynamic Option Block matching your active 1215 war tags
+    option = {
+        #Custom localized string if playing as England & King John's Loyalists
+        trigger = {
+            OR = { tag = ENG tag = CST tag = PEM }
+        }
+        name = vu_barons_war_intro.1.a_royalist
+
+        # Only adds mobilization if the country tag is NOT ENG (CST and PEM)
+        if = {
+            limit = {
+                NOT = { tag = ENG }
+            }
+            add_country_modifier = {
+                name = vu_barons_war_mobilization
+                duration = 365
+            }
+        }
+
+        # TARGET ENGLAND EXCLUSIVELY FOR MILITARY COLLAPSE
+        # Adds the -75% force limit modifier only if the country is ENG
+        if = {
+            limit = {
+                tag = ENG
+            }
+            add_country_modifier = {
+                name = vu_barons_war_military_collapse
+                duration = 730 # First Baron's War lasted two years.
+            }
+        }
+
+        #Mark the war as active so outcome events can identify it.
+        if = {
+            limit = { tag = ENG }
+            set_country_flag = vu_barons_war_active
+
+            #Prince Louis lands on the Isle of Thanet, 21 May 1216 - 384 days after the war
+            #opens on 1215.5.3. Scheduled from ENG because ENG always exists and always fires
+            #this intro on day one, whoever the player is, so the landing is queued exactly once.
+            hidden_effect = {
+                ENL = {
+                    country_event = { id = vu_barons_war_intro.2 days = 384 }
+                }
+                #VU 2026-10-31: Runnymede (15 June 1215, 43 days) and the charter's reissue (12 November 1216,
+                #558 days) - events/vu_magna_carta.txt .2 / .4. Each checks its own conditions when it arrives.
+                country_event = { id = vu_magna_carta.2 days = 43 }
+                country_event = { id = vu_magna_carta.4 days = 558 }
+            }
+        }
+        hidden_effect = {
+            ENG = {
+                capital_scope = {
+                }
+                add_war_exhaustion = 4
+            }
+        }
+    }
+
+    option = {
+        #Custom localized string if playing as the Rebel Factions or Foreign Invaders
+        trigger = {
+            OR = { tag = ENL tag = GND tag = SCO tag = BR0 }
+        }
+        name = vu_barons_war_intro.1.a_rebel
+
+        add_country_modifier = {
+            name = vu_barons_war_mobilization
+            duration = 365
+        }
+
+        #AI Stabilizer: Ensures non-player combatants don't break their economy on Day 1
+        ai_chance = {
+            factor = 100
+        }
+        if = {
+            limit = { ai = yes }
+            add_country_modifier = {
+                name = vu_barons_war_ai_stabilizer
+                duration = 365
+            }
+        }
+        hidden_effect = {
+            ENG = {
+                # FORCES THE AI ENGLAND TO COLLAPSE WHEN A REBEL PLAYER CLICKS THIS OPTION
+                add_country_modifier = {
+                    name = vu_barons_war_military_collapse
+                    duration = 730
+                }
+                set_country_flag = vu_barons_war_active
+
+                capital_scope = {
+                }
+                add_war_exhaustion = 4
+            }
+        }
+    }
+}
+
+#==========================================================
+# THE FRENCH INTERVENTION - 21 May 1216
+#==========================================================
+# France does NOT join the war as a belligerent. Philip II Augustus never formally declared
+# war on England; he let his son and heir Prince Louis sail on the barons' invitation with a
+# private host. VU models that exactly: an expeditionary army of 20,000 lands in Kent under
+# Louis' banner and fights under the rebel war leader, while the Kingdom of France stays out
+# of the war entirely.
+
+#Prince Louis lands on the Isle of Thanet - fires for the rebel war leader (Norfolk)
+country_event = {
+    id = vu_barons_war_intro.2
+    title = vu_barons_war_intro.2.t
+    desc = vu_barons_war_intro.2.desc
+    picture = VU_BARONS_WAR_INTRO_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    #Only if the rising is still alive and Norfolk still leads it.
+    trigger = {
+        tag = ENL
+        war_with = ENG
+        ENG = { has_country_flag = vu_barons_war_active }
+    }
+
+    option = {
+        name = vu_barons_war_intro.2.a
+        ai_chance = { factor = 100 }
+
+        add_prestige = 10
+        add_army_tradition = 10
+
+        #Ten great ships carrying men and horses, with some sixty supply vessels behind them.
+        custom_tooltip = vu_french_expeditionary_force_tt
+        hidden_effect = {
+            define_general = {
+                name = "Louis Capet"
+                shock = 5
+                fire = 4
+                manuever = 4
+                siege = 2
+            }
+            235 = { #Kent - the host comes ashore on Thanet and takes the Kentish ports
+                create_units_of_type_in_province = {
+                    amount = 16
+                    unit_type = infantry
+                    who = ROOT
+                }
+                create_units_of_type_in_province = {
+                    amount = 4
+                    unit_type = cavalry
+                    who = ROOT
+                }
+            }
+            ENG = {
+                country_event = { id = vu_barons_war_intro.3 days = 3 }
+            }
+        }
+    }
+}
+
+#The Crown learns of the landing - fires for England
+country_event = {
+    id = vu_barons_war_intro.3
+    title = vu_barons_war_intro.3.t
+    desc = vu_barons_war_intro.3.desc
+    picture = VU_BARONS_WAR_INTRO_eventPicture
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = ENG
+    }
+
+    option = {
+        #Historical: Dover held out for the entire invasion and strangled Louis' supply line.
+        name = vu_barons_war_intro.3.a
+        ai_chance = { factor = 60 }
+
+        add_war_exhaustion = 2
+        add_country_modifier = {
+            name = vu_dover_holds_fast
+            duration = 730
+        }
+    }
+
+    option = {
+        #Historical: Hubert de Burgh's Cinque Ports fleet destroyed the French relief convoy
+        #off Sandwich in August 1217 and ended the invasion at sea.
+        name = vu_barons_war_intro.3.b
+        ai_chance = { factor = 40 }
+
+        add_war_exhaustion = 2
+        add_country_modifier = {
+            name = vu_cinque_ports_rally
+            duration = 730
+        }
+    }
+}

@@ -1,0 +1,29 @@
+# 8963 - Wenshan
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 663; reverts to Sphinxy's 1444 data below.
+
+owner = SNG
+controller = SNG
+add_core = SNG
+add_core = CDL
+culture = bai
+religion = buddhism
+capital = "Wenshan"
+trade_goods = copper
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+is_city = yes
+#discovered_by = chinese
+#discovered_by = indian
+#discovered_by = nomad_group
+
+1444.11.11 = {
+	owner = FUU
+	controller = FUU
+	add_core = FUU
+	remove_core = CDL
+	remove_core = SNG
+	culture = hani
+	religion = mahayana
+} # VU revert to 1444 (Sphinxy China)

@@ -1,0 +1,42 @@
+#5739 - Chilliwack
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Tcil'Qe'uk" 
+
+#Province Culture
+culture = halkomelem
+
+#Province Religion
+religion = totemism 
+
+#Province Trade Goods
+trade_goods = grain
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = STL
+controller = STL
+add_core = STL
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3			#One of the richest areas in North America, with permanent settlements dating back over 5,000 years and plausible pre-contact peak populations well over 60,000 Stolo (Lower Fraser Valley and eastVI, #973, #5734, and #5739). More notes in #973.
+base_production = 4
+base_manpower = 2
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 40
+native_ferocity = 1 
+native_hostileness = 3 
+
+#Area settled late 1850s with the Fraser Gold Rush

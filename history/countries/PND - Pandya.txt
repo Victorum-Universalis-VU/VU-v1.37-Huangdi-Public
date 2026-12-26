@@ -1,0 +1,44 @@
+#PND - Pandya
+#VU 2026-10-28: India 1215 tag
+government = monarchy
+add_government_reform = nayankara_reform
+government_rank = 6
+primary_culture = tamil
+religion = hinduism
+technology_group = indian
+capital = 536
+
+#Jatavarman Kulasekhara I (r. 1190-1216); his successor Maravarman Sundara Pandya I (1216-1238) began the Pandya rise and sacked the Chola capital.
+1190.1.1 = {
+	monarch = {
+		name = "Kulasekhara"
+		dynasty = "Pandya"
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+	heir = {
+		name = "Sundara"
+		monarch_name = "Sundara"
+		dynasty = "Pandya"
+		claim = 90
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+#VU 2026-12: in 1444 the Tenkasi Pandyas (Jatavarman Parakrama Pandya, r. 1422-1463) held Tirunelveli as Vijayanagara feudatories
+1422.1.1 = {
+	monarch = {
+		name = "Parakrama"
+		dynasty = "Pandya"
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+}
+1444.11.11 = {
+	capital = 9351
+	government_rank = 4
+}

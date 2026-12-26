@@ -1,0 +1,28 @@
+#10144 - Wulizhen (split from 10043, Sphinxy's VU China Alpha)
+# Sphinxy China province (merged 2026-12). 1215 owner/culture/religion follow Don's 1215 setup of province 689; reverts to Sphinxy's 1444 data below.
+
+owner = JIN
+controller = JIN
+add_core = JIN
+add_core = CSH
+add_core = QIN
+culture = xibei
+religion = confucianism
+capital = "Wulizhen"
+trade_goods = silk
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	add_core = SHG
+	remove_core = CSH
+	remove_core = JIN
+	remove_core = QIN
+	culture = guanzhong
+} # VU revert to 1444 (Sphinxy China)

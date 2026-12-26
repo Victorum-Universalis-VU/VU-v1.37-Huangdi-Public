@@ -1,0 +1,38 @@
+#10230 - Langkawi (split from 8672, Sphinxy's VU China Alpha)
+
+#Perlis
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Langkawi"
+is_city = yes
+
+#Province Culture
+culture = malayan
+
+#Province Religion
+religion = buddhism #VU 2026-10-28: 1215 religion (1444: sunni)
+
+#Province Trade Goods
+trade_goods = fish
+
+#Default
+owner = KED
+controller = KED
+add_core = KED
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 1444 START (VU 2026-10-28: religions of maritime South-East Asia in 1215 - Islam arrives later) =====
+1444.11.11 = {
+	religion = sunni
+}

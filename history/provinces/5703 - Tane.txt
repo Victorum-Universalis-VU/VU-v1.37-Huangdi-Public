@@ -1,0 +1,42 @@
+#5703 - Tane
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Akao"
+is_city = yes
+
+#Province Culture
+culture = satsugu 
+
+#Province Religion
+religion = shinto
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SMZ
+controller = SMZ
+add_core = SMZ
+
+#Claimants
+add_core = TN1
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 2
+base_manpower = 3
+
+1444.11.11 = {
+	owner = TN1
+	controller = TN1
+	add_core = TN1
+}

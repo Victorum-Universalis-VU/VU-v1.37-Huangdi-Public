@@ -1,0 +1,80 @@
+#D4L - Dalsland
+government = monarchy
+add_government_reform = vu_unlocked_eue_county_reform
+government_rank = 4 #County
+primary_culture = danish
+religion = catholic
+#technology_group = western
+technology_group = scandinavian_tech_group
+unit_type = western
+capital = 4164 #Dalsland
+
+#History by DM
+1215.1.1 = {
+    historical_rival = SWE # Kingdom of Sweden / Direct territorial competitor over the Vänern borderlands
+    historical_rival = NOR # Kingdom of Norway / Competitive western neighbor pressing along the Glomma line
+    historical_friend = DAN # Kingdom of Denmark / Core sovereign ally backing the regional border defense
+
+    monarch = {
+        name = "Valdemar"
+        monarch_name = "Valdemar II"
+        dynasty = "Estridsen"
+        birth_date = 1170.6.28
+        adm = 5
+        dip = 4
+        mil = 5
+    }
+    heir = {
+        name = "Valdemar"
+        monarch_name = "Valdemar the Young"
+        dynasty = "Estridsen"
+        birth_date = 1209.1.1
+        death_date = 1231.11.28
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+    leader = {
+        name = "Valdemar Sejr"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 5
+        siege = 3
+    }
+}
+
+1444.1.1 = {
+    historical_rival = SWE # Kingdom of Sweden / Continuous high friction over the Dalaborg border march
+    historical_friend = DAN # Kingdom of Denmark / Direct alignment with the Unionist crown forces
+
+    monarch = {
+        name = "Christoffer"
+        monarch_name = "Christoffer I"
+        dynasty = "Wittelsbach"
+        birth_date = 1416.2.26
+        adm = 4
+        dip = 4
+        mil = 3
+    }
+    heir = {
+        name = "Christian"
+        monarch_name = "Christian I"
+        dynasty = "Oldenburg"
+        birth_date = 1426.2.2
+        death_date = 1481.5.21
+        claim = 90
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    leader = {
+        name = "Dalaborg Captain"
+        type = general
+        manuever = 4
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

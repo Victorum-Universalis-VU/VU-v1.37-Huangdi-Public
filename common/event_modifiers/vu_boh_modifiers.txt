@@ -1,0 +1,55 @@
+#VU 2026-10-16 (Modus/Don): Bohemia mission rewards - VU missions added to missions/WoC_Bohemian_Missions.txt.
+#All keys are standard EU4 modifier keys already used elsewhere in VU.
+
+#################### country modifiers
+vu_boh_prague_groschen = {
+	global_tax_modifier = 0.1
+	inflation_reduction = 0.05
+}
+
+vu_boh_crown_of_st_wenceslas = {
+	global_unrest = -1
+	development_cost = -0.05
+}
+
+vu_boh_rudolfine_court = {
+	technology_cost = -0.05
+	idea_cost = -0.05
+}
+
+vu_boh_letter_of_majesty = {
+	tolerance_heretic = 2
+	global_unrest = -1
+}
+
+vu_boh_bohemian_confederation = {
+	all_estate_loyalty_equilibrium = 0.05
+	global_manpower_modifier = 0.1
+}
+
+vu_boh_white_mountain = {
+	land_morale = 0.1
+	prestige = 1
+}
+
+vu_boh_national_revival = {
+	global_unrest = -1
+	prestige = 0.5
+}
+
+vu_boh_national_theatre = {
+	prestige = 1
+	stability_cost_modifier = -0.1
+}
+
+#################### province modifiers
+vu_boh_pilsner = {
+	local_production_efficiency = 0.25
+	province_trade_power_modifier = 0.25
+}
+
+#Don: second crystal mission
+vu_boh_glass_for_the_emperor = {
+	global_trade_goods_size_modifier = 0.1
+	prestige = 0.5
+}

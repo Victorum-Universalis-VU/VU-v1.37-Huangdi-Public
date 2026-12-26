@@ -1,0 +1,36 @@
+#3570 - Liberec
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Liberec"
+is_city = yes
+
+#Province Culture
+culture = czech
+
+#Province Religion
+religion = hussite
+
+#Province Trade Goods
+trade_goods = tin #This area of Bohemia is the richest and one of the only areas in Central Europe with significant tin deposits
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = BOH
+controller = BOH
+add_core = BOH
+
+#Claimants
+add_core = V4L
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 1
+base_manpower = 1

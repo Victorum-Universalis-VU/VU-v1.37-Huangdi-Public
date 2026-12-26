@@ -1,0 +1,16 @@
+#VAL - Valencia
+government = monarchy
+add_government_reform = vu_eue_marquisate_reform #Balansiya
+government_rank = 5 #Marquisate
+religion = catholic
+primary_culture = catalan
+#technology_group = western
+technology_group = spanish_tech_group
+unit_type = western
+capital = 220	# Valencia
+
+#History by DM
+1444.1.1 = {
+	add_government_reform = vu_eue_kingdom_reform
+	government_rank = 8 #Kingdom
+}

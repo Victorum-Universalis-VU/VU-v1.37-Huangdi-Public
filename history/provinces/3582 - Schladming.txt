@@ -1,0 +1,33 @@
+#3582 - Schladming
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Schladming" 
+is_city = yes
+
+#Province Culture
+culture = austrian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = silver
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = STY
+controller = STY
+add_core = STY
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 5 #Because it was a prominent mining town - DonBrom
+base_manpower = 2

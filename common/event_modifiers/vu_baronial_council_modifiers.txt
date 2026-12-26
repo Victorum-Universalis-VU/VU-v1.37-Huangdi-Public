@@ -1,0 +1,24 @@
+# VU - Baronial Council session modifiers (Darth Modus, 2026-10-14). Added for 10 years (3650 days)
+# when the council convenes (29_vu_baronial_council_mechanic.txt), and also gate the button from being
+# re-used until they lapse.
+
+# Grant an Aid - Magna Carta cl.12: no scutage or aid "except by the common counsel of our kingdom".
+vu_baronial_council_aid_session = {
+	global_tax_modifier = 0.10
+	vassal_income = 0.15
+	nobles_influence_modifier = 0.05
+}
+
+# Confirm the Charter - the reissues of 1216, 1217 and 1225.
+vu_baronial_council_charter_session = {
+	legitimacy = 1
+	stability_cost_modifier = -0.10
+	nobles_loyalty_modifier = 0.10
+}
+
+# Summon the Feudal Host - the knights owe the king their forty days' service.
+vu_baronial_council_host_session = {
+	land_morale = 0.10
+	global_manpower_modifier = 0.10
+	cavalry_power = 0.05
+}

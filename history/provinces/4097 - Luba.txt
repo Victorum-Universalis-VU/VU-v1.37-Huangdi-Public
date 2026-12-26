@@ -1,0 +1,36 @@
+#4097 - Luba
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Luba"
+is_city = yes
+
+#Province Culture
+culture = luba
+
+#Province Religion
+religion = kabezya_mpungu #Fetishism
+
+#Province Trade Goods
+trade_goods = iron
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = LUB
+controller = LUB
+add_core = LUB
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 6
+base_production = 6
+base_manpower = 6
+
+#Commerce
+center_of_trade = 2

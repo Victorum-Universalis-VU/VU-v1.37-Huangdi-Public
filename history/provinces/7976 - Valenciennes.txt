@@ -1,0 +1,38 @@
+#7976 - Valenciennes
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Valenciennes"
+is_city = yes
+
+#Province Culture
+culture = wallonian
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = lace #Historically famous for fine lace. Also very industrial reason later, with heavy industry and coal
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = HAI
+controller = HAI
+add_core = HAI
+
+#Imperial Status
+hre = yes
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 5
+base_production = 5
+base_manpower = 3
+
+#Resources
+latent_trade_goods = {
+	coal
+}

@@ -1,0 +1,42 @@
+country_decisions = {
+	form_dagestan_nation = {
+		major = yes
+		potential = {
+			primary_culture = dagestani
+			OR = {
+				ai = no
+				NOT = { exists = DAG }
+			}
+			NOT = { has_country_flag = formed_dagestan }
+			NOT = { tag = DAG }
+		}
+		provinces_to_highlight = {
+			area = dagestan_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { is_core = ROOT }
+			}
+		}
+		allow = {
+			NOT = { exists = DAG }
+			dagestan_area = {
+				type = all
+				owned_by = ROOT
+				is_core = ROOT
+			}
+		}
+		effect = {
+			set_country_flag = formed_dagestan
+			override_country_name = DAG
+			swap_non_generic_missions = yes
+			add_prestige_or_monarch_power = { amount = 25 }
+			add_country_modifier = {
+				name = centralization_modifier
+				duration = 9125
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

@@ -1,0 +1,55 @@
+#8235 - Rachakonda
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Rachakonda"
+is_city = yes
+
+#Province Culture
+culture = telegu
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = cotton
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default (1215.5.3: the Kakatiyas of Warangal (Ganapati) - VU 2026-10-28)
+owner = TLG
+controller = TLG
+add_core = TLG
+
+#Claimants
+add_core = GOC
+add_core = TLG
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 3
+base_production = 3
+base_manpower = 4
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_rajputs_or_marathas_or_nobles_effect = yes
+
+#Buildings
+fort_15th = yes
+
+# ===== 1444 START (VU 2026-10-28: the 1215 setup above is the map of India in 1215) =====
+1444.11.11 = {
+	add_core = BAH
+	add_core = RCR
+	remove_core = TLG
+	owner = BAH
+	controller = BAH
+	remove_core = RCR	# VU 2026-12: 1444 owner fix (Bahmani land in 1444)
+}

@@ -1,0 +1,52 @@
+#3121 - Kalmar
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Borgholm"
+is_city = yes
+
+#Province Culture
+culture = swedish
+
+#Province Religion
+religion = catholic
+
+#Province Trade Goods
+trade_goods = fur
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = SWE
+owner = SWE
+controller = SWE
+
+#Claimants
+add_core = KLR
+add_core = OTG
+add_core = O1A
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1 
+base_production = 1 
+base_manpower = 1 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1291.5.21 = { #VictorumUniversalis batch edit shortcut the first shattering begins
+	owner = OTG
+	controller = OTG
+	remove_core = SWE
+} #Fantasy/alt-history tags for gameplay & multiplayer balance in SE. Please also remember to cut any cores from original larger tags then readd below.
+1291.5.23 = { #VictorumUniversalis batch edit shortcut the first shattering ends
+	owner = SWE
+	controller = SWE
+	add_core = SWE
+} #End of shattered history. Please revert owner to historical and cut any fantasy cores. Also don't forget to readd any cut historical cores

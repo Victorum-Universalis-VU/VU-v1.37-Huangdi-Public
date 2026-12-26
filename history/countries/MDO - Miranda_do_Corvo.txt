@@ -1,0 +1,121 @@
+#MDO - Miranda do Corvo
+government = monarchy
+add_government_reform = vu_eue_lordship_reform
+government_rank = 1 #Lordship
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = portugese
+capital = 3432 #Miranda do Corvo
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Frontier fortification securing the Mondego valley approaches against Islamic counter-offensives
+    historical_rival = GRA #Emirate of Granada / Primary regional Muslim naval and military threat
+    historical_rival = BDH #Badajoz / Competitive southern marcher target along the borderlands
+    historical_friend = POR #Kingdom of Portugal / Core sovereign liege lord and protector
+
+    #Ruler: Martinho I (Martinho Pires de Belmir, foundational Portuguese frontier lord and military alcaide)
+    monarch = {
+        name = "Martinho"
+        monarch_name = "Martinho I"
+        dynasty = "de Belmir"
+        birth_date = 1175.1.1
+        adm = 3 #Focused on managing strategic fortress supply lines and rebuilding Mondego valley clearings
+        dip = 3 #Maintained strict compliance with Portuguese crown military and defensive mandates
+        mil = 4 #Capable marcher commander veteran in heavy coastal and hilltop stone keep defense
+    }
+
+    #Queen Consort: Doña Urraca (Ties to prominent local regional central Portuguese land-owning noble lines)
+    queen = {
+        country_of_origin = POR
+        name = "Urraca"
+        dynasty = "de Belmir"
+        birth_date = 1184.2.14
+        death_date = 1242.9.22
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Pedro (Groomed successor trained extensively in frontier garrison logistics)
+    heir = {
+        name = "Pedro"
+        monarch_name = "Pedro I"
+        dynasty = "de Belmir"
+        birth_date = 1202.1.1
+        death_date = 1258.8.14
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding early village settlement boundaries
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Martinho Pires de Belmir personally commanding the hilltop fortress vanguard defense lines
+    leader = {
+        name = "Martinho de Belmir"
+        type = general
+        manuever = 4 #Superb operational movement through rugged mountain passes, ridges, and river valleys
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned during the late-medieval consolidation phase supporting the overseas expansion networks
+    historical_rival = GRA #Emirate of Granada / Direct southern Crusade target and active military focus
+    historical_friend = POR #Kingdom of Portugal / Ancestral sovereign anchor and main trade lifespan
+
+    #Ruler: João I (João de Melo, local comtal administrator managing the central Beira estate lines)
+    monarch = {
+        name = "Joao"
+        monarch_name = "Joao I"
+        dynasty = "de Melo"
+        birth_date = 1404.3.12
+        adm = 4 #Astute financial lord who consolidated regional agricultural properties and custom registries
+        dip = 3 #Capable court negotiator navigating complex regional legal boards and royal networks
+        mil = 3 #Relied heavily on well-defended curtain walls and professional urban militias
+    }
+
+    #Queen Consort: Margarida de Sousa (Bringing vital political weight from high-tier noble lineages)
+    queen = {
+        country_of_origin = POR
+        name = "Margarida"
+        dynasty = "de Sousa"
+        birth_date = 1412.7.19
+        death_date = 1471.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Martim (Martim de Melo, rising administrative officer and lineage successor)
+    heir = {
+        name = "Martim"
+        monarch_name = "Martim I"
+        dynasty = "de Melo"
+        birth_date = 1432.11.1
+        death_date = 1495.4.18
+        claim = 95
+        adm = 3
+        dip = 4 #Shrewd court player trained in high-tier regional comtal jurisprudence
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Experienced local marcher captain commissioned to safeguard the critical valley checkpoints
+    leader = {
+        name = "Mondego Frontier Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander specialized in narrow bottleneck valley defenses
+        siege = 2
+    }
+}

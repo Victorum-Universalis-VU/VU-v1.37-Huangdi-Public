@@ -1,0 +1,112 @@
+# Wuism blessings (Sphinxy's China). VU-native rewrite of the five blessings
+# his wuism religion uses; numbers kept from his file, Honest Work and Fair Trade set by VU.
+
+vu_legitimize_government = {
+	is_blessing = yes
+
+	potential = {
+		religion = wuism
+	}
+	modifier = {
+		meritocracy = 0.5
+		legitimacy = 0.5
+		horde_unity = 0.5
+		republican_tradition = 0.2
+		devotion = 0.5
+	}
+	ai_will_do = {
+		factor = 10
+		modifier = {
+			factor = 3
+			NOT = {
+				OR = {
+					legitimacy = 70
+					republican_tradition = 70
+					devotion = 70
+				}
+			}
+		}
+	}
+}
+
+vu_honest_work = {
+	is_blessing = yes
+
+	potential = {
+		religion = wuism
+	}
+	modifier = {
+		production_efficiency = 0.10
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}
+
+vu_establish_monasteries = {
+	is_blessing = yes
+
+	potential = {
+		religion = wuism
+	}
+	modifier = {
+		global_missionary_strength = 0.02
+	}
+	ai_will_do = {
+		factor = 10
+		modifier = {
+			factor = 2
+			NOT = {
+				religious_unity = 0.9
+			}
+		}
+		modifier = {
+			factor = 2
+			NOT = {
+				religious_unity = 0.7
+			}
+		}
+		modifier = {
+			factor = 2
+			NOT = {
+				religious_unity = 0.5
+			}
+		}
+	}
+}
+
+vu_promote_territorial_rights = {
+	is_blessing = yes
+
+	potential = {
+		religion = wuism
+	}
+	modifier = {
+		core_creation = -0.05
+	}
+	ai_will_do = {
+		factor = 10
+		modifier = {
+			factor = 2
+			overextension_percentage = 0.7
+		}
+		modifier = {
+			factor = 3
+			overextension_percentage = 0.5
+		}
+	}
+}
+
+vu_fair_trade = {
+	is_blessing = yes
+
+	potential = {
+		religion = wuism
+	}
+	modifier = {
+		trade_efficiency = 0.10
+	}
+	ai_will_do = {
+		factor = 10
+	}
+}

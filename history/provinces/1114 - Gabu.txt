@@ -1,0 +1,41 @@
+#1114 - Gabu
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Kansala"
+
+#Province Culture
+culture = fulani
+
+#Province Religion
+religion = doondari #Fetishism
+
+#Province Trade Goods
+trade_goods = glass		#trade hub, mainly trading ceramics, later coal
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = MAL
+controller = MAL
+add_core = MAL
+
+#Claimants
+add_core = KBU #Subject province within the empire
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 4
+base_tax = 6 
+base_production = 6
+
+# ===== 5. DYNAMIC STATE & POPULATION =====
+
+#State of Province
+add_local_autonomy = 50

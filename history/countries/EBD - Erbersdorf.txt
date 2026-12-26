@@ -1,0 +1,125 @@
+#ERB - Erbersdorf
+government = monarchy
+add_government_reform = vu_unlocked_eue_lordship_reform
+government_rank = 1
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = austrian
+capital = 3583 #Erbersdorf / Styrian-Austrian Border Core
+
+#==========================================================
+# VICTORUM UNIVERSALIS - SYSTEM HISTORY FOR ERB
+#==========================================================
+
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Localized Styrian nobility rivalries and boundary friction in the eastern Alpine marches
+    historical_rival = AUF #Lordship of Auffenstein / Competitive southern Carinthian-Styrian rival
+    historical_rival = CLI #County of Cilli / Encroaching southern regional friction point
+    historical_friend = STY #Duchy of Styria / The immediate regional liege and ducal protector
+
+    #Ruler: Balthasar I (Foundational Styrian ministerial lord anchoring the family's estates)
+    monarch = {
+        name = "Balthasar"
+        monarch_name = "Balthasar I"
+        dynasty = "von Eggenberg"
+        birth_date = 1176.4.15
+        adm = 3 #Focused on clearing local trade tracks and establishing early market tolls
+        dip = 3 #Maintained strict compliance pathways with the regional Styrian ducal court
+        mil = 4 #Capable frontier commander veteran in building fortified stone keeps
+    }
+
+    #Queen Consort: Doña Barbara (Ties to local regional Styrian-Bavarian land-owning lines)
+    queen = {
+        country_of_origin = ERB
+        name = "Barbara"
+        dynasty = "von Eggenberg" #Originated from ERB
+        birth_date = 1184.9.12
+        death_date = 1243.11.20
+        female = yes
+        adm = 2
+        dip = 3
+        mil = 2
+    }
+
+    #Heir: Ulrich (Groomed successor managing local mining rights and valley militias)
+    heir = {
+        name = "Ulrich"
+        monarch_name = "Ulrich I"
+        dynasty = "von Eggenberg"
+        birth_date = 1201.1.1
+        death_date = 1262.5.14
+        claim = 100
+        adm = 4 #Strong administrative focus on expanding timber and resource extraction charters
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Balthasar von Eggenberg commanding local valley forces to guard the frontier approaches
+    leader = {
+        name = "Balthasar von Eggenberg"
+        type = general
+        manuever = 4 #Capable tactical movement through narrow alpine valleys and river passages
+        fire = 1
+        shock = 3
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Realigned to deal with local alpine friction points under the shadow of Habsburg expansion
+    historical_rival = CLI #County of Cilli / Immediate competitive regional rival
+    historical_friend = HAB #House of Habsburg / Austria / Crucial imperial protector
+
+    #Ruler: Balthasar II (Balthasar von Eggenberg, Lord of Erbersdorf, master of the local mint)
+    monarch = {
+        name = "Balthasar"
+        monarch_name = "Balthasar II"
+        dynasty = "von Eggenberg"
+        birth_date = 1404.3.12
+        adm = 5 #Masterful financial lord who turned Erbersdorf into a major provincial mint center
+        dip = 4 #Astute negotiator who bound his house securely to the Austrian financial grid
+        mil = 2 #Relied heavily on backroom imperial deals and fortified valley garrisons
+    }
+
+    #Queen Consort: Anna von Radkersburg (Strategic alliance with neighboring eastern Styrian lines)
+    queen = {
+        country_of_origin = ERB
+        name = "Anna"
+        dynasty = "von Radkersburg"
+        birth_date = 1412.7.19
+        death_date = 1471.12.5
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Hans (The rising administrative scholar and financier, securing the ducal lineage)
+    heir = {
+        name = "Hans"
+        monarch_name = "Hans I"
+        dynasty = "von Eggenberg"
+        birth_date = 1432.11.1
+        death_date = 1494.4.18
+        claim = 95
+        adm = 4 #Highly disciplined manager expanding urban financial investments and minting houses
+        dip = 3
+        mil = 3
+    }
+
+    #Leader Array: Elite Frontline Command
+    #State-appointed field commander contracted to secure the critical border mint houses
+    leader = {
+        name = "Erbersdorf Mint Captain"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Resilient shock commander specialized in narrow bottleneck valley defenses
+        siege = 2
+    }
+}
+

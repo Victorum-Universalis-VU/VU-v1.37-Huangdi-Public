@@ -1,0 +1,34 @@
+#OLE - Oels
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+#technology_group = eastern
+technology_group = polish_tech_group
+unit_type = eastern
+primary_culture = schlesian
+add_accepted_culture = silesian_german
+religion = catholic
+capital = 8243 #Oels
+
+#History by DM
+1412.9.10 = {
+	monarch = {
+		name = "Konrad V"
+		dynasty = "Piast"
+		birth_date = 1385.1.1
+		adm = 3
+		dip = 5
+		mil = 1
+	}
+}
+
+1439.9.10 = {
+	monarch = {
+		name = "Konrad VII"
+		dynasty = "Piast"
+		birth_date = 1396.1.1
+		adm = 2
+		dip = 3
+		mil = 1
+	}
+}

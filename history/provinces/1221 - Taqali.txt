@@ -1,0 +1,33 @@
+#1221 - Kordofan
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Al-Ubayyid"
+
+#Province Culture
+culture = funj_culture
+
+#Province Religion
+religion = muonyjang
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = FNJ
+controller = FNJ
+add_core = FNJ
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_manpower = 1 
+base_tax = 1 
+base_production = 1 

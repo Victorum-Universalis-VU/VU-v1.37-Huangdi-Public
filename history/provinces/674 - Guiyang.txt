@@ -1,0 +1,49 @@
+#674 - Guiyang
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Guiyang"
+is_city = yes
+
+#Province Culture
+culture = miao
+
+#Province Religion
+religion = wuism
+
+#Province Trade Goods
+trade_goods = lead
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = SNG
+controller = SNG
+add_core = SNG
+
+#Claimants
+add_core = CDL
+add_core = CYI
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 7
+base_production = 7
+base_manpower = 6
+center_of_trade = 1
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1444.11.11 = {
+	owner = MNG
+	controller = MNG
+	add_core = MNG
+	remove_core = CYI
+	remove_core = SNG
+} # VU revert to 1444 - DM

@@ -1,0 +1,40 @@
+#5057 - Nanikana
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+is_city = yes
+capital = "Wâswânipî" 		
+
+#Province Culture
+culture = cree
+
+#Province Religion
+religion = totemism 
+
+#Province Trade Goods
+trade_goods = fur		
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+add_core = WCR
+owner = WCR
+controller = WCR
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Native Inhabitants
+native_size = 10
+native_ferocity = 1 
+native_hostileness = 3 

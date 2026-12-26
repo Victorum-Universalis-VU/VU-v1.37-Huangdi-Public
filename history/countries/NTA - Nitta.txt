@@ -1,0 +1,21 @@
+#NTA - Nitta
+#VU 2026-10-28: 1215 Japan tag (see vu_dev_notes / memory project_japan_1215)
+government = monarchy
+add_government_reform = daimyo_county_reform
+government_rank = 4
+primary_culture = kanto
+religion = shinto
+technology_group = japanese
+capital = 1843
+
+#Nitta Yoshifusa, third head of the Nitta main line after Yoshikane (d. 1206). The Tokugawa later CLAIMED descent from the Nitta branch of Tokugawa/Serada village (Yoshisue) - claimed, not proven. Tenure dates and birth year: VERIFY.
+1206.4.17 = {
+	monarch = {
+		name = "Yoshifusa"
+		dynasty = "Nitta"
+		birth_date = 1175.1.1
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}

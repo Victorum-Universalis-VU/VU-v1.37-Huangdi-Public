@@ -1,0 +1,24 @@
+#VVW - Voivodeship_of_Warsaw
+government = monarchy
+add_government_reform = vu_eue_duchy_reform
+government_rank = 6 #Duchy
+technology_group = polish_tech_group
+unit_type = eastern
+religion = catholic
+primary_culture = polish
+capital = 257	# Warsaw
+
+#History by DM
+
+1429.12.8 = {
+    monarch = {
+        name = "Boleslaw IV"
+        dynasty = "Piast"
+        birth_date = 1421.1.1
+        dip = 2
+        adm = 3
+        mil = 0
+    }
+    clear_scripted_personalities = yes
+    add_ruler_personality = architectural_visionary_personality
+}

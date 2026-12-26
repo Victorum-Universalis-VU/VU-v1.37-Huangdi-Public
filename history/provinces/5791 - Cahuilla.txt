@@ -1,0 +1,42 @@
+#5791 - Cahuilla
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Se Khi" 
+
+#Province Culture
+culture = takic
+
+#Province Religion
+religion = totemism 
+
+#Province Trade Goods
+trade_goods = unknown
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Imperial Status
+hre = no 
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2 			#Population estimates are very low for this arid region, but note in the 15th century, Lake Cahuila would have made the area much, much richer. Any numbers would be pure speculation, but I'd consider this a rich area until the lake dried up.
+base_production = 2
+base_manpower = 1 
+
+# ===== 4. GEOGRAPHY & PERMANENT MODIFIERS =====
+
+#Terrain
+add_permanent_province_modifier = {
+    name = vu_sonoran 
+    duration = -1
+}
+
+#Native Inhabitants
+native_size = 20
+native_ferocity = 1 
+native_hostileness = 3 
+
+# Palm Springs area first settled mid-late 1800s.

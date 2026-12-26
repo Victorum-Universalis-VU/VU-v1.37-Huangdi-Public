@@ -1,0 +1,36 @@
+#10253 - Kejrun (split from 4811, Sphinxy's VU China Alpha)
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Kejrun"
+is_city = yes
+
+#Province Culture
+culture = sumatran
+
+#Province Religion
+religion = hinduism
+
+#Province Trade Goods
+trade_goods = tropical_wood
+
+#Default
+owner = BRS
+controller = BRS
+add_core = BRS
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+1444.11.11 = {
+	culture = batak
+	religion = ugamo_malim
+} # Sphinxy's VU China Alpha

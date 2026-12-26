@@ -1,0 +1,83 @@
+#CNR - Cañari
+
+graphical_culture = southamericagfx
+
+color = { 58 138 66 }
+revolutionary_colors = { 13 5 13 }
+
+historical_idea_groups = {
+	economic_ideas
+	defensive_ideas
+	trade_ideas
+	religious_ideas
+	offensive_ideas
+	maritime_ideas
+	spy_ideas
+	quantity_ideas
+}
+
+historical_units = {
+	south_american_spearmen
+	south_american_horsemen
+	south_american_warfare
+	inca_mountain_warfare
+	incan_slingshots
+	incan_axemen
+	south_american_gunpowder_warfare
+	south_american_reformed_gunpowder_warfare
+	south_american_arquebusier
+	westernized_incan
+	reformed_westernized_incan
+	incan_guerilla_warfare
+}
+
+leader_names = {
+	Anquimarca Apo Atahualpa Atoc Atoc-Suqui Auqui-Huaman
+	Canchari Chalcuchima Challco Chiaquitinta Chilche Colla-Topa Curiatao Cusi 
+	Guacra Guaritito Guaritopa
+	Huachuri Huaman Huascar Huaypalcon
+	Illaquita Inquill
+	Llicllic
+	Maila Maras Marcavilca Mayta 
+	Ninancoro
+	Ozcoc
+	Parinango Paucar Paullu Pomacapi Puma Pusca Puyu-Vilca
+	Quilaco Quingallumbo Quintiraura Quisquis Quizo
+	Rimac Ronpa
+	Sahuaraura Sotaurco
+	Tanqui Tucuycuyche Tupac-Amaru
+	Yupanqui
+}
+
+monarch_names = {
+	"Dumma #0" = 40
+	"Pinzha #0" = 20
+	"Cañar #0" = 20
+	"Vilchumlay #0" = 20
+	"Chica #0" = 20
+	"Guapondelig #0" = 20
+}
+
+ship_names = {
+	Apo Apocatequil Ataguchu
+	"Ayar Anca" "Ayar Cachi" "Ayar Uchu"
+	Catequil Cavillace Chasca "Chasca Coyllur" Coniraya Copacati Cusco
+	Ekkeko
+	"Hanan Pacha"
+	Inti Illapa
+	Kon 
+	"Manco Capac" "Mama Ocllo" "Mama Huaco" "Mama Raua" "Mama Cura"
+	"Mama Coca" "Mama Allpa" "Mama Pacha" "Mama Quilla" "Mama Zara"
+	"Pacha Camac" Pachacuti Pariacaca Paricia
+	Supay
+	Titicaca
+	Urcaguary "Uku Pacha"
+	Viracocha
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

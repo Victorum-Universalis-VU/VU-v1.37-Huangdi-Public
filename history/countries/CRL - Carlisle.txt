@@ -1,0 +1,121 @@
+#CRL - Carlisle
+government = monarchy
+add_government_reform = vu_eng_earldom_reform
+government_rank = 4 #Earldom
+technology_group = western
+unit_type = western
+religion = catholic
+primary_culture = english
+capital = 247 #Carlisle / West March Border Core
+
+#History by DM
+1215.5.3 = {
+    #Active 1215 Timeline Rivalries and Alliances (OPM Scaling)
+    #Fierce frontline friction across the Solway Firth and local march boundaries
+    historical_rival = BRC #Clan Bruce / Primary Scottish Lowland competitor across the border
+    historical_rival = CBL #Clan Balliol / Neighboring competitive Dumfries marcher rival
+    historical_friend = ENG #Kingdom of England / The ultimate sovereign liege lord
+
+    #Ruler: Robert I (Robert de Vieuxpont, High Sheriff of Westmorland and vital northern baron)
+    monarch = {
+        name = "Robert"
+        monarch_name = "Robert I"
+        dynasty = "de Vieuxpont"
+        birth_date = 1172.1.1
+        adm = 4 #Astute administrator tasked by the crown with collecting northern revenues
+        dip = 3 #Maintained strict administrative compliance with the Plantagenet core court
+        mil = 4 #Hardened marcher lord veteran who heavily fortified the local stone castle keep
+    }
+
+    #Queen Consort: Idonea de Builli (Bringing extensive northern English estate rights and wealth)
+    queen = {
+        country_of_origin = ENG
+        name = "Idonea"
+        dynasty = "de Vieuxpont"
+        birth_date = 1180.4.15
+        death_date = 1241.9.12
+        female = yes
+        adm = 3
+        dip = 2
+        mil = 2
+    }
+
+    #Heir: John (Groomed successor trained in regional shire court and frontier logistics)
+    heir = {
+        name = "John"
+        monarch_name = "John I"
+        dynasty = "de Vieuxpont"
+        birth_date = 1201.8.20
+        death_date = 1242.4.11
+        claim = 100
+        adm = 3
+        dip = 3
+        mil = 4 #Capable young soldier trained extensively in West March garrison defense
+    }
+
+    #Leader Array: Active Vanguard Armies
+    #Robert de Vieuxpont personally commanding the border garrison shield forces
+    leader = {
+        name = "Robert de Vieuxpont"
+        type = general
+        manuever = 3
+        fire = 1
+        shock = 4 #Aggressive shock tactician expert in rapid, localized marshland skirmishes
+        siege = 2
+    }
+}
+
+1444.1.1 = {
+    #Active 1444 Timeline Rivalries and Alliances
+    #Deeply entrenched in the defense of the West March and early pre-Roses faction shifts
+    historical_rival = BRC #Clan Bruce / Continuous high friction over the Solway borders
+    historical_friend = ENG #Kingdom of England / Core Lancastrian royal alignment link
+
+    #Ruler: Thomas I (Thomas Dacre, 6th Baron Dacre of Gilsland, powerhouse March Warden)
+    monarch = {
+        name = "Thomas"
+        monarch_name = "Thomas I"
+        dynasty = "Dacre"
+        birth_date = 1387.10.27
+        adm = 4 #Astute financial lord who consolidated vast border estate registries and holdings
+        dip = 4 #Skilled court player who bound his house securely to core royal council branches
+        mil = 4 #Highly experienced March Warden seasoned by extensive Anglo-Scottish border warfare
+    }
+
+    #Queen Consort: Philippa Neville (Bringing the immense wealth and prestige of the House of Neville)
+    queen = {
+        country_of_origin = ENG
+        name = "Philippa"
+        dynasty = "Neville"
+        birth_date = 1400.1.1
+        death_date = 1453.5.20
+        female = yes
+        adm = 3
+        dip = 3
+        mil = 1
+    }
+
+    #Heir: Thomas (Thomas Dacre, eldest son and heir to the vast northern comtal holdings)
+    heir = {
+        name = "Thomas"
+        monarch_name = "Thomas II"
+        dynasty = "Dacre"
+        birth_date = 1410.11.22
+        death_date = 1458.4.14
+        claim = 95
+        adm = 3
+        dip = 4 #Respected negotiator trained in high-tier kingdom legal arbitrations
+        mil = 4 #Capable young military commander veteran in leading elite frontline troops
+    }
+
+    #Leader Array: Elite Frontline Command
+    #Thomas Dacre active in the field as one of Northern England's premier military Wardens
+    leader = {
+        name = "Thomas Dacre"
+        type = general
+        manuever = 4 #Superb operational navigation through tricky border bogs and rugged hill lines
+        fire = 1
+        shock = 4
+        siege = 2
+    }
+}

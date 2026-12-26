@@ -1,0 +1,38 @@
+#5642 - Gdov
+
+# ===== 1. CORE DEFINITIONS =====
+
+#City
+capital = "Gdov"
+is_city = yes	
+
+#Province Culture
+culture = novgorodian
+
+#Province Religion
+religion = orthodox
+
+#Province Trade Goods
+trade_goods = naval_supplies
+
+# ===== 2. POLITICAL & OWNERSHIP STATUS =====
+
+#Default
+owner = PSK
+controller = PSK
+add_core = PSK
+
+#Imperial Status
+hre = no
+
+# ===== 3. BASE STATS & ECONOMY =====
+
+#Total development
+base_tax = 2
+base_production = 3
+base_manpower = 4 
+
+# ===== 6. HISTORICAL TIMELINE =====
+
+#History by DM
+1434.1.1 = { fort_15th = yes }	#Large, study stone fortress built in 1434
