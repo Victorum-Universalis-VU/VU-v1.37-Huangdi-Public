@@ -3813,7 +3813,7 @@ country_event = { # Event chain to force war over over Orhan Celebi - Prussia
 	is_triggered_only = yes
 	
 
-	option = { #These scoundrels shall not blackmail us! Let us end them and claim the mantle of Rome for ourselves!
+	option = { name = prussia_byz_tur_war.2.a #These scoundrels shall not blackmail us! Let us end them and claim the mantle of Rome for ourselves!
 		ai_chance = {
             factor = 100 #AI Will always pick this option
         }
@@ -3830,7 +3830,7 @@ country_event = { # Event chain to force war over over Orhan Celebi - Prussia
 			}
 		}
 	}
-    option = { #We can ill afford war with these scoundels right now. Give them their blasted money.
+    option = { name = prussia_byz_tur_war.2.b #We can ill afford war with these scoundels right now. Give them their blasted money.
 		ai_chance = {
             factor = 0 #Only if the player is too chicken to slap the Byzzies
         }

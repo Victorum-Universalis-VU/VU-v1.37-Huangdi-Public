@@ -253,18 +253,18 @@
  
  
  vu_Yemen_Events.9.t: "The Expedition to Malaya"
- vu_Yemen_Events.9.d: "Donec facilisis tortor arcu, id interdum purus aliquam in. Suspendisse vel ante velit. Nulla consequat rutrum congue. Nunc interdum sed nulla id tincidunt. Nunc quis mattis ipsum. Curabitur iaculis dui justo, sit amet mattis orci tincidunt ut. Integer malesuada sapien id ullamcorper mollis."
+ vu_Yemen_Events.9.d: "Our ships have reached Malaya, where the spice trade meets the faith of the Prophet. Merchants from every shore of the Indian Ocean crowd its harbours, and many local rulers have already accepted Islam. Some at court want to teach them the Zaidi way, others would rather help the Muslims who already live there, and the merchants only ask when the first cargo will be ready."
  vu_Yemen_Events.9.a: "Let us tell the Sunni the truth about Ali."
  vu_Yemen_Events.9.b: "We must support the Muslims in Malaya."
  vu_Yemen_Events.9.c: "We come for profits and profits only."
  
  vu_Yemen_Events.10.t: "Support from [From.GetName]"
- vu_Yemen_Events.10.d: "Cras rutrum erat non metus venenatis, at tempus sem pulvinar. Suspendisse potenti. Fusce at nunc consectetur, ornare urna vel, elementum ipsum. Curabitur a ligula non ante imperdiet tincidunt. Aenean volutpat quam quis enim dignissim facilisis. Sed in viverra justo. Proin in ligula ut mauris efficitur placerat ac eget est. Vivamus viverra iaculis gravida."
+ vu_Yemen_Events.10.d: "Envoys from [From.GetName] have come to our court. They bring gifts and greetings from [From.Monarch.GetName], and offer us friendship and an alliance as fellow Muslims. Their help could protect us from our neighbours, though some of our nobles ask why we should need the help of strangers."
  vu_Yemen_Events.10.a: "Yes, we will accept support from fellow muslims."
  vu_Yemen_Events.10.b: "Who are they to help us?"
  
  vu_Yemen_Events.11.t: "Missionaries from [From.GetName]"
- vu_Yemen_Events.11.d: "Maecenas aliquam lectus sit amet lorem porttitor, sit amet pulvinar quam interdum. Etiam ultrices euismod dui, nec aliquet lectus varius in. In congue, est ut luctus viverra, lectus mauris tempus odio, eu rhoncus nibh odio id lacus. Integer lobortis risus vel mauris ultricies, at vestibulum massa egestas. Curabitur molestie egestas risus, eget sagittis lorem rutrum ac. In a justo libero. Cras congue porta ultricies."
+ vu_Yemen_Events.11.d: "Learned men from [From.GetName] have arrived with the trading fleet. They preach the faith of [From.Monarch.GetName] in our markets and mosques, and they have asked us to accept their teaching. If we do, their ruler promises us lasting friendship."
  vu_Yemen_Events.11.a: "I like that idea."
  vu_Yemen_Events.11.b: "We will not abandon our ways."
  
@@ -277,11 +277,11 @@
  vu_Yemen_Events.13.a: "It will be ours!"
  
  vu_Yemen_Events.14.t: "The Secret Found"
- vu_Yemen_Events.14.d: "Mauris viverra tempus velit accumsan luctus. Sed porttitor nunc quis leo consectetur accumsan. Cras condimentum mi luctus, ultricies ante tincidunt, pulvinar ligula. Vestibulum tellus purus, fringilla efficitur fringilla malesuada, vehicula non ante. Nunc ullamcorper magna quis nisl malesuada feugiat. Phasellus congue mauris quis aliquam mattis. Donec tincidunt felis leo. Quisque viverra lectus erat, vel facilisis tortor accumsan quis. Cras commodo pharetra nisl non luctus. In nibh nisl, commodo eget dictum laoreet, dapibus vel nisi. Cras sem mauris, sagittis sit amet orci nec, vestibulum feugiat risus. Nam porttitor venenatis sem, et suscipit dui tempor sed. Nullam nisi nisi, faucibus eget ipsum id, lacinia rutrum orci. "
+ vu_Yemen_Events.14.d: "For years every coffee bean that left Yemen was roasted or boiled, so that nobody else could grow it. Now a few living seeds have been smuggled out, hidden in the clothes of a traveller, and they have reached our hands. The Yemeni monopoly on coffee is over, and we were the ones to break it."
  vu_Yemen_Events.14.a: "Well, isn't that just convenient."
  
  vu_Yemen_Events.15.t: "The Secret Found!"
- vu_Yemen_Events.15.d: "Mauris viverra tempus velit accumsan luctus. Sed porttitor nunc quis leo consectetur accumsan. Cras condimentum mi luctus, ultricies ante tincidunt, pulvinar ligula. Vestibulum tellus purus, fringilla efficitur fringilla malesuada, vehicula non ante. Nunc ullamcorper magna quis nisl malesuada feugiat. Phasellus congue mauris quis aliquam mattis. Donec tincidunt felis leo. Quisque viverra lectus erat, vel facilisis tortor accumsan quis. Cras commodo pharetra nisl non luctus. In nibh nisl, commodo eget dictum laoreet, dapibus vel nisi. Cras sem mauris, sagittis sit amet orci nec, vestibulum feugiat risus. Nam porttitor venenatis sem, et suscipit dui tempor sed. Nullam nisi nisi, faucibus eget ipsum id, lacinia rutrum orci."
+ vu_Yemen_Events.15.d: "The worst has happened. Living coffee seeds have been smuggled out of the country, and foreigners have learned how to grow them. Merchants who once had to come to us can now buy their coffee elsewhere, and our monopoly is gone."
  vu_Yemen_Events.15.a: "There goes our wealth, I guess."
  
  vu_Yemen_Events.16.t: "A Rival's Ambition"
@@ -293,7 +293,7 @@
  vu_Yemen_Events.17.a: "It smells great!"
  
  vu_Yemen_Events.18.t: "Zaidi Superiority"
- vu_Yemen_Events.18.d: "Mauris viverra tempus velit accumsan luctus. Sed porttitor nunc quis leo consectetur accumsan. Cras condimentum mi luctus, ultricies ante tincidunt, pulvinar ligula. Vestibulum tellus purus, fringilla efficitur fringilla malesuada, vehicula non ante. Nunc ullamcorper magna quis nisl malesuada feugiat. Phasellus congue mauris quis aliquam mattis. Donec tincidunt felis leo. Quisque viverra lectus erat, vel facilisis tortor accumsan quis. Cras commodo pharetra nisl non luctus. In nibh nisl, commodo eget dictum laoreet, dapibus vel nisi. Cras sem mauris, sagittis sit amet orci nec, vestibulum feugiat risus. Nam porttitor venenatis sem, et suscipit dui tempor sed. Nullam nisi nisi, faucibus eget ipsum id, lacinia rutrum orci."
+ vu_Yemen_Events.18.d: "An envoy from [From.GetName] has come before our elders. [From.Monarch.GetName] claims descent from the Prophet and says that the Zaidi imams are the rightful leaders of the faithful. We are told to accept the rule of the Imam, or to face his armies."
  vu_Yemen_Events.18.a: "We are defenseless tribes, submit to [From.Monarch.GetName]."
  vu_Yemen_Events.18.b: "Execute the envoy! We will not bend the knee."
  
@@ -302,7 +302,7 @@
  vu_Yemen_Events.19.a: "Let it bring prosperity to our people!"
  
  vu_Yemen_Events.20.t: "New Coffee Plantations"
- vu_Yemen_Events.20.d: "Mauris viverra tempus velit accumsan luctus. Sed porttitor nunc quis leo consectetur accumsan. Cras condimentum mi luctus, ultricies ante tincidunt, pulvinar ligula. Vestibulum tellus purus, fringilla efficitur fringilla malesuada, vehicula non ante. Nunc ullamcorper magna quis nisl malesuada feugiat. Phasellus congue mauris quis aliquam mattis. Donec tincidunt felis leo. Quisque viverra lectus erat, vel facilisis tortor accumsan quis. Cras commodo pharetra nisl non luctus. In nibh nisl, commodo eget dictum laoreet, dapibus vel nisi. Cras sem mauris, sagittis sit amet orci nec, vestibulum feugiat risus. Nam porttitor venenatis sem, et suscipit dui tempor sed. Nullam nisi nisi, faucibus eget ipsum id, lacinia rutrum orci."
+ vu_Yemen_Events.20.d: "Now that the secret of coffee is known to us, we can plant it in our own lands. An expert from Yemen has offered to oversee the work and has looked at several provinces where the bushes might grow. We only need to choose where the first plantations will be."
  vu_Yemen_Events.20.a: "Why, yes let us pick the Yemeni expert."
  vu_Yemen_Events.20.b: "I prefer the Yemeni."
  vu_Yemen_Events.20.c: "The expert from Yemen is the obvious pick here."

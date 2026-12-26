@@ -336,10 +336,10 @@
  #Events:
  imperial_grace_mechanic_events.EVTNAME1: "Sinking Trust in [Root.Monarch.GetName]"
  imperial_grace_mechanic_events.EVTDESC1: "We have failed our duties in many ways and the people demand answers, the future of our nation depends on how we deal with these demands."
- imperial_grace_mechanic_events1.EVTOPT1: "Negotiate with [Root.GetImperialGraceMechanicEventsRebelType]."
+ imperial_grace_mechanic_events1.EVTOPT1: "Negotiate with the rebels."
  imperial_grace_mechanic_events1.EVTOPT2: "Do not give in, what could they do anyway?"
  imperial_grace_mechanic_events1.EVTOPT3: "Put them to the Blade!"
- imperial_grace_mechanic_events1.EVTOPT4: "Let [Root.Monarch.GetName] persuade [Root.GetImperialGraceMechanicEventsRebelType]."
+ imperial_grace_mechanic_events1.EVTOPT4: "Let [Root.Monarch.GetName] persuade the rebels."
 
  imperial_grace_mechanic_events.EVTNAME2: "Rebels Defeated"
  imperial_grace_mechanic_events.EVTDESC2: "The foes to our nation are vanquished and [Root.Monarch.GetName] has proven [Root.Monarch.GetHerHis] rule was blessed despite these harsh times."

@@ -19,7 +19,7 @@
  colombia_venezuela_venezuelan_revolution_title: "Venezuelan Revolution"
  colombia_venezuela_venezuelan_revolution_desc: "First ignored and then exploited by colonizers, Venezuela is not only the home of revolutionary fervor, but a treasure-house even in our rich continent. Securing both for ourselves is vital to maintain our independence."
  gran_colombia_the_natives_of_the_caribbean_title: "The Natives of the Caribbean"
- gran_colombia_the_natives_of_the_caribbean_desc: "PLACEHOLDER"
+ gran_colombia_the_natives_of_the_caribbean_desc: "The islands of the Caribbean guard the sea routes to our coast. As long as foreign powers hold them, our trade and our freedom are at risk. We must bring all of the islands under our rule."
  gran_colombia_unite_the_central_american_states_title: "Unite Central America"
  gran_colombia_unite_the_central_american_states_desc: "It is beyond time that the fractious Central American states unite for the greater good. One stick may be broken but a hundred together is unbreakable!"
  gran_colombia_fortify_the_northern_border_title: "Fortify the North Border"
@@ -110,12 +110,12 @@
 
  # Events:
  vu_Colombia_Venezuela_Gran_Colombia_Events.EVTNAME1: "A Caribbean Puppet?"
- vu_Colombia_Venezuela_Gran_Colombia_Events.EVTDESC1: "PLACEHOLDER"
+ vu_Colombia_Venezuela_Gran_Colombia_Events.EVTDESC1: "The islands of the Caribbean are ours, but they lie far from [Root.Capital.GetCapitalName] and their people have their own ways. We could let them govern themselves as a loyal vassal, or bring the islands under the direct rule of our own officials."
  vu_Colombia_Venezuela_Gran_Colombia_Events1.EVTOPT1: "We shall establish a vassal there."
  vu_Colombia_Venezuela_Gran_Colombia_Events1.EVTOPT2: "The Caribbeans shall be directly led by [Root.Capital.GetName]."
 
  vu_Colombia_Venezuela_Gran_Colombia_Events.EVTNAME2: "To Mend the Two Cultures"
- vu_Colombia_Venezuela_Gran_Colombia_Events.EVTDESC2: "PLACEHOLDER"
+ vu_Colombia_Venezuela_Gran_Colombia_Events.EVTDESC2: "Two peoples live side by side in our country: those whose families came from across the ocean, and those who were here long before them. Some say that we can only become one nation if the two grow together. Others want to keep them apart."
  vu_Colombia_Venezuela_Gran_Colombia_Events2.EVTOPT1: "The natives and us shall be one."
  vu_Colombia_Venezuela_Gran_Colombia_Events2.EVTOPT2: "We shall not mix ourselves with those savages."
 

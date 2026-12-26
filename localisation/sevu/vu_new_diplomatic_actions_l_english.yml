@@ -13,7 +13,7 @@
  ask_to_become_overseas_territory_dialog: "§Y[This.GetName]§! offers us that they become our §YOverseas Territorys§!. \n\n[vu_overseas_territory_desc] \nDo you want to accept?"
 
  cancel_overseas_territory_title: "Release Overseas Territory"
- cancel_overseas_territory_desc: "Do you want to cancel the §YOverseas Territorys§! and grant §Y[From.GetName]§! independence? \nThis will[Root.GetIfCancelSatelliteStatesGivesStabHit]decrease their opinion about us by §R-200§!."
+ cancel_overseas_territory_desc: "Do you want to cancel the §YOverseas Territorys§! and grant §Y[From.GetName]§! independence? \nThis will decrease their opinion about us by §R-200§!. We also lose §R1§! stability unless we have completed the §YDiplomatic Ideas§!."
  cancel_overseas_territory_tooltip: "Cancel the Overseas Territory status of §Y[From.GetName]§!.\n"
 
 
@@ -24,16 +24,16 @@
  establish_satellite_state_dialog: "§Y[This.GetName]§! offers us that we become their §YSatellite State§!. [vu_satellite_state_desc] \nIf we accept, our government is changed to §YPresidential Dictatorship§! (Republic). \nIf the total development of the Satellite State is less than §Y33%§! of its overlord (currently [This.GetDevelopmentFractionFromToThis33]), we will get the following bonuses: \n   [global_manpower_modifier]: §G+25.0%§! \n   [manpower_recovery_speed]: §G+20.0%§! \n   [land_forcelimit_modifier]: §G+30.0%§! \n   [yearly_republican_tradition]: §G+0.25§! \n\nDo you want to accept?"
 
  cancel_satellite_state_title: "Release Satellite State"
- cancel_satellite_state_desc: "Do you want to cancel the §YSatellite State§! and grant §Y[From.GetName]§! independence? \nThis will[Root.GetIfCancelSatelliteStatesGivesStabHit]and decrease their opinion about us by §R-100§!. We also gain a truce with [From.GetName] and our prestige decreases by §R-20§!."
+ cancel_satellite_state_desc: "Do you want to cancel the §YSatellite State§! and grant §Y[From.GetName]§! independence? \nThis will decrease their opinion about us by §R-100§!. We also lose §R1§! stability unless we have completed the §YDiplomatic Ideas§!. We also gain a truce with [From.GetName] and our prestige decreases by §R-20§!."
  cancel_satellite_state_tooltip: "Cancel the Satellite State status of §Y[From.GetName]§!.\n"
 
 
  increase_colonial_autonomy_title: "Increase Colonial Autonomy"
- increase_colonial_autonomy_desc: "Increase the autonomy of §Y[From.GetName]§!. [From.GetIncreaseColonialAutonomyDesc]"
+ increase_colonial_autonomy_desc: "Increase the autonomy of §Y[From.GetName]§!."
  increase_colonial_autonomy_tooltip: "Increase the autonomy of §Y[From.GetName]§!.\n"
 
  decrease_colonial_autonomy_title: "Decrease Colonial Autonomy"
- decrease_colonial_autonomy_desc: "Decrease the autonomy of §Y[From.GetName]§!. [From.GetDecreaseColonialAutonomyDesc] \nThis will change their liberty desire by §R+25%§!."
+ decrease_colonial_autonomy_desc: "Decrease the autonomy of §Y[From.GetName]§!. \nThis will change their liberty desire by §R+25%§!."
  decrease_colonial_autonomy_tooltip: "Decrease the autonomy of §Y[From.GetName]§!.\n"
 
  seize_provinces_in_other_colonial_regions_title: "Seize Provinces"
@@ -67,7 +67,7 @@
 
 
  vu_establish_slavic_vojvodina_title: "Establish Voivodeship"
- vu_establish_slavic_vojvodina_desc: "Make your vassal [From.GetName] to a §YVoivodeship§!. \n[vu_slavic_vojvodina_desc] \n[Root.GetIfEstablishVoivodeshipReducesStabilityAndPrestige] \nIf the total development of the Voivodeship is less than §Y33%§! of its overlord (currently [Root.GetDevelopmentFractionFromToRoot33]), they will get the following bonuses: \n   [global_manpower_modifier]: §G+25.0%§! \n   [manpower_recovery_speed]: §G+20.0%§! \n   [land_forcelimit_modifier]: §G+30.0%§! \n   [yearly_republican_tradition]: §G+0.25§!"
+ vu_establish_slavic_vojvodina_desc: "Make your vassal [From.GetName] to a §YVoivodeship§!. \n[vu_slavic_vojvodina_desc] \nIf our cultures are foreign to each other, we lose §R1§! stability and §R10§! prestige. \nIf the total development of the Voivodeship is less than §Y33%§! of its overlord (currently [Root.GetDevelopmentFractionFromToRoot33]), they will get the following bonuses: \n   [global_manpower_modifier]: §G+25.0%§! \n   [manpower_recovery_speed]: §G+20.0%§! \n   [land_forcelimit_modifier]: §G+30.0%§! \n   [yearly_republican_tradition]: §G+0.25§!"
  vu_establish_slavic_vojvodina_tooltip: "Make your vassal [From.GetName] to a §YVoivodeship§!.\n"
 
  vu_cancel_slavic_vojvodina_title: "Release Voivodeship"
@@ -75,7 +75,7 @@
  vu_cancel_slavic_vojvodina_tooltip: "Cancel the vassalisation of §Y[From.GetName]§! and grant them independence.\n"
 
  establish_crusader_state_title: "Establish Crusader State"
- establish_crusader_state_desc: "Make your vassal [From.GetName] to a §YCrusader State§!. [vu_crusader_state_desc] \n[Root.GetIfEstablishCrusaderStateCostsPapalInfluence]"
+ establish_crusader_state_desc: "Make your vassal [From.GetName] to a §YCrusader State§!. [vu_crusader_state_desc] \nUnless we are the Papal State, this costs §R20§! Papal Influence."
  establish_crusader_state_tooltip: "Make your vassal [From.GetName] to a §YCrusader State§!.\n"
 
  send_crusader_knights_to_crusader_state_title: "Send Crusader Knights"
@@ -439,8 +439,8 @@
  make_custom_march_subject_to_march_tooltip: "Make §Y[From.GetName]§! to a normal march again.\n"
 
  revoke_custom_march_subject_title: "Revoke March"
- revoke_custom_march_subject_desc: "Do you want to revoke the special march status §Y[From.GetName]§! has? \n[From.GetName] will become a regular vassal again. This will [Root.GetIfDemoteToVassalGivesStabHit]change their opinion of us by §R-50§!."
- revoke_custom_march_subject_tooltip: "[From.GetName] will become a regular vassal again. This will [Root.GetIfDemoteToVassalGivesStabHit]hurt your relation with [From.GetName] severely.\n"
+ revoke_custom_march_subject_desc: "Do you want to revoke the special march status §Y[From.GetName]§! has? \n[From.GetName] will become a regular vassal again. This will change their opinion of us by §R-50§!. We also lose §R1§! stability unless we have completed the §YDiplomatic Ideas§!."
+ revoke_custom_march_subject_tooltip: "[From.GetName] will become a regular vassal again. This will hurt your relation with [From.GetName] severely.\n"
 
  # AI Acceptance Reasons:
  ROOT_FROM_ECONOMIC_POWER_COMPARED: "Relative Economic Strength"
