@@ -1916,7 +1916,9 @@ dom_cas_missions_2 = {
                 value = 15
             }
             reform_level = 4
-            NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+            NOT = { current_age = age_of_feudalism }
+            NOT = { current_age = age_of_death }
+            NOT = { current_age = age_of_discovery }
         }
         effect = {
             set_country_flag = enable_tercios_reform_flag

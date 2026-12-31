@@ -9,6 +9,18 @@ technology_group = german_tech_group
 unit_type = western
 capital = 7687 #Hildesheim
 
+1215.5.3 = {
+	# Hartbert, Bishop of Hildesheim (r. 1199-1216).
+	monarch = {
+		name = "Hartbert"
+		dynasty = "von Dahlum"
+		death_date = 1216.3.21
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
 1424.1.1 = {
 	monarch = {
 		name = "Magnus"

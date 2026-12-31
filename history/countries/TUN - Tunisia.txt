@@ -24,6 +24,18 @@ change_estate_land_share = {
 	share = 10
 }
 
+1215.5.3 = {
+	# Abu Muhammad 'Abd al-Wahid, Almohad governor of Ifriqiya (r. 1207-1221), whose family became the Hafsids.
+	monarch = {
+		name = "'Abd al-Wahid"
+		dynasty = "Hafsid"
+		death_date = 1221.1.1
+		adm = 4
+		dip = 4
+		mil = 5
+	}
+}
+
 1435.9.18 = {
 	monarch = {
 		name = "'Uthman"

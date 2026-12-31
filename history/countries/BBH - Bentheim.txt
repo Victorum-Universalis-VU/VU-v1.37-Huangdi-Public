@@ -10,6 +10,19 @@ technology_group = german_tech_group
 unit_type = western
 capital = 7509 #Bentheim
 
+1215.5.3 = {
+	# Balduin I, Count of Bentheim (r. 1209-1248).
+	monarch = {
+		name = "Balduin"
+		monarch_name = "Balduin I"
+		dynasty = "von Bentheim"
+		death_date = 1248.1.1
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
 1431.1.1 = { #Real date is 1450s but I can't find anything prior to this county becoming Bentheim-Steinfurt except that it was previously ruled by the Salm family who seemed to have lost control of it prior to the 1400s.
 	monarch = {
 		name = "Arnold II"

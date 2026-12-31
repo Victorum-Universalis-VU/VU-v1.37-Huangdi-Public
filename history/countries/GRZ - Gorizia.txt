@@ -45,6 +45,19 @@ historical_friend = TNT
 historical_friend = VOR
 
 #History by DM
+1215.5.3 = {
+	# Engelbert III, Count of Gorizia (r. 1191-1220).
+	monarch = {
+		name = "Engelbert"
+		monarch_name = "Engelbert III"
+		dynasty = "Meinhardiner"
+		death_date = 1220.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1385.1.1 = {
 	monarch = {
 		name = "Heinrich VI"

@@ -10,6 +10,19 @@ unit_type = western
 capital = 7320 #Henneberg
 
 #History by DM
+1215.5.3 = {
+	# Poppo VII, Count of Henneberg (r. 1190-1245).
+	monarch = {
+		name = "Poppo"
+		monarch_name = "Poppo VII"
+		dynasty = "von Henneberg"
+		death_date = 1245.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1334.1.1 = {
 	monarch = {
 		name = "Catherine"

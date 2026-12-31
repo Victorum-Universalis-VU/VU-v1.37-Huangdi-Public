@@ -2917,7 +2917,13 @@ area = southern_transylvania_area
                 full_idea_group = aristocracy_ideas
                 AND = {
                     NOT = {
-                        current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+                    	current_age = age_of_feudalism
+                    }
+                    NOT = {
+                    	current_age = age_of_death
+                    }
+                    NOT = {
+                    	current_age = age_of_discovery
                     }
                     num_of_cavalry = 45
                 }

@@ -17,6 +17,18 @@ capital = 9654
 		mil = 2
 	}
 }
+1442.1.1 = {
+	# Sangram Varman of Chamba (r. 1442-1475).
+	monarch = {
+		name = "Sangram Varman"
+		dynasty = "Varman"
+		death_date = 1475.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
 1444.11.11 = { # VU 2026-12: back to the 1444 setup
 	primary_culture = dogri
 	religion = tantra

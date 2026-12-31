@@ -97,6 +97,7 @@ colonial_alaska = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -199,9 +200,28 @@ colonial_alaska = {
 	    }
 		name = "COLONIAL_ALASKA_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_ALASKA_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_ALASKA_POL"
 	}
 	#Portugese
@@ -335,6 +355,7 @@ colonial_canada = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -437,9 +458,28 @@ colonial_canada = {
 	    }
 		name = "COLONIAL_CANADA_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_CANADA_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_CANADA_POL"
 	}
 	#Portugese
@@ -588,6 +628,7 @@ colonial_eastern_america = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -690,9 +731,42 @@ colonial_eastern_america = {
 	    }
 		name = "COLONIAL_EASTERN_AMERICA_NORSE"
 	}
+	#Bohemians
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+			}
+		}
+		name = "COLONIAL_EASTERN_AMERICA_CZE"
+	}
+	#Moravians
+	names = {
+		trigger = {
+			primary_culture = moravian
+		}
+		name = "COLONIAL_EASTERN_AMERICA_MOR"
+	}
+	#Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_EASTERN_AMERICA_SLK"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_EASTERN_AMERICA_POL"
 	}
 	#Portugese
@@ -823,6 +897,7 @@ colonial_louisiana = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -925,9 +1000,28 @@ colonial_louisiana = {
 	    }
 		name = "COLONIAL_LOUISIANA_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_LOUISIANA_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_LOUISIANA_POL"
 	}
 	#Portugese
@@ -1076,6 +1170,7 @@ colonial_california = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -1178,9 +1273,28 @@ colonial_california = {
 	    }
 		name = "COLONIAL_CALIFORNIA_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_CALIFORNIA_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_CALIFORNIA_POL"
 	}
 	#Portugese
@@ -1318,6 +1432,7 @@ colonial_mexico = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -1420,9 +1535,28 @@ colonial_mexico = {
 	    }
 		name = "COLONIAL_MEXICO_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_MEXICO_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_MEXICO_POL"
 	}
 	#Portugese
@@ -1548,6 +1682,7 @@ colonial_the_carribean = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -1650,9 +1785,28 @@ colonial_the_carribean = {
 	    }
 		name = "COLONIAL_THE_CARRIBEAN_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_THE_CARRIBEAN_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_THE_CARRIBEAN_POL"
 	}
 	#Portugese
@@ -1783,6 +1937,7 @@ colonial_colombia = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -1885,9 +2040,28 @@ colonial_colombia = {
 	    }
 		name = "COLONIAL_COLOMBIA_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_COLOMBIA_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_COLOMBIA_POL"
 	}
 	#Portugese
@@ -2015,6 +2189,7 @@ colonial_peru = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -2117,9 +2292,28 @@ colonial_peru = {
 	    }
 		name = "COLONIAL_PERU_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_PERU_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_PERU_POL"
 	}
 	#Portugese
@@ -2247,6 +2441,7 @@ colonial_la_plata = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -2349,9 +2544,28 @@ colonial_la_plata = {
 	    }
 		name = "COLONIAL_LA_PLATA_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_LA_PLATA_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_LA_PLATA_POL"
 	}
 	#Portugese
@@ -2493,6 +2707,7 @@ colonial_brazil = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -2595,9 +2810,28 @@ colonial_brazil = {
 	    }
 		name = "COLONIAL_BRAZIL_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_BRAZIL_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_BRAZIL_POL"
 	}
 	#Portugese
@@ -2712,6 +2946,7 @@ colonial_australia = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -2782,9 +3017,28 @@ colonial_australia = {
 	    }
 		name = "COLONIAL_AUSTRALIA_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_AUSTRALIA_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_AUSTRALIA_POL"
 	}
 	#Portugese
@@ -2928,6 +3182,7 @@ colonial_cascadia = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -3030,9 +3285,28 @@ colonial_cascadia = {
         }
         name = "COLONIAL_CASCADIA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_CASCADIA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_CASCADIA_POL"
     }
     #Portugese
@@ -3162,6 +3436,7 @@ colonial_northwest_territories = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -3264,9 +3539,28 @@ colonial_northwest_territories = {
         }
         name = "COLONIAL_NWT_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_NWT_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_NWT_POL"
     }
     #Portugese
@@ -3408,6 +3702,7 @@ colonial_hudson_bay = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -3510,9 +3805,28 @@ colonial_hudson_bay = {
         }
         name = "COLONIAL_HUDSON_BAY_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_HUDSON_BAY_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_HUDSON_BAY_POL"
     }
     #Portugese
@@ -3635,6 +3949,7 @@ colonial_newfoundland = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -3737,9 +4052,28 @@ colonial_newfoundland = {
         }
         name = "COLONIAL_NEWFOUNDLAND_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_NEWFOUNDLAND_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_NEWFOUNDLAND_POL"
     }
     #Portugese
@@ -3864,6 +4198,7 @@ colonial_acadia = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -3966,9 +4301,28 @@ colonial_acadia = {
         }
         name = "COLONIAL_ACADIA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_ACADIA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_ACADIA_POL"
     }
     #Portugese
@@ -4091,6 +4445,7 @@ colonial_cuba = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -4193,9 +4548,28 @@ colonial_cuba = {
         }
         name = "COLONIAL_CUBA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_CUBA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_CUBA_POL"
     }
     #Portugese
@@ -4318,6 +4692,7 @@ colonial_hispaniola = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -4420,9 +4795,28 @@ colonial_hispaniola = {
         }
         name = "COLONIAL_HISPANIOLA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_HISPANIOLA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_HISPANIOLA_POL"
     }
     #Portugese
@@ -4545,6 +4939,7 @@ colonial_polynesia = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -4620,9 +5015,28 @@ colonial_polynesia = {
         }
         name = "COLONIAL_POLYNESIA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_POLYNESIA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_POLYNESIA_POL"
     }
     #Portugese
@@ -4745,6 +5159,7 @@ colonial_cape = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -4847,9 +5262,28 @@ colonial_cape = {
         }
         name = "COLONIAL_CAPE_COLONY_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_CAPE_COLONY_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_CAPE_COLONY_POL"
     }
     #Portugese
@@ -4971,6 +5405,7 @@ colonial_greenland = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -5073,9 +5508,28 @@ colonial_greenland = {
 	    }
 		name = "COLONIAL_GREENLAND_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_GREENLAND_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_GREENLAND_POL"
 	}
 	#Portugese
@@ -5215,6 +5669,7 @@ colonial_great_lakes = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -5317,9 +5772,28 @@ colonial_great_lakes = {
         }
         name = "COLONIAL_GREAT_LAKES_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_GREAT_LAKES_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_GREAT_LAKES_POL"
     }
     #Portugese
@@ -5449,6 +5923,7 @@ colonial_florida = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -5551,9 +6026,28 @@ colonial_florida = {
         }
         name = "COLONIAL_FLORIDA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_FLORIDA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_FLORIDA_POL"
     }
     #Portugese
@@ -5683,6 +6177,7 @@ colonial_mississippi = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -5785,9 +6280,28 @@ colonial_mississippi = {
         }
         name = "COLONIAL_MISSISSIPPI_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_MISSISSIPPI_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_MISSISSIPPI_POL"
     }
     #Portugese
@@ -5910,6 +6424,7 @@ colonial_papua = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -5985,9 +6500,28 @@ colonial_papua = {
         }
         name = "COLONIAL_PAPUA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_PAPUA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_PAPUA_POL"
     }
     #Portugese
@@ -6110,6 +6644,7 @@ colonial_solomons = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -6185,9 +6720,28 @@ colonial_solomons = {
         }
         name = "COLONIAL_SOLOMONS_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_SOLOMONS_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_SOLOMONS_POL"
     }
     #Portugese
@@ -6310,6 +6864,7 @@ colonial_vanuatu = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -6385,9 +6940,28 @@ colonial_vanuatu = {
         }
         name = "COLONIAL_VANUATU_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_VANUATU_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_VANUATU_POL"
     }
     #Portugese
@@ -6510,6 +7084,7 @@ colonial_new_caledonia = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -6585,9 +7160,28 @@ colonial_new_caledonia = {
         }
         name = "COLONIAL_NEW_CALEDONIA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_NEW_CALEDONIA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_NEW_CALEDONIA_POL"
     }
     #Portugese
@@ -6710,6 +7304,7 @@ colonial_fiji = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -6785,9 +7380,28 @@ colonial_fiji = {
         }
         name = "COLONIAL_FIJI_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_FIJI_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_FIJI_POL"
     }
     #Portugese
@@ -6913,6 +7527,7 @@ colonial_guyana = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -6988,9 +7603,28 @@ colonial_guyana = {
         }
         name = "COLONIAL_GUYANA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_GUYANA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_GUYANA_POL"
     }
     #Portugese
@@ -7119,6 +7753,7 @@ colonial_ecuador = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -7221,9 +7856,28 @@ colonial_ecuador = {
         }
         name = "COLONIAL_ECUADOR_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_ECUADOR_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_ECUADOR_POL"
     }
     #Portugese
@@ -7349,6 +8003,7 @@ colonial_venezuela = {
 	names = {
 		trigger = {
 			culture_group = germanic
+			NOT = { primary_culture = czechBOH }
 			NOT = {	primary_culture = dutch	}
 			NOT = {	tag = NED }
 			NOT = {	tag = HOL }
@@ -7451,9 +8106,28 @@ colonial_venezuela = {
 	    }
 		name = "COLONIAL_VENEZUELA_NORSE"
 	}
+	#Czechs/Moravians/Slovaks
+	names = {
+		trigger = {
+			OR = {
+				primary_culture = czech
+				primary_culture = czech_new
+				primary_culture = czechBOH
+				primary_culture = moravian
+				primary_culture = slovak
+				primary_culture = slovak_new
+			}
+		}
+		name = "COLONIAL_VENEZUELA_CZE"
+	}
 	#Polish/Western Slavs
 	names = {
-		trigger = { culture_group = west_slavic }
+		trigger = {
+			culture_group = west_slavic
+			NOT = { primary_culture = czech }
+			NOT = { primary_culture = moravian }
+			NOT = { primary_culture = slovak }
+		}
 		name = "COLONIAL_VENEZUELA_POL"
 	}
 	#Portugese
@@ -7580,6 +8254,7 @@ colonial_bolivia = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -7682,9 +8357,28 @@ colonial_bolivia = {
         }
         name = "COLONIAL_BOLIVIA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_BOLIVIA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_BOLIVIA_POL"
     }
     #Portugese
@@ -7813,6 +8507,7 @@ colonial_chile = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -7915,9 +8610,28 @@ colonial_chile = {
         }
         name = "COLONIAL_CHILE_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_CHILE_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_CHILE_POL"
     }
     #Portugese
@@ -8044,6 +8758,7 @@ colonial_texas = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -8146,9 +8861,28 @@ colonial_texas = {
         }
         name = "COLONIAL_TEXAS_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_TEXAS_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_TEXAS_POL"
     }
     #Portugese
@@ -8277,6 +9011,7 @@ colonial_central_america = {
     names = {
         trigger = {
             culture_group = germanic
+            NOT = { primary_culture = czechBOH }
             NOT = {	primary_culture = dutch	}
             NOT = {	tag = NED }
             NOT = {	tag = HOL }
@@ -8379,9 +9114,28 @@ colonial_central_america = {
         }
         name = "COLONIAL_CENTRAL_AMERICA_NORSE"
     }
+    #Czechs/Moravians/Slovaks
+    names = {
+        trigger = {
+            OR = {
+                primary_culture = czech
+                primary_culture = czech_new
+                primary_culture = czechBOH
+                primary_culture = moravian
+                primary_culture = slovak
+                primary_culture = slovak_new
+            }
+        }
+        name = "COLONIAL_CENTRAL_AMERICA_CZE"
+    }
     #Polish/Western Slavs
     names = {
-        trigger = { culture_group = west_slavic }
+        trigger = {
+            culture_group = west_slavic
+            NOT = { primary_culture = czech }
+            NOT = { primary_culture = moravian }
+            NOT = { primary_culture = slovak }
+        }
         name = "COLONIAL_CENTRAL_AMERICA_POL"
     }
     #Portugese

@@ -10,6 +10,19 @@ primary_culture = swabian
 capital = 70	# Stuttgart
 
 
+1215.5.3 = {
+	# Hartmann, Count of Württemberg (r. 1181-1236).
+	monarch = {
+		name = "Hartmann"
+		dynasty = "von Württemberg"
+		birth_date = 1160.1.1
+		death_date = 1240.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1442.1.25 = {
 	monarch = {
 		name = "Ulrich V"

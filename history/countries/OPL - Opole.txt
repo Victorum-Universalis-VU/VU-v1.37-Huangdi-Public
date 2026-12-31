@@ -10,6 +10,20 @@ religion = catholic
 capital = 4723
 
 #History by DM
+1215.5.3 = {
+	# Casimir I, Duke of Opole-Racibórz (r. 1211-1230).
+	monarch = {
+		name = "Kazimierz"
+		monarch_name = "Kazimierz I"
+		dynasty = "Piast"
+		birth_date = 1179.1.1
+		death_date = 1230.5.13
+		adm = 4
+		dip = 3
+		mil = 3
+	}
+}
+
 1437.1.1 = {
 	monarch = {
 		name = "Mikolaj I"

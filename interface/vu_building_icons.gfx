@@ -479,4 +479,19 @@ spriteTypes = {
 		texturefile = "gfx//interface//buildings//chinese_glorious_monument.tga"
 		loadType = "INGAME"
 	}
+	spriteType = {
+		name = "GFX_rhineland_building_upgrade_palace"
+		texturefile = "gfx//interface//buildings//rhineland_building_upgrade_palace.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_rhineland_building_upgrade_landtag"
+		texturefile = "gfx//interface//buildings//rhineland_building_upgrade_landtag.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_rhineland_building_upgrade_bell"
+		texturefile = "gfx//interface//buildings//rhineland_building_upgrade_bell.dds"
+		loadType = "INGAME"
+	}
 }

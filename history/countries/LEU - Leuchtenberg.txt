@@ -11,6 +11,19 @@ unit_type = western
 capital = 7659	#Leuchtenberg 
 
 #History by DM
+1215.5.3 = {
+	# Gebhard III, Landgrave of Leuchtenberg (r. 1209-1244).
+	monarch = {
+		name = "Gebhard"
+		monarch_name = "Gebhard III"
+		dynasty = "von Leuchtenberg"
+		death_date = 1244.1.1
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
 1398.1.6 = {
     monarch = {
         name = "Rupert III"

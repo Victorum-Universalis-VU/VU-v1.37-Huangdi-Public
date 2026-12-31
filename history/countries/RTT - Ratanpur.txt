@@ -10,6 +10,18 @@ capital = 4452	# Ratanpur
 #Haihayas of Ratanpur, heirs to the Haihayas/Kalachuris of Tripuri
 #Dynasty started in 875
 
+1215.5.3 = {
+	# Pratapamalla, Kalachuri king of Ratanpur (r. about 1200-1225).
+	monarch = {
+		name = "Pratapamalla"
+		dynasty = "Haihaya"
+		death_date = 1225.1.1
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
 1426.1.1 = { 
 	monarch = {
 		name = "Kamaldeva"

@@ -48,6 +48,20 @@ historical_friend = TNT
 historical_friend = VOR
 
 #History by DM
+1215.5.3 = {
+	# Leopold VI of Austria, also Duke of Styria (r. 1194-1230).
+	monarch = {
+		name = "Leopold"
+		monarch_name = "Leopold II"
+		dynasty = "von Babenberg"
+		birth_date = 1176.10.15
+		death_date = 1230.7.28
+		adm = 4
+		dip = 5
+		mil = 4
+	}
+}
+
 1386.7.10 = {
 	monarch = {
 		name = "Wilhelm I"

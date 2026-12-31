@@ -529,7 +529,9 @@ vu_red_fort = {
                 #	}
             }
         }
-        NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+        NOT = { current_age = age_of_feudalism }
+        NOT = { current_age = age_of_death }
+        NOT = { current_age = age_of_discovery }
     }
     keep_trigger = {
     }

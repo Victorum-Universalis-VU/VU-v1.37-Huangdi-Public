@@ -8,6 +8,16 @@ technology_group = aboriginal_tech
 capital = 6207
 
 #History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Native Council"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}
+
 1444.1.1 = {
 	monarch = {
 		name = "Native Council"

@@ -3355,6 +3355,12 @@ country_decisions = {
             NOT = {
                 tag = MOR
             }
+            NOT = { #VU: the Almohads and Almoravids are already their own powers
+                tag = AMD
+            }
+            NOT = {
+                tag = ALM
+            }
             NOT = {
                 tag = TUN
             }
@@ -10830,6 +10836,9 @@ country_decisions = {
             NOT = {
                 has_reform = celestial_empire
             }
+            NOT = { #VU: the Ayyubids are already their own power
+                tag = AYY
+            }
             NOT = {
                 tag = HLR
             }
@@ -10978,6 +10987,9 @@ country_decisions = {
             #was_never_end_game_tag_trigger = yes
             NOT = {
                 tag = MAM
+            }
+            NOT = { #VU: the Ayyubids are already their own power
+                tag = AYY
             }
             NOT = {
                 tag = HLR
@@ -15339,6 +15351,9 @@ country_decisions = {
                     has_dlc = "King of Kings"
                 }
                 has_country_flag = turkoman_can_form_persia
+            }
+            NOT = { #VU: Khwarezm is already its own power
+                tag = K4W
             }
             NOT = {
                 tag = MUG

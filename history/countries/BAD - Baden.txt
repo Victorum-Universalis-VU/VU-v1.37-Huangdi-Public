@@ -9,6 +9,20 @@ technology_group = german_tech_group
 unit_type = western
 capital = 74 #Baden
 
+1215.5.3 = {
+	# Hermann V, Margrave of Baden (r. 1190-1243).
+	monarch = {
+		name = "Hermann"
+		monarch_name = "Hermann V"
+		dynasty = "von Baden"
+		birth_date = 1180.1.1
+		death_date = 1243.1.16
+		adm = 4
+		dip = 4
+		mil = 3
+	}
+}
+
 1431.5.6 = {
 	monarch = {
 		name = "Jakob I"

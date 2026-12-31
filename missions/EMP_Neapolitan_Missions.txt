@@ -794,7 +794,9 @@ emp_naples_5 = {
 		icon = rein_in_the_nobles
 		required_missions = { emp_nap_develop_naples }
 		trigger = {
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			NOT = { current_age = age_of_reformation }
 			crown_land_share = 70
 			NOT = {

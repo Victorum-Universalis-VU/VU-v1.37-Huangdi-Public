@@ -131,7 +131,11 @@ country_decisions = {
 			}
 			NOT = { has_global_flag = TUN_oran_fatwa_issued }
 			OR = {
-				NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+				NOT = {
+					current_age = age_of_feudalism
+					current_age = age_of_death
+					current_age = age_of_discovery
+				}
 				upper_andalucia_area = {
 					type = all
 					owner = { religion_group = christian }
@@ -180,7 +184,11 @@ country_decisions = {
 				NOT = {
 					AND = {
 						OR = {
-							NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+							NOT = {
+								current_age = age_of_feudalism
+								current_age = age_of_death
+								current_age = age_of_discovery
+							}
 							upper_andalucia_area = {
 								type = all
 								owner = { religion_group = christian }

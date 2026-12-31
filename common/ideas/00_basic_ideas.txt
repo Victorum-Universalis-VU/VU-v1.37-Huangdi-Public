@@ -1299,7 +1299,10 @@ infrastructure_ideas = {
 		modifier = {
 			factor = 0.8
 			NOT = {
-				manufactories = 5
+				num_of_owned_provinces_with = {
+					value = 5
+					has_manufactory_trigger = yes
+				}
 			}
 		}
 		modifier = {

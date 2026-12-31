@@ -10,6 +10,20 @@ religion = catholic
 capital = 57 # Brunswick
 
 #History by DM
+1215.5.3 = {
+	# Otto IV. Beaten at Bouvines in 1214, the emperor withdrew to his family lands at Brunswick.
+	monarch = {
+		name = "Otto"
+		monarch_name = "Otto IV"
+		dynasty = "von Welf"
+		birth_date = 1175.1.1
+		death_date = 1218.5.19
+		adm = 2
+		dip = 2
+		mil = 4
+	}
+}
+
 1373.1.1 = {
 	monarch = {
 		name = "Heinrich der Milde"

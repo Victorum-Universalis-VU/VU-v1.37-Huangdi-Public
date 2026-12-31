@@ -15,6 +15,16 @@ fixed_capital = 7075
 
 
 #History, currently empty.
+1215.5.3 = {
+	monarch = {
+		name = "Podesta"
+		adm = 2
+		dip = 2
+		mil = 2
+		regent = yes
+	}
+}
+
 1291.5.20 = {
 	add_country_modifier = {
 		name = vu_ghibelline_nation

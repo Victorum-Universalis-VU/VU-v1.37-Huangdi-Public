@@ -6,3 +6,24 @@ religion = buddhism
 technology_group = chinese
 capital = 661	# Dali
 
+1215.5.3 = {
+	# Duan Zhixiang, king of Dali (r. 1205-1238).
+	monarch = {
+		name = "Zhixiang"
+		dynasty = "Duan"
+		death_date = 1238.1.1
+		adm = 4
+		dip = 3
+		mil = 2
+	}
+	heir = {
+		name = "Xiangxing"
+		dynasty = "Duan"
+		death_date = 1251.1.1
+		claim = 95
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}
+

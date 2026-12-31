@@ -11,6 +11,20 @@ capital = 53 # Lüneburg
 fixed_capital = 53 # Cannot move capital away from this province & no power cost to move to it
 
 #History by DM
+1215.5.3 = {
+	# Otto the Child, heir of William of Winchester (d. 1213) at Lüneburg.
+	monarch = {
+		name = "Otto"
+		monarch_name = "Otto I"
+		dynasty = "von Welf"
+		birth_date = 1204.1.1
+		death_date = 1252.6.9
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1373.1.1 = {
 	monarch = {
 		name = "Bernhard I"

@@ -10,3 +10,30 @@ technology_group = russian_tech_group
 unit_type = eastern
 capital = 293	# Smolensk
 fixed_capital = 293 # Cannot move capital away from this province & no power cost to move to it
+
+1215.5.3 = {
+	# Vladimir Rurikovich, Prince of Smolensk (r. 1213-1219), later Grand Prince of Kiev.
+	monarch = {
+		name = "Vladimir"
+		monarch_name = "Vladimir III"
+		dynasty = "Rurikovich"
+		birth_date = 1187.1.1
+		death_date = 1239.3.3
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1440.1.1 = {
+	# Andrey Sakovich, Lithuanian governor of Smolensk in the 1440s.
+	monarch = {
+		name = "Andrey"
+		dynasty = "Sakovich"
+		death_date = 1465.1.1
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+

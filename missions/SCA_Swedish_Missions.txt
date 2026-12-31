@@ -2637,7 +2637,11 @@ swe_internal_slot = {
 			stability = 2
 			is_subject = no
 			OR = {
-				NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+				NOT = {
+					current_age = age_of_feudalism
+					current_age = age_of_death
+					current_age = age_of_discovery
+				}
 				AND = {
 					adm = 5
 					dip = 5
@@ -3155,11 +3159,15 @@ swe_religion_start_mission_slot = {
 					AND = {
 						religion_group = christian
 						NOT = { religion = catholic }
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 					AND = {
 						has_idea_group = humanist_ideas
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 				}
 			}
@@ -3177,11 +3185,15 @@ swe_religion_start_mission_slot = {
 					AND = {
 						religion_group = christian
 						NOT = { religion = catholic }
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 					AND = {
 						has_idea_group = humanist_ideas
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 				}
 			}
@@ -3194,11 +3206,15 @@ swe_religion_start_mission_slot = {
 					AND = {
 						religion_group = christian
 						NOT = { religion = catholic }
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 					AND = {
 						has_idea_group = humanist_ideas
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 				}
 			}
@@ -3730,7 +3746,9 @@ swe_religion_mission_slot = {
 						tooltip = swe_catholic_triggers_tt
 						always = no
 					}
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 					NOT = { current_age = age_of_reformation }
 					if = {
 						limit = {
@@ -3764,7 +3782,9 @@ swe_religion_mission_slot = {
 						tooltip = swe_reformation_triggers_tt
 						always = no
 					}
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 					NOT = { current_age = age_of_reformation }
 					if = {
 						limit = {
@@ -4079,7 +4099,9 @@ swe_catholic_mission_slot = {
 		trigger = {
 			not_in_mission_preview_mode = { key = SWE }
 			religion = catholic
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			NOT = { current_age = age_of_reformation }
 			if = {
 				limit = {
@@ -4370,7 +4392,9 @@ swe_protestant_mission_slot = {
 			not_in_mission_preview_mode = { key = SWE }
 			religion_group = christian
 			NOT = { religion = catholic }
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			NOT = { current_age = age_of_reformation }
 			if = {
 				limit = {

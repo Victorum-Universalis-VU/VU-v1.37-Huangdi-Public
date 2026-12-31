@@ -985,7 +985,9 @@ liv_lva_colonize_new_world_mission_slot = {
 		}
 		trigger = {
 			not_in_mission_preview_mode = { key = LIV }
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			custom_trigger_tooltip = {
 				tooltip = nor_dominate_new_world_tt
 				NOT = {
@@ -2589,7 +2591,9 @@ liv_purge_reformation_mission_slot = {
 		trigger = {
 			not_in_mission_preview_mode = { key = LIV }
 			religion = catholic
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			OR = {
 				NOT = { current_age = age_of_reformation }
 				custom_trigger_tooltip = {
@@ -3863,7 +3867,9 @@ liv_dummy_mission_slot_2 = {
 						always = no
 					}
 					religion = catholic
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 					OR = {
 						NOT = { current_age = age_of_reformation }
 						custom_trigger_tooltip = {

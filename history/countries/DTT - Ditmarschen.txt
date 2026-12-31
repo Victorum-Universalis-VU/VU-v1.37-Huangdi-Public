@@ -10,6 +10,16 @@ primary_culture = lower_saxon
 add_accepted_culture = ger_north_frisian
 capital = 4141 #Ditmarschen
 
+1215.5.3 = {
+	monarch = {
+		name = "Landesversammlung"
+		adm = 2
+		dip = 2
+		mil = 2
+		regent = yes
+	}
+}
+
 1444.1.1 = {
 	monarch = {
 		name = "Achtundvierziger"

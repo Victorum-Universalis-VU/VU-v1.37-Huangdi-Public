@@ -12,6 +12,16 @@ capital = 116 # Firenze
 add_army_professionalism = 0.05
 
 #History by DM
+1215.5.3 = {
+	monarch = {
+		name = "Podesta"
+		adm = 2
+		dip = 2
+		mil = 2
+		regent = yes
+	}
+}
+
 1421.1.1 = {
 	monarch = {
 		name = "Giovanni"

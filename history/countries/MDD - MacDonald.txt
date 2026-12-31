@@ -15,6 +15,17 @@ historical_friend = CM1
 historical_friend = MCN
 capital = 3283 #Islay
 
+1215.5.3 = {
+	# Donald, son of Ranald and grandson of Somerled, from whom Clan Donald takes its name.
+	monarch = {
+		name = "Donald"
+		dynasty = "MacDonald"
+		adm = 3
+		dip = 2
+		mil = 4
+	}
+}
+
 1423.1.1 = {
 	monarch = {
 		name = "Alexander"

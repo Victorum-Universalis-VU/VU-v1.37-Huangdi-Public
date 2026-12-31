@@ -93,3 +93,7 @@
  desc_vu_eng_med_model_parliament: "What touches all is approved by all."
  vu_eng_med_wool_staple: "The Wool Staple"
  desc_vu_eng_med_wool_staple: "All English wool for export passes through the staple."
+ vu_eng_hundred_years_war_maine_tt: "The §Ydispute over Maine§! has been resolved peacefully or through war"
+ vu_eng_hundred_years_war_lost_tt: "§Y[Root.GetName]§! and its non-tributary subjects own fewer than §Y5§! provinces in the region §YFrance§!"
+ vu_eng_hundred_years_war_won_tt: "§YFrance§! is a subject of §Y[Root.GetName]§!, or no longer exists and §Y[183.GetName]§! is owned by §Y[Root.GetName]§! or its non-tributary subjects"
+ vu_eng_hundred_years_war_age_tt: "The §YAge of Discovery§! has ended"

@@ -312,7 +312,9 @@ teu_danzig_and_poland_mission_slot = {
 					NOT = { has_estate_privilege = estate_burghers_prussian_confederation }
 				}
 				AND = {
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 					NOT = { has_disaster = prussian_confederation_disaster }
 				}
 				custom_trigger_tooltip = {
@@ -901,7 +903,11 @@ teu_pru_dummy_hre_mission_slot_1 = {
 								hre_size = 1
 							}
 							OR = {
-								NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+								NOT = {
+									current_age = age_of_feudalism
+									current_age = age_of_death
+									current_age = age_of_discovery
+								}
 								NOT = {
 									any_known_country = {
 										is_part_of_hre = yes
@@ -2196,7 +2202,11 @@ teu_pru_diplomatic_hre_mission_slot = {
 					hre_size = 1
 				}
 				OR = {
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = {
+						current_age = age_of_feudalism
+						current_age = age_of_death
+						current_age = age_of_discovery
+					}
 					NOT = {
 						any_known_country = {
 							is_part_of_hre = yes
@@ -5812,7 +5822,9 @@ teu_crusader_development_mission_slot = {
 			not_in_mission_preview_mode = { key = TEU }
 			religion = catholic
 			religious_unity = 0.9
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			NOT = {
 				any_owned_province = {
 					OR = {
@@ -5858,7 +5870,9 @@ teu_crusader_development_mission_slot = {
 		trigger = {
 			not_in_mission_preview_mode = { key = TEU }
 			religion = catholic
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			OR = {
 				NOT = { current_age = age_of_reformation }
 				custom_trigger_tooltip = {
@@ -7792,7 +7806,9 @@ teu_dummy_mission_slot_5 = {
 					}
 					religion = catholic
 					religious_unity = 0.9
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 					NOT = {
 						any_owned_province = {
 							OR = {
@@ -7852,7 +7868,9 @@ teu_dummy_mission_slot_5 = {
 						always = no
 					}
 					religion = catholic
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 					OR = {
 						NOT = { current_age = age_of_reformation }
 						custom_trigger_tooltip = {

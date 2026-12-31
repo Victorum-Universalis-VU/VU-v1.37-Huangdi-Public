@@ -101,7 +101,11 @@ kongo_fetishist_missions_slot = {
 			not_in_mission_preview_mode = { key = KON }
 			religion_group = african_pagan
 			OR = {
-				NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+				NOT = {
+					current_age = age_of_feudalism
+					current_age = age_of_death
+					current_age = age_of_discovery
+				}
 				custom_trigger_tooltip = {
 					tooltip = kon_convert_west_africa_ct
 					has_country_flag = kon_picked_oppose_europeans

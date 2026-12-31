@@ -10,6 +10,19 @@ unit_type = western
 capital = 8484 #Sponheim
 
 #History by DM
+1215.5.3 = {
+	# Gottfried III, Count of Sponheim (r. 1195-1218).
+	monarch = {
+		name = "Gottfried"
+		monarch_name = "Gottfried III"
+		dynasty = "von Sponheim"
+		death_date = 1218.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1417.11.19 = {
 	monarch = {
 		name = "John II"

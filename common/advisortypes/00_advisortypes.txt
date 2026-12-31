@@ -4345,7 +4345,13 @@ navigator = {
         modifier = {
             factor = 0.5
             NOT = {
-                current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+            	current_age = age_of_feudalism
+            }
+            NOT = {
+            	current_age = age_of_death
+            }
+            NOT = {
+            	current_age = age_of_discovery
             }
         }
     }
@@ -4354,7 +4360,13 @@ navigator = {
         modifier = {
             factor = 0.5
             NOT = {
-                current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+            	current_age = age_of_feudalism
+            }
+            NOT = {
+            	current_age = age_of_death
+            }
+            NOT = {
+            	current_age = age_of_discovery
             }
         }
         modifier = {

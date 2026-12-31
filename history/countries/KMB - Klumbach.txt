@@ -9,6 +9,20 @@ technology_group = german_tech_group
 unit_type = western
 capital = 7654 #Klumbach
 
+1215.5.3 = {
+	# Otto I, Duke of Merania (r. 1204-1234), who held Kulmbach.
+	monarch = {
+		name = "Otto"
+		monarch_name = "Otto I"
+		dynasty = "von Andechs"
+		birth_date = 1180.1.1
+		death_date = 1234.5.7
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+}
+
 1406.1.1 = {
 	monarch = {
 		name = "John" #The Alchemist

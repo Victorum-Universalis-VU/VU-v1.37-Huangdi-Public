@@ -1061,7 +1061,9 @@ dan_norway_holstein_mission_slot = {
 					}
 				}
 				AND = {
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 					NOT = { current_age = age_of_reformation }
 					NOR = { is_subject_of = ROOT }
 				}
@@ -1149,7 +1151,9 @@ dan_norway_holstein_mission_slot = {
 						}
 					}
 					AND = {
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 						NOT = { current_age = age_of_reformation }
 						SWE = { is_subject_of = ROOT }
 						NOR = { is_subject_of = ROOT }
@@ -1622,7 +1626,9 @@ dan_sweden_and_great_power_mission_slot = {
 					}
 				}
 				AND = {
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 					NOT = { current_age = age_of_reformation }
 					SWE = { is_subject_of = ROOT }
 				}
@@ -1656,7 +1662,11 @@ dan_sweden_and_great_power_mission_slot = {
 					OR = {
 						has_country_flag = got_no_swedish_disloayalty_to_gotland
 						has_country_flag = dan_handled_swedish_nobility_issue
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = {
+							current_age = age_of_feudalism
+							current_age = age_of_death
+							current_age = age_of_discovery
+						}
 					}
 				}
 				SWE = {
@@ -2434,11 +2444,15 @@ dan_religion_start_mission_slot = {
 					AND = {
 						religion_group = christian
 						NOT = { religion = catholic }
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 					AND = {
 						has_idea_group = humanist_ideas
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 				}
 			}
@@ -2455,11 +2469,15 @@ dan_religion_start_mission_slot = {
 					AND = {
 						religion_group = christian
 						NOT = { religion = catholic }
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 					AND = {
 						has_idea_group = humanist_ideas
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 				}
 			}
@@ -2472,11 +2490,15 @@ dan_religion_start_mission_slot = {
 					AND = {
 						religion_group = christian
 						NOT = { religion = catholic }
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 					AND = {
 						has_idea_group = humanist_ideas
-						NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+						NOT = { current_age = age_of_feudalism }
+						NOT = { current_age = age_of_death }
+						NOT = { current_age = age_of_discovery }
 					}
 				}
 			}

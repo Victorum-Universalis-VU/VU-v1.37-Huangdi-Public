@@ -17,6 +17,18 @@ capital = 9902
 		mil = 3
 	}
 }
+1440.1.1 = {
+	# Prajat Sen of Suket. Sources date his start to 1425 or 1440.
+	monarch = {
+		name = "Prajat Sen"
+		dynasty = "Sen"
+		death_date = 1470.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
 1444.11.11 = { # VU 2026-12: back to the 1444 setup
 	primary_culture = cameali
 }

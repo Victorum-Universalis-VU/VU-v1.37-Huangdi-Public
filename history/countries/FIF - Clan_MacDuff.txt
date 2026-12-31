@@ -29,9 +29,25 @@ capital = 8150 #Fifeshire
 		monarch_name = "Malcolm II"
 		dynasty = "MacDuff"
 		birth_date = 1195.1.1
+		death_date = 1266.1.1
 		claim = 100
 		adm = 3
 		dip = 3
 		mil = 3
 	}
 }
+
+1437.3.26 = {
+	# Fife was forfeited to the crown in 1425.
+	monarch = {
+		name = "James"
+		monarch_name = "James II"
+		dynasty = "Stuart"
+		birth_date = 1430.10.16
+		death_date = 1460.8.3
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}
+

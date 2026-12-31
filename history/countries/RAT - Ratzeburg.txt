@@ -9,6 +9,16 @@ technology_group = german_tech_group
 unit_type = western
 capital = 7617 #Ratzeburg
 
+1215.5.3 = {
+	# Philipp, Bishop of Ratzeburg (r. 1204-1215).
+	monarch = {
+		name = "Philipp"
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+}
+
 1444.1.1 = {
 	monarch = {
 		name = "Außerhalb des Büros"

@@ -23,6 +23,18 @@ change_estate_land_share = {
 }
 
 #Archbishops
+1215.5.3 = {
+	# Albert, Bishop of Riga (r. 1199-1229). Founded the city and led the Livonian Crusade.
+	monarch = {
+		name = "Albert"
+		dynasty = "von Buxhoeveden"
+		death_date = 1229.1.17
+		adm = 5
+		dip = 5
+		mil = 4
+	}
+}
+
 1393.1.1 = {
 	monarch = {
 		name = "Johann V"

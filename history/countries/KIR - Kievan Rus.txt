@@ -9,3 +9,17 @@ religion = orthodox
 primary_culture = ruthenian
 capital = 280	# Kiev
 fixed_capital = 280 # Cannot move capital away from this province & no power cost to move to it
+
+1215.5.3 = {
+	# Mstislav Romanovich the Old, Grand Prince of Kiev (r. 1212/14-1223). Killed after the battle of the Kalka.
+	monarch = {
+		name = "Mstislav"
+		monarch_name = "Mstislav III"
+		dynasty = "Rurikovich"
+		death_date = 1223.5.31
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}
+

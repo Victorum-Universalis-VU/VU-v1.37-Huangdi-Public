@@ -11,6 +11,19 @@ capital = 3198
 fixed_capital = 3198
 
 #History by DM
+1215.5.3 = {
+	# Simon III, Count of Saarbrücken (r. 1207-1245).
+	monarch = {
+		name = "Simon"
+		monarch_name = "Simon III"
+		dynasty = "von Saarbrücken"
+		death_date = 1245.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1429.1.1 = {
 	monarch = {
 		name = "Johann II"

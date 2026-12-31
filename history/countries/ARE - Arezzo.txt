@@ -10,3 +10,14 @@ technology_group = italian_tech_group
 unit_type = western
 capital = 2978 # Arezzo
 fixed_capital = 2978 # Arezzo
+
+1215.5.3 = {
+	monarch = {
+		name = "Podesta"
+		adm = 2
+		dip = 2
+		mil = 2
+		regent = yes
+	}
+}
+

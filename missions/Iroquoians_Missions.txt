@@ -200,7 +200,13 @@ iroquoians_1 = {
 		position = 4
 		trigger = {
 			NOT = {
-				current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+				current_age = age_of_feudalism
+			}
+			NOT = {
+				current_age = age_of_death
+			}
+			NOT = {
+				current_age = age_of_discovery
 			}
 			total_development = 100
 			custom_trigger_tooltip = {

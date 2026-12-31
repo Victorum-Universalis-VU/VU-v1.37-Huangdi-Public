@@ -24,6 +24,18 @@ change_estate_land_share = {
 }
 
 #Kings of Mali
+1215.5.3 = {
+	# Naré Maghann Konaté, father of Sundiata Keita. From oral tradition; dates are approximate.
+	monarch = {
+		name = "Naré Maghann"
+		dynasty = "Keita"
+		death_date = 1218.1.1
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
 1390.1.1 = {
 	discover_province = 2474
 	discover_province = 2449

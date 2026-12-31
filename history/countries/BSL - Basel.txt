@@ -12,6 +12,17 @@ capital = 3055	# Basel
 fixed_capital = 3055 # Cannot move capital away from this province & no power cost to move to it
 
 #Prince-bishops of Basel
+1215.5.3 = {
+	# Walther von Rötteln, Bishop of Basel (r. 1213-1215).
+	monarch = {
+		name = "Walther"
+		dynasty = "von Rotteln"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
 1437.1.1 = {
 	monarch = {
 		name = "Friedrich zu Rhein"

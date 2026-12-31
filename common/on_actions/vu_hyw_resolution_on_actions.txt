@@ -1,0 +1,15 @@
+# VU: Remember that the Maine dispute has been settled after refusing surrender.
+# The original event requires no existing truce with France; either France backs down
+# and creates a truce, or the resulting war ends and creates one. Latch the result
+# so mission eligibility is not lost once the truce expires.
+on_monthly_pulse = {
+    if = {
+        limit = {
+            has_country_flag = vu_eng_refused_to_surrender_maine
+            NOT = { has_country_flag = vu_eng_maine_conflict_resolved }
+            NOT = { war_with = FRA }
+            truce_with = FRA
+        }
+        set_country_flag = vu_eng_maine_conflict_resolved
+    }
+}

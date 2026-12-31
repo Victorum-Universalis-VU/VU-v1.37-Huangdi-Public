@@ -11,6 +11,18 @@ historical_friend = TEU
 capital = 7830
 
 
+1215.5.3 = {
+	# Christian of Oliva, missionary and first Bishop of Prussia from about 1215.
+	monarch = {
+		name = "Christian"
+		dynasty = "von Oliva"
+		death_date = 1245.12.4
+		adm = 4
+		dip = 4
+		mil = 2
+	}
+}
+
 1291.6.1 = {
 	monarch = {
 		name = "Heidenreich" 

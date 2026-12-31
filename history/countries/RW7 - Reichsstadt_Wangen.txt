@@ -10,6 +10,16 @@ primary_culture = swiss
 capital = 4710 #Wangen im Allgäu
 fixed_capital = 8525 # Cannot move capital away from this province & no power cost to move to it
 
+1215.5.3 = {
+	monarch = {
+		name = "Stadtrat"
+		adm = 2
+		dip = 2
+		mil = 2
+		regent = yes
+	}
+}
+
 1399.1.1 = {
 	monarch = {
 		name = "Die Tagsatzung"

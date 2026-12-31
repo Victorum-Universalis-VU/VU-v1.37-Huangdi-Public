@@ -10,6 +10,18 @@ unit_type = western
 capital = 8536 #Lappersdorf
 
 #History by DM
+1215.5.3 = {
+	# Konrad IV, Bishop of Regensburg (r. 1204-1226).
+	monarch = {
+		name = "Konrad IV"
+		dynasty = "von Frontenhausen"
+		death_date = 1226.4.8
+		adm = 4
+		dip = 3
+		mil = 2
+	}
+}
+
 1444.1.1 = {
     monarch = {
         name = "Albert III"

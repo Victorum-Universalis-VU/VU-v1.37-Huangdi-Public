@@ -9,6 +9,17 @@ primary_culture = pommeranian
 religion = catholic
 capital = 48
 
+1215.5.3 = {
+	# Siegwin, Bishop of Cammin (r. 1191-1219).
+	monarch = {
+		name = "Siegwin"
+		death_date = 1219.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
 1424.1.1 = {
 	monarch = {
 		name = "Siegfried II Bock"

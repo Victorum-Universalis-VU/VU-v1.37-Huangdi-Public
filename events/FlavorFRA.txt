@@ -1974,6 +1974,7 @@ country_event = {
 			}
 		}
 		custom_tooltip = flavor_fra.6.a.tt
+		set_country_flag = vu_eng_refused_to_surrender_maine #VU 2026-12-27: completes The Hundred Years' War mission in games started before 1444
 		FRA = {
 			country_event = {
 				id = flavor_fra.7

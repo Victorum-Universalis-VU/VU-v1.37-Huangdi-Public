@@ -22,3 +22,29 @@ fixed_capital = 181 # Cannot move capital away from this province & no power cos
         mil = 3 #His family lineage was deeply connected to the Crusader States.
     }
 }
+
+1415.10.25 = {
+	# Charles I, Count of Nevers and Rethel (r. 1415-1464).
+	monarch = {
+		name = "Charles"
+		monarch_name = "Charles I"
+		dynasty = "de Valois-Bourgogne"
+		birth_date = 1414.1.1
+		death_date = 1464.5.25
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+	heir = {
+		name = "Jean"
+		monarch_name = "Jean II"
+		dynasty = "de Valois-Bourgogne"
+		birth_date = 1415.10.25
+		death_date = 1491.9.25
+		claim = 95
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+}
+

@@ -14,6 +14,18 @@ historical_friend = CBE
 capital = 3240 #Lanarkshire
 
 #History by DM 
+1215.5.3 = {
+	# Archibald I, Lord of Douglas (r. 1213-1240).
+	monarch = {
+		name = "Archibald"
+		dynasty = "Douglas"
+		death_date = 1240.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1443.1.1 = {
 	monarch = {
 		name = "William"

@@ -12,6 +12,18 @@ unit_type = eastern
 historical_friend = SER
 
 #History by DM
+1215.5.3 = {
+	# Stephen Kulinic, Ban of Bosnia (r. 1204-1232).
+	monarch = {
+		name = "Stefan"
+		dynasty = "Kulinic"
+		death_date = 1236.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
 1377.1.1 = {
     add_government_reform = vu_eue_kingdom_reform
     government_rank = 8

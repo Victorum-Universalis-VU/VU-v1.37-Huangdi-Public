@@ -14,6 +14,16 @@ historical_friend = HSA #Lübeck
 historical_friend = BRE #Bremen
 historical_friend = RIG #Riga
 
+1215.5.3 = {
+	monarch = {
+		name = "Stadtrat"
+		adm = 2
+		dip = 2
+		mil = 2
+		regent = yes
+	}
+}
+
 1399.1.1 = {
 	monarch = {
 		name = "Stadtrat"

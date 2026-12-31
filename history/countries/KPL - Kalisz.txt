@@ -11,6 +11,20 @@ capital = 257	# Poznan
 
 
 #History by DM
+1215.5.3 = {
+	# Wladyslaw Odonic, nephew and rival of Wladyslaw III.
+	monarch = {
+		name = "Wladyslaw"
+		monarch_name = "Wladyslaw Odonic"
+		dynasty = "Piast"
+		birth_date = 1190.1.1
+		death_date = 1239.6.5
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}
+
 1373.1.1 = {
 	monarch = {
 		name = "Janusz I"

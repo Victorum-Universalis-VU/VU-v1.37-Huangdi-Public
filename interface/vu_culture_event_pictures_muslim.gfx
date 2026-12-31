@@ -1,0 +1,1015 @@
+# Turkish, Iranian, Berber, Arab and Central Asian countries that do not use muslimgfx get its event pictures too
+spriteTypes = {
+	spriteType = {
+		name = "turkishgfx_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_WIFE_VIZIER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_ARTWORK_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_BORDER_TENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_Conquest_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_HAJJ_eventPicture"
+		texturefile = "gfx/event_pictures/vu_ramadan_hajj_events/HAJJ_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_HARBOUR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_INVENTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_LIBERUM_VETO_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_LIBERUM_VETO_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_PAINTER_ARTIST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_PILGRIMAGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_PILGRIMAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_RAMADAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_RAMADAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_RELIGIOUS_WARS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_SIEGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_SPY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_STREET_SPEECH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_THEATRE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_TOURNAMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_TRADEGOODS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SAD_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkishgfx_WOUNDED_SOLDIERS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_WIFE_VIZIER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_ARTWORK_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_BORDER_TENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_Conquest_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_HAJJ_eventPicture"
+		texturefile = "gfx/event_pictures/vu_ramadan_hajj_events/HAJJ_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_HARBOUR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_INVENTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_LIBERUM_VETO_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_LIBERUM_VETO_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_PAINTER_ARTIST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_PILGRIMAGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_PILGRIMAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_RAMADAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_RAMADAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_RELIGIOUS_WARS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_SIEGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_SPY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_STREET_SPEECH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_THEATRE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_TOURNAMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_TRADEGOODS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SAD_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turkish_g_WOUNDED_SOLDIERS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_WIFE_VIZIER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_ARTWORK_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_BORDER_TENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_Conquest_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "iranian_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_HAJJ_eventPicture"
+		texturefile = "gfx/event_pictures/vu_ramadan_hajj_events/HAJJ_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_HARBOUR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_INVENTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_LIBERUM_VETO_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_LIBERUM_VETO_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "iranian_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_PAINTER_ARTIST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_PILGRIMAGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_PILGRIMAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_RAMADAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_RAMADAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_RELIGIOUS_WARS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_SIEGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_SPY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_STREET_SPEECH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_THEATRE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_TOURNAMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_TRADEGOODS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SAD_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "iranian_WOUNDED_SOLDIERS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_WIFE_VIZIER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_ARTWORK_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_BORDER_TENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_Conquest_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "berber_group_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_HAJJ_eventPicture"
+		texturefile = "gfx/event_pictures/vu_ramadan_hajj_events/HAJJ_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_HARBOUR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_INVENTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_LIBERUM_VETO_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_LIBERUM_VETO_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "berber_group_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_PAINTER_ARTIST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_PILGRIMAGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_PILGRIMAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_RAMADAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_RAMADAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_RELIGIOUS_WARS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_SIEGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_SPY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_STREET_SPEECH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_THEATRE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_TOURNAMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_TRADEGOODS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SAD_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "berber_group_WOUNDED_SOLDIERS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_WIFE_VIZIER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_ARTWORK_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_BORDER_TENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_Conquest_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_HAJJ_eventPicture"
+		texturefile = "gfx/event_pictures/vu_ramadan_hajj_events/HAJJ_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_HARBOUR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_INVENTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_LAND_MILITARY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_LIBERUM_VETO_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_LIBERUM_VETO_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_MILITARY_CAMP_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_PAINTER_ARTIST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_PILGRIMAGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_PILGRIMAGE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_PRAYING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_RAMADAN_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_RAMADAN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_REFORM_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_RELIGION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/PRAYER_IN_MOSQUE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_RELIGIOUS_CONVERSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTIC_IN_PRAYER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_RELIGIOUS_TURMOIL_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_RELIGIOUS_WARS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/QIZILBASH_CAVALRY_CHARGING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_SIEGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_SPY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_STREET_SPEECH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MYSTICS_DANCING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_THEATRE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_TOURNAMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_TRADEGOODS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SAD_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "turko_semitic_WOUNDED_SOLDIERS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_ADVISOR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_WIFE_VIZIER_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_ANGRY_MOB_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_ARTWORK_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_ASSASSINATION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_BAD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_BATTLE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_BORDER_TENSION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_BORDER_TENSION_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_CITY_DEVELOPMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_CITY_VIEW_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_CIVIL_WAR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_CONQUEST_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_CORRUPTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_COURT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_Conquest_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DISCIPLINED_SOLDIERS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_DIPLOMACY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_ECONOMY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "altaic_FORT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_GOOD_WITH_MONARCH_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_GREAT_BUILDING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/BIG_ARABIAN_CITY_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_HARBOUR_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_IMPORTANT_STATUE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TRADE_GOODS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_INVENTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MUSLIM_SCHOLAR_WRITING_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_LIBERUM_VETO_eventPicture"
+		texturefile = "gfx/event_pictures/vu_new_event_pictures/muslimgfx_LIBERUM_VETO_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_MERCHANTS_TALKING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CARAVAN_EVENT_Picture.dds"
+	}
+	spriteType = {
+		name = "altaic_REVOLUTION_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/JANISSARY_REVOLT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_SHIP_SAILING_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_SIEGE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/FORTIFIED_CITY_WITH_CARAVAN_OUTSIDE_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_SPY_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/THREE_HEIRS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_THEATRE_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_AND_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_TOURNAMENT_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MAMLUK_WARRIORS_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_TRADEGOODS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SAD_MERCHANT_eventPicture.dds"
+	}
+	spriteType = {
+		name = "altaic_WOUNDED_SOLDIERS_eventPicture"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SOUP_KITCHEN_eventPicture.dds"
+	}
+}

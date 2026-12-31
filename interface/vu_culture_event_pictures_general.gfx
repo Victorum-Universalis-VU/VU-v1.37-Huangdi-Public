@@ -74,35 +74,35 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "asiangfx_UNIVERSITY_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/UNIVERSITY_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_EXAMINATION_eventPicture.dds"
 	}
 	spriteType = {
 		name = "confucianism_UNIVERSITY_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/UNIVERSITY_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_EXAMINATION_eventPicture.dds"
 	}
 	spriteType = {
 		name = "east_asian_UNIVERSITY_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/UNIVERSITY_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_EXAMINATION_eventPicture.dds"
 	}
 	spriteType = {
 		name = "east_slavic_EXPLORERS_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/EXPLORERS_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/COSSACKS_IN_SIBERIA_eventPicture.dds"
 	}
 	spriteType = {
 		name = "east_slavic_FAMINE_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/FAMINE_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/TR_FAMINE_eventPicture.dds"
 	}
 	spriteType = {
 		name = "east_slavic_GOOD_WITH_MONARCH_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/GOOD_WITH_MONARCH_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/WESTERN_TZAR_AND_PETERSBURG_eventPicture.dds"
 	}
 	spriteType = {
 		name = "east_slavic_REFORM_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/REFORM_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/WESTERN_TZAR_AND_PETERSBURG_eventPicture.dds"
 	}
 	spriteType = {
 		name = "east_slavic_WESTERNISATION_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/WESTERNISATION_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/WESTERN_TZAR_AND_PETERSBURG_eventPicture.dds"
 	}
 	spriteType = {
 		name = "indiangfx_ACCUSATION_eventPicture"
@@ -174,7 +174,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "indiangfx_DEBATE_REPUBLICAN_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/DEBATE_REPUBLICAN_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/7_Vaisya_Estate_eventPicture.dds"
 	}
 	spriteType = {
 		name = "indiangfx_DIPLOMACY_eventPicture"
@@ -290,7 +290,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "muslimgfx_ADVISOR_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/ADVISOR_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SULTAN_WIFE_VIZIER_eventPicture.dds"
 	}
 	spriteType = {
 		name = "muslimgfx_BANKRUPTCY_eventPicture"
@@ -358,7 +358,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "muslimgfx_HARBOUR_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/HARBOUR_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
 	}
 	spriteType = {
 		name = "muslimgfx_HORDE_ON_HORSEBACK_eventPicture"
@@ -386,7 +386,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "muslimgfx_SHIP_SAILING_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/SHIP_SAILING_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/DHOW_AT_SEA_eventPicture.dds"
 	}
 	spriteType = {
 		name = "muslimgfx_UNIVERSITY_eventPicture"
@@ -614,7 +614,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "shinto_UNIVERSITY_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/UNIVERSITY_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/IMPERIAL_EXAMINATION_eventPicture.dds"
 	}
 	spriteType = {
 		name = "southamericagfx_ADVISOR_eventPicture"
@@ -626,7 +626,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "southamericagfx_BAD_WITH_MONARCH_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/BAD_WITH_MONARCH_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/END_OF_TIME_eventPicture.dds"
 	}
 	spriteType = {
 		name = "southamericagfx_BATTLE_eventPicture"
@@ -646,7 +646,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "southamericagfx_EXPLORERS_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/EXPLORERS_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/CONQUISTADORS_eventPicture.dds"
 	}
 	spriteType = {
 		name = "southamericagfx_FAMINE_eventPicture"
@@ -654,7 +654,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "southamericagfx_GREAT_BUILDING_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/GREAT_BUILDING_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/AZTEC_PYRAMID_eventPicture.dds"
 	}
 	spriteType = {
 		name = "southamericagfx_LAND_MILITARY_eventPicture"
@@ -678,7 +678,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "southamericagfx_PLAGUE_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/PLAGUE_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/SMALLPOX_eventPicture.dds"
 	}
 	spriteType = {
 		name = "southamericagfx_REFORM_eventPicture"
@@ -686,7 +686,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "southamericagfx_RELIGION_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGION_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/INCAN_GODS_eventPicture.dds"
 	}
 	spriteType = {
 		name = "southamericagfx_RELIGIOUS_CONVERSION_eventPicture"
@@ -694,7 +694,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "southamericagfx_RELIGIOUS_TURMOIL_eventPicture"
-		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/RELIGIOUS_TURMOIL_eventPicture.dds"
+		texturefile = "gfx/event_pictures/vu_repainted_event_pictures/MESOAMERICAN_GODS_eventPicture.dds"
 	}
 	spriteType = {
 		name = "southamericagfx_REVOLUTION_eventPicture"

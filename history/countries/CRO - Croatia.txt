@@ -13,6 +13,28 @@ historical_friend = RAG
 historical_rival = VEN
 
 
+1215.5.3 = {
+	# Ivan, ban of Slavonia in 1215. No ban of coastal Croatia is recorded for this year.
+	monarch = {
+		name = "Ivan"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1438.1.1 = {
+	# Petar Talovac, Ban of Croatia (r. 1438-1453).
+	monarch = {
+		name = "Petar"
+		dynasty = "Talovac"
+		death_date = 1453.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1446.1.1 = {
 	monarch = {
 		name = "John"

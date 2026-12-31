@@ -9,6 +9,18 @@ technology_group = german_tech_group
 unit_type = western
 capital = 8467 #Speyer
 
+1215.5.3 = {
+	# Konrad III, Bishop of Speyer (r. 1200-1224) and imperial chancellor.
+	monarch = {
+		name = "Konrad III"
+		dynasty = "von Scharfenberg"
+		death_date = 1224.3.24
+		adm = 5
+		dip = 5
+		mil = 2
+	}
+}
+
 1431.1.1 = {
 	monarch = {
 		name = "Anton von Rotenhan"

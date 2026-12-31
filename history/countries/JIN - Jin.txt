@@ -6,3 +6,29 @@ technology_group = chinese
 religion = confucianism
 primary_culture = jin
 capital = 688 #Kaifeng (Bianjing) - Jin capital from 1214
+
+1215.5.3 = {
+	# Emperor Xuanzong of Jin (r. 1213-1224). Moved the capital to Kaifeng in 1214; Zhongdu fell to the Mongols in 1215.
+	monarch = {
+		name = "Xun"
+		monarch_name = "Xuanzong"
+		dynasty = "Wanyan"
+		birth_date = 1163.4.18
+		death_date = 1224.1.14
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+	heir = {
+		name = "Shouxu"
+		monarch_name = "Aizong"
+		dynasty = "Wanyan"
+		birth_date = 1198.9.25
+		death_date = 1234.2.9
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+

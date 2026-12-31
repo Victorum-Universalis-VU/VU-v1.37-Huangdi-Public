@@ -173,7 +173,9 @@ TEU_Missions_1 = {
 					NOT = { has_estate_privilege = estate_burghers_prussian_confederation }
 				}
 				AND = {
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 					NOT = { has_disaster = prussian_confederation_disaster }
 				}
 				custom_trigger_tooltip = {

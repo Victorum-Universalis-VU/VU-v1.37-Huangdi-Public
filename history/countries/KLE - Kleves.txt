@@ -11,6 +11,20 @@ unit_type = western
 capital = 2975	# Cleves
 
 #History by DM
+1215.5.3 = {
+	# Dietrich, Count of Cleves (r. 1201-1260).
+	monarch = {
+		name = "Dietrich"
+		monarch_name = "Dietrich V"
+		dynasty = "von Kleve"
+		birth_date = 1185.1.1
+		death_date = 1260.1.1
+		adm = 4
+		dip = 3
+		mil = 3
+	}
+}
+
 1393.1.1 = {
 	monarch = {
 		name = "Dietrich IX"

@@ -10,6 +10,31 @@ primary_culture = polish
 capital = 257	# Warsaw
 
 #History by DM
+1215.5.3 = {
+	# Konrad I, Duke of Mazovia and Kuyavia. He invited the Teutonic Order to Poland in 1226.
+	monarch = {
+		name = "Konrad"
+		monarch_name = "Konrad I"
+		dynasty = "Piast"
+		birth_date = 1187.1.1
+		death_date = 1247.8.31
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+	heir = {
+		name = "Boleslaw"
+		monarch_name = "Boleslaw I"
+		dynasty = "Piast"
+		birth_date = 1208.1.1
+		death_date = 1248.1.1
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
 1373.1.1 = {
     monarch = {
         name = "Janusz I"

@@ -2136,7 +2136,9 @@ merc_gascon_musket_company = {
     trigger = {
 		is_allowed_to_recruit_mercenaries = yes
 		capital_scope = { superregion = europe_superregion }
-		NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+		NOT = { current_age = age_of_feudalism }
+		NOT = { current_age = age_of_death }
+		NOT = { current_age = age_of_discovery }
 	}
 	modifier = {
         infantry_fire = 0.5
@@ -2152,7 +2154,9 @@ merc_tyrolean_guard = {
 		OR = {
 			AND = {
 				capital_scope = { region = south_german_region }
-				NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+				NOT = { current_age = age_of_feudalism }
+				NOT = { current_age = age_of_death }
+				NOT = { current_age = age_of_discovery }
 			}
 			has_unlocked_merc_company = {
 				merc_company = merc_tyrolean_guard

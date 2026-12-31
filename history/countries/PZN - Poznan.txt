@@ -9,6 +9,20 @@ technology_group = polish_tech_group
 capital = 42 # Krakow
 
 #History by DM
+1215.5.3 = {
+	# Wladyslaw III Spindleshanks, Duke of Greater Poland (r. 1202-1229).
+	monarch = {
+		name = "Wladyslaw"
+		monarch_name = "Wladyslaw III Laskonogi"
+		dynasty = "Piast"
+		birth_date = 1161.1.1
+		death_date = 1231.11.3
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}
+
 1444.11.11 = {
 	monarch = {
 		name = "Bezkrólewie"

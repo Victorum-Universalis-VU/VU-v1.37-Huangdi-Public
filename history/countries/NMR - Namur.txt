@@ -34,3 +34,31 @@ fixed_capital = 8508 # Cannot move capital away from this province & no power co
         mil = 4
     }
 }
+
+1429.3.1 = {
+	# Philip the Good of Burgundy. He bought Namur in 1421 and inherited it in 1429.
+	monarch = {
+		name = "Philippe"
+		monarch_name = "Philippe III"
+		dynasty = "de Valois-Bourgogne"
+		birth_date = 1396.7.31
+		death_date = 1467.6.15
+		adm = 5
+		dip = 5
+		mil = 4
+	}
+}
+
+1433.11.10 = {
+	heir = {
+		name = "Charles"
+		dynasty = "de Valois-Bourgogne"
+		birth_date = 1433.11.10
+		death_date = 1477.1.5
+		claim = 95
+		adm = 3
+		dip = 1
+		mil = 4
+	}
+}
+

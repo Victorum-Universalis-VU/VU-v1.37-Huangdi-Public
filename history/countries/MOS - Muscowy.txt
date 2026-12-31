@@ -14,6 +14,30 @@ historical_rival = NOV
 historical_rival = POL
 national_focus = ADM
 
+1215.5.3 = {
+	# Yuri Vsevolodovich, Grand Prince of Vladimir (r. 1212-1216, 1218-1238). Moscow was his from 1213.
+	monarch = {
+		name = "Yuri"
+		monarch_name = "Yuri II"
+		dynasty = "Rurikovich"
+		birth_date = 1188.11.26
+		death_date = 1238.3.4
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+	heir = {
+		name = "Vsevolod"
+		dynasty = "Rurikovich"
+		birth_date = 1212.10.23
+		death_date = 1238.2.7
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
 1389.5.19 = {
 	monarch = {
 		name = "Vasiliy I"

@@ -10,6 +10,31 @@ religion = catholic
 capital = 263	# Ratibor
 
 #History by DM
+1215.5.3 = {
+	# Henry I the Bearded, Duke of Silesia (r. 1201-1238).
+	monarch = {
+		name = "Henryk"
+		monarch_name = "Henryk I Brodaty"
+		dynasty = "Piast"
+		birth_date = 1165.1.1
+		death_date = 1238.3.19
+		adm = 5
+		dip = 4
+		mil = 4
+	}
+	heir = {
+		name = "Henryk"
+		monarch_name = "Henryk II Pobozny"
+		dynasty = "Piast"
+		birth_date = 1196.1.1
+		death_date = 1241.4.9
+		claim = 95
+		adm = 3
+		dip = 4
+		mil = 4
+	}
+}
+
 1399.7.12 = {
     monarch = {
         name = "Henryk IX"

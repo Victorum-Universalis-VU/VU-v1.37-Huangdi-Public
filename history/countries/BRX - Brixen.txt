@@ -45,6 +45,18 @@ historical_friend = TNT
 historical_friend = VOR
 
 #History by DM
+1215.5.3 = {
+	# Konrad von Rodank, Bishop of Brixen (r. 1200-1216).
+	monarch = {
+		name = "Konrad"
+		dynasty = "von Rodank"
+		death_date = 1216.10.14
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
 1444.1.1 = { #c. 1444
 	monarch = {
 		name = "Johann"

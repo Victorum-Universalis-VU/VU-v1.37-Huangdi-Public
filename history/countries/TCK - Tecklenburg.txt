@@ -10,6 +10,20 @@ technology_group = german_tech_group
 unit_type = western
 capital = 7508 #Tecklenburg
 
+1215.5.3 = {
+	# Otto I, Count of Tecklenburg (r. 1202-1262).
+	monarch = {
+		name = "Otto"
+		monarch_name = "Otto I"
+		dynasty = "von Tecklenburg"
+		birth_date = 1185.1.1
+		death_date = 1262.1.1
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}
+
 1444.1.1 = {
 	monarch = {
 		name = "Otto VII" 

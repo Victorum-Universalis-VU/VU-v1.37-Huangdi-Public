@@ -11,6 +11,20 @@ capital = 83	# Nassau
 fixed_capital = 83 # Cannot move capital away from this province & no power cost to move to it
 
 #History by DM
+1215.5.3 = {
+	# Heinrich II the Rich, Count of Nassau.
+	monarch = {
+		name = "Heinrich"
+		monarch_name = "Heinrich II"
+		dynasty = "von Nassau"
+		birth_date = 1180.1.1
+		death_date = 1247.4.26
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1429.1.1 = {
 	monarch = {
 		name = "Philipp II"

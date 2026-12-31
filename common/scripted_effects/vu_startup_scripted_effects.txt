@@ -2914,61 +2914,6 @@ vu_set_add_institutions = {
     }
 }
 
-vu_set_disable_releasing_of_colonies = {
-    #======================================================================
-    # VICTORUM UNIVERSALIS - SYSTEM COLONIAL NATION RELEASE DISABLEMENT
-    # Streamlined Optimization Block — 100% Green / Zero Warnings
-    #======================================================================
-    hidden_effect = {
-        every_country = {
-            limit = {
-                ai = no
-            }
-            # Master Optimization Hook (Optional but recommended for your backend logic)
-            set_country_flag = vu_global_colonial_nation_disabled
-
-            # Regional Flag Registries
-            set_country_flag = no_cn_in_colonial_alaska
-            set_country_flag = no_cn_in_colonial_canada
-            set_country_flag = no_cn_in_colonial_eastern_america
-            set_country_flag = no_cn_in_colonial_louisiana
-            set_country_flag = no_cn_in_colonial_california
-            set_country_flag = no_cn_in_colonial_mexico
-            set_country_flag = no_cn_in_colonial_the_carribean
-            set_country_flag = no_cn_in_colonial_colombia
-            set_country_flag = no_cn_in_colonial_peru
-            set_country_flag = no_cn_in_colonial_la_plata
-            set_country_flag = no_cn_in_colonial_brazil
-            set_country_flag = no_cn_in_colonial_australia
-            set_country_flag = no_cn_in_colonial_cascadia
-            set_country_flag = no_cn_in_colonial_northwest_territories
-            set_country_flag = no_cn_in_colonial_hudson_bay
-            set_country_flag = no_cn_in_colonial_newfoundland
-            set_country_flag = no_cn_in_colonial_acadia
-            set_country_flag = no_cn_in_colonial_cuba
-            set_country_flag = no_cn_in_colonial_hispaniola
-            set_country_flag = no_cn_in_colonial_polynesia
-            set_country_flag = no_cn_in_colonial_cape
-            set_country_flag = no_cn_in_colonial_greenland
-            set_country_flag = no_cn_in_colonial_great_lakes
-            set_country_flag = no_cn_in_colonial_florida
-            set_country_flag = no_cn_in_colonial_mississippi
-            set_country_flag = no_cn_in_colonial_papua
-            set_country_flag = no_cn_in_colonial_solomons
-            set_country_flag = no_cn_in_colonial_vanuatu
-            set_country_flag = no_cn_in_colonial_new_caledonia
-            set_country_flag = no_cn_in_colonial_fiji
-            set_country_flag = no_cn_in_colonial_guyana
-            set_country_flag = no_cn_in_colonial_ecuador
-            set_country_flag = no_cn_in_colonial_venezuela
-            set_country_flag = no_cn_in_colonial_bolivia
-            set_country_flag = no_cn_in_colonial_chile
-            set_country_flag = no_cn_in_colonial_texas
-            set_country_flag = no_cn_in_colonial_central_america
-        }
-    }
-}
-
 vu_set_disable_releasing_of_colonies_ROOT = {
     #======================================================================
     # VICTORUM UNIVERSALIS - ROOT COLONIAL NATION RELEASE DISABLEMENT

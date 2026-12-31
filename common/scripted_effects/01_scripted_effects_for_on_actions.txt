@@ -3338,7 +3338,9 @@ on_war_declaration_effect = {
 remove_all_age_of_discovery_modifiers = {
     if = {
         limit = {
-            NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+            NOT = { current_age = age_of_feudalism }
+            NOT = { current_age = age_of_death }
+            NOT = { current_age = age_of_discovery }
         }
         if = {
             limit = { has_country_modifier = eng_a_house_united }

@@ -42,7 +42,9 @@ gen_europe = {
 		position = 2
 		
 		trigger = {
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			is_defender_of_faith = yes
 			religious_unity = 1
 		}

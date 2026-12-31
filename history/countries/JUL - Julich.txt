@@ -11,6 +11,19 @@ capital = 3197
 fixed_capital = 3197
 
 #History by DM
+1215.5.3 = {
+	# Wilhelm II, Count of Jülich (r. 1207-1218).
+	monarch = {
+		name = "Wilhelm"
+		monarch_name = "Wilhelm II"
+		dynasty = "von Jülich"
+		death_date = 1218.1.1
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+}
+
 1437.7.15 = {
 	monarch = {
 		name = "Gerhard VII"

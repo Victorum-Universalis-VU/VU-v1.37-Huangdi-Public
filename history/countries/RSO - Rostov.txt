@@ -10,6 +10,29 @@ unit_type = eastern
 capital = 4147 # Moskva
 fixed_capital = 4147 # Cannot move capital away from this province & no power cost to move to it
 
+1215.5.3 = {
+	# Konstantin of Rostov (r. 1207-1218), eldest son of Vsevolod the Big Nest and rival of Yuri II.
+	monarch = {
+		name = "Konstantin"
+		dynasty = "Rurikovich"
+		birth_date = 1186.5.18
+		death_date = 1218.2.2
+		adm = 5
+		dip = 3
+		mil = 3
+	}
+	heir = {
+		name = "Vasilko"
+		dynasty = "Rurikovich"
+		birth_date = 1209.12.7
+		death_date = 1238.3.4
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1444.1.1 = {
 	monarch = {
 		name = "Vladimir" #Co-Ruler with Ivan

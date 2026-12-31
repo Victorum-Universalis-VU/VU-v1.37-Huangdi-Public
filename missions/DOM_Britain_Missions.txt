@@ -1274,7 +1274,9 @@ eng_row_slot_1 = {
 				OR = {
 					has_country_flag = war_of_the_roses_ended
 					NOT = {
-						current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+						current_age = age_of_feudalism
+						current_age = age_of_death
+						current_age = age_of_discovery
 					}
 				}
 			}
@@ -1289,7 +1291,13 @@ eng_row_slot_1 = {
 			if = {
 				limit = {
 					NOT = {
-						current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+						current_age = age_of_feudalism
+					}
+					NOT = {
+						current_age = age_of_death
+					}
+					NOT = {
+						current_age = age_of_discovery
 					}
 				}
 				if = {
@@ -1320,7 +1328,13 @@ eng_row_slot_1 = {
 		}
 		trigger = {
 			NOT = {
-				current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+				current_age = age_of_feudalism
+			}
+			NOT = {
+				current_age = age_of_death
+			}
+			NOT = {
+				current_age = age_of_discovery
 			}
 			OR = {
 				religion = protestant
@@ -1765,7 +1779,13 @@ eng_row_slot_1 = {
 							has_country_flag = english_civil_war_start_event
 						}
 						NOT = {
-							current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+							current_age = age_of_feudalism
+						}
+						NOT = {
+							current_age = age_of_death
+						}
+						NOT = {
+							current_age = age_of_discovery
 						}
 						NOT = {
 							current_age = age_of_reformation
@@ -2893,7 +2913,67 @@ gbr_ave_hundred_years_mission = {
 		}
 		trigger = {
 			is_year = 1337 #VU 2026-10-15: the Hundred Years' War began in May 1337 - without this a 1215 England completed it on day one (it does not own Maine, lost 1204)
+			#VU 2026-12-27: a game started before 1444 completes this at the END of the war, not at its start. Games started in 1444 keep the conditions below unchanged.
 			if = {
+				limit = {
+					NOT = {
+						started_in = 1444.1.1
+					}
+				}
+				NOT = { war_with = FRA } #VU: The conflict must be resolved before mission completion.
+				OR = {
+					custom_trigger_tooltip = {
+						tooltip = vu_eng_hundred_years_war_maine_tt
+						OR = {
+							has_country_flag = rb_gave_up_maine
+							has_country_flag = vu_eng_maine_conflict_resolved
+							AND = {
+								has_country_flag = vu_eng_refused_to_surrender_maine
+								truce_with = FRA
+							}
+						}
+					}
+					#England and its subjects start 1215 with 17 provinces in the region
+					custom_trigger_tooltip = {
+						tooltip = vu_eng_hundred_years_war_lost_tt
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								region = france_region
+								value = 5
+							}
+						}
+					}
+					custom_trigger_tooltip = {
+						tooltip = vu_eng_hundred_years_war_won_tt
+						OR = {
+							FRA = {
+								is_subject_of = ROOT
+							}
+							AND = {
+								NOT = {
+									exists = FRA
+								}
+								owns_or_non_sovereign_subject_of = 183
+							}
+						}
+					}
+					custom_trigger_tooltip = {
+						tooltip = vu_eng_hundred_years_war_age_tt
+						AND = {
+							NOT = {
+								current_age = age_of_feudalism
+							}
+							NOT = {
+								current_age = age_of_death
+							}
+							NOT = {
+								current_age = age_of_discovery
+							}
+						}
+					}
+				}
+			}
+			else_if = {
 				limit = {
 					exists = FRA
 				}

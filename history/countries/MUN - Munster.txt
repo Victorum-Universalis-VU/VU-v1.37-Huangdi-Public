@@ -10,6 +10,18 @@ unit_type = western
 capital = 86	# Münster
 fixed_capital = 86 # Cannot move capital away from this province & no power cost to move to it
 
+1215.5.3 = {
+	# Otto I, Bishop of Münster (r. 1203-1218).
+	monarch = {
+		name = "Otto I"
+		dynasty = "von Oldenburg"
+		death_date = 1218.6.6
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}
+
 1392.1.1 = {
 	monarch = {
 		name = "Otto IV"

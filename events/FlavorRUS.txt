@@ -2230,7 +2230,9 @@ country_event = {
 	picture = REVOLUTION_eventPicture
 	is_triggered_only = yes
 	trigger = {
-		NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+		NOT = { current_age = age_of_feudalism }
+		NOT = { current_age = age_of_death }
+		NOT = { current_age = age_of_discovery }
 		NOT = { current_age = age_of_reformation }
 		NOT = { current_age = age_of_absolutism }
 		mission_completed = rus_the_age_of_revolution

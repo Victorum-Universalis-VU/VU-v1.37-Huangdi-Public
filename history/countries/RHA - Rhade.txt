@@ -7,6 +7,16 @@ religion = dao_luong
 technology_group = chinese
 capital = 4824
 
+1215.5.3 = {
+	monarch = {
+		name = "Tribal Council"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}
+
 1444.1.1 = {
 	monarch = {
 		name = "Tribal Council"

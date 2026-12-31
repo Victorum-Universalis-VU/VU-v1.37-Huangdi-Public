@@ -9,6 +9,30 @@ technology_group = german_tech_group
 unit_type = western
 capital = 4741 #Halberstadt
 
+1215.5.3 = {
+	# Frederick II, Bishop of Halberstadt (r. 1209-1236).
+	monarch = {
+		name = "Friedrich II"
+		dynasty = "von Kirchberg"
+		death_date = 1236.1.1
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
+1437.1.1 = {
+	# Burkhard von Warberg, Bishop of Halberstadt (r. 1437-1458).
+	monarch = {
+		name = "Burkhard III"
+		dynasty = "von Warberg"
+		death_date = 1458.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
 1458.1.1 = {
 	monarch = {
 		name = "Buchard"

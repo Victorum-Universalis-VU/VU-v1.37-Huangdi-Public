@@ -8,7 +8,9 @@ ming_crisis = {
 	
 	can_start = {
 		has_any_disaster = no
-		NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+		NOT = { current_age = age_of_feudalism }
+		NOT = { current_age = age_of_death }
+		NOT = { current_age = age_of_discovery }
 		if = {
 			limit = {	
 				has_dlc = "Mandate of Heaven"

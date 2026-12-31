@@ -8,6 +8,18 @@ primary_culture = malayalam
 capital = 537	# Padmanabhapuram
 
 # Travancore/Venad #
+1215.5.3 = {
+	# Ravi Kerala Varma of Venad (r. about 1215-1240).
+	monarch = {
+		name = "Ravi Kerala Varma"
+		dynasty = "Cheraman"
+		death_date = 1240.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1383.1.1 = {
 	monarch = {
 		name = "Chera Udaya Varma"

@@ -9,6 +9,19 @@ technology_group = italian_tech_group
 unit_type = western
 capital = 4727 # Saluzzo
 
+1215.5.3 = {
+	# Manfredo III, Marquis of Saluzzo (r. 1215-1244).
+	monarch = {
+		name = "Manfredo"
+		monarch_name = "Manfredo III"
+		dynasty = "del Vasto"
+		death_date = 1244.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
 1405.1.1 = {
 	monarch = {
 		name = "Ludovico I"

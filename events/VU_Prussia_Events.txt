@@ -1709,7 +1709,9 @@ country_event = {
     hidden = yes
     trigger = {
         has_country_modifier = BRA_schwanenorden
-        NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+        NOT = { current_age = age_of_feudalism }
+        NOT = { current_age = age_of_death }
+        NOT = { current_age = age_of_discovery }
     }
     mean_time_to_happen = {
         months = 12

@@ -110,7 +110,15 @@ papal_missions_slot_2 = {
 		}
 		trigger = {
 			NOT = {
-				current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+				current_age = age_of_feudalism
+			}
+			NOT = {
+				current_age = age_of_death
+			}
+			NOT = {
+				current_age = age_of_discovery
+			}
+			NOT = {
 				current_age = age_of_reformation
 			}
 			italy_region = {

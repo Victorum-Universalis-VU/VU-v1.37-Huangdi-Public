@@ -28,9 +28,25 @@ capital = 3138 #Atholl (Blair)
 		monarch_name = "Patrick I"
 		dynasty = "of Atholl"
 		birth_date = 1210.1.1
+		death_date = 1242.1.1
 		claim = 100
 		adm = 3
 		dip = 3
 		mil = 3
 	}
 }
+
+1437.3.26 = {
+	# Atholl was forfeited to the crown when Walter Stewart was executed in 1437.
+	monarch = {
+		name = "James"
+		monarch_name = "James II"
+		dynasty = "Stuart"
+		birth_date = 1430.10.16
+		death_date = 1460.8.3
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}
+

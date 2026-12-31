@@ -799,9 +799,13 @@ PHI_missions_4 = {
 		}
 		trigger = {
 			development_in_provinces = {
-				has_production_building_trigger = yes
 				MSA_is_in_philippines = yes
 				value = 200
+			}
+			num_of_owned_provinces_with = {
+				MSA_is_in_philippines = yes
+				has_production_building_trigger = yes
+				value = 15
 			}
 			capital_scope = {
 				has_trade_building_trigger = yes

@@ -11,6 +11,19 @@ unit_type = western
 capital = 55	# Oldenburg
 
 #History by DM
+1215.5.3 = {
+	# Christian II, Count of Oldenburg (r. 1211-1233).
+	monarch = {
+		name = "Christian"
+		monarch_name = "Christian II"
+		dynasty = "von Oldenburg"
+		death_date = 1233.1.1
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}
+
 1398.1.1 = {
 	monarch = {
 		name = "Christian VI"

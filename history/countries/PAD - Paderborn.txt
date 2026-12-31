@@ -9,3 +9,29 @@ technology_group = german_tech_group
 unit_type = western
 capital = 2972	# Paderborn
 fixed_capital = 2972 # Cannot move capital away from this province & no power cost to move to it
+
+1215.5.3 = {
+	# Bernhard III, Bishop of Paderborn (r. 1204-1223).
+	monarch = {
+		name = "Bernhard III"
+		dynasty = "von Oesede"
+		death_date = 1223.3.28
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
+1415.1.1 = {
+	# Dietrich von Moers, administrator of Paderborn (r. 1415-1463) and Archbishop of Cologne.
+	monarch = {
+		name = "Dietrich III"
+		dynasty = "von Moers"
+		birth_date = 1385.1.1
+		death_date = 1463.2.14
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+}
+

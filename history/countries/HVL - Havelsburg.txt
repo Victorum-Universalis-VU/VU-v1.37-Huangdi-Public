@@ -9,6 +9,18 @@ technology_group = german_tech_group
 unit_type = western
 capital = 7622 #Havelsburg
 
+1215.5.3 = {
+	# Siegbodo, Bishop of Havelberg (r. 1207-1219).
+	monarch = {
+		name = "Siegbodo"
+		dynasty = "von Stendal"
+		death_date = 1219.1.1
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
 1427.1.1 = {
 	monarch = {
 		name = "Konrad"

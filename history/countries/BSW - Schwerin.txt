@@ -9,6 +9,29 @@ technology_group = german_tech_group
 unit_type = western
 capital = 7618 #Schwerin
 
+1215.5.3 = {
+	# Brunward, Bishop of Schwerin (r. 1192-1238).
+	monarch = {
+		name = "Brunward"
+		death_date = 1238.1.1
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
+1444.1.1 = {
+	# Nikolaus Böddeker, Bishop of Schwerin (r. 1444-1457).
+	monarch = {
+		name = "Nikolaus"
+		dynasty = "Böddeker"
+		death_date = 1457.1.1
+		adm = 2
+		dip = 2
+		mil = 1
+	}
+}
+
 1457.1.1 = {
 	monarch = {
 		name = "Nicholas I"

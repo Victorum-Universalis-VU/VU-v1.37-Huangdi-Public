@@ -497,7 +497,9 @@ vu_merc_borgia = {
 	trigger = {
 		vu_ai_can_afford_mercenaries = yes
 		capital_scope = { superregion = europe_superregion }
-		NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+		NOT = { current_age = age_of_feudalism }
+		NOT = { current_age = age_of_death }
+		NOT = { current_age = age_of_discovery }
 	}
 	modifier = {
 		infantry_fire = 1
@@ -550,7 +552,9 @@ vu_honoratas_band = { #VU't kill me, this is a female band so they get female st
 	trigger = {
 		vu_ai_can_afford_mercenaries = yes
 		capital_scope = { continent = europe }
-		NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+		NOT = { current_age = age_of_feudalism }
+		NOT = { current_age = age_of_death }
+		NOT = { current_age = age_of_discovery }
 	}
 	modifier = {
 		discipline = 0.02
@@ -915,7 +919,9 @@ vu_schlachtschwertierer = {
 			tag = GER
 			tag = HLR
 		}
-		NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+		NOT = { current_age = age_of_feudalism }
+		NOT = { current_age = age_of_death }
+		NOT = { current_age = age_of_discovery }
 	}
 	modifier = { }
 }
@@ -934,7 +940,9 @@ vu_Brunswick_Ceremonial_Guard = {
 			dynasty = "von Welf"
 			dynasty = "von Hannover"
 		}
-		NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+		NOT = { current_age = age_of_feudalism }
+		NOT = { current_age = age_of_death }
+		NOT = { current_age = age_of_discovery }
 	}
 	modifier = {
         land_morale = 0.1
@@ -1084,7 +1092,9 @@ vu_Grenzer = {
 			accepted_culture = croatian
 			primary_culture = croatian
 		}
-		NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+		NOT = { current_age = age_of_feudalism }
+		NOT = { current_age = age_of_death }
+		NOT = { current_age = age_of_discovery }
 	}
 	modifier = {
 		movement_speed = 0.2

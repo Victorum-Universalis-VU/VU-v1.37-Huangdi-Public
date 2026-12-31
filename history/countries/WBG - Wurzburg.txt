@@ -10,6 +10,18 @@ religion = catholic
 capital = 79	# Würzburg
 fixed_capital = 79 # Cannot move capital away from this province & no power cost to move to it
 
+1215.5.3 = {
+	# Otto I, Bishop of Würzburg (r. 1207-1223).
+	monarch = {
+		name = "Otto I"
+		dynasty = "von Lobdeburg"
+		death_date = 1223.12.5
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1372.1.1 = {
 	monarch = {
 		name = "Gerhard"

@@ -45,6 +45,18 @@ historical_friend = STY
 historical_friend = TIR
 historical_friend = VOR
 
+1215.5.3 = {
+	# Friedrich von Wangen, Bishop of Trent (r. 1207-1218).
+	monarch = {
+		name = "Friedrich"
+		dynasty = "von Wangen"
+		death_date = 1218.11.6
+		adm = 5
+		dip = 4
+		mil = 3
+	}
+}
+
 1444.6.3 = {
 	monarch = {
 		name = "Benedikt von Trent"

@@ -37,6 +37,31 @@ add_army_professionalism = 0.05
         siege = 1
     }
 }
+1215.5.3 = {
+	# Thomas I, Count of Savoy (r. 1189-1233).
+	monarch = {
+		name = "Tommaso"
+		monarch_name = "Tommaso I"
+		dynasty = "di Savoia"
+		birth_date = 1178.5.27
+		death_date = 1233.3.1
+		adm = 4
+		dip = 4
+		mil = 4
+	}
+	heir = {
+		name = "Amedeo"
+		monarch_name = "Amedeo IV"
+		dynasty = "di Savoia"
+		birth_date = 1197.1.1
+		death_date = 1253.6.11
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1236.1.14 = { #Marriage of Eleanor of Provence to Henry III / Massive Anglo-Savoyard court alliance opens
     historical_friend = ENG #Kingdom of England
 }

@@ -9,6 +9,20 @@ primary_culture = hannoverian
 religion = catholic
 capital = 4775 # Bielefeld-Lippe`
 
+1215.5.3 = {
+	# Hermann II, Lord of Lippe (r. 1196-1229).
+	monarch = {
+		name = "Hermann"
+		monarch_name = "Hermann II"
+		dynasty = "von Lippe"
+		birth_date = 1175.1.1
+		death_date = 1229.12.25
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}
+
 1444.1.1 = {
     monarch = {
         name = "Bernard VII"

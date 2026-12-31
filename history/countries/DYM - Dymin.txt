@@ -10,6 +10,31 @@ unit_type = eastern
 capital = 4747
 
 #History by DM
+1215.5.3 = {
+	# Casimir II, Duke of Pomerania-Demmin (r. 1187-1219).
+	monarch = {
+		name = "Kazimierz"
+		monarch_name = "Kazimierz II"
+		dynasty = "Gryf"
+		birth_date = 1180.1.1
+		death_date = 1219.1.1
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+	heir = {
+		name = "Warcislaw"
+		monarch_name = "Warcislaw III"
+		dynasty = "Gryf"
+		birth_date = 1210.1.1
+		death_date = 1264.5.17
+		claim = 95
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}
+
 1368.1.1 = {
 	monarch = {
 		name = "Bogislaw I"

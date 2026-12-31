@@ -10,6 +10,20 @@ primary_culture = swabian
 capital = 4713	# Urach
 
 
+1215.5.3 = {
+	# Egino IV the Bearded, Count of Urach.
+	monarch = {
+		name = "Egino"
+		monarch_name = "Egino IV"
+		dynasty = "von Urach"
+		birth_date = 1160.1.1
+		death_date = 1230.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1442.1.25 = {
 	monarch = {
 		name = "Ludwig I"

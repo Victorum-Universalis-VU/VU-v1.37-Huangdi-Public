@@ -14,6 +14,19 @@ fixed_capital = 7053
 #historical_rival = XXX
 
 #History by DM
+1215.5.3 = {
+	# Enrico II del Carretto, who held Finale and Savona.
+	monarch = {
+		name = "Enrico"
+		monarch_name = "Enrico II"
+		dynasty = "del Carretto"
+		death_date = 1231.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1412.1.1 = {		#Exact date is unknown.
 	monarch = {
 		name = "Galeotto I"

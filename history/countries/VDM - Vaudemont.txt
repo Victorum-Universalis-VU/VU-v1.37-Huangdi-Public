@@ -10,6 +10,19 @@ unit_type = western
 capital = 8448 #Vaudemont
 
 
+1215.5.3 = {
+	# Hugh II, Count of Vaudémont (r. 1188-1242).
+	monarch = {
+		name = "Hugues"
+		monarch_name = "Hugues II"
+		dynasty = "de Vaudémont"
+		death_date = 1242.1.1
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
 1428.1.1 = {
 	monarch = {
 		name = "Frederick II"

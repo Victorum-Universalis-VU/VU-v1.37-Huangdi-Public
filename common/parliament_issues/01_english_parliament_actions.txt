@@ -646,7 +646,9 @@ the_witchcraft_act = {
 		}
 		has_government_attribute = english_parliament
 		religion_group = christian
-		NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+		NOT = { current_age = age_of_feudalism }
+		NOT = { current_age = age_of_death }
+		NOT = { current_age = age_of_discovery }
 		NOT = { current_age = age_of_revolutions }
 	}
 	

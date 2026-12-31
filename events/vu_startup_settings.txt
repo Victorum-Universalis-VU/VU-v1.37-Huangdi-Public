@@ -33,7 +33,6 @@ country_event = {
 		crownland_share_on_startup = yes		#Spawn the historical crownland share by VU Team
 		vu_set_POW_policy_globally = yes		#VU POWs
 		vu_set_add_institutions = yes		#VU
-		vu_set_disable_releasing_of_colonies = yes		#VU colonial settings
 		#vu_set_province_modifiers = yes			#SF's & VU's province modifiers (will unhash it when it's completed)
 	}
 	option = {

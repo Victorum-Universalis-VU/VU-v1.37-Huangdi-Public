@@ -32,6 +32,13 @@ spriteTypes = {
 	}
 	
 	spriteType = {
+		name = "GFX_disaster_majapahit_civil_war"
+		texturefile = "gfx//interface//disasters//majapahit_civil_war.dds"
+		noOfFrames = 3
+		loadType = "INGAME"
+	}
+	
+	spriteType = {
 		name = "GFX_disaster_vu_decline_of_majapahit"
 		texturefile = "gfx//interface//disasters//vu_decline_of_majapahit.dds"
 		noOfFrames = 3

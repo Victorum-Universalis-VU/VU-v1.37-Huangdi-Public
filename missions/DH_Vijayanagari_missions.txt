@@ -673,7 +673,9 @@ vij_east_conquest = {
 				tooltip = vij_tamil_rebels.tooltip
 				OR = {
 					NOT = {
-						current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery
+						current_age = age_of_feudalism
+						current_age = age_of_death
+						current_age = age_of_discovery
 					}
 					AND = {
 						has_country_flag = had_vaduga_event

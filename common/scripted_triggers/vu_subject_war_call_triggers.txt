@@ -187,3 +187,27 @@ vu_subject_near_unfought_enemy = {
 		}
 	}
 }
+
+#Subjects that fight their own wars and are never called into their overlord's. The peace lock leaves them alone
+#(events/vu_subject_peace_lock.txt). vu_imperial_tributary_state and vu_islamic_tributary_vassal are not here because they
+#do join their overlord's wars (vu_subject_joins_war_when_near).
+#Scope: the subject.
+vu_subject_fights_own_wars = {
+	OR = {
+		is_subject_of_type = tributary_state
+		is_subject_of_type = vu_asian_tributary_state
+		is_subject_of_type = nahuatl_tributary
+		is_subject_of_type = cultural_sphere_of_influence_subject
+		is_subject_of_type = islamic_sulh_tributary
+		is_subject_of_type = islamic_ahd_tributary
+		vu_is_islamic_a4_subject = yes
+	}
+}
+
+#Is this country fighting the subject in a war that the subject does not lead itself? Scope: an enemy of the overlord.
+#ROOT = the subject. Only for the peace lock (subj_peace.2).
+vu_is_enemy_in_overlords_war = {
+	war_with = ROOT
+	NOT = { is_in_war = { attacker_leader = ROOT defenders = THIS } }
+	NOT = { is_in_war = { defender_leader = ROOT attackers = THIS } }
+}

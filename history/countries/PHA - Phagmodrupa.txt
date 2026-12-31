@@ -8,6 +8,19 @@ technology_group = chinese
 capital = 4517 #Nedong
 
 
+1215.5.3 = {
+	# Drakpa Jungne, abbot of Densatil (from 1208), of the Lang family.
+	monarch = {
+		name = "Drakpa Jungne"
+		dynasty = "Lang"
+		birth_date = 1175.1.1
+		death_date = 1255.1.1
+		adm = 4
+		dip = 3
+		mil = 1
+	}
+}
+
 1399.1.1 = { decision = monastic_education }
 
 1414.1.1 = {

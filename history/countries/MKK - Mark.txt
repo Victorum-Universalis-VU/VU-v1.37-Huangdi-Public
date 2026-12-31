@@ -11,6 +11,19 @@ unit_type = western
 capital = 3200 #Mark
 
 #History by DM
+1215.5.3 = {
+	# Adolf I, Count of the Mark (r. 1198-1249).
+	monarch = {
+		name = "Adolf"
+		monarch_name = "Adolf I"
+		dynasty = "von der Mark"
+		death_date = 1249.6.28
+		adm = 4
+		dip = 3
+		mil = 3
+	}
+}
+
 1393.1.1 = {
 	monarch = {
 		name = "Dietrich IX"

@@ -7,6 +7,16 @@ religion = khmer_loeu
 technology_group = chinese
 capital = 8654	# Mnong
 
+1215.5.3 = {
+	monarch = {
+		name = "Degar Council"
+		adm = 2
+		dip = 2
+		mil = 2
+		regent = yes
+	}
+}
+
 1291.1.1 = {
 	monarch = {
 		name = "Degar Council"

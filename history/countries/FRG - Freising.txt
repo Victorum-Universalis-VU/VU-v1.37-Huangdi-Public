@@ -25,6 +25,18 @@ historical_rival = TIR
 historical_rival = TNT
 historical_rival = VOR
 
+1215.5.3 = {
+	# Otto II, Bishop of Freising (r. 1184-1220).
+	monarch = {
+		name = "Otto II"
+		dynasty = "von Berg"
+		death_date = 1220.3.17
+		adm = 4
+		dip = 3
+		mil = 2
+	}
+}
+
 1444.1.1 = {
 	monarch = {
 		name = "Vakanz"

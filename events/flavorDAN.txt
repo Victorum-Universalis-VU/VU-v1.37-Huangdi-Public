@@ -3511,13 +3511,17 @@ country_event = {
 			#Some subject is getting annoying
 			modifier = {
 				factor = 0.8
-				NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+				NOT = { current_age = age_of_feudalism }
+				NOT = { current_age = age_of_death }
+				NOT = { current_age = age_of_discovery }
 				any_subject_country = { has_country_flag = dan_rebellious_union_partner }
 			}
 			#Rebellious subject
 			modifier = {
 				factor = 0.7
-				NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+				NOT = { current_age = age_of_feudalism }
+				NOT = { current_age = age_of_death }
+				NOT = { current_age = age_of_discovery }
 				any_subject_country = {
 					is_subject_of_type = personal_union
 					capital_scope = { region = scandinavia_region }
@@ -5151,7 +5155,9 @@ country_event = {
 			OR = {
 				AND = {
 					liberty_desire = 50
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 				}
 				AND = {
 					liberty_desire = 75
@@ -5257,7 +5263,9 @@ country_event = {
 			OR = {
 				AND = {
 					liberty_desire = 25
-					NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+					NOT = { current_age = age_of_feudalism }
+					NOT = { current_age = age_of_death }
+					NOT = { current_age = age_of_discovery }
 				}
 				AND = {
 					liberty_desire = 50
@@ -5278,7 +5286,9 @@ country_event = {
 					OR = {
 						AND = {
 							liberty_desire = 25
-							NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+							NOT = { current_age = age_of_feudalism }
+							NOT = { current_age = age_of_death }
+							NOT = { current_age = age_of_discovery }
 						}
 						AND = {
 							liberty_desire = 50
@@ -5335,7 +5345,9 @@ country_event = {
 			factor = 1
 			modifier = {
 				factor = 0
-				NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+				NOT = { current_age = age_of_feudalism }
+				NOT = { current_age = age_of_death }
+				NOT = { current_age = age_of_discovery }
 			}
 		}
 	}

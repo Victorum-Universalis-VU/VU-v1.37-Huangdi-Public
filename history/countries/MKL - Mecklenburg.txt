@@ -11,6 +11,31 @@ capital = 46	# Mecklenburg
 fixed_capital = 46 # Cannot move capital away from this province & no power cost to move to it
 
 #History by DM
+1215.5.3 = {
+	# Heinrich Borwin I, Lord of Mecklenburg.
+	monarch = {
+		name = "Heinrich Borwin"
+		monarch_name = "Heinrich Borwin I"
+		dynasty = "von Mecklenburg"
+		birth_date = 1150.1.1
+		death_date = 1227.1.28
+		adm = 4
+		dip = 3
+		mil = 3
+	}
+	heir = {
+		name = "Heinrich Borwin"
+		monarch_name = "Heinrich Borwin II"
+		dynasty = "von Mecklenburg"
+		birth_date = 1170.1.1
+		death_date = 1226.6.5
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
 1384.1.1 = {
 	monarch = {
 		name = "Albert III"

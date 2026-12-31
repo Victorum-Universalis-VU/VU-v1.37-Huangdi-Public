@@ -1842,7 +1842,9 @@ vu_bavaria_missions_4 = {
 				}
 				NOT = { mission_completed = bavaria_a_new_faith }
 			}
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			is_religion_enabled = protestant
 			religion = catholic
 		}
@@ -2191,7 +2193,9 @@ vu_bavaria_missions_5 = {
 				}
 				NOT = { mission_completed = bavaria_bastion_of_catholicism }
 			}
-			NOT = { current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery }
+			NOT = { current_age = age_of_feudalism }
+			NOT = { current_age = age_of_death }
+			NOT = { current_age = age_of_discovery }
 			is_religion_enabled = protestant
 			OR = {
 				religion = protestant

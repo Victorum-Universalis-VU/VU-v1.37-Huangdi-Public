@@ -1,11 +1,8 @@
 glory_seeker_personality = {
 	allow = {
 		is_admiral = no
-		OR = {
+		unit_owner = { # unit scope, so the country has to be reached through the unit
 			tag = MSY
-		#	owner = {
-		#		tag = MSY
-		#	}
 		}
 	}
 	land_morale = 0.1

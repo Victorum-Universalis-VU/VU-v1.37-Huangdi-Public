@@ -11,6 +11,19 @@ capital = 301	#Ryazan
 fixed_capital = 301
 
 #History by DM
+1215.5.3 = {
+	# Roman Igorevich, Prince of Ryazan (r. 1212-1217).
+	monarch = {
+		name = "Roman"
+		monarch_name = "Roman II"
+		dynasty = "Rurikovich"
+		death_date = 1217.1.1
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
 1372.1.1 = {
 	monarch = {
 		name = "Oleg Ivanovich"

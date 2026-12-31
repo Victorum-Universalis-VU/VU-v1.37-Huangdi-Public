@@ -71,9 +71,17 @@ poland_sca_slot_1 = {
 			}
 			if = { 
 				limit = { 
-					NOT = { 
-						current_age = age_of_reformation 
-						current_age = age_of_feudalism current_age = age_of_death current_age = age_of_discovery 
+					NOT = {
+						current_age = age_of_reformation
+					}
+					NOT = {
+						current_age = age_of_feudalism
+					}
+					NOT = {
+						current_age = age_of_death
+					}
+					NOT = {
+						current_age = age_of_discovery
 					}
 				}
 				absolutism = 75 

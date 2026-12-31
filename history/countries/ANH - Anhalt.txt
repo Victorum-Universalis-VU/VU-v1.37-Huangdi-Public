@@ -11,6 +11,20 @@ capital = 58	# Dessau
 fixed_capital = 58 # Cannot move capital away from this province & no power cost to move to it
 
 #History by DM
+1215.5.3 = {
+	# Heinrich I, Count and later Prince of Anhalt (r. 1212-1252).
+	monarch = {
+		name = "Heinrich"
+		monarch_name = "Heinrich I"
+		dynasty = "Askanier"
+		birth_date = 1170.1.1
+		death_date = 1252.1.1
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
 1396.1.1 = {
 	monarch = {
 		name = "Sigismund I"
