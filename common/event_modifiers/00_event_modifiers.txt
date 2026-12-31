@@ -3108,7 +3108,7 @@ tur_reign_of_women_modifier = {
     female_advisor_chance = 0.33
 }
 
-tur_reign_of_femboys_modifier = {
+tur_reign_of_the_favourites_modifier = {
     advisor_pool = 1
     advisor_cost = -0.5
 }
@@ -3118,7 +3118,7 @@ tur_harem_under_haseki_sultans_control = { #Women for babies
     monarch_lifespan = 1.25
 }
 
-tur_selamlik_under_head_boy_control = { #Boys for pleasure
+tur_enderun_under_makbul_control = { #The Makbul and his courtiers
     legitimacy = 1
     monarch_lifespan = 1.5
 }
@@ -3130,7 +3130,7 @@ tur_reign_of_the_valide_sultan_modifier = {
     all_estate_loyalty_equilibrium = -0.05
 }
 
-tur_reign_of_the_kocekler_modifier = {
+tur_reign_of_the_musahib_modifier = {
     all_power_cost = -0.1
     yearly_corruption = 0.2
     legitimacy = -1
@@ -3142,7 +3142,7 @@ tur_opposed_valide_sultan_modifier = {
     all_estate_loyalty_equilibrium = 0.05
 }
 
-tur_opposed_kocekler_modifier = {
+tur_opposed_musahib_modifier = {
     global_unrest = 5
     all_estate_loyalty_equilibrium = 0.05
 }

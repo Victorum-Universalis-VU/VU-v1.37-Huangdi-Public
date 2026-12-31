@@ -4064,7 +4064,7 @@ sultanate_of_rum_reform = {
         has_harem = yes
         custom_attributes = {
             has_harem_events = yes
-            has_selamlik_events = yes
+            has_sultans_household = yes
             has_eyalets = yes
         }
     }
@@ -4088,7 +4088,7 @@ sultanate_of_rum_reform = {
         has_harem = yes
         custom_attributes = {
             has_harem_events = yes
-            has_selamlik_events = yes
+            has_sultans_household = yes
         }
     }
     #conditional = {
